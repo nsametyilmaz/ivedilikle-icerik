@@ -1,0 +1,149 @@
+{
+ "id": "over-torsiyonu",
+ "title": "Over torsiyonu",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACOG 2019",
+ "summary": [
+  "Ani, tek taraflı, şiddetli pelvik ağrı + bulantı-kusma: over (adneks) torsiyonu düşün.",
+  "Over kisti veya kitlesi (> 5 cm) riski artırır; gebelik ve IVF (over hiperstimülasyonu) de risk faktörüdür.",
+  "Doppler USG'de akım olması torsiyonu dışlamaz; klinik şüphe yüksekse laparoskopi.",
+  "Tedavi: laparoskopik detorsiyon; over koyu görünse bile çoğu zaman korunabilir.",
+  "Çocuk ve ergenlerde de görülür; kız çocukta karın ağrısında akılda tut."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ipuçları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Büyümüş, ödemli over (karşıya göre büyük)",
+       "En sık USG bulgusu"
+      ],
+      [
+       "Periferik foliküller (inci dizisi)",
+       "Destekleyici"
+      ],
+      [
+       "Girdap (whirlpool) işareti",
+       "Pedikül dönmesi, özgül"
+      ],
+      [
+       "Doppler akım yokluğu",
+       "Özgül ama duyarsız (akım varken de torsiyon olabilir)"
+      ]
+     ],
+     "refs": [
+      "acogtors"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Over çift kanlanmaya sahiptir (over arteri ve uterin arter dalları); bu yüzden torsiyonda Doppler'de akım hâlâ görülebilir ve bu, tanıda en sık yanılgılardan biridir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ani tek taraflı ağrı + kusma.",
+      "Doppler normal olabilir.",
+      "Laparoskopi.",
+      "Overi korumaya çalış."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Over torsiyonu sağ tarafta daha sıktır (sigmoid sol tarafta yer kaplar).",
+      "Detorsiyon sonrası ooforektomi rutin değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağrı dalgalanıyorsa (aralıklı torsiyon) tanıdan vazgeçme.",
+      "Gebe, kist öyküsü veya IVF tedavisi soruştur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında kadın, 3 saattir ani sağ alt kadran ağrısı, kusma; gebelik testi negatif, USG'de 7 cm sağ over kisti, Doppler akım var.",
+     "question": "Yaklaşım?",
+     "answer": "Torsiyon dışlanmadı: analjezi, kadın doğum, tanısal laparoskopi ve detorsiyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acogtors",
+   "title": "ACOG Committee Opinion No. 783: Adnexal torsion in adolescents",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2019;134(2):e56-e63",
+   "year": 2019,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+Committee+Opinion+783+adnexal+torsion+adolescents"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ovarian and fallopian tube torsion",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=adnexal%20torsion"
+  }
+ ]
+}

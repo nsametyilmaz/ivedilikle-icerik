@@ -1,0 +1,175 @@
+{
+ "id": "vajinal-kanama",
+ "title": "Gebelik dışı vajinal kanama",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "FIGO PALM-COEIN + ACOG 2013",
+ "summary": [
+  "Önce gebelik testi ve hemodinamik değerlendirme.",
+  "Nedenler (PALM-COEIN): polip, adenomiyozis, leiomiyom, malignite; koagülopati, ovulatuvar disfonksiyon, endometriyal, iatrojenik, sınıflanamayan.",
+  "Akut ağır kanamada adolesan ve genç kadında von Willebrand hastalığını düşün.",
+  "Menopoz sonrası kanama endometriyum kanseri dışlanana kadar ciddiye alınır: jinekoloji polikliniği.",
+  "Akut tedavi: traneksamik asit, hormonal tedavi (yüksek doz kombine OKS veya progestin), gerekirse IV östrojen; instabilde balon tamponad ve kadın doğum."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Akut ağır kanama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Traneksamik asit",
+       "1,3 g oral 8 saatte bir 5 gün veya 10 mg/kg IV (en çok 600 mg) [T]",
+       "Tromboz öyküsünde dikkat"
+      ],
+      [
+       "Kombine OKS (35 µg EE)",
+       "1 tablet günde 3 kez 7 gün",
+       "Östrojen kontrendikasyonları"
+      ],
+      [
+       "Medroksiprogesteron",
+       "20 mg günde 3 kez 7 gün",
+       "Östrojen kontrendikeyse"
+      ],
+      [
+       "Konjuge östrojen IV",
+       "25 mg 4-6 saatte bir (en çok 24 saat)",
+       "Hastane ortamında"
+      ]
+     ],
+     "refs": [
+      "acogaub13"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hemogram, ferritin, koagülasyon; gerekirse transfüzyon.",
+      "Östrojen kontrendikasyonları: tromboz öyküsü, auralı migren, meme kanseri, karaciğer hastalığı, kontrolsüz hipertansiyon."
+     ],
+     "refs": [
+      "acogaub13",
+      "figoaub"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ağır menstrüel kanama nedeniyle başvuran ergenlerin yaklaşık beşte birinde altta yatan bir kanama bozukluğu, en sık von Willebrand hastalığı bulunur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce gebelik testi.",
+      "PALM-COEIN.",
+      "TXA + hormon.",
+      "Menopoz sonrası kanama poliklinikte araştırılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kanamanın en sık yapısal nedeni leiomiyomdur.",
+      "Anovulatuvar kanama menarş ve perimenopozda sıktır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ped sayısını ve pıhtı boyutunu sorarak kanama miktarını değerlendir.",
+      "Hastanın kullandığı antikoagülan ve SSRI gibi ilaçları sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "15 yaşında kız, ilk 6 aydır ağır adet; bugün yoğun kanama, Hb 7,2, hemodinamik stabil, gebelik testi negatif.",
+     "question": "Yaklaşım?",
+     "answer": "Akut ağır kanama: TXA, kombine OKS günde 3 kez (kontrendikasyon yoksa), demir; von Willebrand için koagülasyon tetkiki ve hematoloji; jinekoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "figoaub",
+   "title": "The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes (PALM-COEIN)",
+   "authors": "Munro MG, et al.",
+   "journal": "Int J Gynaecol Obstet. 2018;143(3):393-408",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Munro+FIGO+systems+abnormal+uterine+bleeding+PALM-COEIN+2018"
+  },
+  {
+   "id": "acogaub13",
+   "title": "ACOG Committee Opinion No. 557: Management of acute abnormal uterine bleeding in nonpregnant reproductive-aged women",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2013;121(4):891-896",
+   "year": 2013,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+Committee+Opinion+557+acute+abnormal+uterine+bleeding"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Abnormal uterine bleeding in nonpregnant reproductive-age patients: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20abnormal%20uterine%20bleeding"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "ektopik-gebelik",
+ "title": "Ektopik gebelik",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACOG 2018 + NICE NG126",
+ "summary": [
+  "Doğurganlık çağındaki her kadında karın ağrısı, vajinal kanama veya senkopta gebelik testi yap.",
+  "Pozitif test + intrauterin gebelik görülmüyor = bilinmeyen lokalizasyonlu gebelik; ektopik dışlanana kadar dikkat.",
+  "Hemodinamik instabilite + serbest sıvı (Morison poşu dahil): acil cerrahi, beklemeden kadın doğum.",
+  "Ayrımsal β-hCG zonu (TVUSG'de intrauterin gebeliğin görülmesi beklenen düzey) yaklaşık 3500 mIU/mL; tek değer ektopiği ne koyar ne dışlar.",
+  "Stabil hastada seçenekler: bekleme, metotreksat (50 mg/m² IM), laparoskopi. Rh negatifse anti-D (12 hafta altında NICE bazı durumlarda gerekmez der [T])."
+ ],
+ "sections": [
+  {
+   "key": "mtx",
+   "title": "Metotreksat",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "mtx",
+     "title": "Metotreksat tek doz (50 mg/m²)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "boy",
+       "label": "Boy",
+       "unit": "cm",
+       "default": 165,
+       "min": 120,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 65,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Vücut yüzey alanı (Mosteller)",
+       "expr": "sqrt(boy*kg/3600)",
+       "unit": "m²",
+       "decimals": 2
+      },
+      {
+       "label": "Metotreksat dozu",
+       "expr": "50*sqrt(boy*kg/3600)",
+       "unit": "mg IM",
+       "decimals": 0
+      }
+     ],
+     "note": "Uygun aday: stabil, rüptür yok, β-hCG < 5000 (NICE < 1500 ideal), kitle < 35 mm, fetal kalp atımı yok, izleme uyumlu, KC/böbrek/kan sayımı normal. 4. ve 7. günde β-hCG; %15 düşmezse ikinci doz."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bulgular",
+      "Olasılık"
+     ],
+     "rows": [
+      [
+       "Boş uterus + adneksiyel kitle (halka işareti)",
+       "Ektopik yüksek"
+      ],
+      [
+       "Boş uterus + serbest ekojenik sıvı",
+       "Rüptür olası"
+      ],
+      [
+       "İntrauterin gebelik kesesi + yolk sac",
+       "Ektopik olasılığı çok düşük (heterotopik: IVF'de 1/100'e kadar)"
+      ]
+     ],
+     "refs": [
+      "acogekt18",
+      "niceng126"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ektopik gebeliklerin %95'i tubadadır, ama gebelik over, serviks, sezaryen skarı ve hatta karın içinde de yerleşebilir; abdominal gebeliklerde nadiren canlı doğum bildirilmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her doğurganlık çağı kadına test.",
+      "Instabil + sıvı = ameliyathane.",
+      "MTX 50 mg/m².",
+      "Rh negatifse anti-D."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En önemli risk faktörleri: geçirilmiş ektopik, tubal cerrahi, PID, rahim içi araç ile gebelik, IVF.",
+      "β-hCG normal gebelikte 48 saatte en az yaklaşık %35-50 artar.",
+      "Metotreksat sonrası 'ayrılma ağrısı' olabilir; rüptürden ayırt et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acilde POCUS ile Morison poşunda sıvı görmek kararı hızlandırır.",
+      "Metotreksat alan hastaya folik asit, NSAİİ ve alkolden kaçınmasını söyle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında kadın, 7 haftalık amenore, sol alt kadran ağrısı ve senkop; KB 80/50, nabız 125; POCUS'ta Morison poşunda sıvı.",
+     "question": "Yaklaşım?",
+     "answer": "Rüptüre ektopik gebelik: iki geniş damar yolu, kan grubu ve çapraz karşılaştırma, kan ürünü (masif transfüzyon protokolü gerekebilir), acil kadın doğum ve ameliyathane; Rh negatifse anti-D."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acogekt18",
+   "title": "ACOG Practice Bulletin No. 193: Tubal ectopic pregnancy",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2018;131(3):e91-e103",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+Practice+Bulletin+193+tubal+ectopic+pregnancy"
+  },
+  {
+   "id": "niceng126",
+   "title": "Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126)",
+   "authors": "NICE",
+   "journal": "2019, güncelleme 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng126"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ectopic pregnancy: Clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ectopic%20pregnancy"
+  }
+ ]
+}

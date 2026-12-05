@@ -1,0 +1,160 @@
+{
+ "id": "acil-kontrasepsiyon",
+ "title": "Acil kontrasepsiyon",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "FSRH 2023",
+ "summary": [
+  "Korunmasız ilişkiden sonra ne kadar erken o kadar etkili; en etkili yöntem bakır rahim içi araçtır (5 gün içinde, %99'dan fazla).",
+  "Levonorgestrel 1,5 mg tek doz: 72 saat içinde (96 saate kadar azalan etki).",
+  "Ulipristal asetat 30 mg: 120 saat içinde, levonorgestrelden daha etkili; Türkiye'de bulunabilirliği değişken [T].",
+  "Kilo > 70 kg veya VKİ > 26'da levonorgestrel etkisi azalabilir; FSRH 3 mg (çift doz) önerir veya ulipristal / bakır RİA [T].",
+  "Enzim indükleyici ilaç (karbamazepin, rifampisin) kullananlarda levonorgestrel 3 mg veya bakır RİA."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Seçenekler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yöntem",
+      "Süre",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Bakır RİA",
+       "≤ 120 saat (veya ovulasyondan 5 gün sonrasına kadar)",
+       "En etkili; uzun süreli kontrasepsiyon"
+      ],
+      [
+       "Ulipristal 30 mg",
+       "≤ 120 saat",
+       "Sonraki 5 gün hormonal kontrasepsiyon başlanmaz"
+      ],
+      [
+       "Levonorgestrel 1,5 mg",
+       "≤ 72 (96) saat",
+       "Hemen hormonal kontrasepsiyon başlanabilir"
+      ]
+     ],
+     "refs": [
+      "fsrhec"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kusma 3 saat içinde olursa dozu tekrarla.",
+      "Sonraki adet 7 günden fazla gecikirse gebelik testi.",
+      "Acil kontrasepsiyon mevcut gebeliği sonlandırmaz ve fetüse zarar vermez."
+     ],
+     "refs": [
+      "fsrhec"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil kontrasepsiyon hapları esas olarak ovulasyonu geciktirerek etki eder; ovulasyon olduktan sonra etkileri belirgin azalır. Bu yüzden 'sabah sonrası hap' adı yanıltıcıdır: mümkün olan en erken saat önemlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bakır RİA en etkili.",
+      "LNG 72 saat, UPA 120 saat.",
+      "Kilo yüksekse doz veya yöntem değiştir.",
+      "Kusma: tekrar doz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Levonorgestrel acil kontrasepsiyonun kontrendikasyonu yok denecek kadar azdır.",
+      "Ulipristal emzirmede 1 hafta süt sağılıp atılması önerilir [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acil kontrasepsiyon reçete ederken düzenli kontrasepsiyonu ve CYBE riskini konuş.",
+      "Cinsel saldırı sonrası her kadına acil kontrasepsiyon öner."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "23 yaşında kadın, 80 saat önce kondom yırtılmış; 78 kg, düzenli ilaç kullanmıyor.",
+     "question": "Seçenek?",
+     "answer": "72 saati aştığı ve kilo > 70 kg olduğu için bakır RİA (en etkili) veya ulipristal 30 mg; ulaşılamıyorsa levonorgestrel 3 mg [T]; 3 hafta sonra gebelik testi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fsrhec",
+   "title": "FSRH Guideline: Emergency Contraception",
+   "authors": "Faculty of Sexual and Reproductive Healthcare",
+   "journal": "2017, güncelleme 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.fsrh.org/standards-and-guidance/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency contraception",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20contraception"
+  }
+ ]
+}

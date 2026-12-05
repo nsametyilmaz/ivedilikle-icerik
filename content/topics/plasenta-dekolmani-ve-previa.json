@@ -1,0 +1,174 @@
+{
+ "id": "plasenta-dekolmani-ve-previa",
+ "title": "Plasenta dekolmanı ve previa",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "RCOG GTG 63",
+ "summary": [
+  "20. haftadan sonra vajinal kanamada plasenta yeri bilinmiyorsa dijital vajinal muayene yapma (previa kanamayı artırır).",
+  "Plasenta dekolmanı: ağrılı kanama, sert ve hassas uterus, fetal distres; kanama görünmeyebilir (gizli).",
+  "Plasenta previa: ağrısız, parlak kırmızı kanama; tanı USG ile.",
+  "Travma sonrası gebede (≥ 20 hafta) en az 4-6 saat kardiyotokografi (CTG) izlemi; dekolman gecikmeli olabilir.",
+  "Rh negatif gebeye anti-D; Kleihauer testi fetomaternal kanamanın miktarını gösterir."
+ ],
+ "sections": [
+  {
+   "key": "ayrim",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Dekolman",
+      "Previa"
+     ],
+     "rows": [
+      [
+       "Ağrı",
+       "Var",
+       "Yok"
+      ],
+      [
+       "Uterus",
+       "Sert, hassas, kasılmalı",
+       "Yumuşak"
+      ],
+      [
+       "Kanama",
+       "Koyu, görünenden fazla olabilir",
+       "Parlak kırmızı, tekrarlayan"
+      ],
+      [
+       "Fetal durum",
+       "Sık bozulur",
+       "Genellikle iyi"
+      ],
+      [
+       "Risk",
+       "Hipertansiyon, kokain, travma, sigara",
+       "Geçirilmiş sezaryen, çoğul gebelik, ileri yaş"
+      ],
+      [
+       "Tanı",
+       "Klinik (USG duyarlılığı düşük)",
+       "USG"
+      ]
+     ],
+     "refs": [
+      "rcogaph"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağır dekolmanda DİK sık; fibrinojen < 2 g/L kötü işaret.",
+      "Vasa previa: zarların yırtılmasıyla ani fetal kanama ve bradikardi."
+     ],
+     "refs": [
+      "rcogaph"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dekolmanda kan uterus kasının içine sızarsa uterus mor-mavi renk alır; buna Couvelaire uterusu denir ve sezaryen sırasında görülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Parmakla muayene yok.",
+      "Ağrılı = dekolman, ağrısız = previa.",
+      "Travmada 4-6 saat CTG.",
+      "Anti-D."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Plasenta dekolmanı travma sonrası en sık fetal ölüm nedenidir.",
+      "Plasenta akreta spektrumu: previa + geçirilmiş sezaryen ile risk belirgin artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Üçüncü trimester kanamada hastayı sol yan yatır, iki damar yolu, kan grubu, koagülasyon ve fibrinojen iste, kadın doğumu hemen çağır.",
+      "Hafif travmalı gebeyi bile CTG olmadan taburcu etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "34 haftalık gebe, trafik kazası sonrası karın ağrısı ve az vajinal kanama; uterus sert ve hassas, fetal kalp hızı 100/dk.",
+     "question": "Yaklaşım?",
+     "answer": "Plasenta dekolmanı şüphesi + fetal distres: sol yan pozisyon, O₂, iki damar yolu, kan ürünü hazırlığı, koagülasyon ve fibrinojen, Rh negatifse anti-D, acil kadın doğum (sezaryen)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rcogaph",
+   "title": "Antepartum haemorrhage (Green-top Guideline No. 63)",
+   "authors": "Royal College of Obstetricians and Gynaecologists",
+   "journal": "RCOG 2011",
+   "year": 2011,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RCOG+antepartum+haemorrhage+Green-top+guideline+63"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute placental abruption: Pathophysiology, clinical features, diagnosis, and consequences",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=placental%20abruption"
+  }
+ ]
+}

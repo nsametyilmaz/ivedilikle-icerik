@@ -1,0 +1,221 @@
+{
+ "id": "acil-dogum",
+ "title": "Acil doğum",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG235 + ERC 2025 Yenidoğan",
+ "summary": [
+  "Acilde doğum genellikle hızlıdır ve sorunsuz geçer; ekip, yenidoğan canlandırma malzemesi ve ısıtıcı hazırla.",
+  "Başın kontrollü doğumu, kordon dolanmasını kontrol et; omuz distosisinde HELPERR yaklaşımı.",
+  "Doğum sonrası bebeği kurula, ısıt; iyi durumdaysa kordon klempini en az 60 saniye geciktir.",
+  "Aktif üçüncü evre: oksitosin 10 U IM, kontrollü kordon traksiyonu; plasenta ve uterus tonusunu kontrol et.",
+  "Kordon sarkması: prezente kısmı elle yukarı it, diz-göğüs pozisyonu, acil sezaryen; kordonu elle tutma."
+ ],
+ "sections": [
+  {
+   "key": "distosi",
+   "title": "Omuz distosisi (HELPERR)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Uygulama"
+     ],
+     "rows": [
+      [
+       "H (Help)",
+       "Yardım çağır (kadın doğum, pediatri)"
+      ],
+      [
+       "E (Evaluate episiotomy)",
+       "Epizyotomiyi değerlendir"
+      ],
+      [
+       "L (Legs)",
+       "McRoberts: bacakları karına doğru büktür"
+      ],
+      [
+       "P (Pressure)",
+       "Suprapubik bası (fundal bası yok)"
+      ],
+      [
+       "E (Enter)",
+       "İç manevralar: Rubin, Woods vida"
+      ],
+      [
+       "R (Remove)",
+       "Arka kolu çıkar"
+      ],
+      [
+       "R (Roll)",
+       "Dört ayak pozisyonu (Gaskin)"
+      ]
+     ],
+     "refs": [
+      "niceng235"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "'Kaplumbağa işareti': baş doğduktan sonra perineye geri çekilir.",
+      "Fundal bası omuz distosisinde kontrendikedir."
+     ],
+     "refs": [
+      "niceng235"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yenidogan",
+   "title": "Yenidoğan",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "İyi tonus, ağlıyor",
+       "Anneye ten tene, kurula, ısıt"
+      ],
+      [
+       "Solunum yok veya yetersiz",
+       "Hava yolunu aç, 5 şişirme solunumu (term için oda havası), sonra ventilasyon"
+      ],
+      [
+       "Nabız < 60/dk (etkin ventilasyona rağmen)",
+       "Göğüs basısı 3:1, oksijeni artır"
+      ]
+     ],
+     "refs": [
+      "erc25nls"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "APGAR 1. ve 5. dakikada; canlandırma kararlarını APGAR beklemeden ver."
+     ],
+     "refs": [
+      "erc25nls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "McRoberts manevrası adını 1980'lerde onu yaygınlaştıran Teksaslı kadın doğum uzmanı William McRoberts'tan alır; basit bir bacak pozisyonu omuz distosisi vakalarının yarısından fazlasını çözer."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Malzemeyi ve ısıtıcıyı hazırla.",
+      "McRoberts + suprapubik bası.",
+      "Kordonu 60 sn sonra klemple.",
+      "Oksitosin 10 U IM."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Omuz distosisinin en sık komplikasyonu brakiyal pleksus yaralanmasıdır (Erb-Duchenne).",
+      "Kordon sarkmasında prezente kısmı yukarı itmek kordon basısını önler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Doğum sonrası anne kanamasını yakından izle; uterus masajı ve oksitosin hazır olsun.",
+      "Prematüre bebekte (< 32 hafta) plastik poşet veya sargı ile ısı kaybını önle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Acile gelen multipar gebe, baş görünüyor; baş doğuyor ve geri çekiliyor, omuzlar takılıyor.",
+     "question": "Yaklaşım?",
+     "answer": "Omuz distosisi: yardım çağır, McRoberts + suprapubik bası; başarısızsa iç manevralar ve arka kol; fundal bası yok; yenidoğan canlandırmaya hazır ol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng235",
+   "title": "Intrapartum care (NG235)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng235"
+  },
+  {
+   "id": "erc25nls",
+   "title": "European Resuscitation Council Guidelines 2025: Newborn Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cprguidelines.eu/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Shoulder dystocia: Intrapartum diagnosis, management, and outcome",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20delivery%20shoulder%20dystocia"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "cinsel-saldiri-sonrasi-yaklasim",
+ "title": "Cinsel saldırı sonrası yaklaşım",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WHO 2013 + CDC 2021 + CDC PEP 2025",
+ "summary": [
+  "Önce yaşamı tehdit eden yaralanmaları tedavi et; ardından güvenli, özel ve yargılamayan bir ortam sağla.",
+  "Türkiye'de cinsel saldırı adli bildirim gerektirir; çocuklarda bildirim zorunludur. Adli muayene ve delil toplama hastanın onamıyla, mümkünse yetkili ekip veya Çocuk İzlem Merkezi ile.",
+  "Delil kaybını önlemek için hastanın muayene öncesi yıkanmamasını, giysilerini ayrı kağıt torbalara koymayı öner (onamıyla).",
+  "Gebelik önleme: acil kontrasepsiyon (bkz. Acil kontrasepsiyon).",
+  "HIV PEP: 72 saat içinde, 28 gün; CYBE profilaksisi ve hepatit B aşısı; psikolojik destek ve izlem."
+ ],
+ "sections": [
+  {
+   "key": "profilaksi",
+   "title": "Profilaksi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hedef",
+      "Rejim (erişkin)"
+     ],
+     "rows": [
+      [
+       "Gonore",
+       "Seftriakson 500 mg IM tek doz (≥ 150 kg ise 1 g)"
+      ],
+      [
+       "Chlamydia",
+       "Doksisiklin 100 mg günde 2 kez 7 gün (gebede azitromisin 1 g)"
+      ],
+      [
+       "Trikomonas",
+       "Metronidazol 500 mg günde 2 kez 7 gün (kadın)"
+      ],
+      [
+       "HIV PEP (72 saat içinde)",
+       "Biktegravir/emtrisitabin/TAF veya dolutegravir + tenofovir/emtrisitabin, 28 gün [T]"
+      ],
+      [
+       "Hepatit B",
+       "Aşısızsa aşı ± HBIG (kaynak pozitifse)"
+      ],
+      [
+       "Gebelik",
+       "Levonorgestrel 1,5 mg, ulipristal 30 mg veya bakır RİA"
+      ]
+     ],
+     "refs": [
+      "cdcsti21",
+      "cdcpep25",
+      "whosv13"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bazal testler: gebelik, HIV, hepatit B/C, sifiliz.",
+      "İlaç veya alkolle bilinç bulanıklığı varsa idrar ve kan örneğini erken al ('uyuşturucu ile kolaylaştırılmış saldırı')."
+     ],
+     "refs": [
+      "whosv13"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "WHO, cinsel şiddet sonrası ilk desteği 'LIVES' ile özetler: dinle (Listen), ihtiyaçları sor (Inquire), onayla (Validate), güvenliği artır (Enhance safety), destek ver (Support). Bu basit adımlar hastanın travmasını azaltır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce yaşam ve güvenlik.",
+      "Onam ve adli bildirim.",
+      "PEP 72 saat.",
+      "Acil kontrasepsiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HIV PEP ne kadar erken başlanırsa o kadar etkili; 72 saatten sonra önerilmez.",
+      "Çocukta cinsel istismar şüphesinde bildirim yasal zorunluluktur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın kendi ifadesini tırnak içinde, yorum katmadan kaydet.",
+      "Taburcu öncesi güvenli bir yere gideceğini doğrula; sosyal hizmet ve psikiyatri desteği planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında kadın, 10 saat önce tanımadığı biri tarafından cinsel saldırı; yaralanma yok, korunmasız vajinal temas.",
+     "question": "Yaklaşım?",
+     "answer": "Güvenli ortam, onam, adli bildirim ve delil toplama; gebelik testi, acil kontrasepsiyon, HIV PEP (28 gün), seftriakson + doksisiklin + metronidazol, hepatit B aşısı; psikososyal destek ve izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "whosv13",
+   "title": "Responding to intimate partner violence and sexual violence against women: WHO clinical and policy guidelines",
+   "authors": "World Health Organization",
+   "journal": "Geneva 2013",
+   "year": 2013,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://www.who.int/publications/i/item/9789241548595"
+  },
+  {
+   "id": "cdcsti21",
+   "title": "Sexually Transmitted Infections Treatment Guidelines, 2021 (PID)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "MMWR Recomm Rep 2021;70(4)",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+  },
+  {
+   "id": "cdcpep25",
+   "title": "Antiretroviral postexposure prophylaxis after sexual, injection drug use, or other nonoccupational exposure to HIV: CDC recommendations (2025)",
+   "authors": "CDC",
+   "journal": "MMWR 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/hivnexus/hcp/pep/index.html"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of adult and adolescent sexual assault victims",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sexual%20assault%20emergency"
+  }
+ ]
+}

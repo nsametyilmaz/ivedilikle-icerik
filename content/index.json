@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 25,
+ "contentVersion": 26,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2718,85 +2718,155 @@
    "id": "ektopik-gebelik",
    "title": "Ektopik gebelik",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Doğurganlık çağındaki her kadında karın ağrısı, vajinal kanama veya senkopta gebelik testi yap.",
+   "kind": "topic"
   },
   {
    "id": "erken-gebelik-kanamasi",
    "title": "Erken gebelik kanaması",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İlk trimesterde kanama yaygındır (%20-40); yarısı düşükle sonuçlanır.",
+   "kind": "topic"
   },
   {
    "id": "preeklampsi-ve-eklampsi",
    "title": "Preeklampsi ve eklampsi",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Preeklampsi: 20. haftadan sonra yeni hipertansiyon (≥ 140/90) + proteinüri veya organ hasarı (böbrek, karaciğer, nörolojik, hematolojik, uteroplasental).",
+   "kind": "topic"
   },
   {
    "id": "hellp",
-   "title": "HELLP",
+   "title": "HELLP sendromu",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "HELLP: hemoliz, karaciğer enzim yüksekliği, düşük trombosit; preeklampsinin ağır bir şeklidir ama %15-20'sinde hipertansiyon veya proteinüri yoktur.",
+   "kind": "topic"
   },
   {
    "id": "acil-dogum",
    "title": "Acil doğum",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Acilde doğum genellikle hızlıdır ve sorunsuz geçer; ekip, yenidoğan canlandırma malzemesi ve ısıtıcı hazırla.",
+   "kind": "topic"
   },
   {
    "id": "postpartum-kanama",
    "title": "Postpartum kanama",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Postpartum kanama (PPK): doğumdan sonra ≥ 500 mL kan kaybı veya hemodinamiyi bozan kanama; ≥ 1000 mL majör.",
+   "kind": "topic"
   },
   {
    "id": "plasenta-dekolmani-ve-previa",
    "title": "Plasenta dekolmanı ve previa",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "20. haftadan sonra vajinal kanamada plasenta yeri bilinmiyorsa dijital vajinal muayene yapma (previa kanamayı artırır).",
+   "kind": "topic"
   },
   {
    "id": "gebelikte-tromboemboli",
    "title": "Gebelikte tromboemboli",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Gebelik ve postpartum dönem VTE riskini 4-6 kat artırır; en yüksek risk postpartum ilk 6 hafta.",
+   "kind": "topic"
   },
   {
    "id": "over-torsiyonu",
    "title": "Over torsiyonu",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Ani, tek taraflı, şiddetli pelvik ağrı + bulantı-kusma: over (adneks) torsiyonu düşün.",
+   "kind": "topic"
   },
   {
    "id": "pid",
-   "title": "PID",
+   "title": "Pelvik inflamatuvar hastalık (PİH)",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Cinsel aktif kadında alt karın ağrısı + serviks hareket hassasiyeti, uterus veya adneks hassasiyeti: ampirik PİH tedavisi başla.",
+   "kind": "topic"
   },
   {
    "id": "vajinal-kanama",
-   "title": "Vajinal kanama",
+   "title": "Gebelik dışı vajinal kanama",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce gebelik testi ve hemodinamik değerlendirme.",
+   "kind": "topic"
   },
   {
    "id": "cinsel-saldiri-sonrasi-yaklasim",
    "title": "Cinsel saldırı sonrası yaklaşım",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce yaşamı tehdit eden yaralanmaları tedavi et; ardından güvenli, özel ve yargılamayan bir ortam sağla.",
+   "kind": "topic"
   },
   {
    "id": "acil-kontrasepsiyon",
    "title": "Acil kontrasepsiyon",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Korunmasız ilişkiden sonra ne kadar erken o kadar etkili; en etkili yöntem bakır rahim içi araçtır (5 gün içinde, %99'dan fazla).",
+   "kind": "topic"
   },
   {
    "id": "gebelikte-ilac-ve-goruntuleme",
    "title": "Gebelikte ilaç ve görüntüleme",
    "chapter": "obstetri-ve-jinekoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Gerekli görüntülemeyi gebelik nedeniyle erteleme: tanı konmamış hastalık fetüs için radyasyondan daha tehlikelidir.",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-bls-als",
@@ -4279,6 +4349,104 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-gebelikte-ilac-ve-goruntuleme-v1",
+   "date": "2026-12-05",
+   "topicId": "gebelikte-ilac-ve-goruntuleme",
+   "title": "Gebelikte ilaç ve görüntüleme eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-acil-kontrasepsiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "acil-kontrasepsiyon",
+   "title": "Acil kontrasepsiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-cinsel-saldiri-sonrasi-yaklasim-v1",
+   "date": "2026-12-05",
+   "topicId": "cinsel-saldiri-sonrasi-yaklasim",
+   "title": "Cinsel saldırı sonrası yaklaşım eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-vajinal-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "vajinal-kanama",
+   "title": "Gebelik dışı vajinal kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pid-v1",
+   "date": "2026-12-05",
+   "topicId": "pid",
+   "title": "Pelvik inflamatuvar hastalık (PİH) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-over-torsiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "over-torsiyonu",
+   "title": "Over torsiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gebelikte-tromboemboli-v1",
+   "date": "2026-12-05",
+   "topicId": "gebelikte-tromboemboli",
+   "title": "Gebelikte tromboemboli eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-plasenta-dekolmani-ve-previa-v1",
+   "date": "2026-12-05",
+   "topicId": "plasenta-dekolmani-ve-previa",
+   "title": "Plasenta dekolmanı ve previa eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-postpartum-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "postpartum-kanama",
+   "title": "Postpartum kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-acil-dogum-v1",
+   "date": "2026-12-05",
+   "topicId": "acil-dogum",
+   "title": "Acil doğum eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hellp-v1",
+   "date": "2026-12-05",
+   "topicId": "hellp",
+   "title": "HELLP sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-preeklampsi-ve-eklampsi-v1",
+   "date": "2026-12-05",
+   "topicId": "preeklampsi-ve-eklampsi",
+   "title": "Preeklampsi ve eklampsi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-erken-gebelik-kanamasi-v1",
+   "date": "2026-12-05",
+   "topicId": "erken-gebelik-kanamasi",
+   "title": "Erken gebelik kanaması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ektopik-gebelik-v1",
+   "date": "2026-12-05",
+   "topicId": "ektopik-gebelik",
+   "title": "Ektopik gebelik eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-amputasyon-v1",
    "date": "2026-12-05",

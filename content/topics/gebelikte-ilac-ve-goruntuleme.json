@@ -1,0 +1,232 @@
+{
+ "id": "gebelikte-ilac-ve-goruntuleme",
+ "title": "Gebelikte ilaç ve görüntüleme",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACOG 2017 görüntüleme + LactMed",
+ "summary": [
+  "Gerekli görüntülemeyi gebelik nedeniyle erteleme: tanı konmamış hastalık fetüs için radyasyondan daha tehlikelidir.",
+  "50 mGy (5 rad) altındaki fetal dozlarda anomali, büyüme geriliği veya düşük riski artmaz; tek bir BT genellikle bunun çok altındadır.",
+  "USG ve MR (gadolinyumsuz) ilk tercihtir; iyotlu kontrast gerekiyorsa verilebilir.",
+  "İlaç seçiminde en uzun süredir güvenle kullanılanları tercih et; gerçek risk çoğu zaman tedavi edilmeyen hastalıktır.",
+  "20. haftadan sonra arrest: uterusu elle sola it; 4 dakikada dönüş yoksa perimortem sezaryen (bkz. Resüsitasyon)."
+ ],
+ "sections": [
+  {
+   "key": "goruntu",
+   "title": "Fetal radyasyon dozları (yaklaşık)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tetkik",
+      "Fetal doz"
+     ],
+     "rows": [
+      [
+       "Akciğer grafisi (2 yön)",
+       "0,0005-0,01 mGy"
+      ],
+      [
+       "Kranial BT",
+       "< 0,01 mGy"
+      ],
+      [
+       "BT pulmoner anjiyografi",
+       "0,01-0,66 mGy"
+      ],
+      [
+       "V/Q sintigrafi",
+       "0,1-0,5 mGy"
+      ],
+      [
+       "Abdominal BT",
+       "1,3-35 mGy"
+      ],
+      [
+       "Abdomen-pelvis BT",
+       "10-50 mGy"
+      ]
+     ],
+     "refs": [
+      "acogimg"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Gadolinyumdan kaçın (yalnız çok gerekliyse); emzirmede iyotlu ve gadolinyumlu kontrast sonrası emzirmeye ara vermek gerekmez."
+     ],
+     "refs": [
+      "acogimg"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "Sık acil ilaçlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Güvenli kabul edilen",
+      "Kaçınılan veya dikkat"
+     ],
+     "rows": [
+      [
+       "Parasetamol",
+       "NSAİİ: 20. haftadan sonra (oligohidramnios), 30. haftadan sonra kesinlikle (duktus kapanması)"
+      ],
+      [
+       "Penisilin, sefalosporin, azitromisin, nitrofurantoin (son haftalar hariç)",
+       "Tetrasiklin, florokinolon (göreceli), aminoglikozit (göreceli)"
+      ],
+      [
+       "DMAH, heparin",
+       "Varfarin, DOAK"
+      ],
+      [
+       "Labetalol, nifedipin, metildopa, hidralazin",
+       "ACE inhibitörü, ARB"
+      ],
+      [
+       "Metoklopramid, doksilamin-piridoksin; ondansetron (ilk trimesterde dikkat)",
+       "Valproat, fenitoin, karbamazepin (gerekliyse uzmanla)"
+      ],
+      [
+       "İnsülin",
+       "Statin, izotretinoin, metotreksat, misoprostol"
+      ],
+      [
+       "Opioidler kısa süre",
+       "Uzun süre opioid: yenidoğan yoksunluğu"
+      ]
+     ],
+     "refs": [
+      "lactmed"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Emzirmede ilaç güvenliği için LactMed (NIH) ücretsiz ve günceldir."
+     ],
+     "refs": [
+      "lactmed"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Talidomid faciası (1957-1961) gebelikte ilaç güvenliği düzenlemelerinin doğmasına yol açtı; ilacı ABD'de onaylamayan FDA hekimi Frances Kelsey bu yüzden ödüllendirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "< 50 mGy güvenli.",
+      "USG ve MR önce.",
+      "Parasetamol, penisilin, DMAH güvenli.",
+      "NSAİİ, ACEi, varfarin yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Organogenez (3-8. hafta) teratojenler için en hassas dönemdir.",
+      "ACE inhibitörleri 2. ve 3. trimesterde fetal böbrek hasarı yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Görüntüleme kararı ve radyasyon dozunu hastayla konuşup dosyaya kaydet.",
+      "Gebelik testi sonucu bilinmeden doğurganlık çağındaki kadına teratojen ilaç başlama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "26 haftalık gebe, sağ alt kadran ağrısı, USG'de apendiks görülemedi.",
+     "question": "Sonraki görüntüleme?",
+     "answer": "Kontrastsız MR (radyasyonsuz); MR yoksa BT gecikmemeli (fetal doz genellikle < 50 mGy). Analjezide parasetamol, gerekirse opioid; NSAİİ yok."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acogimg",
+   "title": "ACOG Committee Opinion No. 723: Guidelines for diagnostic imaging during pregnancy and lactation",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2017;130(4):e210-e216",
+   "year": 2017,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+Committee+Opinion+723+diagnostic+imaging+during+pregnancy+lactation"
+  },
+  {
+   "id": "lactmed",
+   "title": "Drugs and Lactation Database (LactMed)",
+   "authors": "NIH National Library of Medicine",
+   "journal": "NCBI Bookshelf",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnostic imaging in pregnant and lactating patients",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=imaging%20during%20pregnancy%20radiation"
+  }
+ ]
+}

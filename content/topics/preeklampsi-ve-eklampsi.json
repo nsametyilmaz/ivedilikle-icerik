@@ -1,0 +1,188 @@
+{
+ "id": "preeklampsi-ve-eklampsi",
+ "title": "Preeklampsi ve eklampsi",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ISSHP 2021 + ACOG 2020 + Magpie",
+ "summary": [
+  "Preeklampsi: 20. haftadan sonra yeni hipertansiyon (≥ 140/90) + proteinüri veya organ hasarı (böbrek, karaciğer, nörolojik, hematolojik, uteroplasental).",
+  "Postpartum 6 haftaya kadar gelişebilir; postpartum baş ağrısı ve hipertansiyonda düşün.",
+  "Ağır hipertansiyon (≥ 160/110) 15 dakika içinde doğrulanırsa 30-60 dakika içinde tedavi: labetalol IV, nifedipin oral veya hidralazin IV.",
+  "Magnezyum sülfat eklampsi önleme ve tedavisinde ilk seçenek: 4 g IV yükleme (15-20 dk), 1 g/saat infüzyon (24 saat).",
+  "Kesin tedavi doğumdur; zamanlamayı kadın doğum belirler."
+ ],
+ "sections": [
+  {
+   "key": "mg",
+   "title": "Magnezyum ve antihipertansif",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Magnezyum sülfat",
+       "4 g IV 15-20 dk (bazı protokoller 6 g), ardından 1 g/saat (2 g/saat)",
+       "Nöbet tekrarlarsa 2 g ek bolus"
+      ],
+      [
+       "Labetalol",
+       "20 mg IV, sonra 40, 80, 80 mg her 10 dk (en çok 300 mg)",
+       "Astım ve bradikardide kaçın"
+      ],
+      [
+       "Nifedipin (hızlı salım)",
+       "10-20 mg oral, 20-30 dk'da tekrar",
+       "Dil altı değil"
+      ],
+      [
+       "Hidralazin",
+       "5-10 mg IV, 20 dk'da tekrar",
+       "Hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "acoght20",
+      "isshp21",
+      "magpie"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Magnezyum toksisitesi: patella refleksi kaybı (≈ 7-10 mEq/L), solunum depresyonu, arrest. Antidot: kalsiyum glukonat 1 g IV (%10, 10 mL).",
+      "Böbrek yetmezliğinde idame dozunu azalt; idrar çıkışı ve refleksleri saatlik izle.",
+      "Hedef KB yaklaşık 140-150/90-100; aşırı düşürme fetüse zararlı."
+     ],
+     "refs": [
+      "acoght20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Magpie çalışmasında 33 ülkeden 10.000'den fazla preeklamptik kadında magnezyum sülfat eklampsi riskini yaklaşık yarıya indirdi; ucuz bir ilacın dünya çapında anne ölümlerini azaltmasının en güzel örneklerinden biridir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "≥ 160/110: 30-60 dk içinde tedavi.",
+      "Mg 4 g + 1 g/saat.",
+      "Antidot kalsiyum glukonat.",
+      "Postpartum da olur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Eklamptik nöbette fenitoin veya diazepam değil magnezyum sülfat birinci seçenektir.",
+      "Proteinüri artık preeklampsi tanısı için zorunlu değildir.",
+      "PRES: eklampside görülen posterior beyin ödemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "20. haftadan sonraki her gebede baş ağrısı, görme bozukluğu veya epigastrik ağrıda KB ve idrar proteinine bak.",
+      "Eklamptik nöbet sırasında hastayı sol yan yatır, havayolunu koru, magnezyumu başlat, sonra kadın doğum."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "34 haftalık gebe, baş ağrısı ve görme bulanıklığı; KB 172/114 (15 dk sonra 168/112), proteinüri ++.",
+     "question": "Yaklaşım?",
+     "answer": "Ağır özellikli preeklampsi: labetalol 20 mg IV (veya nifedipin oral), magnezyum sülfat 4 g yükleme + 1 g/saat, fetal izlem, HELLP tetkikleri, kadın doğumla doğum planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "isshp21",
+   "title": "The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations",
+   "authors": "Magee LA, et al.",
+   "journal": "Pregnancy Hypertens. 2022;27:148-169",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Magee+2021+ISSHP+classification+diagnosis+management+hypertension+pregnancy"
+  },
+  {
+   "id": "acoght20",
+   "title": "ACOG Practice Bulletin No. 222: Gestational hypertension and preeclampsia",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2020;135(6):e237-e260",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+Practice+Bulletin+222+gestational+hypertension+preeclampsia"
+  },
+  {
+   "id": "magpie",
+   "title": "Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate? The Magpie Trial",
+   "authors": "Magpie Trial Collaborative Group",
+   "journal": "Lancet. 2002;359(9321):1877-1890",
+   "year": 2002,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Magpie+Trial+magnesium+sulphate+pre-eclampsia+Lancet+2002"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Preeclampsia: Antepartum management and timing of delivery",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=preeclampsia%20severe%20features"
+  }
+ ]
+}

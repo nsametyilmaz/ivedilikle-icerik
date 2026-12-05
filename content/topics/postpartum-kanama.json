@@ -1,0 +1,228 @@
+{
+ "id": "postpartum-kanama",
+ "title": "Postpartum kanama",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WHO 2023 + RCOG GTG 52 + WOMAN",
+ "summary": [
+  "Postpartum kanama (PPK): doğumdan sonra ≥ 500 mL kan kaybı veya hemodinamiyi bozan kanama; ≥ 1000 mL majör.",
+  "Nedenler 4T: Tonus (atoni, %70), Travma (yırtık, uterus inversiyonu), Tissue/doku (plasenta kalıntısı), Trombin (koagülopati).",
+  "WHO 2023 paketi (bundle): uterus masajı, oksitosin, traneksamik asit, IV sıvı, muayene ve eskalasyon, aynı anda başlatılır.",
+  "Traneksamik asit 1 g IV 10 dakikada, doğumdan sonra ilk 3 saat içinde; kanama sürerse 30 dk sonra 1 g daha.",
+  "Kan kaybı hep olduğundan az tahmin edilir; şok indeksi (nabız/sistolik KB) ≥ 1 alarmdır."
+ ],
+ "sections": [
+  {
+   "key": "ilac",
+   "title": "Uterotonikler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Kontrendikasyon"
+     ],
+     "rows": [
+      [
+       "Oksitosin",
+       "10 U IM veya 5 U yavaş IV, ardından 40 U/500 mL infüzyon",
+       ""
+      ],
+      [
+       "Ergometrin (metilergonovin)",
+       "0,2 mg IM (2-4 saatte tekrar)",
+       "Hipertansiyon, preeklampsi"
+      ],
+      [
+       "Karboprost (15-metil PGF2α)",
+       "0,25 mg IM, 15 dk'da tekrar (en çok 8 doz)",
+       "Astım"
+      ],
+      [
+       "Misoprostol",
+       "800 µg dil altı",
+       "Ateş, titreme"
+      ],
+      [
+       "Traneksamik asit",
+       "1 g IV 10 dk, gerekirse 30 dk sonra 1 g",
+       "İlk 3 saatte ver"
+      ]
+     ],
+     "refs": [
+      "whopph23",
+      "rcogpph",
+      "woman"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "si",
+     "title": "Şok indeksi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "hr",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 115,
+       "min": 30,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "sbp",
+       "label": "Sistolik KB",
+       "unit": "mmHg",
+       "default": 95,
+       "min": 40,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Şok indeksi",
+       "expr": "hr/sbp",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "Postpartum dönemde şok indeksi ≥ 0,9-1,0 masif transfüzyon ve yoğun bakım ihtiyacıyla ilişkilidir [T]."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Atonide bimanuel uterus basısı; balon tamponad (Bakri); dirençli kanamada cerrahi (B-Lynch, arter ligasyonu, histerektomi) veya embolizasyon.",
+      "Fibrinojen < 2 g/L ise fibrinojen konsantresi veya kriyopresipitat.",
+      "Uterus inversiyonu: plasentayı ayırmadan elle geri itme, uterotonikleri kes."
+     ],
+     "refs": [
+      "rcogpph"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "WOMAN çalışmasında 20.000'den fazla kadında ilk 3 saatte verilen traneksamik asit kanamaya bağlı ölümü yaklaşık üçte bir azalttı; ancak her saatlik gecikme yararı belirgin azaltıyordu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4T: tonus, travma, doku, trombin.",
+      "Masaj + oksitosin + TXA.",
+      "Şok indeksi ≥ 1.",
+      "Fibrinojen > 2 g/L."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık PPK nedeni uterus atonisidir.",
+      "Ergometrin hipertansif hastada kontrendikedir; karboprost astımda.",
+      "Sheehan sendromu: postpartum kanamaya bağlı hipofiz nekrozu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Doğum sonrası uterusun sert ve göbek altında olup olmadığını elle kontrol et.",
+      "Kan kaybını ped tartarak ölç (1 g ≈ 1 mL)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Acilde doğum yapan kadın, 20 dk sonra yoğun kanama; uterus yumuşak ve göbek üstünde, nabız 120, KB 90/55.",
+     "question": "Yaklaşım?",
+     "answer": "Atoni: uterus masajı, oksitosin 5 U IV + infüzyon, TXA 1 g IV, iki geniş damar yolu, kan ürünü ve kadın doğum; yanıtsızsa ergometrin (hipertansiyon yoksa), misoprostol, bimanuel bası ve balon tamponad."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "whopph23",
+   "title": "WHO recommendations on the assessment of postpartum blood loss and use of a treatment bundle for postpartum haemorrhage",
+   "authors": "World Health Organization",
+   "journal": "Geneva 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://www.who.int/publications/i/item/9789240085398"
+  },
+  {
+   "id": "rcogpph",
+   "title": "Prevention and management of postpartum haemorrhage (Green-top Guideline No. 52)",
+   "authors": "Mavrides E, et al. (RCOG)",
+   "journal": "BJOG. 2017;124(5):e106-e149",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+management+postpartum+haemorrhage+Green-top+52+BJOG+2016"
+  },
+  {
+   "id": "woman",
+   "title": "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN)",
+   "authors": "WOMAN Trial Collaborators",
+   "journal": "Lancet. 2017;389(10084):2105-2116",
+   "year": 2017,
+   "type": "study",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=WOMAN+trial+tranexamic+acid+post-partum+haemorrhage+Lancet+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Postpartum hemorrhage: Medical and minimally invasive management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=postpartum%20hemorrhage"
+  }
+ ]
+}

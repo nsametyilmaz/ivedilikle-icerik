@@ -1,0 +1,175 @@
+{
+ "id": "gebelikte-tromboemboli",
+ "title": "Gebelikte tromboemboli",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "RCOG GTG 37b + Artemis (YEARS) çalışması",
+ "summary": [
+  "Gebelik ve postpartum dönem VTE riskini 4-6 kat artırır; en yüksek risk postpartum ilk 6 hafta.",
+  "Gebelikte D-dimer fizyolojik olarak yükselir; gebeliğe uyarlanmış YEARS algoritması görüntülemeyi güvenle azaltır.",
+  "Bacak bulgusu varsa önce bacak dopplerı; DVT varsa PE tedavisi başlanır, BTPA gerekmeyebilir.",
+  "Görüntüleme: akciğer grafisi normalse V/Q veya BTPA; her ikisinin fetal radyasyonu düşüktür.",
+  "Tedavi: DMAH (enoksaparin 1 mg/kg 12 saatte bir); varfarin ve DOAK kontrendike. Masif PE'de tromboliz gebelikte de uygulanabilir."
+ ],
+ "sections": [
+  {
+   "key": "years",
+   "title": "Gebeliğe uyarlanmış YEARS",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "YEARS maddesi (DVT bulgusu, hemoptizi, en olası tanı PE)",
+      "D-dimer eşiği",
+      "Karar"
+     ],
+     "rows": [
+      [
+       "Hiçbiri yok",
+       "< 1000 ng/mL",
+       "PE dışlandı"
+      ],
+      [
+       "Hiçbiri yok",
+       "≥ 1000 ng/mL",
+       "BTPA"
+      ],
+      [
+       "≥ 1 madde",
+       "< 500 ng/mL",
+       "PE dışlandı"
+      ],
+      [
+       "≥ 1 madde",
+       "≥ 500 ng/mL",
+       "BTPA"
+      ]
+     ],
+     "refs": [
+      "artemis"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "DVT bulgusu varsa önce kompresyon USG; DVT varsa tedavi, BTPA'ya gerek yok.",
+      "Enoksaparin dozunu gebelik başındaki değil güncel ağırlığa göre hesapla."
+     ],
+     "refs": [
+      "rcogvte",
+      "artemis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gebelikte DVT'nin yaklaşık %80-90'ı sol bacakta görülür; sağ ortak iliak arter sol iliak veni sıkıştırır (May-Thurner benzeri anatomi) ve gebe uterus bunu artırır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gebelikte YEARS.",
+      "Önce bacak dopplerı.",
+      "DMAH, varfarin yok.",
+      "Postpartum en riskli dönem."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Varfarin teratojendir (embriyopati); DMAH plasentayı geçmez.",
+      "Gebede BTPA'nın meme dokusuna radyasyonu V/Q'dan fazladır; fetal doz ikisinde de düşük."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Gebede nefes darlığını 'gebeliğe bağlı' deyip geçme; taşikardi ve hipoksiyi araştır.",
+      "Görüntülemeyi radyasyon korkusuyla erteleme; tanısız PE çok daha tehlikelidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 haftalık gebe, 2 gündür dispne, nabız 108, SpO₂ %95; bacak bulgusu yok, hemoptizi yok, PE en olası tanı değil; D-dimer 820 ng/mL.",
+     "question": "Görüntüleme gerekli mi?",
+     "answer": "Gebeliğe uyarlanmış YEARS: madde yok ve D-dimer < 1000: PE dışlandı; başka nedeni araştır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "artemis",
+   "title": "Pregnancy-adapted YEARS algorithm for diagnosis of suspected pulmonary embolism (Artemis)",
+   "authors": "van der Pol LM, et al.",
+   "journal": "N Engl J Med. 2019;380(12):1139-1149",
+   "year": 2019,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=van+der+Pol+pregnancy-adapted+YEARS+algorithm+pulmonary+embolism+NEJM+2019"
+  },
+  {
+   "id": "rcogvte",
+   "title": "Thromboembolic disease in pregnancy and the puerperium: acute management (Green-top Guideline No. 37b)",
+   "authors": "Royal College of Obstetricians and Gynaecologists",
+   "journal": "RCOG 2015",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RCOG+thromboembolic+disease+pregnancy+acute+management+Green-top+37b"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Deep vein thrombosis in pregnancy: Epidemiology, pathogenesis, and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pulmonary%20embolism%20pregnancy"
+  }
+ ]
+}

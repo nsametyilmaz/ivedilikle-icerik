@@ -1,0 +1,175 @@
+{
+ "id": "erken-gebelik-kanamasi",
+ "title": "Erken gebelik kanaması",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG126",
+ "summary": [
+  "İlk trimesterde kanama yaygındır (%20-40); yarısı düşükle sonuçlanır.",
+  "Ayırıcı tanı: ektopik gebelik (önce dışla), düşük (tehdit, kaçınılmaz, inkomplet, komplet, missed), mol gebelik, servikal neden.",
+  "Kanama ve servikal os'ta doku: halka forsepsiyle çıkarmak vagal şoku (servikal şok) düzeltir.",
+  "Rh negatif kadına cerrahi veya ilaçla boşaltma yapılırsa anti-D; NICE'a göre yalnız tıbbi tedavi ve tehdit düşükte 12 haftadan önce gerekmez [T].",
+  "Ağır kanamada misoprostol veya cerrahi (vakum aspirasyon) kararı kadın doğumla."
+ ],
+ "sections": [
+  {
+   "key": "tip",
+   "title": "Düşük tipleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Os",
+      "USG",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Tehdit",
+       "Kapalı",
+       "Canlı gebelik",
+       "Gözlem; kanama artarsa başvuru"
+      ],
+      [
+       "Kaçınılmaz",
+       "Açık",
+       "Gebelik ürünü uterusta",
+       "Bekleme, misoprostol veya cerrahi"
+      ],
+      [
+       "İnkomplet",
+       "Açık",
+       "Kalıntı",
+       "Bekleme, misoprostol veya cerrahi"
+      ],
+      [
+       "Komplet",
+       "Kapalı",
+       "Boş uterus",
+       "β-hCG takibi (ektopik dışlanmadıysa)"
+      ],
+      [
+       "Missed (gecikmiş)",
+       "Kapalı",
+       "Fetal kalp atımı yok",
+       "Bekleme, misoprostol (± mifepriston) veya cerrahi"
+      ]
+     ],
+     "refs": [
+      "niceng126"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Fetal kalp atımı olmadığını söylemek için: CRL ≥ 7 mm veya ortalama kese çapı ≥ 25 mm ve embriyo yok (TVUSG); sınırdaysa 7-14 gün sonra tekrar.",
+      "Mol gebelik: çok yüksek β-hCG, şiddetli bulantı-kusma, erken preeklampsi, 'kar fırtınası' görünümü."
+     ],
+     "refs": [
+      "niceng126"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Klinik olarak tanınan gebeliklerin yaklaşık %10-15'i düşükle sonuçlanır; bunların çoğu fetüste kromozom anomalisine bağlıdır ve annenin yaptığı bir şeyle ilgili değildir. Hastaya bunu söylemek suçluluk duygusunu azaltır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce ektopiği dışla.",
+      "Os'taki dokuyu çıkar.",
+      "Anti-D kararı.",
+      "Duygusal destek."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tehdit düşükte os kapalı ve fetüs canlıdır.",
+      "Servikal şok: os'ta sıkışmış dokuya bağlı bradikardi ve hipotansiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Spekulum muayenesi kanamanın kaynağını ve os durumunu hızla gösterir.",
+      "Taburcu ederken ağır kanama (saatte bir pedi 2 saat boyunca dolduran), ateş ve şiddetli ağrıda dönmesini söyle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "9 haftalık gebe, yoğun kanama ve kramp; nabız 52, KB 85/50; spekulumda os'ta doku.",
+     "question": "Yaklaşım?",
+     "answer": "Servikal şok: halka forseps ile dokuyu çıkar (bradikardi düzelir), IV sıvı, hemogram ve kan grubu, Rh negatifse anti-D, kadın doğum."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng126",
+   "title": "Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126)",
+   "authors": "NICE",
+   "journal": "2019, güncelleme 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng126"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pregnancy loss (miscarriage): Clinical presentations, diagnosis, and initial evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=miscarriage"
+  }
+ ]
+}

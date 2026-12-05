@@ -1,0 +1,163 @@
+{
+ "id": "pid",
+ "title": "Pelvik inflamatuvar hastalık (PİH)",
+ "chapter": "obstetri-ve-jinekoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC 2021 CYBE rehberi",
+ "summary": [
+  "Cinsel aktif kadında alt karın ağrısı + serviks hareket hassasiyeti, uterus veya adneks hassasiyeti: ampirik PİH tedavisi başla.",
+  "Etkenler: Chlamydia, gonore, Mycoplasma genitalium, vajinal flora anaerobları; çoğu polimikrobiyal.",
+  "Önce gebeliği dışla; ektopik gebelik, apandisit, over torsiyonu ayırıcı tanıda.",
+  "Ayaktan tedavi: seftriakson 500 mg IM tek doz + doksisiklin 100 mg günde 2 kez 14 gün + metronidazol 500 mg günde 2 kez 14 gün.",
+  "Partner(ler) de tedavi edilmeli; HIV ve sifiliz testi öner."
+ ],
+ "sections": [
+  {
+   "key": "yatis",
+   "title": "Yatış ölçütleri ve IV tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yatış endikasyonu",
+      "IV rejim"
+     ],
+     "rows": [
+      [
+       "Cerrahi acil dışlanamıyor (apandisit)",
+       "Seftriakson 1 g IV/gün + doksisiklin 100 mg 2×1 + metronidazol 500 mg 2×1"
+      ],
+      [
+       "Tubo-ovaryan apse",
+       "veya Sefoksitin 2 g IV 6 saatte bir + doksisiklin"
+      ],
+      [
+       "Gebelik",
+       "veya Klindamisin 900 mg IV 8 saatte bir + gentamisin"
+      ],
+      [
+       "Ağır hastalık, yüksek ateş, kusma",
+       ""
+      ],
+      [
+       "Oral tedaviye yanıtsızlık (72 saat)",
+       ""
+      ]
+     ],
+     "refs": [
+      "cdcsti21"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Rahim içi araç rutin olarak çıkarılmaz; 48-72 saatte düzelme yoksa değerlendirilir.",
+      "Fitz-Hugh-Curtis: karaciğer kapsülü inflamasyonu, sağ üst kadran ağrısı."
+     ],
+     "refs": [
+      "cdcsti21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PİH'in en sinsi sonucu sessiz tubal hasardır: tek atak sonrası infertilite riski yaklaşık %10'dur ve her atakla belirgin artar; bu yüzden eşik düşük tutulup ampirik tedavi önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Düşük eşikle ampirik tedavi.",
+      "Seftriakson + doksi + metro.",
+      "Partneri tedavi et.",
+      "Gebeliği dışla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tubo-ovaryan apse PİH'in komplikasyonudur; rüptürü cerrahi acildir.",
+      "Uzun dönem sonuçları: infertilite, ektopik gebelik, kronik pelvik ağrı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "14 günlük tedavi uyumunu konuş; doksisiklinle güneş korunması ve bol su öner.",
+      "48-72 saat içinde kontrole çağır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "22 yaşında kadın, 4 gündür alt karın ağrısı, vajinal akıntı, ateş 38,2 °C; serviks hareket hassasiyeti, gebelik testi negatif, USG'de apse yok.",
+     "question": "Tedavi?",
+     "answer": "Ayaktan PİH: seftriakson 500 mg IM + doksisiklin + metronidazol 14 gün, partner tedavisi, CYBE testleri, 72 saatte kontrol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdcsti21",
+   "title": "Sexually Transmitted Infections Treatment Guidelines, 2021 (PID)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "MMWR Recomm Rep 2021;70(4)",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pelvic inflammatory disease: Treatment in adults and adolescents",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pelvic%20inflammatory%20disease%20treatment"
+  }
+ ]
+}
