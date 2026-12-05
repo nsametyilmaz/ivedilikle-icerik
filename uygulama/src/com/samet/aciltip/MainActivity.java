@@ -22,6 +22,7 @@ import org.json.JSONObject;
 
 public class MainActivity extends Activity {
     private WebView web;
+    private android.widget.FrameLayout root;
     private Content content;
     private boolean pageReady = false;
     private Intent pendingIntent;
@@ -59,8 +60,12 @@ public class MainActivity extends Activity {
             }
         });
 
-        // Android 15 kenardan kenara çizim: sistem çubuklarının altında kalmasın.
-        web.setOnApplyWindowInsetsListener((v, insets) -> {
+        // Android 15 kenardan kenara çizim: WebView kendi dolgusunu yok saydığı için bir kapsayıcıya koyup
+        // durum çubuğu ve gezinme çubuğu yüksekliği kadar boşluğu kapsayıcıya veriyoruz.
+        root = new android.widget.FrameLayout(this);
+        root.setBackgroundColor(Color.parseColor("#F6F2E9"));
+        root.addView(web, new android.widget.FrameLayout.LayoutParams(-1, -1));
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
             int top, bottom;
             if (Build.VERSION.SDK_INT >= 30) {
                 android.graphics.Insets i = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
@@ -72,7 +77,7 @@ public class MainActivity extends Activity {
             return insets;
         });
 
-        setContentView(web);
+        setContentView(root);
         pendingIntent = getIntent();
         web.loadUrl("file:///android_asset/www/index.html");
 
@@ -146,6 +151,7 @@ public class MainActivity extends Activity {
                 getWindow().setStatusBarColor(c);
                 getWindow().setNavigationBarColor(c);
                 web.setBackgroundColor(c);
+                root.setBackgroundColor(c);
                 if (Build.VERSION.SDK_INT >= 30) {
                     WindowInsetsController wc = getWindow().getInsetsController();
                     if (wc != null) {
