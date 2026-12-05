@@ -1,0 +1,153 @@
+{
+ "id": "dvt-usg",
+ "title": "DVT USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Meta-analiz 2019",
+ "summary": [
+  "Acil hekiminin yaptığı iki bölge (veya genişletilmiş) kompresyon USG'nin DVT için duyarlılığı ve özgüllüğü yüksektir (≈ %95).",
+  "Bölge 1: ortak femoral ven ve safenofemoral bileşke, femoral ven bifurkasyonu. Bölge 2: popliteal ven (popliteal fossa) ve trifurkasyona kadar.",
+  "Normal ven prob basısıyla tamamen kapanır; kapanmıyorsa DVT.",
+  "İki nokta USG negatif ama klinik şüphe yüksekse 1 hafta sonra tekrar veya tüm bacak USG.",
+  "Doppler akım tanı için gerekmez; kompresyon esastır."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Pozisyon",
+       "Baş hafif yukarı, bacak dış rotasyon ve diz hafif fleksiyonda"
+      ],
+      [
+       "Prob",
+       "Lineer, enine kesit"
+      ],
+      [
+       "Femoral",
+       "Arter-ven yan yana; safen birleşim yerinden femoral bifurkasyonun distaline kadar 1-2 cm aralarla bas"
+      ],
+      [
+       "Popliteal",
+       "Ven arterin yüzeyinde (ekranda üstte)"
+      ],
+      [
+       "Yorum",
+       "Ven tamamen kapanıyor = normal; kapanmıyor = DVT"
+      ]
+     ],
+     "refs": [
+      "dvtma"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Popliteal fossada ven arterin üstünde (yüzeyel) yer alır; 'popliteal ven ekranda üstte' kuralı yeni başlayanların en sık yaptığı hatayı önler."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İki bölge.",
+      "Kompresyon esas.",
+      "Kapanmıyorsa DVT.",
+      "Şüphe sürerse tekrar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Baker kisti DVT'yi taklit edebilir.",
+      "Akut trombüs genellikle anekoik ve hafif genişlemiş vende."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Arteri bastırmamaya dikkat et; yeterli basınç arterin hafif deforme olduğu kadardır.",
+      "Wells skoru ve D-dimer ile birlikte kullan."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Sol baldırda şişlik, Wells 2; POCUS'ta sol ortak femoral ven kompresyonla kapanmıyor.",
+     "question": "Yaklaşım?",
+     "answer": "Proksimal DVT: antikoagülasyon (DOAK), PE belirtilerini sor."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dvtma",
+   "title": "Diagnostic accuracy of emergency physician-performed point-of-care ultrasonography for DVT: meta-analysis",
+   "authors": "Lee JH, et al.",
+   "journal": "Am J Emerg Med. 2019;37(1):136-144",
+   "year": 2019,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=point-of-care+ultrasound+deep+vein+thrombosis+emergency+physician+meta-analysis+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=point%20of%20care%20ultrasound%20DVT"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "usg-esliginde-damar-yolu",
+ "title": "USG eşliğinde damar yolu",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Meta-analizler",
+ "summary": [
+  "Zor damar yolu olan hastada (iki başarısız deneme, obezite, IV ilaç kullanımı, kronik hastalık) USG eşliğinde periferik kateter başarıyı artırır.",
+  "Ven seçimi: 0,3-1,5 cm derinlikte, en az 4 mm çaplı; derin venlerde uzun kateter (en az 2/3'ü damar içinde kalmalı).",
+  "Kısa eksen (enine) kolay, uzun eksen iğne ucunu sürekli gösterir; ikisi birlikte kullanılabilir.",
+  "Arteri kompresyonla ayırt et: ven kapanır, arter pulsatil ve kapanmaz; brakiyal ven yakınında brakiyal arter ve median sinir var.",
+  "Uzun periferik (midline) kateter zor damar yolunda seçenek."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Hazırlık",
+       "Turnike, steril jel veya şeffaf örtü, lineer prob"
+      ],
+      [
+       "Seçim",
+       "Düz, yüzeyel, geniş ven; kompresyonla kapanıyor"
+      ],
+      [
+       "Giriş",
+       "İğneyi probdan derinlik kadar uzaktan, 30-45° açıyla"
+      ],
+      [
+       "Takip",
+       "İğne ucunu izle (prob ucu takip ederek ilerlet)"
+      ],
+      [
+       "Doğrulama",
+       "SF flush ile vende türbülans görülmesi"
+      ]
+     ],
+     "refs": [
+      "pivus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Zor damar yolu hastalarında USG eşliği ortalama deneme sayısını ve santral kateter ihtiyacını azaltır; böylece kateter ilişkili kan dolaşımı enfeksiyonları da azalır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Zor damar yolunda USG.",
+      "Uzun kateter.",
+      "İğne ucunu izle.",
+      "Arteri ayırt et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kateterin en az %65'i damar içinde kalmalı.",
+      "Ven kompresyonla kapanır; arter kapanmaz ve pulsatildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Basılic ven genellikle derin ve büyüktür; brakiyal arter ve median sinire dikkat.",
+      "Turnikeyi iyice sık, damarı genişlet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Diyaliz hastası, iki başarısız deneme; acil antibiyotik gerekiyor.",
+     "question": "Yaklaşım?",
+     "answer": "USG eşliğinde basılik veya sefalik vene uzun periferik kateter (fistül kolu dışında); başarısızsa İO veya santral."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pivus",
+   "title": "Ultrasound-guided versus traditional peripheral intravenous access: systematic review and meta-analysis",
+   "authors": "van Loon FHJ, et al. / Egan G, et al.",
+   "journal": "Br J Anaesth 2018 / Emerg Med J 2013",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ultrasound+guided+peripheral+intravenous+access+difficult+meta-analysis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Peripheral venous access in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ultrasound%20guided%20peripheral%20IV"
+  }
+ ]
+}

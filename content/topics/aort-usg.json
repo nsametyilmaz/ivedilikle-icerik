@@ -1,0 +1,153 @@
+{
+ "id": "aort-usg",
+ "title": "Aort USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Rubano 2013 meta-analizi",
+ "summary": [
+  "Acil hekiminin abdominal aort USG'si AAA için duyarlılık ≈ %99, özgüllük ≈ %98.",
+  "Aort duvardan duvara (dış-dış) ölçülür; > 3 cm anevrizma, > 5 cm rüptür riski yüksek.",
+  "Tarama: ksifoidden bifurkasyona kadar enine ve boylamasına; çölyak ve süperior mezenterik arter rehber noktalar.",
+  "Rüptür çoğu zaman retroperitonealdir; USG kanamayı göstermeyebilir. Anevrizma + instabil hasta = rüptür kabul et, vasküler cerrahi.",
+  "Aort kökü > 4 cm, intimal flep veya perikard sıvısı diseksiyonu düşündürür (parasternal uzun eksen)."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "Teknik ve tuzaklar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Prob",
+       "Konveks, ksifoidden başla"
+      ],
+      [
+       "Ayırım",
+       "Aort kalın duvarlı, sol tarafta, vertebranın hemen önünde; VCİ sağda, ince duvarlı, solunumla değişir"
+      ],
+      [
+       "Ölçüm",
+       "Dış duvardan dış duvara, kesit aortaya dik"
+      ],
+      [
+       "Zorluk",
+       "Barsak gazı: prob basısı, hastayı sol yana çevirme"
+      ],
+      [
+       "Trombüs",
+       "Lümen içi trombüsü duvar sanma; dış sınırı ölç"
+      ]
+     ],
+     "refs": [
+      "aaama"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Albert Einstein abdominal aort anevrizması rüptürü nedeniyle öldü; daha önce ameliyat edilmiş ama anevrizma büyümeye devam etmişti ve ikinci bir ameliyatı reddetti."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "> 3 cm anevrizma.",
+      "Dış-dış ölçüm.",
+      "Retroperitoneal kanama görülmez.",
+      "AAA + instabil = cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "AAA rüptürünün klasik üçlüsü: ağrı, hipotansiyon, pulsatil kitle (az hastada tam).",
+      "Renal kolik sanılan yaşlı hastada AAA'yı düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "50 yaş üstü yan ağrısı veya senkopla gelen her hastada 1 dakikalık aort taraması yap.",
+      "Rüptür şüphesinde permisif hipotansiyon (bilinç korunuyorsa)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında erkek, sol yan ağrısı ve senkop; KB 85/50, POCUS'ta 7 cm infrarenal aort.",
+     "question": "Yaklaşım?",
+     "answer": "Rüptüre AAA: vasküler cerrahi ve ameliyathane, kan ürünleri, permisif hipotansiyon; BT yalnız stabilse."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaama",
+   "title": "Systematic review: emergency department bedside ultrasonography for diagnosing suspected abdominal aortic aneurysm",
+   "authors": "Rubano E, et al.",
+   "journal": "Acad Emerg Med. 2013;20(2):128-138",
+   "year": 2013,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rubano+systematic+review+emergency+department+bedside+ultrasonography+abdominal+aortic+aneurysm"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical features and diagnosis of abdominal aortic aneurysm",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=bedside%20ultrasound%20abdominal%20aortic%20aneurysm"
+  }
+ ]
+}

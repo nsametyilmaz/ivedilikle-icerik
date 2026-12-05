@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 40,
+ "contentVersion": 41,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3741,67 +3741,122 @@
    "id": "efast",
    "title": "EFAST",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "eFAST: sağ üst kadran (Morison), sol üst kadran (splenorenal), pelvis, subksifoid kardiyak + iki taraflı akciğer (pnömotoraks, hemotoraks).",
+   "kind": "topic"
   },
   {
    "id": "rush",
    "title": "RUSH",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "RUSH: şokta 'pompa, tank, borular' sırasıyla hızlı POCUS taraması.",
+   "kind": "topic"
   },
   {
    "id": "akciger-usg-blue",
    "title": "Akciğer USG (BLUE)",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "A çizgileri: plevraya paralel tekrarlayan yansımalar, normal havalanma (veya pnömotoraks, kayma yoksa).",
+   "kind": "topic"
   },
   {
    "id": "kardiyak-pocus",
    "title": "Kardiyak POCUS",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül fonksiyonu, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
+   "kind": "topic"
   },
   {
    "id": "dvt-usg",
    "title": "DVT USG",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Acil hekiminin yaptığı iki bölge (veya genişletilmiş) kompresyon USG'nin DVT için duyarlılığı ve özgüllüğü yüksektir (≈ %95).",
+   "kind": "topic"
   },
   {
    "id": "aort-usg",
    "title": "Aort USG",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Acil hekiminin abdominal aort USG'si AAA için duyarlılık ≈ %99, özgüllük ≈ %98.",
+   "kind": "topic"
   },
   {
    "id": "goz-usg",
    "title": "Göz USG",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kapalı göz kapağı üzerinden bol jel ve lineer prob; göze bası yapma.",
+   "kind": "topic"
   },
   {
    "id": "usg-esliginde-damar-yolu",
    "title": "USG eşliğinde damar yolu",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Zor damar yolu olan hastada (iki başarısız deneme, obezite, IV ilaç kullanımı, kronik hastalık) USG eşliğinde periferik kateter başarıyı artırır.",
+   "kind": "topic"
   },
   {
    "id": "ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa",
    "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Asıl hedef koroner tıkanmayı (OMI) bulmaktır; klasik STEMİ ölçütleri tıkanmaların bir kısmını kaçırır.",
+   "kind": "topic"
   },
   {
    "id": "rontgen-ve-bt-okuma-temelleri",
    "title": "Röntgen ve BT okuma temelleri",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Sistematik oku: hasta bilgisi ve teknik, sonra her yapıyı sırayla; 'gözden kaçan ikinci bulgu' en sık hatadır.",
+   "kind": "topic"
   },
   {
    "id": "kontrast-nefropatisi",
    "title": "Kontrast nefropatisi",
    "chapter": "pocus-ve-goruntuleme",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "IV iyotlu kontrastın böbreğe zararı eskiden sanıldığından çok daha azdır; eGFR ≥ 45 mL/dk/1,73 m²'de risk anlamlı değildir.",
+   "kind": "topic"
   },
   {
    "id": "triyaj-sistemleri",
@@ -4739,6 +4794,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-kontrast-nefropatisi-v1",
+   "date": "2026-12-05",
+   "topicId": "kontrast-nefropatisi",
+   "title": "Kontrast nefropatisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-rontgen-ve-bt-okuma-temelleri-v1",
+   "date": "2026-12-05",
+   "topicId": "rontgen-ve-bt-okuma-temelleri",
+   "title": "Röntgen ve BT okuma temelleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa-v1",
+   "date": "2026-12-05",
+   "topicId": "ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa",
+   "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-usg-esliginde-damar-yolu-v1",
+   "date": "2026-12-05",
+   "topicId": "usg-esliginde-damar-yolu",
+   "title": "USG eşliğinde damar yolu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-goz-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "goz-usg",
+   "title": "Göz USG eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-aort-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "aort-usg",
+   "title": "Aort USG eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dvt-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "dvt-usg",
+   "title": "DVT USG eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kardiyak-pocus-v1",
+   "date": "2026-12-05",
+   "topicId": "kardiyak-pocus",
+   "title": "Kardiyak POCUS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akciger-usg-blue-v1",
+   "date": "2026-12-05",
+   "topicId": "akciger-usg-blue",
+   "title": "Akciğer USG (BLUE) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-rush-v1",
+   "date": "2026-12-05",
+   "topicId": "rush",
+   "title": "RUSH eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-efast-v1",
+   "date": "2026-12-05",
+   "topicId": "efast",
+   "title": "EFAST eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-artrosentez-v1",
    "date": "2026-12-05",

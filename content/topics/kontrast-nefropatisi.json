@@ -1,0 +1,204 @@
+{
+ "id": "kontrast-nefropatisi",
+ "title": "Kontrast nefropatisi",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACR-NKF 2020 konsensusu",
+ "summary": [
+  "IV iyotlu kontrastın böbreğe zararı eskiden sanıldığından çok daha azdır; eGFR ≥ 45 mL/dk/1,73 m²'de risk anlamlı değildir.",
+  "eGFR < 30 (AKI veya diyaliz dışı) en yüksek riskli gruptur; profilaktik IV SF (ör. 1 mL/kg/saat, işlem öncesi ve sonrası) önerilir.",
+  "Hayatı tehdit eden durumlarda (inme, PE, travma, diseksiyon) böbrek fonksiyonu nedeniyle kontrastlı tetkik geciktirilmemelidir.",
+  "Metformin: eGFR < 30 veya AKI'de kontrast sonrası 48 saat kes [T].",
+  "N-asetilsistein ve bikarbonat yararlı bulunmamıştır (PRESERVE çalışması)."
+ ],
+ "sections": [
+  {
+   "key": "egfr",
+   "title": "eGFR (CKD-EPI 2021)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "egfr",
+     "title": "eGFR (CKD-EPI 2021, ırksız)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kr",
+       "label": "Serum kreatinin",
+       "unit": "mg/dL",
+       "default": 1.2,
+       "min": 0.2,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 65,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      },
+      {
+       "id": "cins",
+       "label": "Cinsiyet (1 erkek, 2 kadın)",
+       "unit": "",
+       "default": 1,
+       "min": 1,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "eGFR",
+       "expr": "cins == 1 ? 142*pow(min(kr/0.9, 1), -0.302)*pow(max(kr/0.9, 1), -1.2)*pow(0.9938, yas) : 142*pow(min(kr/0.7, 1), -0.241)*pow(max(kr/0.7, 1), -1.2)*pow(0.9938, yas)*1.012",
+       "unit": "mL/dk/1,73 m²",
+       "decimals": 0
+      }
+     ],
+     "note": "AKI'de eGFR formülleri güvenilir değildir (kreatinin dengede değil)."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "eGFR",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "≥ 45",
+       "Profilaksi gerekmez"
+      ],
+      [
+       "30-44",
+       "Genellikle gerekmez; yüksek risklide bireysel karar"
+      ],
+      [
+       "< 30 (diyaliz dışı) veya AKI",
+       "Gerekiyorsa kontrast; profilaktik IV SF"
+      ],
+      [
+       "Diyaliz",
+       "Kontrast verilebilir; ek diyaliz rutin gerekmez"
+      ]
+     ],
+     "refs": [
+      "acrnkf20",
+      "ckdepi21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kontrast nefropatisine dair eski çalışmaların çoğunda kontrol grubu yoktu; kontrastsız BT çekilen benzer hastalarda da kreatinin yükselmesinin aynı oranda görüldüğü gösterilince 'kontrast korkusu' büyük ölçüde azaldı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "eGFR ≥ 45: endişe yok.",
+      "< 30: IV SF.",
+      "Hayatı tehdit edende geciktirme.",
+      "NAC yararsız."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kontrast ilişkili AKI: 48-72 saatte kreatinin artışı.",
+      "Gadolinyum ağır böbrek yetmezliğinde nefrojenik sistemik fibroz riski (grup II ajanlarla çok düşük)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnme kodu veya PE şüphesinde kreatinin sonucunu beklemeden BTA çek.",
+      "Kontrast öncesi hidrasyonu kalp yetmezliği olan hastada dikkatle planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında erkek, kreatinin 1,2 mg/dL; PE şüphesiyle BTPA gerekiyor.",
+     "question": "Profilaksi?",
+     "answer": "eGFR ≈ 65: profilaksi gerekmez; BTPA'yı geciktirme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acrnkf20",
+   "title": "Use of intravenous iodinated contrast media in patients with kidney disease: consensus statements from the ACR and NKF",
+   "authors": "Davenport MS, et al.",
+   "journal": "Radiology. 2020;294(3):660-668",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Davenport+intravenous+iodinated+contrast+media+kidney+disease+consensus+ACR+NKF+2020"
+  },
+  {
+   "id": "ckdepi21",
+   "title": "New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021)",
+   "authors": "Inker LA, et al.",
+   "journal": "N Engl J Med. 2021;385(19):1737-1749",
+   "year": 2021,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Inker+new+creatinine+cystatin+C+equations+estimate+GFR+without+race+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Contrast-associated and contrast-induced acute kidney injury: Clinical features, diagnosis, and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=contrast%20nephropathy"
+  }
+ ]
+}

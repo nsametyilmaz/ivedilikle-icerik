@@ -1,0 +1,159 @@
+{
+ "id": "rush",
+ "title": "RUSH",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Perera 2010",
+ "summary": [
+  "RUSH: şokta 'pompa, tank, borular' sırasıyla hızlı POCUS taraması.",
+  "Pompa: perikard sıvısı (tamponad), sol ventrikül fonksiyonu, sağ ventrikül genişlemesi (PE).",
+  "Tank: VCİ (çap ve solunum değişimi), FAST, plevral sıvı, akciğer (pnömotoraks, ödem).",
+  "Borular: abdominal aort (anevrizma), aort kökü (diseksiyon), DVT (iki nokta kompresyon).",
+  "Bulgu kombinasyonu şok tipini (hipovolemik, kardiyojenik, obstrüktif, distributif) belirlemeye yardım eder."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Şok tipine göre RUSH",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Şok",
+      "Pompa",
+      "Tank",
+      "Borular"
+     ],
+     "rows": [
+      [
+       "Hipovolemik",
+       "Hiperdinamik, küçük kalp",
+       "Küçük, kollabe VCİ; serbest sıvı?",
+       "AAA? Diseksiyon?"
+      ],
+      [
+       "Kardiyojenik",
+       "Zayıf kasılma, dilate",
+       "Dolgun VCİ, B çizgileri, plevral sıvı",
+       "Normal"
+      ],
+      [
+       "Obstrüktif",
+       "Tamponad, sağ ventrikül dilatasyonu",
+       "Dolgun VCİ; kayma yok (pnömotoraks)",
+       "DVT"
+      ],
+      [
+       "Distributif",
+       "Hiperdinamik (erken)",
+       "Normal veya küçük VCİ",
+       "Normal"
+      ]
+     ],
+     "refs": [
+      "rush"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RUSH'ın 'pompa, tank, borular' benzetmesi, karmaşık şok fizyolojisini bir tesisatçının bakış açısıyla basitleştirdiği için eğitimde çok sevilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Pompa, tank, borular.",
+      "Tamponad, PE, pnömotoraks ara.",
+      "AAA ve diseksiyon.",
+      "Tekrar değerlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "McConnell işareti: sağ ventrikül serbest duvar hipokinezisi, apeks korunmuş (akut PE).",
+      "Dolgun ve solunumla değişmeyen VCİ obstrüktif veya kardiyojenik şoku düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sıvı yanıtını VCİ yerine pasif bacak kaldırma + VTI ile değerlendirmek daha güvenilirdir.",
+      "Her müdahaleden sonra bulguları tekrar kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Açıklanamayan hipotansiyon; POCUS'ta dilate sağ ventrikül, D şekilli sol ventrikül, dolgun VCİ, sağ femoral vende kompresyonla kapanmayan trombüs.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Obstrüktif şok, masif PE: sistemik tromboliz (kontrendikasyon yoksa), dikkatli sıvı, noradrenalin."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rush",
+   "title": "The RUSH exam: Rapid Ultrasound in SHock in the evaluation of the critically ill",
+   "authors": "Perera P, et al.",
+   "journal": "Emerg Med Clin North Am. 2010;28(1):29-56",
+   "year": 2010,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perera+RUSH+exam+rapid+ultrasound+in+shock+2010"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency ultrasound in adults with undifferentiated hypotension",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=RUSH%20exam%20shock%20ultrasound"
+  }
+ ]
+}

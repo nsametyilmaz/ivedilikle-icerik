@@ -1,0 +1,170 @@
+{
+ "id": "efast",
+ "title": "EFAST",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP 2023 + Cochrane 2018",
+ "summary": [
+  "eFAST: sağ üst kadran (Morison), sol üst kadran (splenorenal), pelvis, subksifoid kardiyak + iki taraflı akciğer (pnömotoraks, hemotoraks).",
+  "Hemodinamik instabil künt travmada pozitif FAST: laparotomi; negatif FAST başka kanama kaynağını araştırmayı gerektirir.",
+  "Stabil hastada negatif FAST organ yaralanmasını dışlamaz (duyarlılık sınırlı); BT gerekir.",
+  "Pnömotoraks: akciğer kayması yok, B çizgisi yok, M modda 'barkod' işareti; akciğer noktası tanı koydurucudur.",
+  "Seri FAST tekrarları ilk 30 dakikadan sonra duyarlılığı artırır; en az 200-500 mL serbest sıvı gerekir (Trendelenburg ile Morison'da daha az)."
+ ],
+ "sections": [
+  {
+   "key": "pencere",
+   "title": "Pencereler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Pencere",
+      "Bakılan",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "Sağ üst kadran",
+       "Morison poşu, karaciğer ucu, sağ diyafram üstü",
+       "Karaciğerin kaudal ucu en duyarlı nokta"
+      ],
+      [
+       "Sol üst kadran",
+       "Dalak çevresi (subfrenik), splenorenal",
+       "Prob daha arka ve yukarı"
+      ],
+      [
+       "Pelvis",
+       "Mesane arkası (Douglas)",
+       "Mesane doluyken daha iyi"
+      ],
+      [
+       "Subksifoid",
+       "Perikard sıvısı",
+       "Olmazsa parasternal uzun eksen"
+      ],
+      [
+       "Akciğer (ön göğüs)",
+       "Kayma, B çizgisi, akciğer noktası",
+       "Lineer veya fazlı dizi"
+      ]
+     ],
+     "refs": [
+      "acepus23",
+      "fastcoch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "FAST 1990'larda Kuzey Amerika'da travma bakımına girdi; ancak Almanya ve Japonya'da cerrahlar 1970'lerden beri karın ultrasonunu travmada kullanıyordu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4 + 2 pencere.",
+      "İnstabil + pozitif = ameliyathane.",
+      "Negatif FAST dışlamaz.",
+      "Seri tekrar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Morison poşu en duyarlı FAST penceresidir.",
+      "Kostofrenik açıda 'spine sign' hemotoraksı gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "FAST'ı birincil bakı (C/dolaşım) sırasında yap; hastayı taşımadan karar ver.",
+      "Pelvik kırıkta pozitif pelvik pencere ekstraperitoneal kanamayı da gösterebilir; dikkatli yorumla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazası, KB 80/50, nabız 130; eFAST'ta Morison poşunda sıvı, akciğer kayması iki tarafta var.",
+     "question": "Karar?",
+     "answer": "İnstabil + pozitif FAST: masif transfüzyon, TXA, acil laparotomi; BT için bekletme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "fastcoch",
+   "title": "Point-of-care ultrasonography for diagnosing thoracoabdominal injuries in patients with blunt trauma",
+   "authors": "Stengel D, et al.",
+   "journal": "Cochrane Database Syst Rev. 2018;12:CD012669",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stengel+point-of-care+ultrasonography+thoracoabdominal+injuries+blunt+trauma+Cochrane+2018"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency ultrasound in adults with abdominal and thoracic trauma",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=eFAST"
+  }
+ ]
+}

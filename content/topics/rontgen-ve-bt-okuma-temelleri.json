@@ -1,0 +1,181 @@
+{
+ "id": "rontgen-ve-bt-okuma-temelleri",
+ "title": "Röntgen ve BT okuma temelleri",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Sistematik oku: hasta bilgisi ve teknik, sonra her yapıyı sırayla; 'gözden kaçan ikinci bulgu' en sık hatadır.",
+  "Akciğer grafisi: ABCDE (Airway, Bones, Cardiac, Diaphragm, Everything else) veya benzeri sıralama; kör noktalar (apeks, kalp arkası, diyafram altı, hiler).",
+  "Kranial BT: 'Blood Can Be Very Bad' (Blood, Cisterns, Brain, Ventricles, Bone) sıralaması; kemik ve subdural pencere ayrı bak.",
+  "Servikal grafi/BT: dizilim (4 çizgi), kemik, kıkırdak (aralıklar), yumuşak doku (prevertebral).",
+  "Radyoloji raporu çıkmadan acil karar verilmesi gerekiyorsa kendi okumanı kaydet; rapor gelince karşılaştır."
+ ],
+ "sections": [
+  {
+   "key": "kibt",
+   "title": "Kranial BT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Bak"
+     ],
+     "rows": [
+      [
+       "Kan (Blood)",
+       "Epidural (bikonveks), subdural (hilal), SAK (sisternler), intraparenkimal, intraventriküler"
+      ],
+      [
+       "Sisternler (Cisterns)",
+       "Bazal ve perimezensefalik sisternler açık mı (herniasyon)?"
+      ],
+      [
+       "Beyin (Brain)",
+       "Gri-beyaz madde ayrımı (iskemi), kitle, ödem, orta hat kayması"
+      ],
+      [
+       "Ventriküller (Ventricles)",
+       "Hidrosefali, kan"
+      ],
+      [
+       "Kemik (Bone)",
+       "Kırık, pnömosefali, sinüslerde sıvı"
+      ]
+     ],
+     "refs": [
+      "radyo"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Akciğer grafisi tuzağı",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Sırtüstü pnömotoraks",
+       "Derin sulkus işareti"
+      ],
+      [
+       "Kalp arkası pnömoni",
+       "Sol alt lob; diyafram konturunun kaybı"
+      ],
+      [
+       "Diyafram altı serbest hava",
+       "Ayakta grafi; sağda daha kolay görülür"
+      ],
+      [
+       "Mediastinal genişleme",
+       "Aort yaralanması, diseksiyon"
+      ]
+     ],
+     "refs": [
+      "radyo"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Doyum hatası' (satisfaction of search): ilk anlamlı bulgu bulunduktan sonra okuyucunun aramayı bırakması; travma grafilerinde ikinci kırığın en sık kaçırılma nedenidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sistematik oku.",
+      "Kör noktalar.",
+      "BCBVB (kranial BT).",
+      "İkinci bulguyu ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Epidural hematom bikonveks, sütürleri geçmez; subdural hilal, sütürleri geçer.",
+      "Derin sulkus işareti sırtüstü pnömotoraksı gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kemik penceresine her kranial BT'de bak; kafatası kırığı ve pnömosefali kolay kaçırılır.",
+      "Önceki görüntülerle karşılaştır; yeni olanı bul."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Antikoagülan kullanan 80 yaşında, düşme sonrası konfüzyon; BT'de sol hemisfer boyunca hilal şeklinde hiperdens koleksiyon, 6 mm orta hat kayması.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Akut subdural hematom: antikoagülanı geri döndür, beyin cerrahisi, KİBAS önlemleri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the interpretation of chest radiographs / head CT",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20head%20CT%20interpretation"
+  }
+ ]
+}

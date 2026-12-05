@@ -1,0 +1,185 @@
+{
+ "id": "akciger-usg-blue",
+ "title": "Akciğer USG (BLUE)",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Lichtenstein 2008 + uluslararası öneriler 2012",
+ "summary": [
+  "A çizgileri: plevraya paralel tekrarlayan yansımalar, normal havalanma (veya pnömotoraks, kayma yoksa).",
+  "B çizgileri: plevradan derine uzanan, A çizgilerini silen dikey çizgiler; bir alanda ≥ 3 B çizgisi interstisyel sendrom (ödem, pnömoni, ARDS).",
+  "Akciğer kayması yokluğu + akciğer noktası: pnömotoraks.",
+  "Konsolidasyon: hepatizasyon, dinamik hava bronkogramı (pnömoni); plevral sıvı: anekoik alan, 'sinüzoid' işareti.",
+  "BLUE protokolü akut solunum yetmezliğinde tanı doğruluğunu artırır (%90'a yakın)."
+ ],
+ "sections": [
+  {
+   "key": "blue",
+   "title": "BLUE profilleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Profil",
+      "Bulgu",
+      "Tanı"
+     ],
+     "rows": [
+      [
+       "A profili + DVT",
+       "İki tarafta A çizgisi, kayma var, DVT var",
+       "PE"
+      ],
+      [
+       "A profili, DVT yok, PLAPS var",
+       "Posterolateral alveolar/plevral sendrom",
+       "Pnömoni"
+      ],
+      [
+       "A profili, DVT yok, PLAPS yok",
+       "Normal profil",
+       "KOAH veya astım"
+      ],
+      [
+       "B profili",
+       "İki tarafta yaygın B çizgisi, kayma var",
+       "Akciğer ödemi"
+      ],
+      [
+       "B' profili",
+       "B çizgileri + kayma yok",
+       "Pnömoni"
+      ],
+      [
+       "A/B profili",
+       "Bir tarafta A, diğer tarafta B",
+       "Pnömoni"
+      ],
+      [
+       "C profili",
+       "Ön konsolidasyon",
+       "Pnömoni"
+      ],
+      [
+       "A' profili + akciğer noktası",
+       "Kayma yok, A çizgisi",
+       "Pnömotoraks"
+      ]
+     ],
+     "refs": [
+      "blue",
+      "luskons"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uzun yıllar 'hava ultrasonun düşmanıdır' denildi; Daniel Lichtenstein'ın çalışmaları, akciğerin artefaktlarının kendisinin tanı koydurduğunu göstererek bu görüşü değiştirdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "A normal, B ödem.",
+      "Kayma yok + akciğer noktası = pnömotoraks.",
+      "PLAPS = pnömoni.",
+      "BLUE + DVT = PE."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "M modda 'deniz kıyısı' işareti normal kaymayı, 'barkod' işareti pnömotoraksı gösterir.",
+      "Akciğer noktası pnömotoraks için %100'e yakın özgüldür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Dispneli hastada akciğer grafisi beklenirken 2 dakikalık akciğer USG ödem ile KOAH'ı ayırabilir.",
+      "Entübasyon sonrası tek taraflı kayma yokluğu sağ ana bronş entübasyonunu düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında, akut dispne, SpO₂ %85; USG'de iki tarafta yaygın B çizgileri, akciğer kayması var, küçük plevral sıvılar.",
+     "question": "Tanı?",
+     "answer": "B profili: kardiyojenik akciğer ödemi; CPAP/NIV, nitrat, diüretik."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "blue",
+   "title": "Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol",
+   "authors": "Lichtenstein DA, Mezière GA.",
+   "journal": "Chest. 2008;134(1):117-125",
+   "year": 2008,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lichtenstein+Meziere+relevance+lung+ultrasound+acute+respiratory+failure+BLUE+protocol"
+  },
+  {
+   "id": "luskons",
+   "title": "International evidence-based recommendations for point-of-care lung ultrasound",
+   "authors": "Volpicelli G, et al.",
+   "journal": "Intensive Care Med. 2012;38(4):577-591",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Volpicelli+international+evidence-based+recommendations+point-of-care+lung+ultrasound"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Bedside pleural and lung ultrasonography in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lung%20ultrasound%20BLUE%20protocol"
+  }
+ ]
+}

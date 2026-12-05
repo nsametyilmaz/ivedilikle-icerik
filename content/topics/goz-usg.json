@@ -1,0 +1,157 @@
+{
+ "id": "goz-usg",
+ "title": "Göz USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Sistematik derlemeler",
+ "summary": [
+  "Kapalı göz kapağı üzerinden bol jel ve lineer prob; göze bası yapma.",
+  "Retina dekolmanı: optik sinire bağlı, göz hareketiyle sınırlı salınan kalın ekojenik membran.",
+  "Vitre dekolmanı ve kanaması: daha ince, serbestçe dalgalanan membran veya ekojenik bulanıklık; optik sinire bağlı değil.",
+  "Optik sinir kılıf çapı (glob arkasından 3 mm'de) > 5-6 mm KİBAS'ı düşündürebilir [T].",
+  "Globus rüptürü şüphesinde USG yapma (bası)."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Bulgular",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Bulgu"
+     ],
+     "rows": [
+      [
+       "Retina dekolmanı",
+       "Kalın, parlak, optik disk ile ora serrata arasına tutunan membran; hareket az"
+      ],
+      [
+       "Arka vitre dekolmanı",
+       "İnce membran, göz hareketiyle serbest 'dalga' hareketi"
+      ],
+      [
+       "Vitre kanaması",
+       "Hareketli, düşük ekojeniteli bulanıklık"
+      ],
+      [
+       "Lens çıkığı",
+       "Lensin normal yerinde olmaması"
+      ],
+      [
+       "KİBAS",
+       "Optik sinir kılıfı genişlemesi, papil kabarıklığı"
+      ],
+      [
+       "Retrobülber hematom",
+       "Arka bölmede hematom, globun öne itilmesi"
+      ]
+     ],
+     "refs": [
+      "gozus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Göz, sıvıyla dolu yapısı sayesinde ultrason için 'mükemmel pencere' sunar; acil hekiminin yaptığı göz USG'sinin retina dekolmanı tanısındaki duyarlılığı %90'ın üzerindedir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kapak kapalı, bol jel.",
+      "Bası yok.",
+      "Retina dekolmanı optik sinire bağlıdır.",
+      "Rüptürde yapma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Retina dekolmanı ora serrata ve optik diske tutunur; koroid dekolmanı optik diske tutunmaz.",
+      "Optik sinir kılıf çapı glob arkasından 3 mm'de ölçülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Göz hareketlerini yaptırarak dinamik inceleme yap (sağa-sola bak).",
+      "Kazanç (gain) ayarını artırarak vitre kanamasını daha iyi görebilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında, ani görme alanında perde; göz USG'de optik diske bağlı, göz hareketiyle az salınan kalın membran.",
+     "question": "Tanı?",
+     "answer": "Retina dekolmanı: aynı gün göz hekimi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gozus",
+   "title": "Point-of-care ocular ultrasound for retinal detachment, vitreous hemorrhage and detachment: systematic review",
+   "authors": "Lahham S, et al. / Propst SL, et al.",
+   "journal": "West J Emerg Med 2019 / Acad Emerg Med 2020",
+   "year": 2020,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ocular+point-of-care+ultrasound+retinal+detachment+systematic+review+emergency"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ocular ultrasound / approach to acute visual loss",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ocular%20ultrasound%20retinal%20detachment"
+  }
+ ]
+}
