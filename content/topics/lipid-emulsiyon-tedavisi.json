@@ -1,0 +1,266 @@
+{
+ "id": "lipid-emulsiyon-tedavisi",
+ "title": "Lipid emülsiyon tedavisi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AACT 2016 + ASRA LAST",
+ "summary": [
+  "Kesin endikasyon: lokal anestezik sistemik toksisitesi (LAST), özellikle bupivakain.",
+  "Diğer lipofilik ilaç zehirlenmelerinde (bupivakain dışı) yalnız diğer tedavilere dirençli, hayatı tehdit eden durumda kurtarma tedavisi olarak.",
+  "Doz (%20): 1,5 mL/kg bolus 2-3 dakikada (≥ 70 kg'da 100 mL), sonra 0,25 mL/kg/dk infüzyon.",
+  "LAST'ta KPR: adrenalin dozunu azalt (≤ 1 µg/kg); vazopressin, kalsiyum kanal blokeri, beta-bloker ve lokal anestezik verme.",
+  "Laboratuvar testlerini bozar, pankreatit ve ECMO devresinde tıkanma yapabilir."
+ ],
+ "sections": [
+  {
+   "key": "last",
+   "title": "Lokal anestezik sistemik toksisitesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "Erken nörolojik",
+       "Ağız çevresinde uyuşma, metalik tat, kulak çınlaması, baş dönmesi, ajitasyon"
+      ],
+      [
+       "Ağır nörolojik",
+       "Nöbet, koma"
+      ],
+      [
+       "Kardiyovasküler",
+       "Hipertansiyon ve taşikardi, sonra bradikardi, geniş QRS, ventriküler aritmi, asistoli"
+      ]
+     ],
+     "refs": [
+      "asralast"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "LAST yönetimi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Enjeksiyonu durdur, yardım çağır"
+      },
+      {
+       "kind": "step",
+       "text": "Havayolu ve %100 oksijen; hiperventilasyon asidozu azaltır"
+      },
+      {
+       "kind": "step",
+       "text": "Nöbet: benzodiazepin (hemodinamik bozuklukta propofolden kaçın)"
+      },
+      {
+       "kind": "step",
+       "text": "Lipid emülsiyon %20: bolus + infüzyon"
+      },
+      {
+       "kind": "decision",
+       "text": "Kardiyak arrest?",
+       "yes": "KPR, adrenalin ≤ 1 µg/kg; uzun KPR gerekebilir, ECMO düşün",
+       "no": "Hemodinami izlemi, en az 4-6 saat gözlem"
+      },
+      {
+       "kind": "end",
+       "text": "Lipid infüzyonunu hemodinami stabil olduktan sonra en az 10 dakika sürdür"
+      }
+     ],
+     "refs": [
+      "asralast",
+      "ile16"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "lipid",
+     "title": "Lipid emülsiyon %20 dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Vücut ağırlığı (yağsız)",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bolus (1,5 mL/kg; ≥ 70 kg'da 100 mL)",
+       "expr": "kg >= 70 ? 100 : 1.5*kg",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İnfüzyon (0,25 mL/kg/dk)",
+       "expr": "0.25*kg",
+       "unit": "mL/dk",
+       "decimals": 1
+      },
+      {
+       "label": "İlk 30 dakika üst sınırı (12 mL/kg)",
+       "expr": "12*kg",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Yanıt yoksa bolus 1-2 kez tekrarlanabilir ve infüzyon hızı iki katına çıkarılabilir. ASRA, ≥ 70 kg'da infüzyonu 200-250 mL'yi 15-20 dakikada vermek şeklinde de tanımlar."
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Diğer zehirlenmeler",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "AACT 2016 önerilerine göre lipid emülsiyon bupivakain dışındaki zehirlenmelerde birinci basamak tedavi değildir. Amitriptilin, bupropion, kalsiyum kanal blokerleri, beta-blokerler gibi lipofilik ilaçlarda, diğer tedavilere dirençli kardiyak arrest veya şokta kurtarma tedavisi olarak düşünülebilir.",
+     "refs": [
+      "ile16"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Lipid emülsiyon sonrası alınan kan örneklerinde glukoz, elektrolit ve karaciğer testleri lipemiden etkilenir; mümkünse örnekleri lipid vermeden önce al.",
+     "refs": [
+      "ile16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lipid emülsiyonun etkisi başlangıçta 'lipid havuzu' teorisiyle açıklandı (lipofilik ilaç kanda yağ fazına çekilir); bugün ayrıca doğrudan kardiyotonik ve hızlı redistribüsyon etkileri olduğu düşünülüyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lipid emülsiyonun LAST'ta etkinliği ilk olarak 1998'de sıçan deneylerinde gösterildi; insanlarda ilk başarılı kullanım 2006'da bildirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "LAST = lipid.",
+      "1,5 mL/kg bolus, 0,25 mL/kg/dk.",
+      "KPR'de adrenalin ≤ 1 µg/kg.",
+      "Diğer ilaçlarda yalnız kurtarma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "LAST'ta vazopressin, kalsiyum kanal blokerleri, beta-blokerler ve lokal anestezikler (lidokain) kullanılmaz.",
+      "Bupivakain kardiyotoksisitesi en yüksek lokal anesteziktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Rejyonel blok yapılan her yerde lipid emülsiyon ve LAST kontrol listesi hazır bulunmalı.",
+      "Lokal anestezik maksimum dozlarını önceden hesapla: lidokain 4,5 mg/kg (adrenalinli 7 mg/kg), bupivakain 2,5 mg/kg [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 kg kadın, el ameliyatı için aksiller blok sırasında bupivakain sonrası metalik tat, ardından nöbet ve geniş QRS'li bradikardi.",
+     "question": "Tedavi?",
+     "answer": "LAST. Enjeksiyonu durdur, oksijen, benzodiazepin, lipid %20: 100 mL bolus (yaklaşık 1,5 mL/kg) ve 16 mL/dk infüzyon; arrestte KPR ve düşük doz adrenalin, ECMO düşün."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ile16",
+   "title": "Evidence-based recommendations on the use of intravenous lipid emulsion therapy in poisoning",
+   "authors": "Gosselin S, et al.",
+   "journal": "Clin Toxicol. 2016;54(10):899-923",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://doi.org/10.1080/15563650.2016.1214275"
+  },
+  {
+   "id": "asralast",
+   "title": "The third American Society of Regional Anesthesia and Pain Medicine practice advisory on local anesthetic systemic toxicity: executive summary 2017/2020",
+   "authors": "Neal JM, et al.",
+   "journal": "Reg Anesth Pain Med",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Neal+local+anesthetic+systemic+toxicity+practice+advisory"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Local anesthetic systemic toxicity",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=local%20anesthetic%20systemic%20toxicity"
+  }
+ ]
+}

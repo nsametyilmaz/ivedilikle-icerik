@@ -1,0 +1,246 @@
+{
+ "id": "alkol-ve-yoksunluk",
+ "title": "Alkol zehirlenmesi ve yoksunluk",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASAM 2020",
+ "summary": [
+  "Akut sarhoşlukta hipoglisemi, kafa travması, aspirasyon, hipotermi ve eşlik eden zehirlenmeyi atlama.",
+  "Tiamin: risk altındaki her hastaya; Wernicke şüphesinde yüksek doz IV (glukozdan önce veya birlikte, glukozu geciktirmeden).",
+  "Yoksunluk: son içkiden 6-24 saat tremor, 12-48 saat nöbet, 48-96 saat deliryum tremens.",
+  "Tedavi: benzodiazepin (belirtiye göre, CIWA-Ar ile); deneyimli merkezde fenobarbital alternatiftir.",
+  "Deliryum tremens tıbbi acildir: yoğun bakım, agresif sedasyon, sıvı ve elektrolit."
+ ],
+ "sections": [
+  {
+   "key": "yoksunluk",
+   "title": "Yoksunluk",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Süre (son içkiden)",
+      "Tablo"
+     ],
+     "rows": [
+      [
+       "6-24 saat",
+       "Tremor, anksiyete, terleme, taşikardi, bulantı"
+      ],
+      [
+       "12-48 saat",
+       "Yoksunluk nöbeti (genellikle jeneralize, kısa)"
+      ],
+      [
+       "12-48 saat",
+       "Alkolik halüsinoz (bilinç açık, çoğunlukla görsel halüsinasyon)"
+      ],
+      [
+       "48-96 saat",
+       "Deliryum tremens: deliryum, otonomik hiperaktivite, ateş; tedavisiz mortalite yüksek"
+      ]
+     ],
+     "refs": [
+      "asamaw"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "CIWA-Ar",
+      "Değerlendirme"
+     ],
+     "rows": [
+      [
+       "Maddeler",
+       "Bulantı-kusma, tremor, terleme, anksiyete, ajitasyon, dokunsal, işitsel ve görsel bozukluk, baş ağrısı (her biri 0-7), oryantasyon (0-4); toplam en çok 67"
+      ],
+      [
+       "< 10",
+       "Hafif; genellikle ilaç gerekmez"
+      ],
+      [
+       "10-18",
+       "Orta; benzodiazepin"
+      ],
+      [
+       "≥ 19",
+       "Ağır; yoğun tedavi ve izlem"
+      ]
+     ],
+     "refs": [
+      "asamaw"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "Alkol yoksunluğu (acil)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Glukoz, elektrolit (Mg, K, P), tiamin"
+      },
+      {
+       "kind": "step",
+       "text": "Diazepam 10-20 mg IV (veya lorazepam 2-4 mg IV) 5-10 dakikada bir, hafif sedasyona kadar"
+      },
+      {
+       "kind": "decision",
+       "text": "Yüksek doz benzodiazepine rağmen kontrol edilemiyor mu?",
+       "yes": "Fenobarbital (ör. 130-260 mg IV tekrarlanarak) veya propofol; yoğun bakım",
+       "no": "Belirti temelli tedaviye devam"
+      },
+      {
+       "kind": "end",
+       "text": "Deliryum tremens: yoğun bakım, sıvı, elektrolit, nedeni ara (enfeksiyon, kanama, travma)"
+      }
+     ],
+     "refs": [
+      "asamaw"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Deksmedetomidin ve antipsikotikler adjuvan olabilir ama tek başına nöbeti önlemez; benzodiazepin veya fenobarbitalin yerine kullanılmaz.",
+     "refs": [
+      "asamaw"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wernicke",
+   "title": "Wernicke ensefalopatisi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Klasik üçlü (konfüzyon, oftalmopleji/nistagmus, ataksi) hastaların yalnız küçük bir kısmında tamdır.",
+      "Şüphede tiamin 200-500 mg IV günde 3 kez, 3-5 gün [T]; profilakside 100-250 mg/gün.",
+      "Hipomagnezemiyi düzelt; tiamin etkisi için magnezyum gerekir."
+     ],
+     "refs": [
+      "asamaw"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kan alkol düzeyi kronik alkoliklerde 300-400 mg/dL'de bile hasta konuşabilir; bu tolerans nedeniyle bilinç değişikliğini tek başına alkole bağlamak tehlikelidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Alkol yaklaşık 15-20 mg/dL/saat hızla elimine edilir; kronik içicilerde 30 mg/dL/saate çıkabilir. Bilinci beklenen hızda düzelmeyen hastada başka neden ara."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Glukoz, tiamin, travma ara.",
+      "Yoksunluk: 6-24-48-96 saat.",
+      "CIWA-Ar ≥ 10: benzodiazepin.",
+      "Dirençli: fenobarbital, propofol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Deliryum tremens tipik olarak son içkiden 48-96 saat sonra başlar.",
+      "Alkolik halüsinozda bilinç açıktır; deliryum tremenste bilinç bulanıktır.",
+      "Wernicke ensefalopatisinde tiamini glukozdan önce vermek klasik öğretidir ama hipoglisemide glukoz geciktirilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sarhoş hastayı 'uyusun geçer' diye bırakmadan önce glukoz, pupil, kafa travması bulguları ve vital bulguları kontrol et; düzenli yeniden değerlendir.",
+      "Benzodiazepin dozunu belirtiye göre yap; sabit doz rejimleri aşırı sedasyona veya yetersiz tedaviye yol açabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "50 yaşında erkek, ortopedik ameliyat sonrası 3. gün. Ajite, terli, nabız 130/dk, ateş 38,2 °C, böcek görüyor, oryantasyon bozuk. Günde 1 litre rakı içiyormuş.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Deliryum tremens. Diazepam IV titrasyonu, tiamin yüksek doz, sıvı ve elektrolit (Mg, K, P), yoğun bakım; enfeksiyon ve diğer nedenleri ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "asamaw",
+   "title": "The ASAM clinical practice guideline on alcohol withdrawal management",
+   "authors": "American Society of Addiction Medicine",
+   "journal": "J Addict Med. 2020;14(3S Suppl 1):1-72",
+   "year": 2020,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32511109/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of moderate and severe alcohol withdrawal syndromes",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=alcohol%20withdrawal%20management"
+  }
+ ]
+}

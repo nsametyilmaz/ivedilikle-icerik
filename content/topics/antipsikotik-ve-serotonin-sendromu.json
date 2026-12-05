@@ -1,0 +1,287 @@
+{
+ "id": "antipsikotik-ve-serotonin-sendromu",
+ "title": "Antipsikotik zehirlenmesi ve serotonin sendromu",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Hunter ölçütleri + LITFL",
+ "summary": [
+  "Antipsikotik zehirlenmesi: sedasyon, hipotansiyon (alfa blokajı), taşikardi, QT uzaması; bazılarında antikolinerjik bulgular (ketiyapin, olanzapin, klozapin).",
+  "Akut distoni: biperiden 2-5 mg IV/IM veya difenhidramin 25-50 mg IV.",
+  "Serotonin sendromu tanısı Hunter ölçütleriyle: serotonerjik ilaç + klonus (spontan, indüklenebilir veya oküler), hiperrefleksi, ajitasyon, terleme, hipertermi.",
+  "Tedavi: serotonerjik ilaçları kes, benzodiazepin, siproheptadin; ağır hipertermide (> 41 °C) sedasyon, paralizi ve entübasyon.",
+  "Antipiretikler serotonin sendromunda etkisizdir; ısı kas aktivitesinden kaynaklanır."
+ ],
+ "sections": [
+  {
+   "key": "antipsikotik",
+   "title": "Antipsikotik zehirlenmesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Etki",
+      "Klinik",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Sedasyon",
+       "Bilinç azalması",
+       "Destek, havayolu"
+      ],
+      [
+       "Alfa-1 blokajı",
+       "Hipotansiyon",
+       "Sıvı, noradrenalin"
+      ],
+      [
+       "QT uzaması",
+       "Torsades de pointes",
+       "Magnezyum 2 g IV, potasyumu düzelt, overdrive pacing veya izoproterenol"
+      ],
+      [
+       "Sodyum kanal blokajı (tiyoridazin, ketiyapin)",
+       "QRS genişlemesi",
+       "Sodyum bikarbonat"
+      ],
+      [
+       "Antikolinerjik",
+       "Deliryum, taşikardi, retansiyon",
+       "Benzodiazepin"
+      ],
+      [
+       "Ekstrapiramidal",
+       "Akut distoni, akatizi",
+       "Biperiden veya difenhidramin; akatizide propranolol veya benzodiazepin"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ketiyapin zehirlenmesinde taşikardi ve hipotansiyon tipiktir; çoğu hasta destek tedavisiyle 24 saat içinde düzelir. Olanzapinde ajitasyon ile sedasyon arasında gidip gelme ve miyozis görülebilir.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "serotonin",
+   "title": "Serotonin sendromu",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hunter ölçütleri (serotonerjik ilaç alımı varsa)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Serotonerjik ilaç alımı"
+      },
+      {
+       "kind": "decision",
+       "text": "Spontan klonus?",
+       "yes": "Serotonin sendromu",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "İndüklenebilir klonus + (ajitasyon veya terleme)?",
+       "yes": "Serotonin sendromu",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Oküler klonus + (ajitasyon veya terleme)?",
+       "yes": "Serotonin sendromu",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Tremor + hiperrefleksi?",
+       "yes": "Serotonin sendromu",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Hipertoni + ateş > 38 °C + (oküler veya indüklenebilir klonus)?",
+       "yes": "Serotonin sendromu",
+       "no": "Hunter ölçütleri karşılanmıyor; başka tanı düşün"
+      }
+     ],
+     "refs": [
+      "hunter"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Şiddet",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Hafif (tremor, hiperrefleksi)",
+       "İlacı kes, benzodiazepin, gözlem"
+      ],
+      [
+       "Orta (klonus, ateş, taşikardi)",
+       "Benzodiazepin, siproheptadin 12 mg PO (veya NG), sonra 2 saatte bir 2 mg veya 6 saatte bir 4-8 mg [T]"
+      ],
+      [
+       "Ağır (ateş > 41 °C, rijidite)",
+       "Sedasyon, nondepolarizan kas gevşetici ile paralizi, entübasyon, aktif soğutma; süksinilkolinden kaçın"
+      ]
+     ],
+     "refs": [
+      "hunter",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Serotonerjik ilaçlar",
+      ""
+     ],
+     "rows": [
+      [
+       "Antidepresanlar",
+       "SSRI, SNRI, MAOİ, TCA (klomipramin)"
+      ],
+      [
+       "Opioidler",
+       "Tramadol, metadon, fentanil, petidin, dekstrometorfan"
+      ],
+      [
+       "Diğer",
+       "Linezolid, metilen mavisi, triptanlar, lityum, MDMA, ondansetron (zayıf)"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Serotonin sendromu bir 'zehirlenme' değil, sinapsta aşırı serotonin birikmesinin doza bağlı sonucudur; bu yüzden 'serotonin toksisitesi' terimi tercih edilmeye başlandı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Metilen mavisi güçlü bir MAO-A inhibitörüdür; SSRI kullanan hastada ameliyat sırasında verildiğinde ağır serotonin sendromu bildirilmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Klonus = serotonin.",
+      "Benzodiazepin + siproheptadin.",
+      "Ateş > 41 °C: paralizi, entübasyon.",
+      "Distoni: biperiden."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Serotonin sendromu saatler içinde gelişir; NMS günler içinde gelişir.",
+      "Serotonin sendromunda hiperrefleksi ve klonus (özellikle alt ekstremitede); NMS'de bradirefleksi ve kurşun boru rijiditesi.",
+      "Antipiretikler serotonin sendromunda etkisizdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ayak bileğinde klonusu ve oküler klonusu her ajite, ateşli hastada ara.",
+      "Tramadol hem serotonin sendromu hem nöbet yapar; antidepresanla birlikte reçete ederken dikkat.",
+      "Siproheptadinin yalnız oral formu vardır; tableti ezip nazogastrik sondadan verebilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında kadın, sertralin kullanıyor; diş ağrısı için tramadol başlanmış. Ajite, terli, ateş 38,6 °C, ayak bileğinde indüklenebilir klonus.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Hunter ölçütlerine göre serotonin sendromu (indüklenebilir klonus + ajitasyon + terleme). Sertralin ve tramadolü kes, benzodiazepin, siproheptadin, soğutma, izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hunter",
+   "title": "The Hunter Serotonin Toxicity Criteria: simple and accurate diagnostic decision rules for serotonin toxicity",
+   "authors": "Dunkley EJ, et al.",
+   "journal": "QJM. 2003;96(9):635-642",
+   "year": 2003,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12925718/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Serotonin syndrome (serotonin toxicity)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=serotonin%20syndrome"
+  }
+ ]
+}

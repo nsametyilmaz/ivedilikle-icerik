@@ -1,0 +1,172 @@
+{
+ "id": "ari-sokmasi",
+ "title": "Arı ve eşek arısı sokması",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Dünya Alerji Örgütü anafilaksi + LITFL",
+ "summary": [
+  "En sık ve en tehlikeli sonuç anafilaksidir: adrenalin 0,5 mg IM (çocukta 0,01 mg/kg, en çok 0,5 mg).",
+  "İğneyi kazıyarak veya çekerek ama hızla çıkar; yöntemden çok hız önemlidir.",
+  "Büyük yerel reaksiyon (> 10 cm, 24-48 saatte artan): soğuk uygulama, antihistaminik, gerekirse kısa süre steroid; antibiyotik çoğu zaman gerekmez.",
+  "Çoklu sokma (erişkinde > 50-100, çocukta daha az): doğrudan zehir etkisi; rabdomiyoliz, hemoliz, akut böbrek hasarı, miyokard hasarı.",
+  "Anafilaksi geçirenlere adrenalin oto-enjektörü ve alerji uzmanına sevk (venom immünoterapisi çok etkilidir)."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Reaksiyon tipleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Reaksiyon",
+      "Klinik",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Yerel",
+       "Ağrı, kızarıklık, şişlik (< 10 cm)",
+       "Soğuk uygulama, analjezik"
+      ],
+      [
+       "Büyük yerel",
+       "> 10 cm, 1-2 günde artar, 1 haftada geçer",
+       "Antihistaminik, soğuk, kısa süre oral steroid"
+      ],
+      [
+       "Anafilaksi",
+       "Ürtiker, anjiyoödem, bronkospazm, hipotansiyon",
+       "Adrenalin IM, sıvı, oksijen (bkz. Anafilaksi)"
+      ],
+      [
+       "Çoklu sokma (toksik)",
+       "Kusma, ishal, hipotansiyon; saatler-günler içinde rabdomiyoliz, hemoliz, böbrek hasarı",
+       "Sıvı, idrar çıkışı izlemi, CK, kreatinin, tam kan; 24 saat izlem"
+      ],
+      [
+       "Geç",
+       "Serum hastalığı, vaskülit, nöropati (nadir)",
+       "Semptomatik"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "practice",
+     "text": "Kounis sendromu: anafilaksi ile birlikte akut koroner sendrom. Arı sokması sonrası göğüs ağrısında EKG çek; adrenalin kontrendike değildir ama dikkatli titre edilir.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bal arısı iğnesinde geri dönük çıkıntılar vardır ve zehir kesesiyle birlikte deride kalır; eşek arısı iğnesini geri çekip defalarca sokabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Venom immünoterapisi, böcek sokmasına bağlı sistemik reaksiyon riskini %50-60'tan %5'in altına indirebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anafilaksi = adrenalin IM.",
+      "İğneyi hızla çıkar.",
+      "Çoklu sokma: rabdomiyoliz izle.",
+      "Oto-enjektör ve alerji sevki."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hymenoptera anafilaksisinde ilk tedavi adrenalin IM'dir; antihistaminik ve steroid yardımcıdır.",
+      "Çoklu sokmada ölüm nedeni doğrudan toksik etki (hemoliz, rabdomiyoliz, böbrek yetmezliği) olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Çok sayıda sokması olan, iyi görünen hastayı hemen taburcu etme; geç rabdomiyoliz ve hemoliz için laboratuvar ve izlem planla.",
+      "Arıcılara ve ailelerine oto-enjektör kullanımını öğret."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "40 yaşında arıcı, 10 dakika önce boynundan arı sokmuş. Yaygın ürtiker, ses kısıklığı, KB 80/50.",
+     "question": "Tedavi?",
+     "answer": "Anafilaksi: adrenalin 0,5 mg IM (uyluk dış yanı), 5 dakikada bir tekrar; sıvı bolusu, oksijen, havayolu izlemi. Taburculukta oto-enjektör ve alerji sevki."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Bee, yellow jacket, wasp, and other Hymenoptera stings: Reaction types and acute management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hymenoptera%20stings%20management"
+  }
+ ]
+}

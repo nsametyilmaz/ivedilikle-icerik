@@ -1,0 +1,235 @@
+{
+ "id": "organofosfat",
+ "title": "Organofosfat ve karbamat zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Eddleston, Lancet 2008",
+ "summary": [
+  "Tarım ilaçları; kolinesteraz inhibisyonu ile muskarinik, nikotinik ve santral bulgular.",
+  "Ölüm nedeni solunum yetmezliği: bronkore, bronkospazm, solunum kas güçsüzlüğü, santral depresyon.",
+  "Atropin: 1-3 mg IV, yanıt yoksa 5 dakikada bir dozu iki katına çıkar; hedef kuru göğüs, nabız > 80, sistolik > 80 mmHg.",
+  "Pralidoksim (oksim) erken verilir; etkisi tartışmalı ama özellikle dimetil olmayan bileşiklerde denenir.",
+  "Personeli koru: giysileri çıkar, cildi yıka; süksinilkolinden kaçın."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Reseptör",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "Muskarinik",
+       "Bradikardi, miyozis, salivasyon, lakrimasyon, terleme, ishal, kusma, idrar kaçırma, bronkore, bronkospazm"
+      ],
+      [
+       "Nikotinik",
+       "Fasikülasyon, kas güçsüzlüğü, paralizi; taşikardi ve hipertansiyon olabilir"
+      ],
+      [
+       "Santral",
+       "Konfüzyon, koma, nöbet, solunum depresyonu"
+      ]
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ara sendrom: 24-96 saat sonra proksimal kas, boyun fleksörü ve kranyal sinir güçsüzlüğü, solunum yetmezliği; kolinerjik bulgular düzelmiş olabilir.",
+      "Gecikmiş nöropati: 1-3 hafta sonra distal motor nöropati.",
+      "Eritrosit asetilkolinesteraz düzeyi tanıyı destekler; tedavi klinik tanıyla başlar."
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Organofosfat zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Dekontaminasyon (personel korunarak), havayolu, oksijen"
+      },
+      {
+       "kind": "step",
+       "text": "Atropin 1-3 mg IV hızlı bolus"
+      },
+      {
+       "kind": "decision",
+       "text": "5 dakika sonra atropinizasyon hedeflerine ulaşıldı mı? (göğüs temiz, nabız > 80, sistolik > 80, koltuk altı kuru, pupil iğne başı değil)",
+       "yes": "İnfüzyon: toplam yükleme dozunun %10-20'si saatte",
+       "no": "Dozu iki katına çıkararak tekrarla (2, 4, 8, 16 mg...)"
+      },
+      {
+       "kind": "step",
+       "text": "Pralidoksim: 30 mg/kg IV 20 dakikada, sonra 8 mg/kg/saat infüzyon (WHO) [T]"
+      },
+      {
+       "kind": "step",
+       "text": "Nöbet ve ajitasyon: benzodiazepin"
+      },
+      {
+       "kind": "end",
+       "text": "Yoğun bakım; ara sendrom için solunum gücünü (boyun fleksiyonu, vital kapasite) izle"
+      }
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Örnek: atropinizasyon",
+     "text": "Atropin titrasyonu",
+     "steps": [
+      "0. dk: atropin 2 mg IV",
+      "5. dk: göğüste raller sürüyor, nabız 52/dk: 4 mg",
+      "10. dk: raller azaldı, nabız 70/dk: 8 mg",
+      "15. dk: göğüs temiz, nabız 96/dk, sistolik 105 mmHg: hedefe ulaşıldı (toplam 14 mg)"
+     ],
+     "result": "İnfüzyon: toplam 14 mg'ın %10-20'si = 1,4-2,8 mg/saat. Atropin toksisitesi (deliryum, hipertermi, ileus) gelişirse infüzyonu durdur, düzelince %20 azaltarak yeniden başla."
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Süksinilkolin kolinesteraz inhibisyonu nedeniyle uzun süre etki eder; entübasyonda rokuronyum tercih et (genellikle daha yüksek doz gerekir).",
+     "refs": [
+      "opeddleston"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Organofosfat zehirlenmesinde gereken atropin dozu yüzlerce miligrama çıkabilir; hastanede atropin stoğunun erken tükenmesi sık yaşanan bir sorundur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Taşikardi atropini kesme nedeni değildir: hipoksi, hipovolemi, pnömoni veya nikotinik etki taşikardiye yol açabilir; asıl hedef göğsün temizlenmesidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Atropin: doz iki katına, 5 dakikada bir.",
+      "Hedef: kuru göğüs.",
+      "Erken pralidoksim.",
+      "Süksinilkolin yok.",
+      "Ara sendromu izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Karbamatlarda kolinesteraz inhibisyonu geri dönüşlüdür ve 'yaşlanma' olmaz; santral etkileri daha azdır.",
+      "Ara sendromun mekanizması nöromüsküler kavşakta süren nikotinik disfonksiyondur.",
+      "Miyozis olmaması organofosfatı dışlamaz (nikotinik etki midriyazis yapabilir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın giysilerini çıkarıp kapalı torbaya koy; personel eldiven ve önlük kullansın.",
+      "Atropin için büyük flakon veya hazır karışım iste, eczaneyi erken uyar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında çiftçi, 1 saat önce tarım ilacı içmiş. Ağzından köpük geliyor, terli, miyozis, nabız 44/dk, akciğerlerde yaygın raller, SpO2 %84.",
+     "question": "Tedavi?",
+     "answer": "Dekontaminasyon, oksijen, atropin 2 mg IV ve 5 dakikada bir iki katına çıkararak kuru göğüs hedefine kadar; pralidoksim; gerekirse rokuronyumla entübasyon; yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "opeddleston",
+   "title": "Management of acute organophosphorus pesticide poisoning",
+   "authors": "Eddleston M, et al.",
+   "journal": "Lancet. 2008;371(9612):597-607",
+   "year": 2008,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17706760/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Organophosphate and carbamate poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=organophosphate%20carbamate%20poisoning"
+  }
+ ]
+}

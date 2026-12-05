@@ -1,0 +1,165 @@
+{
+ "id": "siyanur",
+ "title": "Siyanür zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Kaynaklar: kapalı alan yangını (plastik, yün), endüstri (galvanizleme, kuyumculuk), nitroprusid, bazı çekirdekler (amigdalin).",
+  "Hücresel solunumu durdurur: hızlı bilinç kaybı, nöbet, şok, ağır laktik asidoz; venöz kan 'arterleşir' (venöz O2 yüksek).",
+  "Yangında laktat > 8 mmol/L siyanür zehirlenmesini kuvvetle düşündürür.",
+  "Antidot: hidroksokobalamin 5 g IV 15 dakikada (çocukta 70 mg/kg), gerekirse 5 g daha.",
+  "Duman inhalasyonunda nitritlerden kaçın: methemoglobin + karboksihemoglobin oksijen taşınmasını daha da bozar."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Antidot",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Hidroksokobalamin (tercih)",
+       "5 g IV 15 dakikada; çocukta 70 mg/kg; ikinci doz 5 g",
+       "Siyanürü bağlayıp siyanokobalamin yapar. Cilt ve idrar kırmızı; kolorimetrik testleri ve hemodiyaliz cihazı kan kaçağı alarmını bozar"
+      ],
+      [
+       "Sodyum tiyosülfat",
+       "12,5 g IV (çocukta 0,5 g/kg) [T]",
+       "Etkisi yavaş; hidroksokobalaminle birlikte verilebilir (ayrı yoldan)"
+      ],
+      [
+       "Sodyum nitrit",
+       "300 mg IV [T]",
+       "Methemoglobin oluşturur; duman inhalasyonunda ve CO zehirlenmesinde kaçın"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Destek: %100 oksijen, havayolu, vazopressör, nöbet için benzodiazepin, asidoz için bikarbonat.",
+      "Kurtarıcılar kendilerini korumalı; ağızdan ağıza solunum yapılmamalı.",
+      "Ölçüm geç çıkar; tedavi klinik tanıyla başlanır."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acı badem kokusunu insanların yaklaşık %20-40'ı genetik olarak alamaz; bu yüzden koku tanıda güvenilir değildir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kayısı ve acı badem çekirdeklerindeki amigdalin bağırsakta siyanüre dönüşür; 'alternatif kanser tedavisi' olarak satılan laetril zehirlenmelere yol açmıştır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yangın + şok + laktat > 8 = siyanür.",
+      "Hidroksokobalamin 5 g.",
+      "Duman inhalasyonunda nitrit yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Siyanür sitokrom c oksidazı (kompleks IV) inhibe eder.",
+      "Venöz kan gazında yüksek PO2 (arteriyovenöz O2 farkı azalmış) siyanürü düşündürür.",
+      "Uzun süreli nitroprusid infüzyonu siyanür birikimine yol açabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hidroksokobalamin verilecekse öncesinde kan örneklerini al (laktat, COHb, karaciğer testleri); sonradan ölçümler bozulur.",
+      "Kapalı alan yangınından çıkarılan, bilinci bozuk ve hipotansif hastada beklemeden hidroksokobalamin ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ev yangınından çıkarılan 40 yaşında kadın. GKS 7, KB 75/40, laktat 12 mmol/L, COHb %14.",
+     "question": "Tedavi?",
+     "answer": "Entübasyon, FiO2 1,0, hidroksokobalamin 5 g IV (öncesinde kan örnekleri), vazopressör; CO için HBO danışması stabilizasyondan sonra."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Cyanide poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cyanide%20poisoning"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "benzodiazepin",
+ "title": "Benzodiazepin zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Tek başına alımda genellikle iyi seyirli: bilinç azalması, vital bulgular görece korunur.",
+  "Tehlike: alkol, opioid veya diğer sedatiflerle birlikte alım, yaşlı hasta, aspirasyon.",
+  "Tedavi destekleyicidir: havayolu, solunum, pozisyon.",
+  "Flumazenil rutin önerilmez: kronik kullanıcıda veya prokonvülsan ilaç (TCA) birlikteliğinde nöbet yapabilir.",
+  "Flumazenil yalnız benzodiazepin kullanmayan kişide iyatrojenik sedasyonda (ör. işlem sırasında) güvenlidir."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Yaklaşım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Havayolu",
+       "Yan yatış, aspirasyon önlemi; gerekirse entübasyon"
+      ],
+      [
+       "Flumazenil",
+       "0,2 mg IV, 1 dakikada bir 0,2 mg artırarak (en çok 1 mg); yalnız seçilmiş hastada [T]"
+      ],
+      [
+       "Kontrendikasyon",
+       "Kronik benzodiazepin kullanımı, epilepsi, TCA veya bilinmeyen çoklu ilaç alımı, QRS genişliği"
+      ],
+      [
+       "İzlem",
+       "Bilinç tamamen düzelene kadar; flumazenil sonrası yeniden sedasyon olabilir (etkisi 1 saat)"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Benzodiazepinlerin terapötik indeksi çok geniştir; tek başına alımda ölüm nadirdir ve genellikle aspirasyon veya eşlik eden maddeye bağlıdır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Midazolam damar içine verildiğinde, oral alınan benzodiazepinlerden farklı olarak, hızlı ve belirgin solunum depresyonu yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Destek tedavisi.",
+      "Flumazenil rutin değil.",
+      "Birlikte alınan maddeyi ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Flumazenil kronik kullanıcıda yoksunluk nöbetine yol açabilir.",
+      "Benzodiazepinler GABA-A reseptöründe klor kanalının açılma sıklığını artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Bilinmeyen bir sedatif alımı olan hastaya flumazenil verme; havayolunu koru ve gözlemle.",
+      "Yaşlıda benzodiazepin kullanımı düşmeler ve deliryumla ilişkilidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında kadın, 30 tablet alprazolam almış, yıllardır alprazolam kullanıyor. GKS 11, solunum yeterli, SpO2 %96.",
+     "question": "Flumazenil?",
+     "answer": "Hayır: kronik kullanıcı, nöbet riski. Yan yatış, havayolu izlemi, destek tedavisi, parasetamol düzeyi ve EKG."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Benzodiazepine poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=benzodiazepine%20poisoning"
+  }
+ ]
+}

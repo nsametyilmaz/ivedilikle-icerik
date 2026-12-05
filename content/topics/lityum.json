@@ -1,0 +1,240 @@
+{
+ "id": "lityum",
+ "title": "Lityum zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EXTRIP 2015 + LITFL",
+ "summary": [
+  "Üç tip: akut (tedavi almayan kişide), kronik (en sık ve en tehlikeli), kronik üzerine akut.",
+  "Kronik zehirlenmede nörotoksisite (tremor, ataksi, konfüzyon, nöbet) belirgindir; düzey ile klinik her zaman uyumlu değildir.",
+  "Tedavi: izotonik sıvı, nefrotoksik ve lityum düzeyini artıran ilaçları kes, yavaş salınımlıda tüm barsak irigasyonu.",
+  "Aktif kömür lityumu bağlamaz.",
+  "Hemodiyaliz: böbrek fonksiyonu bozukken düzey > 4,0 mEq/L; bilinç azalması, nöbet veya hayatı tehdit eden aritmi (düzeyden bağımsız)."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Akut",
+      "Kronik"
+     ],
+     "rows": [
+      [
+       "Öne çıkan",
+       "Bulantı, kusma, ishal; nörolojik bulgular geç",
+       "Nörolojik: kaba tremor, hiperrefleksi, ataksi, konfüzyon, miyoklonus, nöbet"
+      ],
+      [
+       "Düzey",
+       "Yüksek olabilir ama doku dağılımı tamamlanmamıştır",
+       "Orta düzeyde bile ağır"
+      ],
+      [
+       "Tetikleyiciler",
+       "",
+       "Dehidratasyon, böbrek yetmezliği, tiyazid, ACE inhibitörü, ARB, NSAİİ"
+      ]
+     ],
+     "refs": [
+      "litfltox",
+      "extripli"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tedavi düzeyi genellikle 0,6-1,2 mEq/L; ölçüm son dozdan 12 saat sonra yapılmalı.",
+      "Nefrojenik diabetes insipidus ve hipotiroidi kronik kullanımın sık yan etkileridir.",
+      "SILENT (lityum ile ilişkili kalıcı nörotoksisite): zehirlenme sonrası kalıcı serebellar bulgular."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Lityum zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Düzey (2-6 saatte bir), böbrek fonksiyonu, elektrolit, EKG"
+      },
+      {
+       "kind": "step",
+       "text": "İzotonik salin ile hacmi düzelt; idrar çıkışını izle (diabetes insipidus varsa hipernatremi riski)"
+      },
+      {
+       "kind": "step",
+       "text": "Lityumu ve etkileşen ilaçları kes"
+      },
+      {
+       "kind": "step",
+       "text": "Yavaş salınımlı formda tüm barsak irigasyonu"
+      },
+      {
+       "kind": "decision",
+       "text": "EXTRIP hemodiyaliz ölçütü var mı?",
+       "yes": "Aralıklı hemodiyaliz; sonrasında düzeyde geri sıçrama için tekrar ölç",
+       "no": "Sıvı ve izlem"
+      },
+      {
+       "kind": "end",
+       "text": "Düzey < 1,0 mEq/L ve klinik düzelme"
+      }
+     ],
+     "refs": [
+      "extripli",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "EXTRIP",
+      "Ölçüt"
+     ],
+     "rows": [
+      [
+       "Önerilir",
+       "Böbrek fonksiyonu bozukken düzey > 4,0 mEq/L; bilinç azalması, nöbet veya hayatı tehdit eden aritmi (düzeyden bağımsız)"
+      ],
+      [
+       "Önerilebilir (suggested)",
+       "Düzey > 5,0 mEq/L; belirgin konfüzyon; optimal tedaviyle düzeyin 1,0'ın altına inmesi 36 saatten uzun sürecekse"
+      ]
+     ],
+     "refs": [
+      "extripli"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lityum 1940'larda Avustralyalı psikiyatrist John Cade tarafından manide etkili bulundu; ilk yıllarda tuz yerine kullanılan lityum klorür nedeniyle ölümler bildirilmişti."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hemodiyaliz sonrası lityum dokudan kana geçtiği için düzey 6-12 saat içinde yeniden yükselir (rebound); bu yüzden diyaliz sonrası düzey tekrarlanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kronik = en tehlikeli.",
+      "Kömür bağlamaz; tüm barsak irigasyonu.",
+      "Salin ver, nefrotoksikleri kes.",
+      "Böbrek bozuk + > 4,0 = diyaliz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tiyazidler, ACE inhibitörleri ve NSAİİ'ler lityum düzeyini artırır.",
+      "Lityum zehirlenmesinin EKG bulguları: T dalgası düzleşmesi, sinüs düğümü disfonksiyonu, QT uzaması.",
+      "Nefrojenik diabetes insipidus en sık böbrek yan etkisidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Lityum kullanan yaşlı hastada ishal, kusma veya yeni bir ilaç başlanması sonrası konfüzyon gelişirse düzeyine bak.",
+      "Düzey ölçüm zamanı önemlidir: akut alımda ilk saatlerdeki yüksek düzey beyindeki düzeyi yansıtmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında kadın, bipolar bozukluk, lityum kullanıyor. Yeni başlanan hidroklorotiyazid sonrası konfüzyon, kaba tremor, ataksi. Kreatinin 2,1 mg/dL, lityum 3,2 mEq/L.",
+     "question": "Tedavi?",
+     "answer": "Kronik zehirlenme, bilinç değişikliği var: EXTRIP'e göre hemodiyaliz önerilir. Bu arada salin, lityum ve tiyazidi kes, düzey takibi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "extripli",
+   "title": "Extracorporeal treatment for lithium poisoning: systematic review and recommendations from the EXTRIP workgroup",
+   "authors": "Decker BS, et al.",
+   "journal": "Clin J Am Soc Nephrol. 2015;10(5):875-887",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25583292/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Lithium poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lithium%20poisoning"
+  }
+ ]
+}

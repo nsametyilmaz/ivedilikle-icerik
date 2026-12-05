@@ -1,0 +1,309 @@
+{
+ "id": "antidot-listesi",
+ "title": "Antidot listesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + UZEM + ilgili konu kaynakları",
+ "summary": [
+  "Antidot zehirlenme tedavisinin yalnız bir parçasıdır; önce destek tedavisi.",
+  "Bu liste erişkin başlangıç dozlarını özetler; ayrıntı ve hesaplayıcılar ilgili konu sayfalarındadır.",
+  "Nadir antidotlar (fomepizol, digoksin-Fab, antivenom, hidroksokobalamin) her hastanede bulunmayabilir; UZEM (114) temin konusunda yardımcı olur.",
+  "Fizostigmin Türkiye'de bulunmamaktadır.",
+  "Dozları kullanmadan önce prospektüs ve kurum protokolüyle karşılaştır."
+ ],
+ "sections": [
+  {
+   "key": "liste",
+   "title": "Antidotlar",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Antidot",
+      "Zehir",
+      "Erişkin başlangıç dozu [T]"
+     ],
+     "rows": [
+      [
+       "N-asetilsistein",
+       "Parasetamol",
+       "200 mg/kg 4 saatte + 100 mg/kg 16 saatte (veya 3 torba rejimi)"
+      ],
+      [
+       "Nalokson",
+       "Opioid",
+       "0,04-0,4 mg IV, titre; apnede 0,4-2 mg; intranazal 4 mg"
+      ],
+      [
+       "Flumazenil",
+       "Benzodiazepin (yalnız iyatrojenik, kullanmayan kişi)",
+       "0,2 mg IV, 1 dakikada bir, en çok 1 mg"
+      ],
+      [
+       "Atropin",
+       "Organofosfat, karbamat, muskarinik mantar, bradikardi",
+       "1-3 mg IV, 5 dakikada bir iki katına"
+      ],
+      [
+       "Pralidoksim",
+       "Organofosfat",
+       "30 mg/kg IV, sonra 8 mg/kg/saat"
+      ],
+      [
+       "Fomepizol",
+       "Metanol, etilen glikol",
+       "15 mg/kg IV, sonra 10 mg/kg 12 saatte bir"
+      ],
+      [
+       "Etanol",
+       "Metanol, etilen glikol (fomepizol yoksa)",
+       "Hedef kan düzeyi 100-150 mg/dL"
+      ],
+      [
+       "Hidroksokobalamin",
+       "Siyanür",
+       "5 g IV 15 dakikada, tekrar 5 g"
+      ],
+      [
+       "Metilen mavisi",
+       "Methemoglobinemi",
+       "1-2 mg/kg IV 5 dakikada"
+      ],
+      [
+       "Desferrioksamin",
+       "Demir",
+       "15 mg/kg/saat IV"
+      ],
+      [
+       "Digoksin-Fab",
+       "Digoksin, kardiyak glikozitler",
+       "Kronik 1-2 flakon; akut 5-10 flakon; formülle hesapla"
+      ],
+      [
+       "Kalsiyum glukonat %10",
+       "KKB, hiperkalemi, hidroflorik asit",
+       "30 mL IV (kalsiyum klorür %10: 10 mL)"
+      ],
+      [
+       "Yüksek doz insülin",
+       "KKB, beta-bloker",
+       "1 U/kg bolus, 1-10 U/kg/saat + dekstroz"
+      ],
+      [
+       "Glukagon",
+       "Beta-bloker",
+       "5 mg IV (0,05 mg/kg), sonra 1-5 mg/saat"
+      ],
+      [
+       "Sodyum bikarbonat %8,4",
+       "TCA, sodyum kanal blokerleri, salisilat",
+       "1-2 mEq/kg IV bolus"
+      ],
+      [
+       "Lipid emülsiyon %20",
+       "Lokal anestezik (LAST), dirençli lipofilik ilaç",
+       "1,5 mL/kg bolus, 0,25 mL/kg/dk"
+      ],
+      [
+       "Oktreotid",
+       "Sülfonilüre",
+       "50 µg SC/IV 6 saatte bir"
+      ],
+      [
+       "Dekstroz",
+       "Hipoglisemi (insülin, sülfonilüre)",
+       "%50 50 mL veya %10 250 mL IV"
+      ],
+      [
+       "Piridoksin",
+       "İzoniazid, giromitrin",
+       "Alınan izoniazid gramı kadar gram (bilinmiyorsa 5 g IV)"
+      ],
+      [
+       "Tiamin",
+       "Alkol, Wernicke, etilen glikol",
+       "100-500 mg IV"
+      ],
+      [
+       "Folinik asit",
+       "Metanol, metotreksat",
+       "Metanolde 50 mg IV 6 saatte bir"
+      ],
+      [
+       "K vitamini",
+       "Varfarin, süperwarfarin rodentisitler",
+       "5-10 mg IV (yavaş)"
+      ],
+      [
+       "Protrombin kompleks konsantresi",
+       "Varfarin, Xa inhibitörleri (andeksanet yoksa) kanaması",
+       "25-50 U/kg (INR'ye göre)"
+      ],
+      [
+       "İdarusizumab",
+       "Dabigatran",
+       "5 g IV"
+      ],
+      [
+       "Protamin",
+       "Heparin",
+       "Son 2-3 saatte verilen her 100 U heparin için 1 mg (en çok 50 mg)"
+      ],
+      [
+       "Dantrolen",
+       "Malign hipertermi, NMS (ağır)",
+       "1-2,5 mg/kg IV"
+      ],
+      [
+       "Siproheptadin",
+       "Serotonin sendromu",
+       "12 mg PO, sonra 2 mg 2 saatte bir"
+      ],
+      [
+       "Biperiden",
+       "Akut distoni",
+       "2-5 mg IV/IM"
+      ],
+      [
+       "Silibinin",
+       "Amatoksin",
+       "5 mg/kg yükleme, 20 mg/kg/gün infüzyon"
+      ],
+      [
+       "Antivenom",
+       "Yılan, akrep",
+       "Ürüne göre; UZEM'e danış"
+      ],
+      [
+       "Botulinum antitoksini",
+       "Botulizm",
+       "Sağlık Bakanlığı aracılığıyla; UZEM ve il sağlık müdürlüğü"
+      ],
+      [
+       "BAL, DMSA (süksimer)",
+       "Arsenik, kurşun, cıva",
+       "Toksikoloji danışmasıyla"
+      ]
+     ],
+     "refs": [
+      "litfltox",
+      "uzem"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gerçek anlamda 'antidot' olan ilaç sayısı sınırlıdır; zehirlenmelerin büyük çoğunluğunda hasta yalnız iyi destek tedavisiyle iyileşir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hidroksokobalamin aslında B12 vitamininin bir formudur; siyanürü bağlayarak idrarla atılan zararsız siyanokobalamine dönüştürür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce destek tedavisi.",
+      "Nadir antidotlar: UZEM 114.",
+      "Dozu prospektüsle doğrula."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Antidot-zehir eşleştirmeleri: NAC-parasetamol, fomepizol-metanol/EG, hidroksokobalamin-siyanür, metilen mavisi-methemoglobin, desferrioksamin-demir, oktreotid-sülfonilüre, piridoksin-izoniazid.",
+      "Flumazenil ve fizostigmin TCA zehirlenmesinde kontrendikedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acil servisinde hangi antidotların bulunduğunu ve nerede durduğunu önceden öğren; eksikleri eczaneyle planla.",
+      "İzoniazid zehirlenmesinde nöbet benzodiazepine yanıt vermeyebilir; piridoksin ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Tüberküloz tedavisi alan 25 yaşında kadın, bilinmeyen sayıda izoniazid tablet almış. Tekrarlayan nöbet, diazepama yanıtsız, pH 6,95.",
+     "question": "Antidot?",
+     "answer": "Piridoksin: alınan miktar bilinmediği için 5 g IV (nöbet sürüyorsa tekrarlanabilir); benzodiazepinle birlikte. Asidoz için destek, havayolu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "uzem",
+   "title": "Ulusal Zehir Danışma Merkezi (UZEM), 114",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: General approach to drug poisoning in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=antidote%20poisoning"
+  }
+ ]
+}

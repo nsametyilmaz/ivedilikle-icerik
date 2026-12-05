@@ -1,0 +1,259 @@
+{
+ "id": "tca",
+ "title": "Trisiklik antidepresan (TCA) zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + toksikoloji derlemeleri",
+ "summary": [
+  "Ölümcül olabilir; belirtiler ilk 6 saatte hızla gelişir.",
+  "EKG: QRS > 100 ms (nöbet riski), > 160 ms (ventriküler aritmi riski); aVR'de R > 3 mm.",
+  "Sodyum bikarbonat: QRS genişliği, aritmi veya hipotansiyonda 1-2 mEq/kg bolus, tekrarla; hedef kan pH 7,50-7,55.",
+  "Nöbette benzodiazepin; fenitoin kullanma.",
+  "Entübe edilirse hiperventile et (asidoz kardiyotoksisiteyi artırır)."
+ ],
+ "sections": [
+  {
+   "key": "ekg",
+   "title": "Klinik ve EKG",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Hızlı sodyum kanal blokajı",
+       "QRS genişlemesi, ventriküler taşikardi, hipotansiyon"
+      ],
+      [
+       "Antikolinerjik",
+       "Taşikardi, deliryum, midriyazis, retansiyon"
+      ],
+      [
+       "Alfa-1 blokajı",
+       "Hipotansiyon"
+      ],
+      [
+       "GABA-A antagonizması",
+       "Nöbet"
+      ],
+      [
+       "Potasyum kanal blokajı",
+       "QT uzaması"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "QRS > 100 ms nöbet, > 160 ms ventriküler aritmi riskini öngörür.",
+      "aVR'de terminal R dalgası > 3 mm veya R/S > 0,7.",
+      "Sinüs taşikardisi en sık bulgudur.",
+      "Asemptomatik ve EKG normal kalan hasta 6 saat izlemden sonra tıbbi açıdan güvenli kabul edilebilir."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "TCA zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Monitör, EKG, kan gazı, damar yolu"
+      },
+      {
+       "kind": "decision",
+       "text": "QRS > 100 ms, aritmi veya hipotansiyon?",
+       "yes": "Sodyum bikarbonat %8,4: 1-2 mEq/kg IV bolus, QRS daralana kadar 3-5 dakikada bir tekrarla",
+       "no": "Gözlem ve seri EKG"
+      },
+      {
+       "kind": "step",
+       "text": "Hedef pH 7,50-7,55; potasyumu izle"
+      },
+      {
+       "kind": "step",
+       "text": "Nöbet: benzodiazepin (fenitoin yok)"
+      },
+      {
+       "kind": "step",
+       "text": "Entübasyon gerekirse: önce bikarbonat, sonra hiperventilasyon (PaCO2 30-35)"
+      },
+      {
+       "kind": "decision",
+       "text": "Dirençli aritmi veya hipotansiyon?",
+       "yes": "Hipertonik salin, noradrenalin, lipid emülsiyon (kurtarma), lidokain; ECMO merkezi",
+       "no": "Yoğun bakım izlemi"
+      },
+      {
+       "kind": "end",
+       "text": "QRS normalleşip 12-24 saat stabilse bikarbonatı azaltarak kes"
+      }
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "bikarb",
+     "title": "Sodyum bikarbonat bolus",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Vücut ağırlığı",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "1 mEq/kg",
+       "expr": "kg",
+       "unit": "mEq (= mL %8,4)",
+       "decimals": 0
+      },
+      {
+       "label": "2 mEq/kg",
+       "expr": "2*kg",
+       "unit": "mEq (= mL %8,4)",
+       "decimals": 0
+      }
+     ],
+     "note": "%8,4 sodyum bikarbonatın 1 mL'si 1 mEq içerir. Çocukta %4,2'ye seyrelt [T]."
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Fizostigmin ve flumazenil TCA zehirlenmesinde kullanılmaz (nöbet ve aritmi riski). Sınıf IA ve IC antiaritmikler kontrendikedir.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Amitriptilin ve dosulepin (dotiepin) TCA'lar içinde en ölümcül olanlardır; İngiltere'de dosulepin bu nedenle büyük ölçüde kullanımdan kalktı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bikarbonatın etkisi hem alkalemiye hem de sodyum yüküne bağlıdır: sodyum kanal blokajını aşmak için yüksek sodyum gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "QRS > 100 = bikarbonat.",
+      "aVR'de R > 3 mm.",
+      "Nöbette benzodiazepin.",
+      "Entübe hastayı hiperventile et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "QRS > 100 ms nöbet, > 160 ms ventriküler aritmi riskini öngörür (Boehnert ve Lovejoy).",
+      "TCA zehirlenmesinde kontrendike: fizostigmin, flumazenil, sınıf IA/IC antiaritmik, fenitoin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Bikarbonat bolusundan sonra EKG'yi tekrarla; QRS daralması tanıyı ve tedavinin etkisini destekler.",
+      "Hipotansiyonda noradrenalin ilk tercih vazopressördür.",
+      "Bilinci bozulmakta olan hastaya aktif kömürü havayolunu korumadan verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında kadın, amitriptilin 2 g almış. GKS 9, nabız 128/dk, KB 80/50, QRS 150 ms, aVR'de belirgin R.",
+     "question": "İlk tedavi?",
+     "answer": "Sodyum bikarbonat 100 mEq IV bolus, QRS'ye göre tekrar; entübasyon (önce bikarbonat), hiperventilasyon, noradrenalin, nöbet için benzodiazepin; yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Tricyclic antidepressant poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tricyclic%20antidepressant%20poisoning"
+  }
+ ]
+}

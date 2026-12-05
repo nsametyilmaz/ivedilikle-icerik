@@ -1,0 +1,221 @@
+{
+ "id": "karbon-monoksit",
+ "title": "Karbon monoksit zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP klinik politika 2017",
+ "summary": [
+  "Kış aylarında soba, şofben ve jeneratör kaynaklı; aynı evden birden fazla kişide baş ağrısı, bulantı, baş dönmesi tipik.",
+  "Nabız oksimetresi yanıltıcıdır (normal görünür); COHb'yi kan gazında CO-oksimetri ile ölç. Noninvaziv CO ölçümü tanı için kullanılmaz.",
+  "Tedavi: hemen %100 oksijen (rezervuarlı maske 15 L/dk); COHb yarılanma süresini yaklaşık 5 saatten 1 saate düşürür.",
+  "Hiperbarik oksijen (HBO) ağır olguda düşünülür: bilinç kaybı, nörolojik bulgu, kardiyak iskemi, ağır asidoz, yüksek COHb, gebelik.",
+  "Orta-ağır zehirlenmede EKG ve troponin: miyokard hasarı kötü prognozla ilişkili."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "Baş ağrısı, bulantı, baş dönmesi, halsizlik ('grip benzeri', ev halkında benzer şikâyet)"
+      ],
+      [
+       "Orta-ağır",
+       "Konfüzyon, senkop, nöbet, koma, göğüs ağrısı, aritmi, laktik asidoz"
+      ],
+      [
+       "Geç",
+       "Gecikmiş nöropsikiyatrik sekel: 2-40 gün sonra bilişsel bozukluk, kişilik değişikliği, parkinsonizm"
+      ],
+      [
+       "COHb",
+       "Sigara içmeyende normal < %3, içende %10'a kadar. COHb düzeyi ağırlık ve prognozla iyi korele değildir"
+      ]
+     ],
+     "refs": [
+      "acepco",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Yangından kurtarılan hastada CO ile birlikte siyanür zehirlenmesini düşün: laktat > 8 mmol/L, açıklanamayan şok veya asidoz.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Karbon monoksit zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kaynaktan uzaklaştır, %100 oksijen (rezervuarlı maske veya entübe ise FiO2 1,0)"
+      },
+      {
+       "kind": "step",
+       "text": "Kan gazı (COHb, laktat), EKG, troponin; gebelik testi"
+      },
+      {
+       "kind": "decision",
+       "text": "Ağır zehirlenme? (bilinç kaybı, nörolojik bulgu, kardiyak iskemi, ağır asidoz, COHb > %25, gebelikte > %15)",
+       "yes": "HBO merkezine danış (UZEM 114 veya en yakın merkez); transfer güvenliyse HBO",
+       "no": "Normobarik %100 oksijen en az 6 saat veya belirtiler geçip COHb < %3 olana kadar"
+      },
+      {
+       "kind": "end",
+       "text": "Taburculukta geç nörolojik sekel için bilgilendir ve kaynak (soba, baca) güvenliğini sağla"
+      }
+     ],
+     "refs": [
+      "acepco",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ACEP politikasına göre HBO'nun uzun dönem nörobilişsel sonuçlar açısından normobarik oksijene üstünlüğü kesin değildir; HBO veya yüksek akışlı normobarik oksijen kullanılmalıdır (Düzey B). HBO endikasyon ölçütleri merkezler arasında değişir [T].",
+     "refs": [
+      "acepco"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karbon monoksitin hemoglobine afinitesi oksijenden yaklaşık 200-250 kat fazladır; ayrıca oksijen-hemoglobin disosiasyon eğrisini sola kaydırır ve mitokondride sitokrom oksidazı inhibe eder."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kiraz kırmızısı cilt ders kitaplarında yer alır ama yaşayan hastalarda nadiren görülür; daha çok postmortem bulgudur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fetal hemoglobin CO'ya daha yüksek afiniteyle bağlanır; anne iyi görünse bile fetüs ağır etkilenebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "SpO2 yanıltır, CO-oksimetri.",
+      "%100 oksijen hemen.",
+      "Ağırsa HBO danış.",
+      "Yangında siyanürü unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "COHb yarılanma süresi: oda havasında 4-6 saat, %100 oksijende 60-90 dakika, HBO'da yaklaşık 20-30 dakika.",
+      "Beyin görüntülemesinde bilateral globus pallidus lezyonu tipiktir.",
+      "Gecikmiş nöropsikiyatrik sekel günler-haftalar sonra ortaya çıkabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kışın aynı aileden birkaç kişi 'gıda zehirlenmesi' veya 'grip' ile gelirse CO düşün; venöz kan gazı COHb için yeterlidir.",
+      "Hastayı evine göndermeden önce kaynağın kontrol edildiğinden emin ol; aynı ortama dönen hasta yeniden zehirlenir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Aynı evden 3 kişi; sobayla ısınıyorlar. Anne (gebe, 24 hafta) baş ağrısı ve bulantı, COHb %18. Baba kısa süre bilinç kaybı geçirmiş, COHb %22.",
+     "question": "HBO kime?",
+     "answer": "Baba (bilinç kaybı) ve gebe anne (COHb > %15) için HBO merkezine danış. Hepsine %100 oksijen, EKG ve troponin; obstetrik değerlendirme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepco",
+   "title": "Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with acute carbon monoxide poisoning",
+   "authors": "ACEP Clinical Policies Subcommittee",
+   "journal": "Ann Emerg Med. 2017;69(1):98-107",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://acep.org/patient-care/clinical-policies/carbon-monoxide-poisoning"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Carbon monoxide poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=carbon%20monoxide%20poisoning"
+  }
+ ]
+}

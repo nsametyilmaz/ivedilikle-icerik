@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1486,175 +1486,320 @@
    "id": "genel-zehirli-hasta-yaklasimi-ve-toksidromlar",
    "title": "Genel zehirli hasta yaklaşımı ve toksidromlar",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Önce hasta, sonra zehir: havayolu, solunum, dolaşım, glukoz, ısı.",
+   "kind": "topic"
   },
   {
    "id": "aktif-komur-ve-dekontaminasyon",
    "title": "Aktif kömür ve dekontaminasyon",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Dekontaminasyon rutin değildir; fayda-risk değerlendirmesiyle seçilmiş hastaya uygulanır.",
+   "kind": "topic"
   },
   {
    "id": "parasetamol",
-   "title": "Parasetamol",
+   "title": "Parasetamol zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Tek seferlik alımda 4. saat (4-24 saat arası) düzeyi Rumack-Matthew nomogramına yerleştir; tedavi çizgisinin üstü = N-asetilsistein (NAC).",
+   "kind": "topic"
   },
   {
    "id": "salisilat",
-   "title": "Salisilat",
+   "title": "Salisilat zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Klasik tablo: kulak çınlaması, bulantı-kusma, hiperpne ve takipne; karışık solunumsal alkaloz + metabolik asidoz.",
+   "kind": "topic"
   },
   {
    "id": "tca",
-   "title": "TCA",
+   "title": "Trisiklik antidepresan (TCA) zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Ölümcül olabilir; belirtiler ilk 6 saatte hızla gelişir.",
+   "kind": "topic"
   },
   {
    "id": "beta-bloker-ve-kkb",
-   "title": "Beta-bloker ve KKB",
+   "title": "Beta-bloker ve kalsiyum kanal blokeri zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Bradikardi + hipotansiyon; KKB'de hiperglisemi (insülin salınımı baskılanır) ağırlığın göstergesidir.",
+   "kind": "topic"
   },
   {
    "id": "digoksin",
-   "title": "Digoksin",
+   "title": "Digoksin zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Akut zehirlenmede hiperkalemi (> 5,0-5,5 mmol/L) ağırlık göstergesidir; kronik zehirlenme genellikle yaşlı, böbrek yetmezliği ve hipokalemi ile birliktedir.",
+   "kind": "topic"
   },
   {
    "id": "lityum",
-   "title": "Lityum",
+   "title": "Lityum zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Üç tip: akut (tedavi almayan kişide), kronik (en sık ve en tehlikeli), kronik üzerine akut.",
+   "kind": "topic"
   },
   {
    "id": "antipsikotik-ve-serotonin-sendromu",
-   "title": "Antipsikotik ve serotonin sendromu",
+   "title": "Antipsikotik zehirlenmesi ve serotonin sendromu",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Antipsikotik zehirlenmesi: sedasyon, hipotansiyon (alfa blokajı), taşikardi, QT uzaması; bazılarında antikolinerjik bulgular (ketiyapin, olanzapin, klozapin).",
+   "kind": "topic"
   },
   {
    "id": "nms",
-   "title": "NMS",
+   "title": "Nöroleptik malign sendrom (NMS)",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Dopamin antagonisti (antipsikotik, metoklopramid) başlanması veya doz artışından sonra günler içinde; dopaminerjik ilacın aniden kesilmesiyle de olur.",
+   "kind": "topic"
   },
   {
    "id": "opioid",
-   "title": "Opioid",
+   "title": "Opioid zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Üçlü: bilinç azalması, solunum depresyonu (sayı < 12/dk), miyozis. Önce ventilasyon (balon-maske).",
+   "kind": "topic"
   },
   {
    "id": "benzodiazepin",
-   "title": "Benzodiazepin",
+   "title": "Benzodiazepin zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Tek başına alımda genellikle iyi seyirli: bilinç azalması, vital bulgular görece korunur.",
+   "kind": "topic"
   },
   {
    "id": "alkol-ve-yoksunluk",
-   "title": "Alkol ve yoksunluk",
+   "title": "Alkol zehirlenmesi ve yoksunluk",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Akut sarhoşlukta hipoglisemi, kafa travması, aspirasyon, hipotermi ve eşlik eden zehirlenmeyi atlama.",
+   "kind": "topic"
   },
   {
    "id": "toksik-alkoller-metanol-etilen-glikol",
-   "title": "Toksik alkoller (metanol, etilen glikol)",
+   "title": "Toksik alkoller: metanol ve etilen glikol",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Metanol: sahte içki, kolonya, cam suyu; görme bozukluğu ('kar fırtınası'), ağır asidoz. Türkiye'de sahte alkol kaynaklı toplu zehirlenmeler sık.",
+   "kind": "topic"
   },
   {
    "id": "karbon-monoksit",
-   "title": "Karbon monoksit",
+   "title": "Karbon monoksit zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kış aylarında soba, şofben ve jeneratör kaynaklı; aynı evden birden fazla kişide baş ağrısı, bulantı, baş dönmesi tipik.",
+   "kind": "topic"
   },
   {
    "id": "siyanur",
-   "title": "Siyanür",
+   "title": "Siyanür zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kaynaklar: kapalı alan yangını (plastik, yün), endüstri (galvanizleme, kuyumculuk), nitroprusid, bazı çekirdekler (amigdalin).",
+   "kind": "topic"
   },
   {
    "id": "organofosfat",
-   "title": "Organofosfat",
+   "title": "Organofosfat ve karbamat zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Tarım ilaçları; kolinesteraz inhibisyonu ile muskarinik, nikotinik ve santral bulgular.",
+   "kind": "topic"
   },
   {
    "id": "demir",
-   "title": "Demir",
+   "title": "Demir zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Toksisite elemental demire göre hesaplanır: < 20 mg/kg genellikle belirtisiz, 20-60 mg/kg GİS belirtileri, > 60 mg/kg sistemik toksisite.",
+   "kind": "topic"
   },
   {
    "id": "sulfonilure",
-   "title": "Sülfonilüre",
+   "title": "Sülfonilüre zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hipoglisemi saatler sonra (16-24 saate kadar) başlayabilir ve uzun sürer.",
+   "kind": "topic"
   },
   {
    "id": "kostik-madde",
-   "title": "Kostik madde",
+   "title": "Kostik madde yutulması",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Alkaliler (lavabo açıcı, sodyum hidroksit) likefaksiyon nekrozuyla derin özofagus hasarı; asitler (kireç çözücü, tuz ruhu) koagülasyon nekrozu, mide hasarı.",
+   "kind": "topic"
   },
   {
    "id": "mantar-zehirlenmesi",
    "title": "Mantar zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "En önemli soru belirtilerin başlama zamanı: < 6 saat genellikle iyi seyirli, ≥ 6 saat (özellikle 6-24 saat) amatoksin (Amanita phalloides) olasılığı.",
+   "kind": "topic"
   },
   {
    "id": "deli-bal",
-   "title": "Deli bal",
+   "title": "Deli bal (grayanotoksin) zehirlenmesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Doğu Karadeniz'de Rhododendron (orman gülü) çiçeklerinden yapılan baldaki grayanotoksin.",
+   "kind": "topic"
   },
   {
    "id": "uyaricilar-kokain-amfetamin",
-   "title": "Uyarıcılar (kokain, amfetamin)",
+   "title": "Uyarıcılar: kokain, amfetamin, MDMA",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Sempatomimetik toksidrom: ajitasyon, taşikardi, hipertansiyon, midriyazis, terleme, hipertermi, nöbet.",
+   "kind": "topic"
   },
   {
    "id": "sentetik-kannabinoidler",
    "title": "Sentetik kannabinoidler",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Türkiye'de 'bonzai', 'jamaika' gibi adlarla satılan bitki karışımlarına püskürtülmüş sentetik kannabinoid reseptör agonistleri.",
+   "kind": "topic"
   },
   {
    "id": "methemoglobinemi",
    "title": "Methemoglobinemi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Nabız oksimetresi %85 civarında takılır ve oksijene yanıt vermez; PaO2 normaldir ('satürasyon açığı').",
+   "kind": "topic"
   },
   {
    "id": "yilan-ve-akrep-sokmasi",
    "title": "Yılan ve akrep sokması",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Türkiye'deki zehirli yılanların çoğu engerek (Viperidae) ailesindendir: yerel şişlik, ağrı, ekimoz, koagülopati ve şok.",
+   "kind": "topic"
   },
   {
    "id": "ari-sokmasi",
-   "title": "Arı sokması",
+   "title": "Arı ve eşek arısı sokması",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "En sık ve en tehlikeli sonuç anafilaksidir: adrenalin 0,5 mg IM (çocukta 0,01 mg/kg, en çok 0,5 mg).",
+   "kind": "topic"
   },
   {
    "id": "lipid-emulsiyon-tedavisi",
-   "title": "Lipid emulsiyon tedavisi",
+   "title": "Lipid emülsiyon tedavisi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kesin endikasyon: lokal anestezik sistemik toksisitesi (LAST), özellikle bupivakain.",
+   "kind": "topic"
   },
   {
    "id": "antidot-listesi",
    "title": "Antidot listesi",
    "chapter": "toksikoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Antidot zehirlenme tedavisinin yalnız bir parçasıdır; önce destek tedavisi.",
+   "kind": "topic"
   },
   {
    "id": "hipotermi",
@@ -3228,6 +3373,209 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-antidot-listesi-v1",
+   "date": "2026-12-05",
+   "topicId": "antidot-listesi",
+   "title": "Antidot listesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-lipid-emulsiyon-tedavisi-v1",
+   "date": "2026-12-05",
+   "topicId": "lipid-emulsiyon-tedavisi",
+   "title": "Lipid emülsiyon tedavisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ari-sokmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "ari-sokmasi",
+   "title": "Arı ve eşek arısı sokması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yilan-ve-akrep-sokmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "yilan-ve-akrep-sokmasi",
+   "title": "Yılan ve akrep sokması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-methemoglobinemi-v1",
+   "date": "2026-12-05",
+   "topicId": "methemoglobinemi",
+   "title": "Methemoglobinemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sentetik-kannabinoidler-v1",
+   "date": "2026-12-05",
+   "topicId": "sentetik-kannabinoidler",
+   "title": "Sentetik kannabinoidler eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-uyaricilar-kokain-amfetamin-v1",
+   "date": "2026-12-05",
+   "topicId": "uyaricilar-kokain-amfetamin",
+   "title": "Uyarıcılar: kokain, amfetamin, MDMA eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-deli-bal-v1",
+   "date": "2026-12-05",
+   "topicId": "deli-bal",
+   "title": "Deli bal (grayanotoksin) zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-mantar-zehirlenmesi-v1",
+   "date": "2026-12-05",
+   "topicId": "mantar-zehirlenmesi",
+   "title": "Mantar zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kostik-madde-v1",
+   "date": "2026-12-05",
+   "topicId": "kostik-madde",
+   "title": "Kostik madde yutulması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sulfonilure-v1",
+   "date": "2026-12-05",
+   "topicId": "sulfonilure",
+   "title": "Sülfonilüre zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-demir-v1",
+   "date": "2026-12-05",
+   "topicId": "demir",
+   "title": "Demir zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-organofosfat-v1",
+   "date": "2026-12-05",
+   "topicId": "organofosfat",
+   "title": "Organofosfat ve karbamat zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-siyanur-v1",
+   "date": "2026-12-05",
+   "topicId": "siyanur",
+   "title": "Siyanür zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-karbon-monoksit-v1",
+   "date": "2026-12-05",
+   "topicId": "karbon-monoksit",
+   "title": "Karbon monoksit zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-toksik-alkoller-metanol-etilen-glikol-v1",
+   "date": "2026-12-05",
+   "topicId": "toksik-alkoller-metanol-etilen-glikol",
+   "title": "Toksik alkoller: metanol ve etilen glikol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-alkol-ve-yoksunluk-v1",
+   "date": "2026-12-05",
+   "topicId": "alkol-ve-yoksunluk",
+   "title": "Alkol zehirlenmesi ve yoksunluk eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-benzodiazepin-v1",
+   "date": "2026-12-05",
+   "topicId": "benzodiazepin",
+   "title": "Benzodiazepin zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-opioid-v1",
+   "date": "2026-12-05",
+   "topicId": "opioid",
+   "title": "Opioid zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-nms-v1",
+   "date": "2026-12-05",
+   "topicId": "nms",
+   "title": "Nöroleptik malign sendrom (NMS) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-antipsikotik-ve-serotonin-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "antipsikotik-ve-serotonin-sendromu",
+   "title": "Antipsikotik zehirlenmesi ve serotonin sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-lityum-v1",
+   "date": "2026-12-05",
+   "topicId": "lityum",
+   "title": "Lityum zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-digoksin-v1",
+   "date": "2026-12-05",
+   "topicId": "digoksin",
+   "title": "Digoksin zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-beta-bloker-ve-kkb-v1",
+   "date": "2026-12-05",
+   "topicId": "beta-bloker-ve-kkb",
+   "title": "Beta-bloker ve kalsiyum kanal blokeri zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tca-v1",
+   "date": "2026-12-05",
+   "topicId": "tca",
+   "title": "Trisiklik antidepresan (TCA) zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-salisilat-v1",
+   "date": "2026-12-05",
+   "topicId": "salisilat",
+   "title": "Salisilat zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-parasetamol-v1",
+   "date": "2026-12-05",
+   "topicId": "parasetamol",
+   "title": "Parasetamol zehirlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-aktif-komur-ve-dekontaminasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "aktif-komur-ve-dekontaminasyon",
+   "title": "Aktif kömür ve dekontaminasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-genel-zehirli-hasta-yaklasimi-ve-toksidromlar-v1",
+   "date": "2026-12-05",
+   "topicId": "genel-zehirli-hasta-yaklasimi-ve-toksidromlar",
+   "title": "Genel zehirli hasta yaklaşımı ve toksidromlar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ust-solunum-yolu-obstruksiyonu-v1",
    "date": "2026-12-05",

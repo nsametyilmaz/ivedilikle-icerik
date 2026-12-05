@@ -1,0 +1,203 @@
+{
+ "id": "uyaricilar-kokain-amfetamin",
+ "title": "Uyarıcılar: kokain, amfetamin, MDMA",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + AHA kokain bildirisi 2008",
+ "summary": [
+  "Sempatomimetik toksidrom: ajitasyon, taşikardi, hipertansiyon, midriyazis, terleme, hipertermi, nöbet.",
+  "İlk tedavi benzodiazepindir: ajitasyon, taşikardi, hipertansiyon ve göğüs ağrısının çoğu buna yanıt verir.",
+  "Hipertermi (> 40 °C) ölümcüldür: hızlı soğutma, sedasyon, gerekirse paralizi ve entübasyon. Antipiretik etkisizdir.",
+  "Kokain göğüs ağrısı: benzodiazepin, aspirin, nitrat; STEMI'de PKG. Akut dönemde beta-bloker tartışmalıdır.",
+  "MDMA: hiponatremi (ADH + aşırı su içme), serotonin sendromu, hipertermi."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sorun",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Ajitasyon",
+       "Diazepam 10 mg IV (5 dakikada bir tekrar) veya midazolam 5-10 mg IM; dirençlide ketamin veya propofol, entübasyon"
+      ],
+      [
+       "Hipertermi",
+       "Buzlu su ile soğutma, sedasyon; > 41 °C ve rijiditede nondepolarizan paralizi + entübasyon"
+      ],
+      [
+       "Hipertansiyon",
+       "Benzodiazepin; dirençlide nitrat veya fentolamin, kalsiyum kanal blokeri"
+      ],
+      [
+       "Göğüs ağrısı (kokain)",
+       "Benzodiazepin, aspirin, nitrogliserin; EKG ve troponin; STEMI'de PKG"
+      ],
+      [
+       "Geniş QRS (kokain, sodyum kanal blokajı)",
+       "Sodyum bikarbonat 1-2 mEq/kg"
+      ],
+      [
+       "Nöbet",
+       "Benzodiazepin"
+      ],
+      [
+       "Hiponatremi (MDMA), nöbet veya bilinç bozukluğu",
+       "%3 NaCl 100-150 mL bolus"
+      ]
+     ],
+     "refs": [
+      "ahacocaine",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "AHA'nın 2008 bildirisi akut kokain zehirlenmesinde beta-blokerden kaçınmayı önermişti (karşılanmamış alfa etkisi teorisi). Sonraki gözlemsel çalışmalar zararı tutarlı biçimde göstermedi; yine de acil serviste önce benzodiazepin ve nitrat kullanmak, beta-blokeri ise karma alfa-beta blokeri (labetalol veya karvedilol) olarak ve dikkatle düşünmek yaygın yaklaşımdır [T].",
+     "refs": [
+      "ahacocaine"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Paketçi (body packer): paket yırtılması belirtilerinde (sempatomimetik toksidrom) acil cerrahi; asemptomatikte tüm barsak irigasyonu ve izlem.",
+      "Kokain ve alkol birlikte alındığında karaciğerde kokaetilen oluşur; daha uzun etkili ve daha kardiyotoksiktir.",
+      "Rabdomiyoliz, akut böbrek hasarı, aort diseksiyonu, inme, subaraknoid kanama, pnömotoraks (inhalasyon) ve barsak iskemisi akılda tutulmalı."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kokain hem sempatomimetik (katekolamin geri alım inhibisyonu) hem de sınıf I antiaritmik gibi sodyum kanal blokeri etkisi gösterir; bu yüzden geniş QRS'li taşikardi yapabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ölümcül sonuçlanan uyarıcı zehirlenmelerinde en güçlü kötü prognoz belirteci hipertermidir; erken ve agresif soğutma hayat kurtarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce benzodiazepin.",
+      "Hipertermiyi agresif soğut.",
+      "Kokain + geniş QRS = bikarbonat.",
+      "MDMA: hiponatremi ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kokaine bağlı göğüs ağrısında ilk basamak benzodiazepin ve nitrattır.",
+      "MDMA serotonerjiktir; serotonin sendromu ve hiponatremi yapar.",
+      "Sempatomimetik toksidromda cilt terli, antikolinerjikte kuru."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Fiziksel kısıtlama tek başına yapıldığında hasta kısıtlamaya karşı kasılır ve ısı üretimi artar; hemen ardından kimyasal sedasyon yap.",
+      "Ajite hastada glukoz, oksijenasyon ve kafa travmasını atlama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında erkek, gece kulübünden getirilmiş. Ajite, ateş 41,2 °C, nabız 160/dk, KB 190/110, terli, midriyazis. CK 12.000.",
+     "question": "Tedavi?",
+     "answer": "Sempatomimetik toksidrom + ağır hipertermi. Benzodiazepin IV, buzlu su ile hızlı soğutma; ajitasyon ve rijidite sürerse paralizi ve entübasyon; sıvı, rabdomiyoliz takibi, sodyum ve EKG."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ahacocaine",
+   "title": "Management of cocaine-associated chest pain and myocardial infarction: AHA scientific statement",
+   "authors": "McCord J, et al.",
+   "journal": "Circulation. 2008;117(14):1897-1907",
+   "year": 2008,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McCord+cocaine-associated+chest+pain+scientific+statement+2008"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Cocaine: Acute intoxication",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cocaine%20acute%20intoxication"
+  }
+ ]
+}

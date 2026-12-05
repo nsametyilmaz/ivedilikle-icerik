@@ -1,0 +1,243 @@
+{
+ "id": "beta-bloker-ve-kkb",
+ "title": "Beta-bloker ve kalsiyum kanal blokeri zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "KKB uzlaşı raporu 2017 + LITFL",
+ "summary": [
+  "Bradikardi + hipotansiyon; KKB'de hiperglisemi (insülin salınımı baskılanır) ağırlığın göstergesidir.",
+  "Kalsiyum (glukonat veya klorür), atropin, sıvı ilk adımlar.",
+  "Yüksek doz insülin + dekstroz (HİET) ilk sıra tedavilerdendir: 1 U/kg bolus, 1 U/kg/saat infüzyon, gerekirse 10 U/kg/saate kadar.",
+  "Vazopressör (noradrenalin, adrenalin) ve gerekirse pacing; dirençli şokta lipid emülsiyon ve VA-ECMO.",
+  "Yavaş salınımlı formda belirtiler 12-24 saate kadar gecikebilir: en az 24 saat izle."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "KKB veya beta-bloker zehirlenmesi (şok)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Monitör, EKG, glukoz, potasyum, kan gazı"
+      },
+      {
+       "kind": "step",
+       "text": "Sıvı bolusu (dikkatli), atropin 0,5-1 mg IV"
+      },
+      {
+       "kind": "step",
+       "text": "Kalsiyum: %10 kalsiyum glukonat 30 mL veya %10 kalsiyum klorür 10 mL (santral yol), tekrarlanabilir"
+      },
+      {
+       "kind": "step",
+       "text": "Yüksek doz insülin: 1 U/kg bolus + dekstroz 25 g; infüzyon 1 U/kg/saat, 10-15 dakikada bir artırarak en çok 10 U/kg/saat; glukozu 15-30 dakikada bir, potasyumu saatlik izle"
+      },
+      {
+       "kind": "step",
+       "text": "Vazopressör: noradrenalin veya adrenalin (kontraktilite ve kalp hızı için)"
+      },
+      {
+       "kind": "step",
+       "text": "Beta-blokerde glukagon 5 mg IV (0,05 mg/kg), sonra 1-5 mg/saat (bulantı-kusma sık)"
+      },
+      {
+       "kind": "decision",
+       "text": "Dirençli şok?",
+       "yes": "Lipid emülsiyon (lipofilik ajan), pacing, VA-ECMO merkezi ile iletişim",
+       "no": "Yoğun bakım izlemi"
+      },
+      {
+       "kind": "end",
+       "text": "Yavaş salınımlı formda en az 24 saat izlem"
+      }
+     ],
+     "refs": [
+      "ccb17",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "KKB uzlaşı raporu (2017) önerileri",
+      ""
+     ],
+     "rows": [
+      [
+       "Birinci basamak",
+       "IV kalsiyum, yüksek doz insülin (kalp fonksiyonu bozuksa), noradrenalin veya adrenalin, atropin (bradikardide)"
+      ],
+      [
+       "Dirençli şok",
+       "Yüksek doz insülin artırımı, lipid emülsiyon, pacing (bradikardide), VA-ECMO (kardiyojenik şokta)"
+      ],
+      [
+       "Önerilmeyen",
+       "Rutin glukagon ve 4-aminopiridin (kanıt yetersiz)"
+      ]
+     ],
+     "refs": [
+      "ccb17"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "hiet",
+     "title": "Yüksek doz insülin (HİET)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Vücut ağırlığı",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bolus (1 U/kg)",
+       "expr": "kg",
+       "unit": "U",
+       "decimals": 0
+      },
+      {
+       "label": "Başlangıç infüzyonu (1 U/kg/saat)",
+       "expr": "kg",
+       "unit": "U/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Üst sınır (10 U/kg/saat)",
+       "expr": "10*kg",
+       "unit": "U/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Glukoz < 250 mg/dL ise bolusla birlikte 25 g dekstroz ver ve %10-50 dekstroz infüzyonu başlat. Etki 15-45 dakikada başlar; erken başla."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yüksek doz insülin, strese girmiş miyokardın yağ asidi yerine glukoz kullanmasına yardım ederek kontraktiliteyi artırır; etkisi vazopressörlerden farklı olarak kalbin enerji kullanımına yöneliktir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Propranolol aynı zamanda sodyum kanal blokeri olduğu için QRS genişlemesi ve nöbet yapabilir; sotalol ise QT uzaması ve torsades de pointes yapar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kalsiyum, atropin, insülin.",
+      "İnsülin: 1 U/kg bolus + 1 U/kg/saat.",
+      "Glukoz ve potasyumu sık izle.",
+      "Yavaş salınımlı: 24 saat izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "KKB zehirlenmesinde hiperglisemi ağırlıkla ilişkilidir; beta-bloker zehirlenmesinde ise hipoglisemi görülebilir.",
+      "Dihidropiridinler (amlodipin) vazodilatasyon ve refleks taşikardi, non-dihidropiridinler (verapamil, diltiazem) bradikardi yapar; ağır zehirlenmede seçicilik kaybolur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalsiyum klorür periferik yoldan dokuya zarar verebilir; periferik yolda glukonat tercih et.",
+      "Yüksek doz insülin sırasında hipoglisemi ve hipokalemi en sık komplikasyonlardır; ayrı bir hemşire veya protokol ile izle.",
+      "Amlodipin zehirlenmesinde nonkardiyojenik pulmoner ödem gelişebilir; sıvıyı kısıtlı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında erkek, 2,4 g yavaş salınımlı verapamil almış (3 saat önce). Nabız 38/dk, KB 70/40, glukoz 290 mg/dL.",
+     "question": "Tedavi?",
+     "answer": "Atropin, kalsiyum glukonat 30 mL, yüksek doz insülin 70 U bolus + 70 U/saat (dekstroz ve potasyum izlemi), noradrenalin. Tüm barsak irigasyonu düşünülebilir. Dirençli şokta pacing, lipid emülsiyon ve ECMO."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ccb17",
+   "title": "Experts consensus recommendations for the management of calcium channel blocker poisoning in adults",
+   "authors": "St-Onge M, et al.",
+   "journal": "Crit Care Med. 2017;45(3):e306-e315",
+   "year": 2017,
+   "type": "consensus",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27749343/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Calcium channel blocker poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=calcium%20channel%20blocker%20poisoning"
+  }
+ ]
+}

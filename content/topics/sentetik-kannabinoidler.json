@@ -1,0 +1,183 @@
+{
+ "id": "sentetik-kannabinoidler",
+ "title": "Sentetik kannabinoidler",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Türkiye'de 'bonzai', 'jamaika' gibi adlarla satılan bitki karışımlarına püskürtülmüş sentetik kannabinoid reseptör agonistleri.",
+  "Esrardan çok daha güçlü ve öngörülemez: ajitasyon, psikoz, nöbet, taşikardi, bradikardi, hipokalemi, akut böbrek hasarı, miyokard iskemisi.",
+  "Rutin idrar uyuşturucu taramasında genellikle saptanmaz.",
+  "Tedavi destekleyici: benzodiazepin, sıvı, elektrolit, EKG ve troponin.",
+  "Kannabinoid hiperemezis sendromu: döngüsel kusma, sıcak duşla rahatlama; haloperidol ve topikal kapsaisin işe yarayabilir."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sistem",
+      "Bulgular",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Nörolojik",
+       "Ajitasyon, psikoz, bilinç bulanıklığı, koma, nöbet",
+       "Benzodiazepin; koma ve solunum depresyonunda havayolu"
+      ],
+      [
+       "Kardiyovasküler",
+       "Taşikardi veya bradikardi, hipertansiyon, aritmi, miyokard infarktüsü",
+       "EKG, troponin; kardiyoloji"
+      ],
+      [
+       "Metabolik",
+       "Hipokalemi, hiperglisemi, rabdomiyoliz",
+       "Elektrolit düzeltme, sıvı"
+      ],
+      [
+       "Böbrek",
+       "Akut böbrek hasarı",
+       "Sıvı, kreatinin takibi"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kannabinoid hiperemezis sendromu",
+      ""
+     ],
+     "rows": [
+      [
+       "Klinik",
+       "Uzun süreli esrar/kannabinoid kullanımı, döngüsel bulantı-kusma, karın ağrısı, sık sıcak duş alma"
+      ],
+      [
+       "Tedavi",
+       "Haloperidol 2,5-5 mg IV veya droperidol; topikal kapsaisin karın cildine; standart antiemetikler çoğu zaman etkisiz"
+      ],
+      [
+       "Kesin tedavi",
+       "Kullanımı bırakmak"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sentetik kannabinoidler esrardaki THC'nin aksine CB1 reseptörüne tam agonisttir ve yüzlerce kat daha güçlü olabilir; ayrıca esrarda bulunan ve psikozu dengeleyebilen kannabidiol (CBD) içermezler."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Üreticiler yasal düzenlemelerden kaçmak için molekülü sürekli değiştirdiğinden, her yeni seri farklı ve öngörülemez etkiler yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İdrar testinde çıkmaz.",
+      "Ajitasyon ve nöbet: benzodiazepin.",
+      "EKG, troponin, potasyum, kreatinin.",
+      "Hiperemezis: haloperidol, kapsaisin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sentetik kannabinoidler CB1 reseptöründe tam agonisttir.",
+      "Kannabinoid hiperemezis sendromunun tipik öyküsü sık sıcak duş almadır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Genç ve açıklanamayan nöbet, psikoz veya göğüs ağrısı ile gelen hastaya madde kullanımını sor; aile veya arkadaşlardan da öykü al.",
+      "Bilinç bozukluğunda hipoglisemi, kafa travması ve eşlik eden zehirlenmeleri dışla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "17 yaşında erkek, arkadaşlarıyla 'bonzai' içtikten sonra jeneralize nöbet. Postiktal, nabız 130/dk, K 2,9 mmol/L. İdrar uyuşturucu taraması negatif.",
+     "question": "Yaklaşım?",
+     "answer": "Sentetik kannabinoid zehirlenmesi (rutin tarama negatif olabilir). Benzodiazepin, potasyum replasmanı, EKG ve troponin, kreatinin; gözlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Synthetic cannabinoids: Acute intoxication",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=synthetic%20cannabinoids%20acute%20intoxication"
+  }
+ ]
+}

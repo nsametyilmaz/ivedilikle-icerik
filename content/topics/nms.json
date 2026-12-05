@@ -1,0 +1,234 @@
+{
+ "id": "nms",
+ "title": "Nöroleptik malign sendrom (NMS)",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Dopamin antagonisti (antipsikotik, metoklopramid) başlanması veya doz artışından sonra günler içinde; dopaminerjik ilacın aniden kesilmesiyle de olur.",
+  "Dört temel bulgu: hipertermi, kurşun boru rijidite, bilinç değişikliği, otonomik instabilite. CK belirgin yüksek.",
+  "Tedavi: ilacı kes, soğutma, sıvı (rabdomiyoliz), benzodiazepin.",
+  "Ağır olguda dantrolen ve bromokriptin; dirençli olguda elektrokonvülsif tedavi.",
+  "Serotonin sendromundan ayırt et: NMS'de bradirefleksi, yavaş başlangıç, klonus yok."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "NMS",
+      "Serotonin sendromu",
+      "Antikolinerjik",
+      "Malign hipertermi"
+     ],
+     "rows": [
+      [
+       "İlaç",
+       "Dopamin antagonisti",
+       "Serotonerjik",
+       "Antikolinerjik",
+       "Volatil anestezik, süksinilkolin"
+      ],
+      [
+       "Başlangıç",
+       "Günler",
+       "Saatler",
+       "Saatler",
+       "Dakikalar-saatler"
+      ],
+      [
+       "Kas",
+       "Kurşun boru rijidite, bradirefleksi",
+       "Klonus, hiperrefleksi",
+       "Normal",
+       "Rijidite (masseter)"
+      ],
+      [
+       "Pupil",
+       "Normal",
+       "Midriyazis",
+       "Midriyazis",
+       "Normal"
+      ],
+      [
+       "Cilt",
+       "Terli",
+       "Terli",
+       "Kuru",
+       "Terli"
+      ],
+      [
+       "Bağırsak",
+       "Normal veya azalmış",
+       "Artmış",
+       "Azalmış",
+       "Normal"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "Uygulama"
+     ],
+     "rows": [
+      [
+       "Genel",
+       "Antipsikotiği kes (dopaminerjik ilaç kesildiyse yeniden başla); soğutma, sıvı, elektrolit"
+      ],
+      [
+       "Benzodiazepin",
+       "Lorazepam 1-2 mg IV veya diazepam 5-10 mg IV, gerekirse tekrar"
+      ],
+      [
+       "Dantrolen",
+       "1-2,5 mg/kg IV, gerekirse tekrarlanır (günlük en çok 10 mg/kg) [T]"
+      ],
+      [
+       "Bromokriptin",
+       "2,5 mg PO/NG 8 saatte bir, gerekirse artırılır [T]"
+      ],
+      [
+       "Amantadin",
+       "100 mg PO 2x1 (alternatif)"
+      ],
+      [
+       "Dirençli",
+       "Elektrokonvülsif tedavi"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Rabdomiyoliz, akut böbrek hasarı, DİK ve aspirasyon başlıca ölüm nedenleridir. CK ve böbrek fonksiyonunu izle.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "NMS'nin büyük kısmı tedavinin ilk iki haftasında gelişir; yeniden antipsikotik başlanacaksa en az 2 hafta beklemek ve düşük potensli ajan seçmek önerilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Parkinson hastasında levodopanın aniden kesilmesi NMS benzeri bir tablo (parkinsonizm-hiperpireksi sendromu) yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hipertermi, rijidite, bilinç, otonom.",
+      "CK yüksek.",
+      "İlacı kes, soğut, sıvı.",
+      "Dantrolen, bromokriptin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "NMS'de kurşun boru rijidite ve bradirefleksi; serotonin sendromunda klonus ve hiperrefleksi.",
+      "Haloperidol gibi yüksek potensli antipsikotikler daha sık NMS yapar ama atipikler de yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ajite psikiyatri hastasına art arda haloperidol verilip ateş ve rijidite gelişirse NMS'yi düşün; CK iste.",
+      "Metoklopramid ve prometazin de dopamin antagonistidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında erkek, şizofreni; 5 gün önce haloperidol dozu artırılmış. Ateş 40 °C, kurşun boru rijidite, konfüze, KB dalgalı. CK 18.000 U/L.",
+     "question": "Tedavi?",
+     "answer": "NMS. Haloperidolü kes, aktif soğutma, bol sıvı (rabdomiyoliz), benzodiazepin; rijidite ve ateş sürerse dantrolen ve bromokriptin; yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Neuroleptic malignant syndrome",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=neuroleptic%20malignant%20syndrome"
+  }
+ ]
+}

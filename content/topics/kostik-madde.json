@@ -1,0 +1,206 @@
+{
+ "id": "kostik-madde",
+ "title": "Kostik madde yutulması",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Alkaliler (lavabo açıcı, sodyum hidroksit) likefaksiyon nekrozuyla derin özofagus hasarı; asitler (kireç çözücü, tuz ruhu) koagülasyon nekrozu, mide hasarı.",
+  "Kusturma, nötralizasyon, aktif kömür ve körlemesine nazogastrik sonda yok.",
+  "Havayolu: stridor, ses değişikliği, salya = erken ve deneyimli entübasyon (mümkünse fiberoptik).",
+  "Kasıtlı alım veya belirtili hastada ilk 12-24 saatte endoskopi (veya kontrastlı BT); perforasyon bulgusunda cerrahi.",
+  "Çamaşır suyu (ev tipi hipoklorit) çoğunlukla hafif hasar yapar."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "Stridor, ses kısıklığı, salya",
+       "Havayolu ve larinks hasarı; erken entübasyon"
+      ],
+      [
+       "Yutma güçlüğü, odinofaji",
+       "Özofagus hasarı"
+      ],
+      [
+       "Göğüs ağrısı, cilt altı amfizem, ateş, şok",
+       "Özofagus perforasyonu, mediastinit"
+      ],
+      [
+       "Karın ağrısı, peritonit",
+       "Mide perforasyonu"
+      ],
+      [
+       "Ağızda yanık yokluğu",
+       "Özofagus hasarını dışlamaz"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Zargar endoskopik derecelendirme",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "0",
+       "Normal"
+      ],
+      [
+       "1",
+       "Mukozal ödem, hiperemi"
+      ],
+      [
+       "2a",
+       "Yüzeyel ülser, eksüda, frajilite"
+      ],
+      [
+       "2b",
+       "2a + derin veya çevresel ülser"
+      ],
+      [
+       "3a",
+       "Fokal nekroz"
+      ],
+      [
+       "3b",
+       "Yaygın nekroz (darlık ve perforasyon riski yüksek)"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kazara az miktarda alım, belirti yok, ağrısız yutabiliyor (özellikle çocuk): gözlem ve oral deneme yeterli olabilir.",
+      "Kasıtlı alım veya belirtili hasta: endoskopi (ilk 12-24 saat; 48-72 saatten sonra perforasyon riski artar) veya kontrastlı BT.",
+      "Steroidlerin darlığı önlemedeki etkisi kanıtlanmamıştır; rutin önerilmez.",
+      "Proton pompa inhibitörü ve analjezi; ağır hasarda besleme ve cerrahi değerlendirme."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Alkalilerin tadı ve kokusu genellikle belirgin olmadığı için daha fazla miktar yutulur; asitler ise ağızda hemen yanma yaptığı için daha az yutulur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Düğme pil yutulması kostik hasar gibi davranır: özofagusta takılan pil 2 saat içinde ciddi yanık yapabilir, acil endoskopik çıkarma gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kusturma, nötralize etme, kömür yok.",
+      "Stridor = erken entübasyon.",
+      "Belirtiliyse 12-24 saatte endoskopi.",
+      "Ağız normal olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alkaliler likefaksiyon nekrozu, asitler koagülasyon nekrozu yapar.",
+      "Kostik hasarın geç komplikasyonları: özofagus darlığı ve uzun dönemde skuamöz hücreli karsinom riski."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ürünün kutusunu iste; pH ve içerik bilgisi ağırlığı tahmin ettirir.",
+      "Hastanın cildi ve gözü de etkilendiyse bol suyla yıka."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında kadın, intihar amacıyla lavabo açıcı içmiş. Salya akıyor, ses kısık, inspiratuvar stridor başlıyor.",
+     "question": "Öncelik?",
+     "answer": "Havayolu: deneyimli ekip, mümkünse fiberoptik entübasyon, cerrahi havayolu hazır. Kusturma ve nötralizasyon yok. Stabilizasyon sonrası kontrastlı BT veya endoskopi, cerrahi konsültasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Caustic esophageal injury in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=caustic%20esophageal%20injury"
+  }
+ ]
+}

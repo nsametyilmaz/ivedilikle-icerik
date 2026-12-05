@@ -1,0 +1,308 @@
+{
+ "id": "toksik-alkoller-metanol-etilen-glikol",
+ "title": "Toksik alkoller: metanol ve etilen glikol",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EXTRIP metanol 2015 + etilen glikol 2023",
+ "summary": [
+  "Metanol: sahte içki, kolonya, cam suyu; görme bozukluğu ('kar fırtınası'), ağır asidoz. Türkiye'de sahte alkol kaynaklı toplu zehirlenmeler sık.",
+  "Etilen glikol: antifriz; asidoz, kalsiyum oksalat kristalleri, akut böbrek hasarı.",
+  "Erken dönemde osmolar açık yüksek, geç dönemde anyon açığı yüksek (toksik metabolitler).",
+  "Alkol dehidrogenaz blokajı: fomepizol (tercih) veya etanol.",
+  "Hemodiyaliz: koma, nöbet, görme bozukluğu, ağır asidoz, yüksek anyon açığı veya yüksek düzey."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Metanol",
+      "Etilen glikol"
+     ],
+     "rows": [
+      [
+       "Kaynak",
+       "Sahte içki, kolonya, cam suyu, çözücüler",
+       "Antifriz, fren sıvısı"
+      ],
+      [
+       "Toksik metabolit",
+       "Formik asit",
+       "Glikolik asit, oksalik asit"
+      ],
+      [
+       "Gecikme",
+       "12-24 saat (etanolle birlikte daha uzun)",
+       "4-12 saat"
+      ],
+      [
+       "Hedef organ",
+       "Retina ve optik sinir, bazal ganglionlar (putamen)",
+       "Böbrek (oksalat kristalleri), beyin, kalp"
+      ],
+      [
+       "İpuçları",
+       "Bulanık görme, 'kar fırtınası', fotofobi, midriyazis",
+       "İdrarda kalsiyum oksalat kristalleri, hipokalsemi"
+      ]
+     ],
+     "refs": [
+      "extripmet",
+      "extripeg"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anyon açığı ve osmolar açık hesaplayıcısı için 'Genel zehirli hasta yaklaşımı' konusuna bak. Normal osmolar açık toksik alkolü dışlamaz; geç gelen hastada ana madde metabolize olmuş, osmolar açık kapanmış ve anyon açığı yükselmiştir.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Toksik alkol şüphesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kan gazı, elektrolit, anyon açığı, osmolalite, etanol düzeyi, (varsa) metanol/EG düzeyi"
+      },
+      {
+       "kind": "step",
+       "text": "Fomepizol 15 mg/kg IV, sonra 12 saatte bir 10 mg/kg (4 doz), sonra 12 saatte bir 15 mg/kg; hemodiyaliz sırasında 4 saatte bir"
+      },
+      {
+       "kind": "step",
+       "text": "Fomepizol yoksa etanol: hedef kan düzeyi 100-150 mg/dL (yükleme ve idame kurum protokolüne göre) [T]"
+      },
+      {
+       "kind": "step",
+       "text": "Sodyum bikarbonat: pH < 7,3 ise"
+      },
+      {
+       "kind": "step",
+       "text": "Ek tedavi: metanolde folinik asit 50 mg IV 6 saatte bir; etilen glikolde tiamin 100 mg ve piridoksin 50 mg IV 6 saatte bir [T]"
+      },
+      {
+       "kind": "decision",
+       "text": "EXTRIP hemodiyaliz ölçütü var mı?",
+       "yes": "Aralıklı hemodiyaliz (fomepizol veya etanol dozu diyalizde artırılır)",
+       "no": "ADH blokajına devam, düzey takibi"
+      },
+      {
+       "kind": "end",
+       "text": "Metanol < 200 mg/L (20 mg/dL) ve klinik düzelme; EG'de anyon açığı < 18"
+      }
+     ],
+     "refs": [
+      "extripmet",
+      "extripeg"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "EXTRIP metanol (hemodiyaliz)",
+      ""
+     ],
+     "rows": [
+      [
+       "Klinik",
+       "Koma, nöbet, yeni görme bozukluğu"
+      ],
+      [
+       "Asidoz",
+       "pH ≤ 7,15 veya destek tedavisi ve antidota rağmen süren asidoz; anyon açığı > 24 mmol/L"
+      ],
+      [
+       "Düzey",
+       "Metanol > 700 mg/L (fomepizol ile), > 600 mg/L (etanol ile), > 500 mg/L (ADH blokajı yoksa)"
+      ]
+     ],
+     "refs": [
+      "extripmet"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "EXTRIP etilen glikol (hemodiyaliz)",
+      ""
+     ],
+     "rows": [
+      [
+       "Önerilir",
+       "Etanol kullanılıyorsa EG > 50 mmol/L veya osmolar açık > 50; glikolat > 12 mmol/L veya anyon açığı > 27; koma, nöbet veya akut böbrek hasarı"
+      ],
+      [
+       "Önerilebilir",
+       "Fomepizol kullanılıyorsa EG > 50 mmol/L veya osmolar açık > 50; glikolat 8-12 mmol/L veya anyon açığı 23-27"
+      ]
+     ],
+     "refs": [
+      "extripeg"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "practice",
+     "text": "Türkiye'de fomepizol her hastanede bulunmayabilir; UZEM (114) üzerinden temin edilebilir. Beklerken oral veya IV etanol başlanabilir.",
+     "refs": [
+      "uzem"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Etanol, alkol dehidrogenaza metanolden yaklaşık 10-20 kat daha yüksek afiniteyle bağlanır; bu nedenle sahte içki içen ama aynı anda bol etanol alan kişilerde belirtiler günler sonra çıkabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Metanol zehirlenmesinde beyin MR veya BT'de bilateral putamen nekrozu karakteristiktir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Etilen glikol zehirlenmesinde idrar, antifrizdeki floresein nedeniyle Wood lambası altında parlayabilir; ancak bu bulgu güvenilir değildir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Görme bozukluğu + asidoz = metanol.",
+      "Fomepizol, yoksa etanol.",
+      "Osmolar açık normal olabilir.",
+      "Diyaliz ölçütlerini bil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Metanolün toksik metaboliti formik asit, etilen glikolün glikolik ve oksalik asittir.",
+      "İzopropil alkol ketoz yapar ama asidoz yapmaz (aseton).",
+      "Metanolde folinik asit, etilen glikolde tiamin ve piridoksin yardımcı tedavidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Toplu sahte içki zehirlenmesinde ilk saatlerde asemptomatik görünen hastaları da kan gazı ve osmolalite ile değerlendir; geç belirti verir.",
+      "Kolonya veya el dezenfektanı içme öyküsünde içeriği sor: etanol mi, metanol mü, izopropanol mü?",
+      "Görme bozukluğu olan metanol hastasında ADH blokajı ve diyaliz zamanında yapılırsa görme kısmen kurtarılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "48 yaşında erkek, dün akşam kaçak rakı içmiş. Bulanık görme, kusma. pH 7,08, HCO3 6, anyon açığı 32, osmolar açık 28.",
+     "question": "Tedavi?",
+     "answer": "Metanol zehirlenmesi düşün. Fomepizol (yoksa etanol), bikarbonat, folinik asit; görme bozukluğu, pH ≤ 7,15 ve anyon açığı > 24: acil hemodiyaliz. Aynı kaynaktan içenleri araştır, UZEM'e bildir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "extripmet",
+   "title": "Recommendations for the role of extracorporeal treatments in the management of acute methanol poisoning (EXTRIP)",
+   "authors": "Roberts DM, et al.",
+   "journal": "Crit Care Med. 2015;43(2):461-472",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25493973/"
+  },
+  {
+   "id": "extripeg",
+   "title": "Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup",
+   "authors": "Ghannoum M, et al.",
+   "journal": "Crit Care. 2023;27(1):56",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36765419/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "uzem",
+   "title": "Ulusal Zehir Danışma Merkezi (UZEM), 114",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Methanol and ethylene glycol poisoning: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=methanol%20ethylene%20glycol%20poisoning%20management"
+  }
+ ]
+}

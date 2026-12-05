@@ -1,0 +1,219 @@
+{
+ "id": "methemoglobinemi",
+ "title": "Methemoglobinemi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Nabız oksimetresi %85 civarında takılır ve oksijene yanıt vermez; PaO2 normaldir ('satürasyon açığı').",
+  "Kan çikolata kahvesi renginde; tanı kan gazında CO-oksimetri ile methemoglobin yüzdesi.",
+  "Türkiye'de sık nedenler: prilokain (sünnet, diş, EMLA), benzokain spreyler, dapson, nitrit-nitrat (kuyu suyu, sebze), rasburikaz.",
+  "Metilen mavisi 1-2 mg/kg IV 5 dakikada; belirtili hastada veya MetHb > %20-30'da.",
+  "G6PD eksikliğinde metilen mavisi etkisiz ve hemolitik olabilir; serotonerjik ilaç kullananlarda serotonin sendromu riski."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "MetHb",
+      "Klinik (anemi ve kalp hastalığında daha ağır)"
+     ],
+     "rows": [
+      [
+       "< %15",
+       "Siyanoz, genellikle belirtisiz"
+      ],
+      [
+       "%15-30",
+       "Baş ağrısı, yorgunluk, taşikardi"
+      ],
+      [
+       "%30-50",
+       "Nefes darlığı, konfüzyon, göğüs ağrısı"
+      ],
+      [
+       "%50-70",
+       "Aritmi, nöbet, koma, asidoz"
+      ],
+      [
+       "> %70",
+       "Ölüm riski"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "metmavi",
+     "title": "Metilen mavisi dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Vücut ağırlığı",
+       "unit": "kg",
+       "default": 70,
+       "min": 2,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mg/kg",
+       "default": 1,
+       "min": 1,
+       "max": 2,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "kg*doz",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "%1 çözelti (10 mg/mL)",
+       "expr": "kg*doz/10",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "5 dakikada IV ver; 30-60 dakika sonra yanıt yetersizse tekrarlanabilir (toplam 7 mg/kg'ı geçme). Metilen mavisi nabız oksimetresini geçici olarak daha da düşürebilir."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Endikasyon: belirtili hasta veya MetHb > %20 (anemi, kalp veya akciğer hastalığında > %10) [T].",
+      "Nedeni kaldır ve %100 oksijen ver.",
+      "Metilen mavisine yanıtsızlık: G6PD eksikliği, sülfhemoglobinemi, devam eden maruziyet (dapsonun uzun yarılanma ömrü).",
+      "Alternatif: askorbik asit (yavaş etkili), kan değişimi, hiperbarik oksijen."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Methemoglobinde demir ferrik (Fe3+) durumdadır ve oksijen bağlayamaz; ayrıca kalan hemoglobinin oksijeni bırakmasını zorlaştırarak eğriyi sola kaydırır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Konjenital methemoglobinemi (sitokrom b5 redüktaz eksikliği) olan kişiler %10-20 MetHb ile yıllarca belirtisiz yaşayabilir; 'mavi insanlar' olarak bilinen Kentucky'deki Fugate ailesi bunun ünlü örneğidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "SpO2 %85'te takılı, PaO2 normal.",
+      "Çikolata kahvesi kan.",
+      "Metilen mavisi 1-2 mg/kg.",
+      "G6PD'de verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Satürasyon açığı: SpO2 ile PaO2'den hesaplanan SaO2 arasındaki fark (methemoglobinemi, CO zehirlenmesi).",
+      "Metilen mavisi NADPH-methemoglobin redüktaz yoluyla etki eder; G6PD eksikliğinde NADPH yetersizdir.",
+      "Dapson kaynaklı methemoglobinemi uzun yarılanma ömrü nedeniyle tekrarlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sünnet sonrası siyanotik bebekte prilokain kaynaklı methemoglobinemi düşün; venöz kan gazında CO-oksimetri yeterlidir.",
+      "Metilen mavisi vermeden önce serotonerjik ilaç kullanımını sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 yaşında erkek, sünnetten 2 saat sonra dudaklarda morarma. SpO2 %84, oksijenle değişmiyor, akciğerler temiz. Venöz kanda MetHb %32.",
+     "question": "Tedavi?",
+     "answer": "Prilokaine bağlı methemoglobinemi, belirtili. Oksijen, metilen mavisi 1 mg/kg IV 5 dakikada (G6PD öyküsü yoksa), 30-60 dakika sonra MetHb kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Methemoglobinemia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=methemoglobinemia"
+  }
+ ]
+}

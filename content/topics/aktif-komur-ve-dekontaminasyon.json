@@ -1,0 +1,221 @@
+{
+ "id": "aktif-komur-ve-dekontaminasyon",
+ "title": "Aktif kömür ve dekontaminasyon",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AACT/EAPCCT pozisyon bildirileri",
+ "summary": [
+  "Dekontaminasyon rutin değildir; fayda-risk değerlendirmesiyle seçilmiş hastaya uygulanır.",
+  "Aktif kömür: toksik dozda kömürün bağladığı madde, tercihen ilk 1 saatte, havayolu korunuyorsa. Doz 1 g/kg (erişkinde 50 g).",
+  "Kömürün bağlamadığı maddeler: alkoller, metaller (demir, lityum), asit-alkali (kostik), hidrokarbonlar.",
+  "Tekrarlayan doz aktif kömür: karbamazepin, fenobarbital, dapson, kinin, teofilin.",
+  "Mide yıkaması ve kusturma artık neredeyse hiç önerilmez; tüm barsak irigasyonu demir, lityum, yavaş salınımlı ilaçlar ve paketçiler için."
+ ],
+ "sections": [
+  {
+   "key": "komur",
+   "title": "Aktif kömür",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Doz",
+       "1 g/kg, erişkinde 50 g (25-100 g); çocukta 0,5-1 g/kg"
+      ],
+      [
+       "Zamanlama",
+       "En büyük fayda ilk 1 saatte; yavaş salınımlı ve emilimi geciken ilaçlarda daha geç de düşünülebilir"
+      ],
+      [
+       "Kontrendikasyon",
+       "Korunmamış havayolu, bilinç azalması veya nöbet riski (entübe değilse), kostik, hidrokarbon, barsak tıkanıklığı veya perforasyon"
+      ],
+      [
+       "Bağlamadığı maddeler",
+       "Alkoller, glikoller, demir, lityum, potasyum, kurşun, asit ve alkaliler, hidrokarbonlar"
+      ],
+      [
+       "Tekrarlayan doz",
+       "Karbamazepin, fenobarbital, dapson, kinin, teofilin: 4 saatte bir 0,5 g/kg (veya 25 g)"
+      ]
+     ],
+     "refs": [
+      "komur05",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Aspirasyon pnömonisi aktif kömürün en ciddi komplikasyonudur. Bilinci bozulabilecek hastaya (ör. TCA, yüksek doz antipsikotik) koruma olmadan verme.",
+     "refs": [
+      "komur05"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Diğer yöntemler",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yöntem",
+      "Kullanım"
+     ],
+     "rows": [
+      [
+       "Mide yıkaması",
+       "Neredeyse hiç; yaşamı tehdit eden, kömürün bağlamadığı bir maddenin çok yakın zamanda alımında uzman kararıyla"
+      ],
+      [
+       "Kusturma (ipeka)",
+       "Önerilmez"
+      ],
+      [
+       "Tüm barsak irigasyonu",
+       "Polietilen glikol 1,5-2 L/saat (erişkin), rektal sıvı berraklaşana kadar: demir, lityum, yavaş salınımlı ilaçlar, uyuşturucu paketçisi"
+      ],
+      [
+       "İdrar alkalileştirme",
+       "Salisilat, fenobarbital; hedef idrar pH 7,5-8,5, hipokalemiyi düzelt"
+      ],
+      [
+       "Hemodiyaliz",
+       "Salisilat, lityum, toksik alkoller, metformin (laktik asidoz), valproat, teofilin, karbamazepin (EXTRIP ölçütlerine göre)"
+      ],
+      [
+       "Cilt ve göz",
+       "Kontamine giysileri çıkar, bol suyla yıka; gözde en az 15-20 dakika irigasyon"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bir kaşık aktif kömürün yüzey alanı bir futbol sahası kadardır (yaklaşık 1000 m²/g)."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kokain veya eroin paketçilerinde paket yırtılmasından korkulduğu için endoskopik çıkarma önerilmez; kokain paketi sızıyorsa cerrahi gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Rutin değil, seçilmiş hasta.",
+      "1 g/kg, ilk 1 saat.",
+      "Alkol, metal, kostik bağlamaz.",
+      "Havayolu korunmuyorsa verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tekrarlayan doz aktif kömürün en iyi kanıtlandığı ilaçlar: karbamazepin, dapson, fenobarbital, kinin, teofilin.",
+      "Demir ve lityumda dekontaminasyon yöntemi tüm barsak irigasyonudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kömürü içmeyen hastaya zorla nazogastrik tüp takma; aspirasyon riski faydasını geçebilir.",
+      "Kömürü meyve suyuyla karıştırmak içmeyi kolaylaştırır.",
+      "Ondansetron kömür sonrası kusmayı azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında erkek, 40 dakika önce 12 g karbamazepin almış. Uyanık, konuşuyor, nabız 104/dk, QRS 96 ms.",
+     "question": "Dekontaminasyon?",
+     "answer": "Bilinç açık ve havayolu güvendeyken aktif kömür 50 g; karbamazepinde tekrarlayan doz aktif kömür düşünülebilir. Bilinç bozulursa önce havayolu. Düzey takibi, EXTRIP ölçütlerinde hemodiyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "komur05",
+   "title": "Position paper: single-dose activated charcoal (AACT/EAPCCT)",
+   "authors": "Chyka PA, et al.",
+   "journal": "Clin Toxicol. 2005;43(2):61-87",
+   "year": 2005,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chyka+position+paper+single-dose+activated+charcoal+2005"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Gastrointestinal decontamination of the poisoned patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=gastrointestinal%20decontamination%20poisoned%20patient"
+  }
+ ]
+}

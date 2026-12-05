@@ -1,0 +1,174 @@
+{
+ "id": "deli-bal",
+ "title": "Deli bal (grayanotoksin) zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Grayanotoksin derlemesi (Cardiovasc Toxicol 2012)",
+ "summary": [
+  "Doğu Karadeniz'de Rhododendron (orman gülü) çiçeklerinden yapılan baldaki grayanotoksin.",
+  "Belirtiler 30 dakika ile birkaç saat içinde: baş dönmesi, bulantı-kusma, terleme, bulanık görme, senkop.",
+  "Bradikardi, hipotansiyon ve AV blok tipiktir.",
+  "Tedavi: sıvı ve atropin 0,5-1 mg IV (tekrarlanabilir); nadiren geçici pacing.",
+  "Genellikle 24 saat içinde tamamen düzelir; ölüm çok nadirdir."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Grayanotoksinler hücre zarındaki sodyum kanallarını açık tutarak vagal tonusu artırır; bunun sonucu bradikardi ve hipotansiyondur. Hasta çoğunlukla orta yaşlı bir erkektir ve balı cinsel güç artırıcı, hipertansiyon veya mide rahatsızlığı için 'ilaç' olarak almıştır.",
+     "refs": [
+      "delibal"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Sinüs bradikardisi, AV blok",
+       "Atropin 0,5-1 mg IV, 3-5 dakikada bir tekrarlanabilir"
+      ],
+      [
+       "Hipotansiyon",
+       "İzotonik sıvı; yanıtsızsa vazopressör"
+      ],
+      [
+       "Dirençli bradikardi",
+       "Geçici pacing (nadir)"
+      ],
+      [
+       "Kusma",
+       "Antiemetik"
+      ],
+      [
+       "İzlem",
+       "Monitörde, vital bulgular normalleşene kadar (genellikle 12-24 saat)"
+      ]
+     ],
+     "refs": [
+      "delibal"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "M.Ö. 401'de Ksenophon'un ordusunun Karadeniz kıyısında yediği baldan zehirlendiği anlatılır; 'deli bal' tarihte kaydı tutulan en eski gıda zehirlenmesi örneklerindendir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Deli bal az miktarda (bir-iki çay kaşığı) bile belirti yapabilir; toksin miktarı balın kaynağına ve mevsimine göre çok değişir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Karadeniz + bal + bradikardi.",
+      "Atropin ve sıvı.",
+      "24 saatte düzelir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Grayanotoksin voltaja duyarlı sodyum kanallarının inaktivasyonunu engeller.",
+      "Tipik EKG: sinüs bradikardisi, AV blok (tam bloka kadar); ST değişiklikleri olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Karadeniz bölgesinde açıklanamayan bradikardi ve senkopla gelen hastaya 'bal yedin mi?' diye sor.",
+      "Hastaya ve ailesine balın satış kaynağını sor ve sağlık otoritesine bildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "52 yaşında erkek, kahvaltıda 'şifalı' bal yedikten 1 saat sonra baş dönmesi ve bayılma. Nabız 36/dk, KB 70/40, EKG'de sinüs bradikardisi.",
+     "question": "Tedavi?",
+     "answer": "Deli bal zehirlenmesi. Atropin 0,5-1 mg IV, izotonik sıvı, monitörde izlem; genellikle saatler içinde düzelir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "delibal",
+   "title": "Grayanotoxin poisoning: 'mad honey disease' and beyond",
+   "authors": "Jansen SA, et al.",
+   "journal": "Cardiovasc Toxicol. 2012;12(3):208-215",
+   "year": 2012,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22528814/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Plant poisoning: Cardiac glycosides and other cardiotoxic plants",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=grayanotoxin%20mad%20honey%20poisoning"
+  }
+ ]
+}

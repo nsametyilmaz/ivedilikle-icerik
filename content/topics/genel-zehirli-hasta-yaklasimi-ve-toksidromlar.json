@@ -1,0 +1,365 @@
+{
+ "id": "genel-zehirli-hasta-yaklasimi-ve-toksidromlar",
+ "title": "Genel zehirli hasta yaklaşımı ve toksidromlar",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL toksikoloji + UZEM",
+ "summary": [
+  "Önce hasta, sonra zehir: havayolu, solunum, dolaşım, glukoz, ısı.",
+  "Risk değerlendirmesi: madde, doz (mg/kg), alım zamanı, klinik bulgular ve beklenen seyir. Gerekirse UZEM 114'ü ara.",
+  "Her zehirlenmede EKG, kapiller glukoz ve parasetamol düzeyi (kasıtlı alımlarda) iste.",
+  "Toksidromu tanı: vital bulgular, pupil, cilt (terli/kuru), bağırsak sesleri ve bilinç durumu.",
+  "Anyon açığı ve osmolar açık yüksekliği toksik alkolleri, salisilatı ve diğer asidoz yapan maddeleri düşündürür.",
+  "Kasıtlı alımlarda psikiyatrik değerlendirme ve güvenli taburculuk; zehirlenmeler adli olgudur."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Sistematik yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Resüsitasyon: ABC, nöbet kontrolü (benzodiazepin), hipoglisemi, hipertermi, aritmi.",
+      "Risk değerlendirmesi: ne, ne kadar (mg/kg), ne zaman, hangi formda (yavaş salınımlı?), başka ne var (alkol, birden çok ilaç).",
+      "Fizik muayene ve toksidrom.",
+      "Tetkik: EKG (QRS, QTc), glukoz, elektrolit, kan gazı, böbrek ve karaciğer testleri, parasetamol ve salisilat düzeyi, gerekirse özgül düzey (lityum, digoksin, demir, karbamazepin, valproat).",
+      "Dekontaminasyon (seçilmiş hastada), atılımı artırma (idrar alkalileştirme, hemodiyaliz), antidot.",
+      "İzlem süresi ve yeri; psikiyatri ve sosyal değerlendirme."
+     ],
+     "ordered": true,
+     "refs": [
+      "litfltox",
+      "uzem"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "practice",
+     "text": "Ulusal Zehir Danışma Merkezi (UZEM) 7/24 ulaşılabilir: 114. Özellikle bilinmeyen madde, bitki, mantar, hayvan sokması ve antidot temininde ara.",
+     "refs": [
+      "uzem"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "toksidrom",
+   "title": "Toksidromlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Toksidrom",
+      "Bulgular",
+      "Örnek maddeler"
+     ],
+     "rows": [
+      [
+       "Antikolinerjik",
+       "Taşikardi, hipertermi, midriyazis, kuru-kızarık cilt, idrar retansiyonu, bağırsak sesi azalmış, deliryum ('kör gibi, deli gibi, kuru gibi, kırmızı gibi, sıcak gibi')",
+       "Antihistaminikler, TCA, atropin, antipsikotikler, Datura (boru çiçeği)"
+      ],
+      [
+       "Kolinerjik (muskarinik)",
+       "Bradikardi, miyozis, salivasyon, lakrimasyon, ürinasyon, defekasyon, kusma, bronkore, bronkospazm (SLUDGE + 3 Katil B)",
+       "Organofosfat, karbamat, bazı mantarlar"
+      ],
+      [
+       "Sempatomimetik",
+       "Taşikardi, hipertansiyon, hipertermi, midriyazis, terleme, ajitasyon, nöbet",
+       "Kokain, amfetamin, MDMA, katinonlar"
+      ],
+      [
+       "Opioid",
+       "Bilinç azalması, solunum depresyonu, miyozis",
+       "Morfin, eroin, metadon, tramadol, fentanil"
+      ],
+      [
+       "Sedatif-hipnotik",
+       "Bilinç azalması, vital bulgular görece normal, pupil değişken",
+       "Benzodiazepin, barbitürat, GHB, alkol"
+      ],
+      [
+       "Serotonerjik",
+       "Klonus (indüklenebilir, oküler), hiperrefleksi, ajitasyon, hipertermi, terleme, ishal",
+       "SSRI, SNRI, tramadol, MDMA, linezolid, MAOİ"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Antikolinerjik ve sempatomimetik toksidromu ayırmanın en hızlı yolu cilde dokunmaktır: antikolinerjikte cilt kuru, sempatomimetikte terlidir.",
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "aaosm",
+     "title": "Anyon açığı ve osmolar açık",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "na",
+       "label": "Na",
+       "unit": "mmol/L",
+       "default": 140,
+       "min": 100,
+       "max": 180,
+       "step": 1
+      },
+      {
+       "id": "cl",
+       "label": "Cl",
+       "unit": "mmol/L",
+       "default": 100,
+       "min": 60,
+       "max": 140,
+       "step": 1
+      },
+      {
+       "id": "hco3",
+       "label": "HCO3",
+       "unit": "mmol/L",
+       "default": 12,
+       "min": 1,
+       "max": 45,
+       "step": 1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL",
+       "default": 100,
+       "min": 20,
+       "max": 2000,
+       "step": 1
+      },
+      {
+       "id": "ure",
+       "label": "Üre",
+       "unit": "mg/dL",
+       "default": 30,
+       "min": 5,
+       "max": 500,
+       "step": 1
+      },
+      {
+       "id": "eth",
+       "label": "Etanol",
+       "unit": "mg/dL",
+       "default": 0,
+       "min": 0,
+       "max": 600,
+       "step": 1
+      },
+      {
+       "id": "osm",
+       "label": "Ölçülen osmolalite",
+       "unit": "mOsm/kg",
+       "default": 310,
+       "min": 200,
+       "max": 450,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Anyon açığı",
+       "expr": "na - (cl + hco3)",
+       "unit": "mmol/L",
+       "decimals": 0
+      },
+      {
+       "label": "Hesaplanan osmolalite",
+       "expr": "2*na + glu/18 + (ure/2.14)/2.8 + eth/3.7",
+       "unit": "mOsm/kg",
+       "decimals": 0
+      },
+      {
+       "label": "Osmolar açık",
+       "expr": "osm - (2*na + glu/18 + (ure/2.14)/2.8 + eth/3.7)",
+       "unit": "mOsm/kg",
+       "decimals": 0
+      }
+     ],
+     "note": "Normal anyon açığı yaklaşık 8-12 mmol/L (laboratuvara göre). Osmolar açık > 10 anlamlı kabul edilir ama normal olması toksik alkolü dışlamaz. Türkiye'de üre mg/dL raporlanır: BUN = üre / 2,14."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yüksek anyon açıklı asidoz yapan zehirler (CAT MUDPILES)",
+      ""
+     ],
+     "rows": [
+      [
+       "C",
+       "Karbon monoksit, siyanür"
+      ],
+      [
+       "A, T",
+       "Alkolik ketoasidoz, toluen"
+      ],
+      [
+       "M",
+       "Metanol, metformin"
+      ],
+      [
+       "U",
+       "Üremi"
+      ],
+      [
+       "D",
+       "Diyabetik ketoasidoz"
+      ],
+      [
+       "P",
+       "Parasetamol (masif), propilen glikol, paraldehit"
+      ],
+      [
+       "I",
+       "İzoniazid, demir"
+      ],
+      [
+       "L",
+       "Laktik asidoz"
+      ],
+      [
+       "E",
+       "Etilen glikol"
+      ],
+      [
+       "S",
+       "Salisilat"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Zehirlenmelerde ölüme yol açan en sık neden ilaç değil havayolu kaybı ve aspirasyondur; bu yüzden ilk adım her zaman ABC'dir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de zehirlenme başvurularında en sık etkenler ilaçlar (özellikle analjezikler ve antidepresanlar) ve karbon monoksittir; bölgeye özgü olarak deli bal, mantar ve akrep sokmaları da sık görülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce hasta, sonra zehir.",
+      "EKG + glukoz + parasetamol düzeyi.",
+      "Toksidromu bul.",
+      "Anyon açığı ve osmolar açık.",
+      "UZEM 114."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Miyozis: opioid, organofosfat, klonidin, antipsikotik, pontin kanama.",
+      "Midriyazis: antikolinerjik, sempatomimetik, serotonerjik, yoksunluk.",
+      "QRS genişliği > 100 ms: sodyum kanal blokajı (TCA, karbamazepin, difenhidramin, kokain) düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın getirdiği ilaç kutularını ve boş blisterleri say; yakınlarına evdeki tüm ilaçları sor.",
+      "Bilinç değişikliğindeki her hastada kapiller glukoza bak.",
+      "Asemptomatik hasta bile yavaş salınımlı veya geç etki eden madde (parasetamol, sülfonilüre, metanol, Amanita) almış olabilir; izlem süresini maddeye göre belirle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında kadın, bilinmeyen ilaçlarla intihar girişimi. Ajite, ateş 38,9 °C, nabız 132/dk, pupiller geniş, cilt kuru ve kızarık, mesane dolu.",
+     "question": "Toksidrom ve yaklaşım?",
+     "answer": "Antikolinerjik toksidrom. Benzodiazepin ile sedasyon, soğutma, sonda, EKG (QRS geniş mi?), parasetamol düzeyi; QRS genişse sodyum bikarbonat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "uzem",
+   "title": "Ulusal Zehir Danışma Merkezi (UZEM), 114",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: General approach to drug poisoning in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=general%20approach%20drug%20poisoning%20adults"
+  }
+ ]
+}

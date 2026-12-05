@@ -1,0 +1,164 @@
+{
+ "id": "sulfonilure",
+ "title": "Sülfonilüre zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Hipoglisemi saatler sonra (16-24 saate kadar) başlayabilir ve uzun sürer.",
+  "Çocukta tek tablet bile ciddi hipoglisemi yapabilir: 24 saat izlem.",
+  "Tedavi: dekstroz + beslenme; tekrarlayan hipoglisemide oktreotid.",
+  "Oktreotid 50 µg SC veya IV, 6 saatte bir (çocukta 1-1,5 µg/kg).",
+  "Profilaktik dekstroz infüzyonu hipoglisemiyi geciktirip izlem süresini uzatabilir; belirti olmadıkça rutin başlama."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Sülfonilüre zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kapiller glukoz saatlik"
+      },
+      {
+       "kind": "decision",
+       "text": "Hipoglisemi var mı?",
+       "yes": "Dekstroz %50 50 mL (veya %10 250 mL) IV, beslenme",
+       "no": "Saatlik glukoz izlemi, beslenme"
+      },
+      {
+       "kind": "decision",
+       "text": "Hipoglisemi tekrarlıyor mu?",
+       "yes": "Oktreotid 50 µg SC/IV 6 saatte bir; dekstroz infüzyonu",
+       "no": "İzlem"
+      },
+      {
+       "kind": "end",
+       "text": "Oktreotid kesildikten 12-24 saat sonra hipoglisemi yoksa taburcu"
+      }
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Glibenklamid (gliburid) ve klorpropamid uzun etkilidir; gliklazid MR ve glimepirid de uzun süreli hipoglisemi yapabilir.",
+      "Oktreotid pankreastan insülin salınımını baskılar; glukagon ise insülin salınımını artırabileceği için rutin önerilmez."
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sülfonilüre zehirlenmesinde verilen her glukoz bolusu insülin salınımını yeniden uyarır; bu nedenle oktreotid 'rebound' hipoglisemi döngüsünü kırar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Diyabeti olmayan bir kişide açıklanamayan tekrarlayan hipoglisemide gizli sülfonilüre kullanımı (yanlışlıkla veya kasıtlı) ayırıcı tanıdadır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gecikmiş ve uzun hipoglisemi.",
+      "Çocukta 1 tablet = 24 saat izlem.",
+      "Oktreotid 50 µg 6 saatte bir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hipoglisemide yüksek C-peptid + düşük glukoz: endojen insülin (sülfonilüre veya insülinoma).",
+      "Metformin tek başına hipoglisemi yapmaz; asıl tehlike laktik asidozdur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburculuktan önce hastanın birkaç saat oktreotidsiz ve dekstrozsuz normoglisemik kaldığından emin ol.",
+      "Yaşlı ve böbrek yetmezlikli diyabetlide terapötik dozda bile uzun hipoglisemi olur: yatırarak izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında çocuk, büyükannesinin glibenklamid tabletinden 1 tane yutmuş olabilir. Şu an iyi, glukoz 85 mg/dL.",
+     "question": "Yaklaşım?",
+     "answer": "Hastaneye yatır, en az 24 saat saatlik glukoz izlemi ve beslenme; hipoglisemi olursa dekstroz ve oktreotid (1-1,5 µg/kg)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Sulfonylurea agent poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sulfonylurea%20poisoning"
+  }
+ ]
+}

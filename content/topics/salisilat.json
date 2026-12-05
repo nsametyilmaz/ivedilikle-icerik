@@ -1,0 +1,245 @@
+{
+ "id": "salisilat",
+ "title": "Salisilat zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EXTRIP 2015 + LITFL",
+ "summary": [
+  "Klasik tablo: kulak çınlaması, bulantı-kusma, hiperpne ve takipne; karışık solunumsal alkaloz + metabolik asidoz.",
+  "Düzeyi 2-4 saatte bir tekrarla: emilim gecikebilir (bezoar, enterik kaplı tablet).",
+  "Sodyum bikarbonat ile serum ve idrarı alkalileştir; hipokalemiyi düzelt (yoksa idrar alkalileşmez).",
+  "Entübasyondan mümkünse kaçın; gerekirse hiperventilasyonu sürdür (çok yüksek dakika ventilasyonu) ve öncesinde bikarbonat bolus ver.",
+  "Hemodiyaliz: bilinç değişikliği, yeni hipoksemi, pH ≤ 7,20, düzey > 100 mg/dL veya böbrek yetmezliğinde > 90 mg/dL."
+ ],
+ "sections": [
+  {
+   "key": "klinik",
+   "title": "Klinik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Açıklama"
+     ],
+     "rows": [
+      [
+       "Erken",
+       "Kulak çınlaması, işitme azalması, bulantı-kusma, terleme, takipne"
+      ],
+      [
+       "Asit-baz",
+       "Önce solunumsal alkaloz (solunum merkezi uyarımı), sonra yüksek anyon açıklı metabolik asidoz"
+      ],
+      [
+       "Ağır",
+       "Ajitasyon, konfüzyon, nöbet, hipertermi, nonkardiyojenik pulmoner ödem, beyin ödemi"
+      ],
+      [
+       "Kronik zehirlenme (yaşlı)",
+       "Açıklanamayan konfüzyon, asidoz, pulmoner ödem; düzey düşük olsa bile ağır olabilir"
+      ]
+     ],
+     "refs": [
+      "litfltox",
+      "extripsal"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Salisilat zehirlenmesi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kan gazı, elektrolit, glukoz, salisilat düzeyi (2-4 saatte bir)"
+      },
+      {
+       "kind": "step",
+       "text": "Aktif kömür (havayolu güvenliyse); büyük alımda tekrarlayan doz düşünülebilir"
+      },
+      {
+       "kind": "step",
+       "text": "Sodyum bikarbonat: 1-2 mEq/kg bolus, sonra infüzyon (ör. 150 mEq / 1 L %5 dekstroz, 150-250 mL/saat); hedef idrar pH 7,5-8,0, kan pH ≤ 7,55"
+      },
+      {
+       "kind": "step",
+       "text": "Potasyumu normal tut (3,5-4,5 mmol/L); glukoz ver (beyinde nöroglikopeni olabilir)"
+      },
+      {
+       "kind": "decision",
+       "text": "Hemodiyaliz ölçütü var mı?",
+       "yes": "Acil hemodiyaliz (nefroloji)",
+       "no": "Alkalileştirmeye devam, düzey düşene ve hasta düzelene kadar"
+      },
+      {
+       "kind": "end",
+       "text": "Düzey < 30 mg/dL ve klinik düzelme"
+      }
+     ],
+     "refs": [
+      "extripsal",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "EXTRIP: hemodiyaliz önerilir",
+      ""
+     ],
+     "rows": [
+      [
+       "Düzey",
+       "> 7,2 mmol/L (100 mg/dL); böbrek fonksiyonu bozuksa > 6,5 mmol/L (90 mg/dL)"
+      ],
+      [
+       "Klinik",
+       "Bilinç değişikliği; oksijen gerektiren yeni hipoksemi"
+      ],
+      [
+       "Asidoz",
+       "Standart tedaviye rağmen pH ≤ 7,20"
+      ],
+      [
+       "Önerilebilir (suggested)",
+       "> 6,5 mmol/L (90 mg/dL); böbrek fonksiyonu bozuksa > 5,8 mmol/L (80 mg/dL) [T]"
+      ]
+     ],
+     "refs": [
+      "extripsal"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Entübasyon sonrası solunumsal alkaloz kaybolursa asidoz hızla derinleşir, salisilat beyne geçer ve arrest olabilir. Entübe etmek zorundaysan önce bikarbonat bolus ver ve ventilatörde yüksek dakika ventilasyonu ayarla; kan gazını yakın izle.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Salisilat düzeyinin mg/dL ve mmol/L birimleri karıştırıldığında ciddi hatalar olur: 1 mmol/L yaklaşık 13,8 mg/dL'dir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kış yeşili yağı (metil salisilat) çok konsantredir: 1 çay kaşığı yaklaşık 7 g aspirine eşdeğerdir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Düzeyi tekrarla.",
+      "Bikarbonat + potasyum.",
+      "Entübasyondan kaçın.",
+      "Diyaliz ölçütlerini bil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Karışık solunumsal alkaloz + metabolik asidoz salisilatı düşündürür.",
+      "Done nomogramı artık kullanılmıyor.",
+      "Kronik salisilat zehirlenmesi yaşlıda sepsis veya deliryum sanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kronik zehirlenmede düzey düşük görünse de klinik ağırdır; diyaliz eşiğini düşük tut.",
+      "Alkalileştirmede idrar pH'sını saatlik izle; potasyum düşükse idrar alkalileşmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "40 yaşında erkek, 6 saat önce çok sayıda aspirin. Kulak çınlaması, SS 30/dk, konfüze. pH 7,32, PaCO2 22 mmHg, HCO3 11. Düzey 95 mg/dL.",
+     "question": "Diyaliz gerekli mi?",
+     "answer": "Evet: bilinç değişikliği EXTRIP'e göre hemodiyaliz endikasyonudur (düzey 100'ün altında olsa da). Bu arada bikarbonat infüzyonu, potasyum, glukoz; entübasyondan kaçın."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "extripsal",
+   "title": "Extracorporeal treatment for salicylate poisoning: systematic review and recommendations from the EXTRIP workgroup",
+   "authors": "Juurlink DN, et al.",
+   "journal": "Ann Emerg Med. 2015;66(2):165-181",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Salicylate (aspirin) poisoning: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=salicylate%20poisoning%20management"
+  }
+ ]
+}

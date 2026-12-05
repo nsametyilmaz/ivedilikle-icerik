@@ -1,0 +1,250 @@
+{
+ "id": "demir",
+ "title": "Demir zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "Toksisite elemental demire göre hesaplanır: < 20 mg/kg genellikle belirtisiz, 20-60 mg/kg GİS belirtileri, > 60 mg/kg sistemik toksisite.",
+  "Kusma, ishal ve GİS kanaması ilk 6 saatte; olmaması ciddi zehirlenmeyi büyük ölçüde dışlar.",
+  "4-6. saat serum demir düzeyi > 500 µg/dL ağır zehirlenme göstergesi.",
+  "Aktif kömür bağlamaz; grafide tablet görülüyorsa tüm barsak irigasyonu.",
+  "Desferrioksamin: şok, asidoz, bilinç bozukluğu veya düzey > 500 µg/dL; 15 mg/kg/saat IV."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Doz hesabı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "demirdoz",
+     "title": "Elemental demir dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "mg",
+       "label": "Alınan demir tuzu (toplam)",
+       "unit": "mg",
+       "default": 3000,
+       "min": 0,
+       "max": 100000,
+       "step": 50
+      },
+      {
+       "id": "oran",
+       "label": "Elemental demir oranı (sülfat %20, fumarat %33, glukonat %12)",
+       "unit": "%",
+       "default": 20,
+       "min": 1,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Vücut ağırlığı",
+       "unit": "kg",
+       "default": 20,
+       "min": 2,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Elemental demir",
+       "expr": "mg*oran/100",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Doz",
+       "expr": "mg*oran/100/kg",
+       "unit": "mg/kg",
+       "decimals": 0
+      }
+     ],
+     "note": "< 20 mg/kg düşük risk; 20-60 mg/kg GİS belirtileri; > 60 mg/kg sistemik toksisite. Kutudaki 'elemental demir' değerini doğrudan kullanabilirsen oranı %100 yap."
+    }
+   ]
+  },
+  {
+   "key": "klinik",
+   "title": "Evreler ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Zaman",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "1. GİS",
+       "0-6 saat",
+       "Kusma, ishal, hematemez, karın ağrısı"
+      ],
+      [
+       "2. Latent",
+       "6-24 saat",
+       "Görece düzelme (yanıltıcı)"
+      ],
+      [
+       "3. Şok, asidoz",
+       "6-72 saat",
+       "Hipovolemi, metabolik asidoz, koagülopati"
+      ],
+      [
+       "4. Karaciğer",
+       "12-96 saat",
+       "Hepatik nekroz"
+      ],
+      [
+       "5. Darlık",
+       "2-8 hafta",
+       "Gastrik çıkış obstrüksiyonu"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tedavi",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Sıvı",
+       "Agresif kristaloid"
+      ],
+      [
+       "Tüm barsak irigasyonu",
+       "Grafide radyoopak tablet varsa"
+      ],
+      [
+       "Desferrioksamin",
+       "15 mg/kg/saat IV (hipotansiyonda yavaşlat); genellikle en çok 24 saat (uzun kullanımda ARDS riski); idrar 'pembe şarap' rengi"
+      ],
+      [
+       "Hedef",
+       "Klinik düzelme, asidozun düzelmesi, idrar renginin normalleşmesi"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Demir tabletleri radyoopaktır ve karın grafisinde görülebilir; ancak çiğneme tabletleri ve sıvı formlar görülmez."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocukluk çağı ölümcül zehirlenmelerinin bir dönem en sık nedenlerinden biri, annenin gebelikte kullandığı demir tabletleriydi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Elemental demirle hesapla.",
+      "> 60 mg/kg sistemik.",
+      "Kömür bağlamaz.",
+      "Desferrioksamin 15 mg/kg/saat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Demir zehirlenmesinde latent faz yanıltıcıdır.",
+      "Desferrioksamin ferrioksamin oluşturur; idrar pembe-kırmızı renk alır.",
+      "Desferrioksamin Yersinia enterocolitica enfeksiyonu riskini artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "6 saat izlemde kusma ve ishal olmayan çocukta ciddi demir zehirlenmesi olası değildir.",
+      "Serum demir düzeyini 4-6. saatte al; yavaş salınımlıda tekrarla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 yaşında, 14 kg çocuk, annesinin 20 tablet ferröz sülfat (325 mg) tabletini yutmuş. 2 kez kusmuş.",
+     "question": "Risk?",
+     "answer": "6500 mg x %20 = 1300 mg elemental demir = 93 mg/kg: sistemik toksisite riski. Sıvı, karın grafisi (tablet varsa tüm barsak irigasyonu), 4-6. saat demir düzeyi, kan gazı; şok veya asidozda desferrioksamin."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute iron poisoning",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20iron%20poisoning"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "mantar-zehirlenmesi",
+ "title": "Mantar zehirlenmesi",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LITFL + derlemeler",
+ "summary": [
+  "En önemli soru belirtilerin başlama zamanı: < 6 saat genellikle iyi seyirli, ≥ 6 saat (özellikle 6-24 saat) amatoksin (Amanita phalloides) olasılığı.",
+  "Amatoksin: geç başlayan ağır ishal ve kusma, ardından yanıltıcı düzelme, 2-4. günde karaciğer yetmezliği.",
+  "Tedavi: agresif sıvı, tekrarlayan doz aktif kömür, silibinin, N-asetilsistein; erken nakil merkezi.",
+  "Türkiye'de ilkbahar ve sonbaharda, özellikle Karadeniz ve Marmara'da toplu zehirlenmeler sık; UZEM 114'ü ara.",
+  "Aynı yemeği yiyen herkesi çağır ve değerlendir."
+ ],
+ "sections": [
+  {
+   "key": "siniflama",
+   "title": "Belirti zamanına göre",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Başlangıç",
+      "Mantar / toksin",
+      "Klinik"
+     ],
+     "rows": [
+      [
+       "< 6 saat",
+       "Çoğu yabani mantar (GİS irritanları)",
+       "Kusma, ishal; destek tedavisi"
+      ],
+      [
+       "< 6 saat",
+       "Muskarin (Inocybe, Clitocybe)",
+       "Kolinerjik bulgular; atropin"
+      ],
+      [
+       "< 6 saat",
+       "İbotenik asit, muskimol (Amanita muscaria, pantherina)",
+       "Ajitasyon, halüsinasyon, sedasyon; destek"
+      ],
+      [
+       "6-24 saat",
+       "Amatoksin (Amanita phalloides, Lepiota, Galerina)",
+       "Ağır ishal, sonra karaciğer yetmezliği"
+      ],
+      [
+       "6-24 saat",
+       "Giromitrin (Gyromitra)",
+       "Nöbet; piridoksin"
+      ],
+      [
+       "Günler-haftalar",
+       "Orellanin (Cortinarius)",
+       "Akut böbrek hasarı"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "amanita",
+   "title": "Amatoksin tedavisi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tedavi",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Sıvı ve elektrolit",
+       "Agresif; ishal ile büyük kayıp"
+      ],
+      [
+       "Aktif kömür",
+       "Tekrarlayan doz (enterohepatik dolaşım)"
+      ],
+      [
+       "Silibinin",
+       "5 mg/kg IV 1 saatte, sonra 20 mg/kg/gün sürekli infüzyon [T]"
+      ],
+      [
+       "N-asetilsistein",
+       "Parasetamol rejimine benzer şekilde [T]"
+      ],
+      [
+       "Penisilin G",
+       "Silibinin yoksa yüksek doz; kanıtı zayıf [T]"
+      ],
+      [
+       "İzlem",
+       "AST/ALT, INR, glukoz, böbrek; nakil merkeziyle erken iletişim (INR yükselişi, ensefalopati)"
+      ]
+     ],
+     "refs": [
+      "litfltox"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Belirtiler 6 saatten sonra başlamışsa veya hasta karışık mantar yemişse amatoksin varsay ve hastayı yatırarak izle. İlk gün normal karaciğer testleri güven vermez.",
+     "refs": [
+      "litfltox"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bir adet Amanita phalloides mantarı (yaklaşık 50 g) bir erişkini öldürmeye yetecek kadar amatoksin içerir; pişirme, kurutma ve dondurma toksini yok etmez."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de halk arasında 'köygöçüren' olarak bilinen Amanita phalloides, yenebilir türlerle kolayca karıştırılabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "≥ 6 saat = amatoksin düşün.",
+      "Yanıltıcı düzelme fazı.",
+      "Kömür, silibinin, NAC.",
+      "Nakil merkezi erken."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Amatoksin RNA polimeraz II'yi inhibe eder.",
+      "Giromitrin piridoksin eksikliği yoluyla nöbet yapar.",
+      "Muskarinik mantar zehirlenmesinde atropin kullanılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastadan kalan mantarın veya fotoğrafının saklanmasını iste; mikoloji değerlendirmesi için UZEM'e danış.",
+      "Ertesi gün ishalle başvuran ve 'mantar yedim' diyen hastayı gastroenterit diye taburcu etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Aile (4 kişi) dün öğlen ormandan topladıkları mantarı yemiş. Gece yarısı başlayan şiddetli sulu ishal ve kusma. AST/ALT normal.",
+     "question": "Yaklaşım?",
+     "answer": "Belirtiler yaklaşık 12 saat sonra başlamış: amatoksin olasılığı. Hepsini yatır, sıvı, tekrarlayan doz aktif kömür, silibinin ve NAC, günlük AST/ALT ve INR, UZEM ve nakil merkeziyle iletişim."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "uzem",
+   "title": "Ulusal Zehir Danışma Merkezi (UZEM), 114",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Amatoxin-containing mushroom poisoning (including Amanita phalloides)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=amatoxin%20mushroom%20poisoning"
+  }
+ ]
+}

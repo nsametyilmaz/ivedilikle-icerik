@@ -1,0 +1,238 @@
+{
+ "id": "yilan-ve-akrep-sokmasi",
+ "title": "Yılan ve akrep sokması",
+ "chapter": "toksikoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WHO yılan sokması kılavuzu 2016 + UZEM",
+ "summary": [
+  "Türkiye'deki zehirli yılanların çoğu engerek (Viperidae) ailesindendir: yerel şişlik, ağrı, ekimoz, koagülopati ve şok.",
+  "Yapılmaması gerekenler: turnike, kesme, emme, buz, alkol. Ekstremiteyi sabitle, yüzük ve takıları çıkar.",
+  "Antivenom: yayılan şişlik, sistemik bulgular veya koagülopatide (orta-ağır envenomasyon); doz ürüne göre, UZEM'e danış.",
+  "Akrep: Güneydoğu Anadolu'da Androctonus crassicauda ve Leiurus abdullahbayrami en tehlikeli türler; çocuklar daha ağır etkilenir.",
+  "Akrepte yalnız yerel ağrı varsa analjezi ve gözlem; sistemik bulgu (terleme, kusma, salivasyon, taşikardi, pulmoner ödem) varsa antivenom ve yoğun destek."
+ ],
+ "sections": [
+  {
+   "key": "yilan",
+   "title": "Yılan sokması",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Bulgular",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "0",
+       "Diş izi var, şişlik ve sistemik bulgu yok (kuru ısırık)",
+       "Gözlem (en az 12 saat; çocukta 24 saat) [T]"
+      ],
+      [
+       "1 (hafif)",
+       "Isırık bölgesinde şişlik ve ağrı, sistemik bulgu yok",
+       "Gözlem, analjezi, tekrar değerlendirme"
+      ],
+      [
+       "2 (orta)",
+       "Isırığın ötesine yayılan şişlik, hafif sistemik bulgular, laboratuvar değişiklikleri",
+       "Antivenom"
+      ],
+      [
+       "3 (ağır)",
+       "Yaygın şişlik ve ekimoz, şok, ağır koagülopati veya kanama",
+       "Antivenom (yüksek doz), yoğun bakım"
+      ]
+     ],
+     "refs": [
+      "whosnake",
+      "uzem"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Laboratuvar: tam kan (trombosit), PT/INR, aPTT, fibrinojen, CK, kreatinin; 20 dakikalık tam kan pıhtılaşma testi başucunda kullanılabilir.",
+      "Şişliğin sınırını kalemle işaretle ve saatlik izle.",
+      "Antivenom öncesi adrenalin hazır tut; erken anafilaktik reaksiyon olabilir. Rutin premedikasyon kanıtla desteklenmez.",
+      "Tetanoz profilaksisi. Rutin antibiyotik gerekmez.",
+      "Kompartman sendromu şüphesinde fasiyotomi yapmadan önce kompartman basıncını ölç; şişlik çoğu zaman cilt altıdır ve antivenomla geriler."
+     ],
+     "refs": [
+      "whosnake"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "akrep",
+   "title": "Akrep sokması",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Bulgular",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "I (yerel)",
+       "Ağrı, parestezi, hafif şişlik",
+       "Analjezi (gerekirse lokal anestezik), gözlem"
+      ],
+      [
+       "II (sistemik, hafif)",
+       "Terleme, salivasyon, kusma, taşikardi, hipertansiyon, ajitasyon, priapizm",
+       "Antivenom, semptomatik tedavi, monitörde izlem"
+      ],
+      [
+       "III (ağır)",
+       "Kardiyojenik şok, pulmoner ödem, koma, nöbet",
+       "Antivenom, yoğun bakım, inotrop (dobutamin), NIV veya entübasyon"
+      ]
+     ],
+     "refs": [
+      "uzem",
+      "litfltox"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Türkiye'de Androctonus crassicauda'ya karşı üretilmiş monovalan akrep antivenomu bulunmaktadır; doz ve temin için UZEM'e danış [T]. Prazosin, adrenerjik fırtınaya bağlı hipertansiyon ve kardiyomiyopatide bazı ülkelerde kullanılmaktadır.",
+     "refs": [
+      "uzem"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yılan ısırıklarının yaklaşık dörtte biri 'kuru ısırık'tır, yani zehir enjekte edilmez; yine de her hasta gözlemlenmelidir çünkü bulgular saatler içinde gelişebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Akrep zehri sodyum kanallarını açık tutarak masif katekolamin ve asetilkolin salınımına yol açar; aynı hastada hem sempatik hem parasempatik bulgular görülebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Turnike, kesme, emme, buz yok.",
+      "Şişliği işaretle, izle.",
+      "Yılanda orta-ağır = antivenom.",
+      "Akrepte sistemik bulgu = antivenom.",
+      "Adrenalin hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Engerek zehiri sitotoksik ve hemotoksiktir; koagülopati ve yerel doku hasarı yapar.",
+      "Akrep zehirlenmesinin en ağır sonucu çocuklarda kardiyojenik şok ve pulmoner ödemdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yılanın fotoğrafını çekmek tür tanısına yardım eder ama yılanı yakalamaya çalışmak yeni ısırıklara yol açar.",
+      "Antivenom miktarı hastanın yaşına değil zehrin miktarına göre belirlenir; çocuğa erişkin dozu verilir.",
+      "Antivenom temininde UZEM 114 ve il sağlık müdürlüğü yardımcı olur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "8 yaşında çocuk, Şanlıurfa, 1 saat önce ayağından akrep sokmuş. Ajite, terli, kusuyor, nabız 150/dk, KB 140/90, salivasyon.",
+     "question": "Derece ve tedavi?",
+     "answer": "Derece II (sistemik bulgular). Akrep antivenomu (UZEM'e danışarak), monitörde izlem, analjezi; pulmoner ödem veya şok gelişirse yoğun bakım, dobutamin, ventilasyon desteği."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "whosnake",
+   "title": "Guidelines for the management of snakebites, 2nd edition",
+   "authors": "World Health Organization, Regional Office for South-East Asia",
+   "journal": "WHO, 2016",
+   "year": 2016,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.who.int/publications/i/item/9789290225300"
+  },
+  {
+   "id": "uzem",
+   "title": "Ulusal Zehir Danışma Merkezi (UZEM), 114",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Snakebites worldwide: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=snakebite%20management"
+  }
+ ]
+}
