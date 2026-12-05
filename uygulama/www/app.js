@@ -179,7 +179,7 @@ function vChapters(kind) {
       '<div style="font-weight:600">' + (kind === 'topic' ? ch.no + '. ' : '') + esc(ch.title) + '</div>' +
       '<div class="small muted" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + r + '/' + ts.length + ' hazır' + (ch.mainSources ? ' · ' + esc(ch.mainSources) : '') + '</div></div>' +
       '<span class="chev" style="transform:rotate(' + (open ? 270 : 90) + 'deg)">' + icon('chev') + '</span></div>' +
-      (open ? '<div style="margin:8px -8px 0;border-top:1px solid var(--line);padding-top:4px">' + ts.sort((a, b) => ready(b) - ready(a)).map(topicRow).join('') + '</div>' : '') + '</div>';
+      (open ? '<div style="margin:8px -8px 0;border-top:1px solid var(--line);padding-top:4px">' + galleryRow(ch.id) + ts.sort((a, b) => ready(b) - ready(a)).map(topicRow).join('') + '</div>' : '') + '</div>';
   });
   return h;
 }
@@ -263,13 +263,17 @@ function vSettings() {
 }
 
 // ---------- arama ----------
-const SKIP = new Set(['type', 'kind', 'id', 'refs', 'expr', 'level', 'mode', 'src', 'points', 'min', 'max', 'step', 'default', 'decimals', 'ordered', 'minutes']);
+function galleryRow(chId) {
+  const n = chapterImages(chId).length; if (!n) return '';
+  return '<div class="row" data-gallery="' + esc(chId) + '"><span class="gic">🖼</span><div class="grow"><div style="font-weight:600">Görsel galeri</div><div class="small muted">' + n + ' görsel: prob yerleşimi, normal ve patolojik görüntüler</div></div><span class="chev">' + icon('chev') + '</span></div>';
+}
+const SKIP = new Set(['credit', 'type', 'kind', 'id', 'refs', 'expr', 'level', 'mode', 'src', 'points', 'min', 'max', 'step', 'default', 'decimals', 'ordered', 'minutes']);
 function flat(o) {
   if (Array.isArray(o)) return o.map(flat).join(' ');
   if (o && typeof o === 'object') return Object.keys(o).filter((k) => !SKIP.has(k)).map((k) => flat(o[k])).join(' ');
   return typeof o === 'string' ? o.replace(/\*\*/g, '') : '';
 }
-const BLOCK_LABEL = { case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesaplama', flow: 'Akış şeması', table: 'Tablo', change: 'Ne değişti' };
+const BLOCK_LABEL = { image: 'Görsel', case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesaplama', flow: 'Akış şeması', table: 'Tablo', change: 'Ne değişti' };
 const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat' };
 function buildSearch() {
   const E = [];
@@ -370,7 +374,15 @@ function vReader(c) {
     t.sources.forEach((s, i) => { h += '<div data-b="' + i + '">' + sourceHtml(s) + '</div>'; });
     h += '<p class="small muted">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   } else {
-    t.sections[p - 1].blocks.forEach((b, i) => { h += '<div data-b="' + i + '">' + blockHtml(b, t, c.id + ':' + p + ':' + i) + '</div>'; });
+    const bl = t.sections[p - 1].blocks;
+    for (let i = 0; i < bl.length; i++) {
+      if (bl[i].type === 'image') {
+        let j = i; while (j < bl.length && bl[j].type === 'image') j++;
+        h += galleryHtml(bl.slice(i, j).map((b, k) => ({ b, bi: i + k })));
+        i = j - 1; continue;
+      }
+      h += '<div data-b="' + i + '">' + blockHtml(bl[i], t, c.id + ':' + p + ':' + i) + '</div>';
+    }
   }
   h += '</div>';
   h += '<div class="navbar"><button class="btn tonal" data-act="prev" ' + (p === 0 ? 'disabled' : '') + '>‹ Önceki</button><span class="count">' + (p + 1) + '/' + pages.length + '</span><button class="btn" data-act="next">' + (p < pages.length - 1 ? 'Sonraki ›' : 'Bitir ✓') + '</button></div>';
@@ -425,11 +437,126 @@ function blockHtml(b, t, key) {
     }
     case 'change':
       return '<div class="chg"><div class="small muted">' + esc(b.date) + '</div><div class="old"><div class="k">Eski</div>' + rich(b.old) + '</div><div class="nw"><div class="k">Yeni</div>' + rich(b.new) + '</div>' + refs(b, t) + '</div>';
-    case 'image':
-      return '<figure class="img" style="margin:0"><img loading="lazy" src="' + esc(/^https?:/.test(b.src) ? b.src : A.imageUrl(b.src)) + '" alt="' + esc(b.caption || '') + '">' + (b.caption ? '<figcaption class="small muted">' + rich(b.caption) + '</figcaption>' : '') + '</figure>';
+    case 'image': return galleryHtml([{ b, bi: -1 }]);
     default: return b.text ? '<p>' + rich(b.text) + '</p>' : '';
   }
 }
+
+// ---------- görsel galeri ve büyütme ----------
+const imgSrc = (b) => (/^https?:/.test(b.src) ? b.src : A.imageUrl(b.src));
+let G = [];  // ekrandaki görsellerin listesi (büyütme ekranı bunlar arasında kaydırır)
+function capHtml(b, hl) {
+  return (b.title ? '<div class="gt">' + rich(b.title, hl) + '</div>' : '') + (b.caption ? '<div class="gc">' + rich(b.caption, hl) + '</div>' : '') +
+    (b.credit ? '<div class="gcr">' + esc(b.credit) + '</div>' : '');
+}
+function galleryHtml(items) {
+  const one = items.length === 1;
+  let h = '<div class="gal' + (one ? ' one' : '') + '"><div class="gtrack">';
+  items.forEach(({ b, bi }, k) => {
+    const n = G.length; G.push({ b });
+    h += '<figure class="gslide"' + (bi >= 0 ? ' data-b="' + bi + '"' : '') + '><div class="gimg" data-zoom="' + n + '"><img loading="lazy" src="' + esc(imgSrc(b)) + '" alt="' + esc(b.title || b.caption || '') + '">' +
+      '<span class="gzoom">⤢</span></div><figcaption>' + (one ? '' : '<span class="gnum">' + (k + 1) + '/' + items.length + '</span>') + capHtml(b) + '</figcaption></figure>';
+  });
+  h += '</div>' + (one ? '' : '<div class="gdots">' + items.map((x, k) => '<i class="' + (k ? '' : 'on') + '"></i>').join('') + '</div>') + '</div>';
+  return h;
+}
+function galleryDots(track) {
+  const gal = track.parentElement, dots = gal.querySelectorAll('.gdots i'); if (!dots.length) return;
+  const w = track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width : 1;
+  const k = Math.round(track.scrollLeft / (w + 10));
+  dots.forEach((d, i) => d.classList.toggle('on', i === k));
+}
+document.addEventListener('scroll', (ev) => { const t = ev.target; if (t.classList && t.classList.contains('gtrack')) galleryDots(t); }, true);
+
+// Bölüm galerisi: bir bölümdeki bütün konuların görselleri
+function chapterImages(chId) {
+  const out = [];
+  S.index.topics.filter((m) => m.chapter === chId && ready(m)).forEach((m) => {
+    const t = topic(m.id); if (!t) return;
+    t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => { if (b.type === 'image') out.push({ b, m, page: si + 1, bi }); }));
+  });
+  return out;
+}
+function vGallery(c) {
+  const ch = chapter(c.ch), list = chapterImages(c.ch);
+  let h = bar((ch ? ch.title : '') + ': görseller');
+  G = [];
+  let last = null;
+  h += '<div class="small muted" style="margin:0 20px 6px">' + list.length + ' görsel · dokun, büyüt, kaydır</div>';
+  list.forEach((x) => {
+    if (x.m.id !== last) { if (last) h += '</div>'; h += '<div class="h2">' + esc(x.m.title) + '</div><div class="ggrid">'; last = x.m.id; }
+    const n = G.length; G.push({ b: x.b, go: { id: x.m.id, page: x.page, block: x.bi }, topic: x.m.title });
+    h += '<div class="gcell" data-zoom="' + n + '"><img loading="lazy" src="' + esc(imgSrc(x.b)) + '" alt=""><div>' + esc(x.b.title || x.b.caption || '') + '</div></div>';
+  });
+  if (last) h += '</div>';
+  if (!list.length) h += '<div class="empty">Bu bölümde henüz görsel yok.</div>';
+  return h;
+}
+
+// Tam ekran büyütme: yatay kaydırma + iki parmakla / çift dokunuşla yakınlaştırma
+const LB = { open: false, i: 0, z: 1, x: 0, y: 0 };
+function lbOpen(i) {
+  let el = $('#lb');
+  if (!el) { el = document.createElement('div'); el.id = 'lb'; document.body.appendChild(el); }
+  el.innerHTML = '<div class="lbtrack">' + G.map((g, k) => '<div class="lbs"><img src="' + esc(imgSrc(g.b)) + '" alt="" draggable="false"></div>').join('') + '</div>' +
+    '<button class="icon lbx" data-lb="close" aria-label="Kapat">' + icon('close') + '</button><div class="lbbar"></div>';
+  el.style.display = 'block'; document.body.classList.add('lbon');
+  LB.open = true; LB.i = i; lbReset();
+  const tr = $('.lbtrack', el);
+  tr.scrollLeft = i * tr.clientWidth;
+  lbBar();
+  tr.addEventListener('scroll', () => { const k = Math.round(tr.scrollLeft / tr.clientWidth); if (k !== LB.i) { lbReset(); LB.i = k; lbBar(); } }, { passive: true });
+  A.setBars && A.setBars('#000000', true);
+}
+function lbClose() { const el = $('#lb'); if (el) { el.style.display = 'none'; el.innerHTML = ''; } document.body.classList.remove('lbon'); LB.open = false; applyTheme(); }
+function lbBar() {
+  const g = G[LB.i]; if (!g) return;
+  $('#lb .lbbar').innerHTML = '<div class="lbn">' + (LB.i + 1) + ' / ' + G.length + (g.topic ? ' · ' + esc(g.topic) : '') + '</div>' + capHtml(g.b, '') +
+    (g.go ? '<button class="btn tonal" data-lbgo="' + LB.i + '" style="margin-top:8px">Konuda aç ›</button>' : '');
+}
+function lbImg() { const s = document.querySelectorAll('#lb .lbs img')[LB.i]; return s; }
+function lbApply() {
+  const im = lbImg(); if (!im) return;
+  im.style.transform = 'translate(' + LB.x + 'px,' + LB.y + 'px) scale(' + LB.z + ')';
+  $('#lb .lbtrack').style.overflowX = LB.z > 1.01 ? 'hidden' : 'auto';
+  $('#lb').classList.toggle('zoomed', LB.z > 1.01);
+}
+function lbReset() { const im = lbImg(); LB.z = 1; LB.x = 0; LB.y = 0; if (im) lbApply(); document.querySelectorAll('#lb .lbs img').forEach((x) => { x.style.transform = ''; }); }
+function lbClamp() {
+  const im = lbImg(); if (!im) return;
+  const w = im.clientWidth, h = im.clientHeight, mx = Math.max(0, (w * LB.z - w) / 2), my = Math.max(0, (h * LB.z - h) / 2);
+  LB.x = Math.max(-mx, Math.min(mx, LB.x)); LB.y = Math.max(-my, Math.min(my, LB.y));
+}
+(function () {
+  let t0 = null, lastTap = 0;
+  const dist = (a, b) => Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+  document.addEventListener('touchstart', (e) => {
+    if (!LB.open || !e.target.closest('#lb .lbs')) return;
+    if (e.touches.length === 2) { t0 = { d: dist(e.touches[0], e.touches[1]), z: LB.z, x: LB.x, y: LB.y, mx: (e.touches[0].clientX + e.touches[1].clientX) / 2, my: (e.touches[0].clientY + e.touches[1].clientY) / 2 }; e.preventDefault(); }
+    else if (e.touches.length === 1) {
+      const now = Date.now(), p = e.touches[0];
+      if (now - lastTap < 300) {  // çift dokunuş
+        const im = lbImg(), r = im.getBoundingClientRect();
+        if (LB.z > 1.01) { LB.z = 1; LB.x = 0; LB.y = 0; }
+        else { LB.z = 2.5; LB.x = (r.left + r.width / 2 - p.clientX) * 1.5; LB.y = (r.top + r.height / 2 - p.clientY) * 1.5; lbClamp(); }
+        lbApply(); e.preventDefault(); lastTap = 0; return;
+      }
+      lastTap = now;
+      if (LB.z > 1.01) t0 = { pan: true, sx: p.clientX, sy: p.clientY, x: LB.x, y: LB.y };
+    }
+  }, { passive: false });
+  document.addEventListener('touchmove', (e) => {
+    if (!LB.open || !t0) return;
+    if (t0.pan && e.touches.length === 1) { LB.x = t0.x + e.touches[0].clientX - t0.sx; LB.y = t0.y + e.touches[0].clientY - t0.sy; lbClamp(); lbApply(); e.preventDefault(); return; }
+    if (e.touches.length === 2 && t0.d) {
+      const z = Math.max(1, Math.min(5, t0.z * dist(e.touches[0], e.touches[1]) / t0.d));
+      const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2, my = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      LB.x = t0.x * z / t0.z + (mx - t0.mx); LB.y = t0.y * z / t0.z + (my - t0.my); LB.z = z;
+      lbClamp(); lbApply(); e.preventDefault();
+    }
+  }, { passive: false });
+  document.addEventListener('touchend', (e) => { if (!LB.open) return; if (e.touches.length === 0) { t0 = null; if (LB.z <= 1.01) { LB.z = 1; LB.x = 0; LB.y = 0; lbApply(); } } }, { passive: true });
+})();
 
 function sourceHtml(s) {
   const lic = { 'open-commercial': ['open', 'Açık lisans (CC BY)'], 'open-nc': ['open', 'Açık, ticari olmayan'], 'free-copyright': ['free', 'Ücretsiz okunur, telifli'], paid: ['paid', 'Ücretli / abonelik'] }[s.license] || ['free', s.license || ''];
@@ -504,7 +631,8 @@ function render(fresh) {
   const c = cur();
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
-  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
+  G = [];
+  const html = { gallery: () => vGallery(c), home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -518,6 +646,7 @@ function render(fresh) {
     if (c.jump !== null && c.block >= 0 && c.page === c.curPage) {
       const el = document.querySelector('[data-b="' + c.block + '"]');
       c.jump = null;
+      if (el && el.classList.contains('gslide')) { const tr = el.parentElement; tr.scrollLeft = el.offsetLeft - tr.offsetLeft; }
       if (el) { requestAnimationFrame(() => { window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 120); }); return; }
     }
     if (fresh && c.page >= 0) { window.scrollTo(0, 0); return; }
@@ -534,6 +663,14 @@ function renderTabs() {
 
 // ---------- olaylar ----------
 document.addEventListener('click', (ev) => {
+  const z = ev.target.closest('[data-zoom],[data-lb],[data-lbgo],[data-gallery]');
+  if (z) {
+    if (z.dataset.lb === 'close') return lbClose();
+    if (z.dataset.lbgo !== undefined) { const g = G[+z.dataset.lbgo]; lbClose(); return openTopic(g.go.id, g.go.page, g.go.block); }
+    if (z.dataset.gallery) return go({ v: 'gallery', ch: z.dataset.gallery });
+    return lbOpen(+z.dataset.zoom);
+  }
+  if (LB.open) return;
   const el = ev.target.closest('[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
   if (!el) return;
   const d = el.dataset, c = cur();
@@ -603,7 +740,7 @@ function doSync() {
 
 // ---------- dışa açık ----------
 window.App = {
-  back,
+  back() { if (LB.open) { lbClose(); return true; } return back(); },
   tab,
   openFromNotification(id) { loadIndex(); S.stack = [{ v: 'home' }]; openTopic(id); },
   onUpdateProgress(state, pct, msg) { S.upd = { state, pct, msg }; refreshBanner(); },

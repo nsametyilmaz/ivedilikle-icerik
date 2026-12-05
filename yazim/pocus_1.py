@@ -1,6 +1,7 @@
 from yazim import *
 from kaynakca import UTD
 from kaynakca_pocus import *
+from galeri_pocus import GALERI, NOT
 
 CH = "pocus-ve-goruntuleme"
 
@@ -12,6 +13,7 @@ konu("efast", "EFAST", CH, "ACEP 2023 + Cochrane 2018",
   "Pnömotoraks: akciğer kayması yok, B çizgisi yok, M modda 'barkod' işareti; akciğer noktası tanı koydurucudur.",
   "Seri FAST tekrarları ilk 30 dakikadan sonra duyarlılığı artırır; en az 200-500 mL serbest sıvı gerekir (Trendelenburg ile Morison'da daha az)."],
  [
+  GALERI["efast"],
   B("pencere", "Pencereler", 3,
     tb(["Pencere", "Bakılan", "İpucu"],
        ["Sağ üst kadran", "Morison poşu, karaciğer ucu, sağ diyafram üstü", "Karaciğerin kaudal ucu en duyarlı nokta"],
@@ -38,7 +40,7 @@ konu("efast", "EFAST", CH, "ACEP 2023 + Cochrane 2018",
          "Karar?",
          "İnstabil + pozitif FAST: masif transfüzyon, TXA, acil laparotomi; BT için bekletme.")),
  ],
- [ACEP_US, FAST_COCH, UTD("Emergency ultrasound in adults with abdominal and thoracic trauma", "eFAST")])
+ [ACEP_US, FAST_COCH, UTD("Emergency ultrasound in adults with abdominal and thoracic trauma", "eFAST")], notu=NOT)
 
 # ---------------------------------------------------------------- RUSH
 konu("rush", "RUSH", CH, "Perera 2010",
@@ -48,6 +50,7 @@ konu("rush", "RUSH", CH, "Perera 2010",
   "Borular: abdominal aort (anevrizma), aort kökü (diseksiyon), DVT (iki nokta kompresyon).",
   "Bulgu kombinasyonu şok tipini (hipovolemik, kardiyojenik, obstrüktif, distributif) belirlemeye yardım eder."],
  [
+  GALERI["rush"],
   B("tablo", "Şok tipine göre RUSH", 3,
     tb(["Şok", "Pompa", "Tank", "Borular"],
        ["Hipovolemik", "Hiperdinamik, küçük kalp", "Küçük, kollabe VCİ; serbest sıvı?", "AAA? Diseksiyon?"],
@@ -73,7 +76,7 @@ konu("rush", "RUSH", CH, "Perera 2010",
          "Tanı ve yaklaşım?",
          "Obstrüktif şok, masif PE: sistemik tromboliz (kontrendikasyon yoksa), dikkatli sıvı, noradrenalin.")),
  ],
- [RUSH, UTD("Emergency ultrasound in adults with undifferentiated hypotension", "RUSH exam shock ultrasound")])
+ [RUSH, UTD("Emergency ultrasound in adults with undifferentiated hypotension", "RUSH exam shock ultrasound")], notu=NOT)
 
 # ---------------------------------------------------------------- Akciğer USG
 konu("akciger-usg-blue", "Akciğer USG (BLUE)", CH, "Lichtenstein 2008 + uluslararası öneriler 2012",
@@ -83,6 +86,7 @@ konu("akciger-usg-blue", "Akciğer USG (BLUE)", CH, "Lichtenstein 2008 + uluslar
   "Konsolidasyon: hepatizasyon, dinamik hava bronkogramı (pnömoni); plevral sıvı: anekoik alan, 'sinüzoid' işareti.",
   "BLUE protokolü akut solunum yetmezliğinde tanı doğruluğunu artırır (%90'a yakın)."],
  [
+  GALERI["akciger-usg-blue"],
   B("blue", "BLUE profilleri", 3,
     tb(["Profil", "Bulgu", "Tanı"],
        ["A profili + DVT", "İki tarafta A çizgisi, kayma var, DVT var", "PE"],
@@ -112,7 +116,7 @@ konu("akciger-usg-blue", "Akciğer USG (BLUE)", CH, "Lichtenstein 2008 + uluslar
          "Tanı?",
          "B profili: kardiyojenik akciğer ödemi; CPAP/NIV, nitrat, diüretik.")),
  ],
- [BLUE, LUS_KONS, UTD("Bedside pleural and lung ultrasonography in adults", "lung ultrasound BLUE protocol")])
+ [BLUE, LUS_KONS, LUS_VERI, UTD("Bedside pleural and lung ultrasonography in adults", "lung ultrasound BLUE protocol")], notu=NOT)
 
 # ---------------------------------------------------------------- Kardiyak POCUS
 konu("kardiyak-pocus", "Kardiyak POCUS", CH, "Uluslararası öneriler 2014",
@@ -122,6 +126,7 @@ konu("kardiyak-pocus", "Kardiyak POCUS", CH, "Uluslararası öneriler 2014",
   "Sağ ventrikül/sol ventrikül oranı > 1 ve D şekilli septum: sağ ventrikül yüklenmesi (PE, pulmoner hipertansiyon).",
   "Arrestte kontrol sırasında 10 saniyeyi aşma; kayıt yapıp sonra izle."],
  [
+  GALERI["kardiyak-pocus"],
   B("tablo", "Bulgular", 3,
     tb(["Soru", "Bulgu", "Anlam"],
        ["Perikard sıvısı", "Kalp çevresinde anekoik alan; sağ kalp diyastolik kollapsı", "Tamponad"],
@@ -150,7 +155,7 @@ konu("kardiyak-pocus", "Kardiyak POCUS", CH, "Uluslararası öneriler 2014",
          "Anlamı?",
          "Yalancı PEA (çok düşük debi): CPR'ye devam, adrenalin; geri döndürülebilir nedenleri ara; bazı merkezler vazopresör infüzyonu ile bası olmadan desteklemeyi tartışır [T].")),
  ],
- [FOCUS, UTD("Emergency ultrasound in adults with undifferentiated hypotension", "focused cardiac ultrasound")])
+ [FOCUS, UTD("Emergency ultrasound in adults with undifferentiated hypotension", "focused cardiac ultrasound")], notu=NOT)
 
 # ---------------------------------------------------------------- DVT USG
 konu("dvt-usg", "DVT USG", CH, "Meta-analiz 2019",
@@ -160,6 +165,7 @@ konu("dvt-usg", "DVT USG", CH, "Meta-analiz 2019",
   "İki nokta USG negatif ama klinik şüphe yüksekse 1 hafta sonra tekrar veya tüm bacak USG.",
   "Doppler akım tanı için gerekmez; kompresyon esastır."],
  [
+  GALERI["dvt-usg"],
   B("teknik", "Teknik", 2,
     tb(["Adım", "Ayrıntı"],
        ["Pozisyon", "Baş hafif yukarı, bacak dış rotasyon ve diz hafif fleksiyonda"],
@@ -186,4 +192,4 @@ konu("dvt-usg", "DVT USG", CH, "Meta-analiz 2019",
          "Yaklaşım?",
          "Proksimal DVT: antikoagülasyon (DOAK), PE belirtilerini sor.")),
  ],
- [DVT_MA, UTD("Clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity", "point of care ultrasound DVT")])
+ [DVT_MA, UTD("Clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity", "point of care ultrasound DVT")], notu=NOT)

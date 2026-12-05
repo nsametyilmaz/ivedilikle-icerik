@@ -2,7 +2,7 @@
  "id": "kardiyak-pocus",
  "title": "Kardiyak POCUS",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,110 @@
   "Arrestte kontrol sırasında 10 saniyeyi aşma; kayıt yapıp sonra izle."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir. Kalp görüntüleri kardiyoloji ön ayarındadır (ekran işareti sağda)."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-pencereler.svg",
+     "title": "Dört pencere",
+     "caption": "Parasternal uzun ve kısa eksen, apikal dört boşluk ve subksifoid; fazlı dizi prob.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Parasternal uzun eksen**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-psla-normal.svg",
+     "title": "Parasternal uzun eksen: normal",
+     "caption": "Sternumun solunda 3-4. aralık, işaret sağ omza. Önde sağ ventrikül, ortada sol ventrikül ve mitral kapak, sağda aort kökü ve sol atriyum, arkada inen aorta.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-psla-perikard-plevra.svg",
+     "title": "Perikard mı, plevra mı?",
+     "caption": "Perikard sıvısı inen aortanın önünde ve AV oluğunda incelir; plevral sıvı inen aortanın arkasına uzanır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-tamponad.svg",
+     "title": "Tamponad",
+     "caption": "Çevresel sıvı ve sağ ventrikül serbest duvarının diyastolde içe çökmesi; VCİ dolgun.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-epss.svg",
+     "title": "EPSS ölçümü",
+     "caption": "M mod çizgisi mitral ön yaprakçığın ucundan geçer. E noktası ile septum arası > 7 mm ise sol ventrikül EF'si düşüktür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Parasternal kısa eksen**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-pssa-normal.svg",
+     "title": "Kısa eksen: normal",
+     "caption": "Aynı yerde probu 90° saat yönünde çevir (işaret sol omza). Papiller kas düzeyinde sol ventrikül yuvarlak (O), sağ ventrikül yanında hilal.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-pssa-d-isareti.svg",
+     "title": "D işareti",
+     "caption": "Sağ ventrikül basınç/hacim yükünde septum düzleşir, sol ventrikül D şeklini alır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Apikal dört boşluk**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-a4c-normal.svg",
+     "title": "Apikal dört boşluk: normal",
+     "caption": "Apeks vurusu (5. aralık), işaret hastanın soluna. Sağ ventrikül/sol ventrikül oranı normalde < 1 (≈ 0,6); apeksi sol ventrikül oluşturur.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-a4c-sag-ventrikul.svg",
+     "title": "Sağ ventrikül genişlemesi",
+     "caption": "Sağ ventrikül ≥ sol ventrikül ve apeksi paylaşıyor. McConnell işareti: serbest duvar hareketsiz, apeks kasılıyor (akut PE).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Subksifoid**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-normal.svg",
+     "title": "Subksifoid: normal",
+     "caption": "Üstte karaciğer, sonra sağ ventrikül; apeks ekranın sağında. Perikard kalbi saran tek parlak çizgidir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-sivi.svg",
+     "title": "Subksifoid: perikard sıvısı",
+     "caption": "Karaciğer ile sağ ventrikül arasında ve kalbin arkasında anekoik şerit. Hipotansiyon + sağ ventrikülün diyastolik çökmesi = tamponad.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "tablo",
    "title": "Bulgular",

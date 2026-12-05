@@ -1,6 +1,7 @@
 from yazim import *
 from kaynakca import UTD
 from kaynakca_pocus import *
+from galeri_pocus import GALERI, NOT
 from kaynakca_kardiyo import ESC_ACS
 
 CH = "pocus-ve-goruntuleme"
@@ -13,6 +14,7 @@ konu("aort-usg", "Aort USG", CH, "Rubano 2013 meta-analizi",
   "Rüptür çoğu zaman retroperitonealdir; USG kanamayı göstermeyebilir. Anevrizma + instabil hasta = rüptür kabul et, vasküler cerrahi.",
   "Aort kökü > 4 cm, intimal flep veya perikard sıvısı diseksiyonu düşündürür (parasternal uzun eksen)."],
  [
+  GALERI["aort-usg"],
   B("teknik", "Teknik ve tuzaklar", 2,
     tb(["Konu", "Not"],
        ["Prob", "Konveks, ksifoidden başla"],
@@ -39,7 +41,7 @@ konu("aort-usg", "Aort USG", CH, "Rubano 2013 meta-analizi",
          "Yaklaşım?",
          "Rüptüre AAA: vasküler cerrahi ve ameliyathane, kan ürünleri, permisif hipotansiyon; BT yalnız stabilse.")),
  ],
- [AAA_MA, UTD("Clinical features and diagnosis of abdominal aortic aneurysm", "bedside ultrasound abdominal aortic aneurysm")])
+ [AAA_MA, UTD("Clinical features and diagnosis of abdominal aortic aneurysm", "bedside ultrasound abdominal aortic aneurysm")], notu=NOT)
 
 # ---------------------------------------------------------------- Göz USG
 konu("goz-usg", "Göz USG", CH, "Sistematik derlemeler",
@@ -49,6 +51,7 @@ konu("goz-usg", "Göz USG", CH, "Sistematik derlemeler",
   "Optik sinir kılıf çapı (glob arkasından 3 mm'de) > 5-6 mm KİBAS'ı düşündürebilir [T].",
   "Globus rüptürü şüphesinde USG yapma (bası)."],
  [
+  GALERI["goz-usg"],
   B("tablo", "Bulgular", 3,
     tb(["Durum", "Bulgu"],
        ["Retina dekolmanı", "Kalın, parlak, optik disk ile ora serrata arasına tutunan membran; hareket az"],
@@ -76,7 +79,7 @@ konu("goz-usg", "Göz USG", CH, "Sistematik derlemeler",
          "Tanı?",
          "Retina dekolmanı: aynı gün göz hekimi.")),
  ],
- [GOZ_US, UTD("Ocular ultrasound / approach to acute visual loss", "ocular ultrasound retinal detachment")])
+ [GOZ_US, UTD("Ocular ultrasound / approach to acute visual loss", "ocular ultrasound retinal detachment")], notu=NOT)
 
 # ---------------------------------------------------------------- USG damar yolu
 konu("usg-esliginde-damar-yolu", "USG eşliğinde damar yolu", CH, "Meta-analizler",
@@ -86,6 +89,7 @@ konu("usg-esliginde-damar-yolu", "USG eşliğinde damar yolu", CH, "Meta-analizl
   "Arteri kompresyonla ayırt et: ven kapanır, arter pulsatil ve kapanmaz; brakiyal ven yakınında brakiyal arter ve median sinir var.",
   "Uzun periferik (midline) kateter zor damar yolunda seçenek."],
  [
+  GALERI["usg-esliginde-damar-yolu"],
   B("teknik", "Teknik", 2,
     tb(["Adım", "Ayrıntı"],
        ["Hazırlık", "Turnike, steril jel veya şeffaf örtü, lineer prob"],
@@ -112,7 +116,7 @@ konu("usg-esliginde-damar-yolu", "USG eşliğinde damar yolu", CH, "Meta-analizl
          "Yaklaşım?",
          "USG eşliğinde basılik veya sefalik vene uzun periferik kateter (fistül kolu dışında); başarısızsa İO veya santral.")),
  ],
- [PIV_US, UTD("Peripheral venous access in adults", "ultrasound guided peripheral IV")])
+ [PIV_US, UTD("Peripheral venous access in adults", "ultrasound guided peripheral IV")], notu=NOT)
 
 # ---------------------------------------------------------------- EKG
 konu("ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa", "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)", CH, "ESC 2023 AKS + Smith-modifiye Sgarbossa",

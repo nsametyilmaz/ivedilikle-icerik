@@ -1,0 +1,10 @@
+# Bütün POCUS görsellerini üretir: python3 araclar/gorsel/uret.py  -> content/images/pocus/*.svg
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import efast, kalp, diger, gercek
+out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', '..', 'content', 'images', 'pocus')
+os.makedirs(out, exist_ok=True)
+for m in (efast, kalp, diger, gercek):
+    m.build(out)
+print(len([f for f in os.listdir(out) if f.endswith('.svg')]), 'görsel ->', os.path.normpath(out))

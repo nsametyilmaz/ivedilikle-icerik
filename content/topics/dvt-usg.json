@@ -2,7 +2,7 @@
  "id": "dvt-usg",
  "title": "DVT USG",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,52 @@
   "Doppler akım tanı için gerekmez; kompresyon esastır."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-prob.svg",
+     "title": "İki bölge kompresyon",
+     "caption": "Bölge 1: kasıkta ortak femoral ven, safen birleşimi ve femoral ven ayrımı. Bölge 2: diz arkasında popliteal ven. Lineer prob transvers; 1-2 cm aralıklarla bas.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-femoral-normal.svg",
+     "title": "Kasık: Mickey Mouse",
+     "caption": "Ortak femoral ven (medial, büyük), ortak femoral arter (lateral) ve venin önüne katılan büyük safen ven: Mickey Mouse görünümü.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-kompresyon-normal.svg",
+     "title": "Kompresyon: normal",
+     "caption": "Arteri hafifçe deforme edecek kadar bas: ven tamamen kapanır, arter yuvarlak kalır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-kompresyon-dvt.svg",
+     "title": "Kompresyon: DVT",
+     "caption": "Ven basıyla kapanmıyor, lümeninde ekojenik trombüs (akut trombüs anekoik de olabilir). Kapanmama tanı için yeterlidir; Doppler gerekmez.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-popliteal-normal.svg",
+     "title": "Diz arkası",
+     "caption": "Popliteal ven probe yakın (ekranda üstte), arter onun derininde. Derindeki arteri ven sanıp 'kapanmıyor' demek sık hatadır.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "teknik",
    "title": "Teknik",

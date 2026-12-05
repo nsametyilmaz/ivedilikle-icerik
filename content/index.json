@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 44,
+ "contentVersion": 45,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3742,9 +3742,9 @@
    "title": "EFAST",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "minutes": 15,
    "summary": "eFAST: sağ üst kadran (Morison), sol üst kadran (splenorenal), pelvis, subksifoid kardiyak + iki taraflı akciğer (pnömotoraks, hemotoraks).",
    "kind": "topic"
   },
@@ -3753,9 +3753,9 @@
    "title": "RUSH",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "minutes": 15,
    "summary": "RUSH: şokta 'pompa, tank, borular' sırasıyla hızlı POCUS taraması.",
    "kind": "topic"
   },
@@ -3764,9 +3764,9 @@
    "title": "Akciğer USG (BLUE)",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "minutes": 15,
    "summary": "A çizgileri: plevraya paralel tekrarlayan yansımalar, normal havalanma (veya pnömotoraks, kayma yoksa).",
    "kind": "topic"
   },
@@ -3775,9 +3775,9 @@
    "title": "Kardiyak POCUS",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "minutes": 15,
    "summary": "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül fonksiyonu, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
    "kind": "topic"
   },
@@ -3786,9 +3786,9 @@
    "title": "DVT USG",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 10,
+   "minutes": 13,
    "summary": "Acil hekiminin yaptığı iki bölge (veya genişletilmiş) kompresyon USG'nin DVT için duyarlılığı ve özgüllüğü yüksektir (≈ %95).",
    "kind": "topic"
   },
@@ -3797,9 +3797,9 @@
    "title": "Aort USG",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 10,
+   "minutes": 13,
    "summary": "Acil hekiminin abdominal aort USG'si AAA için duyarlılık ≈ %99, özgüllük ≈ %98.",
    "kind": "topic"
   },
@@ -3808,9 +3808,9 @@
    "title": "Göz USG",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "minutes": 14,
    "summary": "Kapalı göz kapağı üzerinden bol jel ve lineer prob; göze bası yapma.",
    "kind": "topic"
   },
@@ -3819,9 +3819,9 @@
    "title": "USG eşliğinde damar yolu",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 10,
+   "minutes": 13,
    "summary": "Zor damar yolu olan hastada (iki başarısız deneme, obezite, IV ilaç kullanımı, kronik hastalık) USG eşliğinde periferik kateter başarıyı artırır.",
    "kind": "topic"
   },
@@ -4839,6 +4839,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-usg-esliginde-damar-yolu-v2",
+   "date": "2026-12-05",
+   "topicId": "usg-esliginde-damar-yolu",
+   "title": "USG eşliğinde damar yolu güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-goz-usg-v2",
+   "date": "2026-12-05",
+   "topicId": "goz-usg",
+   "title": "Göz USG güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-aort-usg-v2",
+   "date": "2026-12-05",
+   "topicId": "aort-usg",
+   "title": "Aort USG güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-dvt-usg-v2",
+   "date": "2026-12-05",
+   "topicId": "dvt-usg",
+   "title": "DVT USG güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-kardiyak-pocus-v2",
+   "date": "2026-12-05",
+   "topicId": "kardiyak-pocus",
+   "title": "Kardiyak POCUS güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-akciger-usg-blue-v2",
+   "date": "2026-12-05",
+   "topicId": "akciger-usg-blue",
+   "title": "Akciğer USG (BLUE) güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-rush-v2",
+   "date": "2026-12-05",
+   "topicId": "rush",
+   "title": "RUSH güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
+  {
+   "id": "2026-12-05-efast-v2",
+   "date": "2026-12-05",
+   "topicId": "efast",
+   "title": "EFAST güncellendi",
+   "note": "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+  },
   {
    "id": "2026-12-05-akut-kalp-yetmezligi-v2",
    "date": "2026-12-05",

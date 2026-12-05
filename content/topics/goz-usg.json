@@ -2,7 +2,7 @@
  "id": "goz-usg",
  "title": "Göz USG",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,52 @@
   "Globus rüptürü şüphesinde USG yapma (bası)."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/goz-prob.svg",
+     "title": "Prob: kapalı göz kapağı",
+     "caption": "Lineer prob, bol jel, göze bası yok; elini burun köküne dayayarak sabitle. Göz ön ayarı (düşük mekanik indeks). Globus rüptürü şüphesinde yapma.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/goz-normal.svg",
+     "title": "Normal göz",
+     "caption": "Vitre tamamen anekoik; önde lens, arkada optik sinir kılıfı hipoekoik bant olarak uzanır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/goz-retina-dekolmani.svg",
+     "title": "Retina dekolmanı",
+     "caption": "Kalın, parlak, optik diske tutunan (V şekli) ve göz hareketiyle az salınan membran. Aynı gün göz hekimi; makula tutulumu aciliyeti belirler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/goz-vitre.svg",
+     "title": "Arka vitre dekolmanı ve vitre kanaması",
+     "caption": "İnce, serbestçe dalgalanan, optik diske tutunmayan membran (arka vitre dekolmanı) ve hareketli ekojenik bulanıklık (kanama). Kazancı artırmak kanamayı daha iyi gösterir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/goz-oskc.svg",
+     "title": "Optik sinir kılıf çapı",
+     "caption": "Globun 3 mm arkasında, enine ölç; iki göz ve iki düzlemin ortalamasını al. Erişkinde > 5-6 mm KİBAS'ı düşündürür [T].",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "tablo",
    "title": "Bulgular",

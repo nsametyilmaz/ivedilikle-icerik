@@ -116,8 +116,17 @@ def degisim(date, eski, yeni, refs=()):
     return _r({"type": "change", "date": date, "old": eski, "new": yeni}, refs)
 
 
-def gorsel(src, caption):
-    return {"type": "image", "src": src, "caption": caption}
+OZGUN = "Özgün şema: İvedilikle"
+
+
+def gorsel(src, caption, title=None, credit=OZGUN):
+    b = {"type": "image", "src": src}
+    if title:
+        b["title"] = title
+    b["caption"] = caption
+    if credit:
+        b["credit"] = credit
+    return b
 
 
 # zorunlu kutu bölümleri

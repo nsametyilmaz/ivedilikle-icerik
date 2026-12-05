@@ -2,7 +2,7 @@
  "id": "usg-esliginde-damar-yolu",
  "title": "USG eşliğinde damar yolu",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,38 @@
   "Uzun periferik (midline) kateter zor damar yolunda seçenek."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/damar-prob.svg",
+     "title": "Prob ve ven seçimi",
+     "caption": "Turnike, lineer prob kolun iç yüzünde. 0,3-1,5 cm derinde, en az 4 mm çaplı, düz seyirli ve basıyla kapanan ven seç.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/damar-kisa-eksen.svg",
+     "title": "Kısa eksen: hedef işareti",
+     "caption": "Prob damara dik. İğne ucu ven içinde parlak nokta olarak görülür; ucu kaybedersen iğneyi değil probu ilerlet. Arter pulsatildir ve basıyla kapanmaz; yanında median sinir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/damar-uzun-eksen.svg",
+     "title": "Uzun eksen: iğnenin tamamı",
+     "caption": "Prob damar boyunca; iğnenin gövdesi ve ucu tek kesitte görülür. Arka duvarı delmemek için ucu sürekli izle; kateterin en az 2/3'ü damar içinde kalmalı.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "teknik",
    "title": "Teknik",

@@ -31,3 +31,6 @@ ACR_NKF = ARA("acrnkf20", "Use of intravenous iodinated contrast media in patien
               "guideline", "open-commercial", "Davenport intravenous iodinated contrast media kidney disease consensus ACR NKF 2020")
 CKDEPI = ARA("ckdepi21", "New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021)", "Inker LA, et al.", "N Engl J Med. 2021;385(19):1737-1749", 2021,
              "study", "paid", "Inker new creatinine cystatin C equations estimate GFR without race 2021")
+
+LUS_VERI = K("lusveri", "Accelerating detection of lung pathologies with explainable ultrasound image analysis (açık COVID-19 akciğer USG veri seti; Northumbria görüntüleri CC BY-NC 4.0)",
+             "Born J, et al.", "Appl Sci. 2021;11(2):672", 2021, "dataset", "open-nc", "https://github.com/jannisborn/covid19_ultrasound/tree/master/data")

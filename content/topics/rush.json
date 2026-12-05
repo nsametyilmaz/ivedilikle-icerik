@@ -2,7 +2,7 @@
  "id": "rush",
  "title": "RUSH",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,120 @@
   "Bulgu kombinasyonu şok tipini (hipovolemik, kardiyojenik, obstrüktif, distributif) belirlemeye yardım eder."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/rush-genel.svg",
+     "title": "RUSH: pompa, tank, borular",
+     "caption": "Pompa (kalp), tank (VCİ, eFAST, plevra, akciğer) ve borular (aort, DVT) sırasıyla. Her bulguyu şok tipine göre yorumla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Pompa**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-sivi.svg",
+     "title": "Perikard sıvısı",
+     "caption": "Tamponad: sıvı + sağ ventrikül diyastolik çökmesi + dolgun VCİ.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-psla-normal.svg",
+     "title": "Sol ventrikül kasılması",
+     "caption": "Parasternal uzun eksen: sol ventrikülün kasılmasını göz kararı değerlendir (hiperdinamik, normal, azalmış).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kardiyak-a4c-sag-ventrikul.svg",
+     "title": "Sağ ventrikül genişlemesi",
+     "caption": "Sağ ventrikül ≥ sol ventrikül: masif PE'yi düşündürür (şokta trombolitik kararını destekler).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Tank**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/rush-vci-prob.svg",
+     "title": "VCİ: prob",
+     "caption": "Subksifoid, orta hattın 1-2 cm sağında sagital kesit; işaret başa. VCİ'nin sağ atriyuma girdiğini ve hepatik venin katıldığını gör.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/rush-vci-normal.svg",
+     "title": "VCİ: normal",
+     "caption": "Yaklaşık 1,5-2,1 cm; inspiryumda > %50 küçülür. Sağ atriyuma girişten yaklaşık 2 cm uzakta (hepatik ven birleşiminin hemen distalinde) ölç.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/rush-vci-kucuk.svg",
+     "title": "VCİ: küçük ve kollabe",
+     "caption": "Çapı < 1,5 cm ve solunumla tamamen çöküyor: hipovolemi veya distributif şok. Sıvı yanıtını tek başına öngörmez.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/rush-vci-dolgun.svg",
+     "title": "VCİ: dolgun (pletorik)",
+     "caption": "Çapı > 2,1 cm, solunumla < %50 değişiyor: yüksek sağ atriyum basıncı. Şokta obstrüktif (tamponad, PE, tansiyon pnömotoraks) veya kardiyojenik nedeni düşündür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-ruq-pozitif.svg",
+     "title": "Karın içinde serbest sıvı",
+     "caption": "Hipovolemik şokta kanama kaynağı: eFAST pencereleri.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-b-cizgileri.svg",
+     "title": "B çizgileri",
+     "caption": "Plevradan çıkıp ekranın dibine kadar sönmeden uzanan, A çizgilerini silen ve kaymayla hareket eden dikey çizgiler. Bir aralıkta ≥ 3 tane: interstisyel sendrom.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-barkod.svg",
+     "title": "Kayma yok",
+     "caption": "Barkod işareti: tansiyon pnömotoraksı düşündürür (klinikle birlikte).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Borular**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/aort-aaa-transvers.svg",
+     "title": "Abdominal aort anevrizması",
+     "caption": "Aort > 3 cm + şok = rüptüre AAA kabul et; retroperitoneal kanama USG'de genellikle görülmez.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/dvt-kompresyon-dvt.svg",
+     "title": "DVT",
+     "caption": "Kompresyonla kapanmayan ven: şok + sağ ventrikül genişlemesi ile birlikte PE'yi güçlendirir.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "tablo",
    "title": "Şok tipine göre RUSH",

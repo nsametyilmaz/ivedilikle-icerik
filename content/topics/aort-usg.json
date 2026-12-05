@@ -2,7 +2,7 @@
  "id": "aort-usg",
  "title": "Aort USG",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,45 @@
   "Aort kökü > 4 cm, intimal flep veya perikard sıvısı diseksiyonu düşündürür (parasternal uzun eksen)."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/aort-prob.svg",
+     "title": "Prob: üç nokta",
+     "caption": "Ksifoidden göbeğe (bifurkasyon) proksimal, orta, distal; önce transvers (işaret hastanın sağına), sonra sagital. Gazı sabit ve sürekli bası ile it.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/aort-transvers-normal.svg",
+     "title": "Transvers: normal",
+     "caption": "Vertebranın hemen önünde, ekranın sağında yuvarlak kalın duvarlı aort; solunda yassı, basıyla çöken VCİ. Önde SMA ve onun üstünden geçen splenik ven rehber yapılardır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/aort-aaa-transvers.svg",
+     "title": "AAA: transvers ölçüm",
+     "caption": "Dış duvardan dış duvara, aortaya dik kesitte ölç. Duvar trombüsünü duvar sanıp yalnız lümeni ölçersen anevrizmayı kaçırırsın.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/aort-aaa-uzun.svg",
+     "title": "AAA: uzunlamasına",
+     "caption": "Sagital kesitte iğ biçimli genişleme; transvers ölçümü uzun eksende doğrula, iliak arterlere kadar in.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "teknik",
    "title": "Teknik ve tuzaklar",

@@ -2,7 +2,7 @@
  "id": "efast",
  "title": "EFAST",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,181 @@
   "Seri FAST tekrarları ilk 30 dakikadan sonra duyarlılığı artırır; en az 200-500 mL serbest sıvı gerekir (Trendelenburg ile Morison'da daha az)."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-genel.svg",
+     "title": "eFAST: 6 pencere",
+     "caption": "Sağ üst kadran, sol üst kadran, pelvis ve subksifoid (FAST) + iki taraflı ön göğüs (genişletilmiş). Üst kadranlarda kostofrenik açılara da bak: hemotoraks.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**1. Sağ üst kadran (Morison)**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-ruq-prob.svg",
+     "title": "Sağ üst kadran: prob",
+     "caption": "Konveks prob sağ orta aksiller hatta, 8-11. interkostal aralıkta; işaret başa. Probu kaudale kaydırarak karaciğerin alt ucunu mutlaka tara.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-ruq-normal.svg",
+     "title": "Sağ üst kadran: normal",
+     "caption": "Karaciğer ile böbrek arasındaki Morison poşu ince parlak bir çizgidir. Diyaframın üstünde karaciğerin ayna görüntüsü normaldir; omurga diyaframda biter.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-ruq-pozitif.svg",
+     "title": "Sağ üst kadran: serbest sıvı",
+     "caption": "Morison poşunda ve karaciğerin kaudal ucunda anekoik (siyah) şerit. Kaudal uç, sıvının ilk görüldüğü ve en duyarlı noktadır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**2. Sol üst kadran**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-luq-prob.svg",
+     "title": "Sol üst kadran: prob",
+     "caption": "Prob sağdakinden daha arkada ve yukarıda: sol arka aksiller hat, 6-9. interkostal aralık; işaret başa. Parmak eklemlerin yatağa değmeli.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-luq-normal.svg",
+     "title": "Sol üst kadran: normal",
+     "caption": "Diyafram, dalak ve böbrek. Diyafram ile dalak arası (subfrenik alan) ve splenorenal aralık temiz.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-luq-pozitif.svg",
+     "title": "Sol üst kadran: subfrenik sıvı",
+     "caption": "Solda sıvı önce diyafram ile dalak arasında birikir (frenikokolik bağ splenorenal aralığa akışı sınırlar); sonra splenorenal aralığa geçer.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**3. Subksifoid**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-prob.svg",
+     "title": "Subksifoid: prob",
+     "caption": "Ksifoidin altına neredeyse yatık tutulan prob; ışın sol omza, işaret hastanın sağına. Karaciğeri akustik pencere olarak kullan.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-normal.svg",
+     "title": "Subksifoid: normal",
+     "caption": "Üstte karaciğer, sonra sağ ventrikül; apeks ekranın sağında. Perikard kalbi saran tek parlak çizgidir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-subksifoid-sivi.svg",
+     "title": "Subksifoid: perikard sıvısı",
+     "caption": "Karaciğer ile sağ ventrikül arasında ve kalbin arkasında anekoik şerit. Hipotansiyon + sağ ventrikülün diyastolik çökmesi = tamponad.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**4. Pelvis**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-pelvis-prob.svg",
+     "title": "Pelvis: prob",
+     "caption": "Simfizin hemen üstünde transvers (işaret hastanın sağına) ve sagital (işaret başa) iki kesit; probu kaudale, pelvise yönelt.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-pelvis-normal.svg",
+     "title": "Pelvis sagital: normal (kadın)",
+     "caption": "Mesane önde, uterus arkasında, rektum en derinde. Douglas poşu sıvısız.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-pelvis-pozitif.svg",
+     "title": "Pelvis sagital: Douglas'ta sıvı",
+     "caption": "Kadında sıvı uterusun arkasında (Douglas) ve mesane ile uterus arasında toplanır. Doğurganlık çağında az miktar fizyolojik olabilir; travmada dikkatli yorumla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-pelvis-transvers-pozitif.svg",
+     "title": "Pelvis transvers: sıvı (erkek)",
+     "caption": "Erkekte sıvı mesanenin hemen arkasında (rektovezikal poş) keskin köşeli anekoik alan olarak görülür. Mesane arkasındaki akustik güçlenmeyi sıvı sanma.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**5-6. Ön göğüs: pnömotoraks**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-akciger-prob.svg",
+     "title": "Ön göğüs: prob",
+     "caption": "Lineer (veya konveks) prob orta klavikular hatta 2-3. interkostal aralıkta, sagital, işaret başa. Sırtüstü hastada pnömotoraks havası öne ve yukarı toplanır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-normal.svg",
+     "title": "Akciğer: normal (yarasa işareti)",
+     "caption": "İki kaburga gölgesi arasında, kaburga yüzeyinden yaklaşık 0,5 cm derinde parlak plevra çizgisi. Altında eşit aralıklı A çizgileri. Gerçek zamanda plevra kayar (ışıldar).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-deniz-kiyisi.svg",
+     "title": "M mod: deniz kıyısı",
+     "caption": "Plevranın üstü hareketsiz duvar (yatay çizgiler = dalgalar), altı kayan akciğer (granüler = kum). Bu noktada pnömotoraks yok.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-barkod.svg",
+     "title": "M mod: barkod (stratosfer)",
+     "caption": "Plevranın altı da yatay çizgilerden oluşur: kayma yok. Pnömotoraksı düşündürür; apne, ana bronş entübasyonu, plevral yapışıklıkta da kayma kaybolur.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-akciger-noktasi.svg",
+     "title": "Akciğer noktası",
+     "caption": "Solunumla kayan akciğerin sınırı: M modda kum ve barkod dönüşümlü. Pnömotoraks için tanı koydurucudur (özgüllük ≈ %100); yeri pnömotoraksın büyüklüğü hakkında fikir verir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Kostofrenik açı: hemotoraks**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-hemotoraks.svg",
+     "title": "Hemotoraks: omurga işareti",
+     "caption": "Diyaframın üstünde anekoik sıvı; omurga diyaframın üstünde de devam eder (spine sign). Ayna görüntüsü kaybolur, sıvıda atelektatik akciğer yüzebilir.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "pencere",
    "title": "Pencereler",

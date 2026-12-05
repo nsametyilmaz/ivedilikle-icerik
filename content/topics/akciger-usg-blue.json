@@ -2,7 +2,7 @@
  "id": "akciger-usg-blue",
  "title": "Akciğer USG (BLUE)",
  "chapter": "pocus-ve-goruntuleme",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -15,6 +15,103 @@
   "BLUE protokolü akut solunum yetmezliğinde tanı doğruluğunu artırır (%90'a yakın)."
  ],
  "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/blue-noktalar.svg",
+     "title": "BLUE noktaları",
+     "caption": "Her hemitoraksta üst ve alt BLUE noktası ile PLAPS noktası. Sırtüstü hastada PLAPS, alt noktanın hizasında arka aksiller hattadır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/efast-akciger-prob.svg",
+     "title": "Ön göğüs: prob",
+     "caption": "Lineer (veya konveks) prob orta klavikular hatta 2-3. interkostal aralıkta, sagital, işaret başa. Sırtüstü hastada pnömotoraks havası öne ve yukarı toplanır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**A profili (normal havalanma)**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-normal.svg",
+     "title": "Akciğer: normal (yarasa işareti)",
+     "caption": "İki kaburga gölgesi arasında, kaburga yüzeyinden yaklaşık 0,5 cm derinde parlak plevra çizgisi. Altında eşit aralıklı A çizgileri. Gerçek zamanda plevra kayar (ışıldar).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-deniz-kiyisi.svg",
+     "title": "M mod: deniz kıyısı",
+     "caption": "Plevranın üstü hareketsiz duvar (yatay çizgiler = dalgalar), altı kayan akciğer (granüler = kum). Bu noktada pnömotoraks yok.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**B profili**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-b-cizgileri.svg",
+     "title": "B çizgileri",
+     "caption": "Plevradan çıkıp ekranın dibine kadar sönmeden uzanan, A çizgilerini silen ve kaymayla hareket eden dikey çizgiler. Bir aralıkta ≥ 3 tane: interstisyel sendrom.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Pnömotoraks**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-barkod.svg",
+     "title": "M mod: barkod (stratosfer)",
+     "caption": "Plevranın altı da yatay çizgilerden oluşur: kayma yok. Pnömotoraksı düşündürür; apne, ana bronş entübasyonu, plevral yapışıklıkta da kayma kaybolur.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-mmod-akciger-noktasi.svg",
+     "title": "Akciğer noktası",
+     "caption": "Solunumla kayan akciğerin sınırı: M modda kum ve barkod dönüşümlü. Pnömotoraks için tanı koydurucudur (özgüllük ≈ %100); yeri pnömotoraksın büyüklüğü hakkında fikir verir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Konsolidasyon ve plevral sıvı (PLAPS)**"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-konsolidasyon.svg",
+     "title": "Konsolidasyon",
+     "caption": "Karaciğer benzeri doku (hepatizasyon), içinde dinamik hava bronkogramları; derin sınırı düzensiz (parçalı işaret). Pnömoniyi düşündürür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-plevral-sivi.svg",
+     "title": "Plevral sıvı: şema",
+     "caption": "Diyafram üstünde anekoik alan ve içinde yüzen atelektatik akciğer. M modda akciğer çizgisi solunumla sıvıya yaklaşıp uzaklaşır (sinüzoid işareti).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-gercek-plevral-sivi.svg",
+     "title": "Gerçek görüntü: plevral sıvı",
+     "caption": "Gerçek hastada büyük plevral sıvı ve içinde salınan atelektatik akciğer (\"denizanası\"). Konveks prob, alt lateral göğüs.",
+     "credit": "Görüntü: Northumbria Specialist Emergency Care Hospital, COVID-19 LUS veri seti (Born ve ark. 2021) · Lisans: CC BY-NC 4.0 · Etiketler eklendi"
+    }
+   ]
+  },
   {
    "key": "blue",
    "title": "BLUE profilleri",
@@ -170,6 +267,16 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Volpicelli+international+evidence-based+recommendations+point-of-care+lung+ultrasound"
+  },
+  {
+   "id": "lusveri",
+   "title": "Accelerating detection of lung pathologies with explainable ultrasound image analysis (açık COVID-19 akciğer USG veri seti; Northumbria görüntüleri CC BY-NC 4.0)",
+   "authors": "Born J, et al.",
+   "journal": "Appl Sci. 2021;11(2):672",
+   "year": 2021,
+   "type": "dataset",
+   "license": "open-nc",
+   "url": "https://github.com/jannisborn/covid19_ultrasound/tree/master/data"
   },
   {
    "id": "utd",
