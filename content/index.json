@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 42,
+ "contentVersion": 43,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -266,10 +266,10 @@
    "title": "Erişkin ALS",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 20,
-   "summary": "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok.",
+   "minutes": 33,
+   "summary": "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok, duraklama 5 saniyenin altında.",
    "kind": "topic"
   },
   {
@@ -4839,6 +4839,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-eriskin-als-v2",
+   "date": "2026-12-05",
+   "topicId": "eriskin-als",
+   "title": "Erişkin ALS güncellendi",
+   "note": "AHA 2025 ve ERC 2025'e göre genişletildi: defibrilasyon ayrıntıları, ventilasyon, ECPR, sonlandırma ve 'Meraklısına' karşılaştırma tablosu."
+  },
   {
    "id": "2026-12-05-acil-serviste-kalabalik-v1",
    "date": "2026-12-05",
