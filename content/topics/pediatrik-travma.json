@@ -1,0 +1,282 @@
+{
+ "id": "pediatrik-travma",
+ "title": "Pediatrik travma",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + PECARN + APLS",
+ "summary": [
+  "Çocuk küçük erişkin değildir: hipotansiyon geç ve ani gelir; taşikardi ve kapiller dolum erken uyarır.",
+  "Sıvı: ATLS 10'a göre 20 mL/kg kristaloid bolus, yanıt yoksa erken kan (10-20 mL/kg).",
+  "Kafa travmasında BT kararı için PECARN kuralları (< 2 yaş ve ≥ 2 yaş ayrı).",
+  "Kilo tahmini, ilaç ve ekipman için uzunluğa dayalı bant veya formül.",
+  "İstismar şüphesi: öyküyle uyumsuz yaralanma, TEN-4-FACESp bulguları."
+ ],
+ "sections": [
+  {
+   "key": "degerlendirme",
+   "title": "Fizyoloji ve kilo",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "cocuk-kilo",
+     "title": "Kilo tahmini ve sıvı (APLS)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 4,
+       "min": 1,
+       "max": 12,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Tahmini kilo",
+       "expr": "yas<=5 ? 2*yas+8 : 3*yas+7",
+       "unit": "kg",
+       "decimals": 0
+      },
+      {
+       "label": "Sıvı bolusu 20 mL/kg",
+       "expr": "20*(yas<=5 ? 2*yas+8 : 3*yas+7)",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "Kan 10 mL/kg",
+       "expr": "10*(yas<=5 ? 2*yas+8 : 3*yas+7)",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "Alt sınır sistolik KB (70 + 2 × yaş)",
+       "expr": "70+2*yas",
+       "unit": "mmHg",
+       "decimals": 0
+      }
+     ],
+     "note": "APLS formülü (1-5 yaş: 2 × yaş + 8; 6-12 yaş: 3 × yaş + 7). Mümkünse uzunluğa dayalı bant veya gerçek kilo kullan."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Nabız",
+      "Sistolik KB alt sınırı",
+      "Solunum"
+     ],
+     "rows": [
+      [
+       "< 1 yaş",
+       "110-160",
+       "> 70",
+       "30-40"
+      ],
+      [
+       "1-2 yaş",
+       "100-150",
+       "> 70 + 2 × yaş",
+       "25-35"
+      ],
+      [
+       "2-5 yaş",
+       "95-140",
+       "> 70 + 2 × yaş",
+       "25-30"
+      ],
+      [
+       "5-12 yaş",
+       "80-120",
+       "> 70 + 2 × yaş",
+       "20-25"
+      ],
+      [
+       "> 12 yaş",
+       "60-100",
+       "> 90",
+       "15-20"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pecarn",
+   "title": "PECARN kafa travması kuralı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "< 2 yaş",
+      "≥ 2 yaş"
+     ],
+     "rows": [
+      [
+       "GKS < 15, bilinç değişikliği veya palpabl kafatası kırığı → BT",
+       "GKS < 15, bilinç değişikliği veya kafa tabanı kırığı bulgusu → BT"
+      ],
+      [
+       "Oksipital/paryetal/temporal hematom, ≥ 5 sn bilinç kaybı, ağır mekanizma, ebeveyne göre normal değil → gözlem veya BT",
+       "Bilinç kaybı öyküsü, kusma, ağır mekanizma, şiddetli baş ağrısı → gözlem veya BT"
+      ],
+      [
+       "Hiçbiri yok → BT gerekmez (risk < %0,02)",
+       "Hiçbiri yok → BT gerekmez (risk < %0,05)"
+      ]
+     ],
+     "refs": [
+      "pecarn"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ağır mekanizma: araçtan fırlama, devrilme, ölümle sonuçlanan kaza, kasksız bisiklet-araç çarpışması, < 2 yaşta > 90 cm, ≥ 2 yaşta > 1,5 m düşme, yüksek hızlı cisimle darbe.",
+     "refs": [
+      "pecarn"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "istismar",
+   "title": "İstismar şüphesi",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**TEN-4-FACESp:** 4 yaş altında gövde (torso), kulak, boyun ekimozu; 4 aydan küçükte herhangi bir ekimoz; frenulum, açı (çene), yanak, göz kapağı, subkonjonktival ekimoz; desenli yara.",
+      "Öyküyle uyumsuz, gelişim düzeyine uymayan yaralanma, gecikmiş başvuru, farklı evrede kırıklar.",
+      "Şüphede sosyal hizmet ve adli bildirim yükümlülüğü (Türkiye'de yasal bildirim zorunluluğu) [T]."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocukların göğüs duvarı esnek olduğu için kot kırığı olmadan ciddi akciğer kontüzyonu gelişebilir; çocukta kot kırığı varsa yüksek enerjili travma veya istismar düşün."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocukta hipotansiyon kan hacminin %30-45'i kaybedildiğinde ortaya çıkar; bu nedenle hipotansif çocuk 'arreste yakın' kabul edilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kilo: 1-5 yaş 2 × yaş + 8; 6-12 yaş 3 × yaş + 7.",
+      "Sistolik alt sınır 70 + 2 × yaş.",
+      "20 mL/kg kristaloid, sonra 10-20 mL/kg kan.",
+      "PECARN: < 2 ve ≥ 2 yaş ayrı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "SCIWORA: radyolojik bulgusuz spinal kord yaralanması; MR gerekir.",
+      "Çocukta en sık ölüm nedeni kafa travmasıdır.",
+      "IO erişim: proksimal tibia, tüberositas tibianın 1-2 cm altı ve medial."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Uzunluğa dayalı bant (Broselow) kullanmak ilaç ve ekipman hatalarını azaltır.",
+      "Çocuğu ebeveyniyle birlikte değerlendir; sakinleşen çocukta muayene daha güvenilir.",
+      "Radyasyonu azaltmak için seçici BT: PECARN ve gözlem stratejisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4 yaşında erkek çocuk, 1 metre yükseklikten düşme; GKS 15, bilinç kaybı yok, kusma yok, baş ağrısı hafif, davranışı normal.",
+     "question": "PECARN'a göre BT gerekir mi?",
+     "answer": "≥ 2 yaş: GKS 15, bilinç değişikliği yok, kafa tabanı kırığı bulgusu yok; bilinç kaybı, kusma, ağır mekanizma (1 m < 1,5 m) ve şiddetli baş ağrısı yok. Çok düşük risk: BT gerekmez, uyarılarla taburculuk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "pecarn",
+   "title": "Identification of children at very low risk of clinically-important brain injuries after head trauma (PECARN)",
+   "authors": "Kuppermann N, et al.",
+   "journal": "Lancet. 2009;374:1160-1170",
+   "year": 2009,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19758692/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Trauma management: Approach to the unstable child",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20trauma%20initial%20approach"
+  }
+ ]
+}

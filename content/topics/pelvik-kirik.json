@@ -1,0 +1,212 @@
+{
+ "id": "pelvik-kirik",
+ "title": "Pelvik kırık",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES 2017 + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "Yüksek enerjili travmada instabil pelvik kırık ciddi retroperitoneal kanama yapar; kanamanın çoğu venöz pleksustan.",
+  "Pelvik kuşak, büyük trokanterler hizasına; pelvisi tekrar tekrar sıkıştırarak muayene etme.",
+  "İnstabil hastada: kan, TXA, pelvik kuşak; sonra preperitoneal paketleme ve/veya anjiyoembolizasyon (merkeze göre); gerekirse REBOA.",
+  "Meatusta kan, perine hematomu, yüksek prostat = üretra yaralanması; sonda takmadan önce retrograd üretrografi.",
+  "Açık pelvik kırık (rektum, vajina) yüksek mortaliteli; antibiyotik ve diversiyon."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Pelvik kırık + hemodinamik instabilite",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Pelvik kırık + şok"
+      },
+      {
+       "kind": "step",
+       "text": "Pelvik kuşak (büyük trokanter), kan ürünleri, TXA"
+      },
+      {
+       "kind": "step",
+       "text": "FAST: karın içi kanama?"
+      },
+      {
+       "kind": "decision",
+       "text": "FAST pozitif mi?",
+       "yes": "Laparotomi + preperitoneal paketleme",
+       "no": "Anjiyoembolizasyon ve/veya preperitoneal paketleme"
+      },
+      {
+       "kind": "step",
+       "text": "Eksternal fiksasyon"
+      },
+      {
+       "kind": "end",
+       "text": "Dirençli şok: REBOA (merkeze göre)"
+      }
+     ],
+     "refs": [
+      "wses17pelvis",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Young-Burgess",
+      "Mekanizma ve risk"
+     ],
+     "rows": [
+      [
+       "APC (ön-arka bası, 'açık kitap')",
+       "Simfizis ayrılması; APC II-III yüksek kanama riski"
+      ],
+      [
+       "LC (yan bası)",
+       "En sık; çoğu stabil, LC III daha ağır"
+      ],
+      [
+       "VS (dikey kayma)",
+       "Yüksekten düşme; en instabil"
+      ],
+      [
+       "Kombine",
+       "Birden fazla mekanizma"
+      ]
+     ],
+     "refs": [
+      "wses17pelvis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pelvik kuşak yanlışlıkla iliak kanatlara takılırsa etkisiz kalır, hatta kırığı açabilir; doğru yer büyük trokanterlerdir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İnstabil pelvik kırıklı hastaların yaklaşık %85'inde kanama venöz pleksus ve kırık yüzeylerinden kaynaklanır; bu yüzden anjiyoembolizasyon her zaman yeterli olmaz ve preperitoneal paketleme gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kuşak = büyük trokanter.",
+      "Pelvisi tekrar tekrar sıkıştırma.",
+      "Meatusta kan = önce retrograd üretrografi.",
+      "Venöz kanama = paketleme; arteriyel = anjiyo."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "APC kırıklarında pelvik hacim artar, kanama riski en yüksektir.",
+      "Morel-Lavallée lezyonu: büyük trokanter üzerinde deri altı yağın fasyadan ayrılması.",
+      "Destot bulgusu: inguinal ligament üstünde veya skrotumda hematom."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kuşak yoksa çarşafı trokanterler hizasında sıkıca bağla ve klemple.",
+      "Kuşağı takınca dizleri ve ayak bileklerini birbirine bağlamak iç rotasyonu korur.",
+      "Kuşağın altında cilt basısı olur; 24 saat içinde çıkarılmak veya kesin tespit yapılmalı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazası, 40 yaşında erkek; KB 80/50, pelvis grafisinde simfizis ayrılması (açık kitap), FAST negatif, meatusta kan.",
+     "question": "Yönetim?",
+     "answer": "APC tipi instabil pelvik kırık. Büyük trokanterlere pelvik kuşak, masif transfüzyon, TXA, FAST negatif olduğu için anjiyoembolizasyon ve/veya preperitoneal paketleme. Meatusta kan: sonda takma, retrograd üretrografi, gerekirse suprapubik kateter."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wses17pelvis",
+   "title": "Pelvic trauma: WSES classification and guidelines",
+   "authors": "Coccolini F, et al.",
+   "journal": "World J Emerg Surg. 2017;12:5",
+   "year": 2017,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28115984/"
+  },
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pelvic trauma: Initial evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pelvic%20fracture%20hemorrhage"
+  }
+ ]
+}

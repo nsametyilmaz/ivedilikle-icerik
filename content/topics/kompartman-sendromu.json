@@ -1,0 +1,192 @@
+{
+ "id": "kompartman-sendromu",
+ "title": "Kompartman sendromu",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BOA/BAPRAS standartları + ATLS 10",
+ "summary": [
+  "Kapalı fasya bölmesinde basınç artışı: kas ve sinir iskemisi. En sık tibia kırığı ve ön bacak kompartmanı.",
+  "En erken ve en güvenilir bulgu: yaralanmayla orantısız ağrı ve pasif germe ile ağrı. Nabız kaybı çok geç bulgudur.",
+  "Ölçüm: delta basınç (diyastolik KB - kompartman basıncı) < 30 mmHg ya da mutlak basınç > 30 mmHg = fasiyotomi.",
+  "Sıkı alçı ve bandajları hemen gevşet, ekstremiteyi kalp hizasında tut (yükseltme).",
+  "Acil fasiyotomi; gecikme kalıcı hasar ve rabdomiyoliz yapar."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Risk: tibia ve önkol kırıkları, ezilme, reperfüzyon (revaskülarizasyon sonrası), yanık (çevresel eskar), sıkı alçı, uzun süre yerde kalma, antikoagülan.",
+      "Klinik: orantısız ağrı, pasif germe ağrısı, gergin kompartman, parestezi. Bilinci kapalı hastada ölçüm gerekir.",
+      "Ölçüm: ticari basınç monitörü veya arteriyel hat düzeneği; kırığın 5 cm yakınında."
+     ],
+     "refs": [
+      "boa",
+      "atls10"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "delta-p",
+     "title": "Delta basınç",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "dkb",
+       "label": "Diyastolik KB",
+       "unit": "mmHg",
+       "default": 70,
+       "min": 20,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "kp",
+       "label": "Kompartman basıncı",
+       "unit": "mmHg",
+       "default": 45,
+       "min": 0,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Delta (diyastolik - kompartman)",
+       "expr": "dkb-kp",
+       "unit": "mmHg",
+       "decimals": 0
+      }
+     ],
+     "note": "< 30 mmHg: fasiyotomi endikasyonu. Hipotansif hastada mutlak basınç yanıltıcı olabilir; delta daha güvenilir."
+    },
+    {
+     "type": "p",
+     "text": "Tedavi: alçı/bandajı gevşet, ekstremite kalp hizasında, hipotansiyonu düzelt, analjezi; ortopedi ile acil fasiyotomi (alt bacakta iki insizyonla dört kompartman).",
+     "refs": [
+      "boa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Delta basınç < 30 mmHg ölçütü, McQueen ve Court-Brown'ın tibia kırıklarındaki çalışmasından çıktı; mutlak basınç eşiğine göre gereksiz fasiyotomiyi azalttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kompartman sendromu kırık olmadan da gelişebilir: uzun süre yerde kalan, ilaç zehirlenmesi veya alkol nedeniyle kendi uzvu üzerinde yatan hastalar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Orantısız ağrı + pasif germe ağrısı.",
+      "Delta < 30 = fasiyotomi.",
+      "Ekstremiteyi yükseltme, kalp hizasında tut.",
+      "Nabız kaybı geç bulgudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alt bacakta dört kompartman: ön, lateral, yüzeyel arka, derin arka.",
+      "Volkmann kontraktürü: tedavi edilmemiş önkol kompartman sendromu sonrası.",
+      "Fasiyotomi sonrası rabdomiyoliz ve hiperkalemi izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağrısı opioide rağmen artan tibia kırığı hastasında alçıyı hemen boydan boya aç.",
+      "Rejyonel blok yapılan hastada ağrı maskelenebilir; ortopediyle konuşmadan sinir bloğu yapma.",
+      "CK'yı seri takip et, idrar çıkışını 1-2 mL/kg/saat hedefle (rabdomiyoliz)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Tibia kırığı için alçı yapılan 24 yaşında erkek, 6 saat sonra şiddetli ağrı; ayak başparmağını pasif germek çok ağrılı. KB 120/70, kompartman basıncı 48 mmHg.",
+     "question": "Delta basınç ve karar?",
+     "answer": "Delta = 70 - 48 = 22 mmHg (< 30): kompartman sendromu. Alçıyı aç, ekstremiteyi kalp hizasında tut, acil fasiyotomi için ortopedi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "boa",
+   "title": "BOAST: Diagnosis and Management of Compartment Syndrome of the Limbs",
+   "authors": "British Orthopaedic Association",
+   "journal": "BOA, 2016",
+   "year": 2016,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute compartment syndrome of the extremities",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20compartment%20syndrome"
+  }
+ ]
+}

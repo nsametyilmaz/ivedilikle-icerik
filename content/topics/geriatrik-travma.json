@@ -1,0 +1,186 @@
+{
+ "id": "geriatrik-travma",
+ "title": "Geriatrik travma",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + EAST geriatrik travma",
+ "summary": [
+  "Yaşlıda 'normal' vital bulgular şoku gizleyebilir: beta-bloker, hipertansiyon öyküsü, azalmış fizyolojik rezerv.",
+  "≥ 65 yaşta sistolik < 110 mmHg şok olarak değerlendirilmeli [T]; travma ekibi aktivasyonu için düşük eşik.",
+  "Düşük enerjili düşme bile ciddi yaralanma (subdural hematom, servikal kırık, kot kırıkları) yapabilir.",
+  "Antikoagülan ve antiagregan sorgusu; hızlı geri döndürme.",
+  "Kot kırıkları mortaliteyi artırır: agresif analjezi ve solunum fizyoterapisi."
+ ],
+ "sections": [
+  {
+   "key": "ozellik",
+   "title": "Yaşlıda farklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Vital bulgular",
+       "Beta-bloker taşikardiyi maskeler; normalde hipertansif hastada 120 mmHg göreceli hipotansiyon olabilir"
+      ],
+      [
+       "Laktat ve baz açığı",
+       "Gizli hipoperfüzyonu gösterir; erken ölç"
+      ],
+      [
+       "Kafa travması",
+       "Atrofi nedeniyle subdural hematom geç belirti verebilir; antikoagülanla düşük eşikte BT"
+      ],
+      [
+       "Servikal omurga",
+       "Kanada kuralına göre ≥ 65 yaş = görüntüleme; C1-C2 kırıkları sık"
+      ],
+      [
+       "Toraks",
+       "Her ek kot kırığında mortalite ve pnömoni riski artar"
+      ],
+      [
+       "İlaçlar",
+       "Antikoagülan, antiagregan, beta-bloker, insülin; polifarmasi"
+      ],
+      [
+       "Neden",
+       "Düşmenin nedenini ara: senkop, aritmi, inme, enfeksiyon, hipoglisemi"
+      ]
+     ],
+     "refs": [
+      "atls10",
+      "eastger"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kırılganlık (frailty) ölçeği prognozu tahmin etmede yaştan daha iyidir; erken palyatif bakım ve hasta tercihleri konuşulmalıdır.",
+     "refs": [
+      "eastger"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yaşlı travma hastaları sıklıkla 'alt triyaj' edilir: aynı yaralanma şiddetinde gençlere göre daha az travma merkezine gönderilir ve mortaliteleri daha yüksektir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kalça kırığı ile gelen yaşlıların yaklaşık %30'u bir yıl içinde ölür; erken (48 saat içinde) cerrahi ve ortogeriatri katkısı sonuçları iyileştirir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "≥ 65 yaş: sistolik < 110 = şok olabilir [T].",
+      "Antikoagülan sor, geri döndür.",
+      "Düşmenin nedenini ara.",
+      "Kot kırığı + yaşlı = yoğun analjezi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yaşlıda travmaya bağlı ölümün en sık mekanizması düşmedir.",
+      "Santral kord sendromu yaşlıda hiperekstansiyon yaralanmasıyla gelir.",
+      "Fasya iliaka bloğu kalça kırığında opioid ihtiyacını azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı hastanın evdeki ilaç listesini aileden veya eczane kaydından al.",
+      "Uzun süre yerde kalmış hastada CK, potasyum ve basınç yaralarını kontrol et.",
+      "Deliryumu önle: gözlük ve işitme cihazı, yakını yanında, gereksiz sondalardan kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "82 yaşında kadın, ayakta düşme; metoprolol ve varfarin kullanıyor. KB 112/70, nabız 72, GKS 15, baş ağrısı.",
+     "question": "Değerlendirme?",
+     "answer": "Beta-bloker taşikardiyi maskeleyebilir; laktat ve Hb'ye bak. Varfarin + kafa travması: hemen BT, INR; kanama varsa 4F-PKK + K vitamini. Düşmenin nedenini (senkop, aritmi) araştır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "eastger",
+   "title": "Evaluation and management of geriatric trauma: an EAST practice management guideline",
+   "authors": "Calland JF, et al.",
+   "journal": "J Trauma Acute Care Surg. 2012;73(5 Suppl 4):S345-S350",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23114492/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Geriatric trauma: Initial evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=geriatric%20trauma"
+  }
+ ]
+}

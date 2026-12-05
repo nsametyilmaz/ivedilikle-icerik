@@ -1,0 +1,345 @@
+{
+ "id": "kafa-travmasi-ve-bt-kurallari",
+ "title": "Kafa travması ve BT kuralları",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG232 (2023) + Kanada BT kafa kuralı + BTF 4. baskı",
+ "summary": [
+  "Hafif kafa travmasında (GKS 13-15) BT ihtiyacı için Kanada BT kafa kuralı veya NICE ölçütleri.",
+  "Antikoagülan kullananda düşük eşik: NICE'a göre başka risk yoksa bile 8 saat içinde BT.",
+  "Ağır TBH'de sekonder beyin hasarını önle: SpO2 > %94, sistolik ≥ 100-110 mmHg, PaCO2 35-45, normoglisemi, normotermi.",
+  "Herniasyon bulgusunda (anizokori, Cushing, GKS düşüşü) hipertonik salin veya mannitol, kısa süreli hiperventilasyon, nöroşirürji.",
+  "GKS'yi bileşenleriyle yaz (E, V, M)."
+ ],
+ "sections": [
+  {
+   "key": "gks",
+   "title": "GKS",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "gks",
+     "title": "Glasgow Koma Skalası",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "e",
+       "label": "Göz (1-4)",
+       "unit": "",
+       "default": 4,
+       "min": 1,
+       "max": 4,
+       "step": 1
+      },
+      {
+       "id": "v",
+       "label": "Sözel (1-5)",
+       "unit": "",
+       "default": 5,
+       "min": 1,
+       "max": 5,
+       "step": 1
+      },
+      {
+       "id": "m",
+       "label": "Motor (1-6)",
+       "unit": "",
+       "default": 6,
+       "min": 1,
+       "max": 6,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "GKS",
+       "expr": "e+v+m",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Göz: 4 kendiliğinden, 3 sesle, 2 ağrıyla, 1 yok. Sözel: 5 oryante, 4 konfüze, 3 uygunsuz kelimeler, 2 anlamsız sesler, 1 yok. Motor: 6 emre uyar, 5 ağrıyı lokalize eder, 4 çeker, 3 anormal fleksiyon, 2 ekstansiyon, 1 yok."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ağırlık",
+      "GKS"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "13-15"
+      ],
+      [
+       "Orta",
+       "9-12"
+      ],
+      [
+       "Ağır",
+       "≤ 8"
+      ]
+     ],
+     "refs": [
+      "btf4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bt",
+   "title": "BT kuralları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "cchr",
+     "title": "Kanada BT kafa kuralı",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yüksek risk: 2. saatte GKS < 15",
+       "points": 1
+      },
+      {
+       "label": "Yüksek risk: açık veya çökme kırığı şüphesi",
+       "points": 1
+      },
+      {
+       "label": "Yüksek risk: kafa tabanı kırığı bulgusu",
+       "points": 1
+      },
+      {
+       "label": "Yüksek risk: ≥ 2 kez kusma",
+       "points": 1
+      },
+      {
+       "label": "Yüksek risk: yaş ≥ 65",
+       "points": 1
+      },
+      {
+       "label": "Orta risk: olay öncesi ≥ 30 dk amnezi",
+       "points": 1
+      },
+      {
+       "label": "Orta risk: tehlikeli mekanizma (araç çarpan yaya, araçtan fırlama, > 1 m veya 5 basamaktan düşme)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Kural negatif: BT gerekmez",
+       "level": "low",
+       "note": "Kural yalnızca uygun hastada geçerli"
+      },
+      {
+       "min": 1,
+       "label": "En az bir ölçüt: BT çek",
+       "level": "high"
+      }
+     ],
+     "note": "Uygulama koşulu: GKS 13-15 ve tanıklı bilinç kaybı, amnezi veya dezoryantasyon. Antikoagülan kullananda, < 16 yaşta, nöbet sonrası ve açık kafa yaralanmasında kullanılmaz."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "NICE NG232: 1 saat içinde BT",
+      ""
+     ],
+     "rows": [
+      [
+       "İlk değerlendirmede GKS < 13 ya da 2. saatte < 15",
+       ""
+      ],
+      [
+       "Açık, çökme veya kafa tabanı kırığı şüphesi",
+       ""
+      ],
+      [
+       "Travma sonrası nöbet",
+       ""
+      ],
+      [
+       "Fokal nörolojik defisit",
+       ""
+      ],
+      [
+       "> 1 kez kusma",
+       ""
+      ]
+     ],
+     "refs": [
+      "niceng232"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "NICE: bilinç kaybı/amnezi + (≥ 65 yaş, kanama bozukluğu, tehlikeli mekanizma, > 30 dk retrograd amnezi) ise 8 saat içinde BT. Antikoagülan kullananda başka ölçüt olmasa da 8 saat içinde BT [T].",
+     "refs": [
+      "niceng232"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agir",
+   "title": "Ağır TBH yönetimi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Havayolu: GKS ≤ 8 veya korumasız havayolu; entübasyonda hipotansiyon ve hipoksiden kaçın.",
+      "BTF: sistolik ≥ 100 mmHg (50-69 yaş), ≥ 110 mmHg (15-49 ve > 70 yaş).",
+      "Herniasyon: %3 NaCl 250 mL (veya %23,4 30 mL santral) ya da mannitol 0,25-1 g/kg; geçici hiperventilasyon (PaCO2 30-35).",
+      "Baş 30°, boyun düz, servikal yaka sıkmasın.",
+      "Antikoagülanı geri döndür; trombosit ve fibrinojeni düzelt.",
+      "Erken nöbet profilaksisi: levetirasetam veya fenitoin 7 gün (ağır TBH)."
+     ],
+     "refs": [
+      "btf4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kanada BT kafa kuralı, hafif kafa travmalı hastalarda nöroşirürjik girişim gerektiren yaralanmalar için %100'e yakın duyarlılık gösterdi ve BT kullanımını belirgin azalttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tek bir hipotansiyon atağı (sistolik < 90) ağır TBH'de mortaliteyi yaklaşık iki katına çıkarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "GKS ≤ 8 = ağır, entübe.",
+      "Hipoksi ve hipotansiyon = sekonder hasar.",
+      "Antikoagülan + kafa travması = BT.",
+      "Herniasyon: hipertonik salin/mannitol + PaCO2 30-35 kısa süre."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Epidural hematom: bikonveks, orta meningeal arter, lusid aralık.",
+      "Subdural hematom: hilal şeklinde, köprü venler, yaşlı ve alkolik.",
+      "Cushing üçlüsü: hipertansiyon, bradikardi, düzensiz solunum.",
+      "Unkal herniasyon: aynı taraf pupil dilatasyonu, karşı taraf hemiparezi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu edilen hafif kafa travmalı hastaya yazılı uyarı ver ve yanında 24 saat bir yetişkin kalmasını öner.",
+      "Yaşlıda geç subdural hematom olabilir; antikoagülan kullananda tekrar BT kararı kurum protokolüne göre [T].",
+      "Sarhoş hastada GKS düşüklüğünü alkole bağlama; BT çek."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında erkek, merdivenden düştü, birkaç saniye bilinç kaybı. GKS 15, kusma yok, antikoagülan kullanmıyor.",
+     "question": "Kanada kuralına göre BT gerekir mi?",
+     "answer": "Evet: yaş ≥ 65 yüksek risk ölçütüdür. BT çek."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng232",
+   "title": "Head injury: assessment and early management (NG232)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng232"
+  },
+  {
+   "id": "cchr",
+   "title": "The Canadian CT Head Rule for patients with minor head injury",
+   "authors": "Stiell IG, et al.",
+   "journal": "Lancet. 2001;357:1391-1396",
+   "year": 2001,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11356436/"
+  },
+  {
+   "id": "btf4",
+   "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
+   "authors": "Carney N, et al.",
+   "journal": "Neurosurgery. 2017;80(1):6-15",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27654000/"
+  },
+  {
+   "id": "crash3",
+   "title": "Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3)",
+   "authors": "CRASH-3 trial collaborators",
+   "journal": "Lancet. 2019;394:1713-1723",
+   "year": 2019,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31623894/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of acute moderate and severe traumatic brain injury",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=traumatic%20brain%20injury%20management"
+  }
+ ]
+}

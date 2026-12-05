@@ -1,0 +1,228 @@
+{
+ "id": "servikal-omurga-nexus-kanada-c-spine",
+ "title": "Servikal omurga: NEXUS ve Kanada C-spine",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NEXUS + Kanada C-spine kuralı + NICE NG232",
+ "summary": [
+  "Uyanık ve stabil hastada görüntüleme ihtiyacını NEXUS veya Kanada C-spine kuralı belirler; Kanada kuralı daha duyarlı ve özgül.",
+  "Görüntüleme gerekiyorsa erişkinde ince kesit BT (grafi değil).",
+  "Bilinci kapalı hastada BT; BT normal ve klinik muayene yapılamıyorsa yaka çıkarılabilir (EAST) [T].",
+  "Sert boyunluk uzun süre kullanılmamalı: bası yarası, KİBAS, havayolu güçlüğü; hareket kısıtlaması (motion restriction) yeterli.",
+  "Nörolojik defisit varsa BT normal olsa da MR."
+ ],
+ "sections": [
+  {
+   "key": "kurallar",
+   "title": "Kurallar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "nexus",
+     "title": "NEXUS (5 ölçüt)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Orta hat servikal hassasiyet var",
+       "points": 1
+      },
+      {
+       "label": "Fokal nörolojik defisit var",
+       "points": 1
+      },
+      {
+       "label": "Bilinç düzeyi değişik",
+       "points": 1
+      },
+      {
+       "label": "İntoksikasyon kanıtı var",
+       "points": 1
+      },
+      {
+       "label": "Dikkat dağıtıcı ağrılı yaralanma var",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Hiçbiri yok: görüntüleme gerekmez",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "label": "En az biri var: görüntüle",
+       "level": "high"
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "Kanada C-spine kuralı (GKS 15, stabil, ≥ 16 yaş)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Uyanık, stabil travma hastası"
+      },
+      {
+       "kind": "decision",
+       "text": "Yüksek risk: yaş ≥ 65, tehlikeli mekanizma ya da ekstremitede parestezi?",
+       "yes": "Görüntüle (BT)",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Düşük risk faktörü var mı? (basit arkadan çarpma, acilde oturur pozisyon, herhangi bir anda yürüyebilmiş, gecikmiş boyun ağrısı, orta hat hassasiyeti yok)",
+       "yes": "Aktif rotasyonu test et",
+       "no": "Görüntüle (BT)"
+      },
+      {
+       "kind": "decision",
+       "text": "Boynunu sağa ve sola 45° çevirebiliyor mu?",
+       "yes": "Görüntüleme gerekmez",
+       "no": "Görüntüle (BT)"
+      }
+     ],
+     "refs": [
+      "ccsr"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Tehlikeli mekanizma: > 1 m veya 5 basamaktan düşme, başa aksiyel yük (dalma), yüksek hızlı veya devrilme/fırlama ile kaza, motorlu araç kazası, bisiklet çarpışması.",
+     "refs": [
+      "ccsr"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kanada C-spine kuralı, doğrudan karşılaştırmada NEXUS'a göre daha duyarlı (%99,4'e karşı %90,7) ve daha özgül bulundu (Stiell, NEJM 2003)."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sert boyunluk takılan hastalarda KİBAS artışı ve havayolu güçlüğü gösterildi; birçok sistem artık sert yaka yerine 'hareket kısıtlaması' öneriyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "NEXUS: hassasiyet, defisit, bilinç, intoksikasyon, dikkat dağıtıcı yaralanma.",
+      "Kanada: ≥ 65, tehlikeli mekanizma, parestezi = görüntüle.",
+      "Erişkinde BT, grafi değil.",
+      "Defisit = MR."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Jefferson kırığı: C1 halkası (aksiyel yük).",
+      "Hangman kırığı: C2 pedikülleri (hiperekstansiyon).",
+      "Odontoid tip II en sık ve en instabil.",
+      "SCIWORA: çocukta radyolojik bulgusuz spinal kord yaralanması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kanada kuralını uygularken boyun rotasyonunu hasta kendisi yapmalı; sen çevirme.",
+      "Yaşlıda düşük enerjili düşme bile C2 kırığı yapabilir; ≥ 65 yaş tek başına görüntüleme nedeni.",
+      "Ankilozan spondilit ve DISH'te küçük travma ile instabil kırık: düşük eşikle BT ve gerekirse MR."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "32 yaşında kadın, düşük hızlı arkadan çarpma. Kazadan sonra yürümüş, acilde oturuyor, boyun ağrısı birkaç saat sonra başlamış, orta hat hassasiyeti yok, boynunu iki yana 45° çevirebiliyor.",
+     "question": "Görüntüleme gerekir mi?",
+     "answer": "Hayır. Yüksek risk faktörü yok, düşük risk faktörleri var ve aktif rotasyon yapabiliyor: Kanada C-spine kuralına göre görüntüleme gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nexus",
+   "title": "Validity of a set of clinical criteria to rule out injury to the cervical spine (NEXUS)",
+   "authors": "Hoffman JR, et al.",
+   "journal": "N Engl J Med. 2000;343:94-99",
+   "year": 2000,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10891516/"
+  },
+  {
+   "id": "ccsr",
+   "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients",
+   "authors": "Stiell IG, et al.",
+   "journal": "JAMA. 2001;286:1841-1848",
+   "year": 2001,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/"
+  },
+  {
+   "id": "niceng232",
+   "title": "Head injury: assessment and early management (NG232)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng232"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and acute management of cervical spinal column injuries in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cervical%20spine%20injury%20evaluation"
+  }
+ ]
+}

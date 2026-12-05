@@ -1,0 +1,213 @@
+{
+ "id": "ekstremite-vaskuler-yaralanmasi",
+ "title": "Ekstremite vasküler yaralanması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + EAST 2012 penetran ekstremite",
+ "summary": [
+  "Kesin (hard) bulgular: pulsatil kanama, büyüyen hematom, nabız yokluğu, üfürüm/thrill, distal iskemi = doğrudan cerrahi.",
+  "Şüpheli (soft) bulgular: stabil hematom, azalmış nabız, büyük damar komşuluğu, sinir defisiti = arteriyel basınç indeksi (API/ABI) ve gerekirse BT anjiyo.",
+  "API < 0,9 = BT anjiyo; ≥ 0,9 ise klinik izlem.",
+  "Turnike: kontrol edilemeyen ekstremite kanamasında hemen; saati yaz.",
+  "Diz çıkığında popliteal arter yaralanması sık: her olguda API ölç."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Ekstremite yaralanması + vasküler şüphe",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Penetran veya ciddi künt ekstremite yaralanması"
+      },
+      {
+       "kind": "decision",
+       "text": "Kesin bulgu var mı?",
+       "yes": "Kanama kontrolü (bası/turnike), doğrudan ameliyathane",
+       "no": "API ölç"
+      },
+      {
+       "kind": "decision",
+       "text": "API < 0,9 mu?",
+       "yes": "BT anjiyografi",
+       "no": "Seri muayene, gözlem"
+      },
+      {
+       "kind": "end",
+       "text": "Revaskülarizasyon sonrası kompartman sendromunu izle"
+      }
+     ],
+     "refs": [
+      "atls10",
+      "east12ext"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "api",
+     "title": "Arteriyel basınç indeksi (API)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yarali",
+       "label": "Yaralı ekstremite distal sistolik (Doppler)",
+       "unit": "mmHg",
+       "default": 100,
+       "min": 0,
+       "max": 300,
+       "step": 5
+      },
+      {
+       "id": "saglam",
+       "label": "Sağlam kol sistolik",
+       "unit": "mmHg",
+       "default": 130,
+       "min": 40,
+       "max": 300,
+       "step": 5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "API",
+       "expr": "yarali/saglam",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "< 0,9: arteriyel yaralanma olasılığı yüksek, BT anjiyografi."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Turnike: yaranın 5-7 cm proksimaline, nabız kaybolana kadar sık; 2 saatin altında komplikasyon düşük. Gerekirse ikinci turnikeyi hemen proksimaline koy.",
+      "Hemostatik pansuman: kavşak bölgelerinde (kasık, aksilla) bası ile birlikte."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Askeri deneyimle turnikenin erken ve geniş kullanımı önlenebilir ölümleri belirgin azalttı; Boston Maraton saldırısı sonrası sivil 'Stop the Bleed' programları yaygınlaştı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Diz çıkıklarının bir kısmı hastaneye gelmeden kendiliğinden yerine oturur; normal görünen dizde de popliteal arter yaralanması olabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kesin bulgu = ameliyathane.",
+      "API < 0,9 = BT anjiyo.",
+      "Turnike saatini yaz.",
+      "Diz çıkığı = API."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Popliteal arter yaralanmasında 6-8 saatten sonra amputasyon oranı belirgin artar.",
+      "Supracondyler humerus kırığında brakiyal arter yaralanması (çocuk).",
+      "Nabız alınması arter yaralanmasını dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Turnikeyi gevşetip 'kontrol etmek' kanama ve reperfüzyon hasarına yol açabilir; cerrahiye kadar dokunma.",
+      "Doppler'i hem el hem ayak bileğinde kullanmayı alışkanlık edin; API hızlı ve ucuz bir taramadır.",
+      "Kasık yaralanmasında turnike işe yaramaz: parmakla doğrudan bası, yarayı gazlı bezle doldur (packing)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Uyluk iç yüzünden bıçaklanma, kanama durmuş, stabil hematom. Ayak nabızları zayıf, API 0,78.",
+     "question": "Sonraki adım?",
+     "answer": "Şüpheli bulgu + API < 0,9: BT anjiyografi ve damar cerrahisi konsültasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "east12ext",
+   "title": "Evaluation and management of penetrating lower extremity arterial trauma: an EAST practice management guideline",
+   "authors": "Fox N, et al.",
+   "journal": "J Trauma Acute Care Surg. 2012;73(5 Suppl 4):S315-S320",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23114487/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Severe lower extremity injury in the adult patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=extremity%20vascular%20injury"
+  }
+ ]
+}

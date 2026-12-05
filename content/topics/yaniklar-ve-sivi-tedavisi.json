@@ -1,0 +1,330 @@
+{
+ "id": "yaniklar-ve-sivi-tedavisi",
+ "title": "Yanıklar ve sıvı tedavisi",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + ABA + ISBI",
+ "summary": [
+  "Yanık alanı (TYVA): erişkinde dokuzlar kuralı, çocukta Lund-Browder; yüzeyel (1. derece) yanık hesaba katılmaz.",
+  "Sıvı: ATLS 10 başlangıç hızı erişkinde 2 mL/kg/%TYVA (çocukta 3, elektrik yanığında 4); yarısı ilk 8 saatte. Klasik Parkland 4 mL/kg/%TYVA.",
+  "Sıvıyı formüle değil idrar çıkışına göre titre et: erişkin 0,5 mL/kg/saat, çocuk (< 30 kg) 1 mL/kg/saat, elektrik 1-1,5 mL/kg/saat.",
+  "Aşırı sıvı (fluid creep): kompartman sendromu ve ARDS riski.",
+  "Yanık merkezine sevk ölçütlerini bil; çevresel derin yanıkta eskarotomi."
+ ],
+ "sections": [
+  {
+   "key": "alan",
+   "title": "Yanık alanı ve derinlik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Erişkin %",
+      "Bebek %"
+     ],
+     "rows": [
+      [
+       "Baş ve boyun",
+       "9",
+       "18"
+      ],
+      [
+       "Her kol",
+       "9",
+       "9"
+      ],
+      [
+       "Gövde önü",
+       "18",
+       "18"
+      ],
+      [
+       "Gövde arkası",
+       "18",
+       "18"
+      ],
+      [
+       "Her bacak",
+       "18",
+       "14"
+      ],
+      [
+       "Perine",
+       "1",
+       "1"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hastanın avuç içi (parmaklar dahil) yaklaşık %1 TYVA'dır; dağınık yanıklarda kullanışlı.",
+      "Derinlik: yüzeyel (eritem), yüzeyel kısmi kalınlık (bül, nemli, ağrılı), derin kısmi kalınlık (soluk, ağrı azalmış), tam kalınlık (beyaz-deri gibi, ağrısız)."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sivi",
+   "title": "Sıvı hesabı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "parkland",
+     "title": "Yanık sıvı hesabı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "tyva",
+       "label": "Yanık alanı (2. ve 3. derece)",
+       "unit": "%",
+       "default": 30,
+       "min": 1,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "katsayi",
+       "label": "Katsayı (erişkin 2, çocuk 3, elektrik 4, Parkland 4)",
+       "unit": "mL/kg/%",
+       "default": 2,
+       "min": 1,
+       "max": 4,
+       "step": 1
+      },
+      {
+       "id": "gecen",
+       "label": "Yanıktan bu yana geçen süre",
+       "unit": "saat",
+       "default": 1,
+       "min": 0,
+       "max": 7.5,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "24 saatlik toplam",
+       "expr": "katsayi*kg*tyva",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İlk 8 saatte verilecek",
+       "expr": "katsayi*kg*tyva/2",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İlk 8 saat hızı (geçen süre düşülerek)",
+       "expr": "(katsayi*kg*tyva/2)/(8-gecen)",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Sonraki 16 saat hızı",
+       "expr": "(katsayi*kg*tyva/2)/16",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Ringer laktat. İlk 8 saat yanık anından itibaren sayılır, acile geliş anından değil. Daha önce verilen sıvıyı düş. Çocukta ayrıca idame sıvısı (dekstrozlu) ekle. Formül yalnızca başlangıç; idrar çıkışına göre titre et."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "80 kg erişkin, %40 kısmi ve tam kalınlık termal yanık, 2 saat sonra acilde.",
+     "steps": [
+      "ATLS 10: 2 × 80 × 40 = 6400 mL / 24 saat",
+      "İlk 8 saat: 3200 mL; 2 saat geçmiş, kalan 6 saatte: 3200 / 6 ≈ 533 mL/saat",
+      "Sonraki 16 saat: 3200 / 16 = 200 mL/saat",
+      "Hedef idrar: 0,5 mL/kg/saat = 40 mL/saat"
+     ],
+     "result": "Başlangıç ≈ 530 mL/saat Ringer laktat; idrar 30-50 mL/saat aralığında kalacak şekilde saatlik ayarla."
+    }
+   ]
+  },
+  {
+   "key": "sevk",
+   "title": "Sevk ve özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yanık merkezine sevk (ABA): > %10 kısmi kalınlık, tam kalınlık yanık, yüz-el-ayak-genital-perine ve büyük eklem yanıkları, elektrik ve kimyasal yanık, inhalasyon hasarı, ciddi eşlik eden hastalık veya travma, çocuk ve bakım gereksinimi.",
+      "Çevresel tam kalınlık göğüs yanığı: ventilasyon güçlüğünde eskarotomi; ekstremitede distal iskemi bulgusu varsa eskarotomi.",
+      "Kimyasal yanık: bol suyla en az 20-30 dakika yıka (alkali daha uzun); hidroflorik asitte kalsiyum glukonat jel.",
+      "Elektrik yanığı: EKG, CK, miyoglobinüri; görünen yanık iç hasarı yansıtmaz.",
+      "Tetanoz profilaksisi; profilaktik sistemik antibiyotik önerilmez."
+     ],
+     "refs": [
+      "aba",
+      "isbi",
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 10. baskı, sıvı yüklenmesi (fluid creep) nedeniyle başlangıç hızını Parkland'ın 4 mL'sinden 2 mL/kg/%TYVA'ya indirdi; amaç yine idrar çıkışına göre titrasyon."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yanık hastalarında hipotermi hızla gelişir; soğuk su ile uzun süre yıkama büyük yanıklarda zararlıdır (yalnız ilk 20 dakika, küçük alanda)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dokuzlar kuralı; avuç = %1.",
+      "ATLS: 2 mL (erişkin), 3 mL (çocuk), 4 mL (elektrik).",
+      "Yarısı ilk 8 saat (yanık anından).",
+      "İdrar 0,5 / 1 / 1-1,5 mL/kg/saat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yüzeyel (1. derece) yanık sıvı hesabına girmez.",
+      "Çocukta baş oranı büyük: bebekte baş %18.",
+      "Elektrik yanığında rabdomiyoliz ve aritmi; idrar hedefi daha yüksek.",
+      "Karbon monoksit SpO2'yi yanlış normal gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yanık alanını genellikle fazla tahmin ederiz; özellikle yüzeyel yanığı hesaba katmak gereksiz sıvıya yol açar.",
+      "Kısmi kalınlık yanıkta bülleri temiz örtüyle kapat, gümüşlü veya yapışmayan pansuman; streç film ilk taşımada iyi bir geçici örtüdür.",
+      "Yüksek sıvı hızında karın içi basıncı (mesane basıncı) izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "20 kg, 5 yaşında çocuk; kaynar suyla göğüs ve iki kolda %20 kısmi kalınlık yanık, 1 saat önce.",
+     "question": "Sıvı planı?",
+     "answer": "ATLS 10 çocuk: 3 × 20 × 20 = 1200 mL/24 saat. İlk 8 saatte 600 mL; 1 saat geçtiği için kalan 7 saatte ≈ 86 mL/saat Ringer laktat. Ek olarak dekstrozlu idame sıvısı. Hedef idrar 1 mL/kg/saat = 20 mL/saat. Yanık merkezine sevk (çocuk, %20)."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2018",
+     "old": "Parkland: 4 mL/kg/%TYVA, tüm erişkinler.",
+     "new": "ATLS 10: termal yanıkta erişkin 2, çocuk 3, elektrik 4 mL/kg/%TYVA ile başla; idrara göre titre et.",
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "aba",
+   "title": "ABA Guidelines for Burn Patient Referral (2022) ve Advanced Burn Life Support",
+   "authors": "American Burn Association",
+   "journal": "ABA, 2022",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ameriburn.org/resources/burn-center-referral-resources/"
+  },
+  {
+   "id": "isbi",
+   "title": "ISBI Practice Guidelines for Burn Care",
+   "authors": "ISBI Practice Guidelines Committee",
+   "journal": "Burns. 2016;42(5):953-1021",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27542292/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency care of moderate and severe thermal burns in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=thermal%20burns%20emergency%20care"
+  }
+ ]
+}

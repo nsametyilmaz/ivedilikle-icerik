@@ -1,0 +1,198 @@
+{
+ "id": "spinal-kord-yaralanmasi",
+ "title": "Spinal kord yaralanması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + AANS/CNS 2013",
+ "summary": [
+  "Defisit düzeyini ve tamlığını belirle (ASIA/ISNCSCI); sakral koruma (perianal duyu, istemli anal kasılma) varsa yaralanma tam değildir.",
+  "Nörojenik şok (T6 üstü): hipotansiyon + bradikardi + sıcak cilt; önce kanamayı dışla.",
+  "OAB hedefi ilk 7 gün 85-90 mmHg (AANS/CNS 2013) [T].",
+  "Yüksek doz metilprednizolon rutin önerilmez.",
+  "Yüksek servikal yaralanmada (C5 ve üstü) solunum yetmezliği: erken havayolu."
+ ],
+ "sections": [
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sendrom",
+      "Bulgu"
+     ],
+     "rows": [
+      [
+       "Santral kord",
+       "Kollarda bacaklardan daha fazla güçsüzlük; yaşlı, hiperekstansiyon, servikal darlık"
+      ],
+      [
+       "Anterior kord",
+       "Motor kayıp + ağrı/ısı kaybı; propriosepsiyon korunur; kötü prognoz"
+      ],
+      [
+       "Brown-Séquard",
+       "Aynı taraf motor ve propriosepsiyon kaybı, karşı taraf ağrı/ısı kaybı; penetran yaralanma; iyi prognoz"
+      ],
+      [
+       "Konus medullaris / kauda ekuina",
+       "Eyer anestezisi, idrar retansiyonu, anal tonus kaybı"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Şok tipi",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "Nörojenik şok",
+       "Hipotansiyon, bradikardi, sıcak ve kuru cilt; sempatik kayıp"
+      ],
+      [
+       "Spinal şok",
+       "Yaralanma altında geçici arefleksi ve flask paralizi (hemodinamik değil)"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Omurga hareket kısıtlaması; log-roll.",
+      "Havayolu: C5 ve üstünde erken entübasyon (video laringoskop, manuel inline stabilizasyon). Süksinilkolin ilk 48 saatte güvenli; sonra hiperkalemi riski.",
+      "Hipotansiyonda önce kanamayı dışla; sıvı, sonra noradrenalin (bradikardide), atropin.",
+      "OAB hedefi 85-90 mmHg (7 gün) [T].",
+      "Mesane sondası, nazogastrik sonda (ileus), bası yaralarının önlenmesi, DVT profilaksisi.",
+      "Erken (< 24 saat) cerrahi dekompresyon için omurga cerrahisi."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "NASCIS çalışmalarından sonra yıllarca rutin uygulanan yüksek doz metilprednizolon, artan enfeksiyon ve GİS kanama riski nedeniyle bugün rutin önerilmiyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nörojenik şokta bradikardi, trakeal aspirasyon gibi vagal uyarılarla asistoliye kadar ilerleyebilir; aspirasyon öncesi atropin hazır tut."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Nörojenik şok: hipotansiyon + bradikardi + sıcak cilt.",
+      "Önce kanamayı dışla.",
+      "Sakral koruma = tam olmayan yaralanma.",
+      "Rutin steroid yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "C3-4-5 diyaframı canlı tutar (frenik sinir).",
+      "Priapizm yüksek spinal kord yaralanmasının bulgusu olabilir.",
+      "Otonomik disrefleksi: T6 üstü kronik yaralanmada mesane/barsak distansiyonu ile ağır hipertansiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Nörolojik muayeneyi zamanlı olarak kaydet; ilerleme cerrahi kararını değiştirir.",
+      "Sert tahtadan ilk fırsatta indir; bası yaraları saatler içinde başlar.",
+      "Spinal kord yaralanmalı hastada karın muayenesi güvenilmez; düşük eşikle BT."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Sığ suya atlayan 20 yaşında erkek, kollarda ve bacaklarda güçsüzlük. KB 82/50, nabız 52, cilt sıcak. FAST negatif, pelvis stabil.",
+     "question": "Şokun nedeni ve tedavi?",
+     "answer": "Servikal spinal kord yaralanmasına bağlı nörojenik şok (kanama dışlandı). Omurga koruması, solunumu izle (gerekirse erken entübasyon), dikkatli sıvı, noradrenalin, bradikardide atropin; OAB hedefi 85-90 [T], BT ve MR, omurga cerrahisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute traumatic spinal cord injury",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20traumatic%20spinal%20cord%20injury"
+  }
+ ]
+}

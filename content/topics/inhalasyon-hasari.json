@@ -1,0 +1,185 @@
+{
+ "id": "inhalasyon-hasari",
+ "title": "İnhalasyon hasarı",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + ABA + ISBI",
+ "summary": [
+  "Kapalı alan yangını, yüzde yanık, yanık burun kılları, ağızda kurum, ses kısıklığı, stridor = inhalasyon hasarı düşün.",
+  "Üst havayolu ödemi saatler içinde artar: stridor, ses değişikliği, derin yüz-boyun yanığında erken entübasyon (geniş tüp, ≥ 8,0).",
+  "Karbon monoksit: SpO2 normal görünebilir; COHb ölç, %100 O2 (gerekirse hiperbarik).",
+  "Siyanür: kapalı alan yangını + bilinç bozukluğu/şok + laktat > 8 mmol/L = hidroksokobalamin 5 g IV.",
+  "Alt havayolu hasarı: bronkospazm, atelektazi, pnömoni; nebülize heparin ve N-asetilsistein kanıtı sınırlı."
+ ],
+ "sections": [
+  {
+   "key": "havayolu",
+   "title": "Havayolu kararı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Entübasyon endikasyonları: stridor, solunum sıkıntısı, ses değişikliği, derin yüz ve boyun yanığı, orofaringeal ödem, bilinç bozukluğu, büyük yanık (> %40) ve uzun transfer.",
+      "Yalnızca yüzde yanık veya burun kılı yanığı tek başına entübasyon nedeni değil; fiberoptik değerlendirme veya yakın gözlem [T].",
+      "Geniş tüp (≥ 8,0): bronkoskopi ve sekresyon temizliği için.",
+      "Süksinilkolin ilk 24 saatte güvenli; sonra hiperkalemi riski."
+     ],
+     "refs": [
+      "atls10",
+      "isbi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "toksik",
+   "title": "Karbon monoksit ve siyanür",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Toksin",
+      "Tanı",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Karbon monoksit",
+       "COHb (venöz gaz yeterli); sigara içmeyende > %3, içende > %10 anlamlı; baş ağrısı, konfüzyon, kardiyak iskemi",
+       "%100 O2 (rezervuarlı maske veya entübe); hiperbarik O2: bilinç kaybı, nörolojik bulgu, gebelik, COHb > %25, iskemi [T]"
+      ],
+      [
+       "Siyanür",
+       "Laktat > 8 mmol/L, açıklanamayan şok veya bilinç bozukluğu, yüksek venöz O2",
+       "Hidroksokobalamin 5 g IV 15 dk'da (çocuk 70 mg/kg); gerekirse ikinci 5 g"
+      ]
+     ],
+     "refs": [
+      "isbi"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hidroksokobalamin idrarı ve cildi kırmızıya boyar ve bazı laboratuvar ölçümlerini (kolorimetrik testler, CO-oksimetri) bozar; vermeden önce kan örneklerini al."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yangından kurtulan hastalarda ölümün en sık nedeni yanık değil, inhalasyon hasarı ve karbon monoksittir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hidroksokobalamin, siyanürü bağlayarak siyanokobalamine (B12 vitamini) dönüştürür ve idrarla atılır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Stridor, ses kısıklığı = erken entübasyon.",
+      "SpO2 CO'da yanıltır.",
+      "Laktat > 8 + yangın = siyanür, hidroksokobalamin 5 g.",
+      "Tüp ≥ 8,0."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "CO'nun hemoglobine afinitesi oksijenden yaklaşık 200-250 kat fazladır.",
+      "%100 O2 ile COHb yarı ömrü yaklaşık 60-90 dakika; hiperbarik O2 ile yaklaşık 20-30 dakika.",
+      "Siyanür sitokrom oksidazı inhibe eder: venöz kan arteriyelleşir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yangından gelen hastada ilk gazı CO-oksimetreyle iste (COHb ve methemoglobin).",
+      "Entübasyonu erteleme kararı verdiysen hastayı izlemsiz bırakma; ödem 24-48 saat içinde zirve yapar.",
+      "Gebede CO zehirlenmesinde fetal hemoglobin CO'yu daha çok bağlar; hiperbarik O2 için eşik düşük."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ev yangınından çıkarılan 45 yaşında erkek, ağızda kurum, ses kısık, GKS 12, KB 85/50, laktat 11 mmol/L, SpO2 %98.",
+     "question": "Yönetim?",
+     "answer": "İnhalasyon hasarı + olası CO ve siyanür zehirlenmesi. Erken entübasyon (geniş tüp), %100 O2, COHb ölçümü, örnekleri aldıktan sonra hidroksokobalamin 5 g IV 15 dakikada. Şok için sıvı ve vazopresör; hiperbarik O2 değerlendirmesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "isbi",
+   "title": "ISBI Practice Guidelines for Burn Care",
+   "authors": "ISBI Practice Guidelines Committee",
+   "journal": "Burns. 2016;42(5):953-1021",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27542292/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Inhalation injury from heat, smoke, or chemical irritants",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=smoke%20inhalation%20injury"
+  }
+ ]
+}

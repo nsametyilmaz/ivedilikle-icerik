@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1668,115 +1668,210 @@
    "id": "primer-ve-sekonder-baki",
    "title": "Primer ve sekonder bakı",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Primer bakı: xABCDE; ölümcül olanı bulduğun anda tedavi et.",
+   "kind": "topic"
   },
   {
    "id": "hemorajik-sok-ve-masif-transfuzyon",
    "title": "Hemorajik şok ve masif transfüzyon",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Masif transfüzyon: 24 saatte ≥ 10 ünite eritrosit ya da 1 saatte ≥ 3-4 ünite; erken öngörü için ABC skoru veya şok indeksi.",
+   "kind": "topic"
   },
   {
    "id": "txa",
    "title": "TXA",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Traneksamik asit: kanayan veya kanama riski yüksek travma hastasına yaralanmadan sonraki ilk 3 saatte.",
+   "kind": "topic"
   },
   {
    "id": "kafa-travmasi-ve-bt-kurallari",
    "title": "Kafa travması ve BT kuralları",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Hafif kafa travmasında (GKS 13-15) BT ihtiyacı için Kanada BT kafa kuralı veya NICE ölçütleri.",
+   "kind": "topic"
   },
   {
    "id": "servikal-omurga-nexus-kanada-c-spine",
-   "title": "Servikal omurga (NEXUS, Kanada C-spine)",
+   "title": "Servikal omurga: NEXUS ve Kanada C-spine",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Uyanık ve stabil hastada görüntüleme ihtiyacını NEXUS veya Kanada C-spine kuralı belirler; Kanada kuralı daha duyarlı ve özgül.",
+   "kind": "topic"
   },
   {
    "id": "spinal-kord-yaralanmasi",
    "title": "Spinal kord yaralanması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Defisit düzeyini ve tamlığını belirle (ASIA/ISNCSCI); sakral koruma (perianal duyu, istemli anal kasılma) varsa yaralanma tam değildir.",
+   "kind": "topic"
   },
   {
    "id": "toraks-travmasi",
    "title": "Toraks travması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Ölümcül altılı (primer bakıda): havayolu obstrüksiyonu, tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs, tamponad.",
+   "kind": "topic"
   },
   {
    "id": "abdominal-travma-ve-fast",
    "title": "Abdominal travma ve FAST",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "İnstabil hasta + FAST pozitif = laparotomi (veya kanama kontrolü); stabil hastada kontrastlı BT.",
+   "kind": "topic"
   },
   {
    "id": "pelvik-kirik",
    "title": "Pelvik kırık",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yüksek enerjili travmada instabil pelvik kırık ciddi retroperitoneal kanama yapar; kanamanın çoğu venöz pleksustan.",
+   "kind": "topic"
   },
   {
    "id": "uriner-sistem-travmasi",
    "title": "Üriner sistem travması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Böbrek yaralanmalarının çoğu künt ve konservatif izlenir; instabilite veya devam eden kanamada anjiyoembolizasyon veya cerrahi.",
+   "kind": "topic"
   },
   {
    "id": "ekstremite-vaskuler-yaralanmasi",
    "title": "Ekstremite vasküler yaralanması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kesin (hard) bulgular: pulsatil kanama, büyüyen hematom, nabız yokluğu, üfürüm/thrill, distal iskemi = doğrudan cerrahi.",
+   "kind": "topic"
   },
   {
    "id": "kompartman-sendromu",
    "title": "Kompartman sendromu",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kapalı fasya bölmesinde basınç artışı: kas ve sinir iskemisi. En sık tibia kırığı ve ön bacak kompartmanı.",
+   "kind": "topic"
   },
   {
    "id": "yaniklar-ve-sivi-tedavisi",
    "title": "Yanıklar ve sıvı tedavisi",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Yanık alanı (TYVA): erişkinde dokuzlar kuralı, çocukta Lund-Browder; yüzeyel (1. derece) yanık hesaba katılmaz.",
+   "kind": "topic"
   },
   {
    "id": "inhalasyon-hasari",
-   "title": "Inhalasyon hasarı",
+   "title": "İnhalasyon hasarı",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kapalı alan yangını, yüzde yanık, yanık burun kılları, ağızda kurum, ses kısıklığı, stridor = inhalasyon hasarı düşün.",
+   "kind": "topic"
   },
   {
    "id": "maksillofasiyal-travma",
    "title": "Maksillofasiyal travma",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Öncelik havayolu: kanama, ödem, instabil mandibula veya orta yüz kırığı havayolunu tıkayabilir.",
+   "kind": "topic"
   },
   {
    "id": "penetran-boyun-yaralanmasi",
    "title": "Penetran boyun yaralanması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Platizmayı geçen yaralanma ciddi kabul edilir; yarayı acilde derinlemesine keşfetme veya sonda ile yoklama.",
+   "kind": "topic"
   },
   {
    "id": "geriatrik-travma",
    "title": "Geriatrik travma",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yaşlıda 'normal' vital bulgular şoku gizleyebilir: beta-bloker, hipertansiyon öyküsü, azalmış fizyolojik rezerv.",
+   "kind": "topic"
   },
   {
    "id": "gebe-travmasi",
    "title": "Gebe travması",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Annenin resüsitasyonu fetüsü kurtarmanın en iyi yoludur.",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-travma",
    "title": "Pediatrik travma",
    "chapter": "travma",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Çocuk küçük erişkin değildir: hipotansiyon geç ve ani gelir; taşikardi ve kapiller dolum erken uyarır.",
+   "kind": "topic"
   },
   {
    "id": "omuz-cikigi-ve-reduksiyon",
@@ -3093,6 +3188,139 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-pediatrik-travma-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-travma",
+   "title": "Pediatrik travma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gebe-travmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "gebe-travmasi",
+   "title": "Gebe travması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-geriatrik-travma-v1",
+   "date": "2026-12-05",
+   "topicId": "geriatrik-travma",
+   "title": "Geriatrik travma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-penetran-boyun-yaralanmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "penetran-boyun-yaralanmasi",
+   "title": "Penetran boyun yaralanması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-maksillofasiyal-travma-v1",
+   "date": "2026-12-05",
+   "topicId": "maksillofasiyal-travma",
+   "title": "Maksillofasiyal travma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-inhalasyon-hasari-v1",
+   "date": "2026-12-05",
+   "topicId": "inhalasyon-hasari",
+   "title": "İnhalasyon hasarı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yaniklar-ve-sivi-tedavisi-v1",
+   "date": "2026-12-05",
+   "topicId": "yaniklar-ve-sivi-tedavisi",
+   "title": "Yanıklar ve sıvı tedavisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kompartman-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "kompartman-sendromu",
+   "title": "Kompartman sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ekstremite-vaskuler-yaralanmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "ekstremite-vaskuler-yaralanmasi",
+   "title": "Ekstremite vasküler yaralanması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-uriner-sistem-travmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "uriner-sistem-travmasi",
+   "title": "Üriner sistem travması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pelvik-kirik-v1",
+   "date": "2026-12-05",
+   "topicId": "pelvik-kirik",
+   "title": "Pelvik kırık eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-abdominal-travma-ve-fast-v1",
+   "date": "2026-12-05",
+   "topicId": "abdominal-travma-ve-fast",
+   "title": "Abdominal travma ve FAST eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-toraks-travmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "toraks-travmasi",
+   "title": "Toraks travması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-spinal-kord-yaralanmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "spinal-kord-yaralanmasi",
+   "title": "Spinal kord yaralanması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-servikal-omurga-nexus-kanada-c-spine-v1",
+   "date": "2026-12-05",
+   "topicId": "servikal-omurga-nexus-kanada-c-spine",
+   "title": "Servikal omurga: NEXUS ve Kanada C-spine eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kafa-travmasi-ve-bt-kurallari-v1",
+   "date": "2026-12-05",
+   "topicId": "kafa-travmasi-ve-bt-kurallari",
+   "title": "Kafa travması ve BT kuralları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-txa-v1",
+   "date": "2026-12-05",
+   "topicId": "txa",
+   "title": "TXA eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hemorajik-sok-ve-masif-transfuzyon-v1",
+   "date": "2026-12-05",
+   "topicId": "hemorajik-sok-ve-masif-transfuzyon",
+   "title": "Hemorajik şok ve masif transfüzyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-primer-ve-sekonder-baki-v1",
+   "date": "2026-12-05",
+   "topicId": "primer-ve-sekonder-baki",
+   "title": "Primer ve sekonder bakı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-acil-serviste-yogun-bakim-hastasi-v1",
    "date": "2026-12-05",

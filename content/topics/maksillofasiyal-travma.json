@@ -1,0 +1,195 @@
+{
+ "id": "maksillofasiyal-travma",
+ "title": "Maksillofasiyal travma",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + AO CMF",
+ "summary": [
+  "Öncelik havayolu: kanama, ödem, instabil mandibula veya orta yüz kırığı havayolunu tıkayabilir.",
+  "Le Fort I-III kırıkları; orta yüzün hareketliliği ile muayene.",
+  "Retrobulber hematom: proptozis, görme kaybı, göz içi basıncı > 40 mmHg = acil lateral kantotomi.",
+  "Orbita taban kırığında yukarı bakış kısıtlılığı (inferior rektus sıkışması) ve infraorbital uyuşukluk.",
+  "Septal hematom: drenaj (eyer burun ve apse riski)."
+ ],
+ "sections": [
+  {
+   "key": "yaralanmalar",
+   "title": "Yaralanmalar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yaralanma",
+      "Bulgu",
+      "Acil yaklaşım"
+     ],
+     "rows": [
+      [
+       "Le Fort I",
+       "Üst çene ve damak hareketli",
+       "Havayolu, cerrahi"
+      ],
+      [
+       "Le Fort II",
+       "Burun ve üst çene birlikte hareketli (piramidal)",
+       "Havayolu; nazal entübasyon ve nazogastrik sondadan kaçın"
+      ],
+      [
+       "Le Fort III",
+       "Tüm yüz kafatasından ayrık (kraniofasiyal ayrılma)",
+       "Havayolu, BOS kaçağı, kafa tabanı kırığı"
+      ],
+      [
+       "Mandibula",
+       "Maloklüzyon, dil altı hematom, alt dudak uyuşması",
+       "Açık kırık: antibiyotik; iki taraflı kırıkta dil geriye kaçar"
+      ],
+      [
+       "Orbita tabanı (blowout)",
+       "Diplopi, yukarı bakış kısıtlı, enoftalmi, infraorbital uyuşukluk",
+       "BT; kas sıkışmasında (özellikle çocuk) acil cerrahi"
+      ],
+      [
+       "Retrobulber hematom",
+       "Proptozis, ağrı, görme kaybı, RAPD, yüksek GİB",
+       "Lateral kantotomi + kantolizis (dakikalar önemli)"
+      ],
+      [
+       "Septal hematom",
+       "Septumda mor şişlik",
+       "İnsizyon ve drenaj, tampon"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "havayolu",
+   "title": "Havayolu",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hastayı oturt veya öne eğ (omurga yaralanması dışlanmışsa) kanın dışarı akmasını sağla.",
+      "İki taraflı mandibula kırığında dili öne çekmek için dil dikişi veya çene itme.",
+      "Zor havayolu: çift aspirasyon, video laringoskop, cerrahi havayolu (krikotirotomi) setini aç.",
+      "Ağır orta yüz kanamasında: posterior tampon (Foley), anterior tampon, TXA."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Le Fort, 1901'de kadavraların başlarını farklı yüksekliklerden masa kenarına çarparak kırık hatlarını tanımladı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocuklarda orbita taban kırığı 'beyaz göz' (white-eyed blowout) şeklinde, dış bulgu olmadan kas sıkışması ve bradikardi-kusma (okülokardiyak refleks) ile gelebilir; acil cerrahi gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Havayolu önce.",
+      "Retrobulber hematom = kantotomi.",
+      "Le Fort II-III'te nazal tüp yok.",
+      "Septal hematom = drenaj."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Lateral kantotomi endikasyonu: GİB > 40 mmHg + görme kaybı veya proptozis.",
+      "İnfraorbital sinir uyuşukluğu orbita taban veya zigoma kırığını gösterir.",
+      "Zigomatikomaksiller kompleks kırığında trismus olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Retrobulber hematomda görüntüleme için zaman kaybetme; görme kaybı 90-120 dakikada kalıcı olabilir.",
+      "Yüz kesilerinde parotis kanalı ve fasiyal sinir dallarını muayene et.",
+      "Diş avülsiyonunda dişi kökünden tutma, süt veya tuzlu suda sakla, 60 dakika içinde yerine koy (kalıcı diş)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yumruk darbesi sonrası sağ gözde ağrı, belirgin proptozis, görme bulanık, RAPD pozitif, göz içi basıncı 52 mmHg.",
+     "question": "Ne yaparsın?",
+     "answer": "Retrobulber hematom ve görmeyi tehdit eden orbital kompartman sendromu. BT beklemeden lateral kantotomi ve inferior kantolizis; sonra göz ve BT."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of facial trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=facial%20trauma%20evaluation"
+  }
+ ]
+}

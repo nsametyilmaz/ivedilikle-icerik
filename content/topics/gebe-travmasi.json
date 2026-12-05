@@ -1,0 +1,176 @@
+{
+ "id": "gebe-travmasi",
+ "title": "Gebe travması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + ACOG",
+ "summary": [
+  "Annenin resüsitasyonu fetüsü kurtarmanın en iyi yoludur.",
+  "≥ 20 hafta: uterusu elle sola it (veya sol yan eğim); aortokaval basıyı kaldır.",
+  "Gebelikte fizyolojik değişiklikler: kan hacmi %40-50 artar; %30'a varan kayıpta vital bulgular normal kalabilir (fetüs ise erkenden etkilenir).",
+  "≥ 20-24 hafta: en az 4-6 saat kardiyotokografi (dekolman için).",
+  "Rh negatif anneye anti-D immünoglobulin; gerekli görüntüleme (BT dahil) esirgenmemeli."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "xABCDE; oksijen bol ver (fetal hipoksiyi önle).",
+      "Uterus yer değiştirme (≥ 20 hafta); omurga koruması gerekiyorsa sırt tahtasını sola eğ.",
+      "İki geniş damar yolu; sıvı ve kan; vazopresörler uterus kan akımını azaltabilir ama gerekiyorsa kullan.",
+      "FAST; fetal kalp sesi ve gebelik haftası (fundus yüksekliği).",
+      "Kardiyotokografi: ≥ 20-24 hafta, en az 4-6 saat; kasılma, hassasiyet, vajinal kanama veya anormal trase varsa daha uzun.",
+      "Kleihauer-Betke; Rh negatifte anti-D (genellikle 300 mcg, KB testine göre ek doz).",
+      "Gerekli BT'yi yap; fetal doz çoğu travma BT'sinde düşük.",
+      "Arrestte perimortem sezaryen (bkz. Gebelikte arrest)."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls10",
+      "acog"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel tablolar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Plasenta dekolmanı:** vajinal kanama, uterus hassasiyeti, kasılmalar, fetal distres; künt travmadan saatler sonra bile olabilir; US duyarlılığı düşük.",
+      "**Uterus rüptürü:** şok, karın ağrısı, fetal parçaların palpasyonu.",
+      "**Fizyolojik değerler:** nabız 10-15/dk artar, KB ikinci trimesterde 5-15 mmHg düşer, PaCO2 30 mmHg civarı normaldir (35-40 göreceli hiperkapni), fibrinojen yüksektir.",
+      "**Aile içi şiddet:** gebelikte artar; yalnız görüşme ve tarama."
+     ],
+     "refs": [
+      "atls10",
+      "acog"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gebelikteki hipervolemi nedeniyle anne kan hacminin %30'unu kaybedene kadar vital bulgular normal kalabilir, ama uteroplasental akım erkenden azalır; fetal taşikardi veya bradikardi annenin ilk şok bulgusu olabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Emniyet kemerinin yanlış (karın üstünden) takılması plasenta dekolmanı riskini artırır; kucak kemeri karın altından, pelvis kemiklerinin üzerinden geçmeli."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anneyi kurtar, fetüsü kurtar.",
+      "≥ 20 hafta: uterusu sola it.",
+      "4-6 saat CTG.",
+      "Rh negatif = anti-D."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gebelikte PaCO2 normali yaklaşık 30 mmHg'dir.",
+      "Dekolman künt travmada fetal ölümün en sık nedenidir.",
+      "Fibrinojen gebelikte yüksektir; 'normal' değer DİK'i gizleyebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kadın doğum ekibini erkenden çağır; fetal monitörizasyonu acil serviste başlat.",
+      "Gebelik testini doğurganlık çağındaki tüm travma kadınlarında yap.",
+      "Taburculukta: kanama, sıvı gelmesi, kasılma ve bebek hareketlerinde azalma için uyarı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "32 haftalık gebe, düşük hızlı trafik kazası; şikâyeti yok, vital bulgular normal, Rh negatif.",
+     "question": "Plan?",
+     "answer": "Uterusu sola it, FAST, en az 4-6 saat kardiyotokografi, Kleihauer-Betke ve anti-D immünoglobulin. Kasılma, kanama veya anormal trase yoksa uyarılarla taburculuk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "acog",
+   "title": "Obstetric Care Consensus/Committee Opinion: Trauma in pregnancy (ACOG)",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "ACOG",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acog.org/clinical"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of major trauma in pregnancy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=trauma%20in%20pregnancy"
+  }
+ ]
+}

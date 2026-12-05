@@ -1,0 +1,198 @@
+{
+ "id": "penetran-boyun-yaralanmasi",
+ "title": "Penetran boyun yaralanması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WTA 2013/2020 + EAST",
+ "summary": [
+  "Platizmayı geçen yaralanma ciddi kabul edilir; yarayı acilde derinlemesine keşfetme veya sonda ile yoklama.",
+  "Kesin bulgular (aktif kanama, büyüyen/pulsatil hematom, üfürüm, yaradan hava kabarcığı, havayolu tehlikesi, hemoptizi, şok, nörolojik defisit) = ameliyathane.",
+  "Kesin bulgu yoksa bölgeden bağımsız ('no-zone') yaklaşım: BT anjiyografi.",
+  "Havayolu: erken ve en deneyimli kişi tarafından; cerrahi havayolu hazır.",
+  "Venöz yaralanmada hava embolisi riski: Trendelenburg, yarayı kapat."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Penetran boyun yaralanması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Platizmayı geçen yaralanma"
+      },
+      {
+       "kind": "decision",
+       "text": "Havayolu tehlikede mi?",
+       "yes": "Entübasyon (deneyimli kişi), cerrahi havayolu hazır",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Kesin bulgu var mı?",
+       "yes": "Doğrudan ameliyathane (parmakla bası, Foley balon tamponu)",
+       "no": "BT anjiyografi (boyun + toraks üst kısmı)"
+      },
+      {
+       "kind": "end",
+       "text": "BT normal ve asemptomatik: gözlem"
+      }
+     ],
+     "refs": [
+      "wta"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Sınırlar"
+     ],
+     "rows": [
+      [
+       "I",
+       "Klavikula ile krikoid arası (büyük damarlar, üst mediasten)"
+      ],
+      [
+       "II",
+       "Krikoid ile mandibula açısı arası (en sık)"
+      ],
+      [
+       "III",
+       "Mandibula açısının üstü, kafa tabanına kadar"
+      ]
+     ],
+     "refs": [
+      "wta"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bölgeler anatomik tanım için kullanılmaya devam ediyor ama yönetim kararı artık bölgeye değil klinik bulguya ve BT anjiyografiye dayanıyor.",
+     "refs": [
+      "wta"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kanayan boyun yarasına Foley sonda yerleştirip balonu şişirmek, ameliyathaneye kadar etkili bir geçici tampon sağlayabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Boynun bölge sistemi 1969'da tanımlandı; BT anjiyografinin yaygınlaşmasıyla 'no-zone' yaklaşımı zorunlu boyun eksplorasyonunu büyük ölçüde azalttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kesin bulgu = ameliyathane.",
+      "Yoksa BT anjiyo.",
+      "Yarayı acilde yoklama.",
+      "Hava embolisi: Trendelenburg ve kapat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yaradan hava çıkması laringotrakeal yaralanmayı gösterir.",
+      "Özofagus yaralanması geç tanı alır; mediastinit riski.",
+      "Horner sendromu karotis yaralanmasını düşündürebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Servikal yaka penetran boyun yaralanmasında rutin gerekmez ve hematomu gizleyebilir.",
+      "Entübasyonu 'hasta iyi görünüyor' diye erteleme: büyüyen hematom dakikalar içinde havayolunu kapatabilir.",
+      "Krikotirotomi setini açık tut; anatomi bozulduysa trakeostomi gerekebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Boyun sol tarafından (bölge II) bıçaklanma. Büyüyen hematom, ses değişikliği başlıyor, KB 110/70.",
+     "question": "Öncelik?",
+     "answer": "Kesin bulgu (büyüyen hematom) + havayolu tehlikede: deneyimli kişi tarafından erken entübasyon, cerrahi havayolu hazır, doğrudan ameliyathane."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wta",
+   "title": "Western Trauma Association critical decisions in trauma: penetrating neck trauma",
+   "authors": "Sperry JL, et al.",
+   "journal": "J Trauma Acute Care Surg. 2013;75(6):936-940",
+   "year": 2013,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24256663/"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Penetrating neck injuries: Initial evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=penetrating%20neck%20trauma"
+  }
+ ]
+}

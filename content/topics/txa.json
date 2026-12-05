@@ -1,0 +1,214 @@
+{
+ "id": "txa",
+ "title": "TXA",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CRASH-2 + CRASH-3 + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "Traneksamik asit: kanayan veya kanama riski yüksek travma hastasına yaralanmadan sonraki ilk 3 saatte.",
+  "Doz: 1 g IV 10 dakikada, ardından 1 g 8 saatte (infüzyon).",
+  "3 saatten sonra başlanması önerilmez (CRASH-2'de kanamaya bağlı ölüm arttı).",
+  "Hafif-orta TBH'de (GKS 9-15) ilk 3 saatte TXA kafa travmasına bağlı ölümü azalttı (CRASH-3).",
+  "Postpartum kanamada da 1 g, ilk 3 saatte (WOMAN)."
+ ],
+ "sections": [
+  {
+   "key": "kullanim",
+   "title": "Kullanım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Travmada kanama",
+       "1 g IV 10 dk + 1 g 8 saat; ilk 3 saat (ideal 1 saat)"
+      ],
+      [
+       "TBH (GKS 9-15, BT'de kanama veya hafif)",
+       "Aynı doz, ilk 3 saat (CRASH-3)"
+      ],
+      [
+       "Postpartum kanama",
+       "1 g IV 10 dk; 30 dk sonra kanama sürerse ikinci 1 g"
+      ],
+      [
+       "GİS kanama",
+       "Önerilmez (HALT-IT: yarar yok, tromboz arttı)"
+      ],
+      [
+       "Epistaksis",
+       "Topikal TXA kullanılabilir [T]"
+      ]
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "txa",
+     "title": "TXA dozu (çocuk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 3,
+       "max": 100,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Yükleme (15 mg/kg, en fazla 1 g)",
+       "expr": "min(15*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "İnfüzyon (2 mg/kg/saat, 8 saat)",
+       "expr": "2*kg",
+       "unit": "mg/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Çocukta doz kaynaklar arasında değişir (15 mg/kg yükleme + 2 mg/kg/saat ya da 15 mg/kg tekrar) [T]. Erişkinde 1 g + 1 g."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TXA'nın etkisi zamanla hızla azalır: CRASH-2 analizinde her 15 dakikalık gecikme yararı yaklaşık %10 azaltıyordu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PATCH-Trauma (2023) çalışmasında prehospital TXA 6 ayda iyi fonksiyonel sonucu artırmadı, ancak 24 saatte ve 28 günde mortalite daha düşüktü."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1 g + 1 g, ilk 3 saat.",
+      "3 saatten sonra verme.",
+      "GİS kanamada yok.",
+      "TBH (GKS 9-15) yararlı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TXA plazminojenin lizin bağlama bölgesini bloke ederek fibrinolizi inhibe eder.",
+      "Nöbet yüksek dozlarda yan etkidir.",
+      "HALT-IT: üst ve alt GİS kanamada TXA mortaliteyi azaltmadı, venöz trombozu artırdı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ambulans ilk dozu verdiyse saatini kaydet; ikinci dozu (8 saat infüzyon) acilde başlat.",
+      "Yaralanma saati bilinmiyorsa en kötü senaryoyu düşün; 3 saati geçtiği kesinse verme.",
+      "TXA'yı 100 mL SF içinde 10 dakikada ver; hızlı bolus hipotansiyon yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Düşme sonrası 2 saat içinde getirilen 70 yaşında erkek, GKS 13, BT'de küçük subdural hematom, başka kanama yok.",
+     "question": "TXA verir misin?",
+     "answer": "Evet. CRASH-3'e göre hafif-orta TBH'de ilk 3 saatte 1 g IV 10 dakikada + 1 g 8 saatte kafa travmasına bağlı ölümü azaltır. Antikoagülan kullanımını sor ve gerekirse geri döndür."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "crash2",
+   "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
+   "authors": "CRASH-2 trial collaborators",
+   "journal": "Lancet. 2010;376:23-32",
+   "year": 2010,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20554319/"
+  },
+  {
+   "id": "crash3",
+   "title": "Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3)",
+   "authors": "CRASH-3 trial collaborators",
+   "journal": "Lancet. 2019;394:1713-1723",
+   "year": 2019,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31623894/"
+  },
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Tranexamic acid: Drug information",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tranexamic%20acid%20trauma"
+  }
+ ]
+}

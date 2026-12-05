@@ -1,0 +1,209 @@
+{
+ "id": "primer-ve-sekonder-baki",
+ "title": "Primer ve sekonder bakı",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10. baskı + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "Primer bakı: xABCDE; ölümcül olanı bulduğun anda tedavi et.",
+  "x = dış kanama kontrolü (bası, turnike) havayolundan bile önce gelir.",
+  "Primer bakıya ek: EKG, SpO2, EtCO2, kan gazı, FAST/eFAST, akciğer ve pelvis grafisi.",
+  "Sekonder bakı yalnızca primer bakı tamamlanıp hasta stabilleşince: baştan ayağa muayene ve AMPLE öyküsü.",
+  "Tersiyer bakı (24 saat içinde) atlanan yaralanmaları yakalar."
+ ],
+ "sections": [
+  {
+   "key": "primer",
+   "title": "Primer bakı (xABCDE)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Değerlendir",
+      "Hemen yap"
+     ],
+     "rows": [
+      [
+       "x: ölümcül dış kanama",
+       "Fışkıran kanama, ekstremite amputasyonu",
+       "Doğrudan bası, turnike, hemostatik pansuman"
+      ],
+      [
+       "A: havayolu + servikal omurga",
+       "Konuşabiliyor mu? Stridor, yüz yaralanması, GKS ≤ 8",
+       "Çene itme, aspirasyon, havayolu; servikal koruma (manuel)"
+      ],
+      [
+       "B: solunum",
+       "SS, SpO2, göğüs hareketi, solunum sesleri, eFAST",
+       "O2; tansiyon pnömotoraks dekompresyonu; açık pnömotoraksa valfli örtü"
+      ],
+      [
+       "C: dolaşım",
+       "Nabız, KB, kapiller dolum, FAST, pelvis",
+       "İki geniş damar yolu (veya IO), kan, TXA, pelvik kuşak"
+      ],
+      [
+       "D: nörolojik",
+       "GKS, pupiller, lateralizan bulgu, glukoz",
+       "Hipoksi ve hipotansiyonu önle (sekonder beyin hasarı)"
+      ],
+      [
+       "E: açığa çıkar",
+       "Tüm vücut, log-roll ile sırt",
+       "Hipotermiyi önle: ısıtılmış sıvı, battaniye"
+      ]
+     ],
+     "refs": [
+      "atls10",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ekip yaklaşımında xABCDE aynı anda (yatay) yürütülür: ekip lideri sesli özetler, her üye bir adımdan sorumludur.",
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekler",
+   "title": "Ekler ve sekonder bakı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "eFAST: perikard, sağ ve sol üst kadran, pelvis, iki taraflı akciğer kayması.",
+      "Grafiler: akciğer (sırtüstü), pelvis (instabil hastada).",
+      "Kateterler: idrar sondası öncesi meatusta kan ve perine hematomuna bak; nazogastrik sonda öncesi kafa tabanı kırığı bulgusuna bak.",
+      "**AMPLE öyküsü:** alerji, ilaçlar (antikoagülan!), geçmiş hastalık/gebelik, son yemek, olay (mekanizma).",
+      "Sekonder bakı: kafa derisi, kulak zarı (hemotimpanum), yüz, boyun, göğüs, karın, pelvis, perine, ekstremiteler, sırt, nörolojik muayene."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 10. baskı, ABC yerine xABCDE kavramını yaygınlaştırdı; askeri deneyim, travmada önlenebilir ölümlerin en sık nedeninin kontrol edilmeyen ekstremite kanaması olduğunu gösterdi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Antikoagülan kullanan yaşlı hastada 'hafif' düşme bile ölümcül intrakraniyal kanamaya yol açabilir; AMPLE'deki 'M' (ilaçlar) bu yüzden kritik."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "xABCDE.",
+      "Bul ve hemen tedavi et.",
+      "AMPLE: alerji, ilaç, geçmiş, son yemek, olay.",
+      "Ölümcül üçlü: hipotermi, asidoz, koagülopati."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Primer bakıda saptanan ölümcül toraks yaralanmaları: havayolu obstrüksiyonu, tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs, tamponad.",
+      "Hemotimpanum, Battle bulgusu, rakun gözleri, BOS rinore/otore = kafa tabanı kırığı.",
+      "Kafa tabanı kırığında nazogastrik sonda yerine orogastrik."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ekip gelmeden önce rolleri dağıt (havayolu, sol taraf, sağ taraf, kayıt) ve ambulanstan alınan MIST bilgisini (mekanizma, yaralanmalar, bulgular, tedavi) sesli tekrarla.",
+      "Her müdahaleden sonra ABC'ye geri dön: entübasyon, transfer ve pozisyon değişikliği sonrası yeniden değerlendir.",
+      "Sedyeye yatırırken kayma tahtası kullan; sert tahtada uzun süre bekletme bası yarası ve solunum kısıtlılığı yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Araç içi trafik kazası, 35 yaşında erkek. Sol uyluktan fışkıran kanama, SS 32, sağda solunum sesi yok, KB 80/50.",
+     "question": "Öncelik sırası?",
+     "answer": "x: uyluğa turnike. A: havayolu açık mı, servikal koruma. B: sağ göğüste tansiyon pnömotoraks şüphesi, iğne veya parmak torakostomi. C: iki damar yolu, kan, TXA, pelvik kuşak, FAST. Sonra D ve E."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial management of trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=initial%20management%20of%20trauma%20adults"
+  }
+ ]
+}

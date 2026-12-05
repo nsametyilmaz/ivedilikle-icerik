@@ -1,0 +1,185 @@
+{
+ "id": "abdominal-travma-ve-fast",
+ "title": "Abdominal travma ve FAST",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + WSES",
+ "summary": [
+  "İnstabil hasta + FAST pozitif = laparotomi (veya kanama kontrolü); stabil hastada kontrastlı BT.",
+  "FAST'ın negatif olması, özellikle retroperitoneal ve içi boş organ yaralanmasını dışlamaz.",
+  "Emniyet kemeri izi + Chance kırığı = içi boş organ yaralanması düşün.",
+  "Solid organ (karaciğer, dalak) yaralanmalarının çoğu stabil hastada konservatif/anjiyoembolizasyonla izlenir.",
+  "Penetran yaralanma: peritonit, şok veya evisserasyon = laparotomi; stabil bıçaklanmada BT, seri muayene veya lokal yara keşfi."
+ ],
+ "sections": [
+  {
+   "key": "fast",
+   "title": "FAST ve eFAST",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Pencereler: Morison (sağ üst kadran), splenorenal (sol üst kadran), pelvis (mesane arkası), subksifoid (perikard); eFAST'ta iki taraflı akciğer kayması.",
+      "Morison boşluğu en duyarlı penceredir; karaciğerin alt ucuna (kaudal uç) bak.",
+      "Yaklaşık 200 mL'nin üzerindeki serbest sıvıyı gösterir [T]; dolu mesane pelvis penceresini iyileştirir.",
+      "Tekrarlanabilir: klinik değişiklikte yeniden yap."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "Künt abdominal travma",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Künt karın travması"
+      },
+      {
+       "kind": "decision",
+       "text": "Hemodinamik instabil mi?",
+       "yes": "FAST",
+       "no": "Kontrastlı BT"
+      },
+      {
+       "kind": "decision",
+       "text": "FAST pozitif mi?",
+       "yes": "Laparotomi / kanama kontrolü",
+       "no": "Başka kanama kaynağı ara (göğüs, pelvis, uzun kemik, dış); FAST tekrarı"
+      }
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Dalak yaralanması:** stabil hastada konservatif; kontrast kaçağı varsa anjiyoembolizasyon. Splenektomi sonrası aşılar.",
+      "**Karaciğer:** çoğu konservatif; instabilde paketleme (hasar kontrol).",
+      "**İçi boş organ:** BT'de açıklanamayan serbest sıvı, bağırsak duvarı kalınlaşması, mezenter hematomu; seri muayene.",
+      "**Pankreas ve duodenum:** geç bulgu verir; amilaz/lipaz yükselmesi, BT tekrarı.",
+      "**Penetran (bıçak):** ön karında stabil hasta seri muayene veya BT; ateşli silah yaralanmasında periton penetrasyonu çoğunlukla laparotomi."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "FAST'ın duyarlılığı yaklaşık %70-90; ama instabil hastada FAST pozitifliği için özgüllük %95'in üzerindedir. Bu yüzden FAST 'dahil etme' aracıdır, 'dışlama' aracı değildir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dalağı alınmış hastalarda kapsüllü bakterilerle (pnömokok, meningokok, H. influenzae) yaşam boyu fulminan sepsis riski vardır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İnstabil + FAST pozitif = ameliyathane.",
+      "Stabil = BT.",
+      "Emniyet kemeri izi = içi boş organ.",
+      "FAST negatif dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kehr bulgusu: dalak yaralanmasında sol omuz ağrısı.",
+      "Grey Turner ve Cullen bulguları retroperitoneal kanamayı gösterir.",
+      "Chance kırığı (lomber fleksiyon-distraksiyon) ile içi boş organ yaralanması birlikteliği."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Seri karın muayenesini aynı hekimin yapması değişiklikleri yakalamayı kolaylaştırır.",
+      "Sarhoş veya entübe hastada karın muayenesi güvenilmez; düşük eşikle BT.",
+      "Antikoagülan kullanan hastada geç dalak rüptürüne karşı taburculuk uyarısı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Trafik kazası, 30 yaşında kadın. KB 78/40, nabız 135, FAST'ta Morison ve splenorenal boşlukta sıvı. Pelvis stabil.",
+     "question": "Ne yaparsın?",
+     "answer": "İnstabil + FAST pozitif: masif transfüzyon, TXA, acil laparotomi (BT'ye götürme)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of blunt abdominal trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=blunt%20abdominal%20trauma"
+  }
+ ]
+}
