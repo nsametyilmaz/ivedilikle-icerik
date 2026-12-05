@@ -1,0 +1,416 @@
+{
+ "id": "af-ve-flutter",
+ "title": "AF ve flutter",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 AF + AHA 2025 + ERC 2025",
+ "summary": [
+  "Instabil hastada (şok, iskemi, pulmoner ödem, senkop) senkronize kardiyoversiyon.",
+  "Stabil hastada hız kontrolü: beta-bloker veya diltiazem/verapamil (EF ≥ %40); EF < %40'ta beta-bloker, digoksin, amiodaron.",
+  "ESC 2024: AF > 24 saat ise kardiyoversiyondan önce en az 3 hafta antikoagülan veya TÖE (eski eşik 48 saatti).",
+  "İnme riski için CHA2DS2-VA (cinsiyet çıkarıldı): ≥ 2 ise antikoagülan önerilir, 1 ise düşünülür.",
+  "WPW + AF (düzensiz, çok hızlı, geniş QRS): AV düğüm blokeri verme; kardiyoversiyon veya prokainamid."
+ ],
+ "sections": [
+  {
+   "key": "instabil",
+   "title": "İlk karar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Taşikardide AF/flutter",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Düzensiz dar QRS'li taşikardi (AF) ya da testere dişi (flutter)"
+      },
+      {
+       "kind": "decision",
+       "text": "Instabil mi? (şok, senkop, iskemi, akut KY)",
+       "yes": "Senkronize kardiyoversiyon (sedasyonla)",
+       "no": "Stabil"
+      },
+      {
+       "kind": "decision",
+       "text": "Süre < 24 saat ve düşük tromboemboli riski mi?",
+       "yes": "Ritim kontrolü seçeneği (elektriksel/farmakolojik) ya da bekle-gör",
+       "no": "Hız kontrolü + antikoagülan; kardiyoversiyon 3 hafta OAK veya TÖE sonrası"
+      },
+      {
+       "kind": "end",
+       "text": "Her hastada CHA2DS2-VA ve uzun dönem antikoagülan kararı"
+      }
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kardiyoversiyon enerjisi",
+      ""
+     ],
+     "rows": [
+      [
+       "AF",
+       "Bifazik, senkronize ≥ 200 J (AHA 2025); ERC yüksek enerjiyle başlamayı önerir"
+      ],
+      [
+       "Flutter",
+       "200 J (AHA); ERC: 70-120 J ile başla, gerekirse artır [T]"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anteroposterior ped yerleşimi AF kardiyoversiyonunda başarıyı artırabilir.",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hiz",
+   "title": "Hız kontrolü",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz (IV)",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Metoprolol",
+       "2,5-5 mg, 2 dk'da; 5 dk arayla, toplam 15 mg",
+       "EF düşükse de kullanılabilir; dekompanse KY'de dikkat"
+      ],
+      [
+       "Esmolol",
+       "500 mcg/kg 1 dk yükleme, 50-300 mcg/kg/dk",
+       "Kısa etkili"
+      ],
+      [
+       "Diltiazem",
+       "0,25 mg/kg 2 dk'da (≈ 15-20 mg); 15 dk sonra 0,35 mg/kg; infüzyon 5-15 mg/saat",
+       "EF < %40'ta verme"
+      ],
+      [
+       "Verapamil",
+       "2,5-10 mg, 2 dk'da",
+       "EF < %40'ta verme"
+      ],
+      [
+       "Digoksin",
+       "0,25-0,5 mg; gerekirse 6 saatte bir 0,25 mg, 24 saatte en fazla 1 mg [T]",
+       "Etkisi geç; KY'de beta-blokerle birlikte"
+      ],
+      [
+       "Amiodaron",
+       "300 mg, 30-60 dk'da (250 mL %5 dekstroz); sonra 900-1200 mg/24 saat",
+       "Ağır KY ve hipotansiyonda; kardiyoversiyona neden olabilir"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hedef: istirahat kalp hızı < 110/dk (gevşek hız kontrolü); semptom sürerse daha sıkı.",
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "diltiazem",
+     "title": "Diltiazem bolus dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İlk bolus (0,25 mg/kg)",
+       "expr": "min(0.25*kg, 25)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "İkinci bolus (0,35 mg/kg)",
+       "expr": "min(0.35*kg, 35)",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "İlk bolus 2 dakikada; 15 dakika sonra yanıt yoksa ikinci bolus. Üst sınırlar pratik sınır olarak eklendi [T]. EF < %40, hipotansiyon ve WPW'de verme."
+    }
+   ]
+  },
+  {
+   "key": "ritim",
+   "title": "Ritim kontrolü ve antikoagülan",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Kimde"
+     ],
+     "rows": [
+      [
+       "Flekainid",
+       "2 mg/kg IV 10 dk'da (en fazla 150 mg) ya da 200-300 mg ağızdan",
+       "Yapısal kalp hastalığı ve iskemi yok"
+      ],
+      [
+       "Propafenon",
+       "450-600 mg ağızdan ('cepte hap')",
+       "Yapısal kalp hastalığı yok"
+      ],
+      [
+       "Vernakalant",
+       "3 mg/kg 10 dk'da; 15 dk sonra 2 mg/kg",
+       "Ağır AS, hipotansiyon, yakın AKS ve ağır KY yoksa [T]"
+      ],
+      [
+       "Amiodaron",
+       "300 mg IV 30-60 dk'da",
+       "Yapısal kalp hastalığı, KY; geç etki"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "cha2ds2va",
+     "title": "CHA2DS2-VA",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Kalp yetmezliği",
+       "points": 1
+      },
+      {
+       "label": "Hipertansiyon",
+       "points": 1
+      },
+      {
+       "label": "Yaş ≥ 75",
+       "points": 2
+      },
+      {
+       "label": "Diyabet",
+       "points": 1
+      },
+      {
+       "label": "İnme, TİA veya tromboemboli",
+       "points": 2
+      },
+      {
+       "label": "Vasküler hastalık (MI, periferik arter, aort plağı)",
+       "points": 1
+      },
+      {
+       "label": "Yaş 65-74",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "0: antikoagülan önerilmez",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 1,
+       "label": "1: antikoagülan düşünülmeli",
+       "note": "Bireysel karar"
+      },
+      {
+       "min": 2,
+       "label": "≥ 2: antikoagülan önerilir",
+       "level": "high",
+       "note": "DOAK, varfarine tercih edilir (mekanik kapak ve orta-ağır MS hariç)"
+      }
+     ],
+     "note": "ESC 2024 cinsiyeti skordan çıkardı (CHA2DS2-VA)."
+    },
+    {
+     "type": "p",
+     "text": "Kardiyoversiyon sonrası, süre ne olursa olsun en az 4 hafta antikoagülan; uzun dönem karar CHA2DS2-VA'ya göre.",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ESC 2024, kardiyoversiyon öncesi güvenli süreyi 48 saatten 24 saate indirdi; 12-48 saat arasında kardiyoversiyon yapılanlarda tromboemboli riskinin sanıldığından yüksek olduğu gözlemlerine dayanıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RACE 7 ACWAS çalışmasında yeni başlayan AF'de 'bekle-gör' yaklaşımı (hız kontrolü, 48 saat içinde gerekirse kardiyoversiyon) erken kardiyoversiyon kadar etkiliydi; hastaların çoğu kendiliğinden sinüse döndü."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Instabil = elektrik.",
+      "EF < %40: diltiazem/verapamil yok.",
+      "AF > 24 saat: 3 hafta OAK veya TÖE.",
+      "CHA2DS2-VA ≥ 2 = OAK.",
+      "WPW + AF: AV düğüm blokeri yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "WPW'de AF: adenozin, beta-bloker, kalsiyum kanal blokeri ve digoksin kontrendike; prokainamid/ibutilid veya kardiyoversiyon.",
+      "Flutterde tipik hız 150/dk (2:1 blok); düzenli 150/dk dar QRS taşikardide flutteri düşün.",
+      "Tirotoksikozda AF: beta-bloker (propranolol) ilk tercih.",
+      "Varfarin tercih edilen tek durumlar: mekanik kapak ve orta-ağır mitral darlığı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taşikardinin nedeni AF mi, yoksa AF başka bir hastalığın (sepsis, hipovolemi, PE) sonucu mu? Sepsiste hız kontrolü değil, nedeni tedavi et.",
+      "Kardiyoversiyondan önce potasyum ve magnezyumu kontrol et ve tamamla.",
+      "Taburcu ederken: DOAK reçetesi, doz ayarı için kreatinin ve kilo, kardiyoloji kontrolü."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında erkek, 6 saattir çarpıntı. Hipertansiyon dışında hastalığı yok. AF, hız 145/dk, KB 135/85, EF normal.",
+     "question": "Seçeneklerin neler?",
+     "answer": "Stabil, < 24 saat. Hız kontrolü (metoprolol veya diltiazem) ve bekle-gör ya da ritim kontrolü (elektriksel kardiyoversiyon veya yapısal hastalık yoksa flekainid). CHA2DS2-VA = 1 (HT): uzun dönem antikoagülan düşünülmeli; kardiyoversiyon yapılırsa en az 4 hafta OAK."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "CHA2DS2-VASc (kadın cinsiyeti +1). Kardiyoversiyon için 48 saat eşiği.",
+     "new": "CHA2DS2-VA (cinsiyet yok). Kardiyoversiyon için 24 saat eşiği (ESC 2024).",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Atrial fibrillation: Overview and management of new-onset atrial fibrillation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=new%20onset%20atrial%20fibrillation%20management"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 2,
+ "contentVersion": 3,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -523,133 +523,243 @@
    "id": "gogus-agrisi-yaklasimi",
    "title": "Göğüs ağrısı yaklaşımı",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "İlk 10 dakikada EKG: STEMİ ve eşdeğerlerini yakala.",
+   "kind": "topic"
   },
   {
    "id": "stemi",
    "title": "STEMİ",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Tanı: iki ardışık derivasyonda yeni ST yükselmesi (V2-V3'te erkek < 40 y ≥ 2,5 mm, ≥ 40 y ≥ 2 mm, kadın ≥ 1,5 mm; diğerlerinde ≥ 1 mm).",
+   "kind": "topic"
   },
   {
    "id": "nste-aks",
    "title": "NSTE-AKS",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "NSTEMİ: troponin yükselmesi + iskemi bulgusu, ST yükselmesi yok. Kararsız angina: troponin normal.",
+   "kind": "topic"
   },
   {
    "id": "hs-troponin-algoritmalari",
-   "title": "Hs-troponin algoritmaları",
+   "title": "hs-troponin algoritmaları",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "ESC 0/1 saat (veya 0/2 saat) algoritması: ilk ve 1. saat değerleriyle dışla, gözle veya dahil et.",
+   "kind": "topic"
   },
   {
    "id": "akut-kalp-yetmezligi",
    "title": "Akut kalp yetmezliği",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Dört klinik tablo: akut dekompanse KY, akut pulmoner ödem, izole sağ ventrikül yetmezliği, kardiyojenik şok.",
+   "kind": "topic"
   },
   {
    "id": "af-ve-flutter",
-   "title": "AF ve flütter",
+   "title": "AF ve flutter",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Instabil hastada (şok, iskemi, pulmoner ödem, senkop) senkronize kardiyoversiyon.",
+   "kind": "topic"
   },
   {
    "id": "svt",
    "title": "SVT",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Düzenli dar QRS'li taşikardi: önce modifiye Valsalva.",
+   "kind": "topic"
   },
   {
    "id": "vt-ve-genis-qrs-tasikardi",
-   "title": "VT ve geniş QRS taşikardi",
+   "title": "VT ve geniş QRS'li taşikardi",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Geniş QRS'li taşikardi aksi kanıtlanana kadar VT'dir; özellikle yapısal kalp hastalığı ve MI öyküsü varsa.",
+   "kind": "topic"
   },
   {
    "id": "bradikardi-ve-av-bloklar",
    "title": "Bradikardi ve AV bloklar",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Semptomlu bradikardi: atropin (AHA 2025: 1 mg, 3-5 dk'da bir, en fazla 3 mg; ERC: 500 mcg, en fazla 3 mg).",
+   "kind": "topic"
   },
   {
    "id": "pacemaker-icd-sorunlari",
-   "title": "Pacemaker/ICD sorunları",
+   "title": "Pacemaker ve ICD sorunları",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Pacemaker sorunları: yakalama kaybı, algılama bozukluğu (az/fazla algılama), pacemaker aracılı taşikardi, batarya tükenmesi, cep enfeksiyonu.",
+   "kind": "topic"
   },
   {
    "id": "senkop",
    "title": "Senkop",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Senkop: global serebral hipoperfüzyona bağlı, hızlı başlayan, kısa süreli ve kendiliğinden tam düzelen bilinç kaybı.",
+   "kind": "topic"
   },
   {
    "id": "aort-diseksiyonu",
    "title": "Aort diseksiyonu",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Ani başlayan, en şiddetli anında başlayan, yırtılır tarzda göğüs veya sırt ağrısı; nabız ya da KB farkı, nörolojik defisit, aort yetersizliği üfürümü.",
+   "kind": "topic"
   },
   {
    "id": "aaa-rupturu",
    "title": "AAA rüptürü",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Klasik üçlü: karın veya bel ağrısı, hipotansiyon, pulsatil kitle; üçü birlikte ancak yarısında görülür.",
+   "kind": "topic"
   },
   {
    "id": "hipertansif-acil",
    "title": "Hipertansif acil",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Hipertansif acil: ciddi KB yüksekliği (genellikle > 180/110) + yeni veya kötüleşen hedef organ hasarı.",
+   "kind": "topic"
   },
   {
    "id": "perikardit",
    "title": "Perikardit",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Tanı: tipik göğüs ağrısı + şunlardan en az biri: sürtünme sesi, EKG değişikliği, CRP yüksekliği, perikardiyal sıvı veya MR bulgusu (ESC 2025).",
+   "kind": "topic"
   },
   {
    "id": "miyokardit",
    "title": "Miyokardit",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Göğüs ağrısı, dispne, çarpıntı veya KY ile gelen, troponin yüksekliği olan genç hastada düşün; sıklıkla viral enfeksiyon sonrası.",
+   "kind": "topic"
   },
   {
    "id": "tamponad",
    "title": "Tamponad",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Klinik tanıdır: hipotansiyon, juguler venöz dolgunluk, taşikardi; Beck üçlüsü (hipotansiyon, JVD, derinden gelen kalp sesleri) çoğu zaman eksik.",
+   "kind": "topic"
   },
   {
    "id": "endokardit",
    "title": "Endokardit",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Ateş + yeni üfürüm, emboli, risk faktörü (protez kapak, IV ilaç kullanımı, önceki endokardit, kalıcı cihaz) = endokardit düşün.",
+   "kind": "topic"
   },
   {
    "id": "akut-kapak-acilleri",
    "title": "Akut kapak acilleri",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Akut mitral yetersizliği (papiller kas rüptürü, kordal kopma, endokardit): ani pulmoner ödem ve şok; üfürüm sessiz olabilir.",
+   "kind": "topic"
   },
   {
    "id": "ani-kardiyak-olum-sendromlari-brugada-uzun-qt-hcm-wpw",
    "title": "Ani kardiyak ölüm sendromları (Brugada, uzun QT, HCM, WPW)",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Genç hastada senkop + anormal EKG = kalıtsal aritmi sendromu düşün.",
+   "kind": "topic"
   },
   {
    "id": "periferik-arter-okluzyonu",
    "title": "Periferik arter oklüzyonu",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Akut ekstremite iskemisi: 6P (ağrı, solukluk, nabızsızlık, parestezi, paralizi, soğukluk).",
+   "kind": "topic"
   },
   {
    "id": "dvt",
    "title": "DVT",
    "chapter": "kardiyovaskuler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Klinik olasılık: Wells DVT skoru; olası değilse D-dimer, olasıysa doğrudan ultrason.",
+   "kind": "topic"
   },
   {
    "id": "pulmoner-emboli",
@@ -2913,6 +3023,160 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-dvt-v1",
+   "date": "2026-12-05",
+   "topicId": "dvt",
+   "title": "DVT eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-periferik-arter-okluzyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "periferik-arter-okluzyonu",
+   "title": "Periferik arter oklüzyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ani-kardiyak-olum-sendromlari-brugada-uzun-qt-hcm-wpw-v1",
+   "date": "2026-12-05",
+   "topicId": "ani-kardiyak-olum-sendromlari-brugada-uzun-qt-hcm-wpw",
+   "title": "Ani kardiyak ölüm sendromları (Brugada, uzun QT, HCM, WPW) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-kapak-acilleri-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-kapak-acilleri",
+   "title": "Akut kapak acilleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-endokardit-v1",
+   "date": "2026-12-05",
+   "topicId": "endokardit",
+   "title": "Endokardit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tamponad-v1",
+   "date": "2026-12-05",
+   "topicId": "tamponad",
+   "title": "Tamponad eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-miyokardit-v1",
+   "date": "2026-12-05",
+   "topicId": "miyokardit",
+   "title": "Miyokardit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-perikardit-v1",
+   "date": "2026-12-05",
+   "topicId": "perikardit",
+   "title": "Perikardit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipertansif-acil-v1",
+   "date": "2026-12-05",
+   "topicId": "hipertansif-acil",
+   "title": "Hipertansif acil eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-aaa-rupturu-v1",
+   "date": "2026-12-05",
+   "topicId": "aaa-rupturu",
+   "title": "AAA rüptürü eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-aort-diseksiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "aort-diseksiyonu",
+   "title": "Aort diseksiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-senkop-v1",
+   "date": "2026-12-05",
+   "topicId": "senkop",
+   "title": "Senkop eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pacemaker-icd-sorunlari-v1",
+   "date": "2026-12-05",
+   "topicId": "pacemaker-icd-sorunlari",
+   "title": "Pacemaker ve ICD sorunları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bradikardi-ve-av-bloklar-v1",
+   "date": "2026-12-05",
+   "topicId": "bradikardi-ve-av-bloklar",
+   "title": "Bradikardi ve AV bloklar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-vt-ve-genis-qrs-tasikardi-v1",
+   "date": "2026-12-05",
+   "topicId": "vt-ve-genis-qrs-tasikardi",
+   "title": "VT ve geniş QRS'li taşikardi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-svt-v1",
+   "date": "2026-12-05",
+   "topicId": "svt",
+   "title": "SVT eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-af-ve-flutter-v1",
+   "date": "2026-12-05",
+   "topicId": "af-ve-flutter",
+   "title": "AF ve flutter eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-kalp-yetmezligi-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-kalp-yetmezligi",
+   "title": "Akut kalp yetmezliği eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hs-troponin-algoritmalari-v1",
+   "date": "2026-12-05",
+   "topicId": "hs-troponin-algoritmalari",
+   "title": "hs-troponin algoritmaları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-nste-aks-v1",
+   "date": "2026-12-05",
+   "topicId": "nste-aks",
+   "title": "NSTE-AKS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-stemi-v1",
+   "date": "2026-12-05",
+   "topicId": "stemi",
+   "title": "STEMİ eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gogus-agrisi-yaklasimi-v1",
+   "date": "2026-12-05",
+   "topicId": "gogus-agrisi-yaklasimi",
+   "title": "Göğüs ağrısı yaklaşımı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-resusitasyonu-sonlandirma-ve-etik-v1",
    "date": "2026-12-05",

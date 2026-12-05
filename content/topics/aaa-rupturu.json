@@ -1,0 +1,172 @@
+{
+ "id": "aaa-rupturu",
+ "title": "AAA rüptürü",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 Aort + ESVS 2024",
+ "summary": [
+  "Klasik üçlü: karın veya bel ağrısı, hipotansiyon, pulsatil kitle; üçü birlikte ancak yarısında görülür.",
+  "Yaşlı hastada 'böbrek taşı' tanısı koymadan önce aortaya bak: POCUS'ta abdominal aorta > 3 cm = anevrizma.",
+  "Stabil hastada BT anjiyografi; instabil hastada POCUS ile doğrudan ameliyathane.",
+  "Permisif hipotansiyon: bilinç açık ve perfüzyon yeterliyse sistolik 70-90 mmHg yeterli; sıvıyı kısıtla, kanı hazırla.",
+  "Endovasküler onarım (EVAR) uygun anatomide açık cerrahiye tercih edilebilir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Risk: erkek, > 65 yaş, sigara, aile öyküsü, hipertansiyon, KOAH.",
+      "Taklit eden tablolar: renal kolik, divertikülit, lomber disk, AKS (senkop + karın ağrısı).",
+      "POCUS: subksifoidden bifurkasyona kadar transvers ve uzunlamasına, dıştan dışa ölçüm. Retroperitoneal kanamayı US genellikle göstermez; anevrizma + instabilite = rüptür kabul et."
+     ],
+     "refs": [
+      "esc24aort",
+      "esvs2024"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Damar cerrahisini hemen ara; masif transfüzyon protokolünü aktive et (eritrosit, TDP, trombosit 1:1:1).",
+      "İki geniş damar yolu; kristaloidi kısıtla.",
+      "Hedef: bilinç açık ve sistolik 70-90 mmHg (permisif hipotansiyon).",
+      "Anestezi indüksiyonunu ameliyathanede cerrah hazırken yap: kas gevşemesi karın duvarı tamponadını kaldırır, kollaps olabilir.",
+      "TXA'nın rutin yeri belirsiz [T]."
+     ],
+     "ordered": true,
+     "refs": [
+      "esc24aort",
+      "esvs2024"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Rüptüre AAA'lı hastaların yaklaşık yarısı hastaneye ulaşamadan ölür; hastaneye ulaşanlarda ölüm hâlâ %30-50 civarındadır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yanlış tanının en sık nedeni renal kolik; yaşlı hastada ilk kez taş ağrısı tanısı koymadan önce POCUS ile aortaya bakmak hayat kurtarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Aorta > 3 cm = anevrizma.",
+      "Anevrizma + şok = rüptür, doğrudan ameliyathane.",
+      "Sistolik 70-90, bilinç açık.",
+      "İndüksiyon ameliyathanede."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Elektif onarım eşiği: erkekte 5,5 cm, kadında 5,0 cm ya da yılda > 1 cm büyüme.",
+      "Aortoenterik fistül: geçirilmiş greft cerrahisi + GİS kanama.",
+      "En sık tutulum yeri infrarenal aortadır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "POCUS'ta aortayı göremiyorsan (gaz) sağ veya sol koronal pencereyi dene.",
+      "Transfer gerekiyorsa sıvıyı minimumda, kanı yanında götür; transfer süresi cerrahi kadar önemli.",
+      "Bel ağrısı + senkop = AAA rüptürünü dışla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "74 yaşında erkek, sigara içiyor. Sol yan ağrısı ve bir kez bayılma. KB 85/50, nabız 110. Hematüri yok.",
+     "question": "Ne yaparsın?",
+     "answer": "Renal kolik gibi görünse de yaş, sigara ve senkop AAA rüptürünü düşündürür. POCUS ile aortaya bak; > 3 cm ise rüptür kabul et, damar cerrahisi, masif transfüzyon, permisif hipotansiyon; stabilse BT anjiyografi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "esvs2024",
+   "title": "ESVS 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms",
+   "authors": "Wanhainen A, et al.",
+   "journal": "Eur J Vasc Endovasc Surg. 2024;67(2):192-331",
+   "year": 2024,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38307694/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of symptomatic (non-ruptured) and ruptured abdominal aortic aneurysm",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ruptured%20abdominal%20aortic%20aneurysm"
+  }
+ ]
+}

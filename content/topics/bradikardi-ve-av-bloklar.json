@@ -1,0 +1,276 @@
+{
+ "id": "bradikardi-ve-av-bloklar",
+ "title": "Bradikardi ve AV bloklar",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 + ERC 2025 + ESC 2021 Pacing",
+ "summary": [
+  "Semptomlu bradikardi: atropin (AHA 2025: 1 mg, 3-5 dk'da bir, en fazla 3 mg; ERC: 500 mcg, en fazla 3 mg).",
+  "Atropine yanıt yoksa: transkutan pacing veya adrenalin/dopamin/izoprenalin infüzyonu, ardından transvenöz pacing.",
+  "Mobitz II ve tam AV blok: atropine yanıt beklenmez; pacing'e hazır ol.",
+  "Nedenleri ara: iskemi (inferior MI), hiperkalemi, ilaçlar (beta-bloker, KKB, digoksin), hipotermi, hipotiroidi, Lyme.",
+  "Kalp nakli hastasında atropin etkisizdir."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Semptomlu bradikardi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kalp hızı < 50/dk + hipotansiyon, şok, senkop, iskemi veya KY"
+      },
+      {
+       "kind": "step",
+       "text": "O2 gerekiyorsa, damar yolu, 12 derivasyonlu EKG, nedeni ara"
+      },
+      {
+       "kind": "step",
+       "text": "Atropin 1 mg IV (ERC 500 mcg), 3-5 dk'da tekrar, toplam 3 mg"
+      },
+      {
+       "kind": "decision",
+       "text": "Yanıt var mı?",
+       "yes": "İzle, nedeni tedavi et",
+       "no": "Transkutan pacing ve/veya adrenalin 2-10 mcg/dk ya da dopamin 5-20 mcg/kg/dk"
+      },
+      {
+       "kind": "end",
+       "text": "Transvenöz pacing için kardiyoloji"
+      }
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Atropin",
+       "AHA: 1 mg IV, 3-5 dk'da, en fazla 3 mg. ERC: 500 mcg, en fazla 3 mg."
+      ],
+      [
+       "Adrenalin",
+       "2-10 mcg/dk infüzyon"
+      ],
+      [
+       "Dopamin",
+       "5-20 mcg/kg/dk"
+      ],
+      [
+       "İzoprenalin",
+       "5 mcg/dk (ERC) [T]"
+      ],
+      [
+       "Glukagon (beta-bloker/KKB)",
+       "3-10 mg IV bolus (50 mcg/kg), sonra 1-5 mg/saat [T]"
+      ],
+      [
+       "Kalsiyum (KKB, hiperkalemi)",
+       "%10 kalsiyum klorür 10 mL"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Transkutan pacing: ped anteroposterior, demand mod, hız 60-80/dk; yakalama görülene kadar akımı artır, sonra %10 fazla. Nabzı femoral arterden doğrula (kas kasılması karotisi taklit eder). Analjezi ve sedasyon ver."
+     ],
+     "refs": [
+      "erc25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bloklar",
+   "title": "AV blok tipleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "EKG ve anlam"
+     ],
+     "rows": [
+      [
+       "1. derece",
+       "PR > 200 ms, her P iletiliyor. Genellikle zararsız."
+      ],
+      [
+       "2. derece Mobitz I (Wenckebach)",
+       "PR giderek uzar, bir QRS düşer. Genellikle AV düğüm, iyi seyirli; inferior MI'da sık."
+      ],
+      [
+       "2. derece Mobitz II",
+       "PR sabit, ani QRS düşmesi; genellikle His-Purkinje. Tam bloğa ilerleme riski: pacing."
+      ],
+      [
+       "2:1 blok",
+       "Mobitz I mi II mi ayırt edilemez; geniş QRS'de infranodal düşün."
+      ],
+      [
+       "Yüksek derece",
+       "Ardışık ≥ 2 P iletilmiyor."
+      ],
+      [
+       "3. derece (tam)",
+       "P ve QRS birbirinden bağımsız. Dar kaçış (nodal) veya geniş kaçış (ventriküler, daha tehlikeli)."
+      ]
+     ],
+     "refs": [
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**ERC asistoli riski ölçütleri:** yakın zamanda asistoli, Mobitz II, geniş QRS'li tam blok, > 3 sn ventriküler duraklama. Stabil görünse de pacing hazırla.",
+     "refs": [
+      "erc25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AHA 2020'den itibaren atropin dozu 0,5 mg'dan 1 mg'a çıktı; ERC ise 500 mcg'da kaldı. Her iki kılavuzda üst sınır 3 mg."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İnferior MI'daki AV blok çoğunlukla AV düğüm iskemisine ve vagal tonusa bağlıdır, günler içinde düzelir; anterior MI'daki blok ise yaygın septal hasarı gösterir ve kötü prognozludur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Atropin 1 mg (AHA) / 0,5 mg (ERC), en fazla 3 mg.",
+      "Mobitz II ve tam blok = pacing hazır.",
+      "Transkutan pacing'de nabzı femoralden kontrol et.",
+      "BRADİKARDİ nedeni: hiperkalemi, ilaç, iskemi, hipotermi, hipotiroidi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kalp nakli hastasında atropin etkisizdir (denerve kalp); paradoks blok yapabilir.",
+      "BRASH sendromu: bradikardi, böbrek yetmezliği, AV düğüm blokeri, şok, hiperkalemi kısır döngüsü.",
+      "Atropin 0,5 mg'ın altında paradoksal bradikardi yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Bradikardide ilk kan gazından potasyuma bak; hiperkalemiyi düzeltmeden pacing yakalaması zor olabilir.",
+      "Pacing ile dolaşım sağlanamıyorsa ped yerini değiştir, akımı artır, adrenalin infüzyonunu ekle.",
+      "Lyme ve sarkoidoz, gençte açıklanamayan AV bloğun nedenleri arasında."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "79 yaşında kadın, verapamil ve metoprolol kullanıyor, kronik böbrek hastası. Nabız 32/dk, KB 70/40, K 6,8 mEq/L.",
+     "question": "Tanı ve tedavi?",
+     "answer": "BRASH sendromu. Kalsiyum (kalsiyum klorür %10 10 mL), hiperkalemi tedavisi (insülin + glukoz, bikarbonat), atropin, gerekirse adrenalin infüzyonu ve pacing; ilaçları kes; diyaliz gerekebilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Sinus bradycardia and atrioventricular block: Approach",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=bradycardia%20emergency%20management"
+  }
+ ]
+}

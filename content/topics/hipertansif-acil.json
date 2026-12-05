@@ -1,0 +1,310 @@
+{
+ "id": "hipertansif-acil",
+ "title": "Hipertansif acil",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 HT + AHA 2025 Akut bakımda KB",
+ "summary": [
+  "Hipertansif acil: ciddi KB yüksekliği (genellikle > 180/110) + yeni veya kötüleşen hedef organ hasarı.",
+  "Hedef organ hasarı yoksa acil IV tedavi gerekmez; ağrı, anksiyete, idrar retansiyonu gibi nedenleri düzelt, oral tedaviyi düzenle.",
+  "Genel hedef: ilk saatlerde OAB'de en fazla %20-25 düşüş; özel durumlar istisnadır.",
+  "Aort diseksiyonu: sistolik < 120 mmHg hızla. Akut pulmoner ödem/AKS: sistolik < 140 mmHg.",
+  "Ağızdan kısa etkili nifedipin kullanılmaz."
+ ],
+ "sections": [
+  {
+   "key": "hedefler",
+   "title": "Duruma göre hedefler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Hedef ve tercih edilen ilaç"
+     ],
+     "rows": [
+      [
+       "Hipertansif ensefalopati",
+       "OAB %20-25 azalt. Labetalol, nikardipin."
+      ],
+      [
+       "Aort diseksiyonu",
+       "Sistolik < 120 mmHg ve HR < 60, hızla. Esmolol/labetalol, sonra nikardipin/nitroprussid."
+      ],
+      [
+       "Akut pulmoner ödem",
+       "Sistolik < 140 mmHg. Nitrogliserin, diüretik; beta-bloker yok."
+      ],
+      [
+       "Akut koroner sendrom",
+       "Sistolik < 140 mmHg. Nitrogliserin, beta-bloker."
+      ],
+      [
+       "İskemik inme (trombolitik verilecek)",
+       "< 185/110, sonra 24 saat < 180/105. Labetalol, nikardipin."
+      ],
+      [
+       "İskemik inme (trombolitik yok)",
+       "KB > 220/120 ise ilk 24 saatte %15 azalt."
+      ],
+      [
+       "İntraserebral kanama",
+       "Sistolik 130-150 mmHg (hızlı ve aşırı düşüşten kaçın) [T]."
+      ],
+      [
+       "Preeklampsi/eklampsi",
+       "Sistolik < 160, diyastolik < 110. Labetalol, oral nifedipin (uzun etkili), hidralazin; magnezyum."
+      ],
+      [
+       "Feokromositoma, kokain/amfetamin",
+       "Önce benzodiazepin; fentolamin, nikardipin. Karşılanmamış alfa ile beta-bloker yok."
+      ],
+      [
+       "Hipertansif böbrek hasarı",
+       "OAB %20-25, saatler içinde."
+      ]
+     ],
+     "refs": [
+      "aha25acbp",
+      "esc24htn"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Değerlendirme için BARKH: beyin (bilinç, defisit), arterler (diseksiyon), retina (fundus: kanama, eksüda, papil ödemi), böbrek (kreatinin, idrar), kalp (EKG, troponin, akciğer ödemi).",
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilaclar",
+   "title": "IV ilaçlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Labetalol",
+       "20 mg IV 2 dk'da, 10 dk arayla 20-80 mg, toplam 300 mg; ya da 0,5-2 mg/dk infüzyon"
+      ],
+      [
+       "Nikardipin",
+       "5 mg/saat başla, 5-15 dk'da 2,5 mg/saat artır, en fazla 15 mg/saat"
+      ],
+      [
+       "Urapidil",
+       "12,5-25 mg IV bolus, 5-40 mg/saat infüzyon [T]"
+      ],
+      [
+       "Esmolol",
+       "500 mcg/kg yükleme, 50-300 mcg/kg/dk"
+      ],
+      [
+       "Nitrogliserin",
+       "5-10 mcg/dk başla, 3-5 dk'da 5-10 mcg/dk artır, en fazla 200 mcg/dk"
+      ],
+      [
+       "Nitroprussid",
+       "0,25-0,5 mcg/kg/dk, en fazla 10 mcg/kg/dk (siyanür toksisitesi riski)"
+      ],
+      [
+       "Klevidipin",
+       "1-2 mg/saat, 90 sn'de bir doz ikiye katla, en fazla 32 mg/saat [T]"
+      ]
+     ],
+     "refs": [
+      "esc24htn",
+      "aha25htn"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "map",
+     "title": "Ortalama arter basıncı ve hedef",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "s",
+       "label": "Sistolik",
+       "unit": "mmHg",
+       "default": 220,
+       "min": 60,
+       "max": 300,
+       "step": 5
+      },
+      {
+       "id": "d",
+       "label": "Diyastolik",
+       "unit": "mmHg",
+       "default": 130,
+       "min": 30,
+       "max": 200,
+       "step": 5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "OAB",
+       "expr": "(s + 2*d) / 3",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "%25 düşüşle hedef OAB",
+       "expr": "0.75 * (s + 2*d) / 3",
+       "unit": "mmHg",
+       "decimals": 0
+      }
+     ],
+     "note": "OAB = (sistolik + 2 × diyastolik) / 3. Hedef ilk saatler için alt sınır; daha fazla düşürme iskemi yapabilir."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "Hipertansif ensefalopati, KB 230/130.",
+     "steps": [
+      "OAB = (230 + 260) / 3 = 163 mmHg",
+      "%25 azalma: 163 × 0,75 = 122 mmHg",
+      "Örneğin KB yaklaşık 170/100 hedeflenir"
+     ],
+     "result": "İlk saatlerde OAB yaklaşık 122 mmHg'nin altına inme; sonraki 24-48 saatte yavaşça normale."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil serviste ölçülen yüksek KB'lerin büyük bölümü ağrı ve anksiyeteyle ilişkilidir; asemptomatik yüksek KB'ye IV ilaç verilmesi zararlı olabilir (hızlı düşüş, inme, AKI)."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kronik hipertansiflerde beyin otoregülasyonu daha yüksek basınçlara kaymıştır; bu yüzden 'normal' basınca hızlı indirmek iskemiye yol açabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hasar yoksa acil değil.",
+      "OAB %20-25 (ilk saatler).",
+      "Diseksiyon < 120 sistolik, pulmoner ödem/AKS < 140.",
+      "Trombolitik öncesi < 185/110.",
+      "Dil altı nifedipin yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hipertansif aciliyet (urgency) terimi bırakılıyor; 'hedef organ hasarı olmayan ciddi KB yüksekliği' deniyor.",
+      "Kokaine bağlı hipertansiyonda tek başına beta-bloker karşılanmamış alfa etkisi yapabilir.",
+      "Nitroprussid böbrek yetmezliğinde tiyosiyanat, uzun süreli kullanımda siyanür toksisitesi yapar.",
+      "Preeklampside magnezyum nöbeti önler, KB'yi düşürmek için değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ölçümü doğru yap: doğru manşet boyu, oturur, 5 dk dinlenme, iki ölçüm. Yanlış manşet hastaların üçte birinde KB'yi yanlış ölçtürüyor.",
+      "Asemptomatik yüksek KB ile taburcu edilen hastaya 1 hafta içinde aile hekimi kontrolü ayarla; ilaç başlanacaksa uzun etkili oral ajan.",
+      "IV infüzyon başlıyorsan arteriyel kateter düşün; hızlı titrasyonda manşet yetersiz kalır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında erkek, KB 220/125, şiddetli baş ağrısı, bulantı, bulanık görme. Fundusta papil ödemi, alevsi kanamalar. BT'de kanama yok, MR'de posterior beyaz cevher ödemi.",
+     "question": "Tanı ve hedef?",
+     "answer": "Hipertansif ensefalopati (PRES). Labetalol veya nikardipin ile ilk saatte OAB'yi en fazla %20-25 düşür (OAB 157 → yaklaşık 120 mmHg); sonraki 24-48 saatte yavaşça normale indir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25acbp",
+   "title": "Management of Elevated Blood Pressure in the Acute Care Setting: AHA Scientific Statement (özet: AFP 2026)",
+   "authors": "American Heart Association",
+   "journal": "Am Fam Physician. 2026",
+   "year": 2026,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://www.aafp.org/afp/2026/0100/practice-guidelines-elevated-blood-pressure-management"
+  },
+  {
+   "id": "esc24htn",
+   "title": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+   "authors": "McEvoy JW, et al.",
+   "journal": "Eur Heart J. 2024;45(38):3912-4018",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Elevated-Blood-Pressure-and-Hypertension"
+  },
+  {
+   "id": "aha25htn",
+   "title": "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
+   "authors": "Jones DW, et al.",
+   "journal": "Hypertension. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40811516/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and treatment of hypertensive emergencies in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypertensive%20emergency%20treatment"
+  }
+ ]
+}

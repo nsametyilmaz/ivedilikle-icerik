@@ -1,0 +1,189 @@
+{
+ "id": "miyokardit",
+ "title": "Miyokardit",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2025 Miyokardit ve perikardit",
+ "summary": [
+  "Göğüs ağrısı, dispne, çarpıntı veya KY ile gelen, troponin yüksekliği olan genç hastada düşün; sıklıkla viral enfeksiyon sonrası.",
+  "Tanı: troponin, EKG, eko; kesin tanıda kalp MR (güncel Lake Louise: T1 ve T2 tabanlı bulgu birlikte).",
+  "Koroner hastalık olasılığı orta-yüksekse BT veya koroner anjiyografi ile dışla.",
+  "Tüm miyokardit hastaları yatırılır; EF < %50, KY, ventriküler aritmi veya ileri AV blok = komplike miyokardit.",
+  "Fulminan miyokardit hızla kardiyojenik şoka ilerler: mekanik destek yapılabilen merkeze erken transfer."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve risk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "EKG: ST yükselmesi, T negatifliği, AV blok, ventriküler aritmi; normal de olabilir.",
+      "Troponin normal ve EF korunmuşsa ST yükselmesi yönetimi değiştirmez (ESC 2025).",
+      "Eko: bölgesel ya da global duvar hareket bozukluğu, perikardiyal sıvı.",
+      "Kalp MR: tanının temel taşı; T1 tabanlı (LGE, T1 haritalama) ve T2 tabanlı (ödem) bulgunun birlikte bulunması gerekir.",
+      "Endomiyokardiyal biyopsi: EF < %40, geniş LGE, fulminan veya dev hücreli miyokardit şüphesi."
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Komplike miyokardit ölçütleri",
+      ""
+     ],
+     "rows": [
+      [
+       "EF < %50",
+       ""
+      ],
+      [
+       "Akut kalp yetmezliği veya kardiyojenik şok",
+       ""
+      ],
+      [
+       "Sürekli ventriküler aritmi",
+       ""
+      ],
+      [
+       "İleri derece AV blok",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Semptom odaklı başlangıç: parasetamol, aspirin veya NSAİİ; perikardit bulgusu varsa kolşisin (IIa).",
+      "KY varsa kılavuz önerili KY tedavisi; ESC 2025 EF'den bağımsız olarak en az 6 ay beta-bloker öneriyor (IIa, tartışmalı).",
+      "Kardiyojenik şokta inotrop, vazopresör ve erken mekanik destek (VA-ECMO, mikroaksiyel pompa).",
+      "İmmünsupresyon ilk basamak değil; dev hücreli, eozinofilik, sarkoid veya otoimmün miyokarditte uzmanla.",
+      "Egzersiz kısıtlaması: başlangıçta 1 ay, sonra kişiye göre (sporcularda daha uzun) [T]."
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "mRNA aşılarına bağlı miyokardit en çok genç erkeklerde ikinci dozdan sonraki günlerde görüldü; çoğu hafif seyretti."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İmmün kontrol noktası inhibitörleri (nivolumab, pembrolizumab) ile gelişen miyokardit nadir ama ölümcül olabilir; kanser tedavisi alan hastada troponin yüksekliğinde akla gelmeli."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Genç + viral prodrom + troponin = miyokardit düşün.",
+      "MR: T1 + T2 birlikte.",
+      "Tüm miyokarditler yatar.",
+      "Fulminan = mekanik destek merkezine erken transfer."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Dev hücreli miyokardit: hızlı ilerleyen KY, VT, AV blok; immünsupresyona yanıt verir.",
+      "Chagas hastalığı Latin Amerika'da kronik miyokarditin önemli nedenidir.",
+      "Lake Louise ölçütleri kalp MR tanı ölçütleridir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Genç hastada 'STEMİ' gibi görünen tabloda koroner anjiyografi normalse MR iste; MINOCA'nın önemli nedeni miyokardittir.",
+      "Miyokardit sonrası spor yasağını yazılı ver; ani ölüm riski iyileşme döneminde artar.",
+      "NSAİİ, miyokardit hayvan modellerinde zararlı bulunmuştu; ESC 2025 semptom tedavisinde kullanımını kabul ediyor, KY varsa kaçın [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "22 yaşında erkek, 5 gün önce ishal ve ateş. Göğüs ağrısı, troponin belirgin yüksek, EKG'de inferolateral ST yükselmesi, EF %55.",
+     "question": "Sonraki adımlar?",
+     "answer": "Olası miyoperikardit. Yatış ve monitörizasyon; koroner hastalık olasılığı düşükse kalp MR ile doğrula. Semptom tedavisi, egzersiz kısıtlaması, kardiyoloji takibi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc25mp",
+   "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+   "authors": "ESC",
+   "journal": "Eur Heart J. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/All-ESC-Practice-Guidelines/myocarditis-and-pericarditis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical manifestations and diagnosis of myocarditis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=myocarditis%20diagnosis%20adults"
+  }
+ ]
+}

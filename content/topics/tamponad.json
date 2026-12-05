@@ -1,0 +1,193 @@
+{
+ "id": "tamponad",
+ "title": "Tamponad",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2025 Miyokardit ve perikardit + ESC 2015 Perikard",
+ "summary": [
+  "Klinik tanıdır: hipotansiyon, juguler venöz dolgunluk, taşikardi; Beck üçlüsü (hipotansiyon, JVD, derinden gelen kalp sesleri) çoğu zaman eksik.",
+  "Pulsus paradoksus > 10 mmHg; EKG'de düşük voltaj ve elektriksel alternans.",
+  "POCUS: perikardiyal sıvı + sağ atriyum sistolik ve sağ ventrikül diyastolik kollapsı, geniş ve solunumla değişmeyen VCI.",
+  "Kesin tedavi: perikardiyosentez (US kılavuzlu); travmada ve diseksiyonda cerrahi.",
+  "Pozitif basınçlı ventilasyon ve entübasyon venöz dönüşü azaltıp arreste yol açabilir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sıvı miktarı değil, birikme hızı belirleyici: hızlı biriken 100-200 mL tamponad yaparken, yavaş biriken 1-2 L iyi tolere edilebilir.",
+      "Nedenler: malignite, üremi, enfeksiyon (tüberküloz), perikardit, hipotiroidi, travma, aort diseksiyonu, kateter işlemleri ve kalp cerrahisi sonrası, antikoagülan.",
+      "Ekoda ilk bulgu çoğunlukla sağ atriyum sistolik kollapsıdır; sağ ventrikül diyastolik kollapsı daha özgüldür.",
+      "Mitral giriş akımında solunumla > %25 değişim (Doppler)."
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Tamponad",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Hipotansiyon + perikardiyal sıvı + kollaps bulguları"
+      },
+      {
+       "kind": "step",
+       "text": "Geçici: 250-500 mL kristaloid bolusu (hipovolemik hastada en çok yarar)"
+      },
+      {
+       "kind": "decision",
+       "text": "Travma veya aort diseksiyonu mu?",
+       "yes": "Cerrahi (torakotomi/sternotomi); perikardiyosentez yalnız köprü",
+       "no": "US kılavuzlu perikardiyosentez"
+      },
+      {
+       "kind": "step",
+       "text": "Subksifoid veya apikal yaklaşım; mümkünse kateter bırak"
+      },
+      {
+       "kind": "end",
+       "text": "Sıvıyı incele: hücre, protein, LDH, glukoz, kültür, sitoloji, ADA (tüberküloz)"
+      }
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Entübasyon gerekiyorsa, mümkünse perikardiyosentezden sonra; ketamin gibi hemodinamiyi koruyan ajan ve düşük PEEP. Diüretik ve vazodilatör verme."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Üremik perikardit ve sıvıda tedavi diyalizdir; diyalizdeki hastada tamponad heparin ile hemorajik hale gelebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Elektriksel alternans, kalbin perikardiyal sıvı içinde 'sallanmasını' yansıtır; düşük voltajla birlikte görüldüğünde tamponad için oldukça özgüldür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Beck üçlüsü: hipotansiyon, JVD, derinden gelen kalp sesi.",
+      "Pulsus paradoksus > 10 mmHg.",
+      "Sağ ventrikül diyastolik kollapsı = tamponad.",
+      "Entübasyon ve PEEP tehlikeli."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kussmaul bulgusu (inspiryumda JVD artışı) daha çok konstriktif perikardit ve sağ ventrikül infarktında görülür.",
+      "Travmatik tamponadda kesin tedavi cerrahidir.",
+      "Elektriksel alternans: QRS amplitüdünün atımdan atıma değişmesi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Perikardiyosentezde iğneyi US ile gör: en çok sıvı olan ve en yakın pencere (çoğunlukla apikal veya subksifoid).",
+      "İlk 50-100 mL bile hemodinamiyi belirgin düzeltir; hepsini çekmek için acele etme.",
+      "Arrest olan tamponad hastasında perikardiyosentezi CPR sırasında yap."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Akciğer kanseri olan 62 yaşında kadın, giderek artan dispne. KB 80/60, nabız 125, JVD belirgin. POCUS'ta büyük perikardiyal sıvı, sağ ventrikül diyastolik kollapsı.",
+     "question": "Ne yaparsın?",
+     "answer": "Malign perikardiyal sıvıya bağlı tamponad. 250-500 mL sıvı bolusu ile zaman kazan, US kılavuzlu perikardiyosentez ve kateter bırakma. Entübasyondan kaçın. Sıvıdan sitoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc25mp",
+   "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+   "authors": "ESC",
+   "journal": "Eur Heart J. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/All-ESC-Practice-Guidelines/myocarditis-and-pericarditis"
+  },
+  {
+   "id": "esc15peri",
+   "title": "2015 ESC Guidelines for the diagnosis and management of pericardial diseases",
+   "authors": "Adler Y, et al.",
+   "journal": "Eur Heart J. 2015;36(42):2921-2964",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26320112/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Cardiac tamponade",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardiac%20tamponade"
+  }
+ ]
+}

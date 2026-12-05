@@ -1,0 +1,284 @@
+{
+ "id": "dvt",
+ "title": "DVT",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESVS 2021 Venöz tromboz + ASH 2020",
+ "summary": [
+  "Klinik olasılık: Wells DVT skoru; olası değilse D-dimer, olasıysa doğrudan ultrason.",
+  "Yaşa göre D-dimer eşiği: > 50 yaşta yaş × 10 ng/mL (FEU).",
+  "Tanı: proksimal iki nokta veya tüm bacak kompresyon ultrasonu.",
+  "Tedavi: DOAK ilk tercih (rivaroksaban veya apiksaban yükleme ile); aktif kanserde DOAK veya DMAH; ağır böbrek yetmezliğinde UFH/varfarin.",
+  "Çoğu hasta ayaktan tedavi edilir; masif iliofemoral DVT veya phlegmasia cerulea dolens'te girişimsel tedavi."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "wells-dvt",
+     "title": "Wells DVT skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Aktif kanser (son 6 ay tedavi veya palyatif)",
+       "points": 1
+      },
+      {
+       "label": "Paralizi, parezi veya bacakta yakın zamanda alçı",
+       "points": 1
+      },
+      {
+       "label": "3 günden uzun yatak istirahati veya son 12 haftada büyük cerrahi",
+       "points": 1
+      },
+      {
+       "label": "Derin ven trasesi boyunca hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Tüm bacakta şişlik",
+       "points": 1
+      },
+      {
+       "label": "Baldır çevresi karşı taraftan > 3 cm fazla",
+       "points": 1
+      },
+      {
+       "label": "Yalnız semptomlu bacakta gode bırakan ödem",
+       "points": 1
+      },
+      {
+       "label": "Yüzeyel kollateral venler (varis değil)",
+       "points": 1
+      },
+      {
+       "label": "Önceden belgelenmiş DVT",
+       "points": 1
+      },
+      {
+       "label": "Alternatif tanı en az DVT kadar olası",
+       "points": -2
+      }
+     ],
+     "bands": [
+      {
+       "max": 1,
+       "label": "DVT olası değil (≤ 1)",
+       "level": "low",
+       "note": "D-dimer; negatifse DVT dışlanır"
+      },
+      {
+       "min": 2,
+       "label": "DVT olası (≥ 2)",
+       "level": "high",
+       "note": "Kompresyon ultrasonu"
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ddimer-yas",
+     "title": "Yaşa göre D-dimer eşiği",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 72,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Eşik",
+       "expr": "yas>50 ? yas*10 : 500",
+       "unit": "ng/mL (FEU)",
+       "decimals": 0
+      }
+     ],
+     "note": "Yalnızca FEU birimli testlerde. DDU biriminde eşik yarıdır. Klinik olasılığı yüksek hastada D-dimer kullanılmaz."
+    },
+    {
+     "type": "p",
+     "text": "Tek bir kompresyon ultrasonu negatif ama klinik olasılık yüksekse 5-7 gün sonra tekrar ya da tüm bacak ultrasonu.",
+     "refs": [
+      "esvs2021"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Rivaroksaban",
+       "15 mg × 2/gün, 21 gün; sonra 20 mg × 1/gün (yemekle)"
+      ],
+      [
+       "Apiksaban",
+       "10 mg × 2/gün, 7 gün; sonra 5 mg × 2/gün"
+      ],
+      [
+       "Edoksaban / dabigatran",
+       "En az 5 gün parenteral antikoagülan sonrası: edoksaban 60 mg × 1 (≤ 60 kg veya CrCl 15-50: 30 mg), dabigatran 150 mg × 2"
+      ],
+      [
+       "Enoksaparin",
+       "1 mg/kg SC × 2/gün ya da 1,5 mg/kg × 1/gün; CrCl < 30: 1 mg/kg × 1/gün"
+      ],
+      [
+       "UFH",
+       "80 Ü/kg bolus + 18 Ü/kg/saat (ağır böbrek yetmezliği, tromboliz adayı) [T]"
+      ]
+     ],
+     "refs": [
+      "esvs2021",
+      "ash2020"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Süre: provoke DVT (geçici risk) 3 ay; provoke olmayan veya kalıcı riskte uzun süreli tedavi düşün.",
+      "İzole distal (baldır) DVT: semptomlu veya yüksek riskte tedavi; aksi halde 1-2 hafta sonra ultrason tekrarı.",
+      "Phlegmasia cerulea dolens (mor, ödemli, ağrılı bacak, iskemi): acil damar cerrahisi, kateter yönlendirmeli tromboliz."
+     ],
+     "refs": [
+      "esvs2021"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yaşa göre ayarlanmış D-dimer eşiği (ADJUST-PE, PE için geliştirildi) yaşlılarda gereksiz görüntülemeyi belirgin azaltıyor; DVT'de de benzer şekilde kullanılıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Üst ekstremite DVT'lerinin çoğu kateter, kalp pili ya da kanserle ilişkili; efora bağlı olan (Paget-Schroetter) genç sporcularda görülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Wells ≤ 1 + D-dimer negatif = dışla.",
+      "Yaş > 50: D-dimer eşiği yaş × 10.",
+      "Rivaroksaban 15 × 2 (21 gün) → 20 × 1.",
+      "Apiksaban 10 × 2 (7 gün) → 5 × 2."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gebelikte DVT tedavisi DMAH; DOAK ve varfarin kullanılmaz.",
+      "Antifosfolipid sendromunda (özellikle üçlü pozitif) DOAK yerine varfarin.",
+      "Homans bulgusu güvenilir değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu ederken: ilk doz acilde, reçete ve yükleme dozu süresi açıkça yazılı, böbrek fonksiyonu ve kilo kontrolü.",
+      "Kanser taraması rutin değil; yaşa uygun taramaları ve muayeneyi yap.",
+      "DOAK başlamadan önce etkileşimlere bak: rifampisin, karbamazepin, azol antifungaller."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında erkek, diz protezi ameliyatından 3 hafta sonra sol baldırda şişlik ve ağrı. Baldır farkı 4 cm, gode bırakan ödem, cerrahi öyküsü.",
+     "question": "Wells skoru ve sonraki adım?",
+     "answer": "Cerrahi (1) + baldır farkı (1) + gode ödem (1) + derin ven hassasiyeti varsa (1): ≥ 2, DVT olası. Doğrudan kompresyon ultrasonu; DVT varsa provoke DVT için 3 ay DOAK (örneğin rivaroksaban 15 mg × 2, 21 gün)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esvs2021",
+   "title": "ESVS 2021 Clinical Practice Guidelines on the Management of Venous Thrombosis",
+   "authors": "Kakkos SK, et al.",
+   "journal": "Eur J Vasc Endovasc Surg. 2021;61(1):9-82",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33334670/"
+  },
+  {
+   "id": "ash2020",
+   "title": "American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of DVT and PE",
+   "authors": "Ortel TL, et al.",
+   "journal": "Blood Adv. 2020;4(19):4693-4738",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33007077/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the treatment of lower extremity deep vein thrombosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=deep%20vein%20thrombosis%20treatment"
+  }
+ ]
+}

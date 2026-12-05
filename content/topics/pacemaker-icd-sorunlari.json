@@ -1,0 +1,218 @@
+{
+ "id": "pacemaker-icd-sorunlari",
+ "title": "Pacemaker ve ICD sorunları",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2021 Pacing + ESC 2022 VA",
+ "summary": [
+  "Pacemaker sorunları: yakalama kaybı, algılama bozukluğu (az/fazla algılama), pacemaker aracılı taşikardi, batarya tükenmesi, cep enfeksiyonu.",
+  "Mıknatıs: pacemakerde asenkron pacing (genellikle 85-100/dk); ICD'de taşiaritmi tedavisini (şok) durdurur, pacing'i değiştirmez.",
+  "Uygunsuz ICD şoku (AF, sinüs taşikardisi, lead kırığı): mıknatısla şoku durdur, nedeni tedavi et.",
+  "Uygun şoklar ve elektriksel fırtına: VT/VF yönetimi, beta-bloker, amiodaron, sedasyon.",
+  "Cihaz kontrolü (interrogasyon) her olguda kardiyoloji ile."
+ ],
+ "sections": [
+  {
+   "key": "pm",
+   "title": "Pacemaker sorunları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sorun",
+      "EKG ve yaklaşım"
+     ],
+     "rows": [
+      [
+       "Yakalama kaybı",
+       "Pacing spike var, ardından QRS yok. Lead yer değiştirmesi, eşik artışı (hiperkalemi, ilaç, MI). Gerekirse transkutan pacing."
+      ],
+      [
+       "Az algılama (undersensing)",
+       "Spike'lar kendi QRS'lerin üzerine ya da hemen arkasına düşüyor. R-on-T riski."
+      ],
+      [
+       "Fazla algılama (oversensing)",
+       "Kas sinyali veya elektromanyetik parazit cihazı baskılar; beklenen spike yok, duraklama. Mıknatıs geçici çözüm."
+      ],
+      [
+       "Pacemaker aracılı taşikardi",
+       "Çift odacıklı cihazda üst izin verilen hızda taşikardi; mıknatıs döngüyü kırar."
+      ],
+      [
+       "Pacemaker sendromu",
+       "VVI'da AV senkron kaybı: halsizlik, hipotansiyon, boyunda dolgunluk."
+      ],
+      [
+       "Batarya tükenmesi",
+       "Mıknatısla pacing hızı azalır; kontrol ve değişim."
+      ]
+     ],
+     "refs": [
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ventriküler pacing'de iskemi tanısı için modifiye Sgarbossa ölçütleri kullanılabilir."
+    }
+   ]
+  },
+  {
+   "key": "icd",
+   "title": "ICD şokları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "ICD şoku ile gelen hasta",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "ICD şoku öyküsü"
+      },
+      {
+       "kind": "decision",
+       "text": "Tek şok ve hasta iyi mi?",
+       "yes": "Monitör, EKG, elektrolit; aynı gün cihaz kontrolü",
+       "no": "Çoklu şok"
+      },
+      {
+       "kind": "decision",
+       "text": "Monitörde VT/VF mi?",
+       "yes": "Uygun şok/elektriksel fırtına: sedasyon, amiodaron, beta-bloker, elektrolit",
+       "no": "Uygunsuz şok olası: mıknatıs ile şok tedavisini durdur, monitörize et"
+      },
+      {
+       "kind": "end",
+       "text": "Kardiyoloji ile cihaz interrogasyonu"
+      }
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Mıknatıs kaldırıldığında ICD normal işleyişine döner. Mıknatıs varken hastayı monitörden ayırma; VT/VF olursa harici defibrilasyon gerekir."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bazı ICD modellerinde mıknatıs yanıtı programlanarak kapatılabilir; bu yüzden mıknatıs her zaman şokları durdurmayabilir. Cihaz kimlik kartı ve üretici hattı bu bilgiyi verir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pacemaker hastasında kalbin kendisini değil cihazın tetiklediği 'yaklaşan arrest' bulguları atlanabilir: hızı sabit 60-70/dk görünen ama perfüzyonu kötü olan hasta, sepsis veya hipovolemi ile yeterli hız artışı sağlayamayabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Mıknatıs: pacemaker = asenkron pacing; ICD = şok yok.",
+      "Spike + QRS yok = yakalama kaybı.",
+      "Uygunsuz şok: AF, lead kırığı, T dalgası algılama.",
+      "Defibrilasyonda ped cihazdan > 8 cm uzak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Mıknatıs ICD'nin bradikardi pacing fonksiyonunu kapatmaz.",
+      "Pacemaker aracılı taşikardi retrograd P dalgasının atriyal algılanmasıyla oluşur; mıknatıs sonlandırır.",
+      "Hiperkalemi pacing eşiğini artırır ve yakalama kaybına neden olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastadan cihaz kartını iste; marka bilindiğinde üretici teknik destek hattı 7/24 yol gösterebilir.",
+      "Cep bölgesinde kızarıklık veya akıntı = cihaz enfeksiyonu: kan kültürü ve kardiyoloji; cebi aspire etme.",
+      "Arrest olan pacemaker hastasına normal CPR ve defibrilasyon uygula; cihaz zarar görse de öncelik hasta."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "ICD'li 63 yaşında erkek, 1 saat içinde 5 şok. Monitörde AF, hız 180/dk, düzensiz, dar QRS. Bilinç açık, KB 120/80.",
+     "question": "Ne yaparsın?",
+     "answer": "Hızlı AF'ye bağlı uygunsuz şoklar. ICD'nin üzerine mıknatıs koyarak şokları durdur, monitörize et, AF hız kontrolü (beta-bloker) ve analjezi/anksiyoliz. Acil cihaz kontrolü için kardiyoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Cardiac implantable electronic devices: Overview for the emergency clinician",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pacemaker%20malfunction%20emergency"
+  }
+ ]
+}

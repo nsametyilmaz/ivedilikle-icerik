@@ -1,0 +1,323 @@
+{
+ "id": "akut-kalp-yetmezligi",
+ "title": "Akut kalp yetmezliği",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2021 KY + 2023 güncellemesi",
+ "summary": [
+  "Dört klinik tablo: akut dekompanse KY, akut pulmoner ödem, izole sağ ventrikül yetmezliği, kardiyojenik şok.",
+  "Konjesyon (ıslak/kuru) ve perfüzyon (sıcak/soğuk) değerlendirmesi tedaviyi yönlendirir.",
+  "IV furosemid: daha önce kullanmayana 20-40 mg; kullanana günlük oral dozun 1-2 katı. 2. saatte idrar Na < 50-70 mmol/L veya 6 saatte idrar < 100-150 mL/saat ise doz artır.",
+  "Pulmoner ödemde CPAP/NIV ve (SKB > 110 mmHg ise) nitrat erken.",
+  "Nedeni ara: CHAMPIT (AKS, hipertansif acil, aritmi, mekanik neden, PE, enfeksiyon, tamponad)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve profil",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dispne, ortopne, raller, JVD, ödem; POCUS'ta B çizgileri ve plevral sıvı, VCI geniş.",
+      "BNP < 100 pg/mL veya NT-proBNP < 300 pg/mL akut KY'yi büyük olasılıkla dışlar.",
+      "EKG, troponin, kreatinin, elektrolitler, laktat, akciğer grafisi, eko."
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Profil",
+      "Tedavi yönü"
+     ],
+     "rows": [
+      [
+       "Sıcak-ıslak (en sık)",
+       "Diüretik ± vazodilatör"
+      ],
+      [
+       "Soğuk-ıslak",
+       "İnotrop/vazopresör, sonra diüretik; kardiyojenik şok yaklaşımı"
+      ],
+      [
+       "Soğuk-kuru",
+       "Dikkatli sıvı, inotrop düşün"
+      ],
+      [
+       "Sıcak-kuru",
+       "Kompanse; oral tedavi düzenle"
+      ]
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Neden (CHAMPIT):** akut koroner sendrom, hipertansif acil, aritmi, mekanik neden (papiller kas rüptürü, VSD, kapak), PE, enfeksiyon, tamponad.",
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Akut KY'de diüretik tedavi (ESC 2021)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Konjesyonlu akut KY"
+      },
+      {
+       "kind": "step",
+       "text": "Furosemid IV: yeni hastada 20-40 mg; kullanıyorsa oral günlük dozun 1-2 katı"
+      },
+      {
+       "kind": "decision",
+       "text": "2. saatte spot idrar Na > 50-70 mmol/L veya 6 saatte idrar > 100-150 mL/saat mi?",
+       "yes": "Yanıt yeterli: dozu sürdür (günde 2-3 kez)",
+       "no": "Doz iki katına (günlük en fazla 400-600 mg)"
+      },
+      {
+       "kind": "decision",
+       "text": "Yanıt hâlâ yetersiz mi?",
+       "yes": "Kombinasyon: tiyazid veya asetazolamid ekle",
+       "no": "Sürdür, dekonjesyona kadar"
+      },
+      {
+       "kind": "end",
+       "text": "Dirençli: renal replasman tedavisi, mekanik destek"
+      }
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Nitrogliserin",
+       "SKB > 110 mmHg ise. Dil altı 0,4 mg; IV 10-20 mcg/dk başla, 3-5 dk'da bir 5-10 mcg/dk artır, en fazla 200 mcg/dk [T]."
+      ],
+      [
+       "CPAP/NIV",
+       "Pulmoner ödem + solunum sıkıntısı (SpO2 < %90, SS > 25/dk): erken başla, PEEP 5-10 cmH2O."
+      ],
+      [
+       "Asetazolamid (ek)",
+       "500 mg IV günde bir, loop diüretiğe ek (ADVOR) [T]."
+      ],
+      [
+       "Dobutamin",
+       "Hipoperfüzyonda 2-20 mcg/kg/dk."
+      ],
+      [
+       "Noradrenalin",
+       "Kardiyojenik şokta hipotansiyon için 0,05-0,5 mcg/kg/dk [T]."
+      ]
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Morfin rutin önerilmez (artmış mortalite ve entübasyon ilişkisi). O2 yalnızca SpO2 < %90 veya PaO2 < 60 mmHg ise.",
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "furosemid",
+     "title": "IV furosemid başlangıç dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "oral",
+       "label": "Evde günlük oral furosemid (kullanmıyorsa 0)",
+       "unit": "mg",
+       "default": 40,
+       "min": 0,
+       "max": 600,
+       "step": 20
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Önerilen IV doz (alt)",
+       "expr": "oral==0 ? 20 : oral",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Önerilen IV doz (üst)",
+       "expr": "oral==0 ? 40 : min(2*oral, 600)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "ESC 2021: diüretik kullanmayan hastada 20-40 mg IV; kullanana oral günlük dozun 1-2 katı. Bolus olarak, günde 2-3 kez."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DOSE çalışmasında (2011) yüksek doz (oral dozun 2,5 katı) ile düşük doz IV furosemid arasında sağkalımda fark yoktu, ama yüksek doz daha hızlı dekonjesyon sağladı ve geçici kreatinin artışı kalıcı hasara yol açmadı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Akut pulmoner ödemli hastaların çoğu hipervolemik değil, sıvının akciğere 'yeniden dağıldığı' hipertansif hastalardır: bu grupta yüksek doz nitrat diüretikten daha hızlı etki eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sıcak/soğuk, ıslak/kuru.",
+      "Furosemid: yeni 20-40 mg IV; kronik oral dozun 1-2 katı.",
+      "2. saat idrar Na < 50-70 = doz artır.",
+      "SKB > 110 = nitrat; morfin rutin yok.",
+      "CHAMPIT."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kardiyojenik şokta ilk vazopresör noradrenalin, inotrop dobutamin.",
+      "BNP obezitede düşük, böbrek yetmezliğinde yüksek çıkar.",
+      "Akut KY'de beta-blokerin evde kullanılıyorsa kesilmesi gerekmez; şok veya ağır hipoperfüzyonda azalt/kes.",
+      "Asetazolamid proksimal tübülde etkili; ADVOR'da dekonjesyonu hızlandırdı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipertansif pulmoner ödemde yüksek doz nitrogliserin bolusu (örneğin 400-800 mcg dil altı, tekrar) kullanılabilir [T]; IV infüzyon hazırlanırken dil altı başla.",
+      "Mesane kateteri yerine idrar ölçümü ve spot idrar Na yeterli olabilir; enfeksiyon riskini düşün.",
+      "Taburcu etmeden önce: kilo, potasyum, kreatinin, oral diüretik dozu ve 1-2 hafta içinde kontrol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında kadın, gece başlayan nefes darlığı, KB 210/110, SpO2 %84, yaygın raller. EKG sinüs taşikardisi, iskemi yok.",
+     "question": "İlk 15 dakikada ne yaparsın?",
+     "answer": "Hipertansif akut pulmoner ödem (SCAPE). Oturt, CPAP/NIV (PEEP 5-10), dil altı nitrogliserin ve hızla IV nitrogliserin infüzyonu titre ederek, furosemid 40 mg IV (diüretik kullanmıyorsa). Morfin verme; troponin ve eko ile nedeni ara."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2021",
+     "old": "Akut KY'de diüretik dozu sabit, yanıt değerlendirmesi yok.",
+     "new": "ESC 2021: 2. saat idrar Na ve 6. saat idrar miktarıyla yanıt değerlendirmesi ve doz titrasyonu.",
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "advor",
+   "title": "Acetazolamide in acute decompensated heart failure with volume overload (ADVOR)",
+   "authors": "Mullens W, et al.",
+   "journal": "N Engl J Med. 2022;387:1185-1195",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36027559/"
+  },
+  {
+   "id": "dose",
+   "title": "Diuretic strategies in patients with acute decompensated heart failure (DOSE)",
+   "authors": "Felker GM, et al.",
+   "journal": "N Engl J Med. 2011;364:797-805",
+   "year": 2011,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21366472/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of acute decompensated heart failure: Specific therapies",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20decompensated%20heart%20failure%20treatment"
+  }
+ ]
+}

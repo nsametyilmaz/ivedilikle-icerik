@@ -1,0 +1,189 @@
+{
+ "id": "periferik-arter-okluzyonu",
+ "title": "Periferik arter oklüzyonu",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 Periferik arter ve aort + ESVS 2020 ALI",
+ "summary": [
+  "Akut ekstremite iskemisi: 6P (ağrı, solukluk, nabızsızlık, parestezi, paralizi, soğukluk).",
+  "Nedenler: emboli (çoğunlukla AF), in situ tromboz (önceki periferik arter hastalığı), diseksiyon, travma.",
+  "Hemen UFH bolus ve infüzyon (kontrendikasyon yoksa); damar cerrahisi ile Rutherford sınıfına göre revaskülarizasyon.",
+  "Duyu kaybı ve kas güçsüzlüğü (Rutherford IIb) acil revaskülarizasyon gerektirir; III geri dönüşsüz.",
+  "Revaskülarizasyon sonrası kompartman sendromu ve reperfüzyon hasarı (hiperkalemi, rabdomiyoliz) için izle."
+ ],
+ "sections": [
+  {
+   "key": "siniflama",
+   "title": "Rutherford sınıflaması",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sınıf",
+      "Bulgular ve yaklaşım"
+     ],
+     "rows": [
+      [
+       "I (yaşayabilir)",
+       "Duyu ve motor normal; Doppler arter ve ven sesi var. Acil görüntüleme, saatler içinde revaskülarizasyon."
+      ],
+      [
+       "IIa (sınırda tehdit)",
+       "Ayak parmaklarında hafif duyu kaybı, motor normal; arter sesi çoğunlukla yok. Hızlı revaskülarizasyon."
+      ],
+      [
+       "IIb (acil tehdit)",
+       "Ayak parmaklarının ötesinde duyu kaybı ve istirahat ağrısı, hafif-orta güçsüzlük. Acil revaskülarizasyon."
+      ],
+      [
+       "III (geri dönüşsüz)",
+       "Derin duyu kaybı, paralizi, kas rijiditesi; arter ve ven sesi yok. Amputasyon."
+      ]
+     ],
+     "refs": [
+      "esvs2020",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Damar cerrahisini hemen ara.",
+      "UFH: yaklaşık 5000 Ü ya da 80 Ü/kg IV bolus, ardından 18 Ü/kg/saat infüzyon, aPTT hedefli [T].",
+      "Analjezi; ekstremiteyi ısıtma veya yükseltme.",
+      "Görüntüleme: BT anjiyografi (IIb'de görüntüleme revaskülarizasyonu geciktirmemeli).",
+      "Revaskülarizasyon: embolektomi, kateter yönlendirmeli tromboliz, by-pass; kaynağı ara (eko, EKG: AF)."
+     ],
+     "ordered": true,
+     "refs": [
+      "esvs2020",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Emboliye bağlı iskemi genellikle daha ani ve şiddetlidir; çünkü önceden gelişmiş kollateral dolaşım yoktur. Kronik periferik arter hastalığında gelişen trombozda bulgular daha sinsi olabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nabızsızlık yanıltıcıdır: kronik hastalıkta karşı bacakta da nabız alınamayabilir; karşı bacağı mutlaka karşılaştır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6P.",
+      "Önce heparin, sonra görüntüleme.",
+      "IIb = acil revaskülarizasyon; III = amputasyon.",
+      "Reperfüzyon sonrası kompartman ve hiperkalemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En erken bulgu ağrı ve parestezi; paralizi geç ve kötü prognoz bulgusudur.",
+      "Akut ekstremite iskemisinin en sık emboli kaynağı sol atriyumdur (AF).",
+      "Mavi parmak sendromu: ateroemboli; nabızlar alınabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "El Doppler'i ile ayak bileği-kol indeksi ölç: < 0,9 periferik arter hastalığı.",
+      "Kateterizasyon sonrası femoral psödoanevrizma veya diseksiyon da akut iskemi yapabilir; giriş yerine bak.",
+      "Eskizden kaçın: 'soğuk bacak' şikâyetiyle gelen yaşlıda nabız muayenesi yapılmazsa tanı saatlerce gecikebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 yaşında kadın, antikoagülan kullanmayan AF. Sağ bacakta 3 saattir ani ağrı, soğukluk; ayak parmaklarının ötesinde duyu kaybı, ayak bileği dorsifleksiyonu zayıf. Arter Doppler sesi yok.",
+     "question": "Sınıf ve yönetim?",
+     "answer": "Rutherford IIb (acil tehdit). UFH bolus + infüzyon, analjezi, acil damar cerrahisi (embolektomi). Revaskülarizasyon sonrası kompartman, potasyum ve CK izle; uzun dönem antikoagülan."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "esvs2020",
+   "title": "ESVS 2020 Clinical Practice Guidelines on the Management of Acute Limb Ischaemia",
+   "authors": "Björck M, et al.",
+   "journal": "Eur J Vasc Endovasc Surg. 2020;59(2):173-218",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31899099/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute arterial occlusion of the lower extremities (acute limb ischemia)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20limb%20ischemia"
+  }
+ ]
+}

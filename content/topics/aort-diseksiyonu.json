@@ -1,0 +1,279 @@
+{
+ "id": "aort-diseksiyonu",
+ "title": "Aort diseksiyonu",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 Aort ve periferik arter + ACC/AHA 2022 Aort",
+ "summary": [
+  "Ani başlayan, en şiddetli anında başlayan, yırtılır tarzda göğüs veya sırt ağrısı; nabız ya da KB farkı, nörolojik defisit, aort yetersizliği üfürümü.",
+  "Olasılık için ADD-RS (0-3); ADD-RS ≤ 1 ve D-dimer < 500 ng/mL ise diseksiyon olasılığı çok düşük.",
+  "Tanı: BT anjiyografi (instabil hastada yatak başı TTE/TÖE).",
+  "İlaç tedavisi: önce IV beta-bloker (kalp hızı < 60/dk), sonra gerekirse vazodilatör; hedef sistolik KB 100-120 mmHg.",
+  "Tip A (çıkan aorta): acil cerrahi. Tip B: komplikasyonsuzsa medikal; komplikasyonluysa TEVAR."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve ADD-RS",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "addrs",
+     "title": "ADD-RS (Aort Diseksiyonu Tespit Risk Skoru)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yüksek riskli durum: Marfan veya bağ dokusu hastalığı, ailede aort hastalığı, bilinen aort kapak hastalığı, yakın zamanda aort girişimi, bilinen torasik anevrizma",
+       "points": 1
+      },
+      {
+       "label": "Yüksek riskli ağrı: ani başlangıç, şiddetli, yırtılır veya bıçak saplanır tarzda",
+       "points": 1
+      },
+      {
+       "label": "Yüksek riskli muayene: nabız defisiti veya KB farkı, ağrıyla birlikte fokal nörolojik defisit, yeni aort yetersizliği üfürümü, hipotansiyon veya şok",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Düşük olasılık (0-1)",
+       "level": "low",
+       "note": "D-dimer < 500 ng/mL ise BT'ye gerek kalmayabilir (ADvISED)"
+      },
+      {
+       "min": 2,
+       "label": "Yüksek olasılık (2-3)",
+       "level": "high",
+       "note": "Doğrudan BT anjiyografi"
+      }
+     ],
+     "note": "Her kategori, içindeki bulgulardan biri bile varsa 1 puandır."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Akciğer grafisinde geniş mediasten yokluğu diseksiyonu dışlamaz.",
+      "POCUS: aort kökü > 4 cm, intimal flep, perikardiyal sıvı, aort yetersizliği.",
+      "Diseksiyonun %10-15'i ağrısız olabilir (senkop, inme, parapleji ile gelir), özellikle yaşlıda.",
+      "STEMİ ile gelebilir (genellikle sağ koroner tutulumu, inferior MI): fibrinolitik vermeden önce diseksiyonu düşün."
+     ],
+     "refs": [
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Akut aort diseksiyonu",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "BT ile doğrulanmış diseksiyon"
+      },
+      {
+       "kind": "step",
+       "text": "Analjezi (opioid): ağrı ve sempatik yanıtı azaltır"
+      },
+      {
+       "kind": "step",
+       "text": "IV beta-bloker: esmolol veya labetalol; kalp hızı < 60/dk"
+      },
+      {
+       "kind": "step",
+       "text": "KB hâlâ yüksekse vazodilatör ekle (nikardipin, nitroprussid); sistolik hedef 100-120 mmHg"
+      },
+      {
+       "kind": "decision",
+       "text": "Çıkan aortayı tutuyor mu (Stanford A)?",
+       "yes": "Acil kalp-damar cerrahisi",
+       "no": "Tip B: komplikasyon var mı?"
+      },
+      {
+       "kind": "decision",
+       "text": "Malperfüzyon, rüptür, dirençli ağrı veya KB?",
+       "yes": "TEVAR",
+       "no": "Medikal tedavi, yoğun bakım"
+      }
+     ],
+     "refs": [
+      "esc24aort"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Esmolol",
+       "500 mcg/kg 1 dk'da yükleme, 50-300 mcg/kg/dk infüzyon"
+      ],
+      [
+       "Labetalol",
+       "20 mg IV 2 dk'da, 10 dk arayla 20-80 mg (toplam 300 mg) veya 0,5-2 mg/dk infüzyon"
+      ],
+      [
+       "Metoprolol",
+       "5 mg IV, 5 dk arayla 3 doza kadar"
+      ],
+      [
+       "Nikardipin",
+       "5 mg/saat başla, 5-15 dk'da 2,5 mg/saat artır, en fazla 15 mg/saat"
+      ],
+      [
+       "Nitroprussid",
+       "0,25-0,5 mcg/kg/dk, titre et (yalnızca beta-bloker sonrası)"
+      ]
+     ],
+     "refs": [
+      "esc24aort",
+      "aha25htn"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Beta-blokerden önce vazodilatör verme: refleks taşikardi aort duvarındaki gerilimi artırır. Beta-blokere kontrendikasyonda (astım, bradikardi) diltiazem/verapamil kullanılabilir."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tip A diseksiyonda tedavi edilmeyen hastalarda ölüm ilk 48 saatte saatte yaklaşık %1-2 artar; bu yüzden cerrahi 'acil'dir, 'erken' değil."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ADvISED çalışmasında ADD-RS ≤ 1 ve D-dimer < 500 ng/mL olan hastalarda 3 aylık diseksiyon oranı %0,3 idi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce beta-bloker (HR < 60), sonra vazodilatör (SKB 100-120).",
+      "ADD-RS ≤ 1 + D-dimer < 500 = olası değil.",
+      "Tip A = cerrahi, tip B = medikal (komplikasyon yoksa).",
+      "Diseksiyon + inferior STEMİ: fibrinolitik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Stanford A: çıkan aorta tutulumu (DeBakey I ve II); Stanford B: sol subklavyen sonrası (DeBakey III).",
+      "Tip A diseksiyonda en sık ölüm nedenleri: tamponad, aort yetersizliği, koroner tutulum.",
+      "Marfan, Ehlers-Danlos tip IV, Loeys-Dietz, Turner, biküspit aort kapak risk faktörleridir.",
+      "Kokain kullanımı genç hastada diseksiyon nedeni olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İki koldan KB ölçmeyi rutine çevir; > 20 mmHg fark anlamlıdır.",
+      "BT istemine 'aort diseksiyonu protokolü (kontrastsız + arteriyel faz, toraks-batın-pelvis)' yaz.",
+      "Tamponadla gelen tip A diseksiyonda perikardiyosentez yalnızca son çare; küçük hacimler çekilmeli, kesin tedavi cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "59 yaşında erkek, hipertansif, ani başlayan sırta vuran şiddetli ağrı. Sağ kolda KB 180/100, sol kolda 140/80. EKG'de iskemi yok.",
+     "question": "ADD-RS ve sonraki adım?",
+     "answer": "ADD-RS 2 (yüksek riskli ağrı + KB farkı): doğrudan BT anjiyografi. Bu sırada analjezi, esmolol ile kalp hızı < 60/dk, sonra gerekirse nikardipin ile sistolik KB 100-120 mmHg. D-dimer beklenmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "aha25htn",
+   "title": "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
+   "authors": "Jones DW, et al.",
+   "journal": "Hypertension. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40811516/"
+  },
+  {
+   "id": "advised",
+   "title": "Diagnostic accuracy of the ADD-RS with D-dimer for acute aortic syndromes: the ADvISED prospective multicenter study",
+   "authors": "Nazerian P, et al.",
+   "journal": "Circulation. 2018;137(3):250-258",
+   "year": 2018,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29030346/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical features and diagnosis of acute aortic dissection",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20aortic%20dissection"
+  }
+ ]
+}

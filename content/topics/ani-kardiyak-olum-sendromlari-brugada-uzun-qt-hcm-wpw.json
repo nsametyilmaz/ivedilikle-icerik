@@ -1,0 +1,236 @@
+{
+ "id": "ani-kardiyak-olum-sendromlari-brugada-uzun-qt-hcm-wpw",
+ "title": "Ani kardiyak ölüm sendromları (Brugada, uzun QT, HCM, WPW)",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2022 Ventriküler aritmiler",
+ "summary": [
+  "Genç hastada senkop + anormal EKG = kalıtsal aritmi sendromu düşün.",
+  "Brugada: V1-V2'de coved (tip 1) ST yükselmesi; ateşi düşür, tetikleyici ilaçlardan kaçın.",
+  "Uzun QT: QTc ≥ 480 ms (ESC tanı eşiği) ya da ≥ 460 ms + senkop; ≥ 500 ms yüksek risk. Torsades'te magnezyum.",
+  "HCM: dinamik çıkış yolu darlığında sıvı ver, vazodilatör ve inotroptan kaçın; beta-bloker ve fenilefrin.",
+  "WPW: kısa PR + delta dalgası; AF ile gelirse AV düğüm blokeri verme."
+ ],
+ "sections": [
+  {
+   "key": "sendromlar",
+   "title": "Sendromlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sendrom",
+      "EKG",
+      "Acil yaklaşım"
+     ],
+     "rows": [
+      [
+       "Brugada",
+       "V1-V2'de ≥ 2 mm coved ST yükselmesi + negatif T (tip 1); ateş veya ilaçla ortaya çıkabilir",
+       "Ateşi düşür, sodyum kanal blokerlerinden kaçın (brugadadrugs.org); elektriksel fırtınada izoproterenol veya kinidin"
+      ],
+      [
+       "Uzun QT",
+       "QTc uzun, T dalgası çentikli/geniş",
+       "QT uzatan ilaçları kes, K ve Mg'yi yükselt, beta-bloker (propranolol, nadolol); torsades'te magnezyum"
+      ],
+      [
+       "Kısa QT",
+       "QTc ≤ 320-360 ms, sivri T",
+       "ICD değerlendirmesi"
+      ],
+      [
+       "HCM",
+       "Sol ventrikül hipertrofisi, derin septal Q, dev negatif T (apikal)",
+       "Dinamik LVOT obstrüksiyonu: sıvı, beta-bloker, fenilefrin; nitrat, diüretik, inotrop yok"
+      ],
+      [
+       "WPW",
+       "Kısa PR (< 120 ms), delta dalgası, geniş QRS",
+       "AF + WPW: kardiyoversiyon veya prokainamid; AV düğüm blokeri yok"
+      ],
+      [
+       "ARVC",
+       "V1-V3'te T negatifliği, epsilon dalgası; sol dal bloğu morfolojili VT",
+       "VT tedavisi, efor kısıtlaması"
+      ],
+      [
+       "CPVT",
+       "İstirahat EKG normal; eforla bidireksiyonel VT",
+       "Beta-bloker, flekainid"
+      ]
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "qtc",
+     "title": "QTc hesaplama",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "qt",
+       "label": "QT",
+       "unit": "ms",
+       "default": 440,
+       "min": 200,
+       "max": 700,
+       "step": 10
+      },
+      {
+       "id": "hr",
+       "label": "Kalp hızı",
+       "unit": "/dk",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "RR",
+       "expr": "60/hr",
+       "unit": "sn",
+       "decimals": 2
+      },
+      {
+       "label": "QTc (Bazett)",
+       "expr": "qt / sqrt(60/hr)",
+       "unit": "ms",
+       "decimals": 0
+      },
+      {
+       "label": "QTc (Fridericia)",
+       "expr": "qt / pow(60/hr, 1/3)",
+       "unit": "ms",
+       "decimals": 0
+      }
+     ],
+     "note": "Bazett yüksek hızda QTc'yi olduğundan uzun gösterir; taşikardide Fridericia daha doğru."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "QT 440 ms, kalp hızı 100/dk.",
+     "steps": [
+      "RR = 60/100 = 0,6 sn",
+      "Bazett: 440 / √0,6 = 440 / 0,775 = 568 ms",
+      "Fridericia: 440 / ∛0,6 = 440 / 0,843 = 522 ms"
+     ],
+     "result": "Her iki formülde de belirgin uzun QTc (> 500 ms): torsades riski yüksek, QT uzatan ilaçları kes."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Brugada paterni ateş sırasında ortaya çıkabilir; ateşli bir genç hastada ani ölüm aile öyküsü varsa ateşi agresif düşürmek önleyici tedavidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uzun QT tip 1'de yüzme, tip 2'de ani ses (alarm saati), tip 3'te uyku sırasında aritmi tetiklenir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Senkop + anormal EKG + aile öyküsü = yatır.",
+      "Brugada = ateşi düşür.",
+      "QTc ≥ 500 ms = yüksek risk.",
+      "HCM: sıvı + beta-bloker + fenilefrin.",
+      "WPW + AF: AV düğüm blokeri yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Brugada'da SCN5A mutasyonu; sodyum kanal blokerleri (prokainamid, flekainid) tanısal testte kullanılır.",
+      "HCM, genç sporcularda ani ölümün en sık nedenlerinden biridir.",
+      "Uzun QT'de torsades tedavisi magnezyum; dirençliyse hız artırma (pacing/izoproterenol).",
+      "Epsilon dalgası ARVC'ye özgüdür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "QT'yi derivasyon II veya V5'ten, T dalgasının sonunu teğet yöntemiyle ölç; makinenin otomatik QTc'sine güvenme.",
+      "QT uzatan ilaçlar listesi için crediblemeds.org'a bak.",
+      "HCM'de dinamik obstrüksiyonu hipovolemi, taşikardi ve vazodilatasyon kötüleştirir; bu hastaya 'kalp yetmezliği' diye nitrat-diüretik vermek tabloyu ağırlaştırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "17 yaşında kız, havuzda yüzerken bayılıyor. Kardeşi 15 yaşında ani ölmüş. EKG'de QT 480 ms, hız 70/dk.",
+     "question": "QTc ve tanı?",
+     "answer": "RR = 0,857 sn; Bazett QTc = 480 / 0,926 ≈ 518 ms. Yüzmeyle tetiklenen senkop + aile öyküsü: uzun QT tip 1. Monitörize yatış, K ve Mg kontrolü, QT uzatan ilaçlardan kaçınma, beta-bloker; elektrofizyoloji ve genetik."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Congenital long QT syndrome: Diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=inherited%20arrhythmia%20syndromes%20sudden%20cardiac%20death"
+  }
+ ]
+}

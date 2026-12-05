@@ -1,0 +1,261 @@
+{
+ "id": "nste-aks",
+ "title": "NSTE-AKS",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS + ACC/AHA 2025 AKS",
+ "summary": [
+  "NSTEMİ: troponin yükselmesi + iskemi bulgusu, ST yükselmesi yok. Kararsız angina: troponin normal.",
+  "Risk sınıfına göre invaziv strateji: çok yüksek risk hemen (< 2 saat), yüksek risk erken (< 24 saat), diğerleri seçici.",
+  "Aspirin herkese; erken (< 24 saat) anjiyo planlanıyorsa rutin P2Y12 ön yüklemesi önerilmez (ESC 2023).",
+  "Antikoagülan: anjiyo bekleniyorsa UFH veya enoksaparin; konservatif yolda fondaparinuks.",
+  "Yüksek yoğunluklu statin hemen."
+ ],
+ "sections": [
+  {
+   "key": "risk",
+   "title": "Risk ve zamanlama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Risk",
+      "Ölçütler ve zamanlama (ESC 2023)"
+     ],
+     "rows": [
+      [
+       "Çok yüksek",
+       "Hemodinamik instabilite veya kardiyojenik şok, tedaviye dirençli ağrı, yaşamı tehdit eden aritmi, mekanik komplikasyon, akut kalp yetmezliği, tekrarlayan dinamik ST-T değişikliği (özellikle aralıklı ST yükselmesi). **Hemen (< 2 saat) anjiyo.**"
+      ],
+      [
+       "Yüksek",
+       "Kesin NSTEMİ tanısı, dinamik ST-T değişiklikleri, ROSC sonrası şok olmayan hasta, GRACE > 140. **Erken (< 24 saat) anjiyo.**"
+      ],
+      [
+       "Düşük",
+       "Yukarıdakilerin hiçbiri yok. **Seçici invaziv strateji** (önce non-invaziv test)."
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ACC/AHA 2025: yüksek riskli NSTE-AKS'de 24 saat içinde invaziv strateji makul; çok yüksek riskte acil.",
+     "refs": [
+      "acc25acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Aspirin",
+       "150-300 mg ağızdan yükleme, 75-100 mg/gün."
+      ],
+      [
+       "P2Y12",
+       "Anjiyo < 24 saatte yapılacaksa yükleme anjiyoda (ESC). Anjiyo gecikecekse tikagrelor 180 mg veya klopidogrel 300-600 mg düşün. Prasugrel yalnız anatomisi bilinen ve PKG yapılacak hastada."
+      ],
+      [
+       "Fondaparinuks",
+       "2,5 mg SC günde bir (konservatif yol; PKG'de ek UFH bolus gerekir). CrCl < 20 mL/dk'da verme."
+      ],
+      [
+       "Enoksaparin",
+       "1 mg/kg SC 12 saatte bir (CrCl < 30: günde bir)."
+      ],
+      [
+       "UFH",
+       "60-70 Ü/kg IV bolus (en fazla 5000 Ü) + 12-15 Ü/kg/saat (en fazla 1000 Ü/saat), aPTT 1,5-2,5 kat [T]."
+      ],
+      [
+       "Nitrat",
+       "Dil altı 0,4 mg, 5 dk arayla 3 kez; süren ağrı, hipertansiyon veya kalp yetmezliğinde IV."
+      ],
+      [
+       "Beta-bloker",
+       "Kalp yetmezliği ve şok bulgusu yoksa ilk 24 saatte oral. IV beta-bloker şok riski nedeniyle rutin değil."
+      ],
+      [
+       "Statin",
+       "Atorvastatin 80 mg veya rosuvastatin 20-40 mg."
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Nitrat kontrendikasyonları: sistolik KB < 90 mmHg, sağ ventrikül infarktı, son 24 saatte sildenafil/vardenafil veya 48 saatte tadalafil."
+    }
+   ]
+  },
+  {
+   "key": "grace",
+   "title": "GRACE ve kanama riski",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "GRACE skoru yaş, kalp hızı, sistolik KB, kreatinin, Killip sınıfı, arrest, ST sapması ve troponinden hesaplanır; > 140 yüksek risk. Tam hesaplama için çevrimiçi araç gerekir; uygulamada basit sürüm yok."
+    },
+    {
+     "type": "p",
+     "text": "Kanama riski için ARC-HBR ölçütleri kullanılır: ileri yaş, antikoagülan kullanımı, ağır böbrek yetmezliği, anemi, trombositopeni, yakın zamanda kanama veya inme.",
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ESC 2023, NSTE-AKS'de rutin P2Y12 ön yüklemesini bıraktı: ACCOAST ve DUBIUS çalışmaları ön yüklemenin iskemik yararını göstermedi, ama kanamayı artırdı. Anatomi bilinmeden yüklenen ilaç, acil bypass gereken hastada ameliyatı geciktirebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Troponin pozitif hastaların bir kısmı tip 2 MI'dır (anemi, taşiaritmi, sepsis gibi arz-talep dengesizliği). Bu hastalarda antitrombotik değil, altta yatan neden tedavi edilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Çok yüksek risk < 2 saat, yüksek risk < 24 saat.",
+      "GRACE > 140 = yüksek risk.",
+      "Fondaparinuks 2,5 mg SC, konservatif yolda.",
+      "PDE-5 inhibitörü + nitrat = derin hipotansiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kararsız angina ile NSTEMİ arasındaki fark troponindir.",
+      "Tip 1 MI: plak rüptürü; tip 2 MI: arz-talep dengesizliği.",
+      "Fondaparinuks ile PKG sırasında kateter trombozu riski: ek UFH bolusu gerekir.",
+      "NSTE-AKS'de fibrinolitik yararsız ve zararlıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Troponin yüksekliği + göğüs ağrısı her zaman AKS değil: miyokardit, PE, diseksiyon, sepsis ve böbrek yetmezliğini düşün.",
+      "DOAK kullanan NSTE-AKS hastasında DOAK'ı ve son doz saatini kardiyoloğa bildir; ek antikoagülan kararı buna göre verilir.",
+      "Ağrısı dirençli NSTE-AKS hastası 'çok yüksek risk'tir: beklemeden kardiyolojiyi ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "74 yaşında kadın, 6 saattir göğüs ağrısı, EKG'de V4-V6'da 1 mm ST depresyonu, hs-troponin 0. saat 120 ng/L, 1. saat 180 ng/L. Hemodinamisi stabil, ağrısı nitratla geçmiş.",
+     "question": "Risk sınıfı ve zamanlama?",
+     "answer": "Kesin NSTEMİ tanısı: yüksek risk. Erken (< 24 saat) invaziv strateji. Aspirin, antikoagülan (enoksaparin veya UFH), statin; P2Y12 yüklemesini anjiyoya bırakmak ESC 2023'e uygundur."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "NSTE-AKS'de tanı konunca P2Y12 ön yüklemesi.",
+     "new": "Erken invaziv planlanan hastada rutin ön yükleme önerilmez (ESC 2023).",
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "acc25acs",
+   "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+   "authors": "Rao SV, et al.",
+   "journal": "J Am Coll Cardiol. 2025;85(22):2135-2237",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the acute management of non-ST elevation acute coronary syndromes",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=non-ST%20elevation%20acute%20coronary%20syndrome"
+  }
+ ]
+}

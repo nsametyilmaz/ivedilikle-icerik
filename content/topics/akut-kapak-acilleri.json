@@ -1,0 +1,171 @@
+{
+ "id": "akut-kapak-acilleri",
+ "title": "Akut kapak acilleri",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC/EACTS 2025 Kapak hastalıkları",
+ "summary": [
+  "Akut mitral yetersizliği (papiller kas rüptürü, kordal kopma, endokardit): ani pulmoner ödem ve şok; üfürüm sessiz olabilir.",
+  "Akut aort yetersizliği (diseksiyon, endokardit): kardiyojenik şok; acil cerrahi. İntraaortik balon pompası kontrendike.",
+  "Ağır aort darlığı: ön yüke bağımlı; nitrat, vazodilatör ve aşırı diürezden kaçın.",
+  "Protez kapak trombozu: yeni dispne, emboli, metalik kapak sesinin kaybolması; acil eko ve kardiyak cerrahi.",
+  "Mitral darlığı + AF: hız kontrolü (diyastolik doluşu uzat) ve antikoagülan (varfarin)."
+ ],
+ "sections": [
+  {
+   "key": "tablolar",
+   "title": "Tablolar ve yaklaşım",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tablo",
+      "Bulgular",
+      "Acil yaklaşım"
+     ],
+     "rows": [
+      [
+       "Akut MY",
+       "MI sonrası 2-7. gün ani KY; hiperdinamik sol ventrikül",
+       "Ard yük azaltma (nitroprussid/nitrat, KB izin verirse), IABP, acil cerrahi"
+      ],
+      [
+       "Akut AY",
+       "Diyastolik üfürüm kısa veya duyulmaz, nabız basıncı dar olabilir",
+       "Taşikardiyi koru (bradikardi zararlı), inotrop/vazodilatör; acil cerrahi. IABP kontrendike"
+      ],
+      [
+       "Ağır AS dekompansasyonu",
+       "Senkop, angina, KY; sistolik ejeksiyon üfürümü",
+       "Dikkatli sıvı, fenilefrin/noradrenalin; nitrat ve hızlı diürezden kaçın; TAVI/balon valvüloplasti"
+      ],
+      [
+       "Mitral darlığı",
+       "Gebelik, AF ile ani pulmoner ödem",
+       "Beta-bloker ile hız kontrolü; diüretik; antikoagülan"
+      ],
+      [
+       "Protez kapak trombozu",
+       "Emboli, KY, kapak sesinin azalması",
+       "Heparin, acil cerrahi; cerrahi riski yüksekse fibrinolitik [T]"
+      ],
+      [
+       "Protez kapak endokarditi",
+       "Ateş, yeni üfürüm, AV blok (apse)",
+       "Kültür, TÖE, kalp cerrahisi"
+      ]
+     ],
+     "refs": [
+      "esc25vhd"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Papiller kas rüptüründe üfürüm çoğu zaman yumuşak ve kısa ya da hiç duyulmaz; çünkü sol atriyum basıncı hızla ventrikül basıncına yaklaşır. 'Sessiz' akut MY'yi ancak eko gösterir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Posteromedial papiller kas tek koroner (genellikle sağ koroner veya sirkumfleks) ile beslendiği için inferior MI sonrası daha sık rüptüre olur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Akut AY: IABP yok, bradikardi yok.",
+      "Ağır AS: ön yük bağımlı, nitrat yok.",
+      "MI sonrası ani ödem + yeni üfürüm = papiller kas veya VSD.",
+      "Mekanik kapak = varfarin, DOAK yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ağır AS üçlüsü: angina, senkop, KY.",
+      "Akut AY'de Austin Flint üfürümü ve geniş nabız basıncı kronik AY'ye göre daha az belirgindir.",
+      "MI sonrası VSD ile papiller kas rüptürü ayrımı: ekoda şant, sağ kalpte O2 basamaklanması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağır AS'li hastada sedasyon ve entübasyonda hipotansiyon ölümcül olabilir: vazopresör hazır, düşük doz indüksiyon.",
+      "Mekanik kapaklı hastada INR'yi ve kapak tipini sor; kanamada antikoagülanı tersine çevirmek kapak trombozu riskini artırır, kardiyolojiyle birlikte karar ver.",
+      "Yeni başlayan AF + pulmoner ödem + diyastolik rulman: mitral darlığını düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 gün önce inferior MI geçiren 70 yaşında kadın, ani nefes darlığı ve hipotansiyon. Akciğerlerde yaygın raller, yumuşak sistolik üfürüm. Ekoda hiperdinamik sol ventrikül, mitral yaprakta çırpınma.",
+     "question": "Tanı ve yönetim?",
+     "answer": "Papiller kas rüptürüne bağlı akut mitral yetersizliği. Ard yük azaltma (KB izin verirse nitrat/nitroprussid), inotrop, IABP veya mekanik destek, acil kalp cerrahisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc25vhd",
+   "title": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+   "authors": "ESC/EACTS",
+   "journal": "Eur Heart J. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Valvular-Heart-Disease"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute mitral regurgitation in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20valvular%20emergencies"
+  }
+ ]
+}

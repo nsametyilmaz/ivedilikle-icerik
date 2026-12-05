@@ -1,0 +1,304 @@
+{
+ "id": "gogus-agrisi-yaklasimi",
+ "title": "Göğüs ağrısı yaklaşımı",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA/ACC 2021 Göğüs ağrısı + ESC 2023 AKS",
+ "summary": [
+  "İlk 10 dakikada EKG: STEMİ ve eşdeğerlerini yakala.",
+  "Ölümcül altı neden: AKS, aort diseksiyonu, PE, tansiyon pnömotoraks, tamponad, özofagus rüptürü.",
+  "Düşük risk hastayı ayırmak için hs-troponin algoritması + HEART (veya EDACS) birlikte kullanılır.",
+  "'Atipik' yerine 'kardiyak, olası kardiyak, kardiyak dışı' tanımlaması önerilir; kadın ve yaşlıda ağrı daha az tipiktir.",
+  "Düşük riskli hastada acil ek test gerekmez; orta riskte BT koroner anjiyografi veya stres testi."
+ ],
+ "sections": [
+  {
+   "key": "ilk10",
+   "title": "İlk 10 dakika",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Triyajda göğüs ağrısı = 10 dakika içinde 12 derivasyonlu EKG; ilk EKG tanı koydurmazsa 15-30 dakikada tekrar.",
+      "Monitör, damar yolu, hs-troponin, tam kan, biyokimya; SpO2 < %90 ise O2.",
+      "Ölümcül nedenleri ayıran kısa öykü: başlangıç (ani mi?), yayılım (sırta), solunumla ilişki, travma, kusma sonrası ağrı.",
+      "Muayene: iki koldan kan basıncı, nabız defisiti, üfürüm (aort yetersizliği), sürtünme sesi, tek taraflı solunum sesi azalması, cilt altı amfizem, bacakta şişlik.",
+      "POCUS: perikardiyal sıvı, sağ ventrikül genişlemesi, aort kökü > 4 cm, akciğer kayması."
+     ],
+     "ordered": true,
+     "refs": [
+      "acc21cp",
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "AKS",
+       "Baskı tarzı ağrı, efor ile ilişki, terleme, EKG/troponin değişikliği"
+      ],
+      [
+       "Aort diseksiyonu",
+       "Ani, yırtılır tarzda, sırta yayılan; nabız/KB farkı, nörolojik defisit"
+      ],
+      [
+       "PE",
+       "Dispne, plöretik ağrı, taşikardi, hipoksi, DVT bulgusu"
+      ],
+      [
+       "Tansiyon pnömotoraks",
+       "Tek taraflı solunum sesi yokluğu, hipotansiyon, trakeal deviasyon (geç)"
+      ],
+      [
+       "Tamponad",
+       "Hipotansiyon, juguler venöz dolgunluk, POCUS'ta sıvı + sağ kalp kollapsı"
+      ],
+      [
+       "Özofagus rüptürü",
+       "Kusma sonrası ağrı, cilt altı amfizem, Hamman krepitasyonu"
+      ]
+     ],
+     "refs": [
+      "acc21cp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "title": "Risk sınıflaması: HEART",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "heart",
+     "title": "HEART skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Öykü: orta derecede şüpheli",
+       "points": 1
+      },
+      {
+       "label": "Öykü: yüksek derecede şüpheli (yerine +2)",
+       "points": 2
+      },
+      {
+       "label": "EKG: nonspesifik repolarizasyon bozukluğu",
+       "points": 1
+      },
+      {
+       "label": "EKG: belirgin ST depresyonu (yerine +2)",
+       "points": 2
+      },
+      {
+       "label": "Yaş 45-64",
+       "points": 1
+      },
+      {
+       "label": "Yaş ≥ 65 (yerine +2)",
+       "points": 2
+      },
+      {
+       "label": "Risk faktörü 1-2 (HT, DM, HL, sigara, obezite, aile öyküsü)",
+       "points": 1
+      },
+      {
+       "label": "Risk faktörü ≥ 3 veya bilinen ateroskleroz (yerine +2)",
+       "points": 2
+      },
+      {
+       "label": "Troponin normal üst sınırın 1-3 katı",
+       "points": 1
+      },
+      {
+       "label": "Troponin > 3 kat (yerine +2)",
+       "points": 2
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 3,
+       "label": "Düşük risk (0-3)",
+       "level": "low",
+       "note": "6 haftalık MACE yaklaşık %1-2; seri troponin negatifse taburcu"
+      },
+      {
+       "min": 4,
+       "max": 6,
+       "label": "Orta risk (4-6)",
+       "note": "Gözlem, ek test (BT koroner anjiyo/stres)"
+      },
+      {
+       "min": 7,
+       "label": "Yüksek risk (≥ 7)",
+       "level": "high",
+       "note": "Erken invaziv strateji"
+      }
+     ],
+     "note": "Her alt başlıkta yalnız bir seçenek işaretle (ya +1 ya +2). STEMİ'de kullanılmaz."
+    },
+    {
+     "type": "p",
+     "text": "HEART tek başına değil, seri hs-troponin ile birlikte (HEART Pathway) kullanılmalı. 0/1 saat algoritmasıyla dışlanan ve HEART ≤ 3 olan hasta, acil ek test gerekmeden taburcu edilebilir.",
+     "refs": [
+      "acc21cp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ornek",
+   "title": "Örnek",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "52 yaşında erkek, sigara ve hipertansiyon. 2 saattir göğüs ortasında sıkışma, efora bağlı değil. EKG normal, 0. saat hs-TnT 4 ng/L.",
+     "steps": [
+      "Öykü orta derecede şüpheli: 1",
+      "EKG normal: 0",
+      "Yaş 52: 1",
+      "Risk faktörü 2 tane: 1",
+      "Troponin normal: 0"
+     ],
+     "result": "HEART 3 (düşük risk). Ağrı başlangıcı 3 saatten kısa olduğu için 1. saat troponini bekle; negatifse taburcu ve poliklinik."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AHA/ACC 2021 kılavuzu 'atipik göğüs ağrısı' teriminin bırakılmasını önerdi; çünkü bu ifade çoğu zaman 'kardiyak değil' diye yanlış anlaşılıyor ve özellikle kadınlarda tanı gecikmesine yol açıyordu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nitrogliserinle geçen ağrı kardiyak nedeni doğrulamaz; özofagus spazmı da nitratla geçer. Mide ilacıyla geçmesi de kardiyak nedeni dışlamaz."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "10 dakikada EKG.",
+      "Ölümcül altılı: AKS, diseksiyon, PE, tansiyon pnömotoraks, tamponad, özofagus rüptürü.",
+      "HEART 0-3 = düşük risk.",
+      "Seri EKG ve seri troponin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HEART bileşenleri: History, ECG, Age, Risk factors, Troponin.",
+      "Nitrata yanıt tanısal değildir.",
+      "Kokain kullanımına bağlı göğüs ağrısında beta-bloker tartışmalıdır; ilk tercih benzodiazepin ve nitrat.",
+      "Boerhaave: kusma + göğüs ağrısı + cilt altı amfizem (Mackler üçlüsü)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İlk EKG normalse ama ağrı sürüyorsa her 15-30 dakikada EKG çek; özellikle posterior derivasyonları (V7-V9) unutma.",
+      "Kadın, diyabetik ve yaşlıda nefes darlığı, halsizlik ve epigastrik ağrı AKS'nin tek bulgusu olabilir.",
+      "Taburcu ederken 'ağrı tekrar ederse ve 15 dakikadan uzun sürerse 112' demek, yazılı bilgi kâğıdına da geçmeli."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "38 yaşında kadın, gece başlayan, oturunca azalan, öne eğilince geçen batıcı göğüs ağrısı. Bir hafta önce üst solunum yolu enfeksiyonu. EKG'de yaygın ST yükselmesi ve PR çökmesi.",
+     "question": "En olası tanı ve dikkat etmen gereken nokta?",
+     "answer": "Akut perikardit. Ayırıcı tanıda STEMİ'yi dışla (karşıt ST depresyonu yok, PR çökmesi var), troponini ve POCUS'u kontrol et; troponin yüksekse miyoperikardit."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acc21cp",
+   "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+   "authors": "Gulati M, et al.",
+   "journal": "Circulation. 2021;144:e368-e454",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34709879/"
+  },
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "heartpath",
+   "title": "The HEART Pathway randomized trial",
+   "authors": "Mahler SA, et al.",
+   "journal": "Circ Cardiovasc Qual Outcomes. 2015;8(2):195-203",
+   "year": 2015,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25737484/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of the adult with chest pain in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=chest%20pain%20emergency%20department%20evaluation"
+  }
+ ]
+}

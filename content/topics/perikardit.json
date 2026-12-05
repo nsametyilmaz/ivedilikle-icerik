@@ -1,0 +1,240 @@
+{
+ "id": "perikardit",
+ "title": "Perikardit",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2025 Miyokardit ve perikardit",
+ "summary": [
+  "Tanı: tipik göğüs ağrısı + şunlardan en az biri: sürtünme sesi, EKG değişikliği, CRP yüksekliği, perikardiyal sıvı veya MR bulgusu (ESC 2025).",
+  "Yaygın konkav ST yükselmesi ve PR çökmesi (aVR'de PR yükselmesi) klasik EKG.",
+  "Tedavi: aspirin veya NSAİİ + kolşisin; ESC 2025'e göre en az 3-6 ay.",
+  "Yüksek risk (ateş > 38, büyük sıvı, tamponad, NSAİİ'ye yanıtsızlık, miyoperikardit, immünsupresyon, antikoagülan, travma) = yatış.",
+  "Steroid ilk seçenek değil; yalnızca ilk basamağa yanıtsızlıkta düşük-orta doz."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ağrı: keskin, plöretik, oturup öne eğilince azalır, trapezius sırtına yayılabilir.",
+      "EKG evreleri: yaygın ST yükselmesi + PR çökmesi → ST normalleşir → T negatifleşir → normal.",
+      "STEMİ'den ayırma: karşıt (resiprokal) ST depresyonu yok (aVR ve V1 hariç), Q dalgası yok, ST konkav.",
+      "Troponin yüksekse miyoperikardit (ESC 2025 şemsiye terim: inflamatuvar miyoperikardiyal sendrom, IMPS).",
+      "Her hastada eko; rutin viral ve bakteriyel seroloji önerilmez."
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Aspirin",
+       "750-1000 mg, 8 saatte bir, 1-2 hafta; sonra azaltarak kes"
+      ],
+      [
+       "İbuprofen",
+       "600 mg, 8 saatte bir, 1-2 hafta; sonra azaltarak kes"
+      ],
+      [
+       "Kolşisin",
+       "0,5 mg günde bir (< 70 kg) veya 0,5 mg günde iki kez (≥ 70 kg); yaşlıda doz yarıya. ESC 2025: en az 3-6 ay"
+      ],
+      [
+       "Mide koruma",
+       "NSAİİ/aspirin süresince PPI"
+      ],
+      [
+       "Prednizolon",
+       "İlk basamağa yanıtsızlıkta 0,2-0,5 mg/kg/gün, yavaş azaltma [T]"
+      ],
+      [
+       "IL-1 blokeri (anakinra, rilonasept)",
+       "Dirençli/tekrarlayan; CRP yüksekse güçlü öneri (uzman kararı)"
+      ]
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İlk ve tekrarlayan perikarditte kolşisin, tekrarlama riskini yaklaşık yarıya indirir. Egzersiz kısıtlaması: semptomlar ve CRP normale dönene kadar; sporcularda en az 3 ay [T].",
+     "refs": [
+      "esc25mp"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yüksek risk bulguları (yatış)",
+      ""
+     ],
+     "rows": [
+      [
+       "Ateş > 38 °C, subakut başlangıç",
+       ""
+      ],
+      [
+       "Büyük perikardiyal sıvı (> 20 mm) veya tamponad",
+       ""
+      ],
+      [
+       "1 hafta NSAİİ'ye yanıtsızlık",
+       ""
+      ],
+      [
+       "Miyoperikardit (troponin yüksek)",
+       ""
+      ],
+      [
+       "İmmünsupresyon, oral antikoagülan, travma",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ESC 2025 kılavuzu miyokardit ve perikarditi ilk kez tek kılavuzda birleştirdi ve 'inflamatuvar miyoperikardiyal sendrom (IMPS)' kavramını tanıttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tekrarlayan perikarditlerin %15'e varan kısmında otoinflamatuvar sendromlar rol oynuyor olabilir; bu yüzden IL-1 blokerleri bu hastalarda çok etkili."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrı + 1 bulgu (sürtünme, EKG, CRP, sıvı, MR).",
+      "NSAİİ/aspirin + kolşisin, PPI.",
+      "Kolşisin: < 70 kg 0,5 mg × 1, ≥ 70 kg 0,5 mg × 2.",
+      "Steroid ilk tercih değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "aVR'de PR yükselmesi + ST depresyonu perikardit lehinedir.",
+      "Spodick bulgusu: TP segmentinde aşağı eğim.",
+      "Steroidle tedavi edilen perikardit daha sık tekrarlar.",
+      "MI sonrası perikardit (Dressler) haftalar sonra gelir; aspirin tercih edilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Düşük riskli hastayı NSAİİ + kolşisin ile taburcu et, 1 hafta içinde kontrol (CRP).",
+      "Kolşisin ishal yapabilir; dozu bölmek tolerabiliteyi artırır.",
+      "Antikoagülan kullanan perikardit hastası yüksek risktir: hemoperikardiyum riski."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "27 yaşında erkek, viral enfeksiyon sonrası plöretik göğüs ağrısı, ateş 37,6. EKG'de yaygın ST yükselmesi, PR çökmesi. Troponin normal, ekoda minimal sıvı. 75 kg.",
+     "question": "Tedavi?",
+     "answer": "Düşük riskli akut perikardit. İbuprofen 600 mg 8 saatte bir (1-2 hafta, sonra azaltma) + PPI + kolşisin 0,5 mg günde iki kez (≥ 70 kg), 3-6 ay. Egzersiz kısıtlaması, 1 hafta içinde kontrol."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Perikardit ve miyokardit ayrı ele alınıyordu; kolşisin 3 ay.",
+     "new": "ESC 2025: IMPS kavramı; kolşisin + aspirin/NSAİİ en az 3-6 ay; CRP yüksek dirençli olguda IL-1 blokeri güçlü öneri.",
+     "refs": [
+      "esc25mp"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc25mp",
+   "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+   "authors": "ESC",
+   "journal": "Eur Heart J. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/All-ESC-Practice-Guidelines/myocarditis-and-pericarditis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute pericarditis: Treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20pericarditis%20treatment"
+  }
+ ]
+}

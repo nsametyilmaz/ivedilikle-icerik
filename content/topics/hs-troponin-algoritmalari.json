@@ -1,0 +1,289 @@
+{
+ "id": "hs-troponin-algoritmalari",
+ "title": "hs-troponin algoritmaları",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS",
+ "summary": [
+  "ESC 0/1 saat (veya 0/2 saat) algoritması: ilk ve 1. saat değerleriyle dışla, gözle veya dahil et.",
+  "Eşikler kite özgüdür: laboratuvarının hangi testi kullandığını bil.",
+  "Ağrı başlangıcı 3 saatten uzunsa ve 0. saat çok düşükse tek ölçümle dışlama yapılabilir.",
+  "Gözlem bölgesindeki hastaya 3. saat troponini ve eko.",
+  "Troponin yüksekliği MI demek değildir; dinamik değişim ve klinik tablo gerekir."
+ ],
+ "sections": [
+  {
+   "key": "algoritma",
+   "title": "0/1 saat algoritması",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "ESC 0/1 saat algoritması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "NSTE-AKS şüphesi, STEMİ yok"
+      },
+      {
+       "kind": "decision",
+       "text": "0. saat 'çok düşük' (ve ağrı > 3 saat) ya da 0. saat 'düşük' + 1. saat değişim küçük mü?",
+       "yes": "Dışla (rule-out): ayaktan değerlendirme",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "0. saat 'yüksek' ya da 1. saat değişim büyük mü?",
+       "yes": "Dahil et (rule-in): NSTEMİ yönetimi",
+       "no": "Gözlem bölgesi"
+      },
+      {
+       "kind": "end",
+       "text": "Gözlem: 3. saat troponin, eko, klinik yeniden değerlendirme"
+      }
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test (ng/L)",
+      "Çok düşük",
+      "Dışlama: 0 sa ve Δ1 sa",
+      "Dahil etme: 0 sa veya Δ1 sa"
+     ],
+     "rows": [
+      [
+       "Elecsys hs-TnT (Roche)",
+       "< 5",
+       "< 12 ve < 3",
+       "≥ 52 veya ≥ 5"
+      ],
+      [
+       "Architect hs-TnI (Abbott)",
+       "< 4",
+       "< 5 ve < 2",
+       "≥ 64 veya ≥ 6"
+      ],
+      [
+       "Centaur hs-TnI (Siemens)",
+       "< 3",
+       "< 6 ve < 3",
+       "≥ 120 veya ≥ 12"
+      ],
+      [
+       "Access hs-TnI (Beckman)",
+       "< 4",
+       "< 5 ve < 4",
+       "≥ 50 veya ≥ 15"
+      ],
+      [
+       "Vitros hs-TnI (Clinical Diagnostics)",
+       "< 1",
+       "< 2 ve < 1",
+       "≥ 40 veya ≥ 4"
+      ],
+      [
+       "Pathfast hs-cTnI (LSI)",
+       "< 3",
+       "< 4 ve < 3",
+       "≥ 90 veya ≥ 20"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Tablodaki eşikler ESC 2023 kılavuzundan özetlendi [T]; kendi laboratuvarının kitiyle ve kılavuz tablosuyla karşılaştırmadan kullanma."
+    }
+   ]
+  },
+  {
+   "key": "hesap",
+   "title": "Hesaplayıcı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "hstnt",
+     "title": "Elecsys hs-TnT 0/1 saat",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "t0",
+       "label": "0. saat",
+       "unit": "ng/L",
+       "default": 8,
+       "min": 0,
+       "max": 10000,
+       "step": 1
+      },
+      {
+       "id": "t1",
+       "label": "1. saat",
+       "unit": "ng/L",
+       "default": 9,
+       "min": 0,
+       "max": 10000,
+       "step": 1
+      },
+      {
+       "id": "sure",
+       "label": "Ağrı başlangıcından beri",
+       "unit": "saat",
+       "default": 2,
+       "min": 0,
+       "max": 72,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Değişim (Δ1 sa)",
+       "expr": "abs(t1-t0)",
+       "unit": "ng/L",
+       "decimals": 0
+      },
+      {
+       "label": "Sonuç: 1 dışla, 2 gözlem, 3 dahil et",
+       "expr": "max(t0>=52, abs(t1-t0)>=5) ? 3 : (max(min(t0<5, sure>3), min(t0<12, abs(t1-t0)<3)) ? 1 : 2)",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Yalnızca Roche Elecsys hs-TnT için."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "Elecsys hs-TnT: 0. saat 8 ng/L, 1. saat 9 ng/L, ağrı 2 saat önce başlamış.",
+     "steps": [
+      "0. saat < 12 ve Δ = 1 < 3: dışlama ölçütü karşılanıyor.",
+      "Klinik olarak düşük olasılık (HEART ≤ 3) ise taburcu edilebilir."
+     ],
+     "result": "Dışla (rule-out)."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yüksek duyarlı testlerle sağlıklı insanların çoğunda ölçülebilir troponin bulunur. 'Normal' değer artık sıfır değil, 99. persentilin altıdır ve bu sınır kadın ve erkekte farklıdır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Böbrek yetmezliğinde bazal troponin yüksektir ama dinamik değişim hâlâ tanı koydurur; algoritmalar bu hastalarda daha az özgüldür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kit = eşik. Laboratuvarına sor.",
+      "Elecsys hs-TnT: < 5 çok düşük; < 12 + Δ < 3 dışla; ≥ 52 veya Δ ≥ 5 dahil et.",
+      "Ağrı < 3 saat ise tek ölçümle dışlama yok.",
+      "Gözlem bölgesi = 3. saat + eko."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "MI tanısı: 99. persentil üstünde troponin + yükselme/düşme + iskemi kanıtı (4. evrensel tanım).",
+      "Miyokard hasarı ≠ MI: iskemi kanıtı yoksa hasar denir.",
+      "0/1 saat algoritmasının negatif prediktif değeri > %99."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Algoritma STEMİ, ağrısı süren veya instabil hastada kullanılmaz.",
+      "1. saat örneğini zamanında al: 45-75 dakika aralığı kabul edilir [T]; geç alınan örnek yorumu bozar.",
+      "Dışlanan hastanın ağrısı kardiyak gibi duruyorsa ayaktan BT koroner anjiyo veya stres testi planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hemodiyaliz hastası 66 yaşında erkek, 4 saattir göğüs baskısı. Architect hs-TnI 0. saat 38 ng/L, 1. saat 41 ng/L. EKG'de yeni değişiklik yok.",
+     "question": "Nasıl yorumlarsın?",
+     "answer": "Dışlama ve dahil etme ölçütleri yok: gözlem bölgesi. Bazal yükseklik böbrek yetmezliğine bağlı olabilir. 3. saat troponin, eko ve klinik yeniden değerlendirme; dinamik artış olursa NSTEMİ."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "fourthudmi",
+   "title": "Fourth Universal Definition of Myocardial Infarction (2018)",
+   "authors": "Thygesen K, et al.",
+   "journal": "Eur Heart J. 2019;40(3):237-269",
+   "year": 2018,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30165617/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Troponin testing: Clinical use",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=high%20sensitivity%20troponin"
+  }
+ ]
+}

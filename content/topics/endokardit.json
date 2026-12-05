@@ -1,0 +1,239 @@
+{
+ "id": "endokardit",
+ "title": "Endokardit",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2023 Endokardit + Duke-ISCVID 2023",
+ "summary": [
+  "Ateş + yeni üfürüm, emboli, risk faktörü (protez kapak, IV ilaç kullanımı, önceki endokardit, kalıcı cihaz) = endokardit düşün.",
+  "Antibiyotikten önce farklı yerlerden en az 3 set kan kültürü.",
+  "Tanı: modifiye Duke (ESC 2023) / Duke-ISCVID ölçütleri; TTE, gerekirse TÖE, PET-BT ve kalp BT.",
+  "Ampirik tedavi, kapak türüne ve toplumdan/hastaneden kazanılmaya göre seçilir (aşağıda).",
+  "Acil cerrahi endikasyonları: kapak yetersizliğine bağlı KY, kontrol edilemeyen enfeksiyon (apse, psödoanevrizma), büyük vejetasyonla emboli riski."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Majör ölçüt",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Mikrobiyoloji",
+       "İki ayrı kültürde tipik mikroorganizma (S. aureus, viridans streptokok, S. gallolyticus, HACEK, E. faecalis) ya da sürekli bakteriyemi; Coxiella seroloji pozitifliği"
+      ],
+      [
+       "Görüntüleme",
+       "Ekoda vejetasyon, apse, psödoanevrizma, fistül, yeni protez kapak ayrışması; PET-BT'de protez çevresi tutulum"
+      ]
+     ],
+     "refs": [
+      "esc23ie"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Minör ölçüt",
+      ""
+     ],
+     "rows": [
+      [
+       "Yatkınlık: kalp hastalığı veya IV ilaç kullanımı",
+       ""
+      ],
+      [
+       "Ateş > 38 °C",
+       ""
+      ],
+      [
+       "Vasküler olaylar: emboli, mikotik anevrizma, intrakraniyal kanama, Janeway lezyonları, konjonktival kanama",
+       ""
+      ],
+      [
+       "İmmünolojik olaylar: glomerülonefrit, Osler nodülleri, Roth lekeleri, romatoid faktör",
+       ""
+      ],
+      [
+       "Majör ölçütü karşılamayan mikrobiyolojik kanıt",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc23ie"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kesin tanı: 2 majör ya da 1 majör + 3 minör ya da 5 minör. Olası tanı: 1 majör + 1 minör ya da 3 minör.",
+     "refs": [
+      "esc23ie"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Ampirik tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Ampirik rejim (ESC, erişkin, normal böbrek)"
+     ],
+     "rows": [
+      [
+       "Toplum kökenli doğal kapak veya geç protez kapak (≥ 12 ay)",
+       "Ampisilin 12 g/gün (4-6 doz) + (flu)kloksasilin 12 g/gün (4-6 doz) + gentamisin 3 mg/kg/gün tek doz [T]"
+      ],
+      [
+       "Penisilin alerjisi",
+       "Vankomisin 30 mg/kg/gün (2 doz) + gentamisin 3 mg/kg/gün [T]"
+      ],
+      [
+       "Erken protez kapak (< 12 ay) veya sağlık bakımı ilişkili",
+       "Vankomisin 30 mg/kg/gün + gentamisin 3 mg/kg/gün + rifampisin 900-1200 mg/gün (2-3 doz) [T]"
+      ]
+     ],
+     "refs": [
+      "esc23ie"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Gentamisin dozlarını ve vankomisin hedef düzeylerini klinik mikrobiyoloji ve böbrek fonksiyonuna göre ayarla; ampirik rejimler yerel direnç verisine göre değişebilir."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Streptococcus gallolyticus (eski adıyla S. bovis) endokarditi saptanan hastada kolonoskopi yapılmalı: kolorektal tümörle güçlü ilişkisi var."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IV ilaç kullananlarda endokardit en sık triküspit kapakta görülür ve septik pulmoner emboliler (çok sayıda periferik nodül) ile gelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Antibiyotikten önce 3 set kültür.",
+      "Duke: 2 majör / 1 majör + 3 minör / 5 minör.",
+      "Protez kapak + ateş = endokardit dışlanana kadar.",
+      "S. gallolyticus = kolonoskopi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kültür negatif endokardit: önceki antibiyotik, Coxiella, Bartonella, Brucella, HACEK, Tropheryma whipplei.",
+      "Janeway lezyonları ağrısız (emboli), Osler nodülleri ağrılı (immünolojik).",
+      "S. aureus bakteriyemisi her zaman eko gerektirir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Septik görünen hastada kültürleri hızla al ama antibiyotiği geciktirme; stabil hastada kültür sonucu beklenebilir.",
+      "Ateşli IV ilaç kullanıcısında akciğer BT'sinde çoklu nodül, triküspit endokardit lehinedir.",
+      "Nörolojik defisitli endokardit hastasında trombolitik verme (mikotik anevrizma, kanama)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, IV madde kullanan erkek; 1 haftadır ateş, öksürük. Triküspit odakta yeni sistolik üfürüm, BT'de iki akciğerde çok sayıda periferik nodül.",
+     "question": "Ne düşünür, ne yaparsın?",
+     "answer": "Sağ kalp (triküspit) endokarditi ve septik pulmoner emboliler. 3 set kan kültürü, eko, ampirik vankomisin + gentamisin (MRSA riski) [T]; enfeksiyon hastalıkları ve kalp cerrahisi ile birlikte izlem."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "2015 ESC modifiye Duke ölçütleri.",
+     "new": "ESC 2023: BT ve PET-BT görüntülemesi majör ölçütlere eklendi; Duke-ISCVID 2023 ayrıca güncellendi.",
+     "refs": [
+      "esc23ie"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23ie",
+   "title": "2023 ESC Guidelines for the management of endocarditis",
+   "authors": "Delgado V, et al.",
+   "journal": "Eur Heart J. 2023;44(39):3948-4042",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Endocarditis-Guidelines"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Antimicrobial therapy of left-sided native valve endocarditis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=infective%20endocarditis%20empiric%20therapy"
+  }
+ ]
+}

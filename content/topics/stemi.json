@@ -1,0 +1,431 @@
+{
+ "id": "stemi",
+ "title": "STEMİ",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS + ACC/AHA 2025 AKS",
+ "summary": [
+  "Tanı: iki ardışık derivasyonda yeni ST yükselmesi (V2-V3'te erkek < 40 y ≥ 2,5 mm, ≥ 40 y ≥ 2 mm, kadın ≥ 1,5 mm; diğerlerinde ≥ 1 mm).",
+  "Primer PKG: tanıdan tel geçişine ≤ 120 dk içinde mümkünse tercih edilir; hedef ≤ 90 dk (transferde ≤ 120 dk).",
+  "PKG zamanında yapılamayacaksa tanıdan sonra 10 dakika içinde fibrinolitik (kontrendikasyon yoksa).",
+  "Yükleme: aspirin + (PKG yapılacaksa) prasugrel veya tikagrelor; antikoagülan (UFH).",
+  "STEMİ eşdeğerlerini tanı: posterior MI, de Winter, Wellens (pre-infarkt), LBBB/pacing'de Sgarbossa, aVR'de yükselme + yaygın depresyon."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "EKG tanısı ve eşdeğerleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derivasyon",
+      "ST yükselmesi eşiği (J noktası)"
+     ],
+     "rows": [
+      [
+       "V2-V3, erkek < 40 yaş",
+       "≥ 2,5 mm"
+      ],
+      [
+       "V2-V3, erkek ≥ 40 yaş",
+       "≥ 2 mm"
+      ],
+      [
+       "V2-V3, kadın",
+       "≥ 1,5 mm"
+      ],
+      [
+       "Diğer derivasyonlar",
+       "≥ 1 mm"
+      ],
+      [
+       "V7-V9 (posterior)",
+       "≥ 0,5 mm (erkek < 40 y ≥ 1 mm)"
+      ],
+      [
+       "V3R-V4R (sağ ventrikül)",
+       "≥ 0,5 mm (erkek < 30 y ≥ 1 mm)"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Posterior MI:** V1-V3'te ST depresyonu ve uzun R; V7-V9'u çek.",
+      "**LBBB veya ventriküler pacing:** modifiye Sgarbossa ölçütleri. ESC 2023: iskemi şüphesi olan LBBB/pacing hastası STEMİ gibi yönetilir.",
+      "**de Winter:** V1-V6'da yukarı eğimli ST depresyonu + uzun sivri T, aVR'de hafif yükselme: proksimal LAD tıkanması.",
+      "**Wellens:** ağrısız dönemde V2-V3'te bifazik veya derin negatif T: kritik LAD darlığı; stres testi yapılmaz.",
+      "**aVR'de ST yükselmesi + ≥ 8 derivasyonda ST depresyonu:** sol ana koroner veya üç damar; ESC'de çok yüksek riskli NSTE-AKS.",
+      "**OMI (tıkayıcı MI) yaklaşımı:** ST eşiğini karşılamasa da tıkanmayı düşündüren bulgular (hiperakut T, karşıt değişiklik) giderek daha çok kabul görüyor [T]."
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "reperfuzyon",
+   "title": "Reperfüzyon stratejisi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "STEMİ reperfüzyon (ESC 2023)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "STEMİ tanısı (semptom < 12 saat)"
+      },
+      {
+       "kind": "decision",
+       "text": "Tanıdan tel geçişine ≤ 120 dk içinde primer PKG mümkün mü?",
+       "yes": "Primer PKG (hedef: PKG merkezinde ≤ 60 dk, transferde ≤ 90 dk)",
+       "no": "Kontrendikasyon yoksa 10 dk içinde fibrinolitik"
+      },
+      {
+       "kind": "step",
+       "text": "Fibrinolitik sonrası PKG merkezine transfer"
+      },
+      {
+       "kind": "decision",
+       "text": "60-90 dk'da ST yükselmesinde ≥ %50 gerileme var mı?",
+       "yes": "Anjiyografi 2-24 saat içinde",
+       "no": "Kurtarıcı PKG (hemen)"
+      },
+      {
+       "kind": "end",
+       "text": "Kardiyojenik şok, ventriküler aritmi, kalp yetmezliği: semptom süresinden bağımsız acil PKG"
+      }
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ACC/AHA 2025 de aynı mantıkta: ilk tıbbi temastan cihaza ≤ 90 dk (transferde ≤ 120 dk). Gecikme beklenirse kapıdan iğneye ≤ 30 dk fibrinolitik.",
+     "refs": [
+      "acc25acs"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Semptom süresi 12-48 saat ve hâlâ iskemi bulgusu varsa primer PKG yapılır; 48 saatten sonra asemptomatik hastada tıkalı damara rutin PKG önerilmez.",
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "İlaçlar ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz (erişkin)"
+     ],
+     "rows": [
+      [
+       "Aspirin",
+       "ESC: 150-300 mg ağızdan (ya da 75-250 mg IV). ACC/AHA: 162-325 mg çiğneterek. Sonra 75-100 mg/gün."
+      ],
+      [
+       "Prasugrel (PKG)",
+       "60 mg yükleme, 10 mg/gün. ≥ 75 yaş veya < 60 kg: 5 mg/gün. Geçirilmiş inme/TİA'da kontrendike."
+      ],
+      [
+       "Tikagrelor",
+       "180 mg yükleme, 90 mg × 2/gün."
+      ],
+      [
+       "Klopidogrel",
+       "PKG: 600 mg yükleme. Fibrinolitik ile: 300 mg (> 75 yaş: 75 mg). Sonra 75 mg/gün."
+      ],
+      [
+       "UFH (primer PKG)",
+       "70-100 Ü/kg IV bolus (GP IIb/IIIa ile 50-70 Ü/kg)."
+      ],
+      [
+       "Enoksaparin (fibrinolitik ile, < 75 yaş)",
+       "30 mg IV bolus, 15 dk sonra 1 mg/kg SC 12 saatte bir (ilk iki doz en fazla 100 mg)."
+      ],
+      [
+       "Enoksaparin (≥ 75 yaş)",
+       "IV bolus yok; 0,75 mg/kg SC 12 saatte bir (ilk iki doz en fazla 75 mg). eGFR < 30: 1 mg/kg günde bir."
+      ],
+      [
+       "Morfin/fentanil",
+       "Şiddetli ağrıda titre et; oral P2Y12 emilimini yavaşlatır."
+      ],
+      [
+       "O2",
+       "Yalnızca SpO2 < %90 ise."
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "tnk",
+     "title": "Tenekteplaz dozu (kiloya göre)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "yas75",
+       "label": "Yaş ≥ 75 ise 1",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Tam doz",
+       "expr": "kg<60 ? 30 : (kg<70 ? 35 : (kg<80 ? 40 : (kg<90 ? 45 : 50)))",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Uygulanacak doz",
+       "expr": "(yas75==1 ? 0.5 : 1) * (kg<60 ? 30 : (kg<70 ? 35 : (kg<80 ? 40 : (kg<90 ? 45 : 50))))",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "(yas75==1 ? 0.5 : 1) * (kg<60 ? 30 : (kg<70 ? 35 : (kg<80 ? 40 : (kg<90 ? 45 : 50)))) / 5",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Tek IV bolus, 5-10 saniyede. ≥ 75 yaşta yarım doz (STREAM-2; ESC 2023). Flakon sulandırıldığında 5 mg/mL (50 mg/10 mL)."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "68 yaşında, 82 kg erkek, inferior STEMİ, en yakın PKG merkezine transfer 150 dakika.",
+     "steps": [
+      "120 dakikanın üstünde gecikme: fibrinolitik.",
+      "82 kg: 80-89 kg aralığı = 45 mg.",
+      "< 75 yaş: tam doz 45 mg = 9 mL.",
+      "Aspirin 300 mg + klopidogrel 300 mg + enoksaparin 30 mg IV bolus, 15 dk sonra 82 mg SC."
+     ],
+     "result": "Tenekteplaz 45 mg (9 mL) IV bolus, ardından PKG merkezine transfer."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Fibrinolitik mutlak kontrendikasyonları",
+      ""
+     ],
+     "rows": [
+      [
+       "Geçirilmiş intrakraniyal kanama veya nedeni bilinmeyen inme",
+       ""
+      ],
+      [
+       "Son 6 ayda iskemik inme",
+       ""
+      ],
+      [
+       "SSS hasarı, tümör, AV malformasyon",
+       ""
+      ],
+      [
+       "Son 1 ayda majör travma, cerrahi, kafa travması",
+       ""
+      ],
+      [
+       "Son 1 ayda GİS kanama, bilinen kanama bozukluğu",
+       ""
+      ],
+      [
+       "Aort diseksiyonu",
+       ""
+      ],
+      [
+       "Son 24 saatte basıya elverişsiz ponksiyon (karaciğer biyopsisi, lomber ponksiyon)",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Morfin, tikagrelor ve klopidogrelin emilimini geciktirip trombosit inhibisyonunu saatlerce erteleyebiliyor. Bu yüzden şiddetli ağrıda titre ederek ve gerektiği kadar kullanılmalı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "STREAM-2 çalışmasında ≥ 60 yaşındaki hastalarda yarım doz tenekteplaz, primer PKG ile benzer ST rezolüsyonu sağladı; ESC 2023 ≥ 75 yaşta yarım doz öneriyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Oksijen, satürasyonu normal olan AKS hastasında yararsız (DETO2X-AMI, 2017)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "10 dk EKG → 10 dk fibrinolitik kararı → 90/120 dk PKG.",
+      "Tenekteplaz: 30-35-40-45-50 mg (60-70-80-90 kg sınırları), ≥ 75 yaş yarım.",
+      "Fibrinolitik sonrası 60-90 dk'da ST %50 gerilemiyorsa kurtarıcı PKG.",
+      "İnferior MI = sağ derivasyon; sağ ventrikül MI'da nitrat yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İnferior STEMİ + hipotansiyon + temiz akciğer = sağ ventrikül infarktı; sıvı ver, nitrat ve diüretikten kaçın.",
+      "Prasugrel geçirilmiş inme/TİA'da kontrendike.",
+      "Fibrinolitik sonrası rutin olarak 2-24 saat içinde anjiyografi (farmako-invaziv strateji).",
+      "Posterior MI: V1-V3'te ST depresyonu + belirgin R; V7-V9'da yükselme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "STEMİ'yi telefonda kardiyoloğa iletirken EKG fotoğrafını gönder ve saatleri söyle: semptom başlangıcı, ilk tıbbi temas, EKG saati.",
+      "Fibrinolitik verirken kanama riskini artıran iki şeyi kontrol et: yaş ve antikoagülan kullanımı (DOAK alan hastada fibrinolitik relatif kontrendikedir).",
+      "Kateter laboratuvarına göndermeden önce radiyal erişim için sağ kola damar yolu açma.",
+      "Yeni olduğu düşünülen LBBB tek başına artık STEMİ eşdeğeri değil; klinik ve Sgarbossa'ya bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "61 yaşında erkek, 1 saattir göğüs ağrısı. EKG'de DII, DIII, aVF'de 3 mm ST yükselmesi, DI ve aVL'de ST depresyonu. KB 82/50, akciğerler temiz.",
+     "question": "Ne düşünür, ne yaparsın?",
+     "answer": "İnferior STEMİ ve hipotansiyon: sağ ventrikül tutulumu olası. V4R çek. Nitrat verme, 250-500 mL sıvı bolusu, aspirin + P2Y12 + UFH, primer PKG için kateter laboratuvarını hemen aktive et."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "NSTE-AKS ve STEMİ ayrı ESC kılavuzlarında.",
+     "new": "ESC 2023: tüm AKS tek kılavuzda; LBBB/pacing ile iskemi şüphesi olan hasta STEMİ gibi yönetilir.",
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "acc25acs",
+   "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+   "authors": "Rao SV, et al.",
+   "journal": "J Am Coll Cardiol. 2025;85(22):2135-2237",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+  },
+  {
+   "id": "stream2",
+   "title": "STREAM-2: Half-dose tenecteplase or primary PCI in older patients with STEMI",
+   "authors": "Van de Werf F, et al.",
+   "journal": "Circulation. 2023;148(9):753-764",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37439219/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the acute management of ST-elevation myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ST%20elevation%20myocardial%20infarction%20management"
+  }
+ ]
+}
