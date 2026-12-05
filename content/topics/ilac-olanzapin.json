@@ -1,0 +1,238 @@
+{
+ "id": "ilac-olanzapin",
+ "title": "Olanzapin",
+ "kind": "drug",
+ "chapter": "ilac-noroloji-psikiyatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "Atipik antipsikotik; akut ajitasyonda IM, PO veya ağızda dağılan tablet.",
+  "Ajitasyon: 10 mg IM (yaşlıda 2,5-5 mg); PO/ODT 5-10 mg.",
+  "IM olanzapin ile parenteral benzodiazepini 1 saat içinde birlikte verme (kardiyorespiratuvar depresyon bildirimi).",
+  "Ekstrapiramidal yan etkisi haloperidolden azdır; antikolinerjik ve sedatif etkisi belirgindir.",
+  "Alkol zehirlenmesinde dikkat."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut ajitasyon",
+       "10 mg IM, 2 saat sonra tekrar (günlük en çok 30 mg IM); yaşlıda 2,5-5 mg",
+       "Uzman"
+      ],
+      [
+       "Hafif ajitasyon (oral)",
+       "5-10 mg PO veya ağızda dağılan tablet",
+       "Uzman"
+      ],
+      [
+       "Dirençli bulantı-kusma (palyatif)",
+       "2,5-5 mg PO [T]",
+       "-"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IM 15-45 dakika, oral 1-2 saat"
+      ],
+      [
+       "Süre",
+       "Uzun (yarılanma 30 saat)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dar açılı glokom.",
+      "Ağır bilinç bozukluğu, alkol veya sedatif zehirlenmesi.",
+      "Parenteral benzodiazepinle 1 saat içinde (IM)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sedasyon, ortostatik hipotansiyon, taşikardi.",
+      "Antikolinerjik etkiler.",
+      "Uzun dönemde kilo artışı, hiperglisemi, dislipidemi.",
+      "Nadiren NMS."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Benzodiazepinler (parenteral)",
+       "Kardiyorespiratuvar depresyon"
+      ],
+      [
+       "Alkol",
+       "Sedasyon, hipotansiyon"
+      ],
+      [
+       "Fluvoksamin, siprofloksasin",
+       "Olanzapin düzeyi artar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Olanzapin kemoterapiye bağlı bulantı-kusmanın önlenmesinde de kullanılır; çok reseptörlü etkisi (5-HT2, D2, H1, M) antiemetik etki sağlar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "10 mg IM (yaşlıda 2,5-5).",
+      "Benzodiazepinle 1 saat ara.",
+      "Sedasyon ve hipotansiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Atipik antipsikotikler metabolik sendrom riski taşır.",
+      "IM olanzapin + IM/IV benzodiazepin kombinasyonundan kaçınılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İşbirliği yapan ajite hastaya önce oral olanzapin veya benzodiazepin teklif et; enjeksiyondan daha iyi kabul edilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında kadın, bipolar mani, huzursuz, işbirliği kısmen var.",
+     "question": "Seçenek?",
+     "answer": "Oral olanzapin 10 mg (ağızda dağılan tablet); yetersizse 10 mg IM; benzodiazepin gerekirse en az 1 saat ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-olanzapine-injection",
+   "title": "Olanzapine injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Olanzapine+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

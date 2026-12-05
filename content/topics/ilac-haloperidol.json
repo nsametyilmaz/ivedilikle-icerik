@@ -1,0 +1,241 @@
+{
+ "id": "ilac-haloperidol",
+ "title": "Haloperidol",
+ "kind": "drug",
+ "chapter": "ilac-noroloji-psikiyatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "Yüksek potensli tipik antipsikotik (D2 antagonisti).",
+  "Ajitasyon: 5 mg IM veya IV (2,5-10 mg), 15-30 dakikada bir; yaşlıda 0,5-1 mg.",
+  "Deliryumda düşük doz; bulantı-kusma ve kannabinoid hiperemezisinde 0,5-5 mg.",
+  "QT uzaması ve torsades (özellikle IV yüksek dozda), ekstrapiramidal yan etkiler, NMS.",
+  "Parkinson hastalığı ve Lewy cisimcikli demansta kaçın."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Ağır ajitasyon, psikoz",
+       "5 mg IM/IV (2,5-10 mg), 15-30 dakikada bir tekrar (günlük en çok 20-30 mg [T]); midazolam veya lorazepamla birlikte",
+       "Uzman (0,05-0,15 mg/kg IM, > 6 yaş) [T]"
+      ],
+      [
+       "Yaşlıda deliryum (ajitasyon)",
+       "0,5-1 mg IV/IM/PO, 30 dakikada bir, dikkatli",
+       "-"
+      ],
+      [
+       "Bulantı-kusma, kannabinoid hiperemezisi",
+       "0,5-1 mg IV (hiperemeziste 2,5-5 mg)",
+       "-"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IM 15-30 dakika, IV 5-10 dakika"
+      ],
+      [
+       "Süre",
+       "Saatler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Parkinson hastalığı, Lewy cisimcikli demans.",
+      "Uzun QT, torsades öyküsü, QT uzatan ilaçlar.",
+      "Bilinç bozukluğu (MSS depresyonu).",
+      "NMS öyküsü."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Akut distoni (biperiden 2-5 mg IV/IM ile tedavi), akatizi, parkinsonizm.",
+      "QT uzaması, torsades.",
+      "NMS.",
+      "Hipotansiyon (düşük)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "QT uzatan ilaçlar",
+       "Torsades riski"
+      ],
+      [
+       "Levodopa, dopamin agonistleri",
+       "Karşılıklı antagonizma"
+      ],
+      [
+       "Karbamazepin, rifampisin",
+       "Haloperidol düzeyi düşer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Haloperidolün IV kullanımı prospektüs dışıdır (ABD'de) ama yoğun bakım ve acilde yaygındır; QT izlemi bu nedenle önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "5 mg IM, benzodiazepinle.",
+      "Yaşlıda 0,5-1 mg.",
+      "QT ve EPS.",
+      "Parkinson'da verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Haloperidol akut distonisi antikolinerjikle (biperiden, difenhidramin) hızla düzelir.",
+      "Yüksek potensli antipsikotikler NMS riskini artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ajite hastada haloperidol + midazolam kombinasyonu tek başına haloperidole göre daha hızlı sedasyon sağlar.",
+      "Sedasyon sonrası EKG çek ve hastayı monitörize et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında erkek, şizofreni alevlenmesi, saldırgan, sözel yatıştırma başarısız.",
+     "question": "Kimyasal sedasyon?",
+     "answer": "Haloperidol 5 mg IM + midazolam 5 mg IM (veya ketamin); sonrasında monitörizasyon, EKG, gerekirse 30 dakika sonra tekrar."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-haloperidol-lactate-injection",
+   "title": "Haloperidol lactate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Haloperidol+lactate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

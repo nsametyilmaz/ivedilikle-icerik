@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3174,50 +3174,78 @@
    "id": "ilac-diazepam",
    "title": "Diazepam",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Uzun etkili benzodiazepin: antikonvülzan, anksiyolitik, kas gevşetici."
   },
   {
    "id": "ilac-levetirasetam",
    "title": "Levetirasetam",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Sinaptik vezikül proteini SV2A'ya bağlanan antiepileptik."
   },
   {
    "id": "ilac-fenitoin",
    "title": "Fenitoin",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Sodyum kanal blokeri antiepileptik; status epileptikusta ikinci basamak."
   },
   {
    "id": "ilac-valproat",
-   "title": "Valproat",
+   "title": "Valproat (valproik asit)",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Geniş spektrumlu antiepileptik; status epileptikusta ikinci basamak: 40 mg/kg IV (en çok 3000 mg) 10 dakikada."
   },
   {
    "id": "ilac-haloperidol",
    "title": "Haloperidol",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Yüksek potensli tipik antipsikotik (D2 antagonisti)."
   },
   {
    "id": "ilac-olanzapin",
    "title": "Olanzapin",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Atipik antipsikotik; akut ajitasyonda IM, PO veya ağızda dağılan tablet."
   },
   {
    "id": "ilac-mannitol-hipertonik-salin",
-   "title": "Mannitol / hipertonik salin",
+   "title": "Mannitol ve hipertonik salin",
    "chapter": "ilac-noroloji-psikiyatri",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Ozmotik tedavi: kafa içi basınç artışı veya herniasyon bulgularında geçici olarak beyin hacmini azaltır."
   },
   {
    "id": "ilac-n-asetilsistein",
@@ -3501,6 +3529,55 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-mannitol-hipertonik-salin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-mannitol-hipertonik-salin",
+   "title": "Mannitol ve hipertonik salin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-olanzapin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-olanzapin",
+   "title": "Olanzapin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-haloperidol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-haloperidol",
+   "title": "Haloperidol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-valproat-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-valproat",
+   "title": "Valproat (valproik asit) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-fenitoin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-fenitoin",
+   "title": "Fenitoin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-levetirasetam-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-levetirasetam",
+   "title": "Levetirasetam eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-diazepam-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-diazepam",
+   "title": "Diazepam eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-digoksin-v1",
    "date": "2026-12-05",

@@ -1,0 +1,305 @@
+{
+ "id": "ilac-mannitol-hipertonik-salin",
+ "title": "Mannitol ve hipertonik salin",
+ "kind": "drug",
+ "chapter": "ilac-noroloji-psikiyatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "BTF 4. baskı + Avrupa hiponatremi kılavuzu",
+ "summary": [
+  "Ozmotik tedavi: kafa içi basınç artışı veya herniasyon bulgularında geçici olarak beyin hacmini azaltır.",
+  "Mannitol %20: 0,25-1 g/kg IV 15-20 dakikada; diürez yapar, hipotansiyona yol açabilir.",
+  "%3 NaCl: 250 mL (2-5 mL/kg) 10-20 dakikada; hipotansif ve travmalı hastada tercih edilebilir.",
+  "Semptomatik ağır hiponatremi: %3 NaCl 150 mL 20 dakikada, gerekirse 2-3 kez; ilk 24 saatte sodyum artışı ≤ 10 mmol/L.",
+  "Kesin tedaviye (cerrahi, nedenin tedavisi) köprüdür."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Kafa içi basınç artışı / herniasyon (mannitol %20)",
+       "0,25-1 g/kg IV 15-20 dakikada (%20'lik 1,25-5 mL/kg)",
+       "0,25-1 g/kg"
+      ],
+      [
+       "Kafa içi basınç artışı (hipertonik salin)",
+       "%3 NaCl 250 mL (2-5 mL/kg) 10-20 dakikada; santral yolda %23,4 30 mL [T]",
+       "%3 NaCl 2-5 mL/kg"
+      ],
+      [
+       "Ağır semptomatik hiponatremi (nöbet, koma)",
+       "%3 NaCl 150 mL 20 dakikada; 20 dakika sonra sodyuma bak, hedef +5 mmol/L olana kadar en çok 3 kez",
+       "%3 NaCl 2 mL/kg (en çok 100 mL), tekrarlanabilir [T]"
+      ]
+     ],
+     "refs": [
+      "btf4",
+      "esehypona"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mann",
+     "title": "Mannitol %20 dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "d",
+       "label": "Doz",
+       "unit": "g/kg",
+       "default": 1,
+       "min": 0.25,
+       "max": 1.5,
+       "step": 0.25
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "d*kg",
+       "unit": "g",
+       "decimals": 0
+      },
+      {
+       "label": "%20 hacim (0,2 g/mL)",
+       "expr": "d*kg/0.2",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Mannitol kristalleşebilir; filtreli set kullan. Serum osmolalitesi > 320 mOsm/kg veya osmolar açık > 20 ise tekrar dozlarda dikkat [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "15-30 dakika"
+      ],
+      [
+       "Süre",
+       "2-6 saat"
+      ]
+     ],
+     "refs": [
+      "btf4",
+      "esehypona"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mannitol: anüri, ağır hipovolemi, ağır kalp yetmezliği, pulmoner ödem.",
+      "Hipertonik salin: ağır hipernatremi, kalp yetmezliği (sıvı yükü)."
+     ],
+     "refs": [
+      "btf4",
+      "esehypona"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mannitol: diürez, hipovolemi, hipotansiyon, elektrolit bozuklukları, akut böbrek hasarı (yüksek doz).",
+      "Hipertonik salin: hipernatremi, hiperkloremik asidoz, sıvı yüklenmesi, periferik yolda flebit (%3 periferik verilebilir).",
+      "Hiponatreminin aşırı hızlı düzeltilmesi: ozmotik demiyelinizasyon sendromu."
+     ],
+     "refs": [
+      "btf4",
+      "esehypona"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Diüretikler",
+       "Hipovolemi ve elektrolit bozukluğu"
+      ],
+      [
+       "Lityum",
+       "Mannitol lityum atılımını artırır"
+      ]
+     ],
+     "refs": [
+      "btf4",
+      "esehypona"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hipertonik salin ile mannitolün kafa içi basıncı düşürmede birbirine tutarlı üstünlüğü gösterilemedi; hipovolemik veya hipotansif travma hastasında hipertonik salin daha mantıklıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Mannitol 0,25-1 g/kg.",
+      "%3 NaCl 250 mL.",
+      "Hiponatremi: 150 mL, en çok 3 kez.",
+      "Sodyum artışı ≤ 10/24 saat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hiponatremide sodyumun hızlı yükselmesi ozmotik demiyelinizasyona yol açar (risk: alkolizm, malnütrisyon, hipokalemi).",
+      "Herniasyon bulguları: anizokori, Cushing triadı (hipertansiyon, bradikardi, düzensiz solunum), motor yanıtta kötüleşme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ozmotik tedavi verirken başı 30 derece kaldır, PaCO2'yi normal tut (35-40 mmHg), hipotansiyon ve hipoksiden kaçın; nöroşirürjiye haber ver.",
+      "Hiponatremide 6 saatte sodyum artışı 6 mmol/L'ye ulaştıysa o gün için dur; aşırı düzeltmede desmopressin ve %5 dekstroz düşünülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kafa travması, GKS 6, sağ pupil dilate, KB 100/60, 80 kg.",
+     "question": "Ozmotik tedavi?",
+     "answer": "Hipotansiyona eğilim nedeniyle %3 NaCl 250 mL (veya mannitol 1 g/kg = 80 g = %20'den 400 mL), başı kaldır, normokapni, acil BT ve nöroşirürji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "btf4",
+   "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
+   "authors": "Carney N, et al.",
+   "journal": "Neurosurgery. 2017;80(1):6-15",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27654000/"
+  },
+  {
+   "id": "esehypona",
+   "title": "Clinical practice guideline on diagnosis and treatment of hyponatraemia",
+   "authors": "Spasovski G, et al.",
+   "journal": "Eur J Endocrinol. 2014;170(3):G1-G47",
+   "year": 2014,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Spasovski+clinical+practice+guideline+hyponatraemia+2014"
+  },
+  {
+   "id": "dm-mannitol-injection",
+   "title": "Mannitol injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Mannitol+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

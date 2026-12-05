@@ -1,0 +1,305 @@
+{
+ "id": "ilac-valproat",
+ "title": "Valproat (valproik asit)",
+ "kind": "drug",
+ "chapter": "ilac-noroloji-psikiyatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESETT + AES 2016",
+ "summary": [
+  "Geniş spektrumlu antiepileptik; status epileptikusta ikinci basamak: 40 mg/kg IV (en çok 3000 mg) 10 dakikada.",
+  "Hipotansiyon yapmaz; absans ve miyoklonik statusta da etkilidir.",
+  "Gebelikte ve doğurganlık çağında teratojen (nöral tüp defekti, nörogelişimsel bozukluk): kaçın.",
+  "Karaciğer yetmezliği, mitokondriyal hastalık (POLG) ve üre döngüsü bozukluğunda kontrendike.",
+  "Hiperamonyemik ensefalopati: karnitin."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Status epileptikus (ikinci basamak)",
+       "40 mg/kg IV (en çok 3000 mg), 10 dakikada",
+       "40 mg/kg IV (en çok 3000 mg); < 2 yaşta kaçın"
+      ],
+      [
+       "İdame",
+       "10-15 mg/kg/gün başlangıç, 2-3 doza bölünmüş",
+       "Uzman"
+      ],
+      [
+       "Migren (acil, ek tedavi)",
+       "500-1000 mg IV 15-30 dakikada [T]",
+       "-"
+      ]
+     ],
+     "refs": [
+      "esett"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "vpa-se",
+     "title": "Status dozu (40 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(40*kg, 3000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Hacim (100 mg/mL)",
+       "expr": "(min(40*kg, 3000))/100",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Flakon 400 mg/4 mL = 100 mg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV dakikalar"
+      ],
+      [
+       "Terapötik düzey",
+       "50-100 µg/mL"
+      ],
+      [
+       "Metabolizma",
+       "Karaciğer; enzim inhibitörü"
+      ]
+     ],
+     "refs": [
+      "esett"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Gebelik ve kontrasepsiyon kullanmayan doğurganlık çağındaki kadınlar (status dışında).",
+      "Karaciğer hastalığı.",
+      "Mitokondriyal hastalık (POLG), üre döngüsü bozukluğu.",
+      "< 2 yaş (hepatotoksisite riski yüksek)."
+     ],
+     "refs": [
+      "esett"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hepatotoksisite, pankreatit.",
+      "Hiperamonyemi (karaciğer testleri normal olabilir).",
+      "Trombositopeni.",
+      "Tremor, kilo artışı, saç dökülmesi."
+     ],
+     "refs": [
+      "esett"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Lamotrijin",
+       "Lamotrijin düzeyi iki katına çıkar (ciddi deri reaksiyonu riski)"
+      ],
+      [
+       "Karbapenemler (meropenem)",
+       "Valproat düzeyi hızla ve belirgin düşer: birlikte kullanma"
+      ],
+      [
+       "Fenitoin",
+       "Serbest fenitoin artar"
+      ],
+      [
+       "Aspirin",
+       "Valproat serbest düzeyi artar"
+      ]
+     ],
+     "refs": [
+      "esett"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karbapenemler valproat düzeyini saatler içinde tedavi altına düşürür ve bu etki karbapenem kesildikten sonra bir hafta sürebilir; yoğun bakımda nöbet nüksünün gözden kaçan bir nedenidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "40 mg/kg, en çok 3000 mg.",
+      "Hipotansiyon yapmaz.",
+      "Gebelikte kaçın.",
+      "Meropenemle verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Valproat ve karbapenem birlikte kullanılmaz.",
+      "Valproata bağlı hiperamonyemi karnitin ile tedavi edilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Valproat kullanan ve bilinç bulanıklığıyla gelen hastada amonyak düzeyine bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Valproat kullanan epilepsi hastası, pnömoni için meropenem başlanmış, 2 gün sonra tekrarlayan nöbetler.",
+     "question": "Neden?",
+     "answer": "Karbapenem valproat düzeyini düşürmüş. Düzeyi ölç, antibiyotiği değiştir veya farklı antiepileptik (levetirasetam) ekle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esett",
+   "title": "Randomized trial of three anticonvulsant medications for status epilepticus (ESETT)",
+   "authors": "Kapur J, et al.",
+   "journal": "N Engl J Med. 2019;381(22):2103-2113",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kapur+randomized+trial+three+anticonvulsant+medications+status+epilepticus"
+  },
+  {
+   "id": "aes16",
+   "title": "Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society)",
+   "authors": "Glauser T, et al.",
+   "journal": "Epilepsy Curr. 2016;16(1):48-61",
+   "year": 2016,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Glauser+convulsive+status+epilepticus+guideline+American+Epilepsy+Society+2016"
+  },
+  {
+   "id": "dm-valproate-sodium-injection",
+   "title": "Valproate sodium injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Valproate+sodium+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}
