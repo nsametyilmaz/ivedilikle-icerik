@@ -1,0 +1,173 @@
+{
+ "id": "akut-psikoz",
+ "title": "Akut psikoz",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "APA 2020 + ACEP 2017",
+ "summary": [
+  "Yeni başlayan psikozda önce organik nedeni dışla: deliryum, zehirlenme veya yoksunluk, ensefalit (otoimmün dahil), tümör, epilepsi, endokrin (tiroid, Cushing), steroid.",
+  "Organik ipuçları: > 40 yaşta ilk atak, ani başlangıç, görsel halüsinasyon, dalgalı bilinç, oryantasyon bozukluğu, anormal vital bulgular, nörolojik bulgu.",
+  "Tedavi: ajitasyon varsa güvenlik ve sakinleştirme; antipsikotik (olanzapin, risperidon, haloperidol).",
+  "Antipsikotik yan etkileri: akut distoni, akatizi, NMS, QT uzaması, ortostatik hipotansiyon.",
+  "Postpartum psikoz psikiyatrik acildir (bebeğe zarar riski)."
+ ],
+ "sections": [
+  {
+   "key": "yan",
+   "title": "Antipsikotik yan etkileri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yan etki",
+      "Bulgu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Akut distoni",
+       "Tortikolis, okülojirik kriz, dil protrüzyonu",
+       "Biperiden 2-5 mg IM/IV veya difenhidramin 50 mg IV"
+      ],
+      [
+       "Akatizi",
+       "Huzursuzluk, yerinde duramama",
+       "Propranolol, benzodiazepin; dozu azalt"
+      ],
+      [
+       "NMS",
+       "Rijidite, hipertermi, otonomik instabilite, yüksek CK",
+       "İlacı kes, soğut, benzodiazepin, dantrolen/bromokriptin, yoğun bakım"
+      ],
+      [
+       "QT uzaması",
+       "EKG",
+       "Elektrolit düzelt, ilacı değiştir"
+      ]
+     ],
+     "refs": [
+      "apasz20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Organik şüphede glukoz, elektrolit, böbrek-karaciğer, hemogram, TSH, idrar toksikoloji, gerektiğinde BT/MR ve LP."
+     ],
+     "refs": [
+      "acepsych17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anti-NMDA reseptör ensefaliti genç kadınlarda ilk olarak psikozla başvurabilir; ardından nöbet, diskinezi ve otonomik bozukluk gelişir. Over teratomu ile ilişkilidir ve tedavi edilebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce organik neden.",
+      "Görsel halüsinasyon: organik?",
+      "Distoni: biperiden.",
+      "NMS'yi tanı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "NMS ile serotonin sendromunu ayıran: NMS'de rijidite ve bradikinezi, serotonin sendromunda klonus ve hiperrefleksi.",
+      "Klozapin agranülositoz yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Psikotik hastanın vital bulgularını ve glukozunu mutlaka ölç.",
+      "Kullandığı antipsikotiği ve son doz değişikliğini sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında, psikiyatrik öyküsü olmayan kadın; 2 gündür görsel halüsinasyon ve konfüzyon, ateş 38,2 °C.",
+     "question": "Yaklaşım?",
+     "answer": "İlk atak, ileri yaş, görsel halüsinasyon, ateş: deliryum/ensefalit düşün; kapsamlı tetkik, BT, LP, asiklovir; psikiyatriye 'tıbbi açıdan stabil' denmeden önce organik neden dışlanmalı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "apasz20",
+   "title": "The American Psychiatric Association practice guideline for the treatment of patients with schizophrenia, third edition",
+   "authors": "Keepers GA, et al.",
+   "journal": "Am J Psychiatry. 2020;177(9):868-872",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Keepers+APA+practice+guideline+treatment+schizophrenia+third+edition"
+  },
+  {
+   "id": "acepsych17",
+   "title": "Clinical policy: critical issues in the diagnosis and management of the adult psychiatric patient in the emergency department",
+   "authors": "Nazarian DJ, et al.",
+   "journal": "Ann Emerg Med. 2017;69(4):480-498",
+   "year": 2017,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nazarian+clinical+policy+adult+psychiatric+patient+emergency+department+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Psychosis in adults: Initial assessment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20psychosis%20medical%20causes"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "madde-kullanim-bozuklugu",
+ "title": "Madde kullanım bozukluğu",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "D'Onofrio 2015 (JAMA) + ASAM",
+ "summary": [
+  "Acil servis, madde kullanım bozukluğu olan kişiyle sağlık sisteminin çoğu zaman tek temas noktasıdır; kısa müdahale ve yönlendirme fark yaratır.",
+  "Opioid kullanım bozukluğunda acilde başlanan buprenorfin, tedaviye bağlanmayı belirgin artırır (RKÇ).",
+  "Buprenorfin, orta yoksunluk (COWS ≥ 8-12) varken başlanır; erken verilirse yoksunluğu tetikler.",
+  "Yüksek riskli kullanıcıya ve yakınlarına nalokson ve aşırı doz eğitimi; damar içi kullananda HIV, HBV, HCV testi ve aşılar.",
+  "Türkiye'de buprenorfin-nalokson reçetesi kısıtlıdır (yetkili merkez/AMATEM); yerel düzenlemeye göre yönlendir [T]."
+ ],
+ "sections": [
+  {
+   "key": "bup",
+   "title": "Opioid yoksunluğu ve buprenorfin",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Değerlendirme",
+       "Son kullanım (kısa etkili > 12 saat, metadon > 24-72 saat), COWS skoru"
+      ],
+      [
+       "Başlangıç",
+       "COWS ≥ 8-12: buprenorfin 4-8 mg dil altı"
+      ],
+      [
+       "Değerlendirme",
+       "30-60 dk sonra; gerekirse 4-8 mg daha (ilk gün 16-24 mg'a kadar)"
+      ],
+      [
+       "Yönlendirme",
+       "Bağımlılık merkezi; reçete düzenlemesi"
+      ],
+      [
+       "Buprenorfin yoksa",
+       "Belirti tedavisi: klonidin, ondansetron, loperamid, NSAİİ"
+      ]
+     ],
+     "refs": [
+      "bupds15"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Madde",
+      "Acil sorun"
+     ],
+     "rows": [
+      [
+       "Opioid",
+       "Solunum depresyonu (nalokson), yoksunluk"
+      ],
+      [
+       "Alkol",
+       "Yoksunluk, Wernicke"
+      ],
+      [
+       "Benzodiazepin",
+       "Yoksunluk nöbetleri; ani kesme"
+      ],
+      [
+       "Stimülan (kokain, amfetamin)",
+       "Ajitasyon, hipertermi, AKS, inme"
+      ],
+      [
+       "Sentetik kannabinoid ('bonzai')",
+       "Ajitasyon, psikoz, nöbet, AKI"
+      ]
+     ],
+     "refs": [
+      "bupds15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "D'Onofrio ve arkadaşlarının 2015 çalışmasında acilde buprenorfin başlanan hastaların %78'i 30. günde tedavideyken, yalnız yönlendirme yapılanlarda bu oran %37'ydi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kısa müdahale ve yönlendirme.",
+      "COWS ≥ 8-12'de buprenorfin.",
+      "Nalokson ver.",
+      "Damar içi kullanımda testler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Buprenorfin kısmi µ agonisttir; tavan etkisi nedeniyle solunum depresyonu riski düşüktür.",
+      "Erken buprenorfin 'tetiklenmiş yoksunluk' yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Damgalayıcı dil kullanma: 'bağımlı' yerine 'madde kullanım bozukluğu olan kişi'.",
+      "Aşırı doz sonrası taburcu edilen hastaya nalokson ve sosyal destek bilgisi ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında eroin kullanan erkek, son kullanım 18 saat önce; esneme, rinore, midriyazis, kas ağrısı, kusma; COWS 14. Tedavi istiyor.",
+     "question": "Yaklaşım?",
+     "answer": "Orta yoksunluk: buprenorfin 4-8 mg dil altı, 1 saat sonra değerlendir; bağımlılık merkezine yönlendir, nalokson eğitimi, HIV/HBV/HCV testleri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "bupds15",
+   "title": "Emergency department-initiated buprenorphine/naloxone treatment for opioid dependence: a randomized clinical trial",
+   "authors": "D'Onofrio G, et al.",
+   "journal": "JAMA. 2015;313(16):1636-1644",
+   "year": 2015,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=D'Onofrio+emergency+department+initiated+buprenorphine+naloxone+randomized+JAMA+2015"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Opioid use disorder: Pharmacologic management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20department%20buprenorphine"
+  }
+ ]
+}

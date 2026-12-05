@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 36,
+ "contentVersion": 38,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3400,49 +3400,89 @@
    "id": "ajite-hastanin-yonetimi-ve-kimyasal-sinirlama",
    "title": "Ajite hastanın yönetimi ve kimyasal sınırlama",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce güvenlik: ekip, çıkış yolu açık, tehlikeli eşyaları uzaklaştır; sözel yatıştırma ilk adımdır.",
+   "kind": "topic"
   },
   {
    "id": "intihar-riski-degerlendirmesi",
-   "title": "Intihar riski değerlendirmesi",
+   "title": "İntihar riski değerlendirmesi",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İntihar düşüncesini doğrudan sormak riski artırmaz; tersine kişinin konuşmasını kolaylaştırır.",
+   "kind": "topic"
   },
   {
    "id": "akut-psikoz",
    "title": "Akut psikoz",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yeni başlayan psikozda önce organik nedeni dışla: deliryum, zehirlenme veya yoksunluk, ensefalit (otoimmün dahil), tümör, epilepsi, endokrin (tiroid, Cushing), steroid.",
+   "kind": "topic"
   },
   {
    "id": "alkol-yoksunlugu-ve-deliryum-tremens",
    "title": "Alkol yoksunluğu ve deliryum tremens",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yoksunluk son içkiden 6-24 saat sonra başlar; nöbetler 12-48 saatte, deliryum tremens (DT) 48-96 saatte.",
+   "kind": "topic"
   },
   {
    "id": "madde-kullanim-bozuklugu",
    "title": "Madde kullanım bozukluğu",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Acil servis, madde kullanım bozukluğu olan kişiyle sağlık sisteminin çoğu zaman tek temas noktasıdır; kısa müdahale ve yönlendirme fark yaratır.",
+   "kind": "topic"
   },
   {
    "id": "panik-atak",
    "title": "Panik atak",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Ani başlayan, dakikalar içinde zirve yapan yoğun korku: çarpıntı, göğüs ağrısı, nefes darlığı, terleme, titreme, parestezi, ölüm korkusu.",
+   "kind": "topic"
   },
   {
    "id": "katatoni",
    "title": "Katatoni",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Katatoni bir sendromdur: stupor, mutizm, negativizm, katalepsi, postür alma, ekolali/ekopraksi, mum gibi esneklik.",
+   "kind": "topic"
   },
   {
    "id": "tibbi-acidan-stabil-ilan-etme",
    "title": "Tıbbi açıdan stabil ilan etme",
    "chapter": "psikiyatri-ve-davranis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Psikiyatrik başvuruda amaç psikiyatrik belirtileri açıklayabilecek veya güvenli psikiyatrik bakımı engelleyecek tıbbi durumu bulmaktır.",
+   "kind": "topic"
   },
   {
    "id": "dusen-yasli",
@@ -4584,6 +4624,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-tibbi-acidan-stabil-ilan-etme-v1",
+   "date": "2026-12-05",
+   "topicId": "tibbi-acidan-stabil-ilan-etme",
+   "title": "Tıbbi açıdan stabil ilan etme eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-katatoni-v1",
+   "date": "2026-12-05",
+   "topicId": "katatoni",
+   "title": "Katatoni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-panik-atak-v1",
+   "date": "2026-12-05",
+   "topicId": "panik-atak",
+   "title": "Panik atak eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-madde-kullanim-bozuklugu-v1",
+   "date": "2026-12-05",
+   "topicId": "madde-kullanim-bozuklugu",
+   "title": "Madde kullanım bozukluğu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-alkol-yoksunlugu-ve-deliryum-tremens-v1",
+   "date": "2026-12-05",
+   "topicId": "alkol-yoksunlugu-ve-deliryum-tremens",
+   "title": "Alkol yoksunluğu ve deliryum tremens eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-psikoz-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-psikoz",
+   "title": "Akut psikoz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-intihar-riski-degerlendirmesi-v1",
+   "date": "2026-12-05",
+   "topicId": "intihar-riski-degerlendirmesi",
+   "title": "İntihar riski değerlendirmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ajite-hastanin-yonetimi-ve-kimyasal-sinirlama-v1",
+   "date": "2026-12-05",
+   "topicId": "ajite-hastanin-yonetimi-ve-kimyasal-sinirlama",
+   "title": "Ajite hastanın yönetimi ve kimyasal sınırlama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-uyuz-ve-bit-v1",
    "date": "2026-12-05",

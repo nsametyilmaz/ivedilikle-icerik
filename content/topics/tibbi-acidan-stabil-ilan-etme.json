@@ -1,0 +1,161 @@
+{
+ "id": "tibbi-acidan-stabil-ilan-etme",
+ "title": "Tıbbi açıdan stabil ilan etme",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP 2017 klinik politika",
+ "summary": [
+  "Psikiyatrik başvuruda amaç psikiyatrik belirtileri açıklayabilecek veya güvenli psikiyatrik bakımı engelleyecek tıbbi durumu bulmaktır.",
+  "Öykü, fizik muayene ve vital bulgular normal, bilinen psikiyatrik hastalığı olan ve yeni bir tıbbi şikâyeti olmayan erişkinde rutin laboratuvar gerekmez (ACEP).",
+  "Rutin idrar toksikoloji taraması acil kararını nadiren değiştirir; uyanık ve öyküsü uyumlu hastada zorunlu değildir.",
+  "Tetkik gerektirenler: ilk psikotik atak, yaşlı, anormal vital bulgu, bilinç değişikliği, ciddi tıbbi hastalık, zehirlenme şüphesi.",
+  "Bilinç düzeyi dalgalanıyorsa deliryum düşün: bu bir tıbbi acildir, psikiyatrik değil."
+ ],
+ "sections": [
+  {
+   "key": "liste",
+   "title": "Kontrol listesi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Kontrol"
+     ],
+     "rows": [
+      [
+       "Vital bulgular",
+       "Ateş, taşikardi, hipoksi, hipertansiyon"
+      ],
+      [
+       "Bilinç ve oryantasyon",
+       "Dalgalanma, dikkat bozukluğu (deliryum)"
+      ],
+      [
+       "Zehirlenme / yoksunluk",
+       "Öykü, toksidrom, paket, ilaç listesi"
+      ],
+      [
+       "Travma",
+       "Kafa travması, kendine zarar"
+      ],
+      [
+       "Kronik hastalık",
+       "Diyabet (glukoz), böbrek, epilepsi"
+      ],
+      [
+       "İlaç düzeyleri",
+       "Lityum, valproat, karbamazepin (klinik gereklilikte)"
+      ],
+      [
+       "Gebelik",
+       "Doğurganlık çağında test (ilaç seçimi)"
+      ]
+     ],
+     "refs": [
+      "acepsych17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Psikiyatrik başvurularda gözden kaçan tıbbi tanıların çoğu laboratuvarla değil, iyi bir öykü ve fizik muayeneyle yakalanabilir; özellikle vital bulguların ve oryantasyonun atlanması en sık hatadır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Öykü + muayene + vital.",
+      "Rutin tetkik zorunlu değil.",
+      "Dalgalı bilinç = deliryum.",
+      "İlk atakta organik tarama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "'Medical clearance' kavramı yerine ACEP 'tıbbi değerlendirme' terimini önerir.",
+      "Deliryum psikiyatrik bir tanı değil, tıbbi bir acildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Psikiyatriye devretmeden önce vital bulguları ve muayeneyi kendin tekrar et.",
+      "Kurumunla psikiyatri arasında ortak bir 'tıbbi değerlendirme' kontrol listesi hazırla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Bilinen şizofreni hastası, 30 yaş, ilaçlarını kesmiş, işitsel halüsinasyon; vital bulgular normal, oryante, muayene normal, yeni tıbbi şikâyet yok.",
+     "question": "Laboratuvar gerekli mi?",
+     "answer": "ACEP'e göre rutin laboratuvar gerekmez; tıbbi açıdan değerlendirildiği kaydedilerek psikiyatriye yönlendirilebilir (kurum politikasına göre)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepsych17",
+   "title": "Clinical policy: critical issues in the diagnosis and management of the adult psychiatric patient in the emergency department",
+   "authors": "Nazarian DJ, et al.",
+   "journal": "Ann Emerg Med. 2017;69(4):480-498",
+   "year": 2017,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nazarian+clinical+policy+adult+psychiatric+patient+emergency+department+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Medical evaluation of the adult psychiatric patient in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=medical%20clearance%20psychiatric%20patient"
+  }
+ ]
+}

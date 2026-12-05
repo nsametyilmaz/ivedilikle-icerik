@@ -1,0 +1,186 @@
+{
+ "id": "ajite-hastanin-yonetimi-ve-kimyasal-sinirlama",
+ "title": "Ajite hastanın yönetimi ve kimyasal sınırlama",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Project BETA 2012 + ACEP 2023",
+ "summary": [
+  "Önce güvenlik: ekip, çıkış yolu açık, tehlikeli eşyaları uzaklaştır; sözel yatıştırma ilk adımdır.",
+  "Ajitasyonun tıbbi nedenini ara: hipoglisemi, hipoksi, zehirlenme, yoksunluk, kafa travması, enfeksiyon, deliryum.",
+  "Hasta işbirliği yapıyorsa oral ilaç öner (lorazepam, olanzapin ODT, risperidon).",
+  "Ağır ajitasyonda IM: haloperidol 5 mg + midazolam 5 mg, olanzapin 10 mg veya ketamin 4-5 mg/kg (çok ağır, sempatomimetik).",
+  "Fiziksel kısıtlama son çare: yetişmiş ekip, sırtüstü pozisyon (yüzüstü yok), sık izlem, en kısa süre; kayıt."
+ ],
+ "sections": [
+  {
+   "key": "ilac",
+   "title": "İlaç seçimi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Seçenek",
+      "Not"
+     ],
+     "rows": [
+      [
+       "İşbirlikçi, hafif-orta",
+       "Lorazepam 1-2 mg oral, olanzapin 5-10 mg ODT, risperidon 2 mg",
+       "Hasta seçsin"
+      ],
+      [
+       "Bilinen psikoz",
+       "Olanzapin 10 mg IM veya haloperidol 5 mg + midazolam 5 mg IM",
+       "Antipsikotik + benzodiazepin"
+      ],
+      [
+       "Alkol veya sedatif yoksunluğu, sempatomimetik",
+       "Benzodiazepin (midazolam 5 mg IM, lorazepam)",
+       "Antipsikotik tek başına uygun değil"
+      ],
+      [
+       "Alkol intoksikasyonu",
+       "Haloperidol 5 mg (benzodiazepinden kaçın veya düşük doz)",
+       "Solunum depresyonu"
+      ],
+      [
+       "Çok ağır, hemen kontrol",
+       "Ketamin 4-5 mg/kg IM veya 1-2 mg/kg IV",
+       "Laringospazm, hipersalivasyon; monitör"
+      ],
+      [
+       "Yaşlı, deliryum",
+       "Düşük doz haloperidol 0,5-1 mg veya ketiapin 12,5-25 mg",
+       "Benzodiazepinden kaçın"
+      ]
+     ],
+     "refs": [
+      "beta12",
+      "acepagit23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "IM olanzapin ile parenteral benzodiazepini 1 saat içinde birlikte verme (hipotansiyon, solunum depresyonu).",
+      "QT uzaması öyküsünde EKG; haloperidolde distoni için biperiden veya difenhidramin hazır.",
+      "Sedasyon sonrası SpO₂, solunum ve bilinç izlemi; kapnografi idealdir."
+     ],
+     "refs": [
+      "acepagit23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ajite hastayla konuşurken sesini alçaltmak, yavaş konuşmak ve hastanın bir isteğini hemen karşılamak (su, telefon, battaniye) sözel yatıştırmanın etkili ve kanıta dayalı adımlarıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce güvenlik ve sözel yatıştırma.",
+      "Tıbbi nedeni ara.",
+      "Oral önce, IM sonra.",
+      "Yüzüstü kısıtlama yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ani ölüm riski: yüzüstü kısıtlama, sempatomimetik zehirlenme, hipertermi (ajite deliryum).",
+      "Olanzapin IM + IV benzodiazepin kombinasyonundan kaçınılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kısıtlanan hastayı 15 dakikada bir değerlendir ve gerekçeyi dosyaya yaz.",
+      "Sedasyon sonrası glukoz, ısı ve EKG'ye bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında erkek, çok ajite, terli, taşikardik (140), ısı 38,6 °C, pupiller geniş; kokain kullanımı öyküsü.",
+     "question": "Yaklaşım?",
+     "answer": "Sempatomimetik zehirlenme + ajitasyon: midazolam 5-10 mg IM (veya ketamin), soğutma, IV sıvı, EKG ve CK; fiziksel kısıtlamayı en aza indir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "beta12",
+   "title": "Psychopharmacology of agitation: consensus statement of the American Association for Emergency Psychiatry Project BETA",
+   "authors": "Wilson MP, et al.",
+   "journal": "West J Emerg Med. 2012;13(1):26-34",
+   "year": 2012,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wilson+psychopharmacology+agitation+consensus+Project+BETA+2012"
+  },
+  {
+   "id": "acepagit23",
+   "title": "Clinical policy: critical issues in the evaluation and management of adult out-of-hospital or emergency department patients presenting with severe agitation",
+   "authors": "ACEP Clinical Policies Subcommittee",
+   "journal": "Ann Emerg Med. 2024;83(1):e1-e30",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+severe+agitation+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Assessment and emergency management of the acutely agitated or violent adult",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20agitation%20emergency"
+  }
+ ]
+}

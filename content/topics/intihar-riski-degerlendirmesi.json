@@ -1,0 +1,195 @@
+{
+ "id": "intihar-riski-degerlendirmesi",
+ "title": "İntihar riski değerlendirmesi",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG225 (2022) + NIMH ASQ",
+ "summary": [
+  "İntihar düşüncesini doğrudan sormak riski artırmaz; tersine kişinin konuşmasını kolaylaştırır.",
+  "Tarama: ASQ (Ask Suicide-Screening Questions), 10 yaş üstü tüm hastalarda kısa ve geçerli.",
+  "Risk skorları tek başına taburculuk veya yatış kararı için kullanılmamalı (NICE); bireysel, ihtiyaca odaklı psikososyal değerlendirme yap.",
+  "Kendine zarar verme sonrası her hastada tıbbi tedavi (zehirlenme, yara) + psikososyal değerlendirme.",
+  "Güvenlik planı ve öldürücü araçlara erişimin kısıtlanması (ilaçlar, ateşli silah) taburculukta en etkili adımlardır."
+ ],
+ "sections": [
+  {
+   "key": "asq",
+   "title": "ASQ tarama soruları (son birkaç hafta)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Soru",
+      "Not"
+     ],
+     "rows": [
+      [
+       "1. Ölmüş olmayı diledin mi?",
+       ""
+      ],
+      [
+       "2. Sen ve ailen ölsen daha iyi olacağını hissettin mi?",
+       ""
+      ],
+      [
+       "3. Kendini öldürmeyi düşündün mü?",
+       ""
+      ],
+      [
+       "4. Daha önce kendini öldürmeye çalıştın mı?",
+       ""
+      ],
+      [
+       "Herhangi biri evet ise: 5. Şu anda kendini öldürmeyi düşünüyor musun?",
+       "Evet: akut risk, güvenliği sağla, acil psikiyatri"
+      ]
+     ],
+     "refs": [
+      "nimhasq"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Risk faktörü",
+      "Koruyucu faktör"
+     ],
+     "rows": [
+      [
+       "Önceki girişim (en güçlü)",
+       "Sosyal destek, aile"
+      ],
+      [
+       "Psikiyatrik hastalık, madde kullanımı",
+       "Çocuklar, sorumluluklar"
+      ],
+      [
+       "Umutsuzluk, ajitasyon, plan ve hazırlık",
+       "Tedaviye bağlılık"
+      ],
+      [
+       "Öldürücü araçlara erişim",
+       "Dini ve kültürel inanç"
+      ],
+      [
+       "Yakın kayıp, kronik ağrı, sosyal izolasyon",
+       "Problem çözme becerisi"
+      ]
+     ],
+     "refs": [
+      "niceng225"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Köprülere bariyer konması ve parasetamol paketlerinin küçültülmesi gibi araç kısıtlama önlemleri, toplum düzeyinde intihar oranlarını azaltan en güçlü kanıta sahip müdahalelerdendir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Doğrudan sor.",
+      "ASQ.",
+      "Skora değil kişiye bak.",
+      "Güvenlik planı + araç kısıtlama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İntihar için en güçlü risk faktörü önceki girişimdir.",
+      "Erkeklerde tamamlanmış intihar, kadınlarda girişim daha sıktır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yüksek riskli hastayı yalnız bırakma; kemer, kablo, kesici eşya gibi araçları odadan çıkar.",
+      "Aileyle, hastanın onayıyla, güvenlik planını paylaş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında kadın, ayrılık sonrası 20 tablet parasetamol almış; ASQ 5. soruya 'evet' diyor.",
+     "question": "Yaklaşım?",
+     "answer": "Parasetamol zehirlenmesi tedavisi (4. saat düzeyi, NAC) + akut intihar riski: gözetim altında tut, tehlikeli eşyaları kaldır, acil psikiyatri değerlendirmesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng225",
+   "title": "Self-harm: assessment, management and preventing recurrence (NG225)",
+   "authors": "NICE",
+   "journal": "2022",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng225"
+  },
+  {
+   "id": "nimhasq",
+   "title": "Ask Suicide-Screening Questions (ASQ) Toolkit",
+   "authors": "National Institute of Mental Health",
+   "journal": "nimh.nih.gov",
+   "year": 2024,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Suicidal ideation and behavior in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=suicide%20risk%20assessment%20emergency"
+  }
+ ]
+}

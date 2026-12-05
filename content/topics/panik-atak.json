@@ -1,0 +1,157 @@
+{
+ "id": "panik-atak",
+ "title": "Panik atak",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE CG113",
+ "summary": [
+  "Ani başlayan, dakikalar içinde zirve yapan yoğun korku: çarpıntı, göğüs ağrısı, nefes darlığı, terleme, titreme, parestezi, ölüm korkusu.",
+  "Panik atak bir dışlama tanısıdır: AKS, PE, aritmi (SVT), hipoglisemi, tirotoksikoz, astım, zehirlenme ve yoksunluğu yaş ve risk faktörlerine göre dışla.",
+  "Acil tedavi: sakin ortam, güvence, nefes egzersizi; şiddetli atakta kısa süreli benzodiazepin (lorazepam 1 mg) düşünülebilir.",
+  "Uzun süreli tedavi: bilişsel davranışçı terapi ve SSRI; benzodiazepin reçetesi uzun süreli önerilmez.",
+  "Hiperventilasyonda kâğıt torbaya soluma önerilmez (hipoksi riski)."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Dikkat edilecek ayırıcı tanılar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "AKS",
+       "Risk faktörleri, eforla ilişki, EKG ve troponin"
+      ],
+      [
+       "PE",
+       "Hipoksi, taşikardi, risk faktörleri"
+      ],
+      [
+       "SVT",
+       "Ani başlayıp ani biten çarpıntı, EKG"
+      ],
+      [
+       "Hipertiroidi",
+       "Kilo kaybı, sıcak intoleransı, tremor"
+      ],
+      [
+       "Hipoglisemi",
+       "Diyabet, glukoz"
+      ],
+      [
+       "Feokromositoma",
+       "Paroksismal hipertansiyon, baş ağrısı"
+      ]
+     ],
+     "refs": [
+      "nicecg113"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Panik atak sırasında hissedilen el ve ağız çevresi uyuşması hiperventilasyonun neden olduğu solunumsal alkaloz ve buna bağlı iyonize kalsiyum düşüşüyle açıklanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dışlama tanısı.",
+      "EKG ve glukoz.",
+      "Güvence ve nefes.",
+      "Torbaya soluma yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Panik bozukluğu: tekrarlayan beklenmedik ataklar + en az 1 ay süren yeni atak korkusu.",
+      "Agorafobi panik bozukluğuna sık eşlik eder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tetkikler normal çıktıktan sonra hastaya bulguların gerçek olduğunu ama tehlikeli olmadığını açıkla.",
+      "Tekrar başvurularda yeni belirti olup olmadığına bak; 'yine panik' diye ön yargıyla değerlendirme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında kadın, sınav öncesi ani çarpıntı, göğüs sıkışması, elde uyuşma ve ölüm korkusu; EKG sinüs taşikardisi, glukoz normal, SpO₂ %99.",
+     "question": "Yaklaşım?",
+     "answer": "Panik atak olası: sakin ortam, güvence, nefes egzersizi; gerekirse tek doz lorazepam; psikiyatri/aile hekimine yönlendirme (BDT, SSRI)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nicecg113",
+   "title": "Generalised anxiety disorder and panic disorder in adults: management (CG113)",
+   "authors": "NICE",
+   "journal": "2011, güncelleme 2020",
+   "year": 2020,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg113"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Panic disorder in adults: Epidemiology, clinical manifestations, and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=panic%20attack%20emergency"
+  }
+ ]
+}

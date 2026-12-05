@@ -1,0 +1,165 @@
+{
+ "id": "alkol-yoksunlugu-ve-deliryum-tremens",
+ "title": "Alkol yoksunluğu ve deliryum tremens",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASAM 2020",
+ "summary": [
+  "Yoksunluk son içkiden 6-24 saat sonra başlar; nöbetler 12-48 saatte, deliryum tremens (DT) 48-96 saatte.",
+  "DT: dalgalı bilinç, oryantasyon bozukluğu, halüsinasyon, belirgin otonomik hiperaktivite (taşikardi, hipertansiyon, ateş, terleme); ölümcül olabilir.",
+  "Benzodiazepinler temel tedavidir; belirtiye göre (CIWA-Ar) veya ağır vakada ön yükleme. DT'de yüksek dozlar gerekebilir.",
+  "Benzodiazepine dirençli yoksunlukta fenobarbital (yükleme 10 mg/kg IV, ideal kiloya göre) veya propofol/deksmedetomidin (yoğun bakım).",
+  "Her hastaya glukozdan önce veya birlikte tiamin: Wernicke şüphesinde 500 mg IV günde 3 kez."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Hafif (CIWA < 10)",
+       "Destek, tiamin, gerekirse oral benzodiazepin"
+      ],
+      [
+       "Orta (CIWA 10-18)",
+       "Diazepam 10-20 mg veya lorazepam 2-4 mg, saatlik değerlendirme"
+      ],
+      [
+       "Ağır, DT",
+       "Diazepam 10-20 mg IV 5-10 dakikada bir (veya lorazepam 2-4 mg IV) sakin uyanıklık sağlanana dek; yoğun bakım"
+      ],
+      [
+       "Dirençli",
+       "Fenobarbital 10 mg/kg IV (30 dk) veya yoğun bakımda propofol"
+      ],
+      [
+       "Yoksunluk nöbeti",
+       "Benzodiazepin (fenitoin etkisiz)"
+      ]
+     ],
+     "refs": [
+      "asamaw20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "PAWSS (Prediction of Alcohol Withdrawal Severity Scale) ≥ 4 ağır yoksunluk riskini gösterir.",
+      "Hipomagnezemi, hipokalemi, hipofosfatemi ve hipoglisemiyi düzelt.",
+      "Antipsikotikler yoksunluk tedavisinde tek başına kullanılmaz (nöbet eşiğini düşürür); yalnız benzodiazepine ek olarak halüsinasyonda.",
+      "Ayrıntılı CIWA-Ar puanlaması için Toksikoloji bölümündeki 'Alkol ve yoksunluk' konusuna bak."
+     ],
+     "refs": [
+      "asamaw20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Deliryum tremens hastalarının klasik olarak gördüğü küçük hayvanlar ve böcekler (mikrozoopsi) yüzyıllardır tarif edilir; tedavi edilmezse ölüm oranı %15'e kadar çıkabilirken modern tedaviyle %1'in altına inmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6-24 saat, nöbet 12-48, DT 48-96.",
+      "Benzodiazepin.",
+      "Dirençte fenobarbital.",
+      "Glukozdan önce tiamin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alkolik halüsinoz bilinç açıkken görülür; DT'de bilinç bulanıktır.",
+      "Wernicke üçlüsü (konfüzyon, ataksi, oftalmopleji) hastaların azında tam bulunur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yoksunluk belirtisi olan hastada travma, enfeksiyon, GİS kanama ve hipoglisemiyi ara.",
+      "Benzodiazepin dozunu kiloya değil yanıtına göre titre et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "48 yaşında, son içki 3 gün önce; ajite, konfüze, böcek görüyor, nabız 135, KB 170/100, ısı 38,4 °C, terli.",
+     "question": "Yaklaşım?",
+     "answer": "Deliryum tremens: diazepam 10-20 mg IV 5-10 dakikada bir (sakin uyanıklığa dek), tiamin 500 mg IV, elektrolit (Mg, K, P), sıvı, enfeksiyon taraması; benzodiazepine dirençte fenobarbital ve yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "asamaw20",
+   "title": "The ASAM clinical practice guideline on alcohol withdrawal management",
+   "authors": "American Society of Addiction Medicine",
+   "journal": "J Addict Med. 2020;14(3S Suppl 1):1-72",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ASAM+clinical+practice+guideline+alcohol+withdrawal+management+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of moderate and severe alcohol withdrawal syndromes",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=delirium%20tremens%20treatment"
+  }
+ ]
+}

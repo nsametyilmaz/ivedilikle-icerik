@@ -1,0 +1,182 @@
+{
+ "id": "katatoni",
+ "title": "Katatoni",
+ "chapter": "psikiyatri-ve-davranis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Bush-Francis ölçeği + derlemeler",
+ "summary": [
+  "Katatoni bir sendromdur: stupor, mutizm, negativizm, katalepsi, postür alma, ekolali/ekopraksi, mum gibi esneklik.",
+  "Nedenler: duygudurum bozuklukları (en sık), şizofreni, tıbbi nedenler (ensefalit, nöbet, metabolik), ilaç ve yoksunluk.",
+  "Lorazepam testi: 1-2 mg IV; belirgin düzelme tanıyı destekler ve tedavi de lorazepamdır.",
+  "Malign katatoni: ateş ve otonomik instabilite; NMS'ye benzer, ölümcül olabilir; acil EKT.",
+  "Antipsikotiklerden kaçın (NMS ve malign katatoniye ilerleme)."
+ ],
+ "sections": [
+  {
+   "key": "bfcrs",
+   "title": "Bush-Francis tarama maddeleri (14)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Madde",
+      "Madde"
+     ],
+     "rows": [
+      [
+       "Eksitasyon",
+       "Ekolali / ekopraksi"
+      ],
+      [
+       "İmmobilite / stupor",
+       "Stereotipi"
+      ],
+      [
+       "Mutizm",
+       "Mannerizm"
+      ],
+      [
+       "Bakakalma (staring)",
+       "Verbijerasyon"
+      ],
+      [
+       "Postür alma / katalepsi",
+       "Rijidite"
+      ],
+      [
+       "Grimas",
+       "Negativizm"
+      ],
+      [
+       "Mum gibi esneklik",
+       "Geri çekilme (withdrawal)"
+      ]
+     ],
+     "refs": [
+      "bfcrs",
+      "katatoni"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Taramada 2 veya daha fazla madde pozitifse katatoni düşün.",
+      "Komplikasyonlar: dehidratasyon, malnütrisyon, DVT/PE, basınç yarası, aspirasyon."
+     ],
+     "refs": [
+      "katatoni"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Katatoni uzun süre yalnız şizofreninin bir alt tipi sanıldı; bugün en sık bipolar bozukluk ve depresyonda görüldüğü ve tedaviye çok iyi yanıt verdiği biliniyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Stupor + mutizm + postür.",
+      "Lorazepam testi.",
+      "Antipsikotik yok.",
+      "Malign katatoni: EKT."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Lorazepam yanıtı katatonide %70-80'dir.",
+      "Malign katatoni ile NMS klinik olarak çok benzer."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Konuşmayan ve hareket etmeyen hastayı 'psikiyatrik' diye geçme; katatoniyi ve nonkonvülsif statusu düşün (EEG).",
+      "DVT profilaksisi ve sıvı-beslenme desteğini unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında bipolar bozukluğu olan kadın, 2 gündür konuşmuyor, yemiyor, kolunu kaldırınca o pozisyonda kalıyor; vital bulgular normal.",
+     "question": "Yaklaşım?",
+     "answer": "Katatoni: lorazepam 2 mg IV (test ve tedavi), tıbbi nedenleri dışla (glukoz, elektrolit, CK, EEG gerekirse), sıvı, psikiyatri; antipsikotikten kaçın."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "bfcrs",
+   "title": "Catatonia. I. Rating scale and standardized examination (Bush-Francis)",
+   "authors": "Bush G, et al.",
+   "journal": "Acta Psychiatr Scand. 1996;93(2):129-136",
+   "year": 1996,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bush+Francis+catatonia+rating+scale+standardized+examination+1996"
+  },
+  {
+   "id": "katatoni",
+   "title": "Catatonia: demographic, clinical and laboratory associations / The diagnosis and treatment of catatonia (review)",
+   "authors": "Rogers JP, et al.",
+   "journal": "Psychol Med 2023 / Clin Med 2023",
+   "year": 2023,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rogers+catatonia+diagnosis+treatment+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Catatonia in adults: Treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=catatonia%20lorazepam"
+  }
+ ]
+}
