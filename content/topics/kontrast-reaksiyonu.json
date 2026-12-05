@@ -1,0 +1,171 @@
+{
+ "id": "kontrast-reaksiyonu",
+ "title": "Kontrast reaksiyonu",
+ "chapter": "alerji-ve-immunoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACR Kontrast Madde Kılavuzu 2024",
+ "summary": [
+  "İyotlu kontrast reaksiyonları çoğunlukla hafif (ürtiker, kaşıntı, bulantı); ağır reaksiyon nadirdir (≈ %0,04).",
+  "Ağır reaksiyon (bronkospazm, larenks ödemi, hipotansiyon): anafilaksi gibi tedavi et, adrenalin IM 0,5 mg.",
+  "Vazovagal reaksiyon: hipotansiyon + bradikardi; bacak yükseltme, IV sıvı, atropin 0,6-1 mg.",
+  "Deniz ürünü alerjisi kontrast alerjisi riskini anlamlı artırmaz; premedikasyon gerekmez.",
+  "Önceki orta-ağır reaksiyonda alternatif tetkik veya farklı kontrast + premedikasyon (prednizolon 50 mg 13, 7 ve 1 saat önce + difenhidramin 50 mg 1 saat önce); acilde hızlı IV rejim."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Reaksiyona göre tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Reaksiyon",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Hafif ürtiker",
+       "Gözlem, gerekirse antihistaminik"
+      ],
+      [
+       "Yaygın ürtiker",
+       "Antihistaminik; ilerlerse adrenalin IM"
+      ],
+      [
+       "Bronkospazm",
+       "O₂, salbutamol; ağırsa adrenalin IM"
+      ],
+      [
+       "Larenks ödemi",
+       "Adrenalin IM, O₂, havayolu"
+      ],
+      [
+       "Hipotansiyon + taşikardi (anafilaksi)",
+       "Adrenalin IM, bacak yükseltme, SF 1-2 L"
+      ],
+      [
+       "Hipotansiyon + bradikardi (vazovagal)",
+       "Bacak yükseltme, SF, atropin"
+      ],
+      [
+       "Hipertansif kriz",
+       "Nitrogliserin, labetalol; feokromositoma düşün"
+      ]
+     ],
+     "refs": [
+      "acrcm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Acil hızlı premedikasyon (ACR): metilprednizolon 40 mg veya hidrokortizon 200 mg IV 4 saatte bir kontrasta kadar + difenhidramin 50 mg IV 1 saat önce; 4-5 saatten kısa steroid etkisi kanıtlanmamıştır.",
+      "Premedikasyon reaksiyonu tamamen önlemez (atılım reaksiyonu)."
+     ],
+     "refs": [
+      "acrcm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kontrast sonrası akut böbrek hasarı (kontrast nefropatisi) korkusu uzun yıllar abartıldı; güncel büyük gözlemsel çalışmalar IV kontrastın böbrek fonksiyonu normal hastada AKI riskini anlamlı artırmadığını gösteriyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağır: adrenalin IM.",
+      "Vazovagal: atropin.",
+      "Deniz ürünü önemli değil.",
+      "Premedikasyon her şeyi önlemez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kontrast reaksiyonları alerjik benzeri (anafilaktoid) ve fizyolojik (bulantı, sıcaklık hissi, vazovagal) olarak ayrılır.",
+      "Gadolinyum reaksiyonları iyotlu kontrasttan daha nadirdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kontrastlı tetkik yapılan yerde adrenalin, oksijen ve havayolu malzemesi hazır olmalı.",
+      "Reaksiyonu ve kullanılan kontrastın adını hasta kaydına yaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "BT için kontrast verilen hasta 2 dakika sonra hırıltı, yaygın ürtiker ve KB 80/50.",
+     "question": "Tedavi?",
+     "answer": "Ağır kontrast reaksiyonu (anafilaksi): adrenalin 0,5 mg IM, O₂, bacak yükseltme, SF 1-2 L bolus, salbutamol; yanıtsızsa adrenalin infüzyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acrcm",
+   "title": "ACR Manual on Contrast Media",
+   "authors": "American College of Radiology",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Immediate hypersensitivity reactions to radiocontrast media",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=contrast%20reaction%20treatment"
+  }
+ ]
+}

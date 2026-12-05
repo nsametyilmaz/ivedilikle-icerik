@@ -1,0 +1,159 @@
+{
+ "id": "pemfigus",
+ "title": "Pemfigus ve büllöz pemfigoid",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EADV 2020 pemfigus rehberi",
+ "summary": [
+  "Pemfigus vulgaris: gevşek, kolay patlayan büller ve erozyonlar, ağız mukozası çoğu zaman ilk tutulan yer; Nikolsky pozitif.",
+  "Büllöz pemfigoid: yaşlılarda gergin büller, kaşıntı, mukoza nadiren; Nikolsky negatif. Pemfigustan daha sık.",
+  "Acil sorunlar: yaygın erozyonlara bağlı sıvı kaybı, enfeksiyon (S. aureus, HSV), ağız lezyonlarına bağlı beslenememe.",
+  "Tedavi dermatolojiyle: pemfigusta sistemik steroid + rituksimab; pemfigoidde güçlü topikal steroid.",
+  "İlaçlar tetikleyebilir: pemfigusta penisilamin, kaptopril; pemfigoidde DPP-4 inhibitörleri (gliptinler)."
+ ],
+ "sections": [
+  {
+   "key": "ayrim",
+   "title": "Ayrım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Pemfigus vulgaris",
+      "Büllöz pemfigoid"
+     ],
+     "rows": [
+      [
+       "Yaş",
+       "40-60",
+       "> 70"
+      ],
+      [
+       "Bül",
+       "Gevşek, kolay patlar",
+       "Gergin"
+      ],
+      [
+       "Mukoza",
+       "Hemen her zaman",
+       "Nadiren"
+      ],
+      [
+       "Nikolsky",
+       "Pozitif",
+       "Negatif"
+      ],
+      [
+       "Seviye",
+       "İntraepidermal (desmoglein)",
+       "Subepidermal (BP180/230)"
+      ]
+     ],
+     "refs": [
+      "eadvpemf20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pemfigus adı Yunanca 'pemphix' (kabarcık) kelimesinden gelir; steroidlerin kullanımından önce pemfigus vulgarisin ölüm oranı %75'in üzerindeydi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gevşek bül + ağız = pemfigus.",
+      "Gergin bül + yaşlı = pemfigoid.",
+      "Sıvı ve enfeksiyon.",
+      "Dermatoloji."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Pemfigus vulgaris desmoglein 3 (ve 1) antikorları ile oluşur.",
+      "Büllöz pemfigoid hemidesmozom (BP180, BP230) antikorları ile oluşur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Büllü hastada eldivenle nazik muayene et; Nikolsky işaretini dene.",
+      "Lezyon üzerine yeni ve ağrılı erozyonlar çıkarsa HSV süperenfeksiyonunu düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında, 2 aydır sitagliptin kullanan diyabetik; kaşıntılı, gergin büller, mukoza normal.",
+     "question": "Olası tanı ve yaklaşım?",
+     "answer": "Büllöz pemfigoid (gliptin ilişkili olabilir): dermatoloji, biyopsi, güçlü topikal steroid; sitagliptinin kesilmesi düşünülür; enfeksiyon ve sıvı durumu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eadvpemf20",
+   "title": "S2k guidelines on the management of pemphigus vulgaris and foliaceus initiated by the EADV",
+   "authors": "Joly P, et al.",
+   "journal": "J Eur Acad Dermatol Venereol. 2020;34(9):1900-1913",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Joly+S2k+guidelines+management+pemphigus+vulgaris+foliaceus+EADV+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pemphigus vulgaris: Initial management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pemphigus%20vulgaris"
+  }
+ ]
+}

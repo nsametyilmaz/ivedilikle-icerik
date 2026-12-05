@@ -1,0 +1,210 @@
+{
+ "id": "sjs-ten",
+ "title": "SJS/TEN",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "İngiliz Dermatoloji Derneği 2016 + SCORTEN",
+ "summary": [
+  "Stevens-Johnson sendromu (SJS, < %10 VYA ayrılması) ve toksik epidermal nekroliz (TEN, > %30) aynı hastalığın uçlarıdır; arası örtüşme.",
+  "Tetikleyici çoğunlukla ilaç (allopurinol, karbamazepin, lamotrijin, fenitoin, sülfonamidler, NSAİİ [oksikam]); 4-28 gün sonra.",
+  "Prodrom (ateş, boğaz ağrısı), ardından ağrılı koyu eritemli maküller, büller, Nikolsky pozitif, ≥ 2 mukoza tutulumu.",
+  "En önemli adım şüpheli ilacı hemen kesmek; ardından yanık ünitesi veya yoğun bakım.",
+  "Destek: sıvı (yanıktan daha az ihtiyaç), ısı, ağrı, yara bakımı, göz (oftalmoloji), enfeksiyon izlemi; sistemik tedaviler (siklosporin, IVIG, etanersept) uzmanla."
+ ],
+ "sections": [
+  {
+   "key": "scorten",
+   "title": "SCORTEN",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "scorten",
+     "title": "SCORTEN (ilk 24 saatte)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş ≥ 40",
+       "points": 1
+      },
+      {
+       "label": "Malignite",
+       "points": 1
+      },
+      {
+       "label": "Nabız ≥ 120/dk",
+       "points": 1
+      },
+      {
+       "label": "Epidermal ayrılma > %10 VYA",
+       "points": 1
+      },
+      {
+       "label": "Üre > 10 mmol/L (BUN > 28 mg/dL)",
+       "points": 1
+      },
+      {
+       "label": "Glukoz > 14 mmol/L (> 252 mg/dL)",
+       "points": 1
+      },
+      {
+       "label": "Bikarbonat < 20 mmol/L",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Ölüm ≈ %3",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "max": 2,
+       "label": "Ölüm ≈ %12",
+       "level": "mid"
+      },
+      {
+       "min": 3,
+       "max": 3,
+       "label": "Ölüm ≈ %35",
+       "level": "high"
+      },
+      {
+       "min": 4,
+       "max": 4,
+       "label": "Ölüm ≈ %58",
+       "level": "high"
+      },
+      {
+       "min": 5,
+       "max": 7,
+       "label": "Ölüm > %90",
+       "level": "high"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nikolsky işareti: hafif yanal basıyla epidermisin kayması.",
+      "Ayırıcı tanı: eritema multiforme (hedef lezyon, ekstremite, genellikle HSV), stafilokokal haşlanmış deri sendromu (mukoza tutulmaz, çocuk), DRESS, AGEP."
+     ],
+     "refs": [
+      "badsjs16",
+      "scorten"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karbamazepin ilişkili SJS/TEN, HLA-B*15:02 geni taşıyan Güneydoğu Asyalılarda çok daha sıktır; bu nedenle bazı ülkelerde ilaç başlamadan önce genetik test önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İlacı hemen kes.",
+      "SCORTEN.",
+      "Yanık ünitesi.",
+      "Göz ve mukoza bakımı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "SJS < %10, örtüşme %10-30, TEN > %30 vücut yüzey alanı.",
+      "Allopurinol erişkinlerde en sık SJS/TEN nedenlerindendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Son 8 haftada başlanan tüm ilaçları listele; en yeni başlanan değil, uygun zaman aralığındaki ilaç şüphelidir.",
+      "Ağız ve göz lezyonlarını ilk gün değerlendir; sinekiler kalıcı görme kaybı yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "50 yaşında, 3 hafta önce allopurinol başlanan hasta; ateş, ağız ve gözde erozyonlar, gövdede %15 ayrılmış deri, nabız 125, üre ve glukoz normal, bikarbonat 22.",
+     "question": "Yaklaşım?",
+     "answer": "SJS/TEN örtüşmesi: allopurinolü kes; SCORTEN 3 (yaş, nabız, > %10) ≈ %35 ölüm; yanık ünitesi veya yoğun bakım, sıvı, ağrı, göz ve dermatoloji konsültasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "badsjs16",
+   "title": "U.K. guidelines for the management of Stevens-Johnson syndrome/toxic epidermal necrolysis in adults 2016",
+   "authors": "Creamer D, et al.",
+   "journal": "Br J Dermatol. 2016;174(6):1194-1227",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Creamer+UK+guidelines+management+Stevens-Johnson+syndrome+toxic+epidermal+necrolysis+adults+2016"
+  },
+  {
+   "id": "scorten",
+   "title": "SCORTEN: a severity-of-illness score for toxic epidermal necrolysis",
+   "authors": "Bastuji-Garin S, et al.",
+   "journal": "J Invest Dermatol. 2000;115(2):149-153",
+   "year": 2000,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bastuji-Garin+SCORTEN+severity+illness+score+toxic+epidermal+necrolysis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Stevens-Johnson syndrome and toxic epidermal necrolysis: Management, prognosis, and long-term sequelae",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=toxic%20epidermal%20necrolysis%20management"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "dress",
+ "title": "DRESS",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "RegiSCAR + derlemeler",
+ "summary": [
+  "DRESS: eozinofili ve sistemik belirtilerle seyreden ilaç reaksiyonu; ilaç başladıktan 2-8 hafta sonra.",
+  "Ateş, yaygın döküntü, yüz ödemi, lenfadenopati, eozinofili, atipik lenfosit ve organ tutulumu (en sık karaciğer, sonra böbrek, akciğer, kalp).",
+  "Sık ilaçlar: antiepileptikler (karbamazepin, fenitoin, lamotrijin), allopurinol, sülfonamidler, vankomisin, minosiklin.",
+  "Tedavi: ilacı kes, destek; organ tutulumu belirginse sistemik steroid (prednizolon 0,5-1 mg/kg) ve yavaş azaltma (haftalarca).",
+  "İyileşme sonrası aylar içinde otoimmün tiroidit ve diyabet gelişebilir."
+ ],
+ "sections": [
+  {
+   "key": "regiscar",
+   "title": "RegiSCAR ve laboratuvar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ölçüt",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Ateş > 38,5 °C",
+       ""
+      ],
+      [
+       "Lenfadenopati (≥ 2 bölge)",
+       ""
+      ],
+      [
+       "Eozinofili, atipik lenfosit",
+       "Eozinofil ≥ 700/mm³ veya ≥ %10"
+      ],
+      [
+       "Döküntü (≥ %50 VYA, tipik görünüm)",
+       "Yüz ödemi sık"
+      ],
+      [
+       "Organ tutulumu",
+       "KC enzimleri, kreatinin, troponin"
+      ],
+      [
+       "Süre ≥ 15 gün",
+       "Diğer nedenler dışlanmış"
+      ]
+     ],
+     "refs": [
+      "regiscar",
+      "dressrev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DRESS'te HHV-6 başta olmak üzere herpes virüslerinin yeniden aktivasyonu gösterilmiştir; hastalığın dalgalı ve uzun seyri bununla ilişkilendirilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "2-8 hafta sonra.",
+      "Döküntü + eozinofili + organ.",
+      "İlacı kes.",
+      "Steroid yavaş azaltılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "DRESS'te en sık tutulan iç organ karaciğerdir.",
+      "Aromatik antiepileptikler arasında çapraz reaksiyon sıktır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yeni döküntüsü ve ateşi olan hastada hemogram (eozinofil) ve karaciğer-böbrek testlerine bak.",
+      "Antiepileptik değiştirilecekse levetirasetam veya valproat gibi aromatik olmayan seç (nöroloji ile)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "5 hafta önce karbamazepin başlanan hasta; ateş, yüzde ödem, yaygın döküntü, servikal LAP, eozinofil 2200/mm³, ALT 380.",
+     "question": "Yaklaşım?",
+     "answer": "DRESS: karbamazepini kes (alternatif antiepileptik: levetirasetam), yatış, organ tutulumu izlemi, sistemik steroid, dermatoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "regiscar",
+   "title": "Variability in the clinical pattern of cutaneous side-effects of drugs with systemic symptoms: does a DRESS syndrome really exist? (RegiSCAR)",
+   "authors": "Kardaun SH, et al.",
+   "journal": "Br J Dermatol. 2007;156(3):609-611",
+   "year": 2007,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kardaun+RegiSCAR+DRESS+syndrome+scoring+2007"
+  },
+  {
+   "id": "dressrev",
+   "title": "Drug reaction with eosinophilia and systemic symptoms (DRESS): review",
+   "authors": "Cho YT, Yang CW, Chu CY. / Shiohara T, Mizukawa Y.",
+   "journal": "Int J Mol Sci 2017 / Allergol Int 2019",
+   "year": 2019,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=drug+reaction+eosinophilia+systemic+symptoms+DRESS+review+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Drug reaction with eosinophilia and systemic symptoms (DRESS)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=DRESS%20syndrome"
+  }
+ ]
+}

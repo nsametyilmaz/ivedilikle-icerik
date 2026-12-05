@@ -1,0 +1,172 @@
+{
+ "id": "urtiker-ve-anjiyoodem",
+ "title": "Ürtiker ve anjiyoödem",
+ "chapter": "alerji-ve-immunoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EAACI/GA²LEN 2022",
+ "summary": [
+  "Ürtiker: kaşıntılı, kabarık, 24 saatten kısa sürede iz bırakmadan kaybolan lezyonlar; anjiyoödem daha derin şişlik.",
+  "Önce anafilaksiyi dışla: solunum, dolaşım, GİS tutulumu veya hipotansiyon varsa adrenalin IM.",
+  "Akut ürtikerin çoğu viral enfeksiyon, ilaç veya besin ile tetiklenir; çoğu zaman neden bulunamaz.",
+  "Tedavi: ikinci kuşak antihistaminik (setirizin, desloratadin, feksofenadin); yanıtsızsa doz 4 katına kadar artırılabilir.",
+  "Kısa süreli oral steroid (3-7 gün) şiddetli akut ürtikerde düşünülebilir; birinci kuşak antihistaminikler (sedasyon) tercih edilmez."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Akut ürtiker",
+       "İkinci kuşak antihistaminik, tetikleyiciden kaçınma"
+      ],
+      [
+       "Şiddetli akut ürtiker",
+       "+ prednizolon 20-40 mg/gün 3-7 gün"
+      ],
+      [
+       "Ürtiker + anjiyoödem",
+       "Aynı; havayolunu değerlendir"
+      ],
+      [
+       "Ürtikersiz anjiyoödem",
+       "Bradikinin aracılı olabilir (bkz. Anjiyoödem konusu)"
+      ],
+      [
+       "Kronik ürtiker (> 6 hafta)",
+       "Poliklinik; yüksek doz antihistaminik, omalizumab"
+      ]
+     ],
+     "refs": [
+      "eaaciurt22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lezyonlar 24 saatten uzun sürüyor, ağrılı veya iz bırakıyorsa ürtikeryal vaskülit düşün."
+     ],
+     "refs": [
+      "eaaciurt22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dermografizm (deriye çizilen çizginin kabarması) toplumun yaklaşık %2-5'inde vardır; deri üzerine kelime yazılarak 'deri sanatı' bile yapılabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anafilaksiyi dışla.",
+      "İkinci kuşak antihistaminik.",
+      "4 kata kadar doz.",
+      "Kısa steroid."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut ürtiker < 6 hafta, kronik ≥ 6 hafta.",
+      "Çocukta akut ürtikerin en sık nedeni viral enfeksiyondur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastaya ilaç ve besin günlüğü tutmasını öner.",
+      "NSAİİ ürtikeri kötüleştirebilir; analjezide parasetamol öner."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında kadın, 1 gündür yaygın kaşıntılı kabarıklıklar; ses, solunum ve KB normal, dudakta hafif şişlik.",
+     "question": "Tedavi?",
+     "answer": "Akut ürtiker + hafif anjiyoödem: setirizin 10 mg (gerekirse günde 2-4 kez), kısa prednizolon düşünülebilir; anafilaksi belirtilerini ve adrenalin oto-enjektör gereksinimini değerlendir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eaaciurt22",
+   "title": "The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria",
+   "authors": "Zuberbier T, et al.",
+   "journal": "Allergy. 2022;77(3):734-766",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zuberbier+EAACI+GA2LEN+EuroGuiDerm+APAAACI+guideline+urticaria+2022"
+  },
+  {
+   "id": "waohae21",
+   "title": "The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update",
+   "authors": "Maurer M, et al.",
+   "journal": "Allergy. 2022;77(7):1961-1990",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Maurer+WAO+EAACI+guideline+hereditary+angioedema+2021+revision"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: New-onset urticaria",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20urticaria%20treatment"
+  }
+ ]
+}

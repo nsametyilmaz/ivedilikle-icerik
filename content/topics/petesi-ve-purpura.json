@@ -1,0 +1,178 @@
+{
+ "id": "petesi-ve-purpura",
+ "title": "Peteşi ve purpura",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG240 (2024)",
+ "summary": [
+  "Peteşi (< 2 mm) ve purpura (> 2 mm) basmakla solmaz (cam bardak testi).",
+  "Ateş + solmayan döküntü: aksi kanıtlanana kadar meningokoksemi; hemen IV/IM seftriakson (erişkin 2 g, çocuk 80 mg/kg), kültürü bekleme.",
+  "Ateşsiz peteşi: ITP, lösemi, TTP, DİK, vaskülit, ilaç (antikoagülan, antiagregan) ve trombosit fonksiyon bozukluğunu düşün.",
+  "Yalnız süperior vena kava bölgesinde (yüz, boyun, göğüs üstü) peteşi: öksürük, kusma veya ıkınma (Valsalva) sonrası olabilir; iyi görünümlü çocukta gözlem yeterli olabilir.",
+  "IgA vasküliti (Henoch-Schönlein): bacak ve kalçada palpabl purpura, eklem ağrısı, karın ağrısı, böbrek tutulumu; trombosit normal."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "İlk adım"
+     ],
+     "rows": [
+      [
+       "Meningokoksemi",
+       "Ateş, hızla yayılan purpura, toksik görünüm",
+       "Seftriakson, sıvı, sepsis tedavisi"
+      ],
+      [
+       "ITP",
+       "İyi görünüm, izole trombositopeni",
+       "Hemogram, yayma"
+      ],
+      [
+       "Lösemi",
+       "Solukluk, kemik ağrısı, organomegali",
+       "Hemogram, yayma, hematoloji"
+      ],
+      [
+       "IgA vasküliti",
+       "Bacak/kalça palpabl purpura, trombosit normal",
+       "İdrar tahlili, KB"
+      ],
+      [
+       "TTP/HÜS",
+       "Anemi, trombositopeni, şistosit, böbrek",
+       "Hematoloji (bkz. TTP/HÜS)"
+      ],
+      [
+       "DİK",
+       "Septik, kanama",
+       "Koagülasyon (bkz. DİK)"
+      ],
+      [
+       "Purpura fulminans",
+       "Ekstremitede hızla genişleyen nekrotik purpura",
+       "Sepsis + DİK tedavisi"
+      ]
+     ],
+     "refs": [
+      "niceng240"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ateşli peteşili çocukta hemogram, CRP, koagülasyon, kan kültürü ve meningokok PCR; iyi görünse bile 4-6 saat gözlem önerilir."
+     ],
+     "refs": [
+      "niceng240"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Cam bardak testi 1990'larda İngiltere'de bir annenin önerisiyle kamuoyu kampanyasına dönüştü; ebeveynlere solmayan döküntüyü fark etmeyi öğreterek meningokok hastalığında erken başvuruyu artırmayı amaçladı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Solmayan döküntü + ateş = meningokok.",
+      "Hemen seftriakson.",
+      "Ateşsizse trombositi kontrol et.",
+      "IgA vasküliti: trombosit normal."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Meningokoksemide döküntü erken dönemde makülopapüler olabilir.",
+      "Waterhouse-Friderichsen: meningokoksemide adrenal kanama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Döküntüyü kalemle işaretle, saatlik takip et; yayılıyorsa ciddi kabul et.",
+      "Meningokok temaslılarına kemoprofilaksi (siprofloksasin 500 mg tek doz veya rifampisin) planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 yaşında, 6 saattir ateş ve halsizlik; bacaklarda solmayan peteşiler, kapiller dolum 4 sn, nabız 170.",
+     "question": "Yaklaşım?",
+     "answer": "Meningokoksemi şüphesi: hemen seftriakson 80 mg/kg IV/IO, 10 mL/kg sıvı bolusları, kan kültürü (bekletmeden), sepsis tedavisi, çocuk yoğun bakım; temaslılara profilaksi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng240",
+   "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)",
+   "authors": "NICE",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng240"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the child with bleeding symptoms",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=non-blanching%20rash%20fever"
+  }
+ ]
+}

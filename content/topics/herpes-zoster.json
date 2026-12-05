@@ -1,0 +1,149 @@
+{
+ "id": "herpes-zoster",
+ "title": "Herpes zoster",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Cohen 2013 (NEJM)",
+ "summary": [
+  "Tek taraflı, dermatomal, ağrılı veziküler döküntü; döküntüden önce günlerce ağrı olabilir (göğüs ağrısı, akut karın sanılabilir).",
+  "Antiviral 72 saat içinde (veya yeni lezyon çıkıyorsa daha sonra da): valasiklovir 1 g günde 3 kez 7 gün veya asiklovir 800 mg günde 5 kez.",
+  "Oftalmik zona (trigeminal V1): burun ucunda lezyon (Hutchinson işareti) göz tutulumunu düşündürür; göz hekimi.",
+  "Yaygın veya bağışıklığı baskılanmış hastada: IV asiklovir 10 mg/kg 8 saatte bir.",
+  "Lezyonlar kabuklanana kadar bulaşıcıdır (suçiçeği geçirmemiş gebe, yenidoğan, immünsüprese kişilere)."
+ ],
+ "sections": [
+  {
+   "key": "ozel",
+   "title": "Özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Ramsay Hunt",
+       "Kulak kepçesi veziküleri + periferik fasiyal paralizi ± işitme kaybı: antiviral + steroid, KBB"
+      ],
+      [
+       "Dissemine zoster",
+       "> 3 dermatom veya yaygın: IV asiklovir, izolasyon"
+      ],
+      [
+       "Böbrek yetmezliği",
+       "Asiklovir/valasiklovir dozunu ayarla (nörotoksisite)"
+      ],
+      [
+       "Postherpetik nevralji",
+       "Gabapentin/pregabalin, trisiklik; aşı ile önleme"
+      ]
+     ],
+     "refs": [
+      "zonanejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Zona, çocuklukta geçirilen suçiçeği virüsünün sinir ganglionlarında on yıllarca uykuda kaldıktan sonra uyanmasıdır; yaşam boyu risk yaklaşık üçte birdir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "72 saat içinde antiviral.",
+      "Hutchinson işareti: göz.",
+      "İmmünsüpresede IV.",
+      "Böbreğe göre doz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hutchinson işareti nazosiliyer sinir tutulumunu gösterir.",
+      "Rekombinant zoster aşısı (Shingrix) 50 yaş üstünde önerilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tek taraflı göğüs ağrısında deriye bak; döküntü sonradan çıkabilir.",
+      "Ağrıyı ciddiye al; yeterli analjezi postherpetik nevralji riskini azaltabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında kadın, 2 gündür sağ alında ve burun ucunda veziküller, sağ gözde kızarıklık.",
+     "question": "Yaklaşım?",
+     "answer": "Oftalmik zona (Hutchinson pozitif): valasiklovir 1 g günde 3 kez 7 gün, analjezi, aynı gün göz hekimi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "zonanejm",
+   "title": "Herpes zoster",
+   "authors": "Cohen JI.",
+   "journal": "N Engl J Med. 2013;369(3):255-263",
+   "year": 2013,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cohen+herpes+zoster+clinical+practice+N+Engl+J+Med+2013"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of herpes zoster in the immunocompetent host",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=herpes%20zoster%20ophthalmicus"
+  }
+ ]
+}

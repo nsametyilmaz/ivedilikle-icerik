@@ -1,0 +1,207 @@
+{
+ "id": "ilac-alerjisi",
+ "title": "İlaç alerjisi",
+ "chapter": "alerji-ve-immunoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAAAI/ACAAI 2022 + PEN-FAST",
+ "summary": [
+  "'Penisilin alerjisi' etiketi olanların %90'ından fazlası aslında alerjik değildir; gereksiz geniş spektrum antibiyotik direnç ve maliyet getirir.",
+  "Öyküyü ayrıntılı al: ne zaman, ne reaksiyonu (ürtiker, anafilaksi, SJS), tedavi gerekti mi?",
+  "Penisilin alerjisinde sefalosporinlerle çapraz reaksiyon düşüktür (yaklaşık %1-2); benzer yan zinciri olmayan sefalosporinler (ör. sefazolin, seftriakson) genellikle güvenle verilebilir.",
+  "Ağır gecikmiş reaksiyon (SJS/TEN, DRESS) öyküsünde aynı sınıf ilaçlardan kaçın.",
+  "Reaksiyonu tıbbi kayda ayrıntılı yaz (ilaç, reaksiyon, tarih)."
+ ],
+ "sections": [
+  {
+   "key": "penfast",
+   "title": "PEN-FAST skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "penfast",
+     "title": "PEN-FAST",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Reaksiyon 5 yıl içinde (F)",
+       "points": 2
+      },
+      {
+       "label": "Anafilaksi/anjiyoödem veya ağır deri reaksiyonu (A/S)",
+       "points": 2
+      },
+      {
+       "label": "Reaksiyon tedavi gerektirdi (T)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Çok düşük risk (< %1)",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 2,
+       "label": "Düşük risk (≈ %5): doğrudan oral provokasyon düşünülebilir",
+       "level": "low"
+      },
+      {
+       "min": 3,
+       "max": 3,
+       "label": "Orta risk (≈ %20)",
+       "level": "mid"
+      },
+      {
+       "min": 4,
+       "max": 5,
+       "label": "Yüksek risk (≈ %50): alerji uzmanı",
+       "level": "high"
+      }
+     ],
+     "note": "Hasta penisilin alerjisi bildiriyorsa uygulanır. < 3 düşük risk."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Reaksiyon",
+      "Tip",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Ürtiker, anjiyoödem, anafilaksi",
+       "Hemen (IgE)",
+       "1 saat içinde; provokasyon dikkatle"
+      ],
+      [
+       "Makülopapüler döküntü",
+       "Gecikmiş (T hücre)",
+       "Günler sonra; çoğu hafif"
+      ],
+      [
+       "SJS/TEN, DRESS, AGEP",
+       "Ağır gecikmiş",
+       "İlaç ve sınıfı bir daha verilmez"
+      ]
+     ],
+     "refs": [
+      "aaaaidrug22",
+      "penfast"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Amoksisilin alan Epstein-Barr virüs (mononükleoz) hastalarının çoğunda döküntü çıkar; bu gerçek bir penisilin alerjisi değildir ama yıllarca yanlış 'alerji' etiketi olarak kalabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Çoğu etiket yanlış.",
+      "Sefalosporin çoğu zaman güvenli.",
+      "Ağır deri reaksiyonu: sınıftan kaçın.",
+      "Kaydı ayrıntılı yaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Penisilin ile karbapenem arasındaki çapraz reaksiyon %1'in altındadır.",
+      "Sefalosporin çapraz reaksiyonu yan zincir benzerliğine bağlıdır (ör. amoksisilin-sefaleksin)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sepsiste 'penisilin alerjisi' nedeniyle ilk dozu geciktirme; uygun bir beta-laktamı seç.",
+      "Hastaya reaksiyonun ne olduğunu sor; 'mide bulantısı' alerji değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Çocukken penisilin sonrası 'döküntü' öyküsü olan 45 yaşında hasta, selülit; tedavi gerekmemiş, başka reaksiyon yok.",
+     "question": "Yaklaşım?",
+     "answer": "PEN-FAST 0 (çok düşük risk): sefaleksin veya sefazolin güvenle verilebilir; alerji etiketini kaldırmak için doğrudan oral amoksisilin provokasyonu düşünülebilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaaaidrug22",
+   "title": "Drug allergy: a 2022 practice parameter update",
+   "authors": "Khan DA, et al.",
+   "journal": "J Allergy Clin Immunol. 2022;150(6):1333-1393",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khan+drug+allergy+2022+practice+parameter+update"
+  },
+  {
+   "id": "penfast",
+   "title": "Development and validation of a penicillin allergy clinical decision rule (PEN-FAST)",
+   "authors": "Trubiano JA, et al.",
+   "journal": "JAMA Intern Med. 2020;180(5):745-752",
+   "year": 2020,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Trubiano+PEN-FAST+penicillin+allergy+clinical+decision+rule+JAMA+Intern+Med+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Penicillin allergy: Immediate reactions",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=penicillin%20allergy%20evaluation"
+  }
+ ]
+}

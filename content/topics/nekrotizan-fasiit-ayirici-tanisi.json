@@ -1,0 +1,245 @@
+{
+ "id": "nekrotizan-fasiit-ayirici-tanisi",
+ "title": "Nekrotizan fasiit ayırıcı tanısı",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "LRINEC (Wong 2004) + meta-analiz 2019",
+ "summary": [
+  "Erken bulgu: muayeneyle orantısız şiddetli ağrı; eritemin sınırlarını aşan sertlik ve hassasiyet, hızlı ilerleme, sistemik toksisite.",
+  "Geç bulgular: bül, morarma, deri nekrozu, krepitasyon, his kaybı (sinir hasarı).",
+  "LRINEC skoru duyarlı değildir (yaklaşık %68); düşük skor tanıyı dışlamaz. Klinik şüphe cerrahi eksplorasyon için yeterlidir.",
+  "BT'de fasya boyunca gaz veya sıvı destekler; görüntüleme cerrahiyi geciktirmemelidir.",
+  "Tedavi: acil cerrahi debridman + geniş spektrumlu antibiyotik (karbapenem veya piperasilin-tazobaktam + vankomisin/linezolid + klindamisin)."
+ ],
+ "sections": [
+  {
+   "key": "lrinec",
+   "title": "LRINEC skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "lrinec",
+     "title": "LRINEC",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "crp",
+       "label": "CRP",
+       "unit": "mg/L",
+       "default": 160,
+       "min": 0,
+       "max": 600,
+       "step": 1
+      },
+      {
+       "id": "wbc",
+       "label": "Lökosit",
+       "unit": "×10³/mm³",
+       "default": 18,
+       "min": 0,
+       "max": 80,
+       "step": 0.1
+      },
+      {
+       "id": "hb",
+       "label": "Hemoglobin",
+       "unit": "g/dL",
+       "default": 12,
+       "min": 3,
+       "max": 20,
+       "step": 0.1
+      },
+      {
+       "id": "na",
+       "label": "Sodyum",
+       "unit": "mmol/L",
+       "default": 133,
+       "min": 100,
+       "max": 170,
+       "step": 1
+      },
+      {
+       "id": "kr",
+       "label": "Kreatinin",
+       "unit": "mg/dL",
+       "default": 1.2,
+       "min": 0.1,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL",
+       "default": 150,
+       "min": 20,
+       "max": 1000,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "LRINEC",
+       "expr": "(crp >= 150 ? 4 : 0) + (wbc > 25 ? 2 : (wbc >= 15 ? 1 : 0)) + (hb < 11 ? 2 : (hb <= 13.5 ? 1 : 0)) + (na < 135 ? 2 : 0) + (kr > 1.6 ? 2 : 0) + (glu > 180 ? 1 : 0)",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≤ 5 düşük, 6-7 orta, ≥ 8 yüksek risk. Düşük skor nekrotizan enfeksiyonu dışlamaz; klinik şüphede cerrahi."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "Selülit",
+       "Sınırlı eritem, ağrı orantılı, yavaş"
+      ],
+      [
+       "Nekrotizan fasiit",
+       "Orantısız ağrı, sertlik, bül, hızlı ilerleme, şok"
+      ],
+      [
+       "Gazlı gangren (Clostridium)",
+       "Travma veya cerrahi sonrası, krepitasyon, bronz renk"
+      ],
+      [
+       "Fournier gangreni",
+       "Perine ve genital bölge (bkz. Renal/üroloji)"
+      ],
+      [
+       "Piyomiyozit",
+       "Kas içi apse, USG/MR"
+      ]
+     ],
+     "refs": [
+      "lrinec",
+      "nfma"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "'Parmak testi': lokal anestezi altında küçük kesi; fasyanın parmakla kolayca ayrılması, 'bulaşık suyu' sıvı ve kanamama tanıyı destekler (cerrahla).",
+      "Tip 1 polimikrobiyal (diyabet, perine); tip 2 grup A streptokok (genç, sağlıklı, travma) — toksik şok olabilir; klindamisin toksin üretimini baskılar."
+     ],
+     "refs": [
+      "nfma"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Medyada 'et yiyen bakteri' olarak anılan grup A streptokok aslında dokuyu yemez; salgıladığı toksin ve enzimler fasya boyunca hızla yayılan doku ölümüne yol açar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Orantısız ağrı.",
+      "LRINEC dışlamaz.",
+      "Cerrahi gecikmesin.",
+      "Antibiyotiğe klindamisin ekle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ölümün en güçlü belirleyicisi cerrahi debridmandaki gecikmedir.",
+      "Vibrio vulnificus: deniz suyu veya çiğ deniz ürünü + karaciğer hastalığı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Selülit tanısıyla taburcu edilecek hastada ağrı şiddetini ve sınırları kalemle işaretleyip saatlik takip et.",
+      "Şüphede genel cerrahi veya plastik cerrahiyi erken çağır; görüntülemeyi beklerken antibiyotiği başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Diyabetik 55 yaşında erkek, bacağında 1 gündür çok şiddetli ağrı, hafif eritem; nabız 118, KB 95/60; CRP 220, lökosit 24, Hb 12, Na 131, kreatinin 1,9, glukoz 310.",
+     "question": "LRINEC ve yaklaşım?",
+     "answer": "LRINEC = 4 + 1 + 1 + 2 + 2 + 1 = 11 (yüksek): sepsis tedavisi, meropenem + vankomisin + klindamisin, acil cerrahi eksplorasyon ve debridman."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "lrinec",
+   "title": "The LRINEC score: a tool for distinguishing necrotizing fasciitis from other soft tissue infections",
+   "authors": "Wong CH, et al.",
+   "journal": "Crit Care Med. 2004;32(7):1535-1541",
+   "year": 2004,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wong+LRINEC+score+necrotizing+fasciitis+2004"
+  },
+  {
+   "id": "nfma",
+   "title": "Diagnostic accuracy of LRINEC and clinical features for necrotizing soft tissue infection: systematic review and meta-analysis",
+   "authors": "Fernando SM, et al.",
+   "journal": "Ann Surg. 2019;269(1):58-65",
+   "year": 2019,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Fernando+necrotizing+soft+tissue+infection+diagnostic+accuracy+meta-analysis+Ann+Surg+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Necrotizing soft tissue infections",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=necrotizing%20fasciitis"
+  }
+ ]
+}

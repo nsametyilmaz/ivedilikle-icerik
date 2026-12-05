@@ -1,0 +1,149 @@
+{
+ "id": "eritroderma",
+ "title": "Eritroderma",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Vücut yüzeyinin > %90'ında yaygın kızarıklık ve pullanma; deri yetmezliği tablosu.",
+  "Nedenler: önceden var olan dermatoz (psoriazis, egzama), ilaç reaksiyonu, kutanöz T hücreli lenfoma (Sézary), idiyopatik.",
+  "Komplikasyonlar: sıvı ve protein kaybı, hipotermi, yüksek debili kalp yetmezliği, sepsis, elektrolit bozukluğu.",
+  "Yaklaşım: yatış (çoğu), ısı kontrolü, sıvı-elektrolit, nemlendirici ve ıslak pansuman, düşük-orta potent topikal steroid, şüpheli ilaçları kes.",
+  "Psoriazis hastasında sistemik steroidin ani kesilmesi eritrodermik veya püstüler psoriazisi tetikleyebilir."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Değerlendirme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Öykü",
+       "Önceki deri hastalığı, yeni ilaç, steroid kesilmesi, kilo kaybı"
+      ],
+      [
+       "Muayene",
+       "Isı, nabız, ödem, lenfadenopati, tırnak bulguları"
+      ],
+      [
+       "Laboratuvar",
+       "Elektrolit, albümin, böbrek, kan kültürü (ateşte), periferik yayma (Sézary hücresi)"
+      ],
+      [
+       "Tedavi",
+       "Sıcak ortam, sıvı, nemlendirici, topikal steroid, antihistaminik, enfeksiyon tedavisi"
+      ]
+     ],
+     "refs": [
+      "eritrorev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Eritrodermide deri kan akımı o kadar artar ki kalbin debisinin önemli bir kısmı deriye gider; yaşlı hastada yüksek debili kalp yetmezliği gelişebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "> %90 kızarıklık.",
+      "Isı, sıvı, protein kaybı.",
+      "İlaçları gözden geçir.",
+      "Sistemik steroidi aniden kesme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Eritrodermanın en sık nedeni önceden var olan dermatoz (psoriazis, egzama).",
+      "Sézary sendromu: eritroderma + lenfadenopati + kanda atipik T hücreleri."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Eritrodermik hastayı soğuk ortamda bekletme; hipotermi gelişebilir.",
+      "Kan kültürlerini ateş veya hipotermi varsa erken al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında psoriazis hastası, başka bir hekimin verdiği prednizolonu birden kesmiş; tüm vücutta kızarıklık ve pullanma, titreme, ısı 35,6 °C, bacaklarda ödem.",
+     "question": "Yaklaşım?",
+     "answer": "Eritrodermik psoriazis: yatış, ısıtma, sıvı-elektrolit, albümin, enfeksiyon taraması, nemlendirici ve ıslak pansuman, dermatoloji ile sistemik tedavi (siklosporin vb.)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eritrorev",
+   "title": "Erythroderma: a clinical review",
+   "authors": "Cuellar-Barboza A, et al. / Okoduwa C, et al.",
+   "journal": "J Dtsch Dermatol Ges 2020 / derleme",
+   "year": 2020,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=erythroderma+review+management+emergency"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Erythroderma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=erythroderma"
+  }
+ ]
+}

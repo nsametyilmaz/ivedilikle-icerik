@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 33,
+ "contentVersion": 36,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3279,67 +3279,122 @@
    "id": "urtiker-ve-anjiyoodem",
    "title": "Ürtiker ve anjiyoödem",
    "chapter": "alerji-ve-immunoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Ürtiker: kaşıntılı, kabarık, 24 saatten kısa sürede iz bırakmadan kaybolan lezyonlar; anjiyoödem daha derin şişlik.",
+   "kind": "topic"
   },
   {
    "id": "ilac-alerjisi",
-   "title": "Ilaç alerjisi",
+   "title": "İlaç alerjisi",
    "chapter": "alerji-ve-immunoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "'Penisilin alerjisi' etiketi olanların %90'ından fazlası aslında alerjik değildir; gereksiz geniş spektrum antibiyotik direnç ve maliyet getirir.",
+   "kind": "topic"
   },
   {
    "id": "kontrast-reaksiyonu",
    "title": "Kontrast reaksiyonu",
    "chapter": "alerji-ve-immunoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İyotlu kontrast reaksiyonları çoğunlukla hafif (ürtiker, kaşıntı, bulantı); ağır reaksiyon nadirdir (≈ %0,04).",
+   "kind": "topic"
   },
   {
    "id": "sjs-ten",
    "title": "SJS/TEN",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Stevens-Johnson sendromu (SJS, < %10 VYA ayrılması) ve toksik epidermal nekroliz (TEN, > %30) aynı hastalığın uçlarıdır; arası örtüşme.",
+   "kind": "topic"
   },
   {
    "id": "dress",
    "title": "DRESS",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "DRESS: eozinofili ve sistemik belirtilerle seyreden ilaç reaksiyonu; ilaç başladıktan 2-8 hafta sonra.",
+   "kind": "topic"
   },
   {
    "id": "eritroderma",
    "title": "Eritroderma",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Vücut yüzeyinin > %90'ında yaygın kızarıklık ve pullanma; deri yetmezliği tablosu.",
+   "kind": "topic"
   },
   {
    "id": "pemfigus",
-   "title": "Pemfigus",
+   "title": "Pemfigus ve büllöz pemfigoid",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Pemfigus vulgaris: gevşek, kolay patlayan büller ve erozyonlar, ağız mukozası çoğu zaman ilk tutulan yer; Nikolsky pozitif.",
+   "kind": "topic"
   },
   {
    "id": "nekrotizan-fasiit-ayirici-tanisi",
    "title": "Nekrotizan fasiit ayırıcı tanısı",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Erken bulgu: muayeneyle orantısız şiddetli ağrı; eritemin sınırlarını aşan sertlik ve hassasiyet, hızlı ilerleme, sistemik toksisite.",
+   "kind": "topic"
   },
   {
    "id": "petesi-ve-purpura",
    "title": "Peteşi ve purpura",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Peteşi (< 2 mm) ve purpura (> 2 mm) basmakla solmaz (cam bardak testi).",
+   "kind": "topic"
   },
   {
    "id": "herpes-zoster",
    "title": "Herpes zoster",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Tek taraflı, dermatomal, ağrılı veziküler döküntü; döküntüden önce günlerce ağrı olabilir (göğüs ağrısı, akut karın sanılabilir).",
+   "kind": "topic"
   },
   {
    "id": "uyuz-ve-bit",
    "title": "Uyuz ve bit",
    "chapter": "dermatoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Uyuz: geceleri artan yoğun kaşıntı, parmak araları, el bilekleri, koltuk altı, genital bölgede papüller ve tüneller; aile bireylerinde benzer kaşıntı.",
+   "kind": "topic"
   },
   {
    "id": "ajite-hastanin-yonetimi-ve-kimyasal-sinirlama",
@@ -4529,6 +4584,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-uyuz-ve-bit-v1",
+   "date": "2026-12-05",
+   "topicId": "uyuz-ve-bit",
+   "title": "Uyuz ve bit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-herpes-zoster-v1",
+   "date": "2026-12-05",
+   "topicId": "herpes-zoster",
+   "title": "Herpes zoster eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-petesi-ve-purpura-v1",
+   "date": "2026-12-05",
+   "topicId": "petesi-ve-purpura",
+   "title": "Peteşi ve purpura eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-nekrotizan-fasiit-ayirici-tanisi-v1",
+   "date": "2026-12-05",
+   "topicId": "nekrotizan-fasiit-ayirici-tanisi",
+   "title": "Nekrotizan fasiit ayırıcı tanısı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pemfigus-v1",
+   "date": "2026-12-05",
+   "topicId": "pemfigus",
+   "title": "Pemfigus ve büllöz pemfigoid eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-eritroderma-v1",
+   "date": "2026-12-05",
+   "topicId": "eritroderma",
+   "title": "Eritroderma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dress-v1",
+   "date": "2026-12-05",
+   "topicId": "dress",
+   "title": "DRESS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sjs-ten-v1",
+   "date": "2026-12-05",
+   "topicId": "sjs-ten",
+   "title": "SJS/TEN eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kontrast-reaksiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "kontrast-reaksiyonu",
+   "title": "Kontrast reaksiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-alerjisi-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-alerjisi",
+   "title": "İlaç alerjisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-urtiker-ve-anjiyoodem-v1",
+   "date": "2026-12-05",
+   "topicId": "urtiker-ve-anjiyoodem",
+   "title": "Ürtiker ve anjiyoödem eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-dental-enfeksiyon-v1",
    "date": "2026-12-05",

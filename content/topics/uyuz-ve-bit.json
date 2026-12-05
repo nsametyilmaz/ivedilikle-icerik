@@ -1,0 +1,169 @@
+{
+ "id": "uyuz-ve-bit",
+ "title": "Uyuz ve bit",
+ "chapter": "dermatoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IUSTI 2017 + AAP 2022",
+ "summary": [
+  "Uyuz: geceleri artan yoğun kaşıntı, parmak araları, el bilekleri, koltuk altı, genital bölgede papüller ve tüneller; aile bireylerinde benzer kaşıntı.",
+  "Tedavi: permetrin %5 krem tüm vücuda (çene altından ayak tabanına, bebekte saçlı deri dahil), 8-12 saat sonra yıka; 7-14 gün sonra tekrar.",
+  "Alternatif: oral ivermektin 200 µg/kg, 1. ve 8. gün (15 kg altında ve gebelikte önerilmez).",
+  "Tüm temaslılar aynı anda tedavi edilir; çarşaf ve giysiler 60 °C'de yıkanır veya 72 saat kapalı poşette bekletilir.",
+  "Baş biti: permetrin %1 veya dimetikon, 7-10 gün sonra tekrar; ince dişli tarakla ıslak tarama."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Özet",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Klasik uyuz",
+       "Permetrin %5, 1 hafta sonra tekrar; temaslılar"
+      ],
+      [
+       "Kabuklu (Norveç) uyuzu",
+       "Permetrin + ivermektin (birden çok doz), izolasyon; immünsüprese ve yaşlıda"
+      ],
+      [
+       "Baş biti",
+       "Permetrin %1 veya dimetikon, 7-10 günde tekrar"
+      ],
+      [
+       "Kasık biti",
+       "Permetrin %1; partner tedavisi, CYBE taraması"
+      ]
+     ],
+     "refs": [
+      "iustiuyuz",
+      "aapbit22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tedaviden sonra kaşıntı 2-4 hafta sürebilir; tedavi başarısızlığı değildir. Antihistaminik ve nemlendirici öner."
+     ],
+     "refs": [
+      "iustiuyuz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uyuz akarı Sarcoptes scabiei deride günde 2-3 mm tünel kazar; ortalama bir hastada vücutta yalnızca 10-15 dişi akar vardır ama kaşıntı alerjik bir tepkidir ve ilk enfestasyondan 3-6 hafta sonra başlar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gece kaşıntısı.",
+      "Permetrin, 1 hafta sonra tekrar.",
+      "Temaslılar birlikte.",
+      "Kaşıntı haftalarca sürebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kabuklu uyuz çok bulaşıcıdır ve kaşıntı az olabilir.",
+      "Uyuz kurumlarda (huzurevi) salgın yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acilde uyuz şüphesinde dermatoskop yoksa mürekkep testi ile tünel görülebilir.",
+      "Huzurevinden gelen kaşıntılı yaşlıda kabuklu uyuz ve salgını düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yurtta kalan 20 yaşında öğrenci, 3 haftadır geceleri artan kaşıntı; parmak aralarında papüller ve ince tüneller; oda arkadaşında da kaşıntı.",
+     "question": "Tedavi?",
+     "answer": "Uyuz: permetrin %5, 1 hafta sonra tekrar; oda arkadaşları aynı gün tedavi; çarşaf ve giysiler 60 °C'de yıkanır; kaşıntı için antihistaminik."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "iustiuyuz",
+   "title": "European guideline for the management of scabies (IUSTI)",
+   "authors": "Salavastru CM, et al.",
+   "journal": "J Eur Acad Dermatol Venereol. 2017;31(8):1248-1253",
+   "year": 2017,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Salavastru+European+guideline+management+scabies+2017"
+  },
+  {
+   "id": "aapbit22",
+   "title": "Head lice (AAP clinical report)",
+   "authors": "Nolt D, et al.",
+   "journal": "Pediatrics. 2022;150(4):e2022059282",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nolt+head+lice+clinical+report+Pediatrics+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Scabies: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=scabies%20treatment"
+  }
+ ]
+}
