@@ -1,0 +1,210 @@
+{
+ "id": "ketamin",
+ "title": "Ketamin",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Green 2011 + ASRA 2018",
+ "summary": [
+  "NMDA reseptör antagonisti; doza göre analjezi, disosiyatif sedasyon veya anestezi sağlar.",
+  "Solunum ve havayolu refleksleri büyük ölçüde korunur; KB ve nabzı genellikle artırır (katekolamin tükenmiş şokta düşürebilir).",
+  "Dozlar: analjezi 0,1-0,3 mg/kg IV; disosiyatif sedasyon 1-1,5 mg/kg IV veya 4-5 mg/kg IM; RSI indüksiyon 1-2 mg/kg IV (şokta 0,5-1 mg/kg).",
+  "Yan etkiler: çıkış reaksiyonu (erişkinde daha sık), kusma, hipersalivasyon, laringospazm (nadir), hipertansiyon.",
+  "Eski bilginin aksine kafa travmasında KİBAS'ı anlamlı artırmaz; kullanılabilir."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Doz hesaplayıcı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ket",
+     "title": "Ketamin dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Analjezi 0,2 mg/kg IV",
+       "expr": "0.2*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Sedasyon 1 mg/kg IV",
+       "expr": "kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Sedasyon 4 mg/kg IM",
+       "expr": "4*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "RSI 1,5 mg/kg IV",
+       "expr": "1.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Ajitasyon 4 mg/kg IM (en çok 500 mg) [T]",
+       "expr": "min(4*kg, 500)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Şok ve yaşlıda indüksiyon dozunu azalt. Obezde yağsız ağırlık kullan."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kontrendikasyon veya dikkat",
+      "Not"
+     ],
+     "rows": [
+      [
+       "< 3 ay",
+       "Havayolu komplikasyonu riski (göreceli)"
+      ],
+      [
+       "Bilinen psikoz",
+       "Kötüleşme"
+      ],
+      [
+       "Kontrolsüz hipertansiyon, AKS, aort diseksiyonu",
+       "Sempatik uyarı"
+      ],
+      [
+       "Aktif üst solunum yolu enfeksiyonu, havayolu girişimi",
+       "Laringospazm"
+      ]
+     ],
+     "refs": [
+      "ketsed",
+      "ketan"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketamin 1962'de fensiklidinin (PCP) daha güvenli bir türevi olarak sentezlendi; Dünya Sağlık Örgütü'nün temel ilaçlar listesindedir ve dünyada en yaygın kullanılan anesteziklerden biridir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,1-0,3 analjezi.",
+      "1-1,5 IV / 4-5 IM sedasyon.",
+      "Havayolu korunur.",
+      "Kafa travmasında kullanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Disosiyatif sedasyonda nistagmus ve gözler açık olabilir.",
+      "Laringospazm tedavisi: çene itme, pozitif basınç, gerekirse süksinilkolin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Analjezik dozu 10-15 dakikada infüzyon olarak vermek disforiyi azaltır.",
+      "Çıkış reaksiyonu için sessiz ortam; gerekirse midazolam 1-2 mg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 kg erkek, omuz çıkığı redüksiyonu için sedasyon gerekiyor; KB 130/80.",
+     "question": "Doz?",
+     "answer": "Ketamin 1-1,5 mg/kg IV (80-120 mg) yavaş, gerekirse 0,5 mg/kg ek; monitör, kapnografi, havayolu malzemesi hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ketsed",
+   "title": "Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update",
+   "authors": "Green SM, et al.",
+   "journal": "Ann Emerg Med. 2011;57(5):449-461",
+   "year": 2011,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Green+clinical+practice+guideline+emergency+department+ketamine+dissociative+sedation+2011+update"
+  },
+  {
+   "id": "ketan",
+   "title": "Consensus guidelines on the use of intravenous ketamine infusions for acute pain management (ASRA, AAPM, ASA)",
+   "authors": "Schwenk ES, et al.",
+   "journal": "Reg Anesth Pain Med. 2018;43(5):456-466",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schwenk+consensus+guidelines+intravenous+ketamine+infusions+acute+pain+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ketamine: Drug information / procedural sedation in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ketamine%20emergency%20department"
+  }
+ ]
+}

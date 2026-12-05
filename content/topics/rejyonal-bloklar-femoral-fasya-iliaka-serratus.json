@@ -1,0 +1,239 @@
+{
+ "id": "rejyonal-bloklar-femoral-fasya-iliaka-serratus",
+ "title": "Rejyonal bloklar (femoral, fasya iliaka, serratus)",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Cochrane 2020 + ASRA LAST",
+ "summary": [
+  "USG eşliğinde bloklar acilde opioid ihtiyacını azaltır; kalça kırığında fasya iliaka, kot kırıklarında serratus anterior plan bloğu.",
+  "Lokal anestezik toksisitesi (LAST): perioral uyuşma, metalik tat, kulak çınlaması, nöbet, aritmi, arrest; tedavi %20 lipid emülsiyonu.",
+  "Toplam dozu önceden hesapla (bupivakain 2 mg/kg, ropivakain 3 mg/kg, lidokain 4,5 mg/kg).",
+  "Her 3-5 mL'de bir aspire et, iğne ucunu her zaman gör, enjeksiyonda direnç olursa dur.",
+  "Kompartman sendromu riski olan ekstremitede (tibia kırığı) bloğu ortopediyle konuş."
+ ],
+ "sections": [
+  {
+   "key": "bloklar",
+   "title": "Bloklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Blok",
+      "Endikasyon",
+      "Hedef",
+      "Hacim (tipik)"
+     ],
+     "rows": [
+      [
+       "Fasya iliaka (suprainguinal)",
+       "Kalça ve femur proksimal kırığı",
+       "Fasya iliaka altı, iliak kas üzeri",
+       "30-40 mL"
+      ],
+      [
+       "Femoral sinir",
+       "Femur cisim kırığı, diz önü",
+       "Femoral arterin lateralinde",
+       "10-20 mL"
+      ],
+      [
+       "Serratus anterior plan",
+       "Kot kırıkları, göğüs duvarı",
+       "Orta aksiller hatta serratus üstü veya altı",
+       "20-30 mL"
+      ],
+      [
+       "Hematom bloğu",
+       "Distal radius kırığı",
+       "Kırık hattı",
+       "10 mL %1 lidokain"
+      ],
+      [
+       "Digital blok",
+       "Parmak",
+       "Parmak tabanı",
+       "2-4 mL"
+      ]
+     ],
+     "refs": [
+      "fibcoch",
+      "serratus"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "last",
+     "title": "Lokal anestezik üst doz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 10,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bupivakain (2 mg/kg, en çok 150 mg)",
+       "expr": "min(2*kg, 150)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Ropivakain (3 mg/kg, en çok 225 mg) [T]",
+       "expr": "min(3*kg, 225)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Lidokain adrenalinsiz (4,5 mg/kg, en çok 300 mg)",
+       "expr": "min(4.5*kg, 300)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Lipid %20 bolus (1,5 mL/kg)",
+       "expr": "1.5*kg",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "LAST: lipid %20 1,5 mL/kg 2-3 dk bolus, sonra 0,25 mL/kg/dk; nöbet için benzodiazepin; arrestte düşük doz adrenalin (≤ 1 µg/kg)."
+    },
+    {
+     "type": "list",
+     "items": [
+      "LAST'ta propofol (kardiyak depresyon) ve vazopressin önerilmez; uzamış CPR gerekebilir."
+     ],
+     "refs": [
+      "last20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lipid emülsiyonunun LAST'taki etkisi 1998'de Guy Weinberg'in sıçan deneyleriyle keşfedildi; lipitin, yağda çözünen lokal anesteziği kalpten 'çekip aldığı' (lipid sink) düşünülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dozu önceden hesapla.",
+      "İğne ucunu gör, aspire et.",
+      "Lipid %20 hazır.",
+      "Kompartman riskini konuş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "LAST'ta erken belirtiler: perioral uyuşma, metalik tat, tinnitus.",
+      "Bupivakain kardiyotoksisitesi lidokainden fazladır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Blok yapacağın her yerde lipid emülsiyonu ve LAST kontrol listesi bulunsun.",
+      "Bloktan önce ve sonra nörolojik muayeneyi kaydet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kot kırıkları olan 70 kg yaşlı hasta, derin solunum yapamıyor, opioide rağmen ağrı 8/10.",
+     "question": "Seçenek?",
+     "answer": "USG eşliğinde serratus anterior plan bloğu (ör. %0,25 bupivakain 25-30 mL, 140 mg sınırının altında), solunum fizyoterapisi; LAST için monitör ve lipid hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fibcoch",
+   "title": "Peripheral nerve blocks for hip fractures",
+   "authors": "Guay J, et al.",
+   "journal": "Cochrane Database Syst Rev. 2020;11:CD001159",
+   "year": 2020,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Guay+peripheral+nerve+blocks+hip+fractures+Cochrane+2020"
+  },
+  {
+   "id": "serratus",
+   "title": "Serratus anterior plane block for rib fractures: systematic review",
+   "authors": "Partyka C, et al. / Lin J, et al.",
+   "journal": "Emerg Med Australas 2021 / derleme",
+   "year": 2021,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=serratus+anterior+plane+block+rib+fractures+emergency+department+systematic+review"
+  },
+  {
+   "id": "last20",
+   "title": "The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity",
+   "authors": "Neal JM, et al.",
+   "journal": "Reg Anesth Pain Med. 2018;43(2):113-123",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Neal+third+ASRA+practice+advisory+local+anesthetic+systemic+toxicity"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of peripheral nerve blocks",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=fascia%20iliaca%20block%20emergency"
+  }
+ ]
+}

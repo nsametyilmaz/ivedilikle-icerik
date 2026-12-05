@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 39,
+ "contentVersion": 40,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3576,91 +3576,166 @@
    "id": "acil-serviste-analjezi-multimodal",
    "title": "Acil serviste analjezi (multimodal)",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ağrıyı ölç (0-10) ve yeniden değerlendir; yetersiz analjezi acilde en sık sorunlardan biridir.",
+   "kind": "topic"
   },
   {
    "id": "ketamin",
    "title": "Ketamin",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "NMDA reseptör antagonisti; doza göre analjezi, disosiyatif sedasyon veya anestezi sağlar.",
+   "kind": "topic"
   },
   {
    "id": "prosedurel-sedasyon",
    "title": "Prosedürel sedasyon",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hazırlık: endikasyon, ASA sınıfı, havayolu değerlendirmesi, onam, açlık durumu (sedasyonu geciktirme nedeni değil, risk değerlendirmesinin parçası).",
+   "kind": "topic"
   },
   {
    "id": "rejyonal-bloklar-femoral-fasya-iliaka-serratus",
    "title": "Rejyonal bloklar (femoral, fasya iliaka, serratus)",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "USG eşliğinde bloklar acilde opioid ihtiyacını azaltır; kalça kırığında fasya iliaka, kot kırıklarında serratus anterior plan bloğu.",
+   "kind": "topic"
   },
   {
    "id": "santral-venoz-kateter",
    "title": "Santral venöz kateter",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Endikasyonlar: vazopresör, periferik yolu olmayan hasta, irritan ilaçlar, hemodiyaliz, transvenöz pace.",
+   "kind": "topic"
   },
   {
    "id": "arteriyel-kateter",
    "title": "Arteriyel kateter",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Endikasyonlar: sürekli KB izlemi (vazopresör, hipertansif acil), sık kan gazı, kardiyak arrest sonrası.",
+   "kind": "topic"
   },
   {
    "id": "intraosseoz-erisim",
-   "title": "Intraosseöz erişim",
+   "title": "İntraosseöz erişim",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Periferik damar yolu hızla açılamayan kritik hastada (arrest, şok) ilk alternatiftir; çocukta ve erişkinde.",
+   "kind": "topic"
   },
   {
    "id": "gogus-tupu",
    "title": "Göğüs tüpü",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Endikasyonlar: tansiyon pnömotoraks (önce dekompresyon), büyük veya semptomatik pnömotoraks, hemotoraks, ampiyem, malign efüzyon.",
+   "kind": "topic"
   },
   {
    "id": "perikardiyosentez",
    "title": "Perikardiyosentez",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kardiyak tamponadda hayat kurtarıcıdır: hipotansiyon, taşikardi, JVD, pulsus paradoksus; EKO'da sağ atriyum ve sağ ventrikül diyastolik kollapsı, dilate VKİ.",
+   "kind": "topic"
   },
   {
    "id": "lomber-ponksiyon",
    "title": "Lomber ponksiyon",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "LP öncesi BT gerektirenler: bilinç bozukluğu, fokal nörolojik bulgu, papil ödemi, yeni nöbet, immünsüpresyon, bilinen SSS lezyonu.",
+   "kind": "topic"
   },
   {
    "id": "parasentez",
    "title": "Parasentez",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Tanısal parasentez: yeni asit, siroz hastasında ateş, karın ağrısı, ensefalopati, AKI veya GİS kanama ile yatış (SBP taraması).",
+   "kind": "topic"
   },
   {
    "id": "torasentez",
    "title": "Torasentez",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Endikasyon: tanı (yeni efüzyon), semptomatik büyük efüzyonun boşaltılması.",
+   "kind": "topic"
   },
   {
    "id": "kardiyoversiyon",
    "title": "Kardiyoversiyon",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Senkronize kardiyoversiyon: nabızlı ve instabil taşiaritmide (hipotansiyon, şok, iskemi, akut KY, bilinç bozukluğu) acil.",
+   "kind": "topic"
   },
   {
    "id": "transkutan-pace",
    "title": "Transkutan pace",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Endikasyon: atropine yanıtsız semptomatik bradikardi (özellikle Mobitz II, tam blok), transvenöz pace'e köprü.",
+   "kind": "topic"
   },
   {
    "id": "artrosentez",
    "title": "Artrosentez",
    "chapter": "analjezi-sedasyon-girisimler",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Akut monoartritte septik artriti dışlamak için en önemli tetkik.",
+   "kind": "topic"
   },
   {
    "id": "efast",
@@ -4664,6 +4739,111 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-artrosentez-v1",
+   "date": "2026-12-05",
+   "topicId": "artrosentez",
+   "title": "Artrosentez eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-transkutan-pace-v1",
+   "date": "2026-12-05",
+   "topicId": "transkutan-pace",
+   "title": "Transkutan pace eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kardiyoversiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "kardiyoversiyon",
+   "title": "Kardiyoversiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-torasentez-v1",
+   "date": "2026-12-05",
+   "topicId": "torasentez",
+   "title": "Torasentez eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-parasentez-v1",
+   "date": "2026-12-05",
+   "topicId": "parasentez",
+   "title": "Parasentez eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-lomber-ponksiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "lomber-ponksiyon",
+   "title": "Lomber ponksiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-perikardiyosentez-v1",
+   "date": "2026-12-05",
+   "topicId": "perikardiyosentez",
+   "title": "Perikardiyosentez eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gogus-tupu-v1",
+   "date": "2026-12-05",
+   "topicId": "gogus-tupu",
+   "title": "Göğüs tüpü eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-intraosseoz-erisim-v1",
+   "date": "2026-12-05",
+   "topicId": "intraosseoz-erisim",
+   "title": "İntraosseöz erişim eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-arteriyel-kateter-v1",
+   "date": "2026-12-05",
+   "topicId": "arteriyel-kateter",
+   "title": "Arteriyel kateter eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-santral-venoz-kateter-v1",
+   "date": "2026-12-05",
+   "topicId": "santral-venoz-kateter",
+   "title": "Santral venöz kateter eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-rejyonal-bloklar-femoral-fasya-iliaka-serratus-v1",
+   "date": "2026-12-05",
+   "topicId": "rejyonal-bloklar-femoral-fasya-iliaka-serratus",
+   "title": "Rejyonal bloklar (femoral, fasya iliaka, serratus) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-prosedurel-sedasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "prosedurel-sedasyon",
+   "title": "Prosedürel sedasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ketamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ketamin",
+   "title": "Ketamin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-acil-serviste-analjezi-multimodal-v1",
+   "date": "2026-12-05",
+   "topicId": "acil-serviste-analjezi-multimodal",
+   "title": "Acil serviste analjezi (multimodal) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-obez-hasta-v1",
    "date": "2026-12-05",

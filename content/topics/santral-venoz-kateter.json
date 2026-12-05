@@ -1,0 +1,171 @@
+{
+ "id": "santral-venoz-kateter",
+ "title": "Santral venöz kateter",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Cochrane 2015 + 3SITES 2015",
+ "summary": [
+  "Endikasyonlar: vazopresör, periferik yolu olmayan hasta, irritan ilaçlar, hemodiyaliz, transvenöz pace.",
+  "İnternal juguler ve femoral girişte USG eşliği komplikasyonları azaltır (Cochrane); subklavyende de USG kullanılabilir.",
+  "Tam steril önlemler: kep, maske, steril önlük, eldiven, büyük örtü; klorheksidin-alkol cilt antisepsisi.",
+  "Seldinger tekniği: iğne, kılavuz tel, dilatör, kateter; teli hiç bırakma.",
+  "Subklavyen giriş enfeksiyon ve tromboz açısından en düşük, pnömotoraks açısından en yüksek risklidir (3SITES)."
+ ],
+ "sections": [
+  {
+   "key": "yer",
+   "title": "Giriş yerleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yer",
+      "Avantaj",
+      "Dezavantaj"
+     ],
+     "rows": [
+      [
+       "İnternal juguler",
+       "USG ile kolay, basılabilir",
+       "Pnömotoraks (az), hasta konforu"
+      ],
+      [
+       "Subklavyen",
+       "Düşük enfeksiyon ve tromboz",
+       "Pnömotoraks, basılamaz kanama"
+      ],
+      [
+       "Femoral",
+       "CPR sırasında, hızlı, pnömotoraks yok",
+       "Daha yüksek enfeksiyon ve tromboz"
+      ]
+     ],
+     "refs": [
+      "3sites",
+      "usgcvc"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yerleşim sonrası: venöz kan rengi/basıncı, USG ile telin vende görülmesi, akciğer grafisi (IJ/subklavyen) veya USG 'kabarcık testi'.",
+      "Arter ponksiyonu fark edilirse dilatasyon yapma; damar cerrahisine danış.",
+      "Komplikasyonlar: arter yaralanması, pnömotoraks, hava embolisi, aritmi, enfeksiyon, tromboz."
+     ],
+     "refs": [
+      "usgcvc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1929'da Werner Forssmann kendi koluna üriner kateter takıp floroskopi eşliğinde kalbine kadar ilerletti ve röntgenini çekti; bu cesur deney ona 1956'da Nobel Ödülü kazandırdı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "USG eşliği.",
+      "Tam steril önlem.",
+      "Teli bırakma.",
+      "Arter ponksiyonunu dilate etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hava embolisini önlemek için IJ ve subklavyen girişte Trendelenburg pozisyonu.",
+      "Kateter ucu ideal olarak süperior vena kava ile sağ atriyum birleşimindedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tel ve kateteri tek tek sayarak set sayımını işlem sonunda yap.",
+      "Mümkünse vazopresörü önce iyi bir periferik yoldan başlat; santral yolu sakin yerleştir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Septik şokta, noradrenalin periferik yoldan başlanmış, yüksek doz gerekiyor; INR 1,8, trombosit 60.000.",
+     "question": "Yer seçimi?",
+     "answer": "USG eşliğinde internal juguler (basılabilir bölge, koagülopati), tam steril önlem; femoral alternatif. Rutin TDP/trombosit gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "usgcvc",
+   "title": "Ultrasound guidance versus anatomical landmarks for internal jugular vein catheterization",
+   "authors": "Brass P, et al.",
+   "journal": "Cochrane Database Syst Rev. 2015;1:CD006962",
+   "year": 2015,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Brass+ultrasound+guidance+versus+anatomical+landmarks+internal+jugular+vein+catheterization+Cochrane"
+  },
+  {
+   "id": "3sites",
+   "title": "Intravascular complications of central venous catheterization by insertion site (3SITES)",
+   "authors": "Parienti JJ, et al.",
+   "journal": "N Engl J Med. 2015;373(13):1220-1229",
+   "year": 2015,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Parienti+intravascular+complications+central+venous+catheterization+insertion+site+NEJM+2015"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Central venous access in adults: General principles",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=central%20venous%20catheter%20ultrasound"
+  }
+ ]
+}

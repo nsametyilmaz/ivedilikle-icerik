@@ -1,0 +1,162 @@
+{
+ "id": "arteriyel-kateter",
+ "title": "Arteriyel kateter",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Scheer 2002 + derlemeler",
+ "summary": [
+  "Endikasyonlar: sürekli KB izlemi (vazopresör, hipertansif acil), sık kan gazı, kardiyak arrest sonrası.",
+  "Radial arter ilk tercih (düşük komplikasyon); femoral alternatif.",
+  "USG eşliği ilk denemede başarıyı artırır.",
+  "Basınç dönüştürücüsü sağ atriyum seviyesinde (flebostatik eksen: 4. interkostal aralık, orta aksiller hat) sıfırlanır.",
+  "Dalga şeklinde aşırı sönümlenme (damping) KB'yi düşük, yetersiz sönümlenme yüksek gösterir; flush testi ile kontrol et."
+ ],
+ "sections": [
+  {
+   "key": "islem",
+   "title": "İşlem",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Pozisyon",
+       "El bileği hafif ekstansiyonda (rulo)"
+      ],
+      [
+       "USG",
+       "Kısa eksende arteri ortala, uzun eksende iğneyi izle"
+      ],
+      [
+       "Teknik",
+       "Kateter-iğne üzerinden veya Seldinger (entegre tel)"
+      ],
+      [
+       "Sabitleme",
+       "Dikiş veya şeffaf örtü; basınç seti bağla, sıfırla"
+      ],
+      [
+       "Komplikasyon",
+       "Tromboz, iskemi, hematom, enfeksiyon, psödoanevrizma"
+      ]
+     ],
+     "refs": [
+      "arter"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Modifiye Allen testinin iskemiyi öngörme değeri zayıftır; rutin kullanımı tartışmalıdır."
+     ],
+     "refs": [
+      "arter"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Stephen Hales 1733'te bir atın boyun arterine cam boru takarak kanın yaklaşık 2,5 metre yükseldiğini gösterdi; bu, invaziv kan basıncı ölçümünün ilk kaydıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Radial önce.",
+      "USG eşliği.",
+      "Flebostatik eksende sıfırla.",
+      "Flush testi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ortalama arter basıncı damping'den en az etkilenen değerdir.",
+      "Dikrotik çentik aort kapağının kapanmasını gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hasta pozisyonu değişince dönüştürücü seviyesini de ayarla.",
+      "Elde soğukluk veya solukluk varsa kateteri hemen çıkar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Septik şokta noradrenalin alan hasta, manşon ölçümleri tutarsız.",
+     "question": "Yaklaşım?",
+     "answer": "USG eşliğinde radial arter kateteri, flebostatik eksende sıfırlama, flush testi; OAB ≥ 65 mmHg hedefiyle titrasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "arter",
+   "title": "Arterial catheterization: review / radial artery cannulation",
+   "authors": "Scheer B, Perel A, Pfeiffer UJ.",
+   "journal": "Crit Care. 2002;6(3):199-204",
+   "year": 2002,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Scheer+Perel+Pfeiffer+arterial+catheters+complications+Crit+Care+2002"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Arterial catheterization techniques for invasive monitoring",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=arterial%20line%20placement"
+  }
+ ]
+}

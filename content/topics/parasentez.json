@@ -1,0 +1,205 @@
+{
+ "id": "parasentez",
+ "title": "Parasentez",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AASLD 2021",
+ "summary": [
+  "Tanısal parasentez: yeni asit, siroz hastasında ateş, karın ağrısı, ensefalopati, AKI veya GİS kanama ile yatış (SBP taraması).",
+  "SBP: asit nötrofil (PMN) ≥ 250/mm³; seftriakson veya sefotaksim + albümin (1. gün 1,5 g/kg, 3. gün 1 g/kg).",
+  "Koagülopati (INR yüksekliği) ve trombositopeni rutin olarak ürün gerektirmez; DİK veya belirgin fibrinoliz istisna.",
+  "Büyük hacimli parasentezde (> 5 L) çekilen her litre için 6-8 g albümin.",
+  "USG ile sol alt kadranda, epigastrik damarların lateralinde; Z-tekniği sızıntıyı azaltır."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Hesaplar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "asit",
+     "title": "SAAG ve albümin",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "sal",
+       "label": "Serum albümin",
+       "unit": "g/dL",
+       "default": 2.8,
+       "min": 0.5,
+       "max": 6,
+       "step": 0.1
+      },
+      {
+       "id": "aal",
+       "label": "Asit albümin",
+       "unit": "g/dL",
+       "default": 0.9,
+       "min": 0,
+       "max": 5,
+       "step": 0.1
+      },
+      {
+       "id": "litre",
+       "label": "Çekilen hacim",
+       "unit": "L",
+       "default": 6,
+       "min": 0,
+       "max": 20,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "SAAG",
+       "expr": "sal - aal",
+       "unit": "g/dL",
+       "decimals": 1
+      },
+      {
+       "label": "Portal hipertansiyon (SAAG ≥ 1,1)",
+       "expr": "sal - aal >= 1.1 ? 1 : 0",
+       "unit": "1 = evet",
+       "decimals": 0
+      },
+      {
+       "label": "Albümin (> 5 L ise 8 g/L)",
+       "expr": "litre > 5 ? 8*litre : 0",
+       "unit": "g",
+       "decimals": 0
+      }
+     ],
+     "note": "SAAG ≥ 1,1: portal hipertansiyon (siroz, KY, Budd-Chiari). < 1,1: peritoneal karsinomatoz, tüberküloz, pankreatit, nefrotik sendrom."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "Neden"
+     ],
+     "rows": [
+      [
+       "Hücre sayımı + ayırıcı",
+       "SBP (PMN ≥ 250)"
+      ],
+      [
+       "Albümin, total protein",
+       "SAAG, sekonder peritonit"
+      ],
+      [
+       "Kültür (kan kültürü şişesine yatak başında)",
+       "Etken"
+      ],
+      [
+       "Glukoz, LDH, amilaz, sitoloji",
+       "Seçilmiş"
+      ]
+     ],
+     "refs": [
+      "aaslda21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Asit sıvısını kan kültürü şişesine yatak başında ekmek kültür pozitifliğini yaklaşık %50'den %80'e çıkarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her siroz yatışında tanısal parasentez.",
+      "PMN ≥ 250 = SBP.",
+      "> 5 L: albümin 6-8 g/L.",
+      "INR rutin düzeltilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "SBP en sık E. coli, Klebsiella ve streptokoklarla.",
+      "Sekonder peritonit: çoklu organizma, glukoz düşük, LDH ve protein yüksek."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İğne giriş yerini USG ile seç; distandü barsak ve damarlardan kaçın.",
+      "Parasentez sonrası sızıntıda tek bir dikiş veya basınçlı pansuman."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Sirozlu hasta, karın ağrısı ve ateş; asit PMN 620/mm³, serum albümin 2,8, asit albümin 0,9.",
+     "question": "Yaklaşım?",
+     "answer": "SAAG 1,9 (portal hipertansiyon), SBP: seftriakson 2 g/gün + albümin 1,5 g/kg (1. gün) ve 1 g/kg (3. gün); kültür sonuçlarını izle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaslda21",
+   "title": "Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 AASLD practice guidance",
+   "authors": "Biggins SW, et al.",
+   "journal": "Hepatology. 2021;74(2):1014-1048",
+   "year": 2021,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Biggins+2021+AASLD+practice+guidance+ascites+spontaneous+bacterial+peritonitis+hepatorenal"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnostic and therapeutic abdominal paracentesis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=paracentesis"
+  }
+ ]
+}

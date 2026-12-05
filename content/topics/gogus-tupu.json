@@ -1,0 +1,167 @@
+{
+ "id": "gogus-tupu",
+ "title": "Göğüs tüpü",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BTS 2023 plevra rehberi",
+ "summary": [
+  "Endikasyonlar: tansiyon pnömotoraks (önce dekompresyon), büyük veya semptomatik pnömotoraks, hemotoraks, ampiyem, malign efüzyon.",
+  "Güvenli üçgen: latissimus dorsi ön kenarı, pektoralis major lateral kenarı ve meme başı seviyesi (5. interkostal aralık) arasında, orta aksiller hat.",
+  "Çoğu pnömotoraks ve sıvıda küçük çaplı (≤ 14 F) Seldinger tüpü yeterli; travmatik hemotoraksta 28-32 F (bazı kanıtlar 14 F'nin de yeterli olabileceğini gösterir) [T].",
+  "Primer spontan pnömotoraksta belirti azsa konservatif izlem veya aspirasyon ilk seçenektir (BTS 2023).",
+  "Travmada masif hemotoraks: ilk drenaj > 1500 mL veya saatte > 200 mL 2-4 saat: torakotomi."
+ ],
+ "sections": [
+  {
+   "key": "islem",
+   "title": "Açık (künt diseksiyon) teknik",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "1",
+       "Pozisyon: kol başın arkasında; güvenli üçgen"
+      ],
+      [
+       "2",
+       "Lokal anestezi (cilt, kot periostu, plevra) ± sistemik analjezi"
+      ],
+      [
+       "3",
+       "Kot üst kenarına paralel 2-3 cm kesi (nörovasküler demet kot alt kenarında)"
+      ],
+      [
+       "4",
+       "Künt diseksiyon, plevrayı delme, parmakla kontrol (yapışıklık, akciğer)"
+      ],
+      [
+       "5",
+       "Tüpü apikal-posteriora yönlendir, sabitle, su altı drenaj"
+      ],
+      [
+       "6",
+       "Akciğer grafisi; dalgalanma ve hava kaçağını kontrol et"
+      ]
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tansiyon pnömotoraksta iğne dekompresyonu erişkinde 4.-5. interkostal aralık orta aksiller hat veya 2. interkostal aralık orta klavikular hat; ardından göğüs tüpü.",
+      "Tüp sonrası hızlı genişleme ödemi: büyük, uzun süreli pnömotoraksta yavaş drenaj."
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kapalı su altı drenaj sistemi 1875'te Hewett tarafından ampiyem için tanımlandı; tek yönlü valf prensibi bugün de aynıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Güvenli üçgen.",
+      "Kotun üst kenarı.",
+      "Çoğuna küçük tüp yeter.",
+      "> 1500 mL: torakotomi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Göğüs tüpü kotun üst kenarından girer (interkostal damarlar alt kenarda).",
+      "Primer spontan pnömotoraks genç, uzun boylu, sigara içen erkeklerde sık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Parmakla plevra içini yoklamadan tüpü sokma; diyafram altına girme riskini azaltır.",
+      "Tüp kenetlenmeden (klemp) taşınmamalı, drenaj şişesi hasta seviyesinin altında tutulmalı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Künt travma, sol hemitoraksta solunum sesi azalmış, eFAST'ta sol plevral sıvı, KB 95/60.",
+     "question": "Yaklaşım?",
+     "answer": "Hemotoraks: sol güvenli üçgenden göğüs tüpü, drenajı ölç (ilk > 1500 mL veya saatte > 200 mL ise torakotomi), kan ürünleri, TXA."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "btspl23",
+   "title": "British Thoracic Society Guideline for pleural disease",
+   "authors": "Roberts ME, et al.",
+   "journal": "Thorax. 2023;78(Suppl 3):s1-s42",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Roberts+British+Thoracic+Society+guideline+pleural+disease+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Placement and management of thoracostomy tubes and catheters in adults and children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=chest%20tube%20insertion"
+  }
+ ]
+}

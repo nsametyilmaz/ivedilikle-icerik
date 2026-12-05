@@ -1,0 +1,175 @@
+{
+ "id": "artrosentez",
+ "title": "Artrosentez",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AFP 2011 + derlemeler",
+ "summary": [
+  "Akut monoartritte septik artriti dışlamak için en önemli tetkik.",
+  "Kontrendikasyon: eklem üzerinde selülit (giriş yolu); antikoagülasyon göreceli.",
+  "Diz: patellanın üst-lateral köşesi veya medial; eklem gerilince sıvı daha kolay gelir; USG eşliği yararlı.",
+  "Sıvı: hücre sayımı ve ayırıcı, Gram boyama, kültür (kan kültürü şişesine), kristal.",
+  "Protez eklem: aspirasyonu ortopedi yapar veya onunla birlikte."
+ ],
+ "sections": [
+  {
+   "key": "sivi",
+   "title": "Sinovyal sıvı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Lökosit (/mm³)",
+      "Nötrofil",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "< 200",
+       "< %25",
+       ""
+      ],
+      [
+       "İnflamatuvar olmayan",
+       "200-2000",
+       "< %25",
+       "Osteoartrit, travma"
+      ],
+      [
+       "İnflamatuvar",
+       "2000-50.000",
+       "> %50",
+       "Gut, psödogut, RA"
+      ],
+      [
+       "Septik",
+       "> 50.000 (genellikle)",
+       "> %90",
+       "Bakteriyel; düşük değer dışlamaz"
+      ],
+      [
+       "Hemartroz",
+       "Kan",
+       "",
+       "Travma, koagülopati"
+      ]
+     ],
+     "refs": [
+      "artro"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lökosit > 50.000/mm³ septik artrit olasılığını belirgin artırır; ancak hastaların bir kısmında daha düşüktür.",
+      "Kristal görülmesi enfeksiyonu dışlamaz."
+     ],
+     "refs": [
+      "artro"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Septik artritte eklem kıkırdağı birkaç gün içinde geri dönüşümsüz hasar görür; bu yüzden şüphede beklemeden aspirasyon ve antibiyotik önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Monoartritte aspirasyon.",
+      "Selülit üzerinden girme.",
+      "Kültür + kristal.",
+      "> 50.000 septik."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Septik artritte en sık etken S. aureus; genç cinsel aktif erişkinde gonokok.",
+      "Kalça septik artriti çocukta acil cerrahi drenaj gerektirir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "USG ile sıvıyı gör ve en yakın, damarsız noktadan gir.",
+      "Büyük efüzyonun boşaltılması ağrıyı da azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında, 2 gündür ateşli ve şiş sağ diz; aspirasyonda bulanık sıvı, lökosit 85.000/mm³, %95 nötrofil.",
+     "question": "Yaklaşım?",
+     "answer": "Septik artrit: kan kültürü, IV antibiyotik (ör. sefazolin veya MRSA riski varsa vankomisin; gonokok şüphesinde seftriakson), ortopedi ile eklem lavajı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "artro",
+   "title": "Arthrocentesis and synovial fluid analysis (review)",
+   "authors": "Courtney P, Doherty M. / Horowitz DL, et al.",
+   "journal": "Best Pract Res Clin Rheumatol 2013 / Am Fam Physician 2011",
+   "year": 2011,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Horowitz+evaluation+acute+monoarthritis+synovial+fluid+Am+Fam+Physician+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Joint aspiration or injection in adults: Technique and indications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=arthrocentesis%20knee"
+  }
+ ]
+}

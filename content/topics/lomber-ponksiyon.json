@@ -1,0 +1,185 @@
+{
+ "id": "lomber-ponksiyon",
+ "title": "Lomber ponksiyon",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Nath 2018 (Lancet) + Hasbun 2001",
+ "summary": [
+  "LP öncesi BT gerektirenler: bilinç bozukluğu, fokal nörolojik bulgu, papil ödemi, yeni nöbet, immünsüpresyon, bilinen SSS lezyonu.",
+  "Bakteriyel menenjit şüphesinde BT veya LP için antibiyotiği geciktirme; önce kan kültürü, deksametazon ve antibiyotik.",
+  "Atravmatik (kalem uçlu) iğne post-dural ponksiyon baş ağrısını belirgin azaltır.",
+  "Antikoagülan ve trombositopenide (genellikle < 40-50.000) spinal hematom riski; kılavuzlara göre bekle veya düzelt [T].",
+  "Açılış basıncı yan yatar pozisyonda ölçülür (normal 10-20 cmH₂O)."
+ ],
+ "sections": [
+  {
+   "key": "bos",
+   "title": "BOS yorumu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tablo",
+      "Hücre",
+      "Protein",
+      "Glukoz (BOS/serum)"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "< 5 lenfosit",
+       "15-45 mg/dL",
+       "> 0,6"
+      ],
+      [
+       "Bakteriyel",
+       "Yüksek, nötrofil",
+       "Yüksek",
+       "< 0,4"
+      ],
+      [
+       "Viral",
+       "Lenfosit",
+       "Normal-hafif yüksek",
+       "Normal"
+      ],
+      [
+       "Tüberküloz, mantar",
+       "Lenfosit",
+       "Çok yüksek",
+       "Düşük"
+      ],
+      [
+       "SAK",
+       "Eritrosit; ksantokromi (≥ 12 saat sonra)",
+       "Yüksek",
+       "Normal"
+      ]
+     ],
+     "refs": [
+      "hasbun"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Travmatik LP'de eritrosit sayısı tüp 1'den tüp 4'e azalır; SAK'ta sabit kalır (güvenilir değil, ksantokromi daha iyi).",
+      "Post-dural ponksiyon baş ağrısı: ayağa kalkınca artar; sıvı, kafein, analjezik; dirençte epidural kan yaması."
+     ],
+     "refs": [
+      "lpigne"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Heinrich Quincke 1891'de LP'yi hidrosefali tedavisi için tanımladı; sonraki yüzyılda iğne ucunun şekli baş ağrısını belirleyen en önemli etken olarak ortaya çıktı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "BT gerekenleri bil.",
+      "Antibiyotiği geciktirme.",
+      "Atravmatik iğne.",
+      "Açılış basıncı yan yatarak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "LP L3-L4 veya L4-L5 aralığından yapılır (krista iliakaların üst hizası L4).",
+      "Ksantokromi SAK'tan en az 12 saat sonra güvenilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Obez hastada USG ile orta hattı ve aralığı işaretle.",
+      "Oturur pozisyon daha kolaydır ama açılış basıncı için yan yatar pozisyon gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında, ateş, baş ağrısı, ense sertliği; bilinç açık, fokal bulgu yok, papil ödemi yok, immünsüpresyon yok.",
+     "question": "BT gerekli mi?",
+     "answer": "Hayır (Hasbun ölçütleri negatif): kan kültürü, deksametazon ve seftriakson (+ gerekirse vankomisin, ampisilin), ardından atravmatik iğneyle LP."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "lpigne",
+   "title": "Atraumatic versus conventional lumbar puncture needles: systematic review and meta-analysis",
+   "authors": "Nath S, et al.",
+   "journal": "Lancet. 2018;391(10126):1197-1204",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nath+atraumatic+versus+conventional+lumbar+puncture+needles+Lancet+2018"
+  },
+  {
+   "id": "hasbun",
+   "title": "Computed tomography of the head before lumbar puncture in adults with suspected meningitis",
+   "authors": "Hasbun R, et al.",
+   "journal": "N Engl J Med. 2001;345(24):1727-1733",
+   "year": 2001,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hasbun+computed+tomography+head+before+lumbar+puncture+meningitis+NEJM+2001"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Lumbar puncture: Technique, contraindications, and complications in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lumbar%20puncture%20technique"
+  }
+ ]
+}

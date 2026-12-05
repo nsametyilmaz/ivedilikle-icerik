@@ -1,0 +1,234 @@
+{
+ "id": "torasentez",
+ "title": "Torasentez",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BTS 2023 + Light ölçütleri",
+ "summary": [
+  "Endikasyon: tanı (yeni efüzyon), semptomatik büyük efüzyonun boşaltılması.",
+  "USG eşliğinde yap (pnömotoraks ve organ yaralanması azalır).",
+  "Tek seferde 1-1,5 L'den fazla boşaltma veya göğüs ağrısı, öksürük olursa dur (yeniden genişleme ödemi).",
+  "Light ölçütleriyle transüda-eksüda ayrımı yapılır.",
+  "Ampiyem veya pH < 7,2 parapnömonik efüzyonda göğüs tüpü."
+ ],
+ "sections": [
+  {
+   "key": "light",
+   "title": "Light ölçütleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "light",
+     "title": "Light ölçütleri",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "pp",
+       "label": "Plevra sıvısı protein",
+       "unit": "g/dL",
+       "default": 4,
+       "min": 0,
+       "max": 10,
+       "step": 0.1
+      },
+      {
+       "id": "sp",
+       "label": "Serum protein",
+       "unit": "g/dL",
+       "default": 6.5,
+       "min": 2,
+       "max": 12,
+       "step": 0.1
+      },
+      {
+       "id": "pl",
+       "label": "Plevra sıvısı LDH",
+       "unit": "U/L",
+       "default": 300,
+       "min": 0,
+       "max": 5000,
+       "step": 1
+      },
+      {
+       "id": "sl",
+       "label": "Serum LDH",
+       "unit": "U/L",
+       "default": 250,
+       "min": 50,
+       "max": 5000,
+       "step": 1
+      },
+      {
+       "id": "ul",
+       "label": "Serum LDH üst sınırı",
+       "unit": "U/L",
+       "default": 250,
+       "min": 100,
+       "max": 500,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Protein oranı",
+       "expr": "pp/sp",
+       "unit": "",
+       "decimals": 2
+      },
+      {
+       "label": "LDH oranı",
+       "expr": "pl/sl",
+       "unit": "",
+       "decimals": 2
+      },
+      {
+       "label": "Eksüda (1 = evet)",
+       "expr": "((pp/sp > 0.5 ? 1 : 0) + (pl/sl > 0.6 ? 1 : 0) + (pl > 0.67*ul ? 1 : 0)) > 0 ? 1 : 0",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Herhangi biri pozitifse eksüda. Diüretik alan KY hastasında yanlış eksüda olabilir: serum-plevra albümin farkı > 1,2 g/dL transüdayı destekler."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Transüda",
+      "Eksüda"
+     ],
+     "rows": [
+      [
+       "Kalp yetmezliği",
+       "Parapnömonik, ampiyem"
+      ],
+      [
+       "Siroz (hepatik hidrotoraks)",
+       "Malignite"
+      ],
+      [
+       "Nefrotik sendrom",
+       "Tüberküloz"
+      ],
+      [
+       "Hipoalbüminemi",
+       "PE, pankreatit, otoimmün"
+      ]
+     ],
+     "refs": [
+      "light",
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Richard Light'ın 1972'de tanımladığı ölçütler 50 yıldır neredeyse değişmeden kullanılıyor; duyarlılığı yaklaşık %98, ama özgüllüğü daha düşük."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "USG eşliği.",
+      "1-1,5 L'de dur.",
+      "Light ölçütleri.",
+      "pH < 7,2: tüp."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hepatik hidrotoraks en sık sağ taraftadır.",
+      "Tüberküloz efüzyonunda ADA yüksek ve lenfosit baskın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hasta oturur, öne eğik, kollar masaya dayalı; arka aksiller hatta kotun üst kenarından gir.",
+      "Kan gazı şırıngasına sıvı alıp pH ölç (havayla temas etmeden)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Pnömoni ile yatan hasta, sağ efüzyon; plevra pH 7,05, glukoz 30 mg/dL, Gram boyamada bakteri.",
+     "question": "Yaklaşım?",
+     "answer": "Komplike parapnömonik efüzyon / ampiyem: göğüs tüpü drenajı, antibiyotik, göğüs hastalıkları; gerekirse intraplevral fibrinolitik + DNaz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "light",
+   "title": "Pleural effusions: the diagnostic separation of transudates and exudates",
+   "authors": "Light RW, et al.",
+   "journal": "Ann Intern Med. 1972;77(4):507-513",
+   "year": 1972,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Light+pleural+effusions+diagnostic+separation+transudates+exudates+1972"
+  },
+  {
+   "id": "btspl23",
+   "title": "British Thoracic Society Guideline for pleural disease",
+   "authors": "Roberts ME, et al.",
+   "journal": "Thorax. 2023;78(Suppl 3):s1-s42",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Roberts+British+Thoracic+Society+guideline+pleural+disease+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Thoracentesis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=thoracentesis%20Light%20criteria"
+  }
+ ]
+}

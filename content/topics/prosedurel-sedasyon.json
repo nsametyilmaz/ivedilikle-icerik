@@ -1,0 +1,203 @@
+{
+ "id": "prosedurel-sedasyon",
+ "title": "Prosedürel sedasyon",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP 2014 + çok disiplinli konsensus 2019",
+ "summary": [
+  "Hazırlık: endikasyon, ASA sınıfı, havayolu değerlendirmesi, onam, açlık durumu (sedasyonu geciktirme nedeni değil, risk değerlendirmesinin parçası).",
+  "Ekip: sedasyonu yapan ve işlemi yapan ayrı kişi olmalı; monitör (SpO₂, EKG, KB, kapnografi), O₂, aspiratör, havayolu malzemesi, antidotlar.",
+  "Kapnografi hipoventilasyonu SpO₂ düşmeden önce gösterir.",
+  "İlaç seçimi işleme göre: kısa ağrılı işlem için propofol ± fentanil, ketamin, ketofol; anksiyolizde midazolam.",
+  "Taburculuk: bazal bilinç, stabil vital bulgular, sıvı alabilme; refakatçi ve yazılı öneriler."
+ ],
+ "sections": [
+  {
+   "key": "ilac",
+   "title": "İlaçlar (erişkin)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Propofol",
+       "0,5-1 mg/kg IV, sonra 0,25-0,5 mg/kg",
+       "Analjezi yok, hipotansiyon, apne; hızlı derlenme"
+      ],
+      [
+       "Ketamin",
+       "1-1,5 mg/kg IV",
+       "Havayolu refleksleri korunur"
+      ],
+      [
+       "Ketofol",
+       "Ketamin + propofol 0,5 + 0,5 mg/kg",
+       "Hemodinamik denge"
+      ],
+      [
+       "Etomidat",
+       "0,1-0,15 mg/kg IV",
+       "Miyoklonus, hemodinamik stabil"
+      ],
+      [
+       "Midazolam + fentanil",
+       "Midazolam 0,02-0,05 mg/kg + fentanil 1 µg/kg",
+       "Titre et; antidotları var"
+      ],
+      [
+       "Nalokson / flumazenil",
+       "0,04-0,4 mg / 0,2 mg",
+       "Flumazenil kronik benzodiazepin kullananda nöbet yapabilir"
+      ]
+     ],
+     "refs": [
+      "icaps20",
+      "ketsed"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "ASA",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "I",
+       "Sağlıklı"
+      ],
+      [
+       "II",
+       "Hafif sistemik hastalık"
+      ],
+      [
+       "III",
+       "Ciddi sistemik hastalık"
+      ],
+      [
+       "IV",
+       "Yaşamı sürekli tehdit eden hastalık"
+      ]
+     ],
+     "refs": [
+      "icaps20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil serviste prosedürel sedasyon sırasında ciddi advers olay (aspirasyon, entübasyon, ölüm) binde birin altındadır; olayların büyük kısmı geçici desatürasyondur ve basit havayolu manevralarıyla düzelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ayrı kişi sedasyon yapar.",
+      "Kapnografi.",
+      "Açlık kural değil.",
+      "Antidotlar hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sedasyon derinlikleri: minimal (anksiyoliz), orta, derin, genel anestezi.",
+      "Propofol yumurta veya soya alerjisinde kontrendike değildir (güncel kanıt)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İşlem öncesi 'kontrol listesi' oku: kim ne yapacak, malzeme tam mı?",
+      "Yaşlıda propofolü yarı dozla ve yavaş titre et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında, 80 kg, ASA II; atriyal flutter için elektif kardiyoversiyon.",
+     "question": "Sedasyon?",
+     "answer": "Propofol 0,5 mg/kg (40 mg) yavaş, gerekirse 20 mg ek veya etomidat 0,1 mg/kg; kapnografi, O₂, havayolu malzemesi hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "icaps20",
+   "title": "Unscheduled procedural sedation: a multidisciplinary consensus practice guideline (fasting)",
+   "authors": "Green SM, et al.",
+   "journal": "Ann Emerg Med. 2019;73(5):e51-e65",
+   "year": 2019,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Green+unscheduled+procedural+sedation+multidisciplinary+consensus+practice+guideline+2019"
+  },
+  {
+   "id": "ketsed",
+   "title": "Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update",
+   "authors": "Green SM, et al.",
+   "journal": "Ann Emerg Med. 2011;57(5):449-461",
+   "year": 2011,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Green+clinical+practice+guideline+emergency+department+ketamine+dissociative+sedation+2011+update"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Procedural sedation in adults in the emergency department: General considerations, preparation, monitoring, and mitigating complications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=procedural%20sedation%20adults"
+  }
+ ]
+}

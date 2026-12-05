@@ -1,0 +1,170 @@
+{
+ "id": "intraosseoz-erisim",
+ "title": "İntraosseöz erişim",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 + Petitpas 2016",
+ "summary": [
+  "Periferik damar yolu hızla açılamayan kritik hastada (arrest, şok) ilk alternatiftir; çocukta ve erişkinde.",
+  "Yerleşim yerleri: proksimal humerus (erişkinde yüksek akım), proksimal tibia (tibial tüberozitenin 2 cm medial ve 1 cm distali; çocukta 1-2 cm altı), distal tibia, distal femur (bebek).",
+  "Tüm resüsitasyon ilaçları, kan ürünleri ve sıvılar verilebilir; akım için basınçlı torba.",
+  "Bilinçli hastada infüzyon ağrılıdır: önce 40 mg (çocukta 0,5 mg/kg) %2 lidokain yavaşça, 60 sn bekle.",
+  "Kontrendikasyon: o kemikte kırık, önceki İO denemesi, enfeksiyon, protez; 24 saatten uzun bırakma."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Yer ve iğne",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yer",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Proksimal humerus",
+       "Kol iç rotasyonda, el göbek üzerinde; büyük tüberkül; uzun iğne (45 mm)"
+      ],
+      [
+       "Proksimal tibia",
+       "Kolay, en sık; erişkinde 25 mm, obezde 45 mm"
+      ],
+      [
+       "Distal tibia",
+       "Medial malleolün 2 cm proksimali"
+      ],
+      [
+       "Distal femur",
+       "Bebekte; patella 1-2 cm proksimali, orta hat"
+      ]
+     ],
+     "refs": [
+      "io",
+      "erc25pls"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Doğru yerleşim: iğne kendiliğinden dik durur, aspirasyonda kemik iliği (gelmeyebilir), serbest flush, ekstravazasyon yok.",
+      "Komplikasyon: ekstravazasyon ve kompartman sendromu (nadir), osteomiyelit."
+     ],
+     "refs": [
+      "io"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İO yol ilk kez 1920'lerde tarif edildi ve İkinci Dünya Savaşı'nda yaygın kullanıldı; sonra unutulup 1980'lerde pediatrik resüsitasyonla yeniden keşfedildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Damar yolu yoksa hemen İO.",
+      "Humerus yüksek akım.",
+      "Bilinçliye lidokain.",
+      "24 saatten fazla değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İO yoldan verilen ilaçların etkisi IV ile benzerdir.",
+      "Kırık kemiğe İO yapılmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İO hattını sık kontrol et; bacak şişiyorsa infüzyonu durdur.",
+      "Kemik iliği aspiratı glukoz ve kan grubu için kullanılabilir (laboratuvara bildir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kardiyak arrestte obez hasta, iki deneme sonrası damar yolu yok.",
+     "question": "Yaklaşım?",
+     "answer": "Proksimal humerusa 45 mm iğneyle İO, flush, adrenalin; basınçlı torba ile sıvı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "io",
+   "title": "Intraosseous vascular access in adults: review / ERC",
+   "authors": "Petitpas F, et al.",
+   "journal": "Crit Care. 2016;20:102",
+   "year": 2016,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Petitpas+use+of+intra-osseous+access+in+adults+systematic+review+Crit+Care+2016"
+  },
+  {
+   "id": "erc25pls",
+   "title": "European Resuscitation Council Guidelines 2025: Paediatric Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cprguidelines.eu/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Intraosseous infusion",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=intraosseous%20access%20adult"
+  }
+ ]
+}

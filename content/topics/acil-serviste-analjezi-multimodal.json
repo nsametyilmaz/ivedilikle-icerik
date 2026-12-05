@@ -1,0 +1,235 @@
+{
+ "id": "acil-serviste-analjezi-multimodal",
+ "title": "Acil serviste analjezi (multimodal)",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP 2020 opioid politikası + Chang 2017",
+ "summary": [
+  "Ağrıyı ölç (0-10) ve yeniden değerlendir; yetersiz analjezi acilde en sık sorunlardan biridir.",
+  "Multimodal: parasetamol + NSAİİ temeldir; çoğu kas-iskelet ağrısında opioid kadar etkili (Chang 2017).",
+  "Opioid gerekiyorsa en düşük etkili doz, kısa süre; taburculukta 3 günden az reçete.",
+  "Alternatifler: düşük doz ketamin (0,1-0,3 mg/kg IV, 10-15 dk'da), rejyonal blok, IV lidokain (renal kolik, seçilmiş), topikal NSAİİ, sıcak-soğuk uygulama.",
+  "Özel gruplar: yaşlıda NSAİİ ve opioid dikkatli; böbrek yetmezliğinde morfinden kaçın (metabolit birikimi)."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Basamaklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Erişkin doz",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Parasetamol",
+       "1 g oral/IV, 6 saatte bir (en çok 4 g/gün; KC hastalığı, < 50 kg: 15 mg/kg)",
+       "Karaciğer"
+      ],
+      [
+       "İbuprofen",
+       "400 mg oral (400 mg üstünde analjezik tavan)",
+       "GİS, böbrek, KY"
+      ],
+      [
+       "Ketorolak",
+       "10-15 mg IV/IM (tavan etkisi; 30 mg ek yarar sağlamaz)",
+       "GİS, böbrek"
+      ],
+      [
+       "Morfin",
+       "0,05-0,1 mg/kg IV, titre",
+       "Hipotansiyon, böbrek yetmezliği"
+      ],
+      [
+       "Fentanil",
+       "1 µg/kg IV veya 1,5 µg/kg intranazal",
+       "Hızlı, hemodinamik stabil"
+      ],
+      [
+       "Ketamin (subdisosiyatif)",
+       "0,1-0,3 mg/kg IV yavaş",
+       "Disfori; psikozda kaçın"
+      ],
+      [
+       "Lidokain IV",
+       "1,5 mg/kg 10 dk (en çok 200 mg) [T]",
+       "Aritmi, KC; seçilmiş hasta"
+      ]
+     ],
+     "refs": [
+      "acepopi20",
+      "chang17",
+      "ketan"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "analjezi",
+     "title": "Ağırlığa göre analjezik dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Morfin 0,1 mg/kg",
+       "expr": "0.1*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Fentanil 1 µg/kg",
+       "expr": "kg",
+       "unit": "µg",
+       "decimals": 0
+      },
+      {
+       "label": "Ketamin 0,3 mg/kg",
+       "expr": "0.3*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Parasetamol (< 50 kg ise 15 mg/kg)",
+       "expr": "kg < 50 ? 15*kg : 1000",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Yaşlı ve kırılgan hastada başlangıç dozlarını yarıya indir ve titre et."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketorolakın analjezik etkisi 10 mg'da tavan yapar; 30 mg aynı ağrı kontrolünü sağlar ama daha fazla yan etki riski taşır. 'Daha çok her zaman daha iyi' değildir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrıyı ölç ve tekrar ölç.",
+      "Parasetamol + NSAİİ temel.",
+      "Opioid: düşük doz, kısa süre.",
+      "Ketamin ve blok alternatif."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Renal kolikte NSAİİ opioidlerden daha etkili veya eşittir.",
+      "Böbrek yetmezliğinde morfin-6-glukuronid birikir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Triyajda ağrı kesiciyi erken başlatan protokoller hastanın memnuniyetini ve bekleme deneyimini iyileştirir.",
+      "Taburcu ederken ağrı kesicinin nasıl ve ne kadar alınacağını yazılı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, ayak bileği burkulması, ağrı 8/10, 70 kg, alerji yok.",
+     "question": "Analjezi?",
+     "answer": "Parasetamol 1 g + ibuprofen 400 mg oral, buz ve elevasyon; 30-60 dk sonra yeniden değerlendir; gerekirse kısa etkili opioid değil önce fonksiyonel destek ve tekrar NSAİİ."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepopi20",
+   "title": "Clinical policy: critical issues related to opioids in adult patients presenting to the emergency department",
+   "authors": "Hatten BW, et al. (ACEP)",
+   "journal": "Ann Emerg Med. 2020;76(3):e13-e39",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hatten+ACEP+clinical+policy+opioids+adult+emergency+department+2020"
+  },
+  {
+   "id": "chang17",
+   "title": "Effect of a single dose of oral opioid and nonopioid analgesics on acute extremity pain in the emergency department: RCT",
+   "authors": "Chang AK, et al.",
+   "journal": "JAMA. 2017;318(17):1661-1667",
+   "year": 2017,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chang+single+dose+oral+opioid+nonopioid+analgesics+acute+extremity+pain+JAMA+2017"
+  },
+  {
+   "id": "ketan",
+   "title": "Consensus guidelines on the use of intravenous ketamine infusions for acute pain management (ASRA, AAPM, ASA)",
+   "authors": "Schwenk ES, et al.",
+   "journal": "Reg Anesth Pain Med. 2018;43(5):456-466",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schwenk+consensus+guidelines+intravenous+ketamine+infusions+acute+pain+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of acute pain in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20department%20analgesia%20multimodal"
+  }
+ ]
+}

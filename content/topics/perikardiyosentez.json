@@ -1,0 +1,157 @@
+{
+ "id": "perikardiyosentez",
+ "title": "Perikardiyosentez",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2025 perikardit rehberi",
+ "summary": [
+  "Kardiyak tamponadda hayat kurtarıcıdır: hipotansiyon, taşikardi, JVD, pulsus paradoksus; EKO'da sağ atriyum ve sağ ventrikül diyastolik kollapsı, dilate VKİ.",
+  "Travmatik tamponadda tercih cerrahi (torakotomi veya sternotomi); perikardiyosentez geçici köprü olabilir.",
+  "Aort diseksiyonuna bağlı tamponadda perikardiyosentezden kaçın (kanamayı artırır), acil cerrahi.",
+  "USG eşliğinde, en çok sıvının ve en kısa mesafenin olduğu nokta seçilir (subksifoid, apikal veya parasternal).",
+  "Az miktarda sıvı (50-100 mL) bile hemodinamiyi belirgin düzeltebilir; pigtail kateter bırakılabilir."
+ ],
+ "sections": [
+  {
+   "key": "islem",
+   "title": "USG eşliğinde perikardiyosentez",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Pozisyon",
+       "Baş 30-45° yukarı"
+      ],
+      [
+       "Yer",
+       "USG ile en büyük sıvı cebi; karaciğer veya akciğer yolu üzerinde olmamalı"
+      ],
+      [
+       "Parasternal yaklaşım",
+       "İnternal torasik arterden kaçınmak için sternumdan 3-5 cm lateral"
+      ],
+      [
+       "Subksifoid",
+       "Ksifoid altından sol omuza doğru, 30-45° açıyla"
+      ],
+      [
+       "Doğrulama",
+       "Çalkalanmış SF enjeksiyonu ile perikardda kabarcık görülmesi"
+      ],
+      [
+       "Sonra",
+       "Pigtail kateter, sıvı analizi, kardiyoloji"
+      ]
+     ],
+     "refs": [
+      "escperi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Beck üçlüsü (hipotansiyon, JVD, boğuk kalp sesleri) 1935'te tanımlandı; ancak gerçek hastaların az bir kısmında üçü birlikte bulunur. Bugün tanının anahtarı POCUS'tur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tamponad: EKO ile tanı.",
+      "USG eşliğinde.",
+      "Travma ve diseksiyonda cerrahi.",
+      "Az sıvı, büyük fark."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Pulsus paradoksus: inspirasyonda sistolik KB'de > 10 mmHg düşüş.",
+      "Elektriksel alternans büyük perikard sıvısında görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tamponadlı hastada entübasyon ve pozitif basınçlı ventilasyon arreste yol açabilir; önce drenaj.",
+      "Sıvı bolusu (500 mL) perikardiyosentez hazırlanırken geçici yarar sağlayabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Akciğer kanserli hasta, dispne ve hipotansiyon (80/50), JVD; POCUS'ta büyük perikard sıvısı ve sağ ventrikül diyastolik kollapsı.",
+     "question": "Yaklaşım?",
+     "answer": "Malign tamponad: sıvı bolusu, USG eşliğinde perikardiyosentez (pigtail), sıvı analizi ve sitoloji, kardiyoloji; entübasyondan kaçın."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "escperi",
+   "title": "ESC Guidelines for the management of myocarditis and pericarditis",
+   "authors": "European Society of Cardiology",
+   "journal": "Eur Heart J. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=2025+ESC+guidelines+management+myocarditis+pericarditis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency pericardiocentesis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pericardiocentesis%20ultrasound%20guided"
+  }
+ ]
+}
