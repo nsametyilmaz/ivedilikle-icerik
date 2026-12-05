@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2822,71 +2822,111 @@
    "id": "ilac-amiodaron",
    "title": "Amiodaron",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Sınıf III antiaritmik (ayrıca sodyum kanal, beta ve kalsiyum kanal blokajı)."
   },
   {
    "id": "ilac-atropin",
    "title": "Atropin",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Muskarinik antagonist: vagal etkiyi kaldırır, kalp hızını ve AV iletimi artırır."
   },
   {
    "id": "ilac-adenozin",
    "title": "Adenozin",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "AV düğümde geçici blok: AV düğüm bağımlı reentran SVT'yi sonlandırır, atriyal flutter ve taşikardilerde tanıya yardım eder."
   },
   {
    "id": "ilac-noradrenalin",
-   "title": "Noradrenalin",
+   "title": "Noradrenalin (norepinefrin)",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Başlıca alfa-1, daha az beta-1 agonist: vazokonstriksiyon, hafif inotropi."
   },
   {
    "id": "ilac-dopamin",
    "title": "Dopamin",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Doza bağlı etki: düşük dozda dopaminerjik, orta dozda beta-1, yüksek dozda alfa-1."
   },
   {
    "id": "ilac-dobutamin",
    "title": "Dobutamin",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Beta-1 baskın inotrop (beta-2 vazodilatasyon): kardiyak debiyi artırır."
   },
   {
    "id": "ilac-vazopressin",
    "title": "Vazopressin",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "V1 reseptörü üzerinden katekolaminden bağımsız vazokonstriksiyon."
   },
   {
    "id": "ilac-kalsiyum-glukonat-klorur",
-   "title": "Kalsiyum (glukonat/klorür)",
+   "title": "Kalsiyum glukonat ve kalsiyum klorür",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kalsiyum klorür %10, glukonat %10'dan yaklaşık 3 kat fazla elemental kalsiyum içerir."
   },
   {
    "id": "ilac-sodyum-bikarbonat",
    "title": "Sodyum bikarbonat",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "%8,4 çözelti 1 mEq/mL; %4,2 çözelti 0,5 mEq/mL (çocuk ve periferik yol için)."
   },
   {
    "id": "ilac-magnezyum-sulfat",
    "title": "Magnezyum sülfat",
    "chapter": "ilac-resusitasyon-vazoaktif",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Torsades de pointes'in ilk tedavisi: 1-2 g IV (arrestte hızlı, nabız varsa 5-15 dakikada)."
   },
   {
    "id": "ilac-ketamin",
@@ -3373,6 +3413,76 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-magnezyum-sulfat-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-magnezyum-sulfat",
+   "title": "Magnezyum sülfat eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-sodyum-bikarbonat-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-sodyum-bikarbonat",
+   "title": "Sodyum bikarbonat eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-kalsiyum-glukonat-klorur-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-kalsiyum-glukonat-klorur",
+   "title": "Kalsiyum glukonat ve kalsiyum klorür eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-vazopressin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-vazopressin",
+   "title": "Vazopressin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-dobutamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-dobutamin",
+   "title": "Dobutamin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-dopamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-dopamin",
+   "title": "Dopamin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-noradrenalin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-noradrenalin",
+   "title": "Noradrenalin (norepinefrin) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-adenozin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-adenozin",
+   "title": "Adenozin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-atropin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-atropin",
+   "title": "Atropin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-amiodaron-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-amiodaron",
+   "title": "Amiodaron eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-antidot-listesi-v1",
    "date": "2026-12-05",

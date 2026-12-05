@@ -148,3 +148,29 @@ def degisiklik(*changes):
 def K(id, title, authors, journal, year, type, license, url):
     return {"id": id, "title": title, "authors": authors, "journal": journal, "year": year,
             "type": type, "license": license, "url": url}
+
+
+NOT_ILAC = "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır."
+
+
+def ilac(id, title, chapter, ana, ozet, kaynaklar, dozlar, refs=(), hesap=(), fk=(), hazirlama=(),
+         kontr=(), yan=(), etk=(), ent=(), hat=(), sin=(), pra=(), vk=None, ek=(), notu="İlk sürüm (taslak)."):
+    """İlaç kartı. dozlar: [(endikasyon, erişkin, çocuk)], fk: [(özellik, değer)], etk: [(ilaç, sonuç)],
+    vk: (başlık, metin, soru, cevap)."""
+    bol = [B("endikasyon", "Endikasyon ve dozlar", 3,
+             tb(["Endikasyon", "Erişkin", "Çocuk"], *[list(r) for r in dozlar], refs=refs), *hesap)]
+    if fk:
+        bol.append(B("farmakoloji", "Etki ve farmakoloji", 1, tb(["Özellik", "Değer"], *[list(r) for r in fk], refs=refs)))
+    bol.extend(ek)
+    if hazirlama:
+        bol.append(B("hazirlama", "Hazırlama", 2, *hazirlama))
+    if kontr:
+        bol.append(B("kontrendikasyon", "Kontrendikasyonlar ve dikkat", 1, li(*kontr, refs=refs)))
+    if yan:
+        bol.append(B("yanetki", "Yan etkiler", 1, li(*yan, refs=refs)))
+    if etk:
+        bol.append(B("etkilesim", "Etkileşimler", 1, tb(["İlaç", "Sonuç"], *[list(r) for r in etk], refs=refs)))
+    bol += [enteresan(*ent), hatirlatma(*hat), sinav(*sin), pratik(*pra)]
+    if vk:
+        bol.append(vakalar(vaka(*vk)))
+    return konu(id, title, chapter, ana, ozet, bol, kaynaklar, notu=notu, kind="drug", reviewNote=NOT_ILAC)

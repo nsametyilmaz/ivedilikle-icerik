@@ -1,0 +1,431 @@
+{
+ "id": "ilac-noradrenalin",
+ "title": "Noradrenalin (norepinefrin)",
+ "kind": "drug",
+ "chapter": "ilac-resusitasyon-vazoaktif",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "SSC 2026",
+ "summary": [
+  "Başlıca alfa-1, daha az beta-1 agonist: vazokonstriksiyon, hafif inotropi.",
+  "Septik şokta ilk tercih vazopressör; hedef OAB ≥ 65 mmHg (≥ 65 yaşta 60-65).",
+  "Doz 0,05-0,5 µg/kg/dk (gerekirse daha yüksek); santral yol beklenirken periferik büyük damardan başlanabilir.",
+  "Türkiye'de ampul içeriği baz veya tartrat olarak yazılabilir: etiketi dikkatle oku [T]."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Septik ve vazodilatör şok",
+       "0,05-0,5 µg/kg/dk (veya 2-30 µg/dk); refrakterde daha yüksek",
+       "0,05-1 µg/kg/dk [T]"
+      ],
+      [
+       "Kardiyojenik şok (hipotansiyon)",
+       "Aynı; inotropla birlikte",
+       "Aynı"
+      ],
+      [
+       "Geçici hipotansiyon (push-dose)",
+       "Önerilmez; adrenalin veya fenilefrin tercih [T]",
+       "-"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ne-inf",
+     "title": "İnfüzyon hızı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 0.1,
+       "min": 0.01,
+       "max": 2,
+       "step": 0.01
+      },
+      {
+       "id": "mg",
+       "label": "İlaç miktarı",
+       "unit": "mg",
+       "default": 4,
+       "min": 0.5,
+       "max": 2000,
+       "step": 0.5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 10,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "4 mg / 250 mL = 16 µg/mL. Konsantrasyonu kurum protokolüne göre gir."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "1-2 dakika"
+      ],
+      [
+       "Süre",
+       "Kesildikten 1-2 dakika sonra etkisi geçer"
+      ],
+      [
+       "Titrasyon",
+       "5-15 dakikada bir"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "Yaklaşık 14 mL/saat.",
+     "text": "Örnek: septik şok",
+     "steps": [
+      "7",
+      "5",
+      " ",
+      "k",
+      "g",
+      " ",
+      "h",
+      "a",
+      "s",
+      "t",
+      "a",
+      ",",
+      " ",
+      "8",
+      " ",
+      "m",
+      "g",
+      " ",
+      "n",
+      "o",
+      "r",
+      "a",
+      "d",
+      "r",
+      "e",
+      "n",
+      "a",
+      "l",
+      "i",
+      "n",
+      " ",
+      "2",
+      "5",
+      "0",
+      " ",
+      "m",
+      "L",
+      " ",
+      "%",
+      "5",
+      " ",
+      "d",
+      "e",
+      "k",
+      "s",
+      "t",
+      "r",
+      "o",
+      "z",
+      " ",
+      "i",
+      "ç",
+      "i",
+      "n",
+      "d",
+      "e",
+      " ",
+      "(",
+      "3",
+      "2",
+      " ",
+      "µ",
+      "g",
+      "/",
+      "m",
+      "L",
+      ")",
+      ",",
+      " ",
+      "h",
+      "e",
+      "d",
+      "e",
+      "f",
+      " ",
+      "0",
+      ",",
+      "1",
+      " ",
+      "µ",
+      "g",
+      "/",
+      "k",
+      "g",
+      "/",
+      "d",
+      "k",
+      "."
+     ],
+     "result": [
+      "0,1 x 75 = 7,5 µg/dk",
+      "7,5 x 60 = 450 µg/saat",
+      "450 / 32 = 14 mL/saat"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Periferik kullanım: antekübital veya daha proksimal büyük damar, ekstravazasyon için sık kontrol; kısa süreli (ör. < 24 saat) [T].",
+      "Ekstravazasyonda: infüzyonu durdur, fentolamin 5-10 mg / 10 mL SF ile bölgeye infiltre et (yoksa topikal nitrogliserin)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Düzeltilmemiş hipovolemi (önce sıvı ama vazopressörü geciktirme).",
+      "Mezenterik veya periferik vasküler tromboz (göreceli).",
+      "Halotan veya siklopropan anestezisi (aritmi)."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Periferik iskemi, ekstravazasyonda doku nekrozu.",
+      "Bradikardi (refleks) veya taşiaritmi.",
+      "Aşırı vazokonstriksiyonla organ hipoperfüzyonu."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "MAO inhibitörleri, TCA, linezolid",
+       "Hipertansif kriz riski"
+      ],
+      [
+       "Beta-blokerler",
+       "İnotropik yanıt azalır"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SSC artık vazopressörü 'santral kateter takılana kadar beklemek' yerine periferik yoldan erken başlamayı öneriyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Noradrenalin ile dopamini karşılaştıran SOAP II çalışmasında mortalite farkı yoktu ama dopamin grubunda aritmi belirgin fazlaydı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Septik şokta ilk vazopressör.",
+      "Hedef OAB 65.",
+      "Periferik başlayabilirsin.",
+      "Etiketteki baz/tartratı kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "0,25-0,5 µg/kg/dk noradrenaline rağmen hipotansiyonda vazopressin eklenir (SSC).",
+      "Noradrenalinin etkisi baskın olarak alfa-1'dir; kalp hızını genellikle belirgin artırmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnfüzyon setini başka ilaçlarla paylaşma; bolus yıkama sırasında ani doz artışı olur.",
+      "Arteriyel kateter takılana kadar 2-5 dakikada bir manuel tansiyon ölç."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında kadın, ürosepsis, 30 mL/kg sıvıya rağmen OAB 55 mmHg. Santral kateter henüz yok.",
+     "question": "Ne yaparsın?",
+     "answer": "Noradrenalini antekübital büyük damar yolundan başla (ör. 0,05-0,1 µg/kg/dk), OAB ≥ 65 hedefle titre et, ekstravazasyonu izle; santral kateter ve arteriyel kateter planla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "dm-norepinephrine-bitartrate-injection",
+   "title": "Norepinephrine bitartrate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Norepinephrine+bitartrate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

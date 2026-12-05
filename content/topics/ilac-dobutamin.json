@@ -1,0 +1,298 @@
+{
+ "id": "ilac-dobutamin",
+ "title": "Dobutamin",
+ "kind": "drug",
+ "chapter": "ilac-resusitasyon-vazoaktif",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "SSC 2026 + ESC kalp yetmezliği",
+ "summary": [
+  "Beta-1 baskın inotrop (beta-2 vazodilatasyon): kardiyak debiyi artırır.",
+  "Düşük debili kardiyojenik şokta (genellikle noradrenalinle birlikte) ve septik şokta miyokard disfonksiyonu varsa.",
+  "Doz 2-20 µg/kg/dk; 2,5-5 ile başla.",
+  "Hipotansiyonu artırabilir: tek başına hipotansif hastada vazopressörsüz kullanma."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Kardiyojenik şok, düşük debi",
+       "2-20 µg/kg/dk",
+       "2-20 µg/kg/dk"
+      ],
+      [
+       "Septik şok + miyokard disfonksiyonu (yeterli OAB'ye rağmen hipoperfüzyon)",
+       "2,5 µg/kg/dk ile başla, titre",
+       "Aynı"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dobu-inf",
+     "title": "İnfüzyon hızı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 5,
+       "min": 1,
+       "max": 40,
+       "step": 0.5
+      },
+      {
+       "id": "mg",
+       "label": "İlaç miktarı",
+       "unit": "mg",
+       "default": 250,
+       "min": 0.5,
+       "max": 2000,
+       "step": 0.5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 10,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "250 mg / 250 mL = 1000 µg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "1-2 dakika"
+      ],
+      [
+       "Yarılanma ömrü",
+       "2 dakika"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipertrofik obstrüktif kardiyomiyopati.",
+      "Ciddi aort darlığı (göreceli).",
+      "Taşiaritmi."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Taşikardi, ventriküler ektopi, AF.",
+      "Hipotansiyon (beta-2 vazodilatasyon).",
+      "Miyokard iskemisi.",
+      "Uzun kullanımda eozinofilik miyokardit (nadir)."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta-blokerler",
+       "Etki azalır; beta-bloker kullananlarda milrinon veya levosimendan düşünülebilir"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dobutamin raseniktir: (+) izomer beta-1/beta-2 agonist ve alfa-1 antagonist, (-) izomer alfa-1 agonisttir; net etki ağırlıklı inotropidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İnotrop, vazopressör değil.",
+      "2-20 µg/kg/dk.",
+      "Hipotansiyonda noradrenalinle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Dobutamin stres ekokardiyografisinde de kullanılır.",
+      "Beta-bloker kullanan hastada yanıt azalır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Dobutamin başladıktan sonra laktat, kapiller dolum ve idrar çıkışını izle; taşikardi artıyorsa dozu azalt."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında erkek, geniş anterior MI, KB 92/60 (noradrenalin 0,1 µg/kg/dk ile), soğuk ekstremiteler, laktat 4,5, EF %20.",
+     "question": "Ek ilaç?",
+     "answer": "Düşük debi: dobutamin 2,5-5 µg/kg/dk ekle, titre et; acil revaskülarizasyon, mekanik destek değerlendirmesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "dm-dobutamine-injection",
+   "title": "Dobutamine injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Dobutamine+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

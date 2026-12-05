@@ -1,0 +1,323 @@
+{
+ "id": "ilac-vazopressin",
+ "title": "Vazopressin",
+ "kind": "drug",
+ "chapter": "ilac-resusitasyon-vazoaktif",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "SSC 2026",
+ "summary": [
+  "V1 reseptörü üzerinden katekolaminden bağımsız vazokonstriksiyon.",
+  "Septik şokta noradrenalin 0,25-0,5 µg/kg/dk'ya ulaşınca 0,03 U/dk sabit doz eklenir.",
+  "Titre edilmez; katekolamin ihtiyacını azaltır.",
+  "Kardiyak arrestte rutin önerilmez (adrenaline üstünlüğü yok)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Septik şok (noradrenalin ekine)",
+       "0,03 U/dk (en çok 0,04 U/dk)",
+       "0,0002-0,002 U/kg/dk [T]"
+      ],
+      [
+       "Kardiyak arrest",
+       "Rutin önerilmez",
+       "-"
+      ],
+      [
+       "Diabetes insipidus",
+       "Desmopressin tercih edilir",
+       "-"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "Dakikalar"
+      ],
+      [
+       "Yarılanma ömrü",
+       "10-20 dakika"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "9 mL/saat. Ürün ve konsantrasyon kuruma göre değişir [T].",
+     "text": "Hazırlama örneği",
+     "steps": [
+      "2",
+      "0",
+      " ",
+      "U",
+      " ",
+      "v",
+      "a",
+      "z",
+      "o",
+      "p",
+      "r",
+      "e",
+      "s",
+      "s",
+      "i",
+      "n",
+      " ",
+      "1",
+      "0",
+      "0",
+      " ",
+      "m",
+      "L",
+      " ",
+      "S",
+      "F",
+      " ",
+      "i",
+      "ç",
+      "i",
+      "n",
+      "d",
+      "e",
+      " ",
+      "=",
+      " ",
+      "0",
+      ",",
+      "2",
+      " ",
+      "U",
+      "/",
+      "m",
+      "L",
+      "."
+     ],
+     "result": [
+      "0,03 U/dk x 60 = 1,8 U/saat",
+      "1,8 / 0,2 = 9 mL/saat"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Koroner arter hastalığı (iskemi riski, göreceli).",
+      "Mezenterik iskemi riski."
+     ],
+     "refs": [
+      "ssc26",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dijital ve mezenterik iskemi, miyokard iskemisi, hiponatremi, trombositopeni."
+     ],
+     "refs": [
+      "ssc26",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Karbamazepin, klorpropamid",
+       "Antidiüretik etki artar"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "VASST çalışmasında vazopressin eklenmesi genel mortaliteyi değiştirmedi ama daha hafif septik şokta yarar olabileceği öne sürüldü."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de vazopressin her hastanede bulunmayabilir; terlipressin bazı merkezlerde alternatif olarak kullanılır [T]."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,03 U/dk sabit.",
+      "Noradrenalin 0,25-0,5'te ekle.",
+      "Titre edilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Vazopressinin vazokonstriktör etkisi asidozdan etkilenmez.",
+      "Septik şokta göreceli vazopressin eksikliği vardır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Vazopressin başlandıktan sonra noradrenalini titre ederek azalt; vazopressini en son kes."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Septik şok, noradrenalin 0,4 µg/kg/dk, OAB 60 mmHg.",
+     "question": "Sonraki adım?",
+     "answer": "Vazopressin 0,03 U/dk ekle; yetersizse adrenalin ve hidrokortizon 200 mg/gün."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "dm-vasopressin-injection",
+   "title": "Vasopressin injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Vasopressin+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

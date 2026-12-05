@@ -1,0 +1,320 @@
+{
+ "id": "ilac-adenozin",
+ "title": "Adenozin",
+ "kind": "drug",
+ "chapter": "ilac-resusitasyon-vazoaktif",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AHA 2025 taşikardi + ESC 2019 SVT",
+ "summary": [
+  "AV düğümde geçici blok: AV düğüm bağımlı reentran SVT'yi sonlandırır, atriyal flutter ve taşikardilerde tanıya yardım eder.",
+  "6 mg hızlı IV push + 20 mL serum fizyolojik; yanıtsızsa 12 mg (ESC: 18 mg'a kadar).",
+  "Yarılanma ömrü < 10 saniye: kola en yakın, büyük damar yolu ve hızlı yıkama şart.",
+  "Pre-eksite AF'de (WPW) verilmez."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Stabil dar QRS'li düzenli taşikardi (SVT)",
+       "6 mg hızlı IV, sonra 12 mg; gerekirse 12 mg (ESC: 18 mg) tekrar",
+       "0,1 mg/kg (en çok 6 mg), sonra 0,2 mg/kg (en çok 12 mg)"
+      ],
+      [
+       "Düzenli monomorfik geniş QRS'li taşikardi (tanı/tedavi)",
+       "Aynı; yalnız düzenli ve monomorfikse",
+       "Uzman"
+      ],
+      [
+       "Santral venöz yol, kalp nakli, dipiridamol kullanan",
+       "3 mg ile başla",
+       "Doz azalt"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ade-cocuk",
+     "title": "İlk doz (çocuk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 15,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.1*kg, 6)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Hacim (3 mg/mL)",
+       "expr": "(min(0.1*kg, 6))/3",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 6 mg/2 mL = 3 mg/mL [T]. İkinci doz 0,2 mg/kg (en çok 12 mg). İki enjektörlü üç yollu musluk tekniği kullan."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "10-20 saniye"
+      ],
+      [
+       "Yarılanma ömrü",
+       "< 10 saniye"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İki enjektör tekniği: üç yollu muslukta bir enjektörde adenozin, diğerinde 20 mL serum fizyolojik; adenozini it ve hemen ardından yıka, kolu kaldır.",
+      "Hastayı uyar: birkaç saniyelik göğüs sıkışması, sıcaklık, 'ölecekmiş gibi' hissi olabilir.",
+      "Verirken ritim kaydı al; tanısal bilgi kaybolmasın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Pre-eksite AF veya düzensiz geniş QRS'li taşikardi (VF'ye dönüşebilir).",
+      "2-3. derece AV blok, hasta sinüs sendromu (pacemaker yoksa).",
+      "Ağır astım veya aktif bronkospazm (ESC kontrendikasyon sayar; KOAH'ta dikkat).",
+      "Polimorf geniş QRS'li taşikardi."
+     ],
+     "refs": [
+      "aha25als",
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Geçici asistoli veya bradikardi (saniyeler), kızarma, göğüs ağrısı, dispne, bronkospazm.",
+      "Sonlanma sonrası AF tetiklenebilir; pre-eksitasyonu olan hastada tehlikeli."
+     ],
+     "refs": [
+      "aha25als",
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Teofilin, kafein",
+       "Adenozin etkisi azalır; daha yüksek doz gerekebilir"
+      ],
+      [
+       "Dipiridamol",
+       "Etki belirgin artar; 3 mg ile başla"
+      ],
+      [
+       "Karbamazepin",
+       "AV blok riski artar"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Adenozin sonrası ekranda görülen birkaç saniyelik asistoli korkutucudur ama beklenen etkidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Adenozin sırasında 'ölüm hissi' (impending doom) hastaların belirgin kısmında bildirilir; hastayı önceden uyarmak işbirliğini artırır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6, 12 mg; hızlı push + 20 mL.",
+      "Ritmi kaydet.",
+      "WPW + AF = verme.",
+      "Santral yolda 3 mg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Adenozin atriyal flutterde AV bloğu artırarak flutter dalgalarını ortaya çıkarır ama ritmi sonlandırmaz.",
+      "Teofilin adenozin reseptörlerini bloke eder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Adenozin öncesi vagal manevra dene: modifiye Valsalva (REVERT) başarıyı belirgin artırır.",
+      "Antekübital büyük damar yolu tercih et; el sırtı yolu çoğu zaman yetersiz kalır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında kadın, nabız 190/dk, dar QRS, düzenli, KB 115/75. Modifiye Valsalva başarısız.",
+     "question": "Adenozin nasıl verilir?",
+     "answer": "Antekübital yoldan 6 mg hızlı push + 20 mL serum fizyolojik, ritim kaydı altında; yanıtsızsa 12 mg. Hastayı geçici rahatsızlık hissi için önceden uyar."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "dm-adenosine-injection",
+   "title": "Adenosine injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Adenosine+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}
