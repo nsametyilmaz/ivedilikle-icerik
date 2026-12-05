@@ -1,0 +1,135 @@
+{
+ "id": "miksodem-koma",
+ "title": "Miksödem koma",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATA 2014 hipotiroidi kılavuzu",
+ "summary": [
+  "Uzun süreli, tedavi edilmemiş hipotiroidinin dekompanzasyonu: bilinç bozukluğu, hipotermi, bradikardi, hipoventilasyon (hiperkapni), hiponatremi, hipoglisemi.",
+  "Genellikle yaşlı kadın, kış ayları, tetikleyici (enfeksiyon, soğuk, sedatif, opioid, cerrahi, ilaç kesilmesi).",
+  "Önce hidrokortizon 100 mg IV 8 saatte bir (eşlik eden adrenal yetmezlik dışlanana kadar).",
+  "IV levotiroksin yüklemesi 200-400 µg, sonra 50-100 µg/gün IV (yaşlı ve kalp hastasında düşük doz) [T].",
+  "Destek: havayolu ve ventilasyon, pasif ısıtma, hiponatremi ve hipoglisemi tedavisi."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tedavi öncesi TSH, serbest T4 ve kortizol al; sonucu bekleme.",
+      "Levotiroksin: 200-400 µg IV yükleme (yaşlı, koroner hastalık veya düşük ağırlıkta alt uç), sonra 1,6 µg/kg/gün tam dozun %75'i IV.",
+      "Bazı uzmanlar ek olarak düşük doz T3 (liotironin 5-20 µg yükleme, sonra 2,5-10 µg 8 saatte bir) önerir [T].",
+      "Hipotermide aktif dış ısıtma vazodilatasyonla kollaps yapabilir; pasif ısıtma tercih edilir.",
+      "Hiponatremide sıvı kısıtlaması; ağırsa hipertonik salin.",
+      "Sedatif ve opioidlerden kaçın; ilaç metabolizması yavaştır."
+     ],
+     "refs": [
+      "ata14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Miksödem koma' adına rağmen hastaların çoğu komada değil, letarjik veya konfüzedir; tanıyı koymak için komayı beklememek gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce hidrokortizon.",
+      "IV levotiroksin yükleme.",
+      "Pasif ısıtma.",
+      "Ventilasyon desteği."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Miksödem komada hiponatremi SIADH benzeri mekanizmayla gelişir.",
+      "Hipotiroidide EKG: bradikardi, düşük voltaj, perikardiyal efüzyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipotermik, bradikardik ve konfüze yaşlı hastanın boynunda tiroidektomi skarı ara; ilaç kullanımını sor.",
+      "Yüksek doz tiroid hormonu sırasında monitörde iskemi ve aritmi izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında kadın, kışın evde letarjik bulunmuş; vücut ısısı 34,2, nabız 44, Na 124, PCO2 62. Levotiroksini aylardır kullanmıyor.",
+     "question": "Tedavi?",
+     "answer": "Miksödem koma: hidrokortizon 100 mg IV, levotiroksin 200 µg IV yükleme (yaşlı), NIV veya entübasyon, pasif ısıtma, hiponatremi ve glukoz izlemi, enfeksiyon taraması."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ata14",
+   "title": "Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association task force on thyroid hormone replacement",
+   "authors": "Jonklaas J, et al.",
+   "journal": "Thyroid. 2014;24(12):1670-1751",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jonklaas+guidelines+treatment+hypothyroidism+American+Thyroid+Association+2014"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Myxedema coma",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=myxedema%20coma"
+  }
+ ]
+}

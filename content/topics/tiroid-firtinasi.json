@@ -1,0 +1,265 @@
+{
+ "id": "tiroid-firtinasi",
+ "title": "Tiroid fırtınası",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATA 2016 + Burch-Wartofsky skoru",
+ "summary": [
+  "Tirotoksikozun hayatı tehdit eden dekompanzasyonu: ateş, taşikardi veya AF, kalp yetmezliği, ajitasyon-deliryum, kusma-ishal, sarılık.",
+  "Tanı kliniktir; Burch-Wartofsky skoru ≥ 45 fırtına, 25-44 yaklaşan fırtına.",
+  "Tedavi sırası: beta bloker, tionamid (PTU veya metimazol), en az 1 saat sonra iyot, glukokortikoid, destek ve tetikleyici tedavisi.",
+  "Ateşte parasetamol ve soğutma; aspirin verme (tiroid hormonunu bağlanma yerinden ayırır).",
+  "Yanıtsız hastada plazmaferez veya acil tiroidektomi."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "Burch-Wartofsky skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "bws",
+     "title": "Burch-Wartofsky skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "ates",
+       "label": "Vücut ısısı",
+       "unit": "°C",
+       "default": 38.6,
+       "min": 35,
+       "max": 43,
+       "step": 0.1
+      },
+      {
+       "id": "nb",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 135,
+       "min": 40,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "ssk",
+       "label": "MSS (0 yok, 10 hafif ajitasyon, 20 deliryum/psikoz/letarji, 30 nöbet/koma)",
+       "unit": "",
+       "default": 10,
+       "min": 0,
+       "max": 30,
+       "step": 10
+      },
+      {
+       "id": "gis",
+       "label": "GİS-karaciğer (0 yok, 10 ishal/bulantı/kusma/karın ağrısı, 20 sarılık)",
+       "unit": "",
+       "default": 10,
+       "min": 0,
+       "max": 20,
+       "step": 10
+      },
+      {
+       "id": "kky",
+       "label": "Kalp yetmezliği (0 yok, 5 ayak ödemi, 10 bibaziler ral, 15 pulmoner ödem)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 15,
+       "step": 5
+      },
+      {
+       "id": "af",
+       "label": "Atriyal fibrilasyon (1/0)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "tet",
+       "label": "Tetikleyici olay (1/0)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Skor",
+       "expr": "(ates >= 40 ? 30 : (ates >= 39.4 ? 25 : (ates >= 38.9 ? 20 : (ates >= 38.3 ? 15 : (ates >= 37.8 ? 10 : (ates >= 37.2 ? 5 : 0)))))) + (nb >= 140 ? 25 : (nb >= 130 ? 20 : (nb >= 120 ? 15 : (nb >= 110 ? 10 : (nb >= 90 ? 5 : 0))))) + ssk + gis + kky + 10*af + 10*tet",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≥ 45: tiroid fırtınası olası; 25-44: yaklaşan fırtına; < 25: olası değil. Skor tanıya yardımcıdır, klinik yargının yerini almaz."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hedef",
+      "İlaç ve doz [T]"
+     ],
+     "rows": [
+      [
+       "Adrenerjik etkiler",
+       "Propranolol 60-80 mg PO 4 saatte bir veya 0,5-1 mg IV yavaş (tekrarlanabilir); esmolol infüzyonu (kalp yetmezliğinde dikkat)"
+      ],
+      [
+       "Hormon sentezi",
+       "PTU 500-1000 mg yükleme, sonra 250 mg 4 saatte bir (T4→T3 dönüşümünü de azaltır) veya metimazol 60-80 mg/gün"
+      ],
+      [
+       "Hormon salınımı",
+       "Tionamidden en az 1 saat sonra iyot: SSKI 5 damla 6 saatte bir veya Lugol 8-10 damla 6-8 saatte bir"
+      ],
+      [
+       "Periferik dönüşüm, adrenal destek",
+       "Hidrokortizon 300 mg yükleme, sonra 100 mg 8 saatte bir"
+      ],
+      [
+       "Ateş",
+       "Parasetamol, dış soğutma; aspirin yok"
+      ],
+      [
+       "Destek",
+       "Sıvı, dekstroz, tiamin; AF'de hız kontrolü ve antikoagülasyon değerlendirmesi"
+      ]
+     ],
+     "refs": [
+      "ata16"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tetikleyiciler: enfeksiyon, cerrahi, travma, iyotlu kontrast, amiodaron, tedavinin kesilmesi, doğum, DKA.",
+      "Gebelikte ilk trimesterde PTU, sonra metimazol tercih edilir."
+     ],
+     "refs": [
+      "ata16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İyot tionamidden önce verilirse tiroid onu yeni hormon sentezinde 'yakıt' olarak kullanabilir (Jod-Basedow etkisi); bu yüzden sıralama önemlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Beta bloker, tionamid, 1 saat sonra iyot, steroid.",
+      "Aspirin yok.",
+      "BWS ≥ 45.",
+      "Tetikleyiciyi bul."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "PTU T4'ün T3'e dönüşümünü de inhibe eder; ağır hepatotoksisite riski vardır.",
+      "Metimazol ilk trimesterde teratojeniktir (aplazia kutis).",
+      "Apatetik tirotoksikoz: yaşlıda letarji, depresyon, AF ile seyreden tablo."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Açıklanamayan taşikardi, ateş ve deliryumu olan hastada TSH ve serbest T4 iste.",
+      "Kalp yetmezliği eşlik ediyorsa beta blokeri kısa etkili (esmolol) ve dikkatle başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, tedavisini bırakmış Graves hastası; pnömoni sonrası ateş 39,6, nabız 150 (AF), ajitasyon, ishal, bibaziler ral.",
+     "question": "Skor ve tedavi?",
+     "answer": "BWS: 25 + 25 + 10 + 10 + 10 + 10 + 10 = 100: tiroid fırtınası. Propranolol (veya esmolol), PTU 500-1000 mg, 1 saat sonra Lugol, hidrokortizon 300 mg, parasetamol ve soğutma, pnömoni tedavisi, yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ata16",
+   "title": "2016 American Thyroid Association guidelines for diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis",
+   "authors": "Ross DS, et al.",
+   "journal": "Thyroid. 2016;26(10):1343-1421",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ross+2016+American+Thyroid+Association+guidelines+hyperthyroidism+thyrotoxicosis"
+  },
+  {
+   "id": "bws93",
+   "title": "Life-threatening thyrotoxicosis: thyroid storm (Burch-Wartofsky skoru)",
+   "authors": "Burch HB, Wartofsky L.",
+   "journal": "Endocrinol Metab Clin North Am. 1993;22(2):263-277",
+   "year": 1993,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Burch+Wartofsky+life-threatening+thyrotoxicosis+thyroid+storm+1993"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Thyroid storm",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=thyroid%20storm%20treatment"
+  }
+ ]
+}

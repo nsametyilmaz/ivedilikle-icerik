@@ -1,0 +1,290 @@
+{
+ "id": "diyabetik-ketoasidoz",
+ "title": "Diyabetik ketoasidoz",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ADA/EASD/JBDS/AACE/DTS 2024 hiperglisemik kriz uzlaşısı",
+ "summary": [
+  "Tanı (2024): glukoz ≥ 200 mg/dL (veya bilinen diyabet) + keton (beta-hidroksibütirat ≥ 3,0 mmol/L veya idrarda ≥ 2+) + pH < 7,3 ve/veya HCO3 < 18 mmol/L.",
+  "Sıralama: sıvı, potasyum, insülin; potasyum < 3,5 ise insülini beklet.",
+  "İlk saat 1-1,5 L izotonik kristaloid (dengeli kristaloid veya SF), sonra hidrasyona göre 250-500 mL/saat.",
+  "Regüler insülin 0,1 U/kg/saat (veya bolussuz 0,14); glukoz < 250 mg/dL olunca dekstroz ekle ve insülini 0,05'e azalt.",
+  "Düzelme: BHB < 0,6 mmol/L ve pH ≥ 7,3 veya HCO3 ≥ 18; SC bazal insülini IV kesilmeden 1-2 saat önce yap."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve şiddet",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Hafif",
+      "Orta",
+      "Ağır"
+     ],
+     "rows": [
+      [
+       "pH",
+       "7,25-7,30",
+       "7,00-7,24",
+       "< 7,00"
+      ],
+      [
+       "HCO3 (mmol/L)",
+       "15-18",
+       "10-14,9",
+       "< 10"
+      ],
+      [
+       "Bilinç",
+       "Açık",
+       "Açık veya uykulu",
+       "Stupor veya koma"
+      ]
+     ],
+     "refs": [
+      "dka24"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dkah",
+     "title": "DKA hesapları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "na",
+       "label": "Na",
+       "unit": "mmol/L",
+       "default": 132,
+       "min": 100,
+       "max": 180,
+       "step": 1
+      },
+      {
+       "id": "cl",
+       "label": "Cl",
+       "unit": "mmol/L",
+       "default": 96,
+       "min": 60,
+       "max": 140,
+       "step": 1
+      },
+      {
+       "id": "hco3",
+       "label": "HCO3",
+       "unit": "mmol/L",
+       "default": 8,
+       "min": 1,
+       "max": 40,
+       "step": 1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL",
+       "default": 520,
+       "min": 50,
+       "max": 2000,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Anyon açığı",
+       "expr": "na - cl - hco3",
+       "unit": "mmol/L",
+       "decimals": 0
+      },
+      {
+       "label": "Düzeltilmiş Na (×1,6)",
+       "expr": "na + 1.6*(glu - 100)/100",
+       "unit": "mmol/L",
+       "decimals": 0
+      },
+      {
+       "label": "Efektif osmolalite",
+       "expr": "2*na + glu/18",
+       "unit": "mOsm/kg",
+       "decimals": 0
+      }
+     ],
+     "note": "Düzeltilmiş Na tedavi sırasında yükseliyorsa (glukoz düşerken) su açığını yansıtır; ani düşüş beyin ödemi riskidir."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tetikleyiciler: enfeksiyon, insülin atlanması, yeni tanı diyabet, MI, inme, pankreatit, ilaçlar (steroid, SGLT2 inhibitörü, antipsikotik), alkol ve madde, gebelik.",
+      "Venöz kan gazı yeterli; keton için kapiller veya serum BHB idrar ketonundan daha iyi izlem sağlar."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Uygulama (erişkin)"
+     ],
+     "rows": [
+      [
+       "Sıvı",
+       "İlk saat 1-1,5 L; sonra 250-500 mL/saat; düzeltilmiş Na normal-yüksekse %0,45 NaCl düşünülebilir; glukoz < 250'de %5-10 dekstroz ekle"
+      ],
+      [
+       "Potasyum",
+       "< 3,5: insülini beklet, 10-20 mmol/saat KCl; 3,5-5,0: her litre sıvıya 20-30 mmol; > 5,0: verme, 2 saatte bir ölç"
+      ],
+      [
+       "İnsülin",
+       "0,1 U/kg/saat (± 0,1 U/kg bolus) veya 0,14 U/kg/saat; glukoz saatte 50-75 mg/dL düşmüyorsa artır"
+      ],
+      [
+       "Bikarbonat",
+       "Yalnız pH < 7,0 ise düşünülebilir"
+      ],
+      [
+       "Fosfat",
+       "Yalnız < 1 mg/dL veya kalp-solunum yetmezliğinde"
+      ],
+      [
+       "Hafif-orta DKA (seçilmiş hasta)",
+       "SC hızlı etkili analog insülin protokolü kullanılabilir [T]"
+      ]
+     ],
+     "refs": [
+      "dka24"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Çocukta (ISPAD): insülin bolusu yok, 0,05-0,1 U/kg/saat; sıvı ilk 1 saatte 10-20 mL/kg, açık 24-48 saate yayılarak; beyin ödemi belirtilerinde (baş ağrısı, bradikardi, bilinç bozulması) mannitol 0,5-1 g/kg veya %3 NaCl 2,5-5 mL/kg.",
+     "refs": [
+      "ispad22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DKA'da başlangıç potasyumu genellikle normal veya yüksektir; ama toplam vücut potasyumu ciddi azalmıştır (3-5 mmol/kg). İnsülin başlayınca potasyum hücre içine kayar ve ölümcül hipokalemi gelişebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sıvı, potasyum, insülin.",
+      "K < 3,5: insülin bekler.",
+      "Glukoz < 250: dekstroz ekle, insülini kesme.",
+      "BHB < 0,6 ve pH ≥ 7,3 = düzelme.",
+      "SC bazal 1-2 saat önce."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "DKA'da en sık tetikleyici enfeksiyon ve insülin uyumsuzluğu.",
+      "Çocukta DKA'nın en önemli ölüm nedeni beyin ödemi.",
+      "Kussmaul solunumu metabolik asidozun solunumsal kompanzasyonudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "DKA hastasında ilk 2 saatte potasyumu sık ölç; kan gazı cihazı hızlı sonuç verir.",
+      "Karın ağrısı DKA'nın kendisinden olabilir ama asidoz düzelince geçmiyorsa cerrahi nedeni ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında tip 1 diyabetik, 70 kg, kusma ve karın ağrısı; glukoz 520, pH 7,08, HCO3 8, BHB 6,2, K 4,6, Na 132, Cl 96.",
+     "question": "Tedavi?",
+     "answer": "Orta-ağır DKA (AA 28). 1 L izotonik kristaloid ilk saatte, sonra 250-500 mL/saat + her litreye 20-30 mmol KCl; regüler insülin 7 U/saat; glukoz < 250'de %10 dekstroz ve 3,5 U/saat; tetikleyiciyi ara (enfeksiyon, insülin atlama)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dka24",
+   "title": "Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS)",
+   "authors": "Umpierrez GE, et al.",
+   "journal": "Diabetes Care. 2024;47(8):1257-1275",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Umpierrez+hyperglycemic+crises+in+adults+with+diabetes+consensus+report+2024"
+  },
+  {
+   "id": "ispad22",
+   "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state",
+   "authors": "Glaser N, et al.",
+   "journal": "Pediatr Diabetes. 2022;23(7):835-856",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Glaser+ISPAD+2022+diabetic+ketoacidosis+hyperglycemic+hyperosmolar+state"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diabetic ketoacidosis and hyperosmolar hyperglycemic state in adults: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=diabetic%20ketoacidosis%20treatment%20adults"
+  }
+ ]
+}

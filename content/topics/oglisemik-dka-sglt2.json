@@ -1,0 +1,133 @@
+{
+ "id": "oglisemik-dka-sglt2",
+ "title": "Öglisemik DKA (SGLT2)",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ADA/EASD/JBDS/AACE/DTS 2024",
+ "summary": [
+  "DKA glukoz < 250 mg/dL iken de olabilir: SGLT2 inhibitörleri (empagliflozin, dapagliflozin vb.), gebelik, açlık, alkol, düşük karbonhidrat diyeti.",
+  "SGLT2 inhibitörü kullanan, kusan veya halsiz hastada glukoz normal olsa da keton ve kan gazı bak.",
+  "Tedavi: DKA protokolü, ancak başlangıçtan itibaren dekstroz (%5-10) + insülin (hipoglisemisiz keton baskılaması).",
+  "SGLT2 inhibitörünü kes; ameliyattan 3 gün önce (ertugliflozin 4 gün) kesilmesi önerilir.",
+  "Tip 1 diyabette ve kalp yetmezliği tedavisinde de kullanıldığı için ilaç listesini mutlaka sor."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tanı: BHB ≥ 3 mmol/L, pH < 7,3 veya HCO3 < 18; glukoz normal veya hafif yüksek.",
+      "Tetikleyiciler: cerrahi, akut hastalık, kusma, yetersiz beslenme, insülin dozunun azaltılması, alkol.",
+      "Sıvı ve potasyum DKA'daki gibi; insülin 0,05-0,1 U/kg/saat ve glukozu 150-200 mg/dL'de tutacak kadar dekstroz.",
+      "Keton ve asidoz düzelip hasta beslenene kadar insülini kesme."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SGLT2 inhibitörleri böbrekten glukoz atılımını artırarak kan şekerini düşük tutar; insülin gereksinimi azalır, glukagon artar ve keton üretimi glukoz yükselmeden başlar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Glukoz normal olsa da DKA.",
+      "SGLT2 inhibitörünü sor.",
+      "Baştan dekstroz + insülin.",
+      "Cerrahi öncesi 3 gün kes."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gebelikte DKA daha düşük glukoz düzeylerinde gelişebilir.",
+      "Öglisemik DKA'da idrar ketonu düşük çıkabilir; serum BHB ölç."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalp yetmezliği nedeniyle dapagliflozin kullanan ve ameliyat sonrası kusan hastada kan gazı ve keton iste.",
+      "Taburculukta hastaya hastalık günlerinde SGLT2 inhibitörünü geçici bırakmasını öğret."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Empagliflozin kullanan tip 2 diyabetik, laparoskopik kolesistektomi sonrası 2. gün kusma ve takipne; glukoz 182, pH 7,15, HCO3 9, BHB 5,4.",
+     "question": "Tedavi?",
+     "answer": "Öglisemik DKA: empagliflozini kes, izotonik sıvı + potasyum, insülin 0,05-0,1 U/kg/saat ve başlangıçtan %10 dekstroz; keton ve pH düzelene kadar devam."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dka24",
+   "title": "Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS)",
+   "authors": "Umpierrez GE, et al.",
+   "journal": "Diabetes Care. 2024;47(8):1257-1275",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Umpierrez+hyperglycemic+crises+in+adults+with+diabetes+consensus+report+2024"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Euglycemic diabetic ketoacidosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=euglycemic%20diabetic%20ketoacidosis%20SGLT2"
+  }
+ ]
+}

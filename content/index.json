@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 20,
+ "contentVersion": 21,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1585,49 +1585,89 @@
    "id": "diyabetik-ketoasidoz",
    "title": "Diyabetik ketoasidoz",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Tanı (2024): glukoz ≥ 200 mg/dL (veya bilinen diyabet) + keton (beta-hidroksibütirat ≥ 3,0 mmol/L veya idrarda ≥ 2+) + pH < 7,3 ve/veya HCO3 < 18 mmol/L.",
+   "kind": "topic"
   },
   {
    "id": "hiperozmolar-hiperglisemik-durum",
    "title": "Hiperozmolar hiperglisemik durum",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Tanı: glukoz ≥ 600 mg/dL, efektif osmolalite > 300 mOsm/kg (total > 320), belirgin ketoz ve asidoz yok (pH ≥ 7,3, HCO3 ≥ 15, BHB < 3).",
+   "kind": "topic"
   },
   {
    "id": "hipoglisemi",
    "title": "Hipoglisemi",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Düzey 1: < 70 mg/dL; düzey 2: < 54 mg/dL; düzey 3: yardım gerektiren ağır olay (bilinç değişikliği).",
+   "kind": "topic"
   },
   {
    "id": "adrenal-kriz",
    "title": "Adrenal kriz",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hipotansiyon ve şok (sıvı ve vazopressöre yanıtsız olabilir), kusma, karın ağrısı, konfüzyon; hiponatremi, hiperkalemi, hipoglisemi.",
+   "kind": "topic"
   },
   {
    "id": "tiroid-firtinasi",
    "title": "Tiroid fırtınası",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Tirotoksikozun hayatı tehdit eden dekompanzasyonu: ateş, taşikardi veya AF, kalp yetmezliği, ajitasyon-deliryum, kusma-ishal, sarılık.",
+   "kind": "topic"
   },
   {
    "id": "miksodem-koma",
    "title": "Miksödem koma",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Uzun süreli, tedavi edilmemiş hipotiroidinin dekompanzasyonu: bilinç bozukluğu, hipotermi, bradikardi, hipoventilasyon (hiperkapni), hiponatremi, hipoglisemi.",
+   "kind": "topic"
   },
   {
    "id": "feokromositoma-krizi",
    "title": "Feokromositoma krizi",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Paroksismal veya sürekli ağır hipertansiyon, baş ağrısı, terleme, çarpıntı; kardiyomiyopati, aritmi, pulmoner ödem, şok olabilir.",
+   "kind": "topic"
   },
   {
    "id": "oglisemik-dka-sglt2",
    "title": "Öglisemik DKA (SGLT2)",
    "chapter": "endokrin",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "DKA glukoz < 250 mg/dL iken de olabilir: SGLT2 inhibitörleri (empagliflozin, dapagliflozin vb.), gebelik, açlık, alkol, düşük karbonhidrat diyeti.",
+   "kind": "topic"
   },
   {
    "id": "sepsis-ve-septik-sok",
@@ -4024,6 +4064,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-oglisemik-dka-sglt2-v1",
+   "date": "2026-12-05",
+   "topicId": "oglisemik-dka-sglt2",
+   "title": "Öglisemik DKA (SGLT2) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-feokromositoma-krizi-v1",
+   "date": "2026-12-05",
+   "topicId": "feokromositoma-krizi",
+   "title": "Feokromositoma krizi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-miksodem-koma-v1",
+   "date": "2026-12-05",
+   "topicId": "miksodem-koma",
+   "title": "Miksödem koma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tiroid-firtinasi-v1",
+   "date": "2026-12-05",
+   "topicId": "tiroid-firtinasi",
+   "title": "Tiroid fırtınası eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-adrenal-kriz-v1",
+   "date": "2026-12-05",
+   "topicId": "adrenal-kriz",
+   "title": "Adrenal kriz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipoglisemi-v1",
+   "date": "2026-12-05",
+   "topicId": "hipoglisemi",
+   "title": "Hipoglisemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hiperozmolar-hiperglisemik-durum-v1",
+   "date": "2026-12-05",
+   "topicId": "hiperozmolar-hiperglisemik-durum",
+   "title": "Hiperozmolar hiperglisemik durum eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-diyabetik-ketoasidoz-v1",
+   "date": "2026-12-05",
+   "topicId": "diyabetik-ketoasidoz",
+   "title": "Diyabetik ketoasidoz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-osmolar-acik-v1",
    "date": "2026-12-05",

@@ -1,0 +1,135 @@
+{
+ "id": "adrenal-kriz",
+ "title": "Adrenal kriz",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Endocrine Society 2016",
+ "summary": [
+  "Hipotansiyon ve şok (sıvı ve vazopressöre yanıtsız olabilir), kusma, karın ağrısı, konfüzyon; hiponatremi, hiperkalemi, hipoglisemi.",
+  "Risk: bilinen adrenal yetmezlik (Addison), uzun süreli steroid kullanımı ve ani kesilmesi, hipofiz hastalığı, sepsis, adrenal kanama (antikoagülan, meningokoksemi).",
+  "Tedaviyi bekletme: hidrokortizon 100 mg IV/IM hemen, sonra 200 mg/24 saat.",
+  "İzotonik sıvı (ilk saat 1 L), hipoglisemide dekstroz.",
+  "Tetikleyiciyi tedavi et (enfeksiyon en sık)."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tedavi öncesi mümkünse kortizol ve ACTH için kan al; sonucu bekleme.",
+      "Hidrokortizon 100 mg IV bolus, ardından 50 mg 6 saatte bir veya 200 mg/24 saat infüzyon; 24-72 saat sonra azaltılarak oral doza.",
+      "Hidrokortizon yoksa deksametazon 4 mg IV (mineralokortikoid etkisi yok) [T].",
+      "Çocuk: 50-100 mg/m² (bebek 25 mg, 1-12 yaş 50 mg, ergen 100 mg).",
+      "Hastalık kuralları: ateş veya hastalıkta oral dozu 2-3 katına çıkar; kusmada IM hidrokortizon; acil kartı ve enjeksiyon kiti."
+     ],
+     "refs": [
+      "endoai16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Primer adrenal yetmezlikte ACTH yüksekliğine bağlı deri ve mukozalarda hiperpigmentasyon görülür; John F. Kennedy'nin bronz teni de Addison hastalığıyla ilişkilendirilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hidrokortizon 100 mg hemen.",
+      "Kortizolü al, bekleme.",
+      "Sıvı + dekstroz.",
+      "Tetikleyiciyi bul."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hiponatremi + hiperkalemi + hipoglisemi + hipotansiyon: adrenal kriz.",
+      "Sekonder (hipofizer) yetmezlikte mineralokortikoid korunur, hiperkalemi olmaz.",
+      "Waterhouse-Friderichsen: meningokoksemide iki taraflı adrenal kanama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Steroid kullanan ve vazopressöre yanıtsız şoktaki hastada adrenal krizi düşün ve hidrokortizon ver.",
+      "Adrenal yetmezlikli hastaların çoğu yanlarında acil kartı taşır; çantasını kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Romatoid artrit için yıllardır prednizolon kullanan, 1 haftadır kesmiş hasta; kusma, KB 78/40, Na 129, glukoz 58.",
+     "question": "Tedavi?",
+     "answer": "Adrenal kriz (steroid kesilmesi): hidrokortizon 100 mg IV, izotonik sıvı ve dekstroz, sonra 200 mg/24 saat; tetikleyiciyi ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "endoai16",
+   "title": "Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline",
+   "authors": "Bornstein SR, et al.",
+   "journal": "J Clin Endocrinol Metab. 2016;101(2):364-389",
+   "year": 2016,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bornstein+primary+adrenal+insufficiency+Endocrine+Society+guideline+2016"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of adrenal insufficiency in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=adrenal%20crisis%20treatment"
+  }
+ ]
+}

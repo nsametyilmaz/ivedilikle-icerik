@@ -1,0 +1,135 @@
+{
+ "id": "hiperozmolar-hiperglisemik-durum",
+ "title": "Hiperozmolar hiperglisemik durum",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ADA/EASD/JBDS/AACE/DTS 2024",
+ "summary": [
+  "Tanı: glukoz ≥ 600 mg/dL, efektif osmolalite > 300 mOsm/kg (total > 320), belirgin ketoz ve asidoz yok (pH ≥ 7,3, HCO3 ≥ 15, BHB < 3).",
+  "Genellikle yaşlı tip 2 diyabetlide, günler içinde gelişen dehidratasyon; sıvı açığı 100-200 mL/kg.",
+  "Önce sıvı: izotonik kristaloid; sıvıyla glukoz düşmeyi bırakınca insülin (0,05 U/kg/saat).",
+  "Osmolaliteyi yavaş düşür: saatte 3-8 mOsm/kg; Na düşüşü 24 saatte ≤ 10 mmol/L.",
+  "Tromboz riski yüksek: VTE profilaksisi."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sıvı: ilk saat 1 L, sonra 250-500 mL/saat; yaşlı ve kalp hastasında yakın izlem; ilk 24 saatte açığın yaklaşık yarısı.",
+      "Glukoz sıvıyla saatte 50-100 mg/dL düşer; düşüş durursa insülin 0,05 U/kg/saat başla (ketoz varsa erken başla).",
+      "Glukoz < 300 mg/dL olunca %5 dekstroz ekle; hedef ilk 24 saatte 250-300 mg/dL.",
+      "Düzeltilmiş Na başlangıçta yükselebilir; osmolalite düştüğü sürece kabul edilebilir.",
+      "Potasyum DKA protokolündeki gibi.",
+      "Tetikleyici: enfeksiyon (pnömoni, ÜSE), inme, MI, ilaçlar (steroid, diüretik, antipsikotik)."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "HHS mortalitesi DKA'dan yaklaşık 10 kat yüksektir; bunun nedeni hastaların yaşlı ve çok hastalıklı olması ile tetikleyici hastalığın ağırlığıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce sıvı.",
+      "İnsülin düşük doz ve geç.",
+      "Osmolaliteyi yavaş düşür.",
+      "VTE profilaksisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HHS'de bilinç bozukluğu osmolalite > 320 ile ilişkilidir; daha düşük osmolalitede koma varsa başka neden ara.",
+      "DKA ve HHS birlikte (karma) olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı hastada sıvı tedavisi sırasında akciğer ve kalbi sık değerlendir; ultrasonla VCI ve B çizgilerini izle.",
+      "Na ve glukozu 1-2 saatte bir ölç; ilk 6 saat hesap tablosu tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "82 yaşında tip 2 diyabetik, 4 gündür az yemiş içmiş, konfüzyon; glukoz 980, Na 148, pH 7,34, BHB 0,8.",
+     "question": "Tanı ve tedavi?",
+     "answer": "HHS (efektif osm ≈ 2 × 148 + 54 = 350). İzotonik kristaloid, glukoz düşüşü durunca insülin 0,05 U/kg/saat, osmolaliteyi saatte 3-8 düşür, potasyum, VTE profilaksisi, tetikleyiciyi (pnömoni, ÜSE) ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dka24",
+   "title": "Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS)",
+   "authors": "Umpierrez GE, et al.",
+   "journal": "Diabetes Care. 2024;47(8):1257-1275",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Umpierrez+hyperglycemic+crises+in+adults+with+diabetes+consensus+report+2024"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diabetic ketoacidosis and hyperosmolar hyperglycemic state in adults: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hyperosmolar%20hyperglycemic%20state"
+  }
+ ]
+}

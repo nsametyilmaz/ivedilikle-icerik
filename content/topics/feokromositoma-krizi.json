@@ -1,0 +1,156 @@
+{
+ "id": "feokromositoma-krizi",
+ "title": "Feokromositoma krizi",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Endocrine Society 2014",
+ "summary": [
+  "Paroksismal veya sürekli ağır hipertansiyon, baş ağrısı, terleme, çarpıntı; kardiyomiyopati, aritmi, pulmoner ödem, şok olabilir.",
+  "Tetikleyiciler: beta bloker (alfa blokaj olmadan), metoklopramid, glukokortikoidler, anestezi, cerrahi, tümöre bası.",
+  "Alfa blokaj olmadan beta bloker verme (karşılanmamış alfa etkisi krizi kötüleştirir).",
+  "Hipertansif kriz: fentolamin 1-5 mg IV (tekrarlanabilir), nitroprusid, nikardipin veya klevidipin; magnezyum sülfat yardımcı.",
+  "Tanı: plazma serbest veya idrar fraksiyone metanefrinleri."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Hipertansif kriz",
+       "Fentolamin 1-5 mg IV bolus, gerekirse tekrar veya infüzyon; alternatif nikardipin, klevidipin, nitroprusid; MgSO4 2-4 g [T]"
+      ],
+      [
+       "Taşiaritmi (alfa blokaj sonrası)",
+       "Esmolol veya diğer beta blokerler"
+      ],
+      [
+       "Katekolamin kaynaklı kardiyomiyopati ve şok",
+       "Destek, gerekirse mekanik dolaşım desteği; vazopressör ihtiyacı paradoks olarak artabilir"
+      ]
+     ],
+     "refs": [
+      "feo14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Benzer tablo: kokain, amfetamin, MAO inhibitörü + tiramin, klonidin kesilmesi, hipoglisemi, tirotoksikoz, panik bozukluk.",
+      "Kontrastlı BT güvenli kabul edilir; iyotlu kontrast artık kriz tetikleyicisi olarak görülmez."
+     ],
+     "refs": [
+      "feo14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Feokromositomanın 'onlar kuralı' (%10 bilateral, %10 malign, %10 ekstra-adrenal, %10 kalıtsal) artık geçerli değil; hastaların yaklaşık %30-40'ında kalıtsal bir mutasyon bulunur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce alfa, sonra beta.",
+      "Fentolamin 1-5 mg.",
+      "Metoklopramid ve steroid tetikler.",
+      "Metanefrinler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Klasik üçlü: baş ağrısı, terleme, çarpıntı.",
+      "MEN 2A ve 2B, von Hippel-Lindau, nörofibromatozis tip 1 ile ilişkili.",
+      "Preoperatif hazırlık: fenoksibenzamin veya doksazosin, sonra beta bloker."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağır paroksismal hipertansiyonu olan genç hastada beta blokerle başlamadan önce feokromositomayı düşün.",
+      "Kokain kullanımını da sor; tedavi yaklaşımı benzerdir (benzodiazepin, alfa bloker, beta blokerden kaçınma)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "38 yaşında, baş ağrısı, çarpıntı ve terleme atakları; acilde KB 240/130, nabız 135. Bulantı için metoklopramid sonrası başlamış.",
+     "question": "Tedavi?",
+     "answer": "Feokromositoma krizi şüphesi: metoklopramidi verme, fentolamin 1-5 mg IV (veya nikardipin), alfa blokaj sağlandıktan sonra taşikardiye beta bloker; plazma metanefrinleri, görüntüleme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "feo14",
+   "title": "Pheochromocytoma and paraganglioma: an Endocrine Society clinical practice guideline",
+   "authors": "Lenders JWM, et al.",
+   "journal": "J Clin Endocrinol Metab. 2014;99(6):1915-1942",
+   "year": 2014,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lenders+pheochromocytoma+paraganglioma+Endocrine+Society+clinical+practice+guideline+2014"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pheochromocytoma and paraganglioma: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pheochromocytoma%20crisis"
+  }
+ ]
+}

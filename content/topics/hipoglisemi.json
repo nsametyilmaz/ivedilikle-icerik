@@ -1,0 +1,164 @@
+{
+ "id": "hipoglisemi",
+ "title": "Hipoglisemi",
+ "chapter": "endokrin",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ADA 2026",
+ "summary": [
+  "Düzey 1: < 70 mg/dL; düzey 2: < 54 mg/dL; düzey 3: yardım gerektiren ağır olay (bilinç değişikliği).",
+  "Bilinci açıkta 15-20 g oral glukoz, 15 dakika sonra tekrar ölç (15-15 kuralı).",
+  "Bilinç bozuk: 25 g IV dekstroz (%10 250 mL tercih); IV yoksa glukagon 1 mg IM veya 3 mg intranazal.",
+  "Sülfonilüre veya uzun etkili insülin kaynaklı hipoglisemi tekrarlar: yatış, dekstroz infüzyonu, sülfonilürede oktreotid.",
+  "Diyabeti olmayan hastada hipoglisemi: alkol, sepsis, karaciğer veya böbrek yetmezliği, adrenal yetmezlik, insülinoma, gizli ilaç kullanımı."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim ve taburculuk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "Gözlem ve tedavi"
+     ],
+     "rows": [
+      [
+       "Kısa etkili insülin, bilinen neden (öğün atlama)",
+       "Düzeldikten sonra yemek yiyip 2-4 saat normal kalırsa taburcu düşünülebilir"
+      ],
+      [
+       "Uzun etkili insülin (aşırı doz)",
+       "Uzun süre (24 saat ve üstü) dekstroz infüzyonu ve izlem"
+      ],
+      [
+       "Sülfonilüre",
+       "En az 24 saat izlem (böbrek yetmezliğinde daha uzun); oktreotid 50 µg SC 6-8 saatte bir"
+      ],
+      [
+       "Alkol",
+       "Tiamin, dekstroz, beslenme"
+      ],
+      [
+       "Sepsis, karaciğer yetmezliği",
+       "Altta yatan hastalığın tedavisi, infüzyon"
+      ]
+     ],
+     "refs": [
+      "ada26"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Whipple üçlüsü: hipoglisemi belirtileri + düşük glukoz + glukoz verilince düzelme.",
+      "Diyabeti olmayan hastada tedavi öncesi kan örneği (glukoz, insülin, C-peptid, beta-hidroksibütirat, sülfonilüre taraması) altta yatan nedeni bulmaya yarar.",
+      "Ayrıntılı dozlar: İlaçlar sekmesinde 'Dekstroz'."
+     ],
+     "refs": [
+      "ada26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yüksek insülin ve düşük C-peptid dışarıdan insülin verildiğini gösterir; yüksek insülin ve yüksek C-peptid ise insülinoma veya sülfonilüre kullanımını."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "15-15 kuralı.",
+      "Bilinç bozuk: 25 g IV dekstroz.",
+      "Glukagon 1 mg IM.",
+      "Sülfonilüre: en az 24 saat, oktreotid."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Beta blokerler hipogliseminin adrenerjik belirtilerini maskeler (terleme maskelenmez).",
+      "Glukagon glikojen depoları boş olan (alkolik, açlık) hastada etkisizdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipoglisemi nedeniyle gelen yaşlı diyabetik hastanın ilaçlarını gözden geçir; sülfonilüreyi kesip daha güvenli seçenek öner.",
+      "Ambulansla gelip düzelen hastanın 'evde kalmak' isteğini değerlendirirken ilacın türünü ve yalnız yaşayıp yaşamadığını sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "75 yaşında, glimepirid kullanan, kreatinin 2,1; bilinç bulanıklığı, glukoz 32. Dekstrozla düzeliyor.",
+     "question": "Yaklaşım?",
+     "answer": "Sülfonilüre hipoglisemisi + böbrek yetmezliği: %10 dekstroz infüzyonu, oktreotid 50 µg SC 6-8 saatte bir, en az 24 saat (muhtemelen daha uzun) izlem; glimepiridi kes."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ada26",
+   "title": "Standards of Care in Diabetes 2026: Section 6, Glycemic goals and hypoglycemia",
+   "authors": "American Diabetes Association",
+   "journal": "Diabetes Care. 2026;49(Suppl 1)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hypoglycemia in adults with diabetes mellitus",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypoglycemia%20adults%20diabetes"
+  }
+ ]
+}
