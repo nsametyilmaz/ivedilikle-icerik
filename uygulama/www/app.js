@@ -251,7 +251,7 @@ const BLOCK_LABEL = { case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesa
 const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat' };
 function buildSearch() {
   const E = [];
-  const add = (m, page, pageTitle, block, label, text, isTitle) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle });
+  const add = (m, page, pageTitle, block, label, text, isTitle, calc) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle, calc });
   S.index.topics.forEach((m) => {
     add(m, 0, '', -1, (chapter(m.chapter) || {}).title || '', m.title, true);
     if (!ready(m)) return;
@@ -259,7 +259,7 @@ function buildSearch() {
     (t.summary || []).forEach((s) => add(m, 0, 'Özet', -1, '', s));
     t.sections.forEach((sec, si) => {
       add(m, si + 1, sec.title, -1, '', sec.title);
-      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx); });
+      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx, false, b.type === 'calc' ? { key: m.id + ':' + (si + 1) + ':' + bi, title: b.title || 'Hesaplayıcı' } : null); });
     });
     (t.sources || []).forEach((s, i) => add(m, t.sections.length + 1, 'Kaynaklar', i, 'Kaynak', [s.title, s.authors, s.journal].join(' ')));
   });
@@ -276,7 +276,7 @@ function search(q) {
     const en = Math.min(e.text.length, at + n.length + 90);
     hits.push({ e, score, snip: (st > 0 ? '…' : '') + e.text.slice(st, en) + (en < e.text.length ? '…' : '') });
   }
-  return hits.sort((a, b) => b.score - a.score).slice(0, 200);
+  return hits.sort((a, b) => b.score - a.score).slice(0, 600);
 }
 function vSearch() {
   let h = bar('Ara');
@@ -284,20 +284,46 @@ function vSearch() {
     '<button class="icon" data-act="clearq" style="width:36px;height:36px' + (S.query ? '' : ';display:none') + '">' + icon('close') + '</button></div><div id="results"></div>';
   return h;
 }
+function hitHtml({ e, snip }, n) {
+  const r = ready(e.m);
+  if (e.calc) {
+    return '<div class="hit" data-calcview="' + esc(e.calc.key) + '"><div class="ht">🧮 <span style="flex:1">' + rich(e.calc.title, n) + '</span></div>' +
+      '<div class="where">' + esc(e.m.title) + ' › ' + esc(e.pageTitle) + '</div><div class="snip">' + rich(snip, n) + '</div></div>';
+  }
+  const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
+  return '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
+    '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
+    (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
+}
 function renderResults() {
   const box = $('#results'); if (!box) return;
   const q = S.query, n = fold(q.trim()), hits = search(q);
-  const pages = new Set(hits.map((x) => x.e.m.id)).size;
-  let h = '<div class="small muted" style="padding:6px 24px">' + (n.length < 2 ? 'En az 2 harf yaz. Türkçe karakter fark etmez (ı/i, ş/s, ç/c…).' : hits.length ? hits.length + ' yerde geçiyor · ' + pages + ' sayfa' : 'Sonuç yok') + '</div>';
-  hits.forEach(({ e, snip }) => {
-    const r = ready(e.m);
-    const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
-    h += '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
-      '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
-      (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
+  S.collapsed = S.collapsed || {};
+  const groups = [
+    ['topic', '📖 Konular', hits.filter((x) => !x.e.calc && (x.e.m.kind || 'topic') === 'topic')],
+    ['drug', '💊 İlaçlar', hits.filter((x) => !x.e.calc && x.e.m.kind === 'drug')],
+    ['calc', '🧮 Hesaplayıcılar', hits.filter((x) => x.e.calc)],
+  ];
+  let h = '<div class="small muted" style="padding:6px 24px">' + (n.length < 2 ? 'En az 2 harf yaz. Türkçe karakter fark etmez (ı/i, ş/s, ç/c…).' : hits.length ? hits.length + ' yerde geçiyor' : 'Sonuç yok') + '</div>';
+  if (n.length >= 2 && hits.length) h += '<div class="chips" style="position:static;padding-top:0">' + groups.map(([k, label, list]) =>
+    '<button class="chip" data-jump="' + k + '"' + (list.length ? '' : ' disabled style="opacity:.5"') + '>' + label + ' ' + list.length + '</button>').join('') + '</div>';
+  if (n.length >= 2 && hits.length) groups.forEach(([k, label, list]) => {
+    const pages = new Set(list.map((x) => x.e.m.id)).size;
+    const closed = !!S.collapsed[k] || !list.length;
+    h += '<div class="grp" data-grp="' + k + '"><span style="flex:1">' + label + '</span><span class="cnt">' + list.length +
+      (k !== 'calc' && list.length ? ' · ' + pages + ' sayfa' : '') + '</span><span class="chev" style="transform:rotate(' + (closed ? 90 : 270) + 'deg)">' + icon('chev') + '</span></div>';
+    if (!closed) h += list.map((x) => hitHtml(x, n)).join('');
   });
   box.innerHTML = h;
   const cb = $('[data-act=clearq]'); if (cb) cb.style.display = q ? '' : 'none';
+}
+
+function vCalcOne(c) {
+  const b = findCalc(c.key), m = meta(c.key.split(':')[0]);
+  if (!b) return bar('Hesaplayıcı') + '<div class="empty">Bulunamadı.</div>';
+  const [id, page, bi] = c.key.split(':');
+  return bar(b.title || 'Hesaplayıcı') + '<div style="margin:8px 16px">' + blockHtml(b, topic(id), c.key) + '</div>' +
+    '<div style="margin:0 8px"><button class="btn ghost" data-goto="' + esc(id) + '" data-page="' + page + '" data-block="' + bi + '">' + esc(m ? m.title : '') + ' sayfasına git ›</button></div>';
 }
 
 // ---------- okuyucu ----------
@@ -456,7 +482,7 @@ function render(fresh) {
   const c = cur();
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
-  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, reader: () => vReader(c) }[c.v]();
+  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -486,10 +512,13 @@ function renderTabs() {
 
 // ---------- olaylar ----------
 document.addEventListener('click', (ev) => {
-  const el = ev.target.closest('[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
+  const el = ev.target.closest('[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
   if (!el) return;
   const d = el.dataset, c = cur();
   if (d.tab) return tab(d.tab);
+  if (d.grp) { S.collapsed = S.collapsed || {}; S.collapsed[d.grp] = !S.collapsed[d.grp]; return renderResults(); }
+  if (d.calcview) return go({ v: 'calc', key: d.calcview });
+  if (d.jump) { S.collapsed[d.jump] = false; renderResults(); const g = document.querySelector('[data-grp="' + d.jump + '"]'); if (g) window.scrollTo(0, g.getBoundingClientRect().top + window.scrollY - 70); return; }
   if (d.url) { ev.stopPropagation(); return A.openUrl(d.url); }
   if (d.open) return openTopic(d.open);
   if (d.goto) return openTopic(d.goto, +d.page, +d.block, d.q || '');

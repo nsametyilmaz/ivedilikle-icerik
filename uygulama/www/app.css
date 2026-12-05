@@ -195,3 +195,5 @@ input[type=range] { width: 100%; accent-color: var(--primary); }
 .empty { padding: 30px 24px; color: var(--muted); text-align: center; }
 .logo-row { display: flex; align-items: center; gap: 10px; }
 .logo-row img { width: 34px; height: 34px; border-radius: 9px; }
+.grp { display: flex; align-items: center; gap: 8px; margin: 12px 12px 4px; padding: 10px 12px; border-radius: 12px; background: var(--surface2); font-weight: 600; cursor: pointer; }
+.grp .cnt { font-size: .8rem; color: var(--muted); font-weight: 500; }
