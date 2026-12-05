@@ -1,0 +1,196 @@
+{
+ "id": "anorektal-aciller",
+ "title": "Anorektal aciller",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASCRS hemoroid (2018) ve anorektal apse (2022) kılavuzları",
+ "summary": [
+  "Trombozlu dış hemoroid: ilk 72 saatte eksizyon en hızlı rahatlamayı sağlar; daha geçse konservatif.",
+  "Anal fissür: arka orta hatta, defekasyonla şiddetli ağrı; oturma banyosu, lif, topikal nitrat veya diltiazem.",
+  "Perianal apse: insizyon ve drenaj; antibiyotik yalnız selülit, sistemik bulgu, diyabet veya immünsüpresyonda.",
+  "Fournier gangreni: perine ağrısı muayeneyle orantısız, krepitasyon; geniş spektrumlu antibiyotik ve acil cerrahi debridman.",
+  "Rektal kanamada hemoroid tanısından önce yaşlı ve anemik hastada malignite dışla."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Durumlar ve tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Trombozlu dış hemoroid",
+       "Ani ağrılı mavi-mor şişlik",
+       "< 72 saat: lokal anestezi ile eliptik eksizyon; > 72 saat: oturma banyosu, analjezi, lif"
+      ],
+      [
+       "İç hemoroid prolapsusu/kanama",
+       "Ağrısız parlak kırmızı kanama",
+       "Lif, sıvı; inkarsere ise redüksiyon ve cerrahi"
+      ],
+      [
+       "Anal fissür",
+       "Defekasyonda yırtılma ağrısı, arka orta hat",
+       "Oturma banyosu, lif, topikal gliseril trinitrat %0,2-0,4 veya diltiazem %2; kronikte botulinum veya sfinkterotomi"
+      ],
+      [
+       "Perianal apse",
+       "Fluktuan, hassas şişlik",
+       "İnsizyon ve drenaj (acilde yüzeyel); derin veya iskiorektal apse cerrahi"
+      ],
+      [
+       "Pilonidal apse",
+       "Sakrokoksigeal bölgede",
+       "Orta hattın dışından insizyon ve drenaj"
+      ],
+      [
+       "Rektal prolapsus",
+       "Konsantrik halka şeklinde mukoza",
+       "Redüksiyon (şeker ödemi azaltır); strangülasyonda cerrahi"
+      ],
+      [
+       "Rektal yabancı cisim",
+       "Öykü bazen eksik",
+       "Grafi; perforasyon yoksa sedasyonla çıkarım; sonrası sigmoidoskopi"
+      ],
+      [
+       "Fournier gangreni",
+       "Diyabet, ağrı, krepitasyon, sistemik toksisite",
+       "Piperasilin-tazobaktam veya meropenem + vankomisin + klindamisin; acil debridman"
+      ]
+     ],
+     "refs": [
+      "ascrshem18",
+      "ascrsabs22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lateral yerleşimli veya çok sayıda fissür: Crohn, HIV, TB, sifiliz, malignite düşün.",
+      "Drenaj sonrası tampon rutin gerekmez; oturma banyosu ve analjezi."
+     ],
+     "refs": [
+      "ascrsabs22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anal fissürün iyileşmemesinin nedeni iç sfinkter spazmının arka orta hattaki zaten zayıf kan akımını daha da azaltmasıdır; topikal nitrat ve diltiazem sfinkteri gevşetip kanlanmayı artırarak etki eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Trombozlu hemoroid < 72 saat: eksizyon.",
+      "Fissür arka orta hat.",
+      "Apse: drenaj, antibiyotik seçilmiş hastaya.",
+      "Fournier: acil debridman."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Fournier gangreni polimikrobiyal nekrotizan fasiittir; diyabet en önemli risk faktörüdür.",
+      "Goodsall kuralı perianal fistül trasesini tahmin eder.",
+      "İç hemoroid ağrısız kanar, dış hemoroid trombozu ağrılıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Perianal apseli diyabetik hastada ateş ve yayılan selülitte Fournier'i ekarte etmek için BT çek.",
+      "Trombozlu hemoroidi yalnız insizyonla boşaltma; tekrar trombozu önlemek için eliptik eksizyon yap."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "38 yaşında, 36 saattir anal bölgede ani başlayan şiddetli ağrı ve mavimsi sert şişlik.",
+     "question": "Tedavi?",
+     "answer": "Trombozlu dış hemoroid (< 72 saat): lokal anestezi altında eliptik eksizyon, oturma banyosu, lif, analjezi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ascrshem18",
+   "title": "The American Society of Colon and Rectal Surgeons clinical practice guidelines for the management of hemorrhoids",
+   "authors": "Davis BR, et al.",
+   "journal": "Dis Colon Rectum. 2018;61(3):284-292",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Davis+ASCRS+clinical+practice+guidelines+management+hemorrhoids+2018"
+  },
+  {
+   "id": "ascrsabs22",
+   "title": "The American Society of Colon and Rectal Surgeons clinical practice guidelines for the management of anorectal abscess, fistula-in-ano, and rectovaginal fistula",
+   "authors": "Gaertner WB, et al.",
+   "journal": "Dis Colon Rectum. 2022;65(8):964-985",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gaertner+ASCRS+clinical+practice+guidelines+anorectal+abscess+fistula-in-ano+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with anorectal pain",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=anorectal%20pain%20adult"
+  }
+ ]
+}

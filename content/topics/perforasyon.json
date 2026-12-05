@@ -1,0 +1,171 @@
+{
+ "id": "perforasyon",
+ "title": "Perforasyon (içi boş organ)",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES 2020 peptik ülser perforasyonu kılavuzu",
+ "summary": [
+  "Ani başlayan şiddetli karın ağrısı, tahta gibi karın; yaşlı ve steroid kullananlarda bulgular silik.",
+  "Ayakta akciğer grafisinde diyafram altında serbest hava (duyarlılık yaklaşık %75); BT çok daha duyarlı.",
+  "Tedavi: resüsitasyon, NG dekompresyon, IV PPİ, geniş spektrumlu antibiyotik, acil cerrahi (laparoskopik veya açık onarım).",
+  "Özofagus perforasyonu (Boerhaave): şiddetli kusma sonrası göğüs ağrısı, subkutan amfizem; BT özofagografi.",
+  "Sepsis varsa kaynak kontrolü saatler içinde yapılmalı."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Perforasyon",
+      "İpucu",
+      "Görüntüleme",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Peptik ülser",
+       "NSAİİ, sigara, H. pylori; epigastrik ani ağrı",
+       "Serbest hava (grafi, BT)",
+       "Cerrahi onarım (omentoplasti); seçilmiş stabil hastada konservatif"
+      ],
+      [
+       "Kolon",
+       "Divertikülit, tümör, kolonoskopi sonrası",
+       "BT",
+       "Cerrahi (Hartmann veya rezeksiyon)"
+      ],
+      [
+       "Özofagus (Boerhaave)",
+       "Kusma sonrası göğüs ağrısı, Mackler üçlüsü",
+       "BT özofagografi (suda çözünür kontrast)",
+       "Göğüs cerrahisi; stent veya onarım"
+      ],
+      [
+       "İyatrojenik",
+       "Endoskopi, ERCP sonrası",
+       "BT",
+       "Duruma göre endoskopik veya cerrahi"
+      ]
+     ],
+     "refs": [
+      "wsespud20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Antibiyotik: seftriakson + metronidazol veya piperasilin-tazobaktam; özofagus perforasyonunda antifungal eklenebilir [T].",
+      "Boey skoru (şok, > 24 saat gecikme, ağır komorbidite) peptik ülser perforasyonunda mortaliteyi öngörür.",
+      "Yatak başı ultrasonda karaciğer önünde serbest havaya bağlı 'artırılmış peritoneal çizgi' görülebilir."
+     ],
+     "refs": [
+      "wsespud20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Serbest havayı görmek için hastanın grafiden önce 10 dakika dik oturması gerekir; ayağa kalkamayan hastada sol lateral dekübit grafi çekilebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Serbest hava = cerrahi.",
+      "BT grafiden duyarlı.",
+      "PPİ + antibiyotik + NG + cerrahi.",
+      "Kusma sonrası göğüs ağrısı: Boerhaave."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Mackler üçlüsü: kusma, alt göğüs ağrısı, subkutan amfizem (Boerhaave).",
+      "Rigler işareti: bağırsak duvarının iki yüzünün de görülmesi (serbest hava).",
+      "Peptik ülser perforasyonu en sık duodenum ön yüzündedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Steroid veya immünsüpresif kullanan hastada peritonit bulgusu olmasa da serbest hava için BT eşiğini düşük tut.",
+      "Analjezi ve antibiyotiği cerrahi konsültasyonunu beklemeden başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında, NSAİİ kullanan, 2 saattir ani epigastrik ağrı, karın tahta gibi. Ayakta grafide diyafram altında hava.",
+     "question": "Tedavi?",
+     "answer": "Peptik ülser perforasyonu: sıvı, analjezi, NG, pantoprazol 80 mg IV, seftriakson + metronidazol, acil cerrahi onarım; H. pylori testi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wsespud20",
+   "title": "Perforated and bleeding peptic ulcer: WSES guidelines",
+   "authors": "Tarasconi A, et al.",
+   "journal": "World J Emerg Surg. 2020;15:3",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tarasconi+perforated+bleeding+peptic+ulcer+WSES+guidelines+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of gastrointestinal tract perforation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=gastrointestinal%20perforation"
+  }
+ ]
+}

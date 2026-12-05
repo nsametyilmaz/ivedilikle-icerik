@@ -1,0 +1,167 @@
+{
+ "id": "akut-karaciger-yetmezligi",
+ "title": "Akut karaciğer yetmezliği",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EASL 2017 akut karaciğer yetmezliği kılavuzu",
+ "summary": [
+  "Tanım: önceden karaciğer hastalığı olmayan kişide 26 hafta içinde gelişen koagülopati (INR ≥ 1,5) ve ensefalopati.",
+  "En sık neden: parasetamol (Batı); Türkiye'de viral hepatit, ilaç ve toksinler (mantar dahil) önemli.",
+  "Tüm akut karaciğer yetmezliğinde N-asetilsistein: parasetamolde zorunlu, diğer nedenlerde erken ensefalopati evresinde transplantsız sağkalımı artırabilir.",
+  "Erken transplant merkeziyle iletişim (King's College ölçütleri).",
+  "Hipoglisemi, enfeksiyon ve beyin ödemi (amonyak > 150-200 µmol/L) başlıca tehlikelerdir."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Değerlendirme ve tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Laboratuvar: INR, bilirubin, transaminazlar, glukoz, laktat, amonyak, fosfat, kreatinin, kan gazı, parasetamol düzeyi, viral seroloji, toksikoloji, gebelik testi.",
+      "Glukoz izlemi (saatlik) ve dekstroz infüzyonu.",
+      "N-asetilsistein (parasetamol protokolü).",
+      "Mantar (Amanita) zehirlenmesi şüphesinde: aktif kömür, NAC, silibinin [T], penisilin G (kanıt zayıf), transplant merkezi.",
+      "Koagülopatiyi kanama veya girişim olmadan rutin düzeltme (INR prognostik bir belirteçtir).",
+      "Ensefalopati derece 3-4: entübasyon, baş 30 derece, normonatremi (hipertonik salinle Na 145-150), amonyak düşürme için sürekli diyaliz.",
+      "Sedatiflerden kaçın; nöbetleri tedavi et."
+     ],
+     "refs": [
+      "easlalf17"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "King's College ölçütleri (transplant gerekliliği)",
+      ""
+     ],
+     "rows": [
+      [
+       "Parasetamol",
+       "Arteriyel pH < 7,3 (sıvıdan sonra) veya INR > 6,5 + kreatinin > 3,4 mg/dL + derece 3-4 ensefalopati (aynı 24 saatte); laktat > 3,5 (4. saat) veya > 3,0 (12. saat) ek ölçüt"
+      ],
+      [
+       "Parasetamol dışı",
+       "INR > 6,5 veya şunlardan 3'ü: yaş < 10 veya > 40, elverişsiz etiyoloji, sarılıktan ensefalopatiye > 7 gün, INR > 3,5, bilirubin > 17,5 mg/dL"
+      ]
+     ],
+     "refs": [
+      "easlalf17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Amanita phalloides zehirlenmesinde ilk 6-12 saat belirtisizdir; ardından şiddetli ishal ve kusma gelir, bir 'yalancı düzelme' döneminden sonra 2-4. günde karaciğer yetmezliği gelişir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "INR ≥ 1,5 + ensefalopati.",
+      "NAC herkese.",
+      "Glukozu izle.",
+      "Transplant merkezini erken ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut karaciğer yetmezliğinde ölüm nedenleri: beyin ödemi ve sepsis.",
+      "Wilson hastalığına bağlı fulminan yetmezlik: Coombs negatif hemolitik anemi, düşük ALP, yüksek bilirubin.",
+      "Gebelikte akut yağlı karaciğer ve HELLP: acil doğum."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Mantar yiyen ve 6 saatten sonra ishal başlayan hastayı 'gastroenterit' diye taburcu etme; karaciğer testlerini 24-48 saat izle.",
+      "Parasetamol düzeyi tedavi aralığında olsa da tekrarlayan aşırı dozda NAC başla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında, 3 gün önce parasetamol aşırı dozu; konfüzyon, INR 5,2, pH 7,25, kreatinin 2,8.",
+     "question": "Yaklaşım?",
+     "answer": "Parasetamole bağlı akut karaciğer yetmezliği: NAC, glukoz, yoğun bakım; pH < 7,3 King's ölçütünü karşılıyor, transplant merkezine hemen sevk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "easlalf17",
+   "title": "EASL Clinical Practical Guidelines on the management of acute (fulminant) liver failure",
+   "authors": "European Association for the Study of the Liver",
+   "journal": "J Hepatol. 2017;66(5):1047-1081",
+   "year": 2017,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practical+guidelines+management+acute+fulminant+liver+failure+2017"
+  },
+  {
+   "id": "apap23",
+   "title": "Management of acetaminophen poisoning in the US and Canada: a consensus statement",
+   "authors": "Dart RC, et al.",
+   "journal": "JAMA Netw Open. 2023;6(8):e2327739",
+   "year": 2023,
+   "type": "consensus",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37552484/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute liver failure in adults: Management and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20liver%20failure%20management"
+  }
+ ]
+}

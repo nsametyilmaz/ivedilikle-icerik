@@ -1,0 +1,164 @@
+{
+ "id": "insuler-herni",
+ "title": "İnkarsere ve strangüle herni",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES 2017 komplike karın duvarı hernisi kılavuzu",
+ "summary": [
+  "İnkarsere herni: içerik geri itilemiyor; strangüle herni: içeriğin kanlanması bozulmuş (cerrahi acil).",
+  "Strangülasyon işaretleri: sürekli ağrı, hassasiyet, ciltte kızarıklık veya renk değişikliği, ateş, taşikardi, obstrüksiyon, laktat yüksekliği.",
+  "Strangülasyon işareti yoksa analjezi ve sedasyon altında redüksiyon denenebilir.",
+  "Strangüle herniyi zorla redükte etme: nekrotik bağırsak karın içine itilir.",
+  "Femoral herni (özellikle yaşlı kadın) inkarserasyona en yatkın tiptir; düşük eşikle cerrahi."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Redükte edilemeyen herni",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Ağrılı, geri itilemeyen herni"
+      },
+      {
+       "kind": "decision",
+       "text": "Strangülasyon işareti (cilt değişikliği, peritonit, sistemik bulgu, laktat, BT bulgusu)?",
+       "yes": "Redüksiyon deneme; antibiyotik, sıvı, acil cerrahi",
+       "no": "Analjezi ± prosedürel sedasyon, Trendelenburg, soğuk uygulama"
+      },
+      {
+       "kind": "step",
+       "text": "Nazik ve sürekli basınçla herni boynundan redüksiyon"
+      },
+      {
+       "kind": "decision",
+       "text": "Redüksiyon başarılı mı?",
+       "yes": "Gözlem (peritonit bulgusu için 6-12 saat [T]); elektif onarım",
+       "no": "Acil cerrahi"
+      },
+      {
+       "kind": "end",
+       "text": "Taburculukta geri dönme belirtilerini anlat"
+      }
+     ],
+     "refs": [
+      "wseshernia17"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "BT: obstrüksiyon, bağırsak duvarı ve içerik değerlendirmesi; tanı belirsizse ve hasta stabilse.",
+      "Redüksiyon sonrası karın ağrısı artarsa veya peritonit gelişirse 'kitle halinde redüksiyon' (mass reduction) veya perforasyon düşün."
+     ],
+     "refs": [
+      "wseshernia17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Richter hernisinde bağırsak duvarının yalnız bir kısmı sıkışır; obstrüksiyon yapmadan strangülasyon ve perforasyon gelişebilir, bu yüzden sinsi seyreder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Strangülasyon = redüksiyon yok, acil cerrahi.",
+      "Femoral herni yüksek risk.",
+      "Redüksiyondan sonra gözlem."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Femoral herni inguinal ligamentin altında, pubik tüberkülün lateralinde.",
+      "Direkt inguinal herni Hesselbach üçgeninden, indirekt herni internal halkadan çıkar.",
+      "Spigelian, obturator hernileri tanısı zor hernilerdir (obturator: yaşlı zayıf kadın, Howship-Romberg bulgusu)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnce bağırsak obstrüksiyonuyla gelen her hastada kasık ve femoral bölgeyi açıkta muayene et.",
+      "Redüksiyonu acele etmeden, sedasyon altında ve kasları gevşemiş halde dene."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 yaşında kadın, sağ kasıkta 1 gündür ağrılı, kızarık şişlik, kusma. Laktat 3,2.",
+     "question": "Yaklaşım?",
+     "answer": "Strangüle femoral herni şüphesi: redüksiyon deneme; sıvı, analjezi, antibiyotik, acil cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wseshernia17",
+   "title": "2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias",
+   "authors": "Birindelli A, et al.",
+   "journal": "World J Emerg Surg. 2017;12:37",
+   "year": 2017,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Birindelli+2017+update+WSES+guidelines+emergency+repair+complicated+abdominal+wall+hernias"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of treatment for inguinal and femoral hernia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=incarcerated%20inguinal%20femoral%20hernia"
+  }
+ ]
+}

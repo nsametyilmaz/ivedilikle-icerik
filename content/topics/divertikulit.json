@@ -1,0 +1,194 @@
+{
+ "id": "divertikulit",
+ "title": "Divertikülit",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES 2020 + AGA 2021",
+ "summary": [
+  "Sol alt kadran ağrısı, ateş, lökositoz; kesin tanı için BT (özellikle ilk atakta).",
+  "Komplike olmayan, immünkompetan, sistemik bulgusu olmayan hastada antibiyotiksiz ayaktan izlem seçenektir (DIABOLO, AVOD).",
+  "Antibiyotik gerekenler: immünsüpresyon, sistemik inflamasyon, ağır komorbidite, gebelik, ağızdan alamama.",
+  "Apse > 3-4 cm: perkütan drenaj + antibiyotik; daha küçük apse antibiyotikle.",
+  "Pürülan veya fekal peritonit (Hinchey III-IV): acil cerrahi."
+ ],
+ "sections": [
+  {
+   "key": "siniflama",
+   "title": "Sınıflama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hinchey (modifiye)",
+      "Bulgu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "0",
+       "Hafif klinik divertikülit",
+       "Ayaktan, seçilmiş hastada antibiyotiksiz"
+      ],
+      [
+       "Ia",
+       "Perikolik inflamasyon veya flegmon",
+       "Antibiyotik"
+      ],
+      [
+       "Ib",
+       "Perikolik veya mezokolik apse",
+       "Antibiyotik ± drenaj"
+      ],
+      [
+       "II",
+       "Pelvik veya uzak apse",
+       "Perkütan drenaj + antibiyotik"
+      ],
+      [
+       "III",
+       "Pürülan peritonit",
+       "Acil cerrahi"
+      ],
+      [
+       "IV",
+       "Fekal peritonit",
+       "Acil cerrahi"
+      ]
+     ],
+     "refs": [
+      "wsesdiv20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ayaktan antibiyotik gerekiyorsa: amoksisilin-klavulanat veya siprofloksasin + metronidazol, 4-7 gün.",
+      "Yatış: ağrı kontrolü, oral alamama, komplike hastalık, yaşlı ve komorbid hasta.",
+      "Atak sonrası 6-8 hafta içinde kolonoskopi: özellikle komplike atak veya henüz yapılmamışsa (malignite dışlama)."
+     ],
+     "refs": [
+      "wsesdiv20",
+      "agadiv21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kuruyemiş, mısır ve çekirdekli meyvelerin divertikülit yaptığı inancı büyük kohort çalışmalarla çürütüldü; bu yiyeceklerin yasaklanması gerekmez."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "BT ile tanı.",
+      "Komplike değilse antibiyotiksiz izlem seçeneği.",
+      "Apse > 3-4 cm: drenaj.",
+      "Hinchey III-IV: cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Divertikülit sol kolonda, divertiküler kanama sağ kolonda daha sıktır.",
+      "Kolovezikal fistül: pnömatüri ve fekalüri.",
+      "Hinchey sınıflaması peritonit evresini gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Antibiyotiksiz izlenen hastaya ateş, kusma veya artan ağrıda geri gelmesini söyle ve 2-3 gün içinde kontrol planla.",
+      "Yaşlı, immünsüprese hastada bulgular silik: BT eşiğini düşük tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında, sağlıklı, sol alt kadran ağrısı, ateş 37,9, lökosit 12.500. BT'de sigmoid divertikülit, apse ve serbest hava yok; ağızdan alıyor.",
+     "question": "Yaklaşım?",
+     "answer": "Komplike olmayan divertikülit: ayaktan analjezi ve sıvı diyet; sistemik bulgu yok sayılırsa antibiyotiksiz izlem seçeneği, 2-3 gün sonra kontrol; daha önce yapılmadıysa 6-8 hafta sonra kolonoskopi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wsesdiv20",
+   "title": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+   "authors": "Sartelli M, et al.",
+   "journal": "World J Emerg Surg. 2020;15:32",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sartelli+2020+update+WSES+guidelines+acute+colonic+diverticulitis+emergency+setting"
+  },
+  {
+   "id": "agadiv21",
+   "title": "AGA clinical practice update on medical management of colonic diverticulitis",
+   "authors": "Peery AF, et al.",
+   "journal": "Gastroenterology. 2021;160(3):906-911",
+   "year": 2021,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Peery+AGA+clinical+practice+update+medical+management+colonic+diverticulitis+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute colonic diverticulitis: Medical management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20diverticulitis%20management"
+  }
+ ]
+}

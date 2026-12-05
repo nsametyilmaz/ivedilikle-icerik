@@ -1,0 +1,268 @@
+{
+ "id": "sirozun-komplikasyonlari-sbp-ensefalopati-varis",
+ "title": "Sirozun komplikasyonları (SBP, ensefalopati, varis)",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EASL 2018 dekompanse siroz + Baveno VII",
+ "summary": [
+  "Asitli sirozlu hasta her yatışta tanısal parasentez: asit nötrofil ≥ 250/mm³ = spontan bakteriyel peritonit (SBP).",
+  "SBP: seftriakson veya sefotaksim (nozokomiyalde daha geniş) + albümin (1. gün 1,5 g/kg, 3. gün 1 g/kg).",
+  "Hepatik ensefalopati: tetikleyiciyi bul (enfeksiyon, GİS kanaması, ilaç, elektrolit, kabızlık) + laktuloz; rifaksimin ek.",
+  "Varis kanaması: vazoaktif ilaç + antibiyotik + 12 saat içinde endoskopik band ligasyonu.",
+  "Parasentez öncesi rutin TDP veya trombosit gerekmez."
+ ],
+ "sections": [
+  {
+   "key": "sbp",
+   "title": "Asit ve SBP",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tanısal parasentez: hücre sayımı, albümin (serum-asit albümin farkı ≥ 1,1 g/dL portal hipertansiyon), protein, kültür (kan kültür şişelerine).",
+      "SBP: nötrofil ≥ 250/mm³; ateş veya karın ağrısı olmayabilir (ensefalopati, AKI tek bulgu olabilir).",
+      "Antibiyotik: toplum kökenli seftriakson 1-2 g/gün; nozokomiyalde piperasilin-tazobaktam veya karbapenem.",
+      "Albümin: tanıda 1,5 g/kg, 3. günde 1 g/kg (hepatorenal sendromu önler).",
+      "Büyük hacimli parasentez (> 5 L): çekilen her litre için 6-8 g albümin."
+     ],
+     "refs": [
+      "easldc18"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "alb",
+     "title": "Albümin dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "lt",
+       "label": "Çekilen asit",
+       "unit": "L",
+       "default": 6,
+       "min": 0,
+       "max": 20,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "SBP 1. gün (1,5 g/kg)",
+       "expr": "1.5*kg",
+       "unit": "g",
+       "decimals": 0
+      },
+      {
+       "label": "SBP 3. gün (1 g/kg)",
+       "expr": "kg",
+       "unit": "g",
+       "decimals": 0
+      },
+      {
+       "label": "Parasentez sonrası (8 g/L, > 5 L ise)",
+       "expr": "lt > 5 ? 8*lt : 0",
+       "unit": "g",
+       "decimals": 0
+      }
+     ],
+     "note": "%20 albümin 100 mL = 20 g."
+    }
+   ]
+  },
+  {
+   "key": "he",
+   "title": "Hepatik ensefalopati",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "West Haven",
+      "Bulgu"
+     ],
+     "rows": [
+      [
+       "1",
+       "Dikkat azalması, uyku düzeni bozukluğu, öfori veya anksiyete"
+      ],
+      [
+       "2",
+       "Letarji, oryantasyon bozukluğu, asteriksis"
+      ],
+      [
+       "3",
+       "Somnolans ama uyandırılabilir, belirgin konfüzyon"
+      ],
+      [
+       "4",
+       "Koma"
+      ]
+     ],
+     "refs": [
+      "aasldhe14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Laktuloz 25 mL 1-2 saatte bir, günde 2-3 yumuşak dışkıya kadar; sonra titre. Ağızdan alamayanda lavman.",
+      "Rifaksimin 550 mg 2x1 (tekrarlayan HE'de ek).",
+      "Amonyak düzeyi tanı için şart değil; normal amonyak HE'yi büyük ölçüde dışlar.",
+      "Derece 3-4'te havayolu koruması; benzodiazepinden kaçın."
+     ],
+     "refs": [
+      "aasldhe14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "varis",
+   "title": "Varis kanaması (özet)",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hedef Hb 7-8 g/dL; fazla transfüzyon portal basıncı artırır.",
+      "Oktreotid 50 µg + 50 µg/saat veya terlipressin 2 mg 4 saatte bir; seftriakson 1 g/gün; 12 saat içinde band ligasyonu.",
+      "Child C (10-13 puan) veya Child B + aktif kanama: 72 saat içinde erken (preemptif) TIPS."
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SBP'de albümin eklenmesi böbrek yetmezliğini yaklaşık %30'dan %10'a, mortaliteyi de yaklaşık yarıya indirdi (Sort ve ark. 1999)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Asitli her yatışta parasentez.",
+      "PMN ≥ 250 = SBP.",
+      "SBP: seftriakson + albümin.",
+      "HE: tetikleyiciyi bul + laktuloz.",
+      "Varis: vazoaktif + antibiyotik + band."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "SAAG ≥ 1,1 g/dL portal hipertansiyon; < 1,1 peritoneal karsinomatoz, TB, pankreatit.",
+      "En sık SBP etkeni E. coli.",
+      "Hepatorenal sendrom tedavisi: terlipressin + albümin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sirozlu hastada açıklanamayan kötüleşmede (konfüzyon, AKI, hipotansiyon) önce parasentez yap.",
+      "Parasentezi INR yüksek diye erteleme; kanama komplikasyonu çok nadirdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Alkolik sirozlu, 70 kg, asitli hasta; 2 gündür konfüzyon, ateş yok. Asit PMN 480/mm³, kreatinin 1,6.",
+     "question": "Tedavi?",
+     "answer": "SBP + hepatik ensefalopati: seftriakson 2 g/gün, albümin 105 g (1. gün) ve 70 g (3. gün), laktuloz; diğer tetikleyicileri (GİS kanaması, elektrolit) ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "easldc18",
+   "title": "EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis",
+   "authors": "European Association for the Study of the Liver",
+   "journal": "J Hepatol. 2018;69(2):406-460",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=EASL+clinical+practice+guidelines+decompensated+cirrhosis+2018"
+  },
+  {
+   "id": "aasldhe14",
+   "title": "Hepatic encephalopathy in chronic liver disease: 2014 practice guideline by AASLD and EASL",
+   "authors": "Vilstrup H, et al.",
+   "journal": "Hepatology. 2014;60(2):715-735",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Vilstrup+hepatic+encephalopathy+chronic+liver+disease+2014+practice+guideline+AASLD+EASL"
+  },
+  {
+   "id": "baveno7",
+   "title": "Baveno VII: renewing consensus in portal hypertension",
+   "authors": "de Franchis R, et al.",
+   "journal": "J Hepatol. 2022;76(4):959-974",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=de+Franchis+Baveno+VII+renewing+consensus+portal+hypertension"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Spontaneous bacterial peritonitis in adults: Treatment and prophylaxis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=spontaneous%20bacterial%20peritonitis%20treatment"
+  }
+ ]
+}

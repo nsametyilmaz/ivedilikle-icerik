@@ -1,0 +1,170 @@
+{
+ "id": "volvulus",
+ "title": "Volvulus",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASCRS 2021 kolonik volvulus kılavuzu",
+ "summary": [
+  "Sigmoid volvulus: yaşlı, kronik kabız, kurumda yaşayan veya nörolojik hastalıklı hasta; büyük karın distansiyonu.",
+  "Grafide 'kahve çekirdeği' görünümü; BT'de 'girdap (whirl)' işareti.",
+  "İskemi veya perforasyon yoksa endoskopik detorsiyon, ardından aynı yatışta elektif sigmoid rezeksiyonu (nüks %60'a kadar).",
+  "Çekum volvulusu: endoskopik detorsiyon genellikle başarısız; cerrahi (sağ hemikolektomi).",
+  "Mide volvulusu: Borchardt üçlüsü (şiddetli epigastrik ağrı, kusamadan öğürme, NG tüpün geçmemesi)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Kim",
+      "Görüntüleme",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Sigmoid",
+       "Yaşlı, kabız, nörolojik hastalık",
+       "Kahve çekirdeği; BT'de girdap",
+       "Endoskopik detorsiyon + rektal tüp; sonra elektif rezeksiyon. İskemi/perforasyonda acil cerrahi"
+      ],
+      [
+       "Çekum",
+       "Daha genç, gebelik, geçirilmiş cerrahi",
+       "Sol üst kadrana yer değiştirmiş dilate çekum",
+       "Cerrahi (sağ hemikolektomi)"
+      ],
+      [
+       "Mide",
+       "Paraözofageal herni, yaşlı",
+       "Toraks veya üst batında 'baş aşağı' mide",
+       "NG dekompresyon (geçebilirse), acil cerrahi"
+      ],
+      [
+       "Orta bağırsak (midgut)",
+       "Yenidoğan ve bebek, malrotasyon",
+       "Safralı kusma; ultrasonda girdap, kontrastlı grafi",
+       "Acil cerrahi (Ladd)"
+      ]
+     ],
+     "refs": [
+      "volvulus"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Peritonit, ateş, laktat yüksekliği, endoskopide mukozal iskemi: acil cerrahi.",
+      "Sıvı-elektrolit düzeltme ve antibiyotik (iskemi şüphesinde)."
+     ],
+     "refs": [
+      "volvulus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sigmoid volvulus 'volvulus kuşağı' denilen Afrika, Güney Amerika ve Orta Doğu'da (Türkiye dahil) lif zengin beslenme ve yüksek rakım nedeniyle görece sık görülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kahve çekirdeği = sigmoid volvulus.",
+      "İskemi yoksa endoskopik detorsiyon.",
+      "Çekum volvulusu cerrahi.",
+      "Safralı kusan bebek: midgut volvulus."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Borchardt üçlüsü: mide volvulusu.",
+      "Yenidoğanda safralı kusma malrotasyon ve midgut volvulus dışlanana kadar cerrahi acildir.",
+      "Ogilvie sendromu (psödoobstrüksiyon) mekanik tıkanıklık olmadan kolon dilatasyonudur; neostigmin kullanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı bakımevi hastasında belirgin distansiyon ve kabızlığı 'fekalom' sanma; grafi veya BT ile volvulusu dışla.",
+      "Çekum çapı > 12 cm ise perforasyon riski yüksektir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "82 yaşında, Parkinson hastası, 3 gündür gaz-gaita çıkaramıyor, karın çok distandü. Peritonit yok. Grafide büyük ters U şeklinde kolon ansı.",
+     "question": "Yaklaşım?",
+     "answer": "Sigmoid volvulus: sıvı ve elektrolit, endoskopik detorsiyon ve rektal tüp; mukozal iskemi yoksa aynı yatışta elektif sigmoid rezeksiyonunu cerrahla planla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "volvulus",
+   "title": "Colonic volvulus: ASCRS clinical practice guidelines for the management of colonic volvulus and acute colonic pseudo-obstruction",
+   "authors": "Alavi K, et al.",
+   "journal": "Dis Colon Rectum. 2021;64(9):1046-1057",
+   "year": 2021,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ASCRS+clinical+practice+guidelines+colonic+volvulus+acute+colonic+pseudo-obstruction+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Sigmoid volvulus",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sigmoid%20volvulus"
+  }
+ ]
+}

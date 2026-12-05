@@ -1,0 +1,242 @@
+{
+ "id": "alt-gis-kanama",
+ "title": "Alt GİS kanama",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACG 2023 alt GİS kanaması kılavuzu",
+ "summary": [
+  "En sık nedenler: divertikül, anjiyodisplazi, hemoroid, kolit (iskemik, enfeksiyöz, inflamatuvar), polipektomi sonrası, tümör.",
+  "Hematokezi + hemodinamik instabilite: üst GİS kaynağını (yaklaşık %10-15) dışla.",
+  "Oakland skoru ≤ 8 olan hasta güvenle taburcu edilip ayaktan kolonoskopiye yönlendirilebilir.",
+  "Aktif kanama + instabilite: BT anjiyografi, ardından transkateter embolizasyon.",
+  "Acil (24 saat içinde) kolonoskopinin rutin yararı gösterilmedi."
+ ],
+ "sections": [
+  {
+   "key": "risk",
+   "title": "Risk değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "oak",
+     "title": "Oakland skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 65,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      },
+      {
+       "id": "cins",
+       "label": "Cinsiyet (1 erkek, 0 kadın)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "onc",
+       "label": "Önceki alt GİS kanaması (1/0)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "rt",
+       "label": "Rektal tuşede kan (1/0)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "nb",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 85,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "skb",
+       "label": "Sistolik KB",
+       "unit": "mmHg",
+       "default": 135,
+       "min": 50,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "hb",
+       "label": "Hemoglobin",
+       "unit": "g/dL",
+       "default": 13.5,
+       "min": 3,
+       "max": 20,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Oakland",
+       "expr": "(yas >= 70 ? 2 : (yas >= 40 ? 1 : 0)) + cins + onc + rt + (nb >= 110 ? 3 : (nb >= 90 ? 2 : (nb >= 70 ? 1 : 0))) + (skb >= 160 ? 0 : (skb >= 130 ? 2 : (skb >= 120 ? 3 : (skb >= 90 ? 4 : 5)))) + (hb >= 16 ? 0 : (hb >= 13 ? 4 : (hb >= 11 ? 8 : (hb >= 9 ? 13 : (hb >= 7 ? 17 : 22)))))",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≤ 8: güvenli taburculuk olasılığı yüksek (ACG 2023). Yüksek skor: yatış ve kolonoskopi."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Şok indeksi (nabız / sistolik KB) > 1 aktif kanamayı düşündürür; BT anjiyografi endikasyonu."
+     ],
+     "refs": [
+      "acglgib23",
+      "oakland"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kısıtlayıcı transfüzyon: Hb < 7 g/dL (kardiyovasküler hastalıkta < 8).",
+      "Antikoagülanı kanama şiddetine göre beklet veya geri döndür; aspirin sekonder korumada genellikle sürdürülür.",
+      "Aktif kanama ve instabilite: BT anjiyo, pozitifse embolizasyon; negatifse ve kanama sürüyorsa üst endoskopi.",
+      "Kolonoskopi yatış süresinde, uygun barsak hazırlığından sonra.",
+      "Cerrahi: tüm yöntemlerin başarısız olduğu ve lokalize edilmiş kanamada."
+     ],
+     "refs": [
+      "acglgib23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Divertiküler kanama çoğunlukla sağ kolondan gelir, divertikülit ise çoğunlukla sol kolonda görülür; iki hastalığın yer tercihi farklıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hematokezi + şok: üst GİS'i dışla.",
+      "Oakland ≤ 8: taburcu.",
+      "İnstabilite: BT anjiyo.",
+      "Acil kolonoskopi rutin değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Divertiküler kanama ağrısızdır ve çoğu kendiliğinden durur.",
+      "İskemik kolit: yaşlıda ani kramp tarzı ağrı ve ardından kanlı ishal; sol kolon (dalak köşesi) sık.",
+      "Meckel divertikülü: çocukta ağrısız masif rektal kanama, teknesyum taraması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hemoroid kanaması tanısını koymadan önce yaşlıda veya anemisi olan hastada kolonoskopi planla.",
+      "Kanama miktarını yatak çarşafı veya klozet tarifinden tahmin etmek güvenilmez; hemodinamiye ve Hb'ye güven."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında kadın, bir kez parlak kırmızı rektal kanama. Nabız 76, KB 135/80, Hb 13,6, rektal tuşede kan izi, önceki kanama yok.",
+     "question": "Yaklaşım?",
+     "answer": "Oakland: yaş 1 + kadın 0 + rektal kan 1 + nabız 1 + KB 2 + Hb 4 = 9; eşiğin hemen üstünde, kısa gözlem ve yatış değerlendirmesi; stabil kalırsa erken ayaktan kolonoskopi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acglgib23",
+   "title": "ACG clinical guideline: management of acute lower gastrointestinal bleeding",
+   "authors": "Sengupta N, et al.",
+   "journal": "Am J Gastroenterol. 2023;118(2):208-231",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sengupta+ACG+clinical+guideline+acute+lower+gastrointestinal+bleeding+2023"
+  },
+  {
+   "id": "oakland",
+   "title": "Derivation and validation of a novel risk score for safe discharge after acute lower gastrointestinal bleeding (Oakland score)",
+   "authors": "Oakland K, et al.",
+   "journal": "Lancet Gastroenterol Hepatol. 2017;2(9):635-643",
+   "year": 2017,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Oakland+risk+score+safe+discharge+acute+lower+gastrointestinal+bleeding+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to acute lower gastrointestinal bleeding in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lower%20gastrointestinal%20bleeding%20adults"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "gastroenterit",
+ "title": "Gastroenterit",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESPGHAN 2014 + IDSA 2017",
+ "summary": [
+  "Çoğu viral ve kendi kendini sınırlar; temel tedavi oral rehidrasyon.",
+  "Dehidratasyonu klinik olarak değerlendir (çocukta Klinik Dehidratasyon Skalası).",
+  "Hafif-orta dehidratasyonda oral rehidrasyon tuzu (ORS); kusan çocukta ondansetron sonrası küçük yudumlarla.",
+  "Antibiyotik çoğu hastada gereksiz; kanlı ishal + ateş, sepsis, bağışıklık baskılanması, kolera, şigella veya ağır turist ishalinde.",
+  "Kanlı ishalde antimotilite ilaç (loperamid) verme; STEC şüphesinde antibiyotik HÜS riskini artırabilir."
+ ],
+ "sections": [
+  {
+   "key": "dehidratasyon",
+   "title": "Dehidratasyon değerlendirme (çocuk)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "cds",
+     "title": "Klinik Dehidratasyon Skalası",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "g",
+       "label": "Genel görünüm (0 normal, 1 susamış-huzursuz veya letarjik ama irritabl, 2 uykulu-gevşek-soğuk-terli)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "go",
+       "label": "Gözler (0 normal, 1 hafif çökük, 2 çok çökük)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "m",
+       "label": "Mukoza (0 nemli, 1 yapışkan, 2 kuru)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "t",
+       "label": "Gözyaşı (0 var, 1 azalmış, 2 yok)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Toplam (0: yok, 1-4: hafif-orta, 5-8: orta-ağır)",
+       "expr": "g + go + m + t",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "Kapiller dolum süresi > 2 sn, anormal turgor ve anormal solunum en güvenilir tek bulgulardır."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Dehidratasyon",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Yok",
+       "Normal beslenme, her ishalde ORS (< 2 yaş 50-100 mL, > 2 yaş 100-200 mL)"
+      ],
+      [
+       "Hafif-orta",
+       "ORS 50-100 mL/kg, 3-4 saatte; kusmada 5 mL'lik yudumlar, ondansetron"
+      ],
+      [
+       "Ağır veya oral başarısız",
+       "IV izotonik sıvı 20 mL/kg bolus, sonra hızlı rehidrasyon; nazogastrik ORS alternatif"
+      ]
+     ],
+     "refs": [
+      "espghan14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi ve antibiyotik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ondansetron (6 ay üstü) kusmayı azaltır ve IV sıvı ihtiyacını azaltır.",
+      "Laktozsuz diyet rutin değil; beslenmeye erken dön.",
+      "Erişkinde ateşsiz sulu ishalde loperamid kullanılabilir.",
+      "Antibiyotik gerekiyorsa erişkinde azitromisin 1 g tek doz veya 500 mg/gün 3 gün (kinolon direnci yüksek); çocukta azitromisin 10 mg/kg/gün 3 gün.",
+      "Son kullanılan antibiyotik veya hastane yatışı + ishal: C. difficile (oral vankomisin veya fidaksomisin).",
+      "Dışkı kültürü: kanlı ishal, ateş, ağır hastalık, salgın, bağışıklık baskılanması, > 7 gün süren ishal."
+     ],
+     "refs": [
+      "espghan14",
+      "idsadia17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dünya Sağlık Örgütü'nün oral rehidrasyon tuzu 20. yüzyılın en önemli tıbbi gelişmelerinden biri sayılır; sodyum ve glukozun bağırsakta birlikte emilmesi (SGLT1) ilkesine dayanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "ORS her zaman ilk seçenek.",
+      "Kusan çocuğa ondansetron.",
+      "Kanlı ishalde loperamid yok.",
+      "Antibiyotik seçilmiş hastaya."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HÜS: mikroanjiyopatik hemolitik anemi, trombositopeni, AKI; çoğunlukla STEC (O157:H7) sonrası.",
+      "Rotavirüs çocukta en sık ağır gastroenterit nedeni (aşıyla azaldı).",
+      "Bacillus cereus toksini: kızarmış pilav, 1-6 saatte kusma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Gastroenteritli çocuğu taburcu ederken ORS'nin nasıl hazırlanacağını ve hangi belirtilerde (idrar azalması, uykuya meyil, kanlı ishal) geri geleceklerini göster.",
+      "Kusması olan her çocuğu gastroenterit sayma: invajinasyon, DKA, menenjit, idrar yolu enfeksiyonu, kafa içi basınç artışını düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında, 12 kg, 2 gündür ishal ve kusma. Gözler hafif çökük, mukoza yapışkan, gözyaşı azalmış, genel durum huzursuz.",
+     "question": "Yaklaşım?",
+     "answer": "CDS 4: hafif-orta dehidratasyon. Ondansetron 2 mg, 4 saatte 600-1200 mL ORS küçük yudumlarla; başarısızsa nazogastrik ORS veya IV sıvı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "espghan14",
+   "title": "European Society for Pediatric Gastroenterology, Hepatology, and Nutrition/European Society for Pediatric Infectious Diseases evidence-based guidelines for the management of acute gastroenteritis in children in Europe: update 2014",
+   "authors": "Guarino A, et al.",
+   "journal": "J Pediatr Gastroenterol Nutr. 2014;59(1):132-152",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Guarino+ESPGHAN+ESPID+guidelines+acute+gastroenteritis+children+Europe+update+2014"
+  },
+  {
+   "id": "idsadia17",
+   "title": "2017 IDSA clinical practice guidelines for the diagnosis and management of infectious diarrhea",
+   "authors": "Shane AL, et al.",
+   "journal": "Clin Infect Dis. 2017;65(12):e45-e80",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Shane+2017+IDSA+clinical+practice+guidelines+infectious+diarrhea"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the child with acute diarrhea in resource-rich countries",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20diarrhea%20child"
+  }
+ ]
+}

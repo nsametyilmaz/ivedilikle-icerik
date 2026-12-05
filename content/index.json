@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 16,
+ "contentVersion": 17,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1112,103 +1112,188 @@
    "id": "karin-agrisi-yaklasimi",
    "title": "Karın ağrısı yaklaşımı",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Önce hayatı tehdit eden nedenleri düşün: rüptüre AAA, mezenter iskemi, perforasyon, obstrüksiyon, ektopik gebelik, MI, aort diseksiyonu, DKA.",
+   "kind": "topic"
   },
   {
    "id": "ust-gis-kanama",
-   "title": "Üst GIS kanama",
+   "title": "Üst GİS kanama",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Resüsitasyon: iki geniş damar yolu, kısıtlayıcı transfüzyon (Hb < 7 g/dL; kardiyovasküler hastalıkta < 8).",
+   "kind": "topic"
   },
   {
    "id": "alt-gis-kanama",
-   "title": "Alt GIS kanama",
+   "title": "Alt GİS kanama",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "En sık nedenler: divertikül, anjiyodisplazi, hemoroid, kolit (iskemik, enfeksiyöz, inflamatuvar), polipektomi sonrası, tümör.",
+   "kind": "topic"
   },
   {
    "id": "akut-pankreatit",
    "title": "Akut pankreatit",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Tanı: 3 ölçütten 2'si: tipik epigastrik (sırta yayılan) ağrı, lipaz (veya amilaz) > 3 kat, tipik görüntüleme.",
+   "kind": "topic"
   },
   {
    "id": "akut-kolesistit-ve-kolanjit",
    "title": "Akut kolesistit ve kolanjit",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kolesistit tanısı (TG18): lokal inflamasyon (Murphy bulgusu, sağ üst kadran ağrısı) + sistemik inflamasyon (ateş, CRP, lökosit) + görüntüleme.",
+   "kind": "topic"
   },
   {
    "id": "apandisit",
    "title": "Apandisit",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Klasik öykü: göbek çevresinden sağ alt kadrana göç eden ağrı, iştahsızlık, bulantı, hafif ateş.",
+   "kind": "topic"
   },
   {
    "id": "ince-bagirsak-obstruksiyonu",
-   "title": "Ince bağırsak obstrüksiyonu",
+   "title": "İnce bağırsak obstrüksiyonu",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "En sık neden geçirilmiş cerrahiye bağlı yapışıklıklar; ardından herniler ve tümörler.",
+   "kind": "topic"
   },
   {
    "id": "volvulus",
    "title": "Volvulus",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Sigmoid volvulus: yaşlı, kronik kabız, kurumda yaşayan veya nörolojik hastalıklı hasta; büyük karın distansiyonu.",
+   "kind": "topic"
   },
   {
    "id": "mezenter-iskemi",
    "title": "Mezenter iskemi",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Muayeneyle orantısız şiddetli karın ağrısı: özellikle AF, yakın MI, periferik arter hastalığı olan yaşlıda.",
+   "kind": "topic"
   },
   {
    "id": "divertikulit",
    "title": "Divertikülit",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Sol alt kadran ağrısı, ateş, lökositoz; kesin tanı için BT (özellikle ilk atakta).",
+   "kind": "topic"
   },
   {
    "id": "perforasyon",
-   "title": "Perforasyon",
+   "title": "Perforasyon (içi boş organ)",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Ani başlayan şiddetli karın ağrısı, tahta gibi karın; yaşlı ve steroid kullananlarda bulgular silik.",
+   "kind": "topic"
   },
   {
    "id": "insuler-herni",
-   "title": "Insüler herni",
+   "title": "İnkarsere ve strangüle herni",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İnkarsere herni: içerik geri itilemiyor; strangüle herni: içeriğin kanlanması bozulmuş (cerrahi acil).",
+   "kind": "topic"
   },
   {
    "id": "akut-karaciger-yetmezligi",
    "title": "Akut karaciğer yetmezliği",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Tanım: önceden karaciğer hastalığı olmayan kişide 26 hafta içinde gelişen koagülopati (INR ≥ 1,5) ve ensefalopati.",
+   "kind": "topic"
   },
   {
    "id": "sirozun-komplikasyonlari-sbp-ensefalopati-varis",
    "title": "Sirozun komplikasyonları (SBP, ensefalopati, varis)",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Asitli sirozlu hasta her yatışta tanısal parasentez: asit nötrofil ≥ 250/mm³ = spontan bakteriyel peritonit (SBP).",
+   "kind": "topic"
   },
   {
    "id": "gastroenterit",
    "title": "Gastroenterit",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Çoğu viral ve kendi kendini sınırlar; temel tedavi oral rehidrasyon.",
+   "kind": "topic"
   },
   {
    "id": "yabanci-cisim-yutma",
    "title": "Yabancı cisim yutma",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Özofagusta düğme pil: acil endoskopi (ideal 2 saat içinde); birkaç saatte ağır yanık ve fistül yapar.",
+   "kind": "topic"
   },
   {
    "id": "anorektal-aciller",
    "title": "Anorektal aciller",
    "chapter": "gastrointestinal",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Trombozlu dış hemoroid: ilk 72 saatte eksizyon en hızlı rahatlamayı sağlar; daha geçse konservatif.",
+   "kind": "topic"
   },
   {
    "id": "akut-bobrek-hasari",
@@ -3779,6 +3864,125 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-anorektal-aciller-v1",
+   "date": "2026-12-05",
+   "topicId": "anorektal-aciller",
+   "title": "Anorektal aciller eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yabanci-cisim-yutma-v1",
+   "date": "2026-12-05",
+   "topicId": "yabanci-cisim-yutma",
+   "title": "Yabancı cisim yutma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gastroenterit-v1",
+   "date": "2026-12-05",
+   "topicId": "gastroenterit",
+   "title": "Gastroenterit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sirozun-komplikasyonlari-sbp-ensefalopati-varis-v1",
+   "date": "2026-12-05",
+   "topicId": "sirozun-komplikasyonlari-sbp-ensefalopati-varis",
+   "title": "Sirozun komplikasyonları (SBP, ensefalopati, varis) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-karaciger-yetmezligi-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-karaciger-yetmezligi",
+   "title": "Akut karaciğer yetmezliği eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-insuler-herni-v1",
+   "date": "2026-12-05",
+   "topicId": "insuler-herni",
+   "title": "İnkarsere ve strangüle herni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-perforasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "perforasyon",
+   "title": "Perforasyon (içi boş organ) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-divertikulit-v1",
+   "date": "2026-12-05",
+   "topicId": "divertikulit",
+   "title": "Divertikülit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-mezenter-iskemi-v1",
+   "date": "2026-12-05",
+   "topicId": "mezenter-iskemi",
+   "title": "Mezenter iskemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-volvulus-v1",
+   "date": "2026-12-05",
+   "topicId": "volvulus",
+   "title": "Volvulus eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ince-bagirsak-obstruksiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "ince-bagirsak-obstruksiyonu",
+   "title": "İnce bağırsak obstrüksiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-apandisit-v1",
+   "date": "2026-12-05",
+   "topicId": "apandisit",
+   "title": "Apandisit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-kolesistit-ve-kolanjit-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-kolesistit-ve-kolanjit",
+   "title": "Akut kolesistit ve kolanjit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-pankreatit-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-pankreatit",
+   "title": "Akut pankreatit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-alt-gis-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "alt-gis-kanama",
+   "title": "Alt GİS kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ust-gis-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "ust-gis-kanama",
+   "title": "Üst GİS kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-karin-agrisi-yaklasimi-v1",
+   "date": "2026-12-05",
+   "topicId": "karin-agrisi-yaklasimi",
+   "title": "Karın ağrısı yaklaşımı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-bell-paralizisi-v1",
    "date": "2026-12-05",

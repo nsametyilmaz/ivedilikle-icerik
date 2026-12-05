@@ -1,0 +1,213 @@
+{
+ "id": "akut-kolesistit-ve-kolanjit",
+ "title": "Akut kolesistit ve kolanjit",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Tokyo Kılavuzları 2018",
+ "summary": [
+  "Kolesistit tanısı (TG18): lokal inflamasyon (Murphy bulgusu, sağ üst kadran ağrısı) + sistemik inflamasyon (ateş, CRP, lökosit) + görüntüleme.",
+  "Ultrason ilk tercih: duvar kalınlaşması > 4 mm, perikolesistik sıvı, sonografik Murphy, taş.",
+  "Kolanjit: ateş, sarılık, sağ üst kadran ağrısı (Charcot); hipotansiyon ve konfüzyon eklenirse Reynolds.",
+  "Kolanjitte antibiyotik ve biliyer drenaj (ERCP); ağır (derece III) kolanjitte acil drenaj.",
+  "Kolesistitte erken (72 saat içinde, en geç 7 gün) laparoskopik kolesistektomi; cerrahi için uygun değilse perkütan kolesistostomi."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve şiddet",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tokyo 2018",
+      "Kolesistit",
+      "Kolanjit"
+     ],
+     "rows": [
+      [
+       "A",
+       "Lokal: Murphy, sağ üst kadran ağrısı/kitle/hassasiyet",
+       "Sistemik inflamasyon: ateş/titreme, laboratuvar"
+      ],
+      [
+       "B",
+       "Sistemik: ateş, CRP, lökosit",
+       "Kolestaz: bilirubin ≥ 2 mg/dL, karaciğer testleri yüksek"
+      ],
+      [
+       "C",
+       "Görüntüleme bulgusu",
+       "Görüntüleme: safra yolu dilatasyonu veya neden (taş, darlık)"
+      ],
+      [
+       "Kesin tanı",
+       "A + B + C",
+       "A + B + C"
+      ]
+     ],
+     "refs": [
+      "tg18"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Kolesistit",
+      "Kolanjit"
+     ],
+     "rows": [
+      [
+       "I (hafif)",
+       "Organ yetmezliği yok",
+       "Organ yetmezliği yok"
+      ],
+      [
+       "II (orta)",
+       "Lökosit > 18.000, palpabl kitle, > 72 saat, lokal komplikasyon (gangren, apse)",
+       "Lökosit > 12.000 veya < 4000, ateş ≥ 39, yaş ≥ 75, bilirubin ≥ 5, albümin düşük"
+      ],
+      [
+       "III (ağır)",
+       "Organ yetmezliği (kardiyovasküler, nörolojik, solunum, böbrek, karaciğer, hematolojik)",
+       "Organ yetmezliği"
+      ]
+     ],
+     "refs": [
+      "tg18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Antibiyotik (toplum kökenli, hafif-orta): seftriakson + metronidazol veya ampisilin-sulbaktam; ağır veya nozokomiyal: piperasilin-tazobaktam veya meropenem.",
+      "Kolanjitte biliyer drenaj: derece III acil (24 saat içinde, mümkünse daha erken), derece II erken (24-48 saat), derece I antibiyotiğe yanıt yoksa.",
+      "Kolesistit: erken laparoskopik kolesistektomi; yüksek riskli hastada perkütan kolesistostomi.",
+      "Akalküloz kolesistit: kritik hastada (yanık, travma, uzun yoğun bakım); kolesistostomi sık gerekir.",
+      "Analjezi: NSAİİ (diklofenak veya ketorolak) ve opioid."
+     ],
+     "refs": [
+      "tg18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Murphy bulgusu yaşlılarda duyarlılığını kaybeder; yaşlı hastaların önemli bir kısmında ateş ve lökositoz olmadan gangrenli kolesistit gelişebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kolesistit: A + B + C.",
+      "Ultrason ilk tercih.",
+      "Kolanjit: antibiyotik + drenaj.",
+      "Erken kolesistektomi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Charcot üçlüsü: ateş, sarılık, sağ üst kadran ağrısı. Reynolds beşlisi: + hipotansiyon, konfüzyon.",
+      "Amfizematöz kolesistit: diyabetik erkek, gaz yapan bakteriler, acil cerrahi.",
+      "Mirizzi sendromu: sistik kanaldaki taşın ana safra kanalına bası yapması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Septik şokta kaynağı bulunamayan yaşlı hastada safra yollarını ultrasonla tara.",
+      "Kolanjit hastasında ERCP ekibini erken ara; antibiyotik tek başına yetmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "79 yaşında, ateş 39,2, sarılık, sağ üst kadran ağrısı, KB 85/50, konfüzyon. Bilirubin 6,2, USG'de koledok 12 mm.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Ağır (derece III) kolanjit: sıvı, vazopressör, kültürler, piperasilin-tazobaktam, acil ERCP ile biliyer drenaj."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tg18",
+   "title": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis and acute cholangitis",
+   "authors": "Yokoe M, Kiriyama S, et al.",
+   "journal": "J Hepatobiliary Pancreat Sci. 2018;25(1):41-54",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tokyo+Guidelines+2018+diagnostic+criteria+severity+grading+acute+cholecystitis+cholangitis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute calculous cholecystitis: Clinical features and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20cholecystitis%20diagnosis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute cholangitis: Clinical manifestations, diagnosis, and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20cholangitis"
+  }
+ ]
+}

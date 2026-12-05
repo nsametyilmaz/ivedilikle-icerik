@@ -1,0 +1,242 @@
+{
+ "id": "akut-pankreatit",
+ "title": "Akut pankreatit",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACG 2024 + revize Atlanta 2012",
+ "summary": [
+  "Tanı: 3 ölçütten 2'si: tipik epigastrik (sırta yayılan) ağrı, lipaz (veya amilaz) > 3 kat, tipik görüntüleme.",
+  "Tanı klinik ve lipazla konduysa ilk 72 saatte BT gerekmez; tanı belirsizse veya kötüleşme varsa BT.",
+  "Sıvı: ılımlı, hedefe yönelik (Ringer laktat); agresif sıvı (WATERFALL) sıvı yüklenmesini artırdı, yarar sağlamadı.",
+  "Erken oral beslenme (ağrı azalınca, 24-48 saat içinde); profilaktik antibiyotik yok.",
+  "Safra taşı pankreatitinde aynı yatışta kolesistektomi; kolanjit varsa 24 saat içinde ERCP."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve şiddet",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Şiddet (revize Atlanta)",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "Organ yetmezliği ve lokal komplikasyon yok"
+      ],
+      [
+       "Orta ağır",
+       "Geçici organ yetmezliği (< 48 saat) veya lokal/sistemik komplikasyon"
+      ],
+      [
+       "Ağır",
+       "Kalıcı organ yetmezliği (> 48 saat)"
+      ]
+     ],
+     "refs": [
+      "atlanta12"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "bisap",
+     "title": "BISAP",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "BUN > 25 mg/dL (üre > 53,5 mg/dL)",
+       "points": 1
+      },
+      {
+       "label": "Bilinç bozukluğu",
+       "points": 1
+      },
+      {
+       "label": "SIRS (≥ 2 ölçüt)",
+       "points": 1
+      },
+      {
+       "label": "Yaş > 60",
+       "points": 1
+      },
+      {
+       "label": "Plevral efüzyon",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 2,
+       "label": "Mortalite düşük (< %2)",
+       "level": "low"
+      },
+      {
+       "min": 3,
+       "max": 5,
+       "label": "Mortalite artmış (yaklaşık %5-20)",
+       "level": "high"
+      }
+     ],
+     "note": "İlk 24 saatte hesaplanır."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nedenler: safra taşı (en sık), alkol, hipertrigliseridemi (> 1000 mg/dL), ERCP sonrası, hiperkalsemi, ilaçlar, travma.",
+      "Etiyoloji için ilk gün sağ üst kadran ultrasonu, trigliserit ve kalsiyum."
+     ],
+     "refs": [
+      "acgap24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ringer laktat: hipovolemide 10 mL/kg bolus, sonra yaklaşık 1,5 mL/kg/saat; idrar çıkışı, nabız, üre ve hematokritle titre et (WATERFALL).",
+      "Analjezi: parasetamol, NSAİİ (böbrek uygunsa), opioid (güvenli).",
+      "Ağrı ve bulantı düzelince düşük yağlı katı diyet; oral alamıyorsa enteral (nazogastrik) beslenme, parenteral değil.",
+      "Antibiyotik yalnız enfekte nekroz veya pankreas dışı enfeksiyonda.",
+      "Hipertrigliseridemik pankreatitte insülin infüzyonu; ağırda plazmaferez.",
+      "Ağır pankreatit: yoğun bakım; nekroz ve koleksiyonların girişimi 4 haftadan sonra (duvarlanma)."
+     ],
+     "refs": [
+      "acgap24",
+      "waterfall"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lipaz düzeyi pankreatitin şiddetini göstermez; çok yüksek lipaz hafif bir atakta, normale yakın lipaz ise ağır pankreatitte görülebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "3 ölçütten 2'si.",
+      "İlk 72 saatte rutin BT yok.",
+      "Ilımlı Ringer laktat.",
+      "Erken oral beslenme.",
+      "Profilaktik antibiyotik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık iki neden: safra taşı ve alkol.",
+      "Grey-Turner (yan) ve Cullen (göbek) bulguları retroperitoneal kanamayı gösterir.",
+      "ERCP sonrası pankreatit en sık iyatrojenik nedendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Pankreatitli hastanın sıvısını 'tek sabit hızla' bırakma; 6-12 saatte bir yeniden değerlendir.",
+      "İlk atakta etiyoloji belirlenemediyse trigliserit ve kalsiyumu iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "48 yaşında kadın, epigastrik ve sırta yayılan ağrı, lipaz normalin 8 katı. Ultrasonda safra kesesi taşı. Organ yetmezliği yok.",
+     "question": "Tedavi?",
+     "answer": "Hafif safra taşı pankreatiti: Ringer laktat (hedefe yönelik), analjezi, erken oral beslenme; aynı yatışta laparoskopik kolesistektomi. Kolanjit bulgusu yoksa ERCP gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acgap24",
+   "title": "American College of Gastroenterology guidelines: management of acute pancreatitis",
+   "authors": "Tenner S, et al.",
+   "journal": "Am J Gastroenterol. 2024;119(3):419-437",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tenner+American+College+of+Gastroenterology+guidelines+management+acute+pancreatitis+2024"
+  },
+  {
+   "id": "atlanta12",
+   "title": "Classification of acute pancreatitis 2012: revision of the Atlanta classification and definitions by international consensus",
+   "authors": "Banks PA, et al.",
+   "journal": "Gut. 2013;62(1):102-111",
+   "year": 2013,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Banks+classification+acute+pancreatitis+2012+revision+Atlanta+classification"
+  },
+  {
+   "id": "waterfall",
+   "title": "Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL)",
+   "authors": "de-Madaria E, et al.",
+   "journal": "N Engl J Med. 2022;387(11):989-1000",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=de-Madaria+aggressive+moderate+fluid+resuscitation+acute+pancreatitis+WATERFALL"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of acute pancreatitis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20pancreatitis%20management"
+  }
+ ]
+}

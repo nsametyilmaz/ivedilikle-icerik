@@ -1,0 +1,202 @@
+{
+ "id": "yabanci-cisim-yutma",
+ "title": "Yabancı cisim yutma",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESGE 2016 + Ulusal Zehir Merkezi (ABD) düğme pil kılavuzu",
+ "summary": [
+  "Özofagusta düğme pil: acil endoskopi (ideal 2 saat içinde); birkaç saatte ağır yanık ve fistül yapar.",
+  "Düğme pil yutulduysa ve 12 saatten kısa süre geçtiyse, 1 yaş üstü çocukta endoskopiye kadar 10 dakikada bir 10 mL bal (en çok 6 doz).",
+  "Birden fazla mıknatıs (veya mıknatıs + metal): bağırsak duvarını sıkıştırıp perforasyon yapar; acil gastroenteroloji veya cerrahi.",
+  "Özofagusta keskin cisim ve tam tıkanıklık yapan gıda: acil endoskopi; diğer özofagus cisimleri 24 saat içinde.",
+  "Glukagon gıda tıkanıklığında etkisizdir ve önerilmez."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Cisme göre yaklaşım",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Cisim",
+      "Yer",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Düğme pil",
+       "Özofagus",
+       "Acil endoskopi (< 2 saat); öncesinde bal (≥ 1 yaş, < 12 saat) [T]"
+      ],
+      [
+       "Düğme pil",
+       "Mide ve ötesi",
+       "Belirtisizse çoğu geçer; < 5 yaş ve ≥ 20 mm pilde endoskopi düşünülebilir [T]; grafiyle takip"
+      ],
+      [
+       "Birden fazla mıknatıs",
+       "Herhangi",
+       "Acil çıkarım veya yakın izlem (gastroenteroloji, cerrahi)"
+      ],
+      [
+       "Keskin cisim (iğne, kemik)",
+       "Özofagus",
+       "Acil endoskopi"
+      ],
+      [
+       "Keskin cisim",
+       "Mide",
+       "Ulaşılabiliyorsa endoskopik çıkarım"
+      ],
+      [
+       "Gıda tıkanıklığı",
+       "Özofagus",
+       "Tam tıkanıklık (salyasını yutamıyor): acil (< 6 saat); kısmi: 24 saat içinde endoskopi; eozinofilik özofajit araştırması"
+      ],
+      [
+       "Madeni para",
+       "Özofagus",
+       "24 saat içinde endoskopi (belirtili ise acil)"
+      ],
+      [
+       "Uzun cisim (> 6 cm), büyük cisim (> 2,5 cm)",
+       "Mide",
+       "Endoskopik çıkarım"
+      ],
+      [
+       "Paket (body packer)",
+       "Bağırsak",
+       "Endoskopiyle çıkarma yok (yırtılma); toksisite veya tıkanıklıkta cerrahi"
+      ]
+     ],
+     "refs": [
+      "esgefb16",
+      "ncpcbb"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Görüntüleme: boyundan anüse kadar direkt grafi (ön-arka ve yan); düğme pilde 'çift halka' (halo) işareti ve yan grafide basamak.",
+      "Radyolüsen cisimde (balık kemiği, plastik) ve komplikasyon şüphesinde BT.",
+      "Salya akıtma, yutamama, göğüs ağrısı, stridor: özofagus tıkanıklığı veya hasar."
+     ],
+     "refs": [
+      "esgefb16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Düğme pil özofagus mukozasıyla temas edince hidroksit iyonu üreterek alkali yanık yapar; doku hasarı 2 saat içinde başlar. Bal pilin yüzeyini kaplayarak bu reaksiyonu yavaşlatır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Özofagusta pil = 2 saat.",
+      "Bal: ≥ 1 yaş, < 12 saat, 10 mL x 6.",
+      "Çoklu mıknatıs tehlikeli.",
+      "Glukagon yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Çocukta özofagusta en sık takılma yeri krikofaringeus (üst sfinkter) seviyesidir.",
+      "Erişkinde gıda tıkanıklığı altta yatan eozinofilik özofajit veya darlığı düşündürür.",
+      "Düğme pil ve madeni parayı grafide ayır: pilde çift kontur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Bilinmeyen yutma ve salya akıtan küçük çocukta pil yutmayı düşün ve grafiyi hemen çek.",
+      "Bal yalnız 1 yaşından büyük çocuklara verilir (botulizm riski)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 yaşında çocuk, 1 saat önce kumanda pili yuttuğu düşünülüyor, salya akıtıyor. Grafide üst özofagusta çift halkalı yuvarlak opasite.",
+     "question": "Yaklaşım?",
+     "answer": "Özofagusta düğme pil: 10 dakikada bir 10 mL bal (endoskopi hazırlanırken, en çok 6 doz), acil endoskopi (2 saat içinde); çıkarım sonrası özofagus hasarı için izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esgefb16",
+   "title": "Removal of foreign bodies in the upper gastrointestinal tract in adults: ESGE clinical guideline",
+   "authors": "Birk M, et al.",
+   "journal": "Endoscopy. 2016;48(5):489-496",
+   "year": 2016,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Birk+removal+foreign+bodies+upper+gastrointestinal+tract+adults+ESGE+clinical+guideline"
+  },
+  {
+   "id": "ncpcbb",
+   "title": "Button Battery Ingestion Triage and Treatment Guideline",
+   "authors": "National Capital Poison Center (Poison Control)",
+   "journal": "poison.org",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.poison.org/battery/guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Foreign bodies of the esophagus and gastrointestinal tract in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ingested%20foreign%20body%20children"
+  }
+ ]
+}

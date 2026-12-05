@@ -1,0 +1,328 @@
+{
+ "id": "ust-gis-kanama",
+ "title": "Üst GİS kanama",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACG 2021 + ESGE 2021",
+ "summary": [
+  "Resüsitasyon: iki geniş damar yolu, kısıtlayıcı transfüzyon (Hb < 7 g/dL; kardiyovasküler hastalıkta < 8).",
+  "Glasgow-Blatchford skoru (GBS) 0-1 olan hasta endoskopisiz ayaktan izlenebilir.",
+  "Endoskopi stabilizasyondan sonra 24 saat içinde; daha erken (< 6 saat) rutin yarar sağlamaz. Varis şüphesinde 12 saat içinde.",
+  "Endoskopi öncesi PPİ (80 mg IV) düşünülebilir ama endoskopiyi geciktirmemeli.",
+  "Siroz + kanama: vazoaktif ilaç (oktreotid veya terlipressin) ve antibiyotik profilaksisi (seftriakson 1 g/gün)."
+ ],
+ "sections": [
+  {
+   "key": "risk",
+   "title": "Risk değerlendirme",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "gbs",
+     "title": "Glasgow-Blatchford skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "ure",
+       "label": "Üre",
+       "unit": "mg/dL",
+       "default": 60,
+       "min": 5,
+       "max": 500,
+       "step": 1
+      },
+      {
+       "id": "hb",
+       "label": "Hemoglobin",
+       "unit": "g/dL",
+       "default": 11,
+       "min": 3,
+       "max": 20,
+       "step": 0.1
+      },
+      {
+       "id": "cins",
+       "label": "Cinsiyet (1 erkek, 0 kadın)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "skb",
+       "label": "Sistolik KB",
+       "unit": "mmHg",
+       "default": 115,
+       "min": 50,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "nb",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 95,
+       "min": 30,
+       "max": 220,
+       "step": 1
+      },
+      {
+       "id": "mel",
+       "label": "Melena (1 evet, 0 hayır)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "sen",
+       "label": "Senkop (1/0)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kc",
+       "label": "Karaciğer hastalığı (1/0)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kky",
+       "label": "Kalp yetmezliği (1/0)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "BUN (üre / 2,14)",
+       "expr": "ure/2.14",
+       "unit": "mg/dL",
+       "decimals": 1
+      },
+      {
+       "label": "GBS",
+       "expr": "(ure/2.14 > 70 ? 6 : (ure/2.14 >= 28 ? 4 : (ure/2.14 >= 22.4 ? 3 : (ure/2.14 >= 18.2 ? 2 : 0)))) + (cins == 1 ? (hb < 10 ? 6 : (hb < 12 ? 3 : (hb < 13 ? 1 : 0))) : (hb < 10 ? 6 : (hb < 12 ? 1 : 0))) + (skb < 90 ? 3 : (skb < 100 ? 2 : (skb < 110 ? 1 : 0))) + (nb >= 100 ? 1 : 0) + mel + 2*sen + 2*kc + 2*kky",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "0-1: çok düşük risk, endoskopisiz ayaktan izlem düşünülebilir (ACG, ESGE). ≥ 7: endoskopik tedavi gereksinimi yüksek. Türkiye'de üre ölçülür; BUN = üre / 2,14."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Rockall skoru endoskopi sonrası mortaliteyi; AIMS65 hastane mortalitesini öngörür.",
+      "Hematemez, kahve telvesi kusma, melena; hızlı hematokezi + instabilite üst GİS kaynaklı olabilir."
+     ],
+     "refs": [
+      "acgugib21",
+      "esgeugib21",
+      "gbsskor"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Üst GİS kanaması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "ABC, iki geniş damar yolu, kan grubu ve cross-match"
+      },
+      {
+       "kind": "step",
+       "text": "Kısıtlayıcı transfüzyon (Hb < 7; KVH'de < 8); masif kanamada masif transfüzyon protokolü"
+      },
+      {
+       "kind": "step",
+       "text": "Antikoagülan ve antiagregan: kanama şiddetine göre geri döndür (kardiyoloji ile)"
+      },
+      {
+       "kind": "decision",
+       "text": "Siroz veya varis şüphesi?",
+       "yes": "Oktreotid veya terlipressin + seftriakson 1 g; 12 saat içinde endoskopi (band ligasyonu)",
+       "no": "PPİ 80 mg IV; 24 saat içinde endoskopi"
+      },
+      {
+       "kind": "decision",
+       "text": "Endoskopik hemostaz başarısız veya yeniden kanama?",
+       "yes": "İkinci endoskopi, transarteriyel embolizasyon veya cerrahi",
+       "no": "Yüksek riskli ülserde 72 saat yüksek doz PPİ"
+      },
+      {
+       "kind": "end",
+       "text": "H. pylori testi ve eradikasyon; NSAİİ'yi kes"
+      }
+     ],
+     "refs": [
+      "acgugib21",
+      "esgeugib21",
+      "baveno7"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Eritromisin 250 mg IV endoskopiden 30-120 dakika önce mideyi boşaltarak görüşü iyileştirir.",
+      "Traneksamik asit üst GİS kanamasında önerilmez (HALT-IT).",
+      "Nazogastrik lavaj rutin değil.",
+      "Varis kanamasında kontrol edilemeyen kanamada Sengstaken-Blakemore veya Minnesota tüpü köprü tedavisi; erken TIPS."
+     ],
+     "refs": [
+      "acgugib21",
+      "esgeugib21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TRIGGER ve TRICC benzeri çalışmalarda kısıtlayıcı transfüzyon stratejisi üst GİS kanamasında mortaliteyi azalttı; fazla kan portal basıncı artırarak varis kanamasını kötüleştirir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hb < 7'de transfüzyon.",
+      "GBS 0-1: ayaktan.",
+      "Endoskopi 24 saat içinde.",
+      "Siroz: vazoaktif + antibiyotik.",
+      "TXA yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Forrest sınıflaması endoskopik yeniden kanama riskini gösterir (Ia fışkıran, Ib sızan, IIa görünür damar, IIb yapışık pıhtı).",
+      "Üre/kreatinin oranının yüksekliği üst GİS kaynağını düşündürür.",
+      "Mallory-Weiss: öğürme sonrası gastroözofageal bileşkede yırtık, çoğu kendiliğinden durur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Rektal tuşede melena görmek tanıyı hızlandırır; demir ve bizmut da siyah dışkı yapar ama yapışkan ve kötü kokulu değildir.",
+      "Antikoagülan kullanan hastada geri döndürme kararını kanama şiddeti ve tromboz riskiyle birlikte ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında erkek, NSAİİ kullanımı, 2 gündür melena. Nabız 92, KB 128/80, üre 40 mg/dL, Hb 13,5, ek hastalık yok.",
+     "question": "Risk ve yaklaşım?",
+     "answer": "BUN 18,7 (2 puan) + melena (1) = GBS 3; ayaktan izlem eşiğinin (0-1) üstünde. Yatış, PPİ, 24 saat içinde endoskopi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acgugib21",
+   "title": "ACG clinical guideline: upper gastrointestinal and ulcer bleeding",
+   "authors": "Laine L, et al.",
+   "journal": "Am J Gastroenterol. 2021;116(5):899-917",
+   "year": 2021,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Laine+ACG+clinical+guideline+upper+gastrointestinal+and+ulcer+bleeding+2021"
+  },
+  {
+   "id": "esgeugib21",
+   "title": "Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): ESGE Guideline - Update 2021",
+   "authors": "Gralnek IM, et al.",
+   "journal": "Endoscopy. 2021;53(3):300-332",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gralnek+ESGE+guideline+nonvariceal+upper+gastrointestinal+hemorrhage+update+2021"
+  },
+  {
+   "id": "gbsskor",
+   "title": "A risk score to predict need for treatment for upper-gastrointestinal haemorrhage (Glasgow-Blatchford)",
+   "authors": "Blatchford O, et al.",
+   "journal": "Lancet. 2000;356(9238):1318-1321",
+   "year": 2000,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Blatchford+risk+score+predict+need+for+treatment+upper+gastrointestinal+haemorrhage+2000"
+  },
+  {
+   "id": "baveno7",
+   "title": "Baveno VII: renewing consensus in portal hypertension",
+   "authors": "de Franchis R, et al.",
+   "journal": "J Hepatol. 2022;76(4):959-974",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=de+Franchis+Baveno+VII+renewing+consensus+portal+hypertension"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to acute upper gastrointestinal bleeding in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=upper%20gastrointestinal%20bleeding%20adults"
+  }
+ ]
+}

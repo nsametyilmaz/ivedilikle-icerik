@@ -1,0 +1,176 @@
+{
+ "id": "ince-bagirsak-obstruksiyonu",
+ "title": "İnce bağırsak obstrüksiyonu",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Bologna (WSES) yapışıklığa bağlı ince bağırsak obstrüksiyonu kılavuzu 2017",
+ "summary": [
+  "En sık neden geçirilmiş cerrahiye bağlı yapışıklıklar; ardından herniler ve tümörler.",
+  "Kolik ağrı, kusma, distansiyon, gaz-gaita çıkaramama.",
+  "BT tanı, neden ve strangülasyon bulgularını gösterir (kapalı lup, azalmış duvar kontrastlanması, mezenterik ödem, serbest sıvı).",
+  "Strangülasyon belirtisi yoksa konservatif tedavi: aç bırakma, sıvı-elektrolit, nazogastrik dekompresyon.",
+  "Suda çözünür kontrast (Gastrografin) tanı ve tedavide yardımcıdır: 24 saatte kolonda kontrast görülmesi konservatif başarıyı öngörür."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Strangülasyon işaretleri",
+      ""
+     ],
+     "rows": [
+      [
+       "Klinik",
+       "Sürekli ağrı, ateş, taşikardi, peritonit bulgusu"
+      ],
+      [
+       "Laboratuvar",
+       "Lökositoz, laktat yüksekliği, metabolik asidoz (normal laktat dışlamaz)"
+      ],
+      [
+       "BT",
+       "Kapalı lup, azalmış duvar kontrastlanması, pnömatozis, portal venöz gaz, mezenterik ödem, serbest sıvı"
+      ]
+     ],
+     "refs": [
+      "wsessbo17"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ayakta direkt grafi duyarlılığı sınırlı; BT tercih edilir. Yatak başı ultrason dilate (> 2,5 cm) ve 'çalkalanan' ansları gösterebilir.",
+      "Hiç cerrahi geçirmemiş hastada obstrüksiyon: herni, tümör, safra taşı ileusu, Crohn; cerrahi eşiği düşük."
+     ],
+     "refs": [
+      "wsessbo17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sıvı resüsitasyonu, elektrolit (potasyum), nazogastrik tüp (kusma ve distansiyonda), idrar sondası.",
+      "Gastrografin 50-150 mL NG'den; 8-24 saatte kolonda kontrast varsa konservatif tedavi başarılı olası.",
+      "Konservatif tedavi en çok 72 saat; düzelme yoksa cerrahi.",
+      "Strangülasyon, peritonit veya kapalı lupta acil cerrahi."
+     ],
+     "refs": [
+      "wsessbo17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yapışıklığa bağlı obstrüksiyonların yaklaşık %70-80'i ameliyatsız düzelir; buna rağmen strangülasyonu klinik olarak tanımak zordur, bu yüzden seri muayene şarttır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yapışıklık en sık neden.",
+      "BT ile strangülasyonu ara.",
+      "NG + sıvı + elektrolit.",
+      "Gastrografin.",
+      "72 saatte düzelmezse cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Safra taşı ileusu: pnömobili + ince bağırsak obstrüksiyonu + ektopik taş (Rigler üçlüsü).",
+      "Kapalı lup obstrüksiyonu strangülasyon riski yüksektir.",
+      "Hiç ameliyat olmamış hastada en sık neden herni."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Her obstrüksiyon hastasında kasık ve göbek bölgesini herni açısından muayene et; özellikle obez kadında femoral herni gözden kaçar.",
+      "Nazogastrik tüpü takmadan önce antiemetik ve analjezi ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında, geçirilmiş kolektomi, 1 gündür kolik ağrı, safralı kusma, distansiyon. Ateş yok, peritonit yok, laktat 1,4. BT'de geçiş bölgesi, strangülasyon bulgusu yok.",
+     "question": "Tedavi?",
+     "answer": "Yapışıklığa bağlı obstrüksiyon: NG dekompresyon, sıvı ve potasyum, Gastrografin; seri muayene; 72 saatte düzelmezse veya strangülasyon bulgusu çıkarsa cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wsessbo17",
+   "title": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update",
+   "authors": "ten Broek RPG, et al.",
+   "journal": "World J Emerg Surg. 2018;13:24",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ten+Broek+Bologna+guidelines+adhesive+small+bowel+obstruction+2017+update"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of small bowel obstruction in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=small%20bowel%20obstruction%20management%20adults"
+  }
+ ]
+}

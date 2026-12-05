@@ -1,0 +1,238 @@
+{
+ "id": "apandisit",
+ "title": "Apandisit",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES Kudüs kılavuzu 2020",
+ "summary": [
+  "Klasik öykü: göbek çevresinden sağ alt kadrana göç eden ağrı, iştahsızlık, bulantı, hafif ateş.",
+  "Skorlar (Alvarado, AIR, Erişkin Apandisit Skoru) düşük riskli hastayı ayırmada ve görüntüleme kararında yardımcıdır.",
+  "Görüntüleme: çocuk, gebe ve genç kadında önce ultrason; erişkinde düşük doz BT; gebede ultrason tanısızsa MR.",
+  "Komplike olmayan apandisitte antibiyotikle tedavi seçilmiş hastada seçenek; apendikolit varsa başarısızlık ve komplikasyon riski artar.",
+  "Perforasyon riski semptom süresiyle artar; analjeziyi geciktirme."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "alv",
+     "title": "Alvarado skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Sağ alt kadrana göç eden ağrı",
+       "points": 1
+      },
+      {
+       "label": "İştahsızlık",
+       "points": 1
+      },
+      {
+       "label": "Bulantı veya kusma",
+       "points": 1
+      },
+      {
+       "label": "Sağ alt kadranda hassasiyet",
+       "points": 2
+      },
+      {
+       "label": "Rebound hassasiyeti",
+       "points": 1
+      },
+      {
+       "label": "Ateş ≥ 37,3 °C",
+       "points": 1
+      },
+      {
+       "label": "Lökositoz > 10.000",
+       "points": 2
+      },
+      {
+       "label": "Sola kayma (nötrofil > %75)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 4,
+       "label": "Düşük olasılık",
+       "level": "low",
+       "note": "Başka tanılar düşün; tekrar değerlendirme"
+      },
+      {
+       "min": 5,
+       "max": 6,
+       "label": "Belirsiz",
+       "level": "mid",
+       "note": "Görüntüleme"
+      },
+      {
+       "min": 7,
+       "max": 10,
+       "label": "Yüksek olasılık",
+       "level": "high",
+       "note": "Cerrahi konsültasyon; görüntüleme kurum pratiğine göre"
+      }
+     ],
+     "note": "Alvarado kadınlarda ve çocuklarda daha az isabetlidir; AIR skoru CRP'yi de içerir."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ultrason: kompresyonla basılmayan, > 6 mm çaplı apendiks, periapendiküler yağ inflamasyonu, apendikolit.",
+      "BT: erişkinde duyarlılık ve özgüllük > %95; düşük doz protokol yeterli.",
+      "Gebelikte apendiks yukarı yer değiştirir; ultrason tanısızsa kontrastsız MR."
+     ],
+     "refs": [
+      "wsesapp20",
+      "alvarado"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Laparoskopik apendektomi standart tedavi.",
+      "Antibiyotik öncelikli tedavi (CODA): komplike olmayan, apendikoliti olmayan seçilmiş hastada seçenek; 90 günde yaklaşık %30 apendektomi gerekir.",
+      "Preoperatif antibiyotik: sefazolin/seftriakson + metronidazol veya ampisilin-sulbaktam.",
+      "Apse (> 3-4 cm) ile başvuran komplike apandisit: antibiyotik + perkütan drenaj; elektif cerrahi kararı sonra."
+     ],
+     "refs": [
+      "wsesapp20",
+      "coda"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "CODA çalışmasında antibiyotikle tedavi edilen hastaların yaklaşık %70'i ilk 90 günde ameliyatsız kaldı; ancak apendikolit varsa bu oran belirgin düştü ve komplikasyonlar arttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Göç eden ağrı + iştahsızlık.",
+      "Çocuk ve gebe: önce ultrason.",
+      "Erişkin: düşük doz BT.",
+      "Apendikolit = antibiyotik başarısızlığı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "McBurney noktası: spina iliaka anterior superior ile göbek arasındaki hattın dış üçte biri.",
+      "Rovsing: sol alt kadrana basınca sağ alt kadranda ağrı.",
+      "Gebelikte en sık cerrahi gerektiren non-obstetrik acil apandisittir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sağ alt kadran ağrılı genç kadında over torsiyonu, ektopik gebelik ve pelvik inflamatuvar hastalığı da düşün; gebelik testi ve pelvik ultrason.",
+      "Belirsiz hastayı 'kısa gözlem + tekrar muayene' ile izle; zaman en iyi tanı aracıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "22 yaşında erkek, 18 saattir göbek çevresinden sağ alt kadrana göç eden ağrı, iştahsızlık, bulantı, ateş 37,8. Sağ alt kadranda hassasiyet ve rebound, lökosit 14.000, nötrofil %82.",
+     "question": "Skor ve yaklaşım?",
+     "answer": "Alvarado 10: yüksek olasılık. Analjezi, antibiyotik, genel cerrahi; kurum pratiğine göre ultrason veya düşük doz BT, laparoskopik apendektomi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wsesapp20",
+   "title": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines",
+   "authors": "Di Saverio S, et al.",
+   "journal": "World J Emerg Surg. 2020;15:27",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Di+Saverio+diagnosis+treatment+acute+appendicitis+2020+update+WSES+Jerusalem+guidelines"
+  },
+  {
+   "id": "coda",
+   "title": "A randomized trial comparing antibiotics with appendectomy for appendicitis (CODA)",
+   "authors": "CODA Collaborative",
+   "journal": "N Engl J Med. 2020;383(20):1907-1919",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CODA+randomized+trial+comparing+antibiotics+appendectomy+appendicitis+2020"
+  },
+  {
+   "id": "alvarado",
+   "title": "A practical score for the early diagnosis of acute appendicitis",
+   "authors": "Alvarado A.",
+   "journal": "Ann Emerg Med. 1986;15(5):557-564",
+   "year": 1986,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Alvarado+practical+score+early+diagnosis+acute+appendicitis+1986"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute appendicitis in adults: Diagnostic evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20appendicitis%20adults%20diagnosis"
+  }
+ ]
+}

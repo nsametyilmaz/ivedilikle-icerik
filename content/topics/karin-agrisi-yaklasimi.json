@@ -1,0 +1,191 @@
+{
+ "id": "karin-agrisi-yaklasimi",
+ "title": "Karın ağrısı yaklaşımı",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler (AFP) + WSES",
+ "summary": [
+  "Önce hayatı tehdit eden nedenleri düşün: rüptüre AAA, mezenter iskemi, perforasyon, obstrüksiyon, ektopik gebelik, MI, aort diseksiyonu, DKA.",
+  "Doğurganlık çağındaki her kadına gebelik testi.",
+  "Yaşlı, immünsüprese ve diyabetik hastada bulgular silik: aynı şikâyetle gelen gence göre cerrahi neden ve mortalite çok daha yüksek.",
+  "Erken analjezi (opioid dahil) tanıyı gizlemez; ağrıyı tedavi et.",
+  "Yatak başı ultrason (AAA, safra, serbest sıvı, hidronefroz) ilk dakikalarda yön verir."
+ ],
+ "sections": [
+  {
+   "key": "yer",
+   "title": "Yere göre ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Düşün"
+     ],
+     "rows": [
+      [
+       "Sağ üst kadran",
+       "Kolesistit, kolanjit, hepatit, sağ alt lob pnömonisi, perfore ülser"
+      ],
+      [
+       "Epigastrium",
+       "Peptik ülser, pankreatit, MI, aort diseksiyonu, erken apandisit"
+      ],
+      [
+       "Sol üst kadran",
+       "Dalak rüptürü veya enfarktı, pankreatit, pnömoni"
+      ],
+      [
+       "Göbek çevresi",
+       "Erken apandisit, ince bağırsak obstrüksiyonu, mezenter iskemi, AAA"
+      ],
+      [
+       "Sağ alt kadran",
+       "Apandisit, over torsiyonu, ektopik gebelik, Crohn, üreter taşı, inguinal herni"
+      ],
+      [
+       "Sol alt kadran",
+       "Divertikülit, over torsiyonu, ektopik, üreter taşı, sigmoid volvulus"
+      ],
+      [
+       "Yaygın",
+       "Peritonit, mezenter iskemi, obstrüksiyon, DKA, orak hücre krizi, porfiri, kurşun"
+      ],
+      [
+       "Yan ağrısı",
+       "Renal kolik, piyelonefrit, AAA (yaşlıda 'renal kolik' AAA olabilir)"
+      ]
+     ],
+     "refs": [
+      "afpabd"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kırmızı bayraklar: hipotansiyon, taşikardi, peritonit bulguları, ağrıyla orantısız muayene (mezenter iskemi), ani ve şiddetli başlangıç, senkop, > 65 yaş.",
+      "Laboratuvar: tam kan, elektrolit, böbrek ve karaciğer fonksiyonları, lipaz, laktat, idrar, gebelik testi, EKG (> 50 yaş, epigastrik ağrı).",
+      "Görüntüleme: ultrason (safra yolları, jinekoloji, AAA, çocuk ve gebe), BT (yaşlı, tanı belirsiz, cerrahi şüphe); ayakta grafi rutin değil.",
+      "Analjezi: parasetamol, NSAİİ (böbrek ve kanama riski yoksa), IV opioid titrasyonu.",
+      "Tanı konulamayan ağrıyla taburcu edilen hastaya yazılı uyarılar ve 12-24 saat içinde yeniden değerlendirme ayarla."
+     ],
+     "refs": [
+      "afpabd"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil servisteki karın ağrılarının yaklaşık dörtte biri 'nonspesifik karın ağrısı' tanısıyla taburcu edilir; bu hastaların küçük ama önemli bir kısmında sonradan apandisit veya malignite çıkar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Morfinin karın muayenesini bozarak tanıyı geciktirdiği inancı randomize çalışmalarla desteklenmedi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gebelik testi herkese (doğurganlık çağı).",
+      "Yaşlıda eşik düşük.",
+      "Analjezi tanıyı gizlemez.",
+      "AAA ve MI'ı unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kehr bulgusu: sol omuz ağrısı, dalak rüptürü veya diyafram irritasyonu.",
+      "Mezenter iskemi: muayeneyle orantısız şiddetli ağrı.",
+      "Psoas ve obturator bulguları retroçekal veya pelvik apandisitte pozitif olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu öncesi hastayı yeniden muayene et ve yürüt; ağrısı geçmeden 'gastrit' tanısıyla gönderme.",
+      "Epigastrik ağrılı diyabetik ve yaşlı hastada EKG ve troponin iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında erkek, sol yan ağrısı ve kusma, 'böbrek taşı' düşünülüyor. KB 98/60, nabız 110. İlk kez taş ağrısı.",
+     "question": "Sonraki adım?",
+     "answer": "İlk kez 'renal kolik' yaşayan yaşlı hipotansif hasta: rüptüre AAA'yı dışlamak için hemen yatak başı ultrason; pozitifse damar cerrahisi ve kan hazırlığı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "afpabd",
+   "title": "Evaluation of acute abdominal pain in adults",
+   "authors": "Cartwright SL, Knudson MP.",
+   "journal": "Am Fam Physician. 2008;77(7):971-978",
+   "year": 2008,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cartwright+Knudson+evaluation+of+acute+abdominal+pain+in+adults+American+Family+Physician"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of the adult with abdominal pain in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=abdominal%20pain%20adult%20emergency%20department%20evaluation"
+  }
+ ]
+}

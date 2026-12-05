@@ -1,0 +1,177 @@
+{
+ "id": "mezenter-iskemi",
+ "title": "Mezenter iskemi",
+ "chapter": "gastrointestinal",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES 2022 akut mezenter iskemi kılavuzu",
+ "summary": [
+  "Muayeneyle orantısız şiddetli karın ağrısı: özellikle AF, yakın MI, periferik arter hastalığı olan yaşlıda.",
+  "Laktat normal olabilir; normal laktat mezenter iskemiyi dışlamaz.",
+  "Şüphede hemen BT anjiyografi (böbrek fonksiyonunu beklemeden).",
+  "Tedavi: resüsitasyon, heparin, geniş spektrumlu antibiyotik, acil revaskülarizasyon (endovasküler veya açık) ve nekrotik bağırsak rezeksiyonu.",
+  "Mortalite %50-80; zaman en önemli belirleyici."
+ ],
+ "sections": [
+  {
+   "key": "tip",
+   "title": "Tipler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Oran",
+      "Özellik"
+     ],
+     "rows": [
+      [
+       "Arteriyel emboli (SMA)",
+       "Yaklaşık %40-50",
+       "AF, ani şiddetli ağrı, boşaltma (kusma, ishal)"
+      ],
+      [
+       "Arteriyel tromboz",
+       "Yaklaşık %25",
+       "Ateroskleroz, öyküde postprandiyal ağrı ve kilo kaybı (intestinal angina)"
+      ],
+      [
+       "Non-oklüzif (NOMİ)",
+       "Yaklaşık %20",
+       "Şok, vazopressör, kalp yetmezliği, diyaliz, digoksin"
+      ],
+      [
+       "Mezenter venöz tromboz",
+       "Yaklaşık %10",
+       "Trombofili, malignite, siroz, oral kontraseptif; daha sinsi başlangıç"
+      ]
+     ],
+     "refs": [
+      "wsesami22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "BT anjiyografi (arteriyel ve portal venöz faz): tıkanıklık, duvar kontrastlanması, pnömatozis, portal venöz gaz.",
+      "Sıvı resüsitasyonu, NG dekompresyon, oksijen.",
+      "UFH bolus (80 U/kg) ve infüzyon, kontrendikasyon yoksa hemen.",
+      "Geniş spektrumlu antibiyotik (bakteriyel translokasyon).",
+      "Arteriyel tıkanıklıkta acil revaskülarizasyon (endovasküler veya embolektomi), peritonitte laparotomi ve gerekirse 'second look'.",
+      "Venöz trombozda antikoagülasyon esastır.",
+      "NOMİ: altta yatan şoku düzelt, vazokonstriktörleri azalt; intraarteriyel papaverin."
+     ],
+     "refs": [
+      "wsesami22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SMA embolisi çoğunlukla arterin ilk dalından (orta kolik arter) birkaç cm sonra yerleşir; bu yüzden jejunumun ilk kısmı ve transvers kolon korunabilir. Trombozda ise tıkanıklık arterin başlangıcındadır ve iskemi daha yaygındır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrı muayeneyle orantısız.",
+      "Normal laktat dışlamaz.",
+      "Hemen BT anjiyo.",
+      "Heparin + antibiyotik + revaskülarizasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık neden SMA embolisi (AF).",
+      "Venöz tromboz trombofili ile ilişkilidir ve antikoagülanla tedavi edilir.",
+      "NOMİ'nin klasik hastası şokta ve vazopressör alan yoğun bakım hastasıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "AF'li yaşlı hastada 'gastroenterit' tanısı koymadan önce mezenter iskemiyi düşün; ağrı şiddetli ama karın yumuşaksa alarm ver.",
+      "Kreatinin sonucunu beklemek için BT anjiyoyu geciktirme; mortalite riski kontrast nefropatisi riskinden çok yüksektir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında, AF, antikoagülan kullanmıyor; 3 saattir şiddetli karın ağrısı, bir kez ishal. Karın yumuşak, hafif hassas. Laktat 2,1.",
+     "question": "Yaklaşım?",
+     "answer": "Akut mezenter iskemi (SMA embolisi) şüphesi: hemen BT anjiyo, heparin, sıvı, antibiyotik; damar ve genel cerrahiyle acil revaskülarizasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wsesami22",
+   "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+   "authors": "Bala M, et al.",
+   "journal": "World J Emerg Surg. 2022;17:54",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bala+acute+mesenteric+ischemia+updated+guidelines+World+Society+of+Emergency+Surgery+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of intestinal ischemia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20mesenteric%20ischemia"
+  }
+ ]
+}
