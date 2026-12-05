@@ -1,0 +1,296 @@
+{
+ "id": "ilac-enoksaparin",
+ "title": "Enoksaparin",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS + ESC 2019 PE",
+ "summary": [
+  "Düşük molekül ağırlıklı heparin: ağırlıklı olarak anti-Xa etkisi, öngörülebilir doz-yanıt.",
+  "Tedavi dozu 1 mg/kg SC 12 saatte bir; kreatinin klirensi < 30 mL/dk ise 24 saatte bir.",
+  "STEMI'de fibrinolizle birlikte: < 75 yaş 30 mg IV bolus + 1 mg/kg SC; ≥ 75 yaş bolussuz 0,75 mg/kg SC.",
+  "Profilaksi 40 mg/gün SC.",
+  "Protamin yalnız kısmen (yaklaşık %60) geri döndürür."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "VTE / PE tedavisi",
+       "1 mg/kg SC 12 saatte bir (veya 1,5 mg/kg/gün)",
+       "1 mg/kg SC 12 saatte bir (> 2 ay) [T]"
+      ],
+      [
+       "NSTE-AKS",
+       "1 mg/kg SC 12 saatte bir",
+       "-"
+      ],
+      [
+       "STEMI + fibrinoliz (< 75 yaş)",
+       "30 mg IV bolus + 15 dakika sonra 1 mg/kg SC 12 saatte bir (ilk 2 doz en çok 100 mg)",
+       "-"
+      ],
+      [
+       "STEMI + fibrinoliz (≥ 75 yaş)",
+       "Bolus yok; 0,75 mg/kg SC 12 saatte bir (ilk 2 doz en çok 75 mg)",
+       "-"
+      ],
+      [
+       "Profilaksi",
+       "40 mg SC/gün (CrCl < 30: 20 mg)",
+       "0,5 mg/kg/gün [T]"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "enox",
+     "title": "Tedavi dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 80,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "crcl",
+       "label": "Kreatinin klirensi",
+       "unit": "mL/dk",
+       "default": 60,
+       "min": 5,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Doz aralığı (saat)",
+       "expr": "crcl < 30 ? 24 : 12",
+       "unit": "saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Obezite (> 150 kg), gebelik ve ağır böbrek yetmezliğinde anti-Xa düzeyi izle [T]. Kreatinin klirensi < 15 mL/dk'da UFH tercih et."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "SC 3-5 saatte zirve"
+      ],
+      [
+       "Yarılanma ömrü",
+       "4-7 saat (böbrek yetmezliğinde uzar)"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Aktif majör kanama, HIT öyküsü.",
+      "Ağır böbrek yetmezliği (doz ayarı veya UFH).",
+      "Spinal/epidural kateter çevresinde zamanlamaya dikkat."
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kanama, enjeksiyon yerinde hematom.",
+      "HIT (UFH'den daha az).",
+      "Hiperkalemi."
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antiagreganlar, NSAİİ",
+       "Kanama riski"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Enoksaparin dozları mg olarak yazılır ama 1 mg yaklaşık 100 anti-Xa ünitesine karşılık gelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1 mg/kg 12 saatte bir.",
+      "CrCl < 30: 24 saatte bir.",
+      "≥ 75 yaş STEMI: bolus yok, 0,75 mg/kg.",
+      "Protamin kısmi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "DMAH böbrekle atılır; böbrek yetmezliğinde birikir.",
+      "Anti-Xa düzeyi DMAH izleminde kullanılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağırlığı tahmin etme; tart veya hastaya sor; doz hatalarının büyük kısmı ağırlık hatasından kaynaklanır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "85 kg, 60 yaşında, proksimal DVT, kreatinin klirensi 75 mL/dk.",
+     "question": "Doz?",
+     "answer": "Enoksaparin 85 mg SC 12 saatte bir (veya 1,5 mg/kg/gün); oral antikoagülana geçiş planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "dm-enoxaparin-sodium-injection",
+   "title": "Enoxaparin sodium injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Enoxaparin+sodium+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

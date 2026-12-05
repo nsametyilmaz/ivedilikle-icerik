@@ -1,0 +1,297 @@
+{
+ "id": "ilac-furosemid",
+ "title": "Furosemid",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2021/2023 kalp yetmezliği",
+ "summary": [
+  "Kıvrım diüretiği: Henle kulpunda Na-K-2Cl taşıyıcısını inhibe eder.",
+  "Akut kalp yetmezliğinde konjesyon: diüretik kullanmayan hastada 20-40 mg IV; kullananda günlük oral dozun 1-2 katı IV.",
+  "2 saatte idrar sodyumu < 50-70 mmol/L veya 6 saatte idrar < 100-150 mL/saat ise dozu iki katına çıkar.",
+  "Hiperkalemide ek tedavi (volüm yüklü ve böbreği çalışan hastada); hiperkalsemide yalnız sıvı sonrası.",
+  "Hipokalemi, hipomagnezemi, hipovolemi ve ototoksisite."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut kalp yetmezliği (diüretik kullanmayan)",
+       "20-40 mg IV",
+       "1 mg/kg IV (en çok 40 mg) [T]"
+      ],
+      [
+       "Akut kalp yetmezliği (kronik kullanan)",
+       "Günlük oral dozun 1-2 katı IV (bolus veya infüzyon)",
+       "-"
+      ],
+      [
+       "Yanıt yetersiz",
+       "Dozu iki katına çıkar (günlük en çok 400-600 mg); asetazolamid veya tiyazid ekle",
+       "-"
+      ],
+      [
+       "Hiperkalemi (hipervolemik)",
+       "40-80 mg IV",
+       "1 mg/kg [T]"
+      ]
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "furo",
+     "title": "Akut KY başlangıç dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "oral",
+       "label": "Evde günlük oral furosemid",
+       "unit": "mg",
+       "default": 40,
+       "min": 0,
+       "max": 500,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "IV doz, alt sınır",
+       "expr": "oral == 0 ? 20 : oral",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "IV doz, üst sınır",
+       "expr": "oral == 0 ? 40 : 2*oral",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "2 saatte spot idrar sodyumu < 50-70 mmol/L ise dozu iki katına çıkar (ESC). Hızlı IV verişte (> 4 mg/dk) ototoksisite riski."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 5 dakika (venodilatasyon), diürez 15-30 dakika"
+      ],
+      [
+       "Süre",
+       "IV 2 saat (6 saate kadar)"
+      ]
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Anüri, ağır hipovolemi veya dehidratasyon.",
+      "Ağır hipokalemi veya hiponatremi (düzeltilmeden).",
+      "Hepatik koma.",
+      "Sülfonamid alerjisi: çapraz reaksiyon çok nadir."
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipokalemi, hipomagnezemi, hiponatremi, metabolik alkaloz.",
+      "Hipovolemi, prerenal böbrek hasarı, hipotansiyon.",
+      "Ototoksisite (hızlı yüksek doz, aminoglikozidle).",
+      "Hiperürisemi, gut."
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Aminoglikozidler",
+       "Ototoksisite ve nefrotoksisite"
+      ],
+      [
+       "Digoksin",
+       "Hipokalemiye bağlı toksisite"
+      ],
+      [
+       "Lityum",
+       "Düzey artar"
+      ],
+      [
+       "NSAİİ",
+       "Diüretik etki azalır"
+      ]
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DOSE çalışmasında furosemidin bolus veya sürekli infüzyon olarak verilmesi arasında fark çıkmadı; yüksek doz (oral dozun 2,5 katı) daha fazla dekonjesyon sağladı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kullanmıyorsa 20-40 mg IV.",
+      "Kullanıyorsa oral dozun 1-2 katı IV.",
+      "2. saatte idrar Na'sına bak.",
+      "K ve Mg'yi izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kıvrım diüretikleri Na-K-2Cl kotransporterini inhibe eder.",
+      "Diüretik direncinde tiyazid veya asetazolamid eklemek (sekansiyel nefron blokajı) etkili olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipertansif pulmoner ödemde ilk ilaç nitrogliserin ve NIV'dir; bu hastaların çoğu hipervolemik değil, sıvı yeniden dağılımı vardır.",
+      "Sonda takmadan önce idrar çıkışını saatlik izlemenin başka yolu var mı düşün; sonda enfeksiyon riskidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "75 yaşında erkek, kronik kalp yetmezliği, evde furosemid 80 mg/gün; 1 haftadır artan ödem ve nefes darlığı, KB 130/80.",
+     "question": "Doz?",
+     "answer": "Furosemid 80-160 mg IV; 2. saatte idrar sodyumu ve 6. saatte idrar çıkışına göre dozu artır; K, Mg ve kreatinin izlemi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "dm-furosemide-injection",
+   "title": "Furosemide injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Furosemide+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "id": "ilac-labetalol",
+ "title": "Labetalol",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AHA 2025 kan basıncı + ESC 2024 hipertansiyon",
+ "summary": [
+  "Alfa-1 ve seçici olmayan beta bloker (beta:alfa yaklaşık 7:1 IV).",
+  "Hipertansif acil durumda 20 mg IV 2 dakikada, 10 dakikada bir 40-80 mg (toplam 300 mg) veya 1-2 mg/dk infüzyon.",
+  "Gebelikte ağır hipertansiyon ve preeklampside birinci seçeneklerden.",
+  "İnmede tromboliz öncesi KB'yi < 185/110 mmHg'ye düşürmek için.",
+  "Astım, bradikardi, AV blok ve dekompanse kalp yetmezliğinde kullanma."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hipertansif acil durum",
+       "20 mg IV 2 dakikada; 10 dakikada bir 40-80 mg (en çok 300 mg); veya 0,5-2 mg/dk infüzyon",
+       "0,2-1 mg/kg bolus (en çok 40 mg); 0,25-3 mg/kg/saat [T]"
+      ],
+      [
+       "Gebelikte ağır hipertansiyon (≥ 160/110)",
+       "20 mg IV, sonra 40, 80, 80 mg (10 dakika arayla)",
+       "-"
+      ],
+      [
+       "Akut iskemik inme (tromboliz öncesi)",
+       "10-20 mg IV 1-2 dakikada, bir kez tekrar",
+       "-"
+      ]
+     ],
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 2-5 dakika"
+      ],
+      [
+       "Süre",
+       "2-4 saat (bolus); uzun yarılanma, birikebilir"
+      ]
+     ],
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Astım veya ağır KOAH.",
+      "Bradikardi, 2-3. derece AV blok.",
+      "Dekompanse kalp yetmezliği, kardiyojenik şok.",
+      "Feokromositoma (önce alfa blokaj)."
+     ],
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipotansiyon (ortostatik), bradikardi.",
+      "Bronkospazm.",
+      "Baş dönmesi, bulantı, kafa derisinde karıncalanma."
+     ],
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Diğer antihipertansifler",
+       "Hipotansiyon"
+      ],
+      [
+       "IV verapamil, diltiazem",
+       "Bradikardi, AV blok"
+      ]
+     ],
+     "refs": [
+      "aha25acbp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Labetalol plasentayı geçer ama gebelikte uzun deneyimi nedeniyle tercih edilir; yenidoğanda bradikardi ve hipoglisemi açısından izlem önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "20 mg, sonra 40-80 mg.",
+      "Toplam 300 mg.",
+      "Gebelikte birinci seçenek.",
+      "Astımda verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Labetalol hem alfa hem beta bloke ettiği için refleks taşikardi yapmaz.",
+      "Preeklampside labetalol, hidralazin ve oral nifedipin birinci basamak ilaçlardır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipertansif acil durumda ilk saatte ortalama arter basıncını %25'ten fazla düşürme (aort diseksiyonu, preeklampsi ve inme hariç hedefler farklı)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "32 haftalık gebe, KB 172/115, baş ağrısı, proteinüri.",
+     "question": "Antihipertansif?",
+     "answer": "Labetalol 20 mg IV, 10 dakika sonra 40 mg, sonra 80 mg (hedef < 160/110); magnezyum sülfat, obstetri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25acbp",
+   "title": "Management of Elevated Blood Pressure in the Acute Care Setting: AHA Scientific Statement (özet: AFP 2026)",
+   "authors": "American Heart Association",
+   "journal": "Am Fam Physician. 2026",
+   "year": 2026,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://www.aafp.org/afp/2026/0100/practice-guidelines-elevated-blood-pressure-management"
+  },
+  {
+   "id": "dm-labetalol-hydrochloride-injection",
+   "title": "Labetalol hydrochloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Labetalol+hydrochloride+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

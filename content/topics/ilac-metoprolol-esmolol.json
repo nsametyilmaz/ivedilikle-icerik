@@ -1,0 +1,341 @@
+{
+ "id": "ilac-metoprolol-esmolol",
+ "title": "Metoprolol ve esmolol",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2024 AF + ESC 2024 aort",
+ "summary": [
+  "Beta-1 seçici blokerler: kalp hızı ve kontraktiliteyi azaltır.",
+  "AF/flutter hız kontrolü: metoprolol 2,5-5 mg IV 2 dakikada, 5 dakikada bir, en çok 15 mg.",
+  "Esmolol çok kısa etkilidir (yarılanma 9 dakika); aort diseksiyonunda ilk tercih: 500 µg/kg yükleme, 50-300 µg/kg/dk.",
+  "Dekompanse kalp yetmezliği, şok, ileri AV blok ve ağır bronkospazmda kullanma.",
+  "Pre-eksite AF'de AV düğüm blokeri verilmez."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "AF/flutter hız kontrolü (metoprolol)",
+       "2,5-5 mg IV 2 dakikada, 5 dakikada bir, en çok 15 mg; PO 25-100 mg 2x1",
+       "Uzman"
+      ],
+      [
+       "Aort diseksiyonu (esmolol)",
+       "500 µg/kg 1 dakikada, sonra 50 µg/kg/dk; 4 dakikada bir 50 µg/kg/dk artır, en çok 300",
+       "Uzman"
+      ],
+      [
+       "SVT, perioperatif taşikardi (esmolol)",
+       "500 µg/kg yükleme, 50-200 µg/kg/dk",
+       "100-500 µg/kg yükleme, 25-100 µg/kg/dk [T]"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "esc24aort"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "esm-inf",
+     "title": "Esmolol infüzyonu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 50,
+       "min": 25,
+       "max": 300,
+       "step": 25
+      },
+      {
+       "id": "mg",
+       "label": "İlaç miktarı",
+       "unit": "mg",
+       "default": 2500,
+       "min": 0.5,
+       "max": 2000,
+       "step": 0.5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 10,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "2500 mg / 250 mL = 10 mg/mL (hazır torba) [T]. Yükleme: 500 µg/kg = 70 kg için 35 mg (3,5 mL)."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Metoprolol IV",
+       "Etki 5 dakika, süre 3-6 saat"
+      ],
+      [
+       "Esmolol",
+       "Etki 1-2 dakika, kesince 10-20 dakikada geçer"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kardiyojenik şok, dekompanse kalp yetmezliği, ağır hipotansiyon.",
+      "2-3. derece AV blok, hasta sinüs sendromu, belirgin bradikardi.",
+      "Pre-eksite AF (WPW).",
+      "Ağır astım (göreceli; beta-1 seçicilerde risk düşük).",
+      "Akut kokain/amfetamin zehirlenmesi (tartışmalı; önce benzodiazepin)."
+     ],
+     "refs": [
+      "esc24af",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bradikardi, hipotansiyon, AV blok.",
+      "Kalp yetmezliği alevlenmesi.",
+      "Bronkospazm.",
+      "Hipogliseminin belirtilerini maskeler."
+     ],
+     "refs": [
+      "esc24af",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Diltiazem, verapamil (IV)",
+       "Ağır bradikardi, AV blok, hipotansiyon; birlikte IV verme"
+      ],
+      [
+       "Amiodaron, digoksin",
+       "Bradikardi"
+      ],
+      [
+       "Klonidin (kesilmesi)",
+       "Rebound hipertansiyon"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "esc24aort"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Esmolol eritrosit esterazlarıyla yıkılır; bu nedenle böbrek ve karaciğer yetmezliğinden etkilenmez ve kesildiğinde etkisi dakikalar içinde geçer."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Metoprolol 5 mg, en çok 15 mg.",
+      "Diseksiyonda önce esmolol, sonra vazodilatör.",
+      "WPW + AF: verme.",
+      "Dekompanse KY: verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Aort diseksiyonunda hedef kalp hızı < 60/dk, sistolik 100-120 mmHg; beta-bloker vazodilatörden önce verilir (refleks taşikardiyi önlemek için).",
+      "Beta-blokerle IV kalsiyum kanal blokerini peş peşe verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalp yetmezliği şüphesi olan hızlı AF'de önce ekokardiyografiye bak; EF düşükse beta-bloker dozunu azalt veya digoksin/amiodaron seç.",
+      "Esmolol infüzyonu hızlı titre edilebildiği için tansiyonu sınırda olan hastada güvenli bir denemedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında erkek, tip B aort diseksiyonu, KB 180/100, nabız 105/dk, 80 kg.",
+     "question": "İlk ilaç?",
+     "answer": "Esmolol 500 µg/kg (40 mg) yükleme, 50 µg/kg/dk ile başlayıp titre et (hedef nabız < 60); ardından gerekirse nitroprusid veya nikardipin; yeterli analjezi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "dm-metoprolol-tartrate-injection",
+   "title": "Metoprolol tartrate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Metoprolol+tartrate+injection"
+  },
+  {
+   "id": "dm-esmolol-hydrochloride",
+   "title": "Esmolol hydrochloride - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Esmolol+hydrochloride"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

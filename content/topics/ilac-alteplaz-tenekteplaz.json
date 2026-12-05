@@ -1,0 +1,382 @@
+{
+ "id": "ilac-alteplaz-tenekteplaz",
+ "title": "Alteplaz ve tenekteplaz",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS + inme kılavuzları",
+ "summary": [
+  "Fibrin seçici plazminojen aktivatörleri.",
+  "İskemik inme: alteplaz 0,9 mg/kg (en çok 90 mg; %10 bolus, kalanı 60 dakikada) veya tenekteplaz 0,25 mg/kg tek bolus (en çok 25 mg).",
+  "STEMI (PKG > 120 dakika gecikecekse): tenekteplaz kiloya göre tek bolus (30-50 mg); ≥ 75 yaşta yarım doz.",
+  "Yüksek riskli (masif) PE: alteplaz 100 mg 2 saatte; arrestte 50 mg bolus düşünülebilir.",
+  "Kontrendikasyon listesini her seferinde tek tek kontrol et."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "STEMI (tenekteplaz)",
+       "< 60 kg 30 mg; 60-69 kg 35 mg; 70-79 kg 40 mg; 80-89 kg 45 mg; ≥ 90 kg 50 mg; tek bolus (≥ 75 yaş: yarısı)",
+       "-"
+      ],
+      [
+       "STEMI (alteplaz)",
+       "15 mg bolus, 0,75 mg/kg 30 dakikada (en çok 50 mg), 0,5 mg/kg 60 dakikada (en çok 35 mg)",
+       "-"
+      ],
+      [
+       "Akut iskemik inme (alteplaz)",
+       "0,9 mg/kg (en çok 90 mg): %10 bolus, kalanı 60 dakikada",
+       "Uzman"
+      ],
+      [
+       "Akut iskemik inme (tenekteplaz)",
+       "0,25 mg/kg tek bolus (en çok 25 mg)",
+       "Uzman"
+      ],
+      [
+       "Yüksek riskli PE",
+       "Alteplaz 100 mg 2 saatte (veya 0,6 mg/kg 15 dakikada, en çok 50 mg)",
+       "Uzman"
+      ],
+      [
+       "PE şüphesiyle kardiyak arrest",
+       "Alteplaz 50 mg IV bolus; KPR'yi 60-90 dakika sürdür [T]",
+       "-"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "tpa-inme",
+     "title": "İnmede alteplaz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Toplam doz",
+       "expr": "min(0.9*kg, 90)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Bolus (%10, 1 dakikada)",
+       "expr": "min(0.9*kg, 90)*0.1",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "İnfüzyon (60 dakikada)",
+       "expr": "min(0.9*kg, 90)*0.9",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Kalan ilacı flakonda bırakma: toplam dozun dışındaki fazlayı hazırlamadan önce at."
+    },
+    {
+     "type": "calc",
+     "id": "tnk-stemi",
+     "title": "STEMI'de tenekteplaz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 60,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "(kg < 60 ? 30 : (kg < 70 ? 35 : (kg < 80 ? 40 : (kg < 90 ? 45 : 50)))) * (yas >= 75 ? 0.5 : 1)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "(kg < 60 ? 30 : (kg < 70 ? 35 : (kg < 80 ? 40 : (kg < 90 ? 45 : 50)))) * (yas >= 75 ? 0.5 : 1) / 5",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "≥ 75 yaşta yarım doz STREAM-2 çalışmasına dayanır."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon-tablo",
+   "title": "Trombolizin kontrendikasyonları (STEMI, özet)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Mutlak",
+      "Göreceli"
+     ],
+     "rows": [
+      [
+       "Geçirilmiş intrakraniyal kanama veya nedeni bilinmeyen inme",
+       "Son 6 ayda TİA"
+      ],
+      [
+       "Son 6 ayda iskemik inme",
+       "Oral antikoagülan kullanımı"
+      ],
+      [
+       "SSS hasarı, tümörü veya AV malformasyonu",
+       "Gebelik veya doğum sonrası ilk hafta"
+      ],
+      [
+       "Son 1 ayda majör travma, cerrahi veya kafa travması",
+       "Dirençli hipertansiyon (sistolik > 180 veya diyastolik > 110 mmHg)"
+      ],
+      [
+       "Son 1 ayda GİS kanama",
+       "İleri karaciğer hastalığı, infektif endokardit, aktif peptik ülser"
+      ],
+      [
+       "Bilinen kanama bozukluğu",
+       "Uzamış veya travmatik resüsitasyon"
+      ],
+      [
+       "Aort diseksiyonu",
+       ""
+      ],
+      [
+       "Son 24 saatte bası yapılamayan ponksiyon (karaciğer biyopsisi, lomber ponksiyon)",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İnme kontrendikasyonları ayrı listededir (inme konusuna bak).",
+      "Anjiyoödem riski ACE inhibitörü kullananlarda artar."
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kanama (intrakraniyal kanama STEMI'de yaklaşık %1, inmede %2-6).",
+      "Orolingual anjiyoödem (özellikle alteplaz + ACE inhibitörü).",
+      "Reperfüzyon aritmileri."
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antikoagülan ve antiagreganlar",
+       "Kanama riski"
+      ],
+      [
+       "ACE inhibitörleri",
+       "Anjiyoödem riski"
+      ]
+     ],
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tenekteplaz, alteplazın genetik olarak değiştirilmiş hâlidir: daha uzun yarılanma ömrü ve daha yüksek fibrin seçiciliği sayesinde tek bolusla verilebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Trombolize bağlı anjiyoödem genellikle iskemik hemisferin karşı tarafında, dilde asimetrik başlar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İnme: 0,9 mg/kg, en çok 90.",
+      "TNK inme: 0,25 mg/kg, en çok 25.",
+      "STEMI TNK: kiloya göre, ≥ 75 yaşta yarım.",
+      "Kontrendikasyonları say."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "STEMI'de fibrinoliz, PKG'ye ulaşım 120 dakikadan uzun sürecekse; tanıdan sonraki 10 dakika içinde başlatılmalı.",
+      "Fibrinoliz sonrası 2-24 saat içinde rutin anjiyografi (farmako-invaziv strateji)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnme ve STEMI dozları çok farklıdır; flakon üzerine hangi endikasyon için hazırlandığını yaz.",
+      "Tenekteplaz flakonunda inme dozu için gereksiz miktarı önceden at."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 yaşında, 70 kg erkek, anterior STEMI, en yakın PKG merkezine transfer 3 saat.",
+     "question": "Tromboliz dozu?",
+     "answer": "Tenekteplaz 70-79 kg için 40 mg; ≥ 75 yaş olduğu için yarım doz = 20 mg tek bolus; klopidogrel 75 mg, aspirin, enoksaparin (bolus yok, 0,75 mg/kg SC); transfer."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "dm-alteplase",
+   "title": "Alteplase - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Alteplase"
+  },
+  {
+   "id": "dm-tenecteplase",
+   "title": "Tenecteplase - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Tenecteplase"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

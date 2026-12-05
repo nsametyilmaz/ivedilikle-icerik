@@ -1,0 +1,265 @@
+{
+ "id": "ilac-digoksin",
+ "title": "Digoksin",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2024 AF",
+ "summary": [
+  "Na-K-ATPaz inhibitörü: zayıf pozitif inotrop, vagal tonus artışıyla AV iletimini yavaşlatır.",
+  "AF'de hız kontrolü (özellikle kalp yetmezliği veya hipotansiyonu olanda); etkisi yavaş başlar.",
+  "IV yükleme 0,25-0,5 mg, sonra 4-6 saatte bir 0,25 mg (24 saatte toplam 0,75-1,5 mg) [T].",
+  "Hedef kan düzeyi 0,5-0,9 ng/mL; dar terapötik aralık.",
+  "Böbrek yetmezliği, hipokalemi, yaşlı ve etkileşen ilaçlar toksisiteyi artırır."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "AF hız kontrolü (yükleme)",
+       "0,25-0,5 mg IV, sonra 4-6 saatte bir 0,25 mg (24 saatte en çok 1,5 mg) [T]",
+       "Uzman"
+      ],
+      [
+       "İdame",
+       "0,0625-0,25 mg/gün PO (böbrek fonksiyonuna göre)",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 30 dakika-2 saat, tam etki 6 saat"
+      ],
+      [
+       "Yarılanma ömrü",
+       "36-48 saat (böbrek yetmezliğinde uzar)"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Pre-eksite AF (WPW).",
+      "2-3. derece AV blok (pacemaker yoksa).",
+      "HOKM.",
+      "Ventriküler taşikardi veya VF.",
+      "Hipokalemi düzeltilmeden."
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bulantı, kusma, görme değişikliği (sarı-yeşil), konfüzyon.",
+      "Her türlü aritmi; bidireksiyonel VT ve AV bloklu atriyal taşikardi tipik.",
+      "Zehirlenme için 'Digoksin zehirlenmesi' konusuna bak."
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Amiodaron",
+       "Digoksin düzeyi yaklaşık iki katına çıkar; dozu yarıya indir"
+      ],
+      [
+       "Verapamil, diltiazem, klaritromisin",
+       "Düzey artar"
+      ],
+      [
+       "Diüretikler",
+       "Hipokalemi ile toksisite"
+      ],
+      [
+       "Kalsiyum (IV)",
+       "Teorik aritmi riski"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Digitalis yaprağının ödem (o zamanki adıyla 'dropsy') tedavisindeki etkisini 1785'te William Withering yayımladı; bilgiyi bir halk hekiminin bitkisel karışımından öğrenmişti."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yavaş etki.",
+      "Düzey 0,5-0,9 ng/mL.",
+      "Böbrek ve K'ye dikkat.",
+      "Amiodaronla dozu yarıya indir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Digoksin istirahatte hız kontrolü sağlar ama egzersizde zayıftır.",
+      "Hipokalemi digoksin toksisitesini artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Digoksin düzeyini son dozdan en az 6 saat sonra ölç.",
+      "Hipotansif ve EF'si düşük hızlı AF hastasında digoksin veya amiodaron, beta-bloker ve diltiazemden daha güvenlidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında kadın, EF %25, AF, nabız 140/dk, KB 95/60, kreatinin 1,6 mg/dL.",
+     "question": "Hız kontrolü?",
+     "answer": "Hipotansif ve düşük EF: digoksin 0,25 mg IV, gerekirse 6 saat sonra tekrar (böbrek fonksiyonu nedeniyle düşük toplam doz) veya amiodaron; tetikleyiciyi ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-digoxin-injection",
+   "title": "Digoxin injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Digoxin+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

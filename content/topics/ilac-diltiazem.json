@@ -1,0 +1,281 @@
+{
+ "id": "ilac-diltiazem",
+ "title": "Diltiazem",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2024 AF",
+ "summary": [
+  "Non-dihidropiridin kalsiyum kanal blokeri: AV düğüm iletimini yavaşlatır.",
+  "AF/flutter hız kontrolü: 0,25 mg/kg IV 2 dakikada (ortalama 20 mg); 15 dakika sonra gerekirse 0,35 mg/kg.",
+  "İnfüzyon 5-15 mg/saat.",
+  "EF < %40 olan kalp yetmezliğinde, hipotansiyonda ve pre-eksite AF'de kontrendike.",
+  "IV beta-blokerle peş peşe verme."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "AF/flutter hız kontrolü",
+       "0,25 mg/kg IV 2 dakikada; 15 dakika sonra 0,35 mg/kg; infüzyon 5-15 mg/saat",
+       "Uzman"
+      ],
+      [
+       "Dar QRS'li SVT (adenozin sonrası)",
+       "Aynı doz",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dilt",
+     "title": "Diltiazem dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 80,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İlk doz (0,25 mg/kg)",
+       "expr": "0.25*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "İkinci doz (0,35 mg/kg)",
+       "expr": "0.35*kg",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Yaşlı ve tansiyonu sınırda hastada 0,1-0,2 mg/kg ile başlamak hipotansiyonu azaltabilir [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "3-5 dakika"
+      ],
+      [
+       "Süre",
+       "1-3 saat (bolus)"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "EF < %40 olan kalp yetmezliği veya dekompanse kalp yetmezliği.",
+      "Hipotansiyon (sistolik < 90), kardiyojenik şok.",
+      "Pre-eksite AF (WPW), geniş QRS'li taşikardi.",
+      "2-3. derece AV blok, hasta sinüs sendromu."
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipotansiyon, bradikardi, AV blok.",
+      "Kalp yetmezliği alevlenmesi.",
+      "Ödem, baş ağrısı."
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta-blokerler (IV)",
+       "Ağır bradikardi ve hipotansiyon"
+      ],
+      [
+       "Digoksin",
+       "Digoksin düzeyi artar"
+      ],
+      [
+       "CYP3A4 substratları (simvastatin, takrolimus)",
+       "Düzey artar"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Randomize karşılaştırmalarda IV diltiazem, acilde hızlı AF'de metoprolole göre hedef kalp hızına biraz daha hızlı ulaştırdı; ancak hipotansiyon riski benzerdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,25 mg/kg, sonra 0,35 mg/kg.",
+      "EF düşükse verme.",
+      "WPW + AF: verme.",
+      "Beta-blokerle peş peşe değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Non-dihidropiridin KKB (diltiazem, verapamil) negatif inotroptur.",
+      "Pre-eksite AF'de AV düğüm blokerleri aksesuar yoldan iletimi artırarak VF'ye yol açabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hızlı AF'de hız kontrolü yaparken nedeni ara: sepsis, hipovolemi, tirotoksikoz veya PE'ye bağlı kompanzatuvar taşikardiyi bastırmaya çalışma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında kadın, AF, nabız 150/dk, KB 135/85, EF normal, 70 kg.",
+     "question": "Hız kontrolü?",
+     "answer": "Diltiazem 0,25 mg/kg = 17,5 mg IV 2 dakikada; yetersizse 15 dakika sonra 0,35 mg/kg; ardından infüzyon veya oral tedavi; antikoagülasyon ve ritim kontrolü kararı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "dm-diltiazem-hydrochloride-injection",
+   "title": "Diltiazem hydrochloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Diltiazem+hydrochloride+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

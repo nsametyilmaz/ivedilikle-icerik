@@ -1,0 +1,326 @@
+{
+ "id": "ilac-nitrogliserin",
+ "title": "Nitrogliserin",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ESC 2023 AKS + ESC kalp yetmezliği",
+ "summary": [
+  "Venodilatör (düşük doz) ve arteriyel dilatör (yüksek doz); ön yükü ve art yükü azaltır.",
+  "Angina: 0,4 mg dil altı, 5 dakikada bir, en çok 3 doz.",
+  "Hipertansif akut pulmoner ödemde (SCAPE) yüksek dozlar gerekir: IV 100 µg/dk ve üzeri veya bolus [T].",
+  "Sistolik < 90 mmHg, sağ ventrikül infarktüsü ve son 24-48 saatte PDE-5 inhibitörü kullanımı kontrendikasyondur.",
+  "Uzun süreli infüzyonda tolerans gelişir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Angina, AKS (göğüs ağrısı)",
+       "0,4 mg dil altı, 5 dakikada bir, en çok 3 doz; IV 10-20 µg/dk, 3-5 dakikada bir 10 µg/dk artır",
+       "-"
+      ],
+      [
+       "Akut pulmoner ödem (hipertansif)",
+       "Dil altı 0,4-0,8 mg tekrarlı; IV 20-100 µg/dk, yüksek dozda 100-400 µg/dk [T]",
+       "-"
+      ],
+      [
+       "Hipertansif acil durum (AKS veya ödemle)",
+       "IV 5-200 µg/dk",
+       "0,5-5 µg/kg/dk [T]"
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ntg-inf",
+     "title": "İnfüzyon hızı (µg/dk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "µg/dk",
+       "default": 20,
+       "min": 5,
+       "max": 400,
+       "step": 5
+      },
+      {
+       "id": "mg",
+       "label": "İlaç miktarı",
+       "unit": "mg",
+       "default": 50,
+       "min": 5,
+       "max": 200,
+       "step": 5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 50,
+       "max": 500,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "µg/mL",
+       "decimals": 0
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "PVC olmayan set ve cam veya poliolefin şişe tercih edilir (PVC ilacı emer) [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "Dil altı 1-3 dakika, IV hemen"
+      ],
+      [
+       "Süre",
+       "Dil altı 30 dakika; IV kesince dakikalar"
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sistolik < 90 mmHg veya bazal değerden ≥ 30 mmHg düşüş.",
+      "Sağ ventrikül infarktüsü (inferior MI'da sağ derivasyonlara bak).",
+      "Sildenafil/vardenafil son 24 saat, tadalafil son 48 saat.",
+      "Ağır aort darlığı ve HOKM (dikkat).",
+      "Kafa içi basınç artışı (göreceli)."
+     ],
+     "refs": [
+      "esc23acs",
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Baş ağrısı, hipotansiyon, refleks taşikardi, senkop.",
+      "Methemoglobinemi (yüksek doz, nadir).",
+      "Tolerans (12-24 saat sonra)."
+     ],
+     "refs": [
+      "esc23acs",
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "PDE-5 inhibitörleri (sildenafil, tadalafil)",
+       "Ağır hipotansiyon"
+      ],
+      [
+       "Riosiguat",
+       "Kontrendike"
+      ],
+      [
+       "Antihipertansifler, alkol",
+       "Hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nitrogliserin 1847'de sentezlendi ve Alfred Nobel dinamit üretiminde kullandı; Nobel'in kendisi angina nedeniyle ömrünün sonunda nitrogliserin reçete edildiğini ironik bulduğunu yazmıştır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hipertansif pulmoner ödemde yüksek doz nitrogliserin, düşük dozlara göre NIV ve yoğun bakım ihtiyacını azaltabilir; kanıt gözlemseldir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,4 mg dil altı, 3 doz.",
+      "Sistolik < 90: verme.",
+      "Sağ ventrikül MI: verme.",
+      "PDE-5 sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Nitrogliserin mortaliteyi azaltmaz; semptomatik tedavidir.",
+      "Sağ ventrikül infarktüsünde ön yük bağımlılığı nedeniyle derin hipotansiyon yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnferior MI'da nitrat vermeden önce V4R çek.",
+      "Pulmoner ödemde düşük dozla zaman kaybetme; tansiyon yüksekse dozu hızla artır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında kadın, ani nefes darlığı, KB 210/120, akciğerlerde yaygın raller, SpO2 %85.",
+     "question": "İlk ilaçlar?",
+     "answer": "Oturur pozisyon, NIV (CPAP/BiPAP), dil altı nitrogliserin tekrarlı ve IV yüksek doz nitrogliserin (100 µg/dk ve üstü, tansiyona göre titre); diüretik ikinci planda."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "dm-nitroglycerin",
+   "title": "Nitroglycerin - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Nitroglycerin"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

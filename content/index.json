@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 9,
+ "contentVersion": 10,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3051,80 +3051,124 @@
   },
   {
    "id": "ilac-asetilsalisilik-asit",
-   "title": "Asetilsalisilik asit",
+   "title": "Asetilsalisilik asit (aspirin)",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Siklooksijenaz-1'i geri dönüşümsüz inhibe ederek tromboksan A2 sentezini engeller (trombosit ömrü boyunca, 7-10 gün)."
   },
   {
    "id": "ilac-klopidogrel-tikagrelor",
-   "title": "Klopidogrel / tikagrelor",
+   "title": "Klopidogrel, tikagrelor ve prasugrel",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "P2Y12 reseptör inhibitörleri; aspirinle birlikte ikili antiagregan tedavi."
   },
   {
    "id": "ilac-heparin-ufh",
-   "title": "Heparin (UFH)",
+   "title": "Fraksiyone olmayan heparin (UFH)",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Antitrombin aracılı faktör IIa ve Xa inhibisyonu; kısa yarı ömür ve protaminle tam geri dönüş."
   },
   {
    "id": "ilac-enoksaparin",
    "title": "Enoksaparin",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Düşük molekül ağırlıklı heparin: ağırlıklı olarak anti-Xa etkisi, öngörülebilir doz-yanıt."
   },
   {
    "id": "ilac-alteplaz-tenekteplaz",
-   "title": "Alteplaz / tenekteplaz",
+   "title": "Alteplaz ve tenekteplaz",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Fibrin seçici plazminojen aktivatörleri."
   },
   {
    "id": "ilac-nitrogliserin",
    "title": "Nitrogliserin",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Venodilatör (düşük doz) ve arteriyel dilatör (yüksek doz); ön yükü ve art yükü azaltır."
   },
   {
    "id": "ilac-metoprolol-esmolol",
-   "title": "Metoprolol / esmolol",
+   "title": "Metoprolol ve esmolol",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Beta-1 seçici blokerler: kalp hızı ve kontraktiliteyi azaltır."
   },
   {
    "id": "ilac-diltiazem",
    "title": "Diltiazem",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Non-dihidropiridin kalsiyum kanal blokeri: AV düğüm iletimini yavaşlatır."
   },
   {
    "id": "ilac-labetalol",
    "title": "Labetalol",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Alfa-1 ve seçici olmayan beta bloker (beta:alfa yaklaşık 7:1 IV)."
   },
   {
    "id": "ilac-furosemid",
    "title": "Furosemid",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kıvrım diüretiği: Henle kulpunda Na-K-2Cl taşıyıcısını inhibe eder."
   },
   {
    "id": "ilac-digoksin",
    "title": "Digoksin",
    "chapter": "ilac-kardiyovaskuler",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Na-K-ATPaz inhibitörü: zayıf pozitif inotrop, vagal tonus artışıyla AV iletimini yavaşlatır."
   },
   {
    "id": "ilac-diazepam",
@@ -3457,6 +3501,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-digoksin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-digoksin",
+   "title": "Digoksin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-furosemid-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-furosemid",
+   "title": "Furosemid eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-labetalol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-labetalol",
+   "title": "Labetalol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-diltiazem-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-diltiazem",
+   "title": "Diltiazem eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-metoprolol-esmolol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-metoprolol-esmolol",
+   "title": "Metoprolol ve esmolol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-nitrogliserin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-nitrogliserin",
+   "title": "Nitrogliserin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-alteplaz-tenekteplaz-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-alteplaz-tenekteplaz",
+   "title": "Alteplaz ve tenekteplaz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-enoksaparin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-enoksaparin",
+   "title": "Enoksaparin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-heparin-ufh-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-heparin-ufh",
+   "title": "Fraksiyone olmayan heparin (UFH) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-klopidogrel-tikagrelor-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-klopidogrel-tikagrelor",
+   "title": "Klopidogrel, tikagrelor ve prasugrel eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-asetilsalisilik-asit-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-asetilsalisilik-asit",
+   "title": "Asetilsalisilik asit (aspirin) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-sugammadeks-v1",
    "date": "2026-12-05",
