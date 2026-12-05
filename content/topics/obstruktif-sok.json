@@ -1,0 +1,173 @@
+{
+ "id": "obstruktif-sok",
+ "title": "Obstrüktif şok",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2019 PE + ESC 2015 Perikard + ATLS",
+ "summary": [
+  "Kanın kalbe dönüşü ya da kalpten çıkışı mekanik olarak engellenir: masif PE, tamponad, tansiyon pnömotoraks, dinamik hiperinflasyon (oto-PEEP).",
+  "POCUS en hızlı tanı aracıdır: geniş VCI + dilate sağ ventrikül (PE), perikardiyal sıvı + kollaps (tamponad), akciğer kayması yok (pnömotoraks).",
+  "Tedavi obstrüksiyonu kaldırmaktır; vazopresör ve sıvı yalnızca zaman kazandırır.",
+  "Masif PE: sistemik trombolitik (alteplaz 100 mg 2 saatte), kontrendikasyonda cerrahi veya kateter tedavisi.",
+  "Ventile hastada ani hipotansiyon: devreyi ayır, göğsü sık (oto-PEEP), tüpü kontrol et (DOPE)."
+ ],
+ "sections": [
+  {
+   "key": "nedenler",
+   "title": "Nedenler ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "Tanı ipucu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Masif PE",
+       "Dispne, hipoksi, dilate sağ ventrikül, McConnell bulgusu, DVT",
+       "Alteplaz 100 mg 2 saatte (arrest/yakın arrestte 0,6 mg/kg 15 dk, en fazla 50 mg); UFH; dirençli ise ECMO/cerrahi"
+      ],
+      [
+       "Tamponad",
+       "Sıvı + sağ kalp kollapsı, geniş VCI, pulsus paradoksus",
+       "Perikardiyosentez; travmada cerrahi"
+      ],
+      [
+       "Tansiyon pnömotoraks",
+       "Tek taraflı solunum sesi yok, kayma yok, hipotansiyon",
+       "İğne/parmak torakostomi, göğüs tüpü"
+      ],
+      [
+       "Dinamik hiperinflasyon",
+       "Ventile astım/KOAH hastası, yüksek plato basıncı",
+       "Ventilatörden ayır, ekspiryumu uzat, solunum sayısını düşür"
+      ],
+      [
+       "Abdominal kompartman",
+       "Gergin karın, mesane basıncı > 20 mmHg + organ yetmezliği",
+       "Dekompresyon (cerrahi)"
+      ]
+     ],
+     "refs": [
+      "esc19pe"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sağ ventrikül yetmezliğinde sıvı dikkatli verilmeli (en fazla 500 mL); fazla sıvı sağ ventrikülü genişletip sol ventrikül doluşunu bozar. Noradrenalin ilk tercih.",
+     "refs": [
+      "esc19pe"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sağ ventrikül 'ön yüke bağımlı' denir ama PE'de sağ ventrikül zaten aşırı gerilmiş durumdadır; fazla sıvı septumu sola itip sol ventrikülü sıkıştırarak debiyi düşürebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ventile hastada ani arrestin sık ama gözden kaçan nedeni oto-PEEP'tir: devreyi ayırmak ve 30-60 saniye beklemek tanısal ve tedavi edicidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Obstrüktif = PE, tamponad, tansiyon, oto-PEEP.",
+      "Sıvı köprüdür; obstrüksiyonu kaldır.",
+      "PE'de sıvı ≤ 500 mL, noradrenalin.",
+      "DOPE: yer değiştirme, tıkanma, pnömotoraks, ekipman."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "McConnell bulgusu: sağ ventrikül serbest duvar hipokinezisi + apeks korunmuş (PE).",
+      "Tansiyon pnömotoraks klinik tanıdır; grafi beklenmez.",
+      "Masif PE tanımı (ESC): sistolik < 90 mmHg ≥ 15 dk, vazopresör ihtiyacı veya arrest."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sağ ventrikül yetmezliğinde entübasyon kollapsa yol açabilir; mümkünse kaçın, gerekiyorsa vazopresör altında, düşük PEEP ile.",
+      "Göğüs tüpü öncesi parmak torakostomisi, ventile travma hastasında hızlı ve güvenilir dekompresyondur.",
+      "PE'ye bağlı şokta trombolitiği BT'yi beklemeden, yatak başı eko ile verebilirsin (instabil hasta)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Entübe astım hastası, ventilatörde 25/dk solunum sayısıyla aniden KB 60/30. Plato basıncı 38 cmH2O, EtCO2 dalga formu yükselmeden bitmiyor.",
+     "question": "Ne yaparsın?",
+     "answer": "Dinamik hiperinflasyon (oto-PEEP) ile obstrüktif şok. Hastayı ventilatörden ayır, göğsü elle sık, sonra solunum sayısını düşür (10-12/dk), ekspiryum süresini uzat, bronkodilatör; tansiyon pnömotoraksı POCUS ile dışla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc19pe",
+   "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+   "authors": "Konstantinides SV, et al.",
+   "journal": "Eur Heart J. 2020;41(4):543-603",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehz405"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of the adult with shock",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=obstructive%20shock"
+  }
+ ]
+}

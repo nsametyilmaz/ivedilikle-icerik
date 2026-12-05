@@ -1,0 +1,366 @@
+{
+ "id": "sepsis-ve-septik-sok",
+ "title": "Sepsis ve septik şok",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Surviving Sepsis Campaign 2026 + Sepsis-3",
+ "summary": [
+  "Sepsis: enfeksiyona düzensiz konak yanıtı sonucu yaşamı tehdit eden organ disfonksiyonu (SOFA'da ≥ 2 artış). Septik şok: sıvıya rağmen OAB ≥ 65 için vazopresör + laktat > 2.",
+  "Tarama için qSOFA tek başına kullanılmaz; NEWS/NEWS2, MEWS veya SIRS (SSC 2026).",
+  "Antibiyotik: septik şokta hemen (ideal 1 saat); kesin/olası sepsiste 1 saat; olası (belirsiz) sepsiste hızlı değerlendirme ve 3 saat içinde.",
+  "Hipoperfüzyonda ilk 3 saatte ≥ 30 mL/kg dengeli kristaloid; noradrenalin periferik yoldan erken; OAB 65 (≥ 65 yaşta 60-65).",
+  "Kaynak kontrolü ideal 6 saat içinde; beta-laktamları uzatılmış infüzyonla ver, kültüre göre daralt."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanım ve tarama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SOFA'nın 6 bileşeni: solunum (PaO2/FiO2), koagülasyon (trombosit), karaciğer (bilirubin), kardiyovasküler (OAB/vazopresör), SSS (GKS), böbrek (kreatinin/idrar).",
+      "qSOFA (SS ≥ 22, bilinç değişikliği, sistolik ≤ 100) kötü sonucu öngörür ama tarama için duyarlılığı düşük; SSC 2026 tek başına kullanımına karşı (güçlü).",
+      "Tek bir biyobelirteçle (prokalsitonin dahil) sepsis tanısı konmaz veya dışlanmaz; antibiyotik başlama kararına prokalsitonin eklenmesi önerilmiyor.",
+      "Kan kültürlerini antibiyotikten önce al (en az 2 set), ama antibiyotiği geciktirme."
+     ],
+     "refs": [
+      "ssc26",
+      "sepsis3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilk-saat",
+   "title": "İlk saat",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Sepsis: ilk saat (SSC 2026)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Sepsis veya septik şok şüphesi"
+      },
+      {
+       "kind": "step",
+       "text": "Laktat, 2 set kan kültürü, odak kültürleri"
+      },
+      {
+       "kind": "decision",
+       "text": "Şok var mı?",
+       "yes": "Hemen (≤ 1 saat) geniş spektrumlu antibiyotik",
+       "no": "Olasılığa göre: kesin/olası sepsis 1 saat; belirsizse hızlı değerlendirme, 3 saat içinde"
+      },
+      {
+       "kind": "step",
+       "text": "Hipoperfüzyonda ≥ 30 mL/kg dengeli kristaloid (ilk 3 saat), dinamik ölçümle değerlendir"
+      },
+      {
+       "kind": "step",
+       "text": "OAB < 65: noradrenalin, periferik yoldan başla"
+      },
+      {
+       "kind": "step",
+       "text": "Noradrenalin dozu artıyorsa vazopressin; septik şokta IV kortikosteroid"
+      },
+      {
+       "kind": "end",
+       "text": "Kaynak kontrolü (≤ 6 saat), seri laktat ve kapiller dolum, antibiyotiği daralt"
+      }
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kalem",
+      "SSC 2026 önerisi"
+     ],
+     "rows": [
+      [
+       "Sıvı tipi",
+       "Dengeli kristaloid (TBH'de SF); albümin ekleme, nişasta ve jelatin önerilmez"
+      ],
+      [
+       "Vazopresör",
+       "Noradrenalin ilk; vazopressin ek; sonra adrenalin. Kardiyak disfonksiyonda dobutamin eklenebilir"
+      ],
+      [
+       "OAB",
+       "65 mmHg; ≥ 65 yaşta başlangıçta 60-65"
+      ],
+      [
+       "Kortikosteroid",
+       "Septik şokta IV kortikosteroid (koşullu). Pratikte hidrokortizon 200 mg/gün (50 mg 6 saatte bir) [T]"
+      ],
+      [
+       "Antibiyotik",
+       "Uzatılmış beta-laktam infüzyonu (güçlü), kültüre göre daraltma (güçlü), kaynak kontrolü sonrası kısa süre"
+      ],
+      [
+       "Anaerop ve antifungal",
+       "Düşük riskli hastada (çoğu TKP ve İYE) rutin anaerop kapsamı ve ampirik antifungal önerilmez"
+      ],
+      [
+       "Önerilmeyenler",
+       "IV C vitamini, IVIG, kan arındırma, ateş düşürücü ile sonuç iyileştirme, levosimendan, beta-bloker, terlipressin"
+      ],
+      [
+       "Bikarbonat",
+       "Laktik asidozda hemodinami için değil; pH ≤ 7,2 + AKI evre 2-3 ise düşünülür"
+      ],
+      [
+       "Glukoz",
+       "≥ 180 mg/dL'de insülin"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antibiyotik",
+   "title": "Ampirik antibiyotik örnekleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Odak",
+      "Örnek rejim (erişkin, normal böbrek) [T]"
+     ],
+     "rows": [
+      [
+       "Toplum kökenli pnömoni (ağır)",
+       "Seftriakson 2 g + azitromisin 500 mg (veya klaritromisin)"
+      ],
+      [
+       "Ürosepsis (toplum)",
+       "Seftriakson 2 g; ESBL riski varsa ertapenem/meropenem"
+      ],
+      [
+       "Batın içi",
+       "Piperasilin-tazobaktam 4,5 g (uzatılmış infüzyon) veya seftriakson + metronidazol"
+      ],
+      [
+       "Hastane kökenli / ÇİD riski",
+       "Meropenem 1 g 8 saatte bir (uzatılmış infüzyon) ± MRSA kapsamı (vankomisin)"
+      ],
+      [
+       "Menenjit",
+       "Seftriakson 2 g 12 saatte + vankomisin (± ampisilin > 50 yaş) + deksametazon"
+      ],
+      [
+       "Odak bilinmiyor, şok",
+       "Piperasilin-tazobaktam veya meropenem ± vankomisin; yerel direnç verine göre"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Ampirik seçim yerel direnç oranlarına, önceki kültürlere ve alerji öyküsüne göre değişir; kurumunun antibiyotik rehberini kullan."
+    }
+   ]
+  },
+  {
+   "key": "hesap",
+   "title": "Hesaplayıcı",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "sepsis-ilk",
+     "title": "Sepsis ilk saat hesapları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "30 mL/kg sıvı",
+       "expr": "30*kg",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "Noradrenalin 0,1 mcg/kg/dk (4 mg/50 mL)",
+       "expr": "0.1*kg*60/80",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "Noradrenalin sulandırması 80 mcg/mL varsayıldı; ayrıntılı hesap 'Vazopresör ve inotroplar' sayfasında."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SSC 2026 ilk kez yaşlı hastalar için daha düşük başlangıç OAB hedefini (60-65 mmHg) önerdi; 65 çalışmasında permisif hipotansiyon güvenli bulunmuştu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kumar ve arkadaşlarının 2006'daki çalışmasında septik şokta antibiyotiğin her saatlik gecikmesi sağkalımı yaklaşık %7,6 azaltıyordu; bu çalışma 'altın saat' kavramının temelidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SSC 2026'da 129 öneri var ve bunların 46'sı yeni ya da önemli ölçüde değişti."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Şok = antibiyotik hemen; kesin/olası sepsis 1 saat; belirsiz 3 saat.",
+      "30 mL/kg, dengeli kristaloid.",
+      "Noradrenalin periferikten, OAB 65 (≥ 65 yaş: 60-65).",
+      "Kaynak kontrolü ≤ 6 saat.",
+      "qSOFA tek başına tarama aracı değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sepsis-3: SOFA'da ≥ 2 artış; SIRS tanım için artık kullanılmıyor.",
+      "Septik şokta mortalite > %40.",
+      "Prokalsitonin antibiyotik başlama kararında değil, kesme kararında yardımcı olabilir.",
+      "Sepsiste ilk vazopresör noradrenalin (güçlü öneri)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kültür almak için antibiyotiği 45 dakikadan fazla geciktirme.",
+      "İlk antibiyotik dozunu tam yükleme dozu olarak ver (böbrek yetmezliğinde bile ilk doz azaltılmaz).",
+      "Kaynak kontrolünü 'antibiyotik başladı' diye erteleme: apse, tıkalı üreter, nekrotik doku, enfekte kateter.",
+      "Yaşlı ve immünsüprese hastada ateş olmayabilir; hipotermi kötü prognoz göstergesi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "74 yaşında, 60 kg kadın; ateş, yan ağrısı, konfüzyon. KB 84/48, laktat 4,1. US'de sol hidronefroz ve taş.",
+     "question": "İlk saatte ne yaparsın?",
+     "answer": "Ürosepsis + septik şok. Kan ve idrar kültürü, hemen antibiyotik (ESBL riskine göre seftriakson veya karbapenem), 1800 mL (30 mL/kg) dengeli kristaloid, periferik noradrenalin ile OAB 60-65, üroloji ile 6 saat içinde dekompresyon (nefrostomi veya JJ stent)."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "SSC 2021: OAB 65; qSOFA tek başına önerilmez (güçlü); sıvı 30 mL/kg (zayıf).",
+     "new": "SSC 2026: OAB 65 aralık olarak, ≥ 65 yaşta 60-65; tarama NEWS/MEWS/SIRS; uzatılmış beta-laktam infüzyonu ve daraltma güçlü öneri; düşük riskte rutin anaerop/antifungal yok.",
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "sepsis3",
+   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+   "authors": "Singer M, et al.",
+   "journal": "JAMA. 2016;315(8):801-810",
+   "year": 2016,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/"
+  },
+  {
+   "id": "kumar2006",
+   "title": "Duration of hypotension before initiation of effective antimicrobial therapy is the critical determinant of survival in human septic shock",
+   "authors": "Kumar A, et al.",
+   "journal": "Crit Care Med. 2006;34(6):1589-1596",
+   "year": 2006,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16625125/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of suspected sepsis and septic shock in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sepsis%20septic%20shock%20adults%20management"
+  }
+ ]
+}

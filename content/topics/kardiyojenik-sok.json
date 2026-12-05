@@ -1,0 +1,266 @@
+{
+ "id": "kardiyojenik-sok",
+ "title": "Kardiyojenik şok",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2021 KY + ESC 2023 AKS + DanGer Shock",
+ "summary": [
+  "Kalbe bağlı hipoperfüzyon: sistolik < 90 mmHg (veya vazopresör ihtiyacı) + soğuk ekstremite, oligüri, konfüzyon, laktat > 2.",
+  "En sık neden akut MI: acil koroner anjiyografi ve suçlu damara PKG (CULPRIT-SHOCK).",
+  "İlk vazopresör noradrenalin; düşük debide dobutamin ekle. Dopaminden kaçın.",
+  "STEMİ'ye bağlı kardiyojenik şokta seçilmiş hastada mikroaksiyel pompa sağkalımı artırdı (DanGer Shock, 2024); rutin VA-ECMO yarar göstermedi (ECLS-SHOCK, 2023).",
+  "SCAI evreleri (A-E) ağırlığı ve yükselmeyi izlemek için kullanılır."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve evreleme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "SCAI evresi",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "A (risk altında)",
+       "Büyük MI veya KY, perfüzyon normal"
+      ],
+      [
+       "B (başlangıç)",
+       "Hipotansiyon veya taşikardi, hipoperfüzyon yok"
+      ],
+      [
+       "C (klasik)",
+       "Hipoperfüzyon; tek vazopresör/inotrop veya mekanik destek gerekiyor"
+      ],
+      [
+       "D (kötüleşen)",
+       "C'ye rağmen kötüleşme, ek destek gerekiyor"
+      ],
+      [
+       "E (son evre)",
+       "Dirençli şok, arrest, ECMO/CPR altında"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Eko: sol ve sağ ventrikül fonksiyonu, mekanik komplikasyon (papiller kas, VSD, serbest duvar rüptürü), tamponad.",
+      "EKG ve troponin: AKS'yi ara.",
+      "Sağ ventrikül şoku: geniş VCI, dilate sağ ventrikül, akciğerler temiz; sıvıya dikkatli, nitrat yok."
+     ],
+     "refs": [
+      "esc21hf",
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Kardiyojenik şok",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kardiyojenik şok şüphesi"
+      },
+      {
+       "kind": "step",
+       "text": "EKG, eko, laktat, arteriyel kateter"
+      },
+      {
+       "kind": "decision",
+       "text": "AKS mi?",
+       "yes": "Acil koroner anjiyografi, suçlu damara PKG",
+       "no": "Nedene yönelik tedavi (aritmi, kapak, miyokardit, ilaç)"
+      },
+      {
+       "kind": "step",
+       "text": "Noradrenalin: OAB ≥ 65 mmHg"
+      },
+      {
+       "kind": "step",
+       "text": "Düşük debi sürerse dobutamin ekle (2-20 mcg/kg/dk)"
+      },
+      {
+       "kind": "decision",
+       "text": "Dirençli mi (SCAI D-E)?",
+       "yes": "Şok ekibi: mekanik destek (mikroaksiyel pompa, VA-ECMO)",
+       "no": "İzlem: laktat, idrar, ScvO2"
+      }
+     ],
+     "refs": [
+      "esc21hf",
+      "esc23acs",
+      "danger"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Konjesyonda diüretik; hipoperfüzyon düzelmeden agresif diürez yapma.",
+      "Entübasyon gerekirse hemodinamik kollapsa hazır ol: düşük doz indüksiyon, vazopresör hazır.",
+      "IABP rutin önerilmez (IABP-SHOCK II); mekanik komplikasyonda köprü olabilir."
+     ],
+     "refs": [
+      "esc21hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DanGer Shock, kardiyojenik şokta mekanik destek cihazının ölümü azalttığını gösteren ilk büyük randomize çalışma oldu (180 günde %45'e karşı %59). Fakat kanama, ekstremite iskemisi ve renal replasman ihtiyacı arttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SOAP II çalışmasında dopamin, noradrenaline göre daha fazla aritmiye yol açtı ve kardiyojenik şok alt grubunda mortalite daha yüksekti."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Noradrenalin + dobutamin.",
+      "MI = acil anjiyo, suçlu damar.",
+      "Dopamin yok.",
+      "Sağ ventrikül şoku: nitrat ve diüretik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "CULPRIT-SHOCK: çok damar hastalığında yalnız suçlu damara PKG daha iyi.",
+      "Kardiyojenik şokun mekanik nedenleri: papiller kas rüptürü, VSD, serbest duvar rüptürü (genellikle MI sonrası 2-7. gün).",
+      "Levosimendan beta-bloker kullananda dobutamine alternatif inotroptur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kardiyojenik şokta 'şok ekibi'ni (kardiyolog, kalp cerrahı, yoğun bakım) erken ara; transfer gerekiyorsa beklemeden başlat.",
+      "Noradrenalini periferik yoldan başla, santral yolu beklemeden.",
+      "Laktat ve idrar çıkışı, KB'den daha iyi yanıt göstergesidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Anterior STEMİ, 2 saatlik ağrı. KB 78/50, soğuk ve terli, laktat 5,2, akciğerlerde raller. Ekoda EF %20, mekanik komplikasyon yok.",
+     "question": "Ne yaparsın?",
+     "answer": "STEMİ ile ilişkili kardiyojenik şok (SCAI C). Noradrenalin, gerekirse dobutamin, acil koroner anjiyografi ve suçlu damara PKG. Dirençli seyirde mikroaksiyel pompa için şok ekibi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "danger",
+   "title": "Microaxial flow pump or standard care in infarct-related cardiogenic shock (DanGer Shock)",
+   "authors": "Møller JE, et al.",
+   "journal": "N Engl J Med. 2024;390:1382-1393",
+   "year": 2024,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38587239/"
+  },
+  {
+   "id": "culprit",
+   "title": "PCI strategies in patients with acute MI and cardiogenic shock (CULPRIT-SHOCK)",
+   "authors": "Thiele H, et al.",
+   "journal": "N Engl J Med. 2017;377:2419-2432",
+   "year": 2017,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29083953/"
+  },
+  {
+   "id": "eclsshock",
+   "title": "Extracorporeal life support in infarct-related cardiogenic shock (ECLS-SHOCK)",
+   "authors": "Thiele H, et al.",
+   "journal": "N Engl J Med. 2023;389:1286-1297",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37634145/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical manifestations and diagnosis of cardiogenic shock in acute myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardiogenic%20shock%20management"
+  }
+ ]
+}

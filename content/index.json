@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -397,61 +397,111 @@
    "id": "sok-yaklasimi",
    "title": "Şok yaklaşımı",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Şok: doku perfüzyonunun yetersizliği. Hipotansiyon geç bulgudur; laktat, kapiller dolum, bilinç ve idrar çıkışı erken uyarır.",
+   "kind": "topic"
   },
   {
    "id": "hipovolemik-hemorajik-sok",
    "title": "Hipovolemik/hemorajik şok",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Hemorajide amaç kanamayı durdurmak; sıvı yalnızca köprüdür.",
+   "kind": "topic"
   },
   {
    "id": "kardiyojenik-sok",
    "title": "Kardiyojenik şok",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kalbe bağlı hipoperfüzyon: sistolik < 90 mmHg (veya vazopresör ihtiyacı) + soğuk ekstremite, oligüri, konfüzyon, laktat > 2.",
+   "kind": "topic"
   },
   {
    "id": "obstruktif-sok",
    "title": "Obstrüktif şok",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kanın kalbe dönüşü ya da kalpten çıkışı mekanik olarak engellenir: masif PE, tamponad, tansiyon pnömotoraks, dinamik hiperinflasyon (oto-PEEP).",
+   "kind": "topic"
   },
   {
    "id": "vazopresor-ve-inotroplar",
    "title": "Vazopresör ve inotroplar",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Noradrenalin ilk vazopresördür (septik, kardiyojenik ve çoğu şokta); periferik yoldan başlanabilir.",
+   "kind": "topic"
   },
   {
    "id": "sivi-tedavisi",
    "title": "Sıvı tedavisi",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Resüsitasyon sıvısı: dengeli kristaloid (Ringer laktat, Plasma-Lyte) %0,9 NaCl'ye tercih edilir; kafa travmasında SF.",
+   "kind": "topic"
   },
   {
    "id": "laktat",
    "title": "Laktat",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Laktat > 2 mmol/L hipoperfüzyon veya artmış üretimi gösterir; > 4 mmol/L yüksek riskli.",
+   "kind": "topic"
   },
   {
    "id": "mekanik-ventilasyon-baslangici",
    "title": "Mekanik ventilasyon başlangıcı",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Akciğer koruyucu başlangıç: tidal volüm 6-8 mL/kg ideal kilo (ARDS'de 6), PEEP 5-8 cmH2O, FiO2'yi SpO2 %92-96'ya titre et.",
+   "kind": "topic"
   },
   {
    "id": "ards",
    "title": "ARDS",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Global tanım (2023): risk faktöründen sonra 1 hafta içinde, kalp yetmezliğiyle açıklanamayan iki taraflı opasite ve hipoksemi.",
+   "kind": "topic"
   },
   {
    "id": "acil-serviste-yogun-bakim-hastasi",
    "title": "Acil serviste yoğun bakım hastası",
    "chapter": "sok-ve-kritik-bakim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Yoğun bakım yatağı bekleyen hasta acil serviste kaldıkça mortalite ve komplikasyon artar; acil ekip yoğun bakım standartlarını uygulamalı.",
+   "kind": "topic"
   },
   {
    "id": "zor-havayolu-tahmini",
@@ -1208,19 +1258,34 @@
    "id": "sepsis-ve-septik-sok",
    "title": "Sepsis ve septik şok",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Sepsis: enfeksiyona düzensiz konak yanıtı sonucu yaşamı tehdit eden organ disfonksiyonu (SOFA'da ≥ 2 artış). Septik şok: sıvıya rağmen OAB ≥ 65 için vazopresör + laktat > 2.",
+   "kind": "topic"
   },
   {
    "id": "atesli-notropeni",
    "title": "Ateşli nötropeni",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Tanım: tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
+   "kind": "topic"
   },
   {
    "id": "nekrotizan-yumusak-doku-enfeksiyonu",
    "title": "Nekrotizan yumuşak doku enfeksiyonu",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Muayene bulgusuyla orantısız şiddetli ağrı, hızlı yayılım, sistemik toksisite = nekrotizan fasiit düşün.",
+   "kind": "topic"
   },
   {
    "id": "selulit-ve-apse",
@@ -1286,7 +1351,12 @@
    "id": "toksik-sok-sendromu",
    "title": "Toksik şok sendromu",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Süperantijen toksinlere bağlı ateş, yaygın eritrodermi, hipotansiyon ve çoklu organ tutulumu.",
+   "kind": "topic"
   },
   {
    "id": "solunum-yolu-viral-enfeksiyonlari",
@@ -3023,6 +3093,104 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-acil-serviste-yogun-bakim-hastasi-v1",
+   "date": "2026-12-05",
+   "topicId": "acil-serviste-yogun-bakim-hastasi",
+   "title": "Acil serviste yoğun bakım hastası eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ards-v1",
+   "date": "2026-12-05",
+   "topicId": "ards",
+   "title": "ARDS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-mekanik-ventilasyon-baslangici-v1",
+   "date": "2026-12-05",
+   "topicId": "mekanik-ventilasyon-baslangici",
+   "title": "Mekanik ventilasyon başlangıcı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-laktat-v1",
+   "date": "2026-12-05",
+   "topicId": "laktat",
+   "title": "Laktat eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sivi-tedavisi-v1",
+   "date": "2026-12-05",
+   "topicId": "sivi-tedavisi",
+   "title": "Sıvı tedavisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-vazopresor-ve-inotroplar-v1",
+   "date": "2026-12-05",
+   "topicId": "vazopresor-ve-inotroplar",
+   "title": "Vazopresör ve inotroplar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-obstruktif-sok-v1",
+   "date": "2026-12-05",
+   "topicId": "obstruktif-sok",
+   "title": "Obstrüktif şok eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kardiyojenik-sok-v1",
+   "date": "2026-12-05",
+   "topicId": "kardiyojenik-sok",
+   "title": "Kardiyojenik şok eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipovolemik-hemorajik-sok-v1",
+   "date": "2026-12-05",
+   "topicId": "hipovolemik-hemorajik-sok",
+   "title": "Hipovolemik/hemorajik şok eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sok-yaklasimi-v1",
+   "date": "2026-12-05",
+   "topicId": "sok-yaklasimi",
+   "title": "Şok yaklaşımı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-toksik-sok-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "toksik-sok-sendromu",
+   "title": "Toksik şok sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-nekrotizan-yumusak-doku-enfeksiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "nekrotizan-yumusak-doku-enfeksiyonu",
+   "title": "Nekrotizan yumuşak doku enfeksiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-atesli-notropeni-v1",
+   "date": "2026-12-05",
+   "topicId": "atesli-notropeni",
+   "title": "Ateşli nötropeni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sepsis-ve-septik-sok-v1",
+   "date": "2026-12-05",
+   "topicId": "sepsis-ve-septik-sok",
+   "title": "Sepsis ve septik şok eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-dvt-v1",
    "date": "2026-12-05",

@@ -1,0 +1,278 @@
+{
+ "id": "mekanik-ventilasyon-baslangici",
+ "title": "Mekanik ventilasyon başlangıcı",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESICM 2023 ARDS + SSC 2026 + ARDSNet",
+ "summary": [
+  "Akciğer koruyucu başlangıç: tidal volüm 6-8 mL/kg ideal kilo (ARDS'de 6), PEEP 5-8 cmH2O, FiO2'yi SpO2 %92-96'ya titre et.",
+  "Plato basıncı ≤ 30 cmH2O, sürüş basıncı (plato - PEEP) ≤ 15 cmH2O hedefle.",
+  "Metabolik asidozda entübasyon öncesi dakika ventilasyonunu taklit et (yüksek solunum sayısı); aksi halde asidoz derinleşir.",
+  "Obstrüktif hastada (astım, KOAH) düşük solunum sayısı, uzun ekspiryum, oto-PEEP'i izle.",
+  "Ani kötüleşmede DOPE: tüp yer değiştirmesi, tıkanma, pnömotoraks, ekipman; ayrıca oto-PEEP."
+ ],
+ "sections": [
+  {
+   "key": "ayar",
+   "title": "Başlangıç ayarları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Başlangıç"
+     ],
+     "rows": [
+      [
+       "Genel (akciğer normal)",
+       "VC, TV 6-8 mL/kg İK, SS 14-18, PEEP 5, FiO2 %100 → SpO2 %92-96"
+      ],
+      [
+       "ARDS",
+       "TV 6 mL/kg İK (4-8), PEEP 10-14 (ağır ARDS'de yüksek PEEP), plato ≤ 30, SpO2 %88-95"
+      ],
+      [
+       "Metabolik asidoz (DKA, salisilat, sepsis)",
+       "SS 24-30, TV 8 mL/kg İK; entübasyon öncesi pCO2'yi hedefle; salisilatta hipoventilasyon ölümcül"
+      ],
+      [
+       "Astım/KOAH",
+       "SS 8-12, TV 6-8 mL/kg, I:E 1:4-1:5, PEEP 5 (dış PEEP), permisif hiperkapni (pH > 7,15-7,20)"
+      ],
+      [
+       "Kafa travması",
+       "PaCO2 35-45 (herniasyon bulgusunda kısa süre 30-35), SpO2 > %94"
+      ]
+     ],
+     "refs": [
+      "esicm23ards",
+      "ssc26",
+      "ardsnet"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ventilator",
+     "title": "İdeal kilo ve tidal volüm",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "boy",
+       "label": "Boy",
+       "unit": "cm",
+       "default": 170,
+       "min": 120,
+       "max": 220,
+       "step": 1
+      },
+      {
+       "id": "kadin",
+       "label": "Kadın ise 1",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "mlkg",
+       "label": "Hedef",
+       "unit": "mL/kg",
+       "default": 6,
+       "min": 4,
+       "max": 8,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İdeal kilo",
+       "expr": "(kadin==1 ? 45.5 : 50) + 0.91*(boy-152.4)",
+       "unit": "kg",
+       "decimals": 1
+      },
+      {
+       "label": "Tidal volüm",
+       "expr": "mlkg*((kadin==1 ? 45.5 : 50) + 0.91*(boy-152.4))",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "ARDSNet formülü. Tidal volümü gerçek kiloya göre değil, boya göre (ideal kilo) ayarla."
+    }
+   ]
+  },
+  {
+   "key": "sorun",
+   "title": "Sorun giderme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Ventile hastada ani desatürasyon veya hipotansiyon",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Ani kötüleşme"
+      },
+      {
+       "kind": "step",
+       "text": "Ventilatörden ayır, %100 O2 ile balonla ventile et"
+      },
+      {
+       "kind": "decision",
+       "text": "Balonla ventilasyon kolay mı?",
+       "yes": "Sorun ventilatörde/ayarlarda (oto-PEEP, ekipman)",
+       "no": "Sorun hastada/tüpte"
+      },
+      {
+       "kind": "step",
+       "text": "D: tüp yer değiştirdi mi? (kapnografi, laringoskopi)"
+      },
+      {
+       "kind": "step",
+       "text": "O: tıkanma (aspirasyon sondası geçiyor mu?)"
+      },
+      {
+       "kind": "step",
+       "text": "P: pnömotoraks (POCUS, solunum sesleri)"
+      },
+      {
+       "kind": "end",
+       "text": "E: ekipman; ayrıca oto-PEEP, sedasyon yetersizliği, yeni PE/MI"
+      }
+     ],
+     "refs": [
+      "esicm23ards"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "2000'deki ARDSNet çalışmasında 6 mL/kg tidal volüm, 12 mL/kg'a göre mortaliteyi %40'tan %31'e indirdi. O dönemde 'akciğeri tam açmak için' büyük volümler standarttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sürüş basıncı (driving pressure), mortaliteyle tidal volüm ve plato basıncından daha güçlü ilişkili bulundu (Amato, 2015)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "TV 6-8 mL/kg ideal kilo.",
+      "Plato ≤ 30, sürüş ≤ 15.",
+      "Asidoz = yüksek SS; obstrüksiyon = düşük SS, uzun ekspiryum.",
+      "DOPE."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İdeal kilo: erkek 50 + 0,91 × (boy - 152,4); kadın 45,5 + 0,91 × (boy - 152,4).",
+      "Oto-PEEP ekspiryum sonu duraklama (end-expiratory hold) ile ölçülür.",
+      "Tepe basınç yüksek ama plato normal: havayolu direnci (tıkanma, bronkospazm); ikisi de yüksek: kompliyans düşük (ARDS, pnömotoraks, karın)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyondan hemen sonra ilk 30 dakikada kan gazı al ve ayarları düzelt; acilde 'ayarla ve unut' hatası sık.",
+      "Sedasyonu analjezi öncelikli yap (fentanil), sonra propofol/midazolam; hedef RASS -2 ile 0.",
+      "Yatak başını 30° kaldır, nazogastrik sonda tak, kaf basıncını 20-30 cmH2O tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "DKA'lı 25 yaşında erkek, bilinci kötüleştiği için entübe ediliyor. Entübasyon öncesi pH 6,95, pCO2 14, SS 36/dk. Ventilatör standart ayarda (SS 14, TV 500).",
+     "question": "Sorun ne?",
+     "answer": "Standart ayar dakika ventilasyonunu yarıya düşürür; pCO2 hızla yükselir ve pH ölümcül düzeylere iner. SS'yi 28-30'a çıkar, TV yaklaşık 8 mL/kg; ilk gaz 15-30 dakikada. Mümkünse bu hastalarda entübasyondan kaçın."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esicm23ards",
+   "title": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies",
+   "authors": "Grasselli G, et al.",
+   "journal": "Intensive Care Med. 2023;49(7):727-759",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37326646/"
+  },
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "ardsnet",
+   "title": "Ventilation with lower tidal volumes as compared with traditional tidal volumes for ALI and ARDS",
+   "authors": "ARDS Network",
+   "journal": "N Engl J Med. 2000;342:1301-1308",
+   "year": 2000,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10793162/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of initiating invasive mechanical ventilation in adults in the intensive care unit",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=initiating%20mechanical%20ventilation"
+  }
+ ]
+}

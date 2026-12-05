@@ -1,0 +1,275 @@
+{
+ "id": "sivi-tedavisi",
+ "title": "Sıvı tedavisi",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "SSC 2026 + NICE CG174",
+ "summary": [
+  "Resüsitasyon sıvısı: dengeli kristaloid (Ringer laktat, Plasma-Lyte) %0,9 NaCl'ye tercih edilir; kafa travmasında SF.",
+  "Sepsiste hipoperfüzyonda ilk 3 saatte en az 30 mL/kg kristaloid (SSC 2026, koşullu); sonrası bireysel.",
+  "Sıvıyı statik değil dinamik ölçümlerle yönlendir: pasif bacak kaldırma, VTI, nabız basıncı değişimi.",
+  "Nişasta (HES) kullanılmaz; jelatin ve rutin albümin önerilmez.",
+  "Resüsitasyon sonrası aktif sıvı çekme (diüretik) düşünülür; sıvı yüklenmesi mortaliteyle ilişkili."
+ ],
+ "sections": [
+  {
+   "key": "secim",
+   "title": "Ne kadar, hangisi?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Sepsis + hipoperfüzyon",
+       "≥ 30 mL/kg kristaloid, ilk 3 saat; 250-500 mL'lik bolusler halinde, her bolustan sonra değerlendir"
+      ],
+      [
+       "Hemorajik şok",
+       "Kristaloidi sınırla, erken kan ürünü"
+      ],
+      [
+       "Kardiyojenik şok",
+       "Konjesyon yoksa küçük bolus (250 mL), genellikle sıvı yerine inotrop/vazopresör"
+      ],
+      [
+       "DKA",
+       "İlk saatte 1-1,5 L kristaloid, sonra hıza göre"
+      ],
+      [
+       "İdame (yetişkin)",
+       "25-30 mL/kg/gün su, yaklaşık 1 mmol/kg/gün Na, K ve Cl; 50-100 g/gün glukoz (NICE)"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "nicecg174"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sıvı",
+      "Na",
+      "Cl",
+      "K",
+      "Diğer"
+     ],
+     "rows": [
+      [
+       "%0,9 NaCl",
+       "154",
+       "154",
+       "0",
+       "pH ~5,5; hiperkloremik asidoz"
+      ],
+      [
+       "Ringer laktat",
+       "130",
+       "109",
+       "4",
+       "Laktat 28, Ca 2,7"
+      ],
+      [
+       "Plasma-Lyte",
+       "140",
+       "98",
+       "5",
+       "Asetat 27, glukonat 23, Mg 1,5"
+      ],
+      [
+       "%5 dekstroz",
+       "0",
+       "0",
+       "0",
+       "Serbest su; resüsitasyonda kullanılmaz"
+      ]
+     ],
+     "refs": [
+      "nicecg174"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanit",
+   "title": "Sıvı yanıtı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Pasif bacak kaldırma:** yarı oturuştan gövde düz ve bacaklar 45° yukarıya; 60-90 sn içinde VTI veya kalp debisinde ≥ %10 artış = sıvıya yanıtlı. Dönüşümlü ve geri alınabilir bir 'iç sıvı bolusu'dur.",
+      "**VTI (LVOT):** POCUS ile apikal 5 boşluk; bolus öncesi ve sonrası karşılaştırma.",
+      "**VCI çapı ve kollapsı:** tek başına zayıf belirteç; spontan solunumda yanıltıcı.",
+      "**Kapiller dolum ve laktat:** perfüzyon hedefi; seri ölçüm."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sepsis-sivi",
+     "title": "30 mL/kg sıvı hacmi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "30 mL/kg",
+       "expr": "30*kg",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "500 mL'lik bolus sayısı",
+       "expr": "30*kg/500",
+       "unit": "",
+       "decimals": 1
+      }
+     ],
+     "note": "Obezde ideal veya ayarlanmış kilo kullanmak mantıklıdır [T]. Her bolustan sonra yanıt ve konjesyon (raller, B çizgileri) değerlendir."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SMART çalışmasında dengeli kristaloid, SF'ye göre 'majör böbrek olayları'nı mutlak olarak yaklaşık %1 azalttı. Küçük görünse de milyonlarca hastada uygulandığında büyük bir fark."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "CLOVERS (2023) ve CLASSIC (2022) çalışmalarında kısıtlayıcı ve liberal sıvı stratejileri arasında sepsiste mortalite farkı bulunmadı; SSC 2026 bu yüzden 30 mL/kg sonrası kararı bireysel bırakıyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dengeli kristaloid; TBH'de SF.",
+      "Sepsis: ≥ 30 mL/kg, 3 saat.",
+      "Pasif bacak kaldırma ≥ %10 VTI artışı = yanıtlı.",
+      "HES yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "SF'nin büyük hacimleri hiperkloremik metabolik asidoz yapar.",
+      "Ringer laktat hipotonik (yaklaşık 273 mOsm/L); kafa travmasında SF tercih edilir.",
+      "Albümin, sepsiste kristaloidle birlikte rutin önerilmez (SSC 2026)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Her bolustan sonra üç şeye bak: KB/kapiller dolum, idrar ve akciğer (POCUS B çizgisi).",
+      "Kan ürünleriyle Ringer laktat aynı hattan verilebilir (kalsiyum içeriği düşük, pıhtı riski klinik olarak önemsiz) [T]; kurum politikasına bak.",
+      "Diyaliz hastasında sıvıyı 250 mL'lik küçük boluslarla ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 kg kadın, pnömoniye bağlı septik şok. 1 L dengeli kristaloid sonrası KB 85/50. Pasif bacak kaldırmayla VTI 16'dan 19 cm'ye çıkıyor.",
+     "question": "Yorum ve plan?",
+     "answer": "VTI %19 arttı: sıvıya yanıtlı. 30 mL/kg = 1800 mL hedefine doğru 500 mL'lik boluslara devam, noradrenalini geciktirme; her bolustan sonra yeniden değerlendir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "smart",
+   "title": "Balanced crystalloids versus saline in critically ill adults (SMART)",
+   "authors": "Semler MW, et al.",
+   "journal": "N Engl J Med. 2018;378:829-839",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29485925/"
+  },
+  {
+   "id": "nicecg174",
+   "title": "Intravenous fluid therapy in adults in hospital (CG174)",
+   "authors": "NICE",
+   "journal": "2013, güncelleme 2017",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg174"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of severe hypovolemia or hypovolemic shock in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=fluid%20resuscitation%20critically%20ill"
+  }
+ ]
+}

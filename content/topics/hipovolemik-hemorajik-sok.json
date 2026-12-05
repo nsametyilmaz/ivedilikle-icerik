@@ -1,0 +1,294 @@
+{
+ "id": "hipovolemik-hemorajik-sok",
+ "title": "Hipovolemik/hemorajik şok",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Avrupa travma kılavuzu 2023 + ATLS",
+ "summary": [
+  "Hemorajide amaç kanamayı durdurmak; sıvı yalnızca köprüdür.",
+  "Permisif hipotansiyon: sistolik 80-90 mmHg (kafa travması yoksa); travmatik beyin hasarında OAB ≥ 80 mmHg.",
+  "Kristaloidi sınırla; erken kan ürünleri (eritrosit:TDP en az 2:1, idealde 1:1) ve masif transfüzyon protokolü.",
+  "Traneksamik asit: ilk 3 saatte 1 g IV 10 dk'da, sonra 1 g 8 saatte.",
+  "Kalsiyumu izle ve düzelt (iyonize Ca > 1,1 mmol/L); hipotermi ve asidozdan kaçın."
+ ],
+ "sections": [
+  {
+   "key": "siniflama",
+   "title": "Kan kaybı sınıfları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "ATLS sınıfı",
+      "Kayıp",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "I",
+       "< %15 (< 750 mL)",
+       "Bulgular minimal"
+      ],
+      [
+       "II",
+       "%15-30",
+       "Taşikardi, nabız basıncı daralır, anksiyete"
+      ],
+      [
+       "III",
+       "%31-40",
+       "Hipotansiyon, belirgin taşikardi, konfüzyon, oligüri"
+      ],
+      [
+       "IV",
+       "> %40",
+       "Derin hipotansiyon, letarji, idrar yok"
+      ]
+     ],
+     "refs": [
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "abc",
+     "title": "ABC skoru (masif transfüzyon ihtiyacı)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Penetran mekanizma",
+       "points": 1
+      },
+      {
+       "label": "Acilde sistolik KB ≤ 90 mmHg",
+       "points": 1
+      },
+      {
+       "label": "Acilde nabız ≥ 120/dk",
+       "points": 1
+      },
+      {
+       "label": "FAST pozitif",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Masif transfüzyon olasılığı düşük",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "label": "≥ 2: masif transfüzyon protokolünü aktive et",
+       "level": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hemorajik şok",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kanama + hipoperfüzyon"
+      },
+      {
+       "kind": "step",
+       "text": "Dış kanamaya bası, turnike, pelvik kuşak"
+      },
+      {
+       "kind": "step",
+       "text": "TXA 1 g IV 10 dk'da (yaralanmadan sonra ilk 3 saatte), sonra 1 g 8 saatte"
+      },
+      {
+       "kind": "step",
+       "text": "Erken kan: eritrosit + TDP (+ trombosit), masif transfüzyon protokolü"
+      },
+      {
+       "kind": "step",
+       "text": "Hedef sistolik 80-90 mmHg (TBH varsa OAB ≥ 80); kristaloidi sınırla"
+      },
+      {
+       "kind": "step",
+       "text": "Kalsiyum, ısıtma, asidozu izle; viskoelastik test varsa ona göre"
+      },
+      {
+       "kind": "end",
+       "text": "Hasar kontrol cerrahisi veya anjiyoembolizasyon"
+      }
+     ],
+     "refs": [
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hedef",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Hemoglobin",
+       "7-9 g/dL"
+      ],
+      [
+       "Fibrinojen",
+       "> 1,5-2 g/L (düşükse fibrinojen konsantresi 3-4 g veya kriyopresipitat)"
+      ],
+      [
+       "Trombosit",
+       "> 50 × 10⁹/L (devam eden kanama veya TBH'de > 100)"
+      ],
+      [
+       "İyonize kalsiyum",
+       "> 1,1 mmol/L"
+      ],
+      [
+       "Vücut sıcaklığı",
+       "> 36 °C"
+      ]
+     ],
+     "refs": [
+      "eutrauma23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "CRASH-2'de TXA yaralanmadan sonra ilk 3 saat içinde verildiğinde ölümü azalttı, ama 3 saatten sonra verildiğinde kanamaya bağlı ölümü artırdı. Zaman bu ilacın en önemli dozudur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PROPPR çalışmasında 1:1:1 ile 1:1:2 arasında 30 günlük sağkalım farkı yoktu, ama 1:1:1 ile ilk 24 saatte kanamaya bağlı ölüm daha azdı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sistolik 80-90; TBH'de OAB ≥ 80.",
+      "TXA: 3 saat, 1 g + 1 g.",
+      "ABC ≥ 2 = masif transfüzyon.",
+      "Ölümcül üçlü: hipotermi, asidoz, koagülopati (+ hipokalsemi)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sınıf II'de sistolik KB genellikle korunur; nabız basıncı daralır.",
+      "Hemoglobin akut kanamada başlangıçta normal olabilir.",
+      "Beta-bloker kullanan ve yaşlı hastada taşikardi olmayabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kristaloid yerine erken kan: her litre kristaloid seyreltme koagülopatisini artırır.",
+      "Masif transfüzyonda her 4 ünite kan için kalsiyum (örneğin 1 g kalsiyum klorür) düşün ve iyonize kalsiyumu ölç [T].",
+      "Pelvik kuşağı büyük trokanter hizasına koy; GİS kanamada endoskopi ekibini erken ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazası, 28 yaşında erkek. KB 84/50, nabız 132, FAST'ta Morison boşluğunda sıvı. Kafa travması bulgusu yok.",
+     "question": "ABC skoru ve tedavi?",
+     "answer": "Sistolik ≤ 90 (1) + nabız ≥ 120 (1) + FAST pozitif (1) = 3: masif transfüzyon protokolü. TXA 1 g, eritrosit:TDP 1:1, hedef sistolik 80-90, kalsiyum, ısıtma, acil cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "crash2",
+   "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
+   "authors": "CRASH-2 trial collaborators",
+   "journal": "Lancet. 2010;376:23-32",
+   "year": 2010,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20554319/"
+  },
+  {
+   "id": "proppr",
+   "title": "Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio (PROPPR)",
+   "authors": "Holcomb JB, et al.",
+   "journal": "JAMA. 2015;313(5):471-482",
+   "year": 2015,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25647203/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial management of moderate to severe hemorrhage in the adult trauma patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hemorrhagic%20shock%20trauma"
+  }
+ ]
+}

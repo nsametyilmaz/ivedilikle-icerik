@@ -1,0 +1,265 @@
+{
+ "id": "nekrotizan-yumusak-doku-enfeksiyonu",
+ "title": "Nekrotizan yumuşak doku enfeksiyonu",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IDSA 2014 + WSES/SIS 2018",
+ "summary": [
+  "Muayene bulgusuyla orantısız şiddetli ağrı, hızlı yayılım, sistemik toksisite = nekrotizan fasiit düşün.",
+  "Tanı kliniktir; LRINEC'in duyarlılığı düşük, normal skor dışlamaz. Görüntüleme cerrahiyi geciktirmemeli.",
+  "Kesin tedavi acil cerrahi debridman (saatler içinde); tekrar debridman sık gerekir.",
+  "Ampirik: geniş spektrum (piperasilin-tazobaktam veya karbapenem) + MRSA kapsamı (vankomisin/linezolid) + klindamisin (toksin baskılama).",
+  "Fournier gangreni: perine ve genital bölgenin nekrotizan enfeksiyonu; diyabetik erkeklerde sık."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Erken: ağrı muayeneyle orantısız, ödem eritemin ötesinde, sert (odunsu) doku.",
+      "Geç: bül (hemorajik), krepitasyon, cilt anestezisi, gri-mor renk değişikliği, nekroz.",
+      "Görüntüleme: BT'de fasya boyunca gaz ve sıvı; US'de fasyada sıvı (POCUS). Normal görüntüleme dışlamaz.",
+      "Parmak testi: lokal anestezi altında 2 cm kesi; fasyada direnç yokluğu, 'bulaşık suyu' gibi sıvı, kanama olmaması tanıyı destekler."
+     ],
+     "refs": [
+      "idsa14ssti"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "lrinec",
+     "title": "LRINEC skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "CRP ≥ 150 mg/L",
+       "points": 4
+      },
+      {
+       "label": "Lökosit 15-25 × 10³/mm³",
+       "points": 1
+      },
+      {
+       "label": "Lökosit > 25 × 10³/mm³ (yerine 2)",
+       "points": 2
+      },
+      {
+       "label": "Hemoglobin 11-13,5 g/dL",
+       "points": 1
+      },
+      {
+       "label": "Hemoglobin < 11 g/dL (yerine 2)",
+       "points": 2
+      },
+      {
+       "label": "Sodyum < 135 mmol/L",
+       "points": 2
+      },
+      {
+       "label": "Kreatinin > 1,6 mg/dL",
+       "points": 2
+      },
+      {
+       "label": "Glukoz > 180 mg/dL",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "max": 5,
+       "label": "Düşük risk (≤ 5)",
+       "level": "low",
+       "note": "Klinik şüphe varsa yine cerrahi!"
+      },
+      {
+       "min": 6,
+       "max": 7,
+       "label": "Orta risk (6-7)"
+      },
+      {
+       "min": 8,
+       "label": "Yüksek risk (≥ 8)",
+       "level": "high"
+      }
+     ],
+     "note": "Lökosit ve hemoglobinde yalnızca bir seçenek işaretle. Duyarlılığı düşük; skor düşük diye cerrahiyi erteleme."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kalem",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Cerrahi",
+       "Acil debridman; 24-48 saatte tekrar değerlendirme"
+      ],
+      [
+       "Geniş spektrum",
+       "Piperasilin-tazobaktam 4,5 g 6 saatte veya meropenem 1 g 8 saatte"
+      ],
+      [
+       "MRSA",
+       "Vankomisin (yükleme 25-30 mg/kg) veya linezolid 600 mg 12 saatte"
+      ],
+      [
+       "Toksin baskılama",
+       "Klindamisin 900 mg IV 8 saatte"
+      ],
+      [
+       "Vibrio (deniz suyu, karaciğer hastalığı)",
+       "Doksisiklin + seftazidim"
+      ]
+     ],
+     "refs": [
+      "idsa14ssti"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "SSC 2026 sepsiste IVIG'i genel olarak önermiyor; streptokokal toksik şokta IVIG kullanımı uzman kararıyla tartışmalıdır.",
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nekrotizan fasiitte ilk saatlerde cilt neredeyse normal görünebilir; çünkü enfeksiyon fasya boyunca yayılır ve cilt en son etkilenir. 'Ağrı çok, bulgu az' en önemli ipucudur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Klindamisin bakteriyel protein sentezini durdurarak toksin üretimini azaltır ve büyük bakteri yükünde etkinliğini kaybetmez (Eagle etkisi yok)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Orantısız ağrı = fasiit düşün.",
+      "LRINEC ≥ 6 şüphe, ama düşük skor dışlamaz.",
+      "Cerrahi + geniş spektrum + MRSA + klindamisin.",
+      "Görüntüleme cerrahiyi geciktirmesin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tip I polimikrobiyal (diyabet, Fournier), tip II grup A streptokok (± S. aureus), tip III Vibrio/Clostridium.",
+      "Gazlı gangren: Clostridium perfringens, krepitasyon, hızlı ilerleme.",
+      "NSAİİ kullanımı streptokokal NSTI belirtilerini maskeleyebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Cilt sınırlarını kalemle işaretle ve saatini yaz; 1 saatte yayılım cerrahi aciliyetin göstergesidir.",
+      "Şüphede genel cerrahi veya plastik cerrahiyi ara; 'yarın bakalım' denmez.",
+      "Diyabetik ayak enfeksiyonunda krepitasyon veya gaz görülürse NSTI kabul et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "56 yaşında diyabetik erkek, 2 gündür perinede ağrı ve şişlik, ateş 39,2. Skrotum ödemli, morumsu, krepitasyon var. KB 92/60.",
+     "question": "Tanı ve yönetim?",
+     "answer": "Fournier gangreni ile septik şok. Sıvı, noradrenalin, hemen piperasilin-tazobaktam (veya meropenem) + vankomisin + klindamisin, acil üroloji/genel cerrahi ile debridman."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsa14ssti",
+   "title": "Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by IDSA",
+   "authors": "Stevens DL, et al.",
+   "journal": "Clin Infect Dis. 2014;59(2):e10-e52",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24973422/"
+  },
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "lrinec",
+   "title": "The LRINEC score: a tool for distinguishing necrotizing fasciitis from other soft tissue infections",
+   "authors": "Wong CH, et al.",
+   "journal": "Crit Care Med. 2004;32(7):1535-1541",
+   "year": 2004,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15241098/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Necrotizing soft tissue infections",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=necrotizing%20soft%20tissue%20infection"
+  }
+ ]
+}

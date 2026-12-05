@@ -1,0 +1,188 @@
+{
+ "id": "laktat",
+ "title": "Laktat",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "SSC 2026 + Sepsis-3",
+ "summary": [
+  "Laktat > 2 mmol/L hipoperfüzyon veya artmış üretimi gösterir; > 4 mmol/L yüksek riskli.",
+  "Septik şok (Sepsis-3): sıvıya rağmen OAB ≥ 65 için vazopresör gereksinimi + laktat > 2 mmol/L.",
+  "SSC 2026: laktatı ölç ve seri laktatla resüsitasyonu yönlendir; kapiller dolum zamanı ek belirteçtir.",
+  "Tip A (hipoperfüzyon) ve tip B (metformin, adrenalin, karaciğer yetmezliği, nöbet, tiamin eksikliği, malignite) ayrımı önemlidir.",
+  "Venöz laktat taramada yeterli; normalse arteriyel tekrar gerekmez."
+ ],
+ "sections": [
+  {
+   "key": "yorum",
+   "title": "Yorumlama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Nedenler"
+     ],
+     "rows": [
+      [
+       "A (doku hipoksisi)",
+       "Şok, ağır anemi, CO zehirlenmesi, mezenter iskemi, kompartman, nöbet sonrası"
+      ],
+      [
+       "B1 (hastalık)",
+       "Karaciğer yetmezliği, malignite (lösemi, lenfoma), DKA, tiamin eksikliği"
+      ],
+      [
+       "B2 (ilaç/toksin)",
+       "Metformin, adrenalin ve β2 agonistler (salbutamol), propofol, linezolid, siyanür, toksik alkoller, NRTI"
+      ],
+      [
+       "D-laktat",
+       "Kısa bağırsak, bakteriyel aşırı çoğalma (rutin ölçümde görünmez)"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Klirens: 2-6 saatte laktatta ≥ %10-20 düşüş iyi yanıt göstergesi [T].",
+      "Laktat yükseldi diye sıvıya devam etme: yanıt yoksa nedenini ara (kaynak kontrolü, kardiyak fonksiyon, mezenter iskemi).",
+      "ANDROMEDA-SHOCK'ta kapiller dolum hedefli resüsitasyon, laktat hedefliye göre daha az organ yetmezliği ve benzer/daha iyi sağkalım eğilimi gösterdi."
+     ],
+     "refs": [
+      "andromeda",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Laktat aslında 'atık' değil yakıttır: kalp ve beyin stres altında laktatı enerji kaynağı olarak kullanır. Sepsisteki laktat artışının önemli kısmı adrenerjik uyarıyla artan glikolizden kaynaklanır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Metformin kullanan hastada laktat > 10 mmol/L ve ağır asidoz varsa metformin ilişkili laktik asidozu düşün; hemodiyaliz hem laktatı hem metformini uzaklaştırır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "> 2 anormal, > 4 yüksek risk.",
+      "Septik şok = vazopresör + laktat > 2.",
+      "Seri ölç, 2-6 saatte düşmeli.",
+      "Tip B: metformin, adrenalin, salbutamol, karaciğer."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sepsis-3'te laktat tanımın parçasıdır yalnızca septik şokta.",
+      "Siyanür zehirlenmesinde laktat > 8 mmol/L yangın mağdurunda şüphe uyandırır.",
+      "Salbutamol infüzyonu laktatı yükseltir, astım atağında 'yorgunluk' sanılmamalı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yatak başı laktatı triyajda ölçmek, normotansif 'gizli şok'u yakalar.",
+      "Turnike uzun süre bağlı kalırsa venöz laktat yalancı yüksek çıkar.",
+      "Yüksek laktatlı ama iyi görünen hastada kaynağı sorgula: nöbet, salbutamol, metformin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Astım atağı için 2 saattir sürekli salbutamol nebül alan 30 yaşında kadın, solunum sıkıntısı azalmış ama laktat 5,8 mmol/L, pH 7,32, pCO2 32.",
+     "question": "Nasıl yorumlarsın?",
+     "answer": "Büyük olasılıkla β2 agonistlere bağlı tip B laktik asidoz; klinik düzelme varsa salbutamol dozunu azalt. Laktatı 'yorgunluk' veya şok sanıp gereksiz tedavi başlatma; yine de hipoksi ve hipoperfüzyonu dışla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "sepsis3",
+   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+   "authors": "Singer M, et al.",
+   "journal": "JAMA. 2016;315(8):801-810",
+   "year": 2016,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/"
+  },
+  {
+   "id": "andromeda",
+   "title": "Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels (ANDROMEDA-SHOCK)",
+   "authors": "Hernández G, et al.",
+   "journal": "JAMA. 2019;321(7):654-664",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30772908/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Causes of lactic acidosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lactic%20acidosis%20causes"
+  }
+ ]
+}

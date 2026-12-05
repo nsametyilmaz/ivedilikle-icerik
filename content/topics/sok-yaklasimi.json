@@ -1,0 +1,288 @@
+{
+ "id": "sok-yaklasimi",
+ "title": "Şok yaklaşımı",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "SSC 2026 + ESC 2021 KY + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "Şok: doku perfüzyonunun yetersizliği. Hipotansiyon geç bulgudur; laktat, kapiller dolum, bilinç ve idrar çıkışı erken uyarır.",
+  "Dört tip: hipovolemik, distribütif (sepsis, anafilaksi, nörojenik), kardiyojenik, obstrüktif (PE, tamponad, tansiyon pnömotoraks).",
+  "POCUS (RUSH): kalp, VCI, akciğer, karın, aorta ve bacak venleri dakikalar içinde tipi gösterir.",
+  "İlk hedef: OAB ≥ 65 mmHg (≥ 65 yaşta 60-65), laktat düşüşü, kapiller dolum < 3 sn.",
+  "Tedavi tipe göre: sıvı/kan, vazopresör, inotrop, obstrüksiyonu kaldırma."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tip",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Kalp",
+      "VCI",
+      "Akciğer/diğer",
+      "İlk tedavi"
+     ],
+     "rows": [
+      [
+       "Hipovolemik",
+       "Hiperdinamik, küçük",
+       "Küçük, kollabe",
+       "Serbest sıvı, kanama",
+       "Kan/kristaloid, kanama kontrolü"
+      ],
+      [
+       "Distribütif",
+       "Hiperdinamik (erken)",
+       "Normal/küçük",
+       "Enfeksiyon odağı",
+       "Sıvı + noradrenalin"
+      ],
+      [
+       "Kardiyojenik",
+       "Zayıf kasılma, dilate",
+       "Geniş",
+       "B çizgileri",
+       "Noradrenalin + dobutamin, revaskülarizasyon"
+      ],
+      [
+       "Obstrüktif: tamponad",
+       "Sıvı, sağ kalp kollapsı",
+       "Geniş",
+       "-",
+       "Perikardiyosentez"
+      ],
+      [
+       "Obstrüktif: PE",
+       "Dilate sağ ventrikül, D şekli",
+       "Geniş",
+       "DVT",
+       "Trombolitik"
+      ],
+      [
+       "Obstrüktif: tansiyon",
+       "-",
+       "Geniş",
+       "Kayma yok",
+       "Dekompresyon"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Şok indeksi (nabız / sistolik KB) > 1 gizli şoku düşündürür.",
+      "Laktat > 2 mmol/L hipoperfüzyon göstergesidir; seri ölçüm tedavi yanıtını izler.",
+      "Kapiller dolum zamanı: tırnak yatağına 10 sn bası, > 3 sn uzamış. SSC 2026 ek perfüzyon belirteci olarak öneriyor."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sok-indeksi",
+     "title": "Şok indeksi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "hr",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 110,
+       "min": 20,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "sbp",
+       "label": "Sistolik KB",
+       "unit": "mmHg",
+       "default": 95,
+       "min": 30,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Şok indeksi",
+       "expr": "hr/sbp",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "> 1: belirgin şok olasılığı, transfüzyon ihtiyacı artmış. Beta-bloker kullanımı ve yaşlılık indeksi yanıltabilir."
+    }
+   ]
+  },
+  {
+   "key": "akis",
+   "title": "İlk 15 dakika",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Şokta ilk adımlar",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Hipoperfüzyon bulguları"
+      },
+      {
+       "kind": "step",
+       "text": "Havayolu ve oksijen; iki geniş damar yolu; monitör"
+      },
+      {
+       "kind": "step",
+       "text": "Laktat, kan gazı, glukoz, tam kan, kültür, troponin; EKG"
+      },
+      {
+       "kind": "step",
+       "text": "POCUS (RUSH): pompa, tank, borular"
+      },
+      {
+       "kind": "decision",
+       "text": "Obstrüktif neden var mı?",
+       "yes": "Dekompresyon, perikardiyosentez veya trombolitik",
+       "no": "Tipe göre sıvı ve vazopresör"
+      },
+      {
+       "kind": "step",
+       "text": "Sıvıya yanıt değerlendirmesi: pasif bacak kaldırma, VTI veya nabız basıncı değişimi"
+      },
+      {
+       "kind": "end",
+       "text": "Erken noradrenalin (periferik yoldan da başlanabilir), nedeni tedavi et"
+      }
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SSC 2026, vazopresörün santral kateter açılmasını beklemeden periferik yoldan başlanmasını öneriyor; büyük kohortlarda periferik noradrenalin ekstravazasyonu nadir ve genellikle hafif."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yaşlı hastalarda daha düşük OAB hedefinin (60-65 mmHg) güvenli olduğunu gösteren 65 çalışması (2020), SSC 2026'da ≥ 65 yaş için alt sınır önerisine dayanak oldu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4 tip: hipovolemik, distribütif, kardiyojenik, obstrüktif.",
+      "OAB 65 (≥ 65 yaşta 60-65).",
+      "Şok indeksi > 1.",
+      "Kapiller dolum > 3 sn."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Nörojenik şok: hipotansiyon + bradikardi + sıcak cilt (T6 üstü spinal yaralanma).",
+      "Kardiyojenik şokta pulmoner kapiller kama basıncı yüksek, kardiyak indeks düşük; septik şokta erken dönemde kardiyak indeks yüksek, SVR düşük.",
+      "Hipotansiyon şokun tanımı için şart değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Şokta ilk 5 dakikada laktatı venöz gazdan al; arteriyel beklemek gerekmez.",
+      "Karışık şok sık: septik hastada kardiyomiyopati, travma hastasında tansiyon pnömotoraks. Her yeni kötüleşmede POCUS'u tekrarla.",
+      "Noradrenalini sulandırılmış ve etiketli şekilde hazır tut; 'push-dose' vazopresör (fenilefrin 50-100 mcg veya adrenalin 10-20 mcg) entübasyon öncesi köprü olabilir [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında kadın, ateş ve konfüzyon. KB 82/45, nabız 118, laktat 4,8 mmol/L. POCUS'ta hiperdinamik sol ventrikül, VCI küçük ve kollabe, akciğerler A paterni.",
+     "question": "Şok tipi ve ilk tedavi?",
+     "answer": "Distribütif (septik) şok. Kültürler alınıp 1 saat içinde geniş spektrumlu antibiyotik, 30 mL/kg dengeli kristaloid (yanıtı izleyerek), erken noradrenalin (periferik), OAB hedefi 60-65 (≥ 65 yaş), seri laktat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Definition, classification, etiology, and pathophysiology of shock in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=shock%20in%20adults%20evaluation"
+  }
+ ]
+}

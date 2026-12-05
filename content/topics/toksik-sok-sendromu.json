@@ -1,0 +1,208 @@
+{
+ "id": "toksik-sok-sendromu",
+ "title": "Toksik şok sendromu",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC tanı ölçütleri + IDSA 2014",
+ "summary": [
+  "Süperantijen toksinlere bağlı ateş, yaygın eritrodermi, hipotansiyon ve çoklu organ tutulumu.",
+  "Stafilokokal TSS: tampon, nazal tampon, cerrahi yara; kan kültürü sıklıkla negatif.",
+  "Streptokokal TSS: çoğunlukla nekrotizan yumuşak doku enfeksiyonu ile; kan kültürü sıklıkla pozitif, mortalite yüksek.",
+  "Tedavi: kaynağı uzaklaştır (tamponu çıkar, debridman), sepsis yönetimi, klindamisin + vankomisin (± beta-laktam).",
+  "1-2 hafta sonra avuç içi ve ayak tabanında soyulma tanıyı destekler."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stafilokokal TSS ölçütü (CDC)",
+      ""
+     ],
+     "rows": [
+      [
+       "Ateş ≥ 38,9 °C",
+       ""
+      ],
+      [
+       "Yaygın maküler eritrodermi",
+       ""
+      ],
+      [
+       "1-2 hafta sonra deskuamasyon (avuç içi, ayak tabanı)",
+       ""
+      ],
+      [
+       "Hipotansiyon (sistolik ≤ 90)",
+       ""
+      ],
+      [
+       "≥ 3 organ tutulumu: GİS (kusma, ishal), kas (CK yüksek), mukoza hiperemisi, böbrek, karaciğer, trombositopeni, SSS",
+       ""
+      ]
+     ],
+     "refs": [
+      "cdctss"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Streptokokal TSS: grup A streptokok izolasyonu + hipotansiyon + ≥ 2 organ tutulumu (böbrek, koagülopati, karaciğer, ARDS, yaygın eritem, yumuşak doku nekrozu).",
+     "refs": [
+      "cdctss"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kaynağı hemen uzaklaştır: tampon, nazal tampon, yara açma; nekrotizan enfeksiyonda cerrahi.",
+      "Sepsis yönetimi: sıvı, noradrenalin, antibiyotik.",
+      "Ampirik: vankomisin + klindamisin 900 mg IV 8 saatte (± piperasilin-tazobaktam veya karbapenem). Streptokok doğrulanırsa penisilin G + klindamisin.",
+      "IVIG: streptokokal TSS'de seçilmiş olgularda tartışılır; SSC 2026 sepsiste rutin önermiyor [T]."
+     ],
+     "ordered": true,
+     "refs": [
+      "idsa14ssti",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Stafilokokal TSS 1980'lerde süper emici tampon kullanımıyla salgın yaptı; bu ürünler piyasadan çekildikten sonra menstrüel olgular belirgin azaldı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Süperantijenler T hücrelerinin %20'sine kadarını antijen işlemeden doğrudan uyarır; normal antijenler bu oranın yaklaşık 10.000'de birini uyarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ateş + eritrodermi + hipotansiyon + çoklu organ.",
+      "Kaynağı çıkar.",
+      "Klindamisin + vankomisin.",
+      "Geç deskuamasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TSST-1 stafilokokal TSS'nin klasik toksinidir.",
+      "Stafilokokal TSS'de kan kültürü genellikle negatif, streptokokalde pozitif.",
+      "Kawasaki, Stevens-Johnson, Rocky Mountain benekli ateşi ve meningokoksemi ayırıcı tanıdadır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ateşli ve hipotansif genç kadında jinekolojik muayeneyi atlama: unutulmuş tampon tek başına tanı koydurur.",
+      "Postoperatif yarası 'temiz görünen' hastada da stafilokokal TSS olabilir; yarayı aç ve kültür al.",
+      "Eritrodermi koyu tende zor görülür; mukoza hiperemisi ve konjonktivaya bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında kadın, menstrüasyonun 3. günü; ateş 39,6, kusma, ishal, yaygın kızarıklık. KB 78/40, CK yüksek, trombosit 85.000.",
+     "question": "Tanı ve ilk adım?",
+     "answer": "Stafilokokal toksik şok sendromu. Tamponu hemen çıkar, sıvı ve noradrenalin, vankomisin + klindamisin; yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdctss",
+   "title": "Toxic Shock Syndrome (Other Than Streptococcal) 2011 Case Definition; Streptococcal Toxic Shock Syndrome 2010 Case Definition",
+   "authors": "CDC NNDSS",
+   "journal": "CDC",
+   "year": 2011,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://ndc.services.cdc.gov/case-definitions/toxic-shock-syndrome-2011/"
+  },
+  {
+   "id": "idsa14ssti",
+   "title": "Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by IDSA",
+   "authors": "Stevens DL, et al.",
+   "journal": "Clin Infect Dis. 2014;59(2):e10-e52",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24973422/"
+  },
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Staphylococcal toxic shock syndrome",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=toxic%20shock%20syndrome"
+  }
+ ]
+}

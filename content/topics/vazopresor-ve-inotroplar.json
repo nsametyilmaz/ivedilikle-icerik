@@ -1,0 +1,283 @@
+{
+ "id": "vazopresor-ve-inotroplar",
+ "title": "Vazopresör ve inotroplar",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "SSC 2026 + ESC 2021 KY",
+ "summary": [
+  "Noradrenalin ilk vazopresördür (septik, kardiyojenik ve çoğu şokta); periferik yoldan başlanabilir.",
+  "Septik şokta noradrenalin dozu artınca vazopressin eklenir (0,03 Ü/dk); hâlâ yetersizse adrenalin.",
+  "Düşük debide dobutamin (2,5-20 mcg/kg/dk) veya tek ajan olarak adrenalin.",
+  "Dopamin, aritmi riski nedeniyle ilk tercih değil.",
+  "Doz hesaplayıcı: mcg/kg/dk'dan mL/saate."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "İlaçlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz aralığı",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Noradrenalin",
+       "0,05-0,5 mcg/kg/dk (daha yüksek dozlar kullanılabilir)",
+       "İlk tercih; α1 > β1"
+      ],
+      [
+       "Vazopressin",
+       "0,03 Ü/dk (en fazla 0,04)",
+       "Noradrenalin yaklaşık 0,25-0,5 mcg/kg/dk'ya ulaşınca ekle [T]; titre edilmez"
+      ],
+      [
+       "Adrenalin",
+       "0,05-0,5 mcg/kg/dk",
+       "Laktat yükseltir (β2); anafilakside ilk tercih"
+      ],
+      [
+       "Dobutamin",
+       "2,5-20 mcg/kg/dk",
+       "İnotrop; hipotansiyon ve taşikardi yapabilir"
+      ],
+      [
+       "Fenilefrin",
+       "0,5-6 mcg/kg/dk [T]; bolus 50-200 mcg",
+       "Saf α1; HCM ve ağır AS'de yararlı"
+      ],
+      [
+       "Dopamin",
+       "5-20 mcg/kg/dk",
+       "Aritmi; ilk tercih değil"
+      ],
+      [
+       "Milrinon",
+       "0,125-0,75 mcg/kg/dk",
+       "Beta-bloker kullananda; böbrek yetmezliğinde doz azalt; hipotansiyon"
+      ],
+      [
+       "Levosimendan",
+       "0,05-0,2 mcg/kg/dk (yükleme genellikle yapılmaz)",
+       "SSC 2026 septik şokta önermiyor"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "esc21hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "SSC 2026: septik şokta noradrenalin ilk tercih (güçlü), vazopressin noradrenalin dozu yükselince ek (koşullu), ikisine rağmen yetersiz OAB'de adrenalin (koşullu). Terlipressin, levosimendan ve beta-bloker önerilmiyor.",
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hesap",
+   "title": "Doz hesaplayıcı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "vazo-inf",
+     "title": "Vazoaktif infüzyon (mcg/kg/dk → mL/saat)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "doz",
+       "label": "Hedef doz",
+       "unit": "mcg/kg/dk",
+       "default": 0.1,
+       "min": 0.01,
+       "max": 5,
+       "step": 0.01
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki ilaç",
+       "unit": "mg",
+       "default": 4,
+       "min": 0.1,
+       "max": 1000,
+       "step": 1
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 50,
+       "min": 1,
+       "max": 1000,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Dakikada",
+       "expr": "doz*kg",
+       "unit": "mcg/dk",
+       "decimals": 1
+      },
+      {
+       "label": "İnfüzyon hızı",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "Varsayılan: 4 mg noradrenalin / 50 mL = 80 mcg/mL. Kurumunun standart sulandırmasını kullan. Noradrenalin dozu bazı ülkelerde baz, bazılarında tuz olarak ifade edilir; aynı protokolde kal [T]."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "70 kg septik şok, noradrenalin 0,1 mcg/kg/dk, 4 mg/50 mL.",
+     "steps": [
+      "Konsantrasyon: 4000 / 50 = 80 mcg/mL",
+      "Doz: 0,1 × 70 = 7 mcg/dk",
+      "Saatte: 7 × 60 = 420 mcg",
+      "Hız: 420 / 80 = 5,25 mL/saat"
+     ],
+     "result": "5,3 mL/saat; OAB'ye göre 5-10 dakikada bir titre et."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "VASST çalışmasında vazopressin, düşük dozlu noradrenalin ihtiyacı olan hastalarda (< 15 mcg/dk) mortaliteyi azaltma eğilimi gösterdi; bu yüzden erken ekleme mantığı doğdu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Adrenalin β2 etkisiyle laktatı yükseltir; bu laktat artışı hipoperfüzyona değil glikolize bağlıdır ve tedavi yanıtını yanıltabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Noradrenalin → vazopressin 0,03 Ü/dk → adrenalin.",
+      "Dobutamin 2,5-20 mcg/kg/dk.",
+      "mL/saat = doz × kg × 60 / konsantrasyon (mcg/mL).",
+      "Periferik yoldan başla, ekstravazasyonu izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Noradrenalin ekstravazasyonunda fentolamin 5-10 mg SF ile lokal infiltrasyon.",
+      "Vazopressin V1 reseptörü ile etki eder; asidozda etkinliği korunur.",
+      "Milrinon fosfodiesteraz-3 inhibitörüdür, beta reseptör gerektirmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Periferik noradrenalin: antekübital veya daha proksimal, geniş kanül, saatlik bölge kontrolü; uzun süre gerekirse santral yol.",
+      "Torba ve pompa etiketini 'mcg/kg/dk' ve 'mcg/mL' ile yaz; çevirme hataları en sık ilaç hatalarındandır.",
+      "Vazopresör başlamadan önce hastanın sıvıya yanıtlı olup olmadığını değerlendir ama sıvıyı beklemek için vazopresörü geciktirme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 kg septik şok hastası noradrenalin 0,35 mcg/kg/dk ile OAB 60 mmHg.",
+     "question": "Sonraki adım?",
+     "answer": "Noradrenalin dozu yükselmiş: vazopressin 0,03 Ü/dk ekle; septik şokta IV hidrokortizon düşün. OAB hâlâ yetersizse adrenalin. Kaynak kontrolü ve antibiyotik uygunluğunu yeniden değerlendir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "esc21hf",
+   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
+   "authors": "McDonagh TA, et al.",
+   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Use of vasopressors and inotropes",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=vasopressors%20and%20inotropes"
+  }
+ ]
+}

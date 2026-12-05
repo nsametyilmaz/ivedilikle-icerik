@@ -1,0 +1,300 @@
+{
+ "id": "ards",
+ "title": "ARDS",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Global ARDS tanımı 2023 + ESICM 2023 + SSC 2026",
+ "summary": [
+  "Global tanım (2023): risk faktöründen sonra 1 hafta içinde, kalp yetmezliğiyle açıklanamayan iki taraflı opasite ve hipoksemi.",
+  "Tanıya artık yüksek akımlı nazal oksijen (≥ 30 L/dk) alanlar ve SpO2/FiO2 ≤ 315 (SpO2 ≤ %97) dahil.",
+  "Akciğer koruyucu ventilasyon: 6 mL/kg ideal kilo, plato ≤ 30 cmH2O.",
+  "Orta-ağır ARDS'de (PaO2/FiO2 < 150) günde > 12 saat prone pozisyon; yüksek PEEP.",
+  "Ağır ve dirençli olguda deneyimli merkezde VV-ECMO."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve ağırlık",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ağırlık (entübe)",
+      "PaO2/FiO2 (PEEP ≥ 5)",
+      "SpO2/FiO2 (SpO2 ≤ %97)"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "200-300",
+       "235-315"
+      ],
+      [
+       "Orta",
+       "100-200",
+       "148-235"
+      ],
+      [
+       "Ağır",
+       "≤ 100",
+       "≤ 148"
+      ]
+     ],
+     "refs": [
+      "ardsglobal"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Entübe olmayan hastada (HFNO ≥ 30 L/dk veya NIV/CPAP PEEP ≥ 5) PaO2/FiO2 ≤ 300 ya da SpO2/FiO2 ≤ 315 ile tanı konur. Kaynakların kısıtlı olduğu yerlerde (PEEP ve kan gazı yoksa) SpO2/FiO2 ve akciğer ultrasonu kabul edildi.",
+     "refs": [
+      "ardsglobal"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "pf",
+     "title": "PaO2/FiO2 ve SpO2/FiO2",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "pao2",
+       "label": "PaO2",
+       "unit": "mmHg",
+       "default": 75,
+       "min": 20,
+       "max": 600,
+       "step": 1
+      },
+      {
+       "id": "spo2",
+       "label": "SpO2",
+       "unit": "%",
+       "default": 92,
+       "min": 50,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "fio2",
+       "label": "FiO2",
+       "unit": "%",
+       "default": 60,
+       "min": 21,
+       "max": 100,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "PaO2/FiO2",
+       "expr": "pao2/(fio2/100)",
+       "unit": "",
+       "decimals": 0
+      },
+      {
+       "label": "SpO2/FiO2",
+       "expr": "spo2/(fio2/100)",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "SpO2/FiO2 yalnızca SpO2 ≤ %97 iken geçerli."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tidal volüm 6 mL/kg ideal kilo (4-8), plato ≤ 30 cmH2O, sürüş basıncı ≤ 15.",
+      "Orta-ağır ARDS'de daha yüksek PEEP (koşullu); artan PEEP ile alveol açma manevraları önerilmez (güçlü).",
+      "PaO2/FiO2 < 150: günde > 12-16 saat prone (PROSEVA).",
+      "Orta-ağır ARDS'de gerekirse aralıklı kas gevşetici bolusları (SSC 2026).",
+      "Konservatif sıvı stratejisi (şok yoksa).",
+      "Dirençli ağır ARDS: VV-ECMO (deneyimli merkez)."
+     ],
+     "ordered": true,
+     "refs": [
+      "esicm23ards",
+      "ssc26",
+      "proseva"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Entübe olmayan hipoksemik hastada SSC 2026: konvansiyonel oksijen yerine HFNO, ilk tedavi olarak NIV yerine HFNO; uyanık prone düşünülebilir.",
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PROSEVA'da prone pozisyon 28 günlük mortaliteyi %33'ten %16'ya indirdi; yoğun bakımdaki en etkili tedavilerden biri olmasına rağmen hâlâ az kullanılıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Global tanımın en önemli değişikliği, COVID-19 pandemisi sırasında entübe edilmeden HFNO ile izlenen çok sayıda ARDS hastasını tanıma dahil etmesiydi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6 mL/kg, plato ≤ 30.",
+      "P/F < 150 = prone > 12 saat.",
+      "Hafif 200-300, orta 100-200, ağır ≤ 100.",
+      "S/F ≤ 315 (SpO2 ≤ %97)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ARDS'de kardiyojenik ödemi dışlamak için eko; pulmoner arter kateteri rutin gerekmez.",
+      "Doğrudan (pnömoni, aspirasyon) ve dolaylı (sepsis, pankreatit, transfüzyon) nedenler.",
+      "TRALI: transfüzyondan 6 saat içinde ARDS benzeri tablo."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "ARDS hastasını acilde bekletiyorsan prone pozisyonu yoğun bakımı beklemeden konuş; ekip ve güvenlik kontrol listesi gerekir.",
+      "Hiperkapniyi tolere et (pH > 7,20-7,25), tidal volümü artırmak yerine solunum sayısını artır.",
+      "Prone sırasında yüz, göz ve brakiyal pleksus basısını önle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Pankreatitli 45 yaşında kadın, entübe. PEEP 10, FiO2 %80, PaO2 64. Grafide iki taraflı yaygın opasite, ekoda EF normal. Boy 165 cm.",
+     "question": "Ağırlık ve ventilasyon planı?",
+     "answer": "P/F = 64 / 0,8 = 80: ağır ARDS. İdeal kilo 45,5 + 0,91 × 12,6 ≈ 57 kg; TV 6 mL/kg ≈ 340 mL, plato ≤ 30, yüksek PEEP, P/F < 150 olduğu için günde > 12-16 saat prone. Dirençliyse VV-ECMO merkeziyle görüş."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "Berlin tanımı (2012): yalnızca entübe veya CPAP ≥ 5 alan hastalar, PaO2/FiO2 şart.",
+     "new": "Global tanım: HFNO ≥ 30 L/dk alanlar dahil, SpO2/FiO2 ve akciğer US kabul edilir.",
+     "refs": [
+      "ardsglobal"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ardsglobal",
+   "title": "A New Global Definition of Acute Respiratory Distress Syndrome",
+   "authors": "Matthay MA, et al.",
+   "journal": "Am J Respir Crit Care Med. 2024;209(1):37-47",
+   "year": 2024,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37487152/"
+  },
+  {
+   "id": "esicm23ards",
+   "title": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies",
+   "authors": "Grasselli G, et al.",
+   "journal": "Intensive Care Med. 2023;49(7):727-759",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37326646/"
+  },
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "proseva",
+   "title": "Prone positioning in severe acute respiratory distress syndrome (PROSEVA)",
+   "authors": "Guérin C, et al.",
+   "journal": "N Engl J Med. 2013;368:2159-2168",
+   "year": 2013,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23688302/"
+  },
+  {
+   "id": "ardsnet",
+   "title": "Ventilation with lower tidal volumes as compared with traditional tidal volumes for ALI and ARDS",
+   "authors": "ARDS Network",
+   "journal": "N Engl J Med. 2000;342:1301-1308",
+   "year": 2000,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10793162/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute respiratory distress syndrome: Ventilator management strategies for adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ARDS%20ventilator%20management"
+  }
+ ]
+}

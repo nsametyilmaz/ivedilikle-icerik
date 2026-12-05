@@ -1,0 +1,217 @@
+{
+ "id": "acil-serviste-yogun-bakim-hastasi",
+ "title": "Acil serviste yoğun bakım hastası",
+ "chapter": "sok-ve-kritik-bakim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "SSC 2026 + PADIS 2018 + ESICM",
+ "summary": [
+  "Yoğun bakım yatağı bekleyen hasta acil serviste kaldıkça mortalite ve komplikasyon artar; acil ekip yoğun bakım standartlarını uygulamalı.",
+  "Günlük kontrol listesi: FAST HUGS BID (beslenme, analjezi, sedasyon, tromboprofilaksi, baş yukarı, ülser profilaksisi, glukoz, kateterler, barsak, ilaç uzlaştırma).",
+  "Analjezi öncelikli sedasyon, hedef RASS -2 ile 0; deliryumu CAM-ICU ile tara.",
+  "Glukoz ≥ 180 mg/dL ise insülin; DMAH ile tromboprofilaksi; kanama riski varsa PPI.",
+  "Kısıtlayıcı transfüzyon: Hb < 7 g/dL (AKS ve aktif kanama hariç)."
+ ],
+ "sections": [
+  {
+   "key": "liste",
+   "title": "Kontrol listesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Madde",
+      "Hedef"
+     ],
+     "rows": [
+      [
+       "Beslenme",
+       "Kontrendikasyon yoksa 72 saat içinde enteral (SSC 2026)"
+      ],
+      [
+       "Analjezi",
+       "Ağrı skorlaması; fentanil infüzyonu 25-100 mcg/saat [T]"
+      ],
+      [
+       "Sedasyon",
+       "Hafif sedasyon (RASS -2 ile 0); propofol veya deksmedetomidin, benzodiazepinden kaçın"
+      ],
+      [
+       "Tromboprofilaksi",
+       "Enoksaparin 40 mg SC/gün (DMAH, UFH'ye tercih)"
+      ],
+      [
+       "Baş yukarı",
+       "30-45°"
+      ],
+      [
+       "Ülser profilaksisi",
+       "Kanama riski varsa (koagülopati, şok, uzun MV) PPI"
+      ],
+      [
+       "Glukoz",
+       "≥ 180 mg/dL'de insülin, hedef 140-180"
+      ],
+      [
+       "Kateterler",
+       "Gereksiz kateteri çıkar; santral kateter ve idrar sondası endikasyonu"
+      ],
+      [
+       "Barsak",
+       "Konstipasyon, diyare"
+      ],
+      [
+       "İlaçlar",
+       "Evdeki ilaçları uzlaştır, antibiyotik dozlarını ve sürelerini kontrol et"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "padis"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sedasyon için RASS: +4 savaşçı, +1 huzursuz, 0 sakin-uyanık, -1 uykulu (sesle ≥ 10 sn göz teması), -2 hafif sedasyon (sesle < 10 sn), -3 orta (sesle hareket, göz teması yok), -4 derin (yalnız fiziksel uyarana yanıt), -5 uyandırılamıyor.",
+     "refs": [
+      "padis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kotulesme",
+   "title": "Kötüleşmeyi erken fark et",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "NEWS2 veya benzeri erken uyarı skoru ile saatlik değerlendirme.",
+      "Ventile hastada her saat: SpO2, EtCO2, tepe ve plato basıncı, sedasyon düzeyi.",
+      "Vazopresör alan hastada: OAB, laktat, idrar, infüzyon bölgesi.",
+      "Yoğun bakım ekibiyle erken konsültasyon ve ortak plan; aileye düzenli bilgi."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil serviste yoğun bakım yatağı için 6 saatten uzun bekleyen kritik hastalarda hastane mortalitesinin arttığı birçok kohortta gösterildi; bu nedenle 'acil yoğun bakım' birimleri yaygınlaşıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Benzodiazepin temelli sedasyon deliryum ve uzamış ventilasyonla ilişkili; analjezi öncelikli yaklaşım sedatif ihtiyacını belirgin azaltır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "FAST HUGS BID.",
+      "RASS -2 ile 0.",
+      "Glukoz ≥ 180 = insülin.",
+      "Hb < 7 = transfüzyon (AKS ve kanama hariç)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "PADIS: ağrı, ajitasyon, deliryum, immobilite, uyku.",
+      "Deliryum tarama aracı: CAM-ICU.",
+      "Stres ülseri profilaksisi yalnız risk faktörü varsa."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Vardiya değişiminde kritik hastaları SBAR ile devret: durum, öykü, değerlendirme, öneri.",
+      "Uzun bekleyen ventile hastada ağız bakımı, göz koruması ve pozisyon değişimi unutulur; hemşireyle birlikte saat çizelgesi yap.",
+      "Antibiyotiğin ikinci dozunu kaçırmak sık bir hata; acil serviste bekleyen sepsis hastasında doz saatlerini işaretle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Pnömoni ve septik şok nedeniyle entübe hasta 14 saattir acilde. Midazolam infüzyonu alıyor, RASS -5, glukoz 260 mg/dL, tromboprofilaksi yok.",
+     "question": "Neleri düzeltirsin?",
+     "answer": "Analjezi öncelikli hafif sedasyona geç (fentanil + düşük doz propofol, hedef RASS -2 ile 0), insülin başla (hedef 140-180), DMAH ile tromboprofilaksi, baş yukarı, gerekirse PPI, ikinci antibiyotik dozunu kontrol et, enteral beslenme planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "padis",
+   "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU (PADIS)",
+   "authors": "Devlin JW, et al.",
+   "journal": "Crit Care Med. 2018;46(9):e825-e873",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30113379/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency department boarding of critically ill patients",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=critically%20ill%20boarding%20emergency%20department"
+  }
+ ]
+}
