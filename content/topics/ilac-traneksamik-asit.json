@@ -1,0 +1,339 @@
+{
+ "id": "ilac-traneksamik-asit",
+ "title": "Traneksamik asit",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "CRASH-2, CRASH-3, WOMAN, HALT-IT",
+ "summary": [
+  "Antifibrinolitik: plazminojen aktivasyonunu engeller.",
+  "Travmada kanama: ilk 3 saat içinde 1 g IV 10 dakikada, sonra 1 g 8 saatte (CRASH-2). 3 saatten sonra başlanmaz.",
+  "Hafif-orta kafa travması (GKS 9-15 veya BT'de kanama, 3 saat içinde): aynı doz (CRASH-3).",
+  "Doğum sonu kanama: 1 g IV 10 dakikada, 3 saat içinde; 30 dakika sonra kanama sürüyorsa ikinci 1 g (WOMAN).",
+  "GİS kanamasında yüksek doz yararsız ve venöz tromboz artar (HALT-IT): rutin kullanma."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Travma (kanama veya risk)",
+       "1 g IV 10 dakikada (≤ 3 saat), sonra 1 g / 8 saat",
+       "15 mg/kg (en çok 1 g) 10 dakikada, sonra 2 mg/kg/saat 8 saat [T]"
+      ],
+      [
+       "Kafa travması (hafif-orta, ≤ 3 saat)",
+       "1 g + 1 g / 8 saat",
+       "Aynı [T]"
+      ],
+      [
+       "Doğum sonu kanama",
+       "1 g IV 10 dakikada (≤ 3 saat); gerekirse 30 dakika sonra 1 g",
+       "-"
+      ],
+      [
+       "Epistaksis (topikal)",
+       "500 mg (5 mL IV ampul) tampona emdirilerek [T]",
+       "Uzman"
+      ],
+      [
+       "Hemoptizi (inhale)",
+       "500 mg nebül 8 saatte bir [T]",
+       "Uzman"
+      ],
+      [
+       "Üst/alt GİS kanaması",
+       "Rutin önerilmez (HALT-IT)",
+       "-"
+      ]
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "woman"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "txa",
+     "title": "Çocuk yükleme dozu (15 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 25,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(15*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Hacim (100 mg/mL)",
+       "expr": "(min(15*kg, 1000))/100",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 500 mg/5 mL (100 mg/mL). İdame 2 mg/kg/saat, 8 saat."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "2-3 saat"
+      ],
+      [
+       "Atılım",
+       "Böbrek (yetmezlikte doz azalt)"
+      ]
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "woman"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Aktif tromboembolik hastalık.",
+      "Subaraknoid kanama (yeniden kanamayı azaltır ama iskemiyi artırır).",
+      "Nöbet öyküsü (dikkat; yüksek doz nöbet yapar).",
+      "Ağır böbrek yetmezliği (doz ayarı)."
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "woman"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bulantı, kusma, hızlı enjeksiyonda hipotansiyon.",
+      "Nöbet (yüksek doz).",
+      "Venöz tromboembolizm (özellikle GİS kanamasında yüksek doz)."
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "woman"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Faktör IX kompleksi, aktive protrombin kompleks konsantresi",
+       "Tromboz riski artar"
+      ],
+      [
+       "Hormonal kontraseptifler",
+       "Tromboz riski artabilir"
+      ]
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "woman"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "CRASH-2'de traneksamik asidin yararı zamana çok bağlıydı: her 15 dakikalık gecikmede yarar yaklaşık %10 azalıyordu; 3 saatten sonra verilince kanama ölümü artıyordu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "3 saat kuralı.",
+      "1 g + 1 g / 8 saat.",
+      "Doğum sonu kanamada 1 g, gerekirse tekrar.",
+      "GİS kanamasında rutin değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "CRASH-2: travmada ilk 3 saatte mortaliteyi azaltır.",
+      "HALT-IT: GİS kanamasında yararsız, tromboz artar.",
+      "WOMAN: doğum sonu kanamaya bağlı ölümü azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Travma hastasında yaralanma saatini not et; 3 saat geçtiyse traneksamik asit verme.",
+      "Hastane öncesinde başlanan dozu devralırken idame infüzyonun başlatıldığını kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motorlu araç kazası, 1 saat önce, KB 85/50, pelvik kırık.",
+     "question": "Traneksamik asit?",
+     "answer": "1 g IV 10 dakikada, sonra 1 g 8 saatte; masif transfüzyon protokolü, pelvik kuşak, kanama kontrolü (anjiyoembolizasyon veya cerrahi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "crash2",
+   "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
+   "authors": "CRASH-2 trial collaborators",
+   "journal": "Lancet. 2010;376(9734):23-32",
+   "year": 2010,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CRASH-2+tranexamic+acid+trauma+significant+haemorrhage+Lancet+2010"
+  },
+  {
+   "id": "crash3",
+   "title": "Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3)",
+   "authors": "CRASH-3 trial collaborators",
+   "journal": "Lancet. 2019;394:1713-1723",
+   "year": 2019,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31623894/"
+  },
+  {
+   "id": "woman",
+   "title": "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN)",
+   "authors": "WOMAN Trial Collaborators",
+   "journal": "Lancet. 2017;389(10084):2105-2116",
+   "year": 2017,
+   "type": "rct",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=WOMAN+trial+tranexamic+acid+post-partum+haemorrhage+Lancet+2017"
+  },
+  {
+   "id": "haltit",
+   "title": "Effects of a high-dose 24-h infusion of tranexamic acid on death and thromboembolic events in patients with acute gastrointestinal bleeding (HALT-IT)",
+   "authors": "HALT-IT Trial Collaborators",
+   "journal": "Lancet. 2020;395(10241):1927-1936",
+   "year": 2020,
+   "type": "rct",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=HALT-IT+tranexamic+acid+gastrointestinal+bleeding+Lancet+2020"
+  },
+  {
+   "id": "dm-tranexamic-acid-injection",
+   "title": "Tranexamic acid injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Tranexamic+acid+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

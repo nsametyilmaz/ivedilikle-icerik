@@ -1,0 +1,263 @@
+{
+ "id": "ilac-ondansetron",
+ "title": "Ondansetron",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "5-HT3 antagonisti antiemetik; sedasyon ve ekstrapiramidal yan etki yapmaz.",
+  "Erişkin 4-8 mg IV/IM/PO; tek IV doz 16 mg'ı geçmez.",
+  "Çocuk 0,15 mg/kg (en çok 4 mg) veya ağza dağılan tablet kiloya göre (8-15 kg 2 mg, 15-30 kg 4 mg, > 30 kg 8 mg).",
+  "Gastroenteritli çocukta oral rehidrasyon başarısını artırır, IV sıvı ve yatış ihtiyacını azaltır.",
+  "QT uzatır: uzun QT, hipokalemi, hipomagnezemi ve QT uzatan ilaçlarla dikkat."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Bulantı-kusma (genel)",
+       "4-8 mg IV yavaş (2-5 dakika) veya PO, 8 saatte bir",
+       "0,15 mg/kg IV (en çok 4 mg)"
+      ],
+      [
+       "Gastroenterit (çocuk, oral rehidrasyon öncesi)",
+       "-",
+       "8-15 kg: 2 mg; 15-30 kg: 4 mg; > 30 kg: 8 mg ağza dağılan tablet, tek doz"
+      ],
+      [
+       "Postoperatif veya opioid ilişkili bulantı",
+       "4 mg IV",
+       "0,1 mg/kg (en çok 4 mg)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ond",
+     "title": "Çocuk dozu (0,15 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 18,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.15*kg, 4)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (2 mg/mL)",
+       "expr": "(min(0.15*kg, 4))/2",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 2 mg/mL."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 5-30 dakika"
+      ],
+      [
+       "Yarılanma ömrü",
+       "3-6 saat"
+      ],
+      [
+       "Metabolizma",
+       "Karaciğer (ağır yetmezlikte günde en çok 8 mg)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Konjenital uzun QT sendromu.",
+      "Apomorfinle birlikte (ağır hipotansiyon).",
+      "Gebelik ilk trimesterde: yarık damak riski tartışmalı ve küçük [T]; yarar-risk değerlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Baş ağrısı, kabızlık.",
+      "QT uzaması.",
+      "Serotonin sendromu (serotonerjik ilaçlarla, nadir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "QT uzatan ilaçlar (haloperidol, makrolid, kinolon)",
+       "Torsades riski"
+      ],
+      [
+       "SSRI, SNRI, tramadol, fentanil",
+       "Serotonin sendromu (nadir)"
+      ],
+      [
+       "Apomorfin",
+       "Ağır hipotansiyon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ondansetron serotonin reseptörlerini hem bağırsaktaki vagal afferentlerde hem de beyin sapındaki kemoreseptör tetik bölgede bloke eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4-8 mg erişkin, 0,15 mg/kg çocuk.",
+      "Tek IV doz en çok 16 mg.",
+      "QT'ye dikkat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ekstrapiramidal yan etki yapmayan antiemetik: ondansetron.",
+      "Gastroenteritli çocukta tek doz oral ondansetron kusmayı azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kusan çocuğa ağza dağılan ondansetron ver, 15-30 dakika sonra küçük yudumlarla oral rehidrasyon tuzu başla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4 yaşında, 16 kg, akut gastroenterit, sık kusma, hafif dehidratasyon.",
+     "question": "Yaklaşım?",
+     "answer": "Ondansetron 4 mg ağza dağılan tablet (15-30 kg), 20-30 dakika sonra 5 mL'lik yudumlarla ORS; başarısızsa IV sıvı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-ondansetron-injection",
+   "title": "Ondansetron injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ondansetron+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

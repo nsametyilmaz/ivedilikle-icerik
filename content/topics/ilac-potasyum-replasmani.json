@@ -1,0 +1,257 @@
+{
+ "id": "ilac-potasyum-replasmani",
+ "title": "Potasyum replasmanı",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "Hafif hipokalemi (3,0-3,5) ve oral alabilen hastada oral potasyum tercih edilir.",
+  "IV potasyum: periferden genellikle ≤ 10 mmol/saat; monitörle ve santral yoldan 20 mmol/saate kadar (ağır, semptomatik hipokalemide 40 mmol/saat uzman kararıyla).",
+  "Asla IV bolus veya puşe verilmez; konsantre ampul mutlaka sulandırılır.",
+  "Hipomagnezemiyi düzelt; yoksa potasyum yükselmez.",
+  "Kabaca her 10 mmol potasyum serum düzeyini yaklaşık 0,1 mmol/L artırır [T]."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hafif hipokalemi (3,0-3,5)",
+       "Oral 40-80 mmol/gün bölünmüş",
+       "1-2 mmol/kg/gün oral bölünmüş [T]"
+      ],
+      [
+       "Orta-ağır hipokalemi (< 3,0, EKG değişikliği, aritmi)",
+       "IV 10 mmol/saat periferden; santralden ve monitörle 20 mmol/saat",
+       "0,5-1 mmol/kg (en çok 40 mmol) 1-2 saatte, monitörle [T]"
+      ],
+      [
+       "DKA",
+       "K 3,5-5,0: her litre sıvıya 20-30 mmol; K < 3,5: insülinden önce 10-20 mmol/saat",
+       "ISPAD protokolü"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "kdef",
+     "title": "Kabaca potasyum açığı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "k",
+       "label": "Serum K",
+       "unit": "mmol/L",
+       "default": 2.8,
+       "min": 1.5,
+       "max": 3.5,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Tahmini açık (alt)",
+       "expr": "(3.5 - k)*200 + 0",
+       "unit": "mmol",
+       "decimals": 0
+      },
+      {
+       "label": "Tahmini açık (üst)",
+       "expr": "(3.5 - k)*400",
+       "unit": "mmol",
+       "decimals": 0
+      }
+     ],
+     "note": "Her 1 mmol/L düşüş için toplam açık 200-400 mmol [T]. Hücre içine kayma (insülin, beta agonist, alkaloz) varsa formül geçersiz; düzeyi 2-4 saatte bir ölçerek ver."
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Periferik yolda konsantrasyon genellikle ≤ 40 mmol/L [T] (kuruma göre 60-80).",
+      "Santral yolda yüksek konsantrasyon (ör. 20 mmol / 100 mL) infüzyon pompasıyla.",
+      "Ampulü torbaya ekledikten sonra torbayı birkaç kez çevirerek karıştır (tabanda birikme)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperkalemi.",
+      "Ağır böbrek yetmezliği ve oligüri (dikkat).",
+      "Potasyum tutucu diüretik, ACEİ/ARB ile birlikte (dikkat)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperkalemi ve aritmi (hızlı infüzyon).",
+      "Periferik ven ağrısı, flebit.",
+      "Oral: GİS irritasyonu, ülser."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "ACEİ, ARB, spironolakton, trimetoprim",
+       "Hiperkalemi"
+      ],
+      [
+       "Digoksin",
+       "Hipokalemi toksisiteyi artırır; düzeltme önemli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Potasyum klorür ampulü yanlışlıkla IV puşe yapıldığında ölümcül asistoli yapabilir; bu nedenle birçok hastanede konsantre ampuller servislerden kaldırılmıştır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bolus yok.",
+      "Periferden ≤ 10 mmol/saat.",
+      "Magnezyumu düzelt.",
+      "10 mmol yaklaşık 0,1 mmol/L."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Dirençli hipokaleminin en sık nedeni hipomagnezemidir.",
+      "Hipokalemide EKG: U dalgası, T düzleşmesi, ST çökmesi, QT(U) uzaması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipokalemik hastanın magnezyumunu da ölç; düşükse magnezyum sülfat 2 g IV ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kusma ve ishal sonrası halsizlik, K 2,6, Mg 1,4 mg/dL, EKG'de U dalgası.",
+     "question": "Replasman?",
+     "answer": "Monitörde KCl 10 mmol/saat periferden (ağırsa santralden 20 mmol/saat), magnezyum sülfat 2 g IV, 2-4 saatte bir K kontrolü; oral alabilince oral potasyum."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-potassium-chloride-in-sodium-chloride-injection",
+   "title": "Potassium chloride in sodium chloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Potassium+chloride+in+sodium+chloride+injection"
+  },
+  {
+   "id": "dm-potassium-chloride-extended-release-tablets",
+   "title": "Potassium chloride extended-release tablets - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Potassium+chloride+extended-release+tablets"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

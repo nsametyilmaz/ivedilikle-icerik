@@ -1,0 +1,264 @@
+{
+ "id": "ilac-metoklopramid",
+ "title": "Metoklopramid",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs (EMA kısıtlamaları) + derlemeler",
+ "summary": [
+  "Dopamin (D2) antagonisti antiemetik ve prokinetik.",
+  "Erişkin 10 mg IV/IM/PO, günde en çok 3 doz (30 mg), en çok 5 gün.",
+  "IV doz en az 3 dakikada, tercihen 15 dakikalık infüzyonla (akatizi azalır).",
+  "Migren atağında 10 mg IV etkili (bulantı olmasa da).",
+  "1 yaş altında kontrendike; çocukta ikinci seçenek (0,1-0,15 mg/kg)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Bulantı-kusma",
+       "10 mg IV/IM/PO, 8 saatte bir (en çok 30 mg/gün, 5 gün)",
+       "1-18 yaş: 0,1-0,15 mg/kg (en çok 10 mg), günde en çok 3 doz"
+      ],
+      [
+       "Migren",
+       "10 mg IV 15 dakikada (± difenhidramin akatizi için)",
+       "Uzman [T]"
+      ],
+      [
+       "Gastroparezi, mide boşaltma (endoskopi öncesi)",
+       "10 mg IV",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mtc",
+     "title": "Çocuk dozu (0,1 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 30,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.1*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "(min(0.1*kg, 10))/5",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 10 mg/2 mL (5 mg/mL). 1 yaş altında kullanma."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 1-3 dakika"
+      ],
+      [
+       "Yarılanma ömrü",
+       "5-6 saat (böbrek yetmezliğinde uzar; CrCl < 15'te doz %75 azalt)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mekanik bağırsak tıkanıklığı, GİS perforasyonu veya kanaması.",
+      "Feokromositoma.",
+      "Parkinson hastalığı, levodopa veya dopamin agonisti kullanımı.",
+      "Nöroleptik veya metoklopramid ilişkili tardif diskinezi öyküsü.",
+      "Epilepsi (dikkat).",
+      "1 yaş altı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Akatizi (huzursuzluk), akut distoni (özellikle genç ve çocuk).",
+      "Tardif diskinezi (uzun kullanım).",
+      "Sedasyon.",
+      "Nöroleptik malign sendrom (nadir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antipsikotikler",
+       "Ekstrapiramidal etkiler artar"
+      ],
+      [
+       "Levodopa",
+       "Karşılıklı etki azalması"
+      ],
+      [
+       "SSRI, tramadol",
+       "Serotonin sendromu (nadir)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Akut distoni metoklopramidin ilk dozundan sonra bile görülebilir; difenhidramin veya biperiden IV birkaç dakikada düzeltir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "10 mg, günde en çok 30 mg, 5 gün.",
+      "Yavaş infüzyon akatiziyi azaltır.",
+      "1 yaş altında yok.",
+      "Tıkanıklıkta yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Metoklopramid ve haloperidol gibi D2 antagonistleri akut distoni yapar; tedavi antikolinerjik veya antihistaminiktir.",
+      "Migrende metoklopramid etkili bir parenteral seçenektir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ani huzursuzluk ve 'yerimde duramıyorum' diyen hastada akatiziyi düşün; infüzyonu durdur, difenhidramin 25-50 mg IV veya benzodiazepin ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında kadın, metoklopramid 10 mg IV bolus sonrası 20 dakika içinde boyun dönmesi ve göz yukarı kayması (okülojirik kriz).",
+     "question": "Tedavi?",
+     "answer": "Akut distonik reaksiyon: biperiden 2-5 mg IV/IM veya difenhidramin 25-50 mg IV; 24-48 saat oral antikolinerjikle devam; metoklopramidi alerji/yan etki olarak kaydet."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-metoclopramide-injection",
+   "title": "Metoclopramide injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Metoclopramide+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

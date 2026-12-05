@@ -1,0 +1,270 @@
+{
+ "id": "ilac-oktreotid-terlipressin",
+ "title": "Oktreotid ve terlipressin",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Baveno VII",
+ "summary": [
+  "Varis kanaması şüphesinde vazoaktif ilacı endoskopiden önce, hemen başla ve 2-5 gün sürdür.",
+  "Oktreotid: 50 µg IV bolus, sonra 50 µg/saat infüzyon.",
+  "Terlipressin: 2 mg IV 4 saatte bir (kanama kontrol edilene kadar), sonra 1 mg 4 saatte bir.",
+  "Siroz + GİS kanamasında antibiyotik profilaksisi (seftriakson 1 g/gün) mortaliteyi azaltır.",
+  "Kısıtlayıcı transfüzyon (Hb hedefi 7-8 g/dL); 24 saat içinde endoskopi ve band ligasyonu."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Varis kanaması",
+       "Oktreotid 50 µg IV bolus + 50 µg/saat 2-5 gün veya terlipressin 2 mg IV 4 saatte bir (kontrol sonrası 1 mg)",
+       "Oktreotid 1-2 µg/kg bolus (en çok 50 µg) + 1-2 µg/kg/saat [T]"
+      ],
+      [
+       "Hepatorenal sendrom (terlipressin)",
+       "1 mg IV 4-6 saatte bir veya 2 mg/gün sürekli infüzyon + albümin; yanıta göre artırılır",
+       "Uzman"
+      ],
+      [
+       "Sülfonilüre ilişkili inatçı hipoglisemi (oktreotid)",
+       "50-100 µg SC/IV 6-8 saatte bir",
+       "1-1,5 µg/kg SC 6-8 saatte bir [T]"
+      ]
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Oktreotid",
+       "Somatostatin analoğu; splanknik vazokonstriksiyon, yarılanma 1,5 saat"
+      ],
+      [
+       "Terlipressin",
+       "Vazopressin analoğu (V1); splanknik ve sistemik vazokonstriksiyon"
+      ]
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Oktreotid infüzyonu: 500 µg / 250 mL SF (2 µg/mL), 50 µg/saat = 25 mL/saat [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Terlipressin: iskemik kalp hastalığı, periferik arter hastalığı, ağır hipoksemi (SpO2 < %90), aşırı sıvı yüklenmesi, gebelik.",
+      "Oktreotid: ciddi kontrendikasyon nadir."
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Terlipressin: iskemi (koroner, mezenter, periferik, deri), hiponatremi, solunum yetmezliği ve sıvı yüklenmesi, bradikardi.",
+      "Oktreotid: hiperglisemi veya hipoglisemi, bradikardi, karın ağrısı, safra çamuru."
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta bloker, bradikardi yapan ilaçlar",
+       "Bradikardi artar"
+      ],
+      [
+       "Siklosporin (oktreotid)",
+       "Siklosporin emilimi azalır"
+      ]
+     ],
+     "refs": [
+      "baveno7"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Oktreotid sülfonilüre zehirlenmesinde pankreastan insülin salınımını baskılayarak tekrarlayan hipoglisemiyi önleyen bir antidottur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Endoskopiden önce başla.",
+      "Oktreotid 50 µg + 50 µg/saat.",
+      "Terlipressin 2 mg 4 saatte bir.",
+      "Siroz + kanama = antibiyotik."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Siroz ve GİS kanamasında profilaktik antibiyotik mortaliteyi ve yeniden kanamayı azaltır.",
+      "Terlipressin iskemik kalp hastalığında kontrendikedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Varis kanamasında fazla transfüzyon portal basıncı artırır; Hb 7-8'i hedefle, aşırı sıvıdan kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Alkolik siroz, hematemez, KB 95/60, Hb 8,1.",
+     "question": "İlk adımlar?",
+     "answer": "İki geniş damar yolu, hedefli transfüzyon (Hb 7-8), oktreotid 50 µg + 50 µg/saat, seftriakson 1 g IV, pantoprazol, gerekirse havayolu koruması; 12 saat içinde endoskopi (band ligasyonu)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "baveno7",
+   "title": "Baveno VII: renewing consensus in portal hypertension",
+   "authors": "de Franchis R, et al.",
+   "journal": "J Hepatol. 2022;76(4):959-974",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=de+Franchis+Baveno+VII+renewing+consensus+portal+hypertension"
+  },
+  {
+   "id": "dm-octreotide-acetate-injection",
+   "title": "Octreotide acetate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Octreotide+acetate+injection"
+  },
+  {
+   "id": "dm-terlipressin",
+   "title": "Terlipressin - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Terlipressin"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

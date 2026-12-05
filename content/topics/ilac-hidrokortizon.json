@@ -1,0 +1,276 @@
+{
+ "id": "ilac-hidrokortizon",
+ "title": "Hidrokortizon",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Endocrine Society 2016 + SSC 2026",
+ "summary": [
+  "Adrenal krizde hemen 100 mg IV/IM bolus; tanı testi için kortizol örneğini al ama tedaviyi bekletme.",
+  "Sonra 200 mg/24 saat (sürekli infüzyon veya 50 mg 6 saatte bir) + izotonik sıvı.",
+  "Septik şokta, vazopressin ihtiyacı sürerse 200 mg/gün (SSC 2026).",
+  "Ağır toplum kökenli pnömonide 200 mg/gün infüzyon, 4-8 gün azaltarak (CAPE COD).",
+  "Çocuk adrenal kriz: 50-100 mg/m² (yaklaşık bebek 25 mg, okul çağı 50 mg, ergen 100 mg)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Adrenal kriz",
+       "100 mg IV/IM bolus, sonra 200 mg/24 saat (50 mg 6 saatte bir veya infüzyon)",
+       "50-100 mg/m² bolus (bebek 25 mg, 1-12 yaş 50 mg, ergen 100 mg), sonra 50-100 mg/m²/gün"
+      ],
+      [
+       "Septik şok (vazopressine rağmen)",
+       "200 mg/gün (50 mg 6 saatte bir veya infüzyon)",
+       "Uzman (50 mg/m²/gün) [T]"
+      ],
+      [
+       "Ağır toplum kökenli pnömoni",
+       "200 mg/gün 4-7 gün, sonra azalt",
+       "-"
+      ],
+      [
+       "Anafilaksi (ek tedavi, yararı kanıtlanmamış)",
+       "200 mg IV [T]",
+       "4 mg/kg (en çok 200 mg) [T]"
+      ],
+      [
+       "Hastalık sırasında adrenal yetmezlikli hasta (stres dozu)",
+       "Oral dozu 2-3 katına çıkar; kusuyorsa 100 mg IM",
+       "Aynı ilke"
+      ]
+     ],
+     "refs": [
+      "endoai16",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Eşdeğerlik",
+       "20 mg hidrokortizon = 5 mg prednizolon = 0,75 mg deksametazon"
+      ],
+      [
+       "Mineralokortikoid etki",
+       "≥ 50 mg/gün dozda yeterli; ek fludrokortizon gerekmez"
+      ]
+     ],
+     "refs": [
+      "endoai16",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Adrenal krizde mutlak kontrendikasyon yoktur."
+     ],
+     "refs": [
+      "endoai16",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperglisemi.",
+      "Hipokalemi, sıvı tutulumu, hipertansiyon.",
+      "Enfeksiyon riski, deliryum, GİS kanaması (uzun kullanım)."
+     ],
+     "refs": [
+      "endoai16",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Insülin, oral antidiyabetikler",
+       "Glukoz yükselir"
+      ],
+      [
+       "Loop diüretikler",
+       "Hipokalemi artar"
+      ],
+      [
+       "CYP3A4 indükleyicileri (rifampisin, fenitoin)",
+       "Kortizol etkisi azalır"
+      ]
+     ],
+     "refs": [
+      "endoai16",
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uzun süre steroid kullanan hastada (≥ 3 hafta, ≥ 5 mg prednizolon eşdeğeri) adrenal baskılanma olabilir; ciddi hastalıkta adrenal kriz gelişebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Adrenal kriz: 100 mg hemen.",
+      "Sonra 200 mg/gün.",
+      "Kortizolu al, bekleme.",
+      "Septik şokta 200 mg/gün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Adrenal krizin tipik laboratuvar bulguları: hiponatremi, hiperkalemi, hipoglisemi.",
+      "Hidrokortizon 50 mg/gün üzerindeki dozlarda mineralokortikoid etki yeterlidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Steroid kullanan ve kusan, hipotansif hastada adrenal krizi düşün; hidrokortizonu laboratuvar sonucunu beklemeden ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Addison hastası, gastroenterit sonrası halsizlik, KB 75/45, Na 126, K 5,6, glukoz 60.",
+     "question": "Tedavi?",
+     "answer": "Hidrokortizon 100 mg IV hemen, izotonik sıvı 1 L ilk saatte (dekstrozlu), sonra 200 mg/gün; tetikleyiciyi tedavi et; hasta eğitimi ve acil enjeksiyon kiti."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "endoai16",
+   "title": "Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline",
+   "authors": "Bornstein SR, et al.",
+   "journal": "J Clin Endocrinol Metab. 2016;101(2):364-389",
+   "year": 2016,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bornstein+primary+adrenal+insufficiency+Endocrine+Society+guideline+2016"
+  },
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "dm-hydrocortisone-sodium-succinate-for-injection",
+   "title": "Hydrocortisone sodium succinate for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Hydrocortisone+sodium+succinate+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

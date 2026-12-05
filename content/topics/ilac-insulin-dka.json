@@ -1,0 +1,315 @@
+{
+ "id": "ilac-insulin-dka",
+ "title": "İnsülin (DKA ve HHS)",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ADA/EASD/JBDS/AACE/DTS 2024 hiperglisemik kriz uzlaşısı",
+ "summary": [
+  "Önce sıvı ve potasyum: potasyum < 3,5 mmol/L ise insülini başlatma, önce potasyum ver.",
+  "Kristalize (regüler) insülin 0,1 U/kg/saat IV infüzyon (bolus isteğe bağlı) veya bolussuz 0,14 U/kg/saat.",
+  "Glukoz 250 mg/dL'nin altına inince %5-10 dekstroz ekle ve insülini 0,05 U/kg/saate azalt; insülini ketoasidoz düzelene kadar kesme.",
+  "Düzelme: pH ≥ 7,3, bikarbonat ≥ 18, keton < 0,6 mmol/L. SC bazal insülini IV kesilmeden 1-2 saat önce yap.",
+  "Çocukta bolus yok: 0,05-0,1 U/kg/saat; beyin ödemi riskine karşı dikkatli sıvı."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "DKA",
+       "0,1 U/kg/saat IV (± 0,1 U/kg bolus) veya 0,14 U/kg/saat; glukoz < 250 mg/dL olunca 0,05 U/kg/saat + dekstroz",
+       "0,05-0,1 U/kg/saat IV, bolus yok (ISPAD)"
+      ],
+      [
+       "HHS",
+       "Sıvıyla glukoz düşmeyi bırakınca 0,05 U/kg/saat [T]",
+       "Uzman"
+      ],
+      [
+       "Hafif DKA (seçilmiş hasta)",
+       "Hızlı etkili analog SC 0,1-0,2 U/kg 1-2 saatte bir [T]",
+       "-"
+      ],
+      [
+       "Hiperkalemi",
+       "10 U regüler insülin IV + 25 g glukoz",
+       "0,1 U/kg (en çok 10 U) + glukoz 0,5 g/kg [T]"
+      ]
+     ],
+     "refs": [
+      "dka24"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "insdka",
+     "title": "DKA insülin infüzyonu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "d",
+       "label": "Doz",
+       "unit": "U/kg/saat",
+       "default": 0.1,
+       "min": 0.05,
+       "max": 0.14,
+       "step": 0.01
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Hız",
+       "expr": "d*kg",
+       "unit": "U/saat",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (50 U / 50 mL, 1 U/mL)",
+       "expr": "d*kg",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "Glukoz saatte 50-75 mg/dL düşmüyorsa hızı artır; potasyumu 2 saatte bir izle."
+    }
+   ]
+  },
+  {
+   "key": "potasyum",
+   "title": "Potasyum ve sıvı",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Serum K (mmol/L)",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "< 3,5",
+       "İnsülini beklet; potasyum 10-20 mmol/saat IV, K ≥ 3,5 olunca insülini başlat"
+      ],
+      [
+       "3,5-5,0",
+       "Her litre sıvıya 20-30 mmol KCl ekle; hedef 4-5"
+      ],
+      [
+       "> 5,0",
+       "Potasyum verme, 2 saatte bir kontrol"
+      ]
+     ],
+     "refs": [
+      "dka24"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sıvı: ilk saat 1-1,5 L izotonik kristaloid (dengeli kristaloid tercih edilebilir), sonra 250-500 mL/saat, hidrasyona göre.",
+      "Bikarbonat yalnız pH < 7,0'da düşünülür.",
+      "Fosfat yalnız < 1 mg/dL, kalp veya solunum yetmezliğinde."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipokalemi (< 3,5 mmol/L) düzeltilmeden insülin infüzyonu.",
+      "Hipoglisemi."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipoglisemi.",
+      "Hipokalemi (hücre içine kayma).",
+      "Hipofosfatemi.",
+      "Çocukta hızlı osmolalite düşüşüyle beyin ödemi (insülin bolusu ve aşırı sıvı)."
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta blokerler",
+       "Hipoglisemi belirtileri maskelenir"
+      ],
+      [
+       "Kortikosteroidler, adrenalin",
+       "Glukoz yükselir"
+      ],
+      [
+       "SGLT2 inhibitörleri",
+       "Normoglisemik (öglisemik) DKA"
+      ]
+     ],
+     "refs": [
+      "dka24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DKA'da hedef glukozu düşürmek değil keton üretimini durdurmaktır; bu yüzden glukoz normale yaklaşınca insülin kesilmez, dekstroz eklenir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce sıvı ve potasyum.",
+      "0,1 U/kg/saat.",
+      "Glukoz < 250: dekstroz ekle, insülini azalt.",
+      "SC bazal 1-2 saat önce."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "K < 3,5 iken insülin başlanmaz.",
+      "SGLT2 inhibitörü kullanan hastada glukoz 250 mg/dL altında olsa da DKA olabilir.",
+      "Çocukta beyin ödeminin ilk bulguları baş ağrısı, bradikardi, bilinç değişikliğidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "IV insülini keserken SC bazal insülinin 1-2 saat önce yapıldığından emin ol; aksi halde DKA saatler içinde geri döner."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Tip 1 diyabetli 22 yaşında, 60 kg; glukoz 480 mg/dL, pH 7,12, HCO3 9, K 3,1.",
+     "question": "İnsüline ne zaman başlanır?",
+     "answer": "Önce 1 L izotonik sıvı ve KCl 20 mmol/saat; K ≥ 3,5 olunca regüler insülin 6 U/saat (0,1 U/kg/saat); glukoz < 250 olunca %10 dekstroz ve 3 U/saat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dka24",
+   "title": "Hyperglycemic crises in adults with diabetes: a consensus report",
+   "authors": "Umpierrez GE, et al.",
+   "journal": "Diabetes Care. 2024;47(8):1257-1275",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Umpierrez+hyperglycemic+crises+in+adults+with+diabetes+consensus+report+2024"
+  },
+  {
+   "id": "dm-insulin-human-regular-injection",
+   "title": "Insulin human regular injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Insulin+human+regular+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

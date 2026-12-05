@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 14,
+ "contentVersion": 15,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3581,74 +3581,184 @@
    "id": "ilac-ondansetron",
    "title": "Ondansetron",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "5-HT3 antagonisti antiemetik; sedasyon ve ekstrapiramidal yan etki yapmaz."
   },
   {
    "id": "ilac-metoklopramid",
    "title": "Metoklopramid",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Dopamin (D2) antagonisti antiemetik ve prokinetik."
   },
   {
    "id": "ilac-pantoprazol",
    "title": "Pantoprazol",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Proton pompası inhibitörü; ülser kanamasında pıhtıyı stabilize eder (mide pH > 6)."
   },
   {
    "id": "ilac-oktreotid-terlipressin",
-   "title": "Oktreotid / terlipressin",
+   "title": "Oktreotid ve terlipressin",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Varis kanaması şüphesinde vazoaktif ilacı endoskopiden önce, hemen başla ve 2-5 gün sürdür."
   },
   {
    "id": "ilac-traneksamik-asit",
    "title": "Traneksamik asit",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Antifibrinolitik: plazminojen aktivasyonunu engeller."
   },
   {
    "id": "ilac-insulin-dka",
-   "title": "İnsülin (DKA)",
+   "title": "İnsülin (DKA ve HHS)",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Önce sıvı ve potasyum: potasyum < 3,5 mmol/L ise insülini başlatma, önce potasyum ver."
   },
   {
    "id": "ilac-dekstroz",
-   "title": "Dekstroz",
+   "title": "Dekstroz (hipoglisemi)",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Hipoglisemi: glukoz < 70 mg/dL; < 54 mg/dL klinik açıdan önemli; bilinç değişikliği varsa ağır."
   },
   {
    "id": "ilac-hidrokortizon",
    "title": "Hidrokortizon",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Adrenal krizde hemen 100 mg IV/IM bolus; tanı testi için kortizol örneğini al ama tedaviyi bekletme."
   },
   {
    "id": "ilac-potasyum-replasmani",
    "title": "Potasyum replasmanı",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Hafif hipokalemi (3,0-3,5) ve oral alabilen hastada oral potasyum tercih edilir."
   },
   {
    "id": "ilac-kalsiyum-glukonat-hiperkalemi",
-   "title": "Kalsiyum glukonat (hiperkalemi)",
+   "title": "Kalsiyum glukonat ve hiperkalemi tedavisi",
    "chapter": "ilac-gis-metabolik",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Hiperkalemide EKG değişikliği varsa veya K ≥ 6,5 ise önce kalsiyum: miyokardı korur, potasyumu düşürmez."
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-kalsiyum-glukonat-hiperkalemi-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-kalsiyum-glukonat-hiperkalemi",
+   "title": "Kalsiyum glukonat ve hiperkalemi tedavisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-potasyum-replasmani-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-potasyum-replasmani",
+   "title": "Potasyum replasmanı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-hidrokortizon-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-hidrokortizon",
+   "title": "Hidrokortizon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-dekstroz-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-dekstroz",
+   "title": "Dekstroz (hipoglisemi) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-insulin-dka-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-insulin-dka",
+   "title": "İnsülin (DKA ve HHS) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-traneksamik-asit-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-traneksamik-asit",
+   "title": "Traneksamik asit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-oktreotid-terlipressin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-oktreotid-terlipressin",
+   "title": "Oktreotid ve terlipressin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-pantoprazol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-pantoprazol",
+   "title": "Pantoprazol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-metoklopramid-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-metoklopramid",
+   "title": "Metoklopramid eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-ondansetron-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-ondansetron",
+   "title": "Ondansetron eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-kuduz-asisi-ve-immunoglobulin-v1",
    "date": "2026-12-05",

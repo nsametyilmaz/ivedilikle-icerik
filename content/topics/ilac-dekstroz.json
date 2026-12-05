@@ -1,0 +1,310 @@
+{
+ "id": "ilac-dekstroz",
+ "title": "Dekstroz (hipoglisemi)",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ADA 2026 + derlemeler",
+ "summary": [
+  "Hipoglisemi: glukoz < 70 mg/dL; < 54 mg/dL klinik açıdan önemli; bilinç değişikliği varsa ağır.",
+  "Bilinci açık hastada 15-20 g oral glukoz, 15 dakika sonra tekrar ölç.",
+  "IV erişkin: 25 g dekstroz (%10'luk 250 mL veya %50'lik 50 mL); %10 daha güvenli (flebit ve hiperglisemi az).",
+  "Çocuk: %10 dekstroz 2-5 mL/kg (0,2-0,5 g/kg); yenidoğan %10 2 mL/kg.",
+  "IV yol yoksa glukagon 1 mg IM/SC (< 25 kg çocukta 0,5 mg) veya intranazal 3 mg."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hipoglisemi (bilinci açık, yutabilen)",
+       "15-20 g oral glukoz",
+       "0,3 g/kg oral glukoz [T]"
+      ],
+      [
+       "Hipoglisemi (IV)",
+       "%10 dekstroz 150-250 mL (15-25 g) veya %50 50 mL; 10-15 dakika sonra kontrol",
+       "%10 dekstroz 2-5 mL/kg (0,2-0,5 g/kg)"
+      ],
+      [
+       "Yenidoğan hipoglisemisi",
+       "-",
+       "%10 dekstroz 2 mL/kg, sonra 4-6 mg/kg/dk infüzyon"
+      ],
+      [
+       "IV yol yok",
+       "Glukagon 1 mg IM/SC veya 3 mg intranazal",
+       "< 25 kg: 0,5 mg IM; ≥ 25 kg: 1 mg"
+      ]
+     ],
+     "refs": [
+      "ada26"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dx",
+     "title": "IV dekstroz dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "g",
+       "label": "Doz",
+       "unit": "g/kg",
+       "default": 0.25,
+       "min": 0.1,
+       "max": 0.5,
+       "step": 0.05
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Glukoz",
+       "expr": "min(g*kg, 25)",
+       "unit": "g",
+       "decimals": 1
+      },
+      {
+       "label": "%10 dekstroz",
+       "expr": "min(g*kg, 25)*10",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "%50 dekstroz (yalnız erişkin, büyük ven)",
+       "expr": "min(g*kg, 25)*2",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Erişkinde üst sınır 25 g. Çocukta %25-50'lik dekstroz periferden verilmez."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki",
+       "IV dakikalar içinde; tekrarlayan hipoglisemi için infüzyon gerekir"
+      ],
+      [
+       "Glukagon",
+       "Karaciğer glikojenine bağlı; alkolik, açlık ve sülfonilüre hipoglisemisinde etkisi sınırlı"
+      ]
+     ],
+     "refs": [
+      "ada26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperglisemi.",
+      "%50 dekstroz: periferik ince ven, çocuk (doku hasarı)."
+     ],
+     "refs": [
+      "ada26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Flebit, ekstravazasyonda doku nekrozu (yüksek konsantrasyon).",
+      "Hiperglisemi, ozmotik diürez.",
+      "Wernicke riski taşıyan alkolik hastada tiamin eksikliğini kötüleştirebilir (tiamini geciktirme ama glukozu da bekletme)."
+     ],
+     "refs": [
+      "ada26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Sülfonilüreler",
+       "Tekrarlayan hipoglisemi; oktreotid ekle"
+      ],
+      [
+       "Beta blokerler",
+       "Hipoglisemi belirtilerini maskeler"
+      ]
+     ],
+     "refs": [
+      "ada26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uzun etkili sülfonilüre zehirlenmesinde tekrarlayan dekstroz bolusları insülin salınımını yeniden uyarır; oktreotid bu döngüyü kırar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "< 70 hipoglisemi, < 54 önemli.",
+      "Erişkin 25 g IV.",
+      "Çocuk %10, 2-5 mL/kg.",
+      "Glukagon 1 mg IM."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alkolik hastada tiamin glukozdan önce veya birlikte verilir ama hipoglisemi tedavisi geciktirilmez.",
+      "Sülfonilüre hipoglisemisinde oktreotid."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipoglisemisi düzelen hastayı yediremiyorsan %10 dekstroz infüzyonuna geç; sülfonilüre veya uzun etkili insülin varsa en az 24 saat izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Gliklazid kullanan 78 yaşında hasta, bilinç bulanık, glukoz 38 mg/dL; dekstrozla düzeliyor, 2 saat sonra yine 45.",
+     "question": "Yaklaşım?",
+     "answer": "%10 dekstroz infüzyonu + oktreotid 50 µg SC 6-8 saatte bir; böbrek fonksiyonunu kontrol et; en az 24 saat yatış ve izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ada26",
+   "title": "Standards of Care in Diabetes 2026: Section 6, Glycemic goals and hypoglycemia",
+   "authors": "American Diabetes Association",
+   "journal": "Diabetes Care. 2026;49(Suppl 1)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+  },
+  {
+   "id": "dm-dextrose-injection",
+   "title": "Dextrose injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Dextrose+injection"
+  },
+  {
+   "id": "dm-glucagon-for-injection",
+   "title": "Glucagon for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Glucagon+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

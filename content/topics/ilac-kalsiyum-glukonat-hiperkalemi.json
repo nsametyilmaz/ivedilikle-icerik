@@ -1,0 +1,318 @@
+{
+ "id": "ilac-kalsiyum-glukonat-hiperkalemi",
+ "title": "Kalsiyum glukonat ve hiperkalemi tedavisi",
+ "kind": "drug",
+ "chapter": "ilac-gis-metabolik",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "UK Kidney Association 2023",
+ "summary": [
+  "Hiperkalemide EKG değişikliği varsa veya K ≥ 6,5 ise önce kalsiyum: miyokardı korur, potasyumu düşürmez.",
+  "%10 kalsiyum glukonat 30 mL IV 5-10 dakikada (EKG düzelmezse 5-10 dakika sonra tekrar); alternatif %10 kalsiyum klorür 10 mL (santral yol tercih).",
+  "Potasyumu hücre içine kaydır: 10 U regüler insülin + 25 g glukoz IV 15 dakikada; salbutamol 10-20 mg nebül.",
+  "İnsülin sonrası hipoglisemi sık: başlangıç glukozu < 126 mg/dL (7 mmol/L) ise %10 dekstroz 50 mL/saat 5 saat ver ve 6 saat izle.",
+  "Atım: kayeksalat yerine sodyum zirkonyum siklosilikat veya patiromer; dirençli veya ağır böbrek yetmezliğinde diyaliz."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hiperkalemi (EKG değişikliği veya K ≥ 6,5)",
+       "%10 kalsiyum glukonat 30 mL IV 10 dakikada; gerekirse tekrar",
+       "%10 kalsiyum glukonat 0,5 mL/kg (en çok 20 mL) [T] 5-10 dakikada"
+      ],
+      [
+       "İnsülin-glukoz",
+       "10 U regüler insülin + 25 g glukoz (%10 250 mL veya %50 50 mL), 15 dakikada",
+       "0,1 U/kg insülin (en çok 10 U) + 0,5 g/kg glukoz [T]"
+      ],
+      [
+       "Salbutamol",
+       "10-20 mg nebül (insüline ek)",
+       "2,5-5 mg nebül [T]"
+      ],
+      [
+       "Hipokalsemi (semptomatik)",
+       "%10 kalsiyum glukonat 10-20 mL 10 dakikada, sonra infüzyon",
+       "0,5 mL/kg (en çok 20 mL)"
+      ],
+      [
+       "KKB veya beta bloker zehirlenmesi, hipermagnezemi",
+       "Kalsiyum glukonat 30-60 mL (tekrarlanabilir)",
+       "0,6 mL/kg [T]"
+      ]
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "hk",
+     "title": "Hiperkalemi dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 2,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "%10 kalsiyum glukonat (erişkin 30 mL, çocuk 0,5 mL/kg)",
+       "expr": "kg >= 40 ? 30 : min(0.5*kg, 20)",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "Regüler insülin (çocuk 0,1 U/kg)",
+       "expr": "kg >= 40 ? 10 : min(0.1*kg, 10)",
+       "unit": "U",
+       "decimals": 1
+      },
+      {
+       "label": "Glukoz (çocuk 0,5 g/kg)",
+       "expr": "kg >= 40 ? 25 : min(0.5*kg, 25)",
+       "unit": "g",
+       "decimals": 1
+      }
+     ],
+     "note": "Çocuk dozları [T]: kurum protokolüyle karşılaştır."
+    }
+   ]
+  },
+  {
+   "key": "ekg",
+   "title": "EKG ve şiddet",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Şiddet (UKKA)",
+      "K (mmol/L)",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "5,5-5,9",
+       "Nedeni bul, ilaçları gözden geçir"
+      ],
+      [
+       "Orta",
+       "6,0-6,4",
+       "EKG değişikliği varsa kalsiyum; insülin-glukoz"
+      ],
+      [
+       "Ağır",
+       "≥ 6,5",
+       "Kalsiyum + insülin-glukoz + salbutamol; diyaliz değerlendir"
+      ]
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "EKG sırası (tipik): sivri T, PR uzaması, P kaybı, QRS genişlemesi, sinüs dalgası, VF/asistoli.",
+      "EKG normal olsa da ağır hiperkalemi tehlikelidir."
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Digoksin toksisitesinde kalsiyum: eski 'taş kalp' endişesi büyük ölçüde desteklenmiyor; ancak öncelik digoksine özgü Fab'dır.",
+      "Sodyum bikarbonatla aynı yoldan verilmez (çökelti)."
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kalsiyum klorür ekstravazasyonunda doku nekrozu.",
+      "Hızlı infüzyonda bradikardi, hipotansiyon.",
+      "İnsülin-glukoz: hipoglisemi (sık)."
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Sodyum bikarbonat, fosfat",
+       "Çökelti"
+      ],
+      [
+       "Seftriakson (yenidoğan)",
+       "Çökelti"
+      ],
+      [
+       "Digoksin",
+       "Teorik aritmi riski"
+      ]
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1 g kalsiyum glukonat 2,2 mmol (yaklaşık 93 mg) elementer kalsiyum içerir; 1 g kalsiyum klorür ise yaklaşık 3 kat (6,8 mmol). Bu yüzden 10 mL klorür, 30 mL glukonata denk kabul edilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "EKG değişikliği = kalsiyum.",
+      "Kalsiyum glukonat 30 mL.",
+      "10 U insülin + 25 g glukoz.",
+      "Hipoglisemiyi izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kalsiyum potasyumu düşürmez, membranı stabilize eder (etki 30-60 dakika).",
+      "İnsülin K'yı 0,6-1 mmol/L düşürür, etki 15 dakikada başlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnsülin-glukoz verdiğin hastanın glukozunu 6 saat boyunca saatlik ölç; özellikle böbrek yetmezliği ve düşük başlangıç glukozunda."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hemodiyaliz hastası, seans kaçırmış, K 7,4, EKG'de geniş QRS ve sivri T.",
+     "question": "Tedavi sırası?",
+     "answer": "%10 kalsiyum glukonat 30 mL IV (QRS düzelmezse tekrar), 10 U insülin + 25 g glukoz, salbutamol 10-20 mg nebül, acil hemodiyaliz; glukoz izlemi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ukka23",
+   "title": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults",
+   "authors": "UK Kidney Association",
+   "journal": "UKKA, 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ukkidney.org/health-professionals/guidelines/treatment-acute-hyperkalaemia-adults"
+  },
+  {
+   "id": "dm-calcium-gluconate-injection",
+   "title": "Calcium gluconate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Calcium+gluconate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}
