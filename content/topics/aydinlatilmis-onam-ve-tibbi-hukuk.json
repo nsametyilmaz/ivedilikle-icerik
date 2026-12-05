@@ -1,0 +1,159 @@
+{
+ "id": "aydinlatilmis-onam-ve-tibbi-hukuk",
+ "title": "Aydınlatılmış onam ve tıbbi hukuk",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Hasta Hakları Yönetmeliği + etik ilkeler",
+ "summary": [
+  "Aydınlatılmış onam: tanı, önerilen girişim, yarar, risk, alternatifler ve hiçbir şey yapmamanın sonuçları hastanın anlayacağı dilde anlatılır.",
+  "Karar verme kapasitesi: bilgiyi anlama, kendi durumuna uygulama, mantık yürütme, seçimini ifade etme. Kapasite karar ve zamana özeldir.",
+  "Acil durumda (hayati tehlike, gecikmenin zarar vereceği durum) ve hasta onam veremiyorsa, onam beklenmeden gerekli tıbbi müdahale yapılabilir [T].",
+  "18 yaş altında onamı veli veya vasi verir; acil durumda müdahale geciktirilmez.",
+  "Kapasitesi olan hasta tedaviyi reddedebilir: riskleri anlat, alternatif öner, 'tıbbi tavsiyeye rağmen ayrılma' kaydını ayrıntılı tut, kapıyı açık bırak."
+ ],
+ "sections": [
+  {
+   "key": "kapasite",
+   "title": "Kapasite değerlendirmesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ölçüt",
+      "Soru örneği"
+     ],
+     "rows": [
+      [
+       "Anlama",
+       "Size durumunuz ve önerilen tedavi hakkında ne söyledim?"
+      ],
+      [
+       "Durumuna uygulama",
+       "Bu bilgilerin size ne anlama geldiğini düşünüyorsunuz?"
+      ],
+      [
+       "Mantık yürütme",
+       "Neden bu seçeneği tercih ediyorsunuz?"
+      ],
+      [
+       "Seçimi ifade",
+       "Ne yapmak istiyorsunuz?"
+      ]
+     ],
+     "refs": [
+      "trhasta"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Zehirlenme, deliryum, ağır ağrı veya hipoksi kapasiteyi geçici bozabilir; tekrar değerlendir.",
+      "Tedaviyi reddeden hastanın kararını, verilen bilgiyi ve tanıkları kayda geçir."
+     ],
+     "refs": [
+      "trhasta"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Aydınlatılmış onam kavramı, 2. Dünya Savaşı'ndaki insan deneylerinin ardından 1947 Nürnberg Kodu ile tıp etiğinin temel taşı oldu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anlaşılır dil.",
+      "Kapasite: 4 ölçüt.",
+      "Acil durumda müdahale.",
+      "Reddi belgele."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kapasite tıbbi bir değerlendirmedir; ehliyet (yetkinlik) hukuki bir kavramdır.",
+      "Kapasite karar-özeldir: basit kararlar için var, karmaşık kararlar için olmayabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Onam formunu imzalatmak tek başına yeterli değildir; görüşmenin içeriğini dosyaya yaz.",
+      "Tedaviyi reddeden hastaya fikrini değiştirirse her zaman dönebileceğini söyle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Göğüs ağrısı ve ST yükselmesi olan 55 yaşında hasta, bilinci açık ve oryante; anjiyografiyi reddediyor.",
+     "question": "Yaklaşım?",
+     "answer": "Kapasiteyi değerlendir (4 ölçüt); riskleri (ölüm dahil) anlaşılır dille anlat, ailesiyle konuşmayı öner, alternatif (ilaç tedavisi) sun; kararını, verilen bilgileri ve tanıkları ayrıntılı kaydet."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "trhasta",
+   "title": "Hasta Hakları Yönetmeliği ve ilgili mevzuat (aydınlatılmış onam)",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "Resmî Gazete (güncel hali)",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Informed procedural consent / assessment of decision-making capacity",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=decision%20making%20capacity%20emergency"
+  }
+ ]
+}

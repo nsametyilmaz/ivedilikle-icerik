@@ -1,0 +1,164 @@
+{
+ "id": "coklu-yaralanma-ve-afet-tibbi-deprem-ezilme-sendromu",
+ "title": "Çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu)",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERA Böbrek Afet Görev Gücü 2012 (Sever ve Vanholder)",
+ "summary": [
+  "Afet planı: hastane afet kodu, komuta yapısı (Hastane Afet ve Acil Durum Planı, HAP), alanların ayrılması (kırmızı, sarı, yeşil, siyah), iletişim, kayıt.",
+  "Deprem sonrası en önemli ölüm nedenlerinden biri ezilme sendromu: rabdomiyoliz, hiperkalemi, hipovolemi, AKI, kompartman sendromu.",
+  "Enkaz altındayken (kurtarma öncesi) IV SF başla: erişkinde ilk saatte yaklaşık 1 L, sonra 500 mL/saat; kurtarma uzarsa toplam sıvı ve idrar çıkışına göre ayarla.",
+  "Kurtarılınca hiperkalemi ani arreste yol açabilir: EKG, K ölçümü, hiperkalemi tedavisi; diyaliz kapasitesi kritik.",
+  "Fasiyotomi rutin değildir (enfeksiyon, kanama); yalnız kompartman basıncı yüksek ve nabızsız ekstremitede."
+ ],
+ "sections": [
+  {
+   "key": "ezilme",
+   "title": "Ezilme sendromu yönetimi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Enkaz altında",
+       "IV SF ~1 L/saat (erişkin), sonra 500 mL/saat; potasyumlu sıvı verme"
+      ],
+      [
+       "Kurtarma sırasında",
+       "EKG monitör, hiperkalemi tedavisine hazır ol"
+      ],
+      [
+       "Hastanede",
+       "Hedef idrar ≥ 200-300 mL/saat; 3-6 L/gün sıvı (çıkışa göre); CK, K, kreatinin, kan gazı"
+      ],
+      [
+       "Hiperkalemi",
+       "Kalsiyum, insülin + glukoz, salbutamol; diyaliz"
+      ],
+      [
+       "Oligüri, sıvı yüklenmesi",
+       "Sıvıyı kısıtla, diyaliz"
+      ]
+     ],
+     "refs": [
+      "ezilme12"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Turnike yalnız hayatı tehdit eden kanamada; 'ezilme öncesi turnike' rutin önerilmez [T].",
+      "Bikarbonat ve mannitol rutin değil; seçilmiş hastada uzmanla.",
+      "Hastaneden diyaliz merkezlerine erken sevk planı yap (1999 ve 2023 depremleri deneyimi)."
+     ],
+     "refs": [
+      "ezilme12"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ezilme sendromu ilk kez 1941'de Londra'daki hava saldırılarında Bywaters ve Beall tarafından tanımlandı. 1999 Marmara depreminde Türk nefrologların topladığı veriler, bugün dünyada kullanılan ezilme sendromu önerilerinin temelini oluşturdu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Enkaz altında sıvıya başla.",
+      "Hiperkalemi = erken ölüm.",
+      "İdrar çıkışını izle.",
+      "Fasiyotomi rutin değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ezilme sendromunda ilk günlerin en sık ölüm nedeni hiperkalemidir.",
+      "Miyoglobinüri idrarın koyu renk alması ve dipstikte kan pozitifliği (eritrosit yok) ile tanınır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Afette her hastaya kimlik bileziği ve kayıt; kayıp ve karışıklığı önler.",
+      "Afet tatbikatlarına katıl; planı kriz anında öğrenmek çok geçtir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Depremde 14 saat enkaz altında kalan 30 yaşında erkek, sağ bacak ezilmiş, kurtarıldı; nabız 120, idrar koyu, K 7,1, EKG'de sivri T.",
+     "question": "Yaklaşım?",
+     "answer": "Ezilme sendromu + hiperkalemi: kalsiyum glukonat, insülin + glukoz, salbutamol, IV SF (idrar çıkışına göre), CK ve böbrek, acil diyaliz planı; kompartmanı izle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ezilme12",
+   "title": "Recommendations for the management of crush victims in mass disasters (Renal Disaster Relief Task Force, ERA)",
+   "authors": "Sever MS, Vanholder R.",
+   "journal": "Nephrol Dial Transplant. 2012;27 Suppl 1:i1-i67",
+   "year": 2012,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sever+Vanholder+recommendations+management+crush+victims+mass+disasters+2012"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Crush-related acute kidney injury",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=crush%20syndrome%20earthquake"
+  }
+ ]
+}

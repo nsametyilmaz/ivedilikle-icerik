@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 41,
+ "contentVersion": 42,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3862,55 +3862,100 @@
    "id": "triyaj-sistemleri",
    "title": "Triyaj sistemleri",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Günlük acil serviste triyaj: hastayı aciliyete göre sıralar; Türkiye'de renk kodlu (kırmızı, sarı, yeşil) sistem kullanılır, birçok hastane 5 basamaklı ESI'yi de uygular [T].",
+   "kind": "topic"
   },
   {
    "id": "coklu-yaralanma-ve-afet-tibbi-deprem-ezilme-sendromu",
    "title": "Çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu)",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Afet planı: hastane afet kodu, komuta yapısı (Hastane Afet ve Acil Durum Planı, HAP), alanların ayrılması (kırmızı, sarı, yeşil, siyah), iletişim, kayıt.",
+   "kind": "topic"
   },
   {
    "id": "kbrn",
-   "title": "KBRN",
+   "title": "KBRN (kimyasal, biyolojik, radyolojik, nükleer)",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Güvenlik önce: kirli hasta acil servise girmeden önce dekontaminasyon (giysileri çıkarmak kirliliğin %80-90'ını giderir); personel uygun koruyucu ekipman giyer.",
+   "kind": "topic"
   },
   {
    "id": "atesli-silah-yaralanmasi",
    "title": "Ateşli silah yaralanması",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce ATLS: masif kanama kontrolü (turnike, bası, hemostatik gazlı bez), havayolu, solunum, dolaşım.",
+   "kind": "topic"
   },
   {
    "id": "hasta-guvenligi-ve-transfer",
    "title": "Hasta güvenliği ve transfer",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kritik hastanın nakli riskli bir işlemdir: önce stabilize et, ekip ve ekipmanı hastanın ihtiyacına göre seç.",
+   "kind": "topic"
   },
   {
    "id": "adli-rapor-ve-olgular",
    "title": "Adli rapor ve olgular",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Adli olgu: travma, zehirlenme, cinsel saldırı, istismar, intihar girişimi, şüpheli ölüm, iş kazası, trafik kazası gibi suç şüphesi olan durumlar; sağlık çalışanı bildirmekle yükümlüdür (TCK 280).",
+   "kind": "topic"
   },
   {
    "id": "aydinlatilmis-onam-ve-tibbi-hukuk",
    "title": "Aydınlatılmış onam ve tıbbi hukuk",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Aydınlatılmış onam: tanı, önerilen girişim, yarar, risk, alternatifler ve hiçbir şey yapmamanın sonuçları hastanın anlayacağı dilde anlatılır.",
+   "kind": "topic"
   },
   {
    "id": "olum-belgesi-ve-beyin-olumu",
    "title": "Ölüm belgesi ve beyin ölümü",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Doğal ölümde ölüm belgesi hekim tarafından Ölüm Bildirim Sistemi (ÖBS) üzerinden düzenlenir; ölüm nedeni zinciri (doğrudan, ara, altta yatan) doğru sırayla yazılır.",
+   "kind": "topic"
   },
   {
    "id": "acil-serviste-kalabalik",
    "title": "Acil serviste kalabalık",
    "chapter": "hastane-oncesi-afet-yonetim",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Kalabalık 'girdi-işlem-çıktı' modeliyle açıklanır; en büyük neden çıktıdır: yatış kararı verilen hastaların acilde beklemesi (boarding).",
+   "kind": "topic"
   },
   {
    "id": "adrenalin",
@@ -4794,6 +4839,69 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-acil-serviste-kalabalik-v1",
+   "date": "2026-12-05",
+   "topicId": "acil-serviste-kalabalik",
+   "title": "Acil serviste kalabalık eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-olum-belgesi-ve-beyin-olumu-v1",
+   "date": "2026-12-05",
+   "topicId": "olum-belgesi-ve-beyin-olumu",
+   "title": "Ölüm belgesi ve beyin ölümü eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-aydinlatilmis-onam-ve-tibbi-hukuk-v1",
+   "date": "2026-12-05",
+   "topicId": "aydinlatilmis-onam-ve-tibbi-hukuk",
+   "title": "Aydınlatılmış onam ve tıbbi hukuk eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-adli-rapor-ve-olgular-v1",
+   "date": "2026-12-05",
+   "topicId": "adli-rapor-ve-olgular",
+   "title": "Adli rapor ve olgular eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hasta-guvenligi-ve-transfer-v1",
+   "date": "2026-12-05",
+   "topicId": "hasta-guvenligi-ve-transfer",
+   "title": "Hasta güvenliği ve transfer eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-atesli-silah-yaralanmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "atesli-silah-yaralanmasi",
+   "title": "Ateşli silah yaralanması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kbrn-v1",
+   "date": "2026-12-05",
+   "topicId": "kbrn",
+   "title": "KBRN (kimyasal, biyolojik, radyolojik, nükleer) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-coklu-yaralanma-ve-afet-tibbi-deprem-ezilme-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "coklu-yaralanma-ve-afet-tibbi-deprem-ezilme-sendromu",
+   "title": "Çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-triyaj-sistemleri-v1",
+   "date": "2026-12-05",
+   "topicId": "triyaj-sistemleri",
+   "title": "Triyaj sistemleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-kontrast-nefropatisi-v1",
    "date": "2026-12-05",

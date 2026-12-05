@@ -1,0 +1,175 @@
+{
+ "id": "kbrn",
+ "title": "KBRN (kimyasal, biyolojik, radyolojik, nükleer)",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CHEMM + REMM",
+ "summary": [
+  "Güvenlik önce: kirli hasta acil servise girmeden önce dekontaminasyon (giysileri çıkarmak kirliliğin %80-90'ını giderir); personel uygun koruyucu ekipman giyer.",
+  "Sinir ajanı (organofosfat benzeri): miyozis, sekresyon, bronkospazm, bradikardi, fasikülasyon, nöbet. Atropin 2 mg IV, 5 dakikada bir doz iki katına çıkararak sekresyonlar kuruyana kadar; pralidoksim; diazepam.",
+  "Siyanür: ani bilinç kaybı, laktik asidoz; hidroksokobalamin 5 g IV.",
+  "Radyasyon: hayat kurtarıcı tedavi dekontaminasyondan önce gelir; radyasyon yaralanması nadiren hemen ölümcüldür. Radyoaktif iyot salınımında potasyum iyodür (erişkin 130 mg).",
+  "Biyolojik ajanlar (şarbon, çiçek, veba): olağan dışı küme hastalıklarında düşün, halk sağlığına bildir."
+ ],
+ "sections": [
+  {
+   "key": "ajan",
+   "title": "Ajanlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ajan",
+      "Bulgu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Sinir ajanları (sarin, VX)",
+       "Kolinerjik kriz",
+       "Atropin, pralidoksim 30 mg/kg yükleme + infüzyon, benzodiazepin"
+      ],
+      [
+       "Siyanür",
+       "Koma, nöbet, asidoz, kardiyovasküler kollaps",
+       "Hidroksokobalamin 5 g (çocukta 70 mg/kg)"
+      ],
+      [
+       "Klor, fosgen",
+       "Öksürük, bronkospazm, gecikmiş akciğer ödemi (fosgen)",
+       "Destek, O₂, bronkodilatör; fosgende 24 saat izlem"
+      ],
+      [
+       "Vezikanlar (hardal)",
+       "Gecikmiş deri yanıkları, göz, solunum",
+       "Dekontaminasyon, destek"
+      ],
+      [
+       "Radyasyon (dış)",
+       "Bulantı-kusma başlangıç zamanı, lenfosit kinetiği doz tahmini",
+       "Destek, hematoloji"
+      ],
+      [
+       "İç kontaminasyon",
+       "Radyonüklide göre",
+       "KI (iyot), Prusya mavisi (sezyum), DTPA (plütonyum)"
+      ]
+     ],
+     "refs": [
+      "chemm",
+      "remm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1995 Tokyo metrosundaki sarin saldırısında hastaneye başvuran 5000'den fazla kişinin çoğu olay yerinde dekontamine edilmemişti; bazı sağlık çalışanları hastaların giysilerinden yayılan buharla zehirlendi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce güvenlik ve dekontaminasyon.",
+      "Sinir ajanı: atropin + pralidoksim.",
+      "Siyanür: hidroksokobalamin.",
+      "Radyasyonda hayat kurtarıcı önce."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Atropin muskarinik etkileri, pralidoksim nikotinik etkileri (kas güçsüzlüğü) düzeltir.",
+      "Radyasyonda kusmanın erken başlaması yüksek doz maruziyeti gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "KBRN olayında hastane afet planındaki dekontaminasyon alanını ve sorumluları önceden bil.",
+      "Ulusal Zehir Danışma Merkezi (114) ve AFAD ile iletişim kur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kapalı alanda olay sonrası çok sayıda hasta; miyozis, salya, hırıltı, kusma, kas seğirmesi.",
+     "question": "Yaklaşım?",
+     "answer": "Sinir ajanı şüphesi: koruyucu ekipman, giysileri çıkar ve yıka, atropin 2 mg IV (iki katına çıkararak), pralidoksim, nöbette diazepam/midazolam; AFAD ve UZEM'e bildir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "chemm",
+   "title": "Chemical Hazards Emergency Medical Management (CHEMM)",
+   "authors": "U.S. Department of Health and Human Services",
+   "journal": "chemm.hhs.gov",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://chemm.hhs.gov/"
+  },
+  {
+   "id": "remm",
+   "title": "Radiation Emergency Medical Management (REMM)",
+   "authors": "U.S. Department of Health and Human Services",
+   "journal": "remm.hhs.gov",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://remm.hhs.gov/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Chemical terrorism: Rapid recognition and initial medical management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=nerve%20agent%20mass%20casualty"
+  }
+ ]
+}

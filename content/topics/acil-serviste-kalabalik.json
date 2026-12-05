@@ -1,0 +1,149 @@
+{
+ "id": "acil-serviste-kalabalik",
+ "title": "Acil serviste kalabalık",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Morley 2018 sistematik derlemesi",
+ "summary": [
+  "Kalabalık 'girdi-işlem-çıktı' modeliyle açıklanır; en büyük neden çıktıdır: yatış kararı verilen hastaların acilde beklemesi (boarding).",
+  "Kalabalık ölüm, tedavi gecikmesi (antibiyotik, analjezi), hata ve personel tükenmişliğini artırır.",
+  "Etkili çözümler: hastane genelinde tam kapasite protokolü, erken taburculuk ve yatak yönetimi, hızlı yol (fast track), triyajda hekim, ayrılmış akış (split flow).",
+  "Acilde bekleyen yatışlı hastanın bakımı da acil ekibinin sorumluluğundadır; yeniden değerlendirme ve tedavi aksamamalı.",
+  "Ölçütler: kapıdan hekime süre, kalış süresi, haber verilmeden ayrılma oranı, boarding süresi."
+ ],
+ "sections": [
+  {
+   "key": "model",
+   "title": "Girdi-işlem-çıktı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bileşen",
+      "Örnek",
+      "Çözüm"
+     ],
+     "rows": [
+      [
+       "Girdi",
+       "Acil olmayan başvurular, salgınlar, birinci basamağa erişim",
+       "Yönlendirme, birinci basamak güçlendirme"
+      ],
+      [
+       "İşlem",
+       "Laboratuvar ve görüntüleme gecikmesi, konsültasyon",
+       "Hızlı yol, triyajda istem, konsültasyon süre standardı"
+      ],
+      [
+       "Çıktı",
+       "Yatak yokluğu, boarding",
+       "Tam kapasite protokolü, taburculuk saatleri, transfer"
+      ]
+     ],
+     "refs": [
+      "kalabalik"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kalabalığı en çok azaltan müdahale acil servis içinde değil, hastanenin geri kalanındadır: yatışlı hastaları koridorlara (servislere) dağıtan 'tam kapasite protokolü', acil kalabalığını servislere paylaştırarak riski azaltır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Asıl sorun çıktı.",
+      "Kalabalık öldürür.",
+      "Hastane geneli çözüm.",
+      "Bekleyen hastayı tekrar değerlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Boarding: yatış kararı verildikten sonra acilde bekleme.",
+      "Haber vermeden ayrılma oranı kalabalığın bir göstergesidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Vardiya başında bekleyen yatışlı hastaları listele ve sorumlularını belirle.",
+      "Kalabalıkta bile triyajda bekleyenleri belirli aralıklarla yeniden değerlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kış gecesi, acilde 25 yatışlı hasta yatak bekliyor; triyajda bekleme 3 saate çıkmış.",
+     "question": "Yönetimsel adımlar?",
+     "answer": "Nöbetçi idareciye bildir, tam kapasite protokolünü başlat, hızlı yol ve triyajda hekim, servislerden taburculukları hızlandır, bekleyen hastaların yeniden değerlendirmesini planla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kalabalik",
+   "title": "Emergency department crowding: a systematic review of causes, consequences and solutions",
+   "authors": "Morley C, et al.",
+   "journal": "PLoS One. 2018;13(8):e0203316",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Morley+emergency+department+crowding+systematic+review+causes+consequences+solutions"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency department crowding: Causes, consequences, and solutions",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20department%20crowding%20boarding"
+  }
+ ]
+}

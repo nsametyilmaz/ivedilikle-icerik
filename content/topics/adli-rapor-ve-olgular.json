@@ -1,0 +1,160 @@
+{
+ "id": "adli-rapor-ve-olgular",
+ "title": "Adli rapor ve olgular",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATK Yaralama Suçları Rehberi 2019",
+ "summary": [
+  "Adli olgu: travma, zehirlenme, cinsel saldırı, istismar, intihar girişimi, şüpheli ölüm, iş kazası, trafik kazası gibi suç şüphesi olan durumlar; sağlık çalışanı bildirmekle yükümlüdür (TCK 280).",
+  "Adli rapor muayene bulgularını tarafsız, ayrıntılı ve tıbbi terimlerle anlatır: yaranın yeri, boyutu, şekli, rengi, kenarları.",
+  "Kesin rapor için ATK rehberindeki başlıklar: yaşamsal tehlike, basit tıbbi müdahale ile giderilebilirlik (BTM), kemik kırığının hayati fonksiyona etkisi, duyu veya organ işlevinde zayıflama, yüzde sabit iz.",
+  "Kesin rapor için tetkik ve konsültasyon sonuçları gerekiyorsa geçici rapor düzenlenir, kesin rapor sonra verilir.",
+  "Delil zinciri: giysiler kâğıt torbada, örnekler etiketli ve mühürlü, teslim alan-teslim eden kaydı."
+ ],
+ "sections": [
+  {
+   "key": "rapor",
+   "title": "Raporda kullanılan kavramlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kavram",
+      "Açıklama"
+     ],
+     "rows": [
+      [
+       "Basit tıbbi müdahale (BTM)",
+       "Yaralanmanın, ayaktan pansuman, sütür, ağrı kesici gibi basit müdahaleyle giderilebilmesi; yatış, cerrahi, kırık genellikle 'giderilemez'"
+      ],
+      [
+       "Yaşamsal tehlike",
+       "Somut olarak yaşamı tehdit eden durum (şok, masif kanama, kafa içi kanama, pnömotoraks vb.)"
+      ],
+      [
+       "Kemik kırığı derecesi",
+       "Kırığın hayat fonksiyonlarına etkisi (1-6 arası) adli tıp uzmanınca belirlenir"
+      ],
+      [
+       "Yüzde sabit iz",
+       "İyileşme sonrası değerlendirilir (genellikle 6 ay)"
+      ]
+     ],
+     "refs": [
+      "atkrehber"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "'Darp' veya 'saldırı' gibi hukuki ifadeler yerine gözlemi yaz: 'sol periorbital 3 × 2 cm mor-kırmızı ekimoz'.",
+      "Hastanın ifadesini tırnak içinde, kendi sözleriyle kaydet.",
+      "Fotoğraf çekiminde hastanın onamını al; cetvel kullan."
+     ],
+     "refs": [
+      "atkrehber"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ekimozun rengine bakarak yaşını kesin belirlemek mümkün değildir; renk değişimi kişiye, derinliğe ve bölgeye göre çok farklıdır. Bu yüzden raporda 'yeni' veya 'eski' yerine renk tarif edilmelidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bildirim yükümlülüğü.",
+      "Gözlemi yaz, yorumu değil.",
+      "BTM ve yaşamsal tehlike.",
+      "Delil zinciri."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TCK 280: sağlık mesleği mensubunun suçu bildirmemesi suçtur.",
+      "Kesin raporun süreleri ve kırık dereceleri ATK rehberine göre belirlenir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Adli olguyu triyajda işaretle; giysileri ve örnekleri baştan doğru sakla.",
+      "Raporu hasta taburcu olmadan tamamla; sonradan hatırlamak zordur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kavga sonrası gelen hasta; sol kaşta 2 cm kesi (sütür gerekli), burunda deformite ve grafide nazal kırık.",
+     "question": "Rapor?",
+     "answer": "Bulguları ölçüleriyle tarif et; nazal kırık nedeniyle 'basit tıbbi müdahale ile giderilemez'; yaşamsal tehlike yok; kemik kırığı derecesi için adli tıp değerlendirmesi; KBB kontrolü sonrası kesin rapor."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atkrehber",
+   "title": "Türk Ceza Kanununda Tanımlanan Yaralama Suçlarının Adli Tıp Açısından Değerlendirilmesi Rehberi",
+   "authors": "Adli Tıp Kurumu, Adli Tıp Uzmanları Derneği, Adli Tıp Derneği",
+   "journal": "Ankara, 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.atk.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Forensic aspects of emergency medicine / injury documentation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=forensic%20documentation%20emergency"
+  }
+ ]
+}

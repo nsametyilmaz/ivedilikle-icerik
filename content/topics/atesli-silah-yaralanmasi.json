@@ -1,0 +1,174 @@
+{
+ "id": "atesli-silah-yaralanmasi",
+ "title": "Ateşli silah yaralanması",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 10 + adli tıp önerileri",
+ "summary": [
+  "Önce ATLS: masif kanama kontrolü (turnike, bası, hemostatik gazlı bez), havayolu, solunum, dolaşım.",
+  "Mermi yolu öngörülemez; giriş-çıkış delikleri yalnız ipucudur. Gövdeye penetran yaralanmada instabil hasta doğrudan ameliyathaneye.",
+  "Torakoabdominal (meme başı ile kot kenarı arası) yaralanmada diyafram ve karın yaralanmasını düşün.",
+  "Adli yönden: giysileri yara deliklerinden kesme, kâğıt torbalarda sakla, mermi çekirdeğini metal olmayan aletle al, kayda geçir; delil zinciri.",
+  "Yarayı 'giriş/çıkış' diye kesin tanımlama; boyut, şekil, kenar, çevredeki barut izlerini tarif et ve fotoğrafla."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Stabil",
+      "İnstabil"
+     ],
+     "rows": [
+      [
+       "Boyun",
+       "BTA, havayolu izlemi",
+       "Ameliyathane; havayolu kontrolü"
+      ],
+      [
+       "Göğüs",
+       "Akciğer grafisi, eFAST, BT",
+       "Göğüs tüpü, tamponad için perikard; torakotomi kararı"
+      ],
+      [
+       "Karın",
+       "BT veya laparotomi (çoğu)",
+       "Laparotomi"
+      ],
+      [
+       "Ekstremite",
+       "ABI < 0,9 ise BTA",
+       "Turnike, cerrahi"
+      ]
+     ],
+     "refs": [
+      "atls10"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tetanoz profilaksisi ve antibiyotik (açık kırık, barsak yaralanması).",
+      "Kurşunun vücutta kalması uzun dönemde kurşun zehirlenmesine (özellikle eklem içi) yol açabilir."
+     ],
+     "refs": [
+      "atls10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yüksek hızlı mermiler dokuda geçici bir boşluk (kavitasyon) oluşturur; bu boşluk merminin çapının birkaç katına ulaşabilir ve mermi yolundan uzak dokulara da hasar verir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce kanama kontrolü.",
+      "Mermi yolu öngörülemez.",
+      "İnstabil gövde: ameliyathane.",
+      "Delili koru, tanımla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Torakoabdominal bölge yaralanmasında diyafram yaralanması kaçırılabilir.",
+      "Yakın atışta yara çevresinde barut izi (tatuaj) görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Adli rapor için yaraları vücut diyagramına çiz ve ölç; 'giriş' yerine 'yuvarlak, kenarı sıyrıklı 0,8 cm yara' gibi tarif kullan.",
+      "Polis ile iletişimi hasta bakımını aksatmadan kur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Karın sol üst kadranından ateşli silah yaralanması, KB 75/40, nabız 140.",
+     "question": "Yaklaşım?",
+     "answer": "Masif transfüzyon, TXA, permisif hipotansiyon, eFAST, acil laparotomi; giysileri kâğıt torbaya, adli bildirim."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "atkrehber",
+   "title": "Türk Ceza Kanununda Tanımlanan Yaralama Suçlarının Adli Tıp Açısından Değerlendirilmesi Rehberi",
+   "authors": "Adli Tıp Kurumu, Adli Tıp Uzmanları Derneği, Adli Tıp Derneği",
+   "journal": "Ankara, 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.atk.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of abdominal gunshot wounds in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=gunshot%20wound%20emergency"
+  }
+ ]
+}

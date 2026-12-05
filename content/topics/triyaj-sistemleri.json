@@ -1,0 +1,221 @@
+{
+ "id": "triyaj-sistemleri",
+ "title": "Triyaj sistemleri",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESI v5 + START/SALT + Sağlık Bakanlığı tebliği",
+ "summary": [
+  "Günlük acil serviste triyaj: hastayı aciliyete göre sıralar; Türkiye'de renk kodlu (kırmızı, sarı, yeşil) sistem kullanılır, birçok hastane 5 basamaklı ESI'yi de uygular [T].",
+  "ESI: önce 'hemen hayat kurtarıcı girişim gerekiyor mu?' (ESI 1), sonra 'yüksek risk, bilinç bozukluğu, şiddetli ağrı' (ESI 2), sonra beklenen kaynak sayısı (ESI 3-5).",
+  "Kitlesel olayda amaç en çok kişiyi kurtarmaktır: START (erişkin), JumpSTART (çocuk), SALT.",
+  "START: yürüyebilen yeşil; solumuyor (havayolu açıldıktan sonra) siyah; solunum > 30, radial nabız yok veya kapiller dolum > 2 sn, basit emirlere uymuyor: kırmızı; diğerleri sarı.",
+  "Triyaj dinamiktir; düzenli tekrar değerlendir (yeniden triyaj)."
+ ],
+ "sections": [
+  {
+   "key": "start",
+   "title": "START ve ESI",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "START basamağı",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Yürüyebiliyor",
+       "Yeşil (gecikebilir)"
+      ],
+      [
+       "Solunum yok, havayolu açınca da yok",
+       "Siyah (beklenen ölüm)"
+      ],
+      [
+       "Solunum > 30/dk",
+       "Kırmızı (hemen)"
+      ],
+      [
+       "Radial nabız yok / kapiller dolum > 2 sn",
+       "Kırmızı; kanamayı durdur"
+      ],
+      [
+       "Basit emirlere uymuyor",
+       "Kırmızı"
+      ],
+      [
+       "Hiçbiri",
+       "Sarı (geciktirilebilir)"
+      ]
+     ],
+     "refs": [
+      "start",
+      "salt"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "ESI",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "1",
+       "Hemen hayat kurtarıcı girişim"
+      ],
+      [
+       "2",
+       "Yüksek risk, konfüzyon/letarji, şiddetli ağrı veya sıkıntı; tehlikeli vital bulgular"
+      ],
+      [
+       "3",
+       "≥ 2 kaynak beklenir (laboratuvar, görüntüleme, IV sıvı, konsültasyon)"
+      ],
+      [
+       "4",
+       "1 kaynak"
+      ],
+      [
+       "5",
+       "Kaynak gerekmez"
+      ]
+     ],
+     "refs": [
+      "esi5",
+      "trtriyaj"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Triyaj' kelimesi Fransızca 'trier' (ayıklamak) kökünden gelir; Napolyon'un cerrahı Baron Larrey yaralıları rütbeye göre değil yaralanmanın ağırlığına göre sıralayan ilk sistemi kurdu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Triyaj dinamik.",
+      "ESI: 1-2 aciliyet, 3-5 kaynak.",
+      "START: yürü, solu, dolaşım, emir.",
+      "Yeniden triyaj."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "START'ta yalnız iki hayat kurtarıcı girişim yapılır: havayolunu açma ve dış kanamayı durdurma.",
+      "JumpSTART'ta çocuk solumuyorsa 5 kurtarıcı soluk verilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Triyaj hemşiresinin 'bu hasta kötü görünüyor' sezgisi ESI 2 için yeterli bir nedendir.",
+      "Bekleme salonundaki hastaları belirli aralıklarla yeniden değerlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Otobüs kazası, sahada 20 yaralı; bir hasta yürüyemiyor, solunum 34/dk, radial nabız var, emirlere uyuyor.",
+     "question": "START kategorisi?",
+     "answer": "Solunum > 30: kırmızı (hemen)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esi5",
+   "title": "Emergency Severity Index (ESI) Implementation Handbook, Version 5",
+   "authors": "Emergency Nurses Association",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.ena.org/enau/esi"
+  },
+  {
+   "id": "start",
+   "title": "Disaster triage: START, then SAVE (simple triage and rapid treatment)",
+   "authors": "Benson M, Koenig KL, Schultz CH.",
+   "journal": "Prehosp Disaster Med. 1996;11(2):117-124",
+   "year": 1996,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Benson+Koenig+Schultz+disaster+triage+START+then+SAVE"
+  },
+  {
+   "id": "salt",
+   "title": "SALT mass casualty triage: concept endorsed by multiple organizations",
+   "authors": "Lerner EB, et al.",
+   "journal": "Disaster Med Public Health Prep. 2008;2(4):245-246",
+   "year": 2008,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lerner+SALT+mass+casualty+triage+concept+endorsed"
+  },
+  {
+   "id": "trtriyaj",
+   "title": "Acil Servis Hizmetlerinin Uygulama Usul ve Esasları Hakkında Tebliğ (renkli triyaj)",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "Resmî Gazete",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Mass casualty incident response / emergency department triage",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=triage%20START%20ESI"
+  }
+ ]
+}

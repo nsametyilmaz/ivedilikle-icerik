@@ -1,0 +1,172 @@
+{
+ "id": "hasta-guvenligi-ve-transfer",
+ "title": "Hasta güvenliği ve transfer",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ICS/FICM 2019 transfer rehberi + WHO",
+ "summary": [
+  "Kritik hastanın nakli riskli bir işlemdir: önce stabilize et, ekip ve ekipmanı hastanın ihtiyacına göre seç.",
+  "Nakil öncesi kontrol listesi: havayolu güvenli mi, damar yolları, ilaçlar ve infüzyonlar, oksijen yeterli mi, monitör, belgeler.",
+  "Devir teslim yapılandırılmış olmalı: SBAR (Durum, Arka plan, Değerlendirme, Öneri) veya ISBAR.",
+  "Hasta güvenliğinde en sık hatalar: iletişim, ilaç, kimlik doğrulama, devir; kapalı döngü iletişim ve çift kontrol kullan.",
+  "Türkiye'de hastaneler arası sevk ulusal sevk sistemi ve 112 üzerinden; kabul eden hekimle doğrudan konuş ve kaydet [T]."
+ ],
+ "sections": [
+  {
+   "key": "kontrol",
+   "title": "Nakil kontrol listesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Alan",
+      "Kontrol"
+     ],
+     "rows": [
+      [
+       "Havayolu",
+       "Entübasyon gerekiyorsa nakilden önce; tüp sabit, kapnografi"
+      ],
+      [
+       "Solunum",
+       "Ventilatör ayarları, O₂ ihtiyacı × süre × 2"
+      ],
+      [
+       "Dolaşım",
+       "İki damar yolu, infüzyon pompaları şarjlı, vazopresör yedek"
+      ],
+      [
+       "Nöroloji",
+       "Sedasyon yeterli, nöbet tedavisi"
+      ],
+      [
+       "Ekipman",
+       "Monitör, defibrilatör, aspiratör, havayolu çantası"
+      ],
+      [
+       "Belgeler",
+       "Epikriz, görüntüler, laboratuvar, onam"
+      ],
+      [
+       "İletişim",
+       "Kabul eden birim, tahmini varış süresi, aile"
+      ]
+     ],
+     "refs": [
+      "transfer19",
+      "whosafety"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Havacılıkta kullanılan kontrol listesi kültürü tıbba DSÖ'nün 2008 Güvenli Cerrahi Kontrol Listesi ile girdi; bu basit liste cerrahi ölüm ve komplikasyonları yaklaşık üçte bir azalttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce stabilize et.",
+      "Kontrol listesi.",
+      "SBAR.",
+      "O₂ × 2."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Nakil sırasında en sık olaylar ekipman kaynaklıdır (batarya, oksijen, bağlantılar).",
+      "SBAR: Situation, Background, Assessment, Recommendation."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Nakil öncesi 'beklenmedik bir şey olursa ne yapacağım?' sorusunu ekiple konuş.",
+      "Kritik ilaçları (sedasyon, vazopresör) önceden çekili ve etiketli götür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Entübe, noradrenalin alan septik şok hastası, 90 dakikalık yolla yoğun bakım için başka hastaneye sevk edilecek.",
+     "question": "Hazırlık?",
+     "answer": "Kontrol listesi: tüp sabit ve kapnografi, O₂ hesabı (dk hacmi × 90 dk × 2), iki damar yolu, yedek noradrenalin ve sedasyon, şarjlı pompalar, defibrilatör, SBAR ile devir; kabul eden hekimle görüşme kaydı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "transfer19",
+   "title": "Guidelines for the transport of the critically ill adult (4th edition)",
+   "authors": "Intensive Care Society / Faculty of Intensive Care Medicine",
+   "journal": "ICS 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guidelines+transport+critically+ill+adult+Intensive+Care+Society+2019"
+  },
+  {
+   "id": "whosafety",
+   "title": "Patient safety: making health care safer / WHO Surgical and communication tools",
+   "authors": "World Health Organization",
+   "journal": "2017-2021",
+   "year": 2021,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://www.who.int/teams/integrated-health-services/patient-safety"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Interfacility transport of critically ill patients / patient safety",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=critical%20care%20transport%20checklist"
+  }
+ ]
+}

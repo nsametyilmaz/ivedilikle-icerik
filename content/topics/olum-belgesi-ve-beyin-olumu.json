@@ -1,0 +1,173 @@
+{
+ "id": "olum-belgesi-ve-beyin-olumu",
+ "title": "Ölüm belgesi ve beyin ölümü",
+ "chapter": "hastane-oncesi-afet-yonetim",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAN 2023 + Sağlık Bakanlığı mevzuatı",
+ "summary": [
+  "Doğal ölümde ölüm belgesi hekim tarafından Ölüm Bildirim Sistemi (ÖBS) üzerinden düzenlenir; ölüm nedeni zinciri (doğrudan, ara, altta yatan) doğru sırayla yazılır.",
+  "Adli şüphe olan ölümlerde (travma, zehirlenme, şüpheli, ani beklenmedik ölüm, hastaneye gelişte ölü) ölüm belgesi düzenlenmez; savcılığa bildirilir [T].",
+  "Ölüm nedeni olarak 'kardiyak arrest' veya 'solunum durması' yazılmaz (ölüm şekli, neden değil).",
+  "Beyin ölümü: bilinen ve geri dönüşümsüz neden + koma + beyin sapı reflekslerinin yokluğu + apne testi; taklitçiler (hipotermi, ilaç, metabolik) dışlanmalı.",
+  "Türkiye'de beyin ölümü tanısı mevzuatta tanımlı uzmanlardan oluşan kurul tarafından konur; donör kazanımı için organ nakli koordinatörüne erken bildirim [T]."
+ ],
+ "sections": [
+  {
+   "key": "bo",
+   "title": "Beyin ölümü değerlendirmesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Ön koşullar",
+       "Nedeni bilinen ağır beyin hasarı; ısı > 36 °C; sistolik KB ≥ 100 mmHg; sedatif/kas gevşetici etkisi yok; ağır metabolik bozukluk yok"
+      ],
+      [
+       "Koma",
+       "Ağrılı uyarana serebral yanıt yok"
+      ],
+      [
+       "Beyin sapı refleksleri",
+       "Pupil, kornea, okülosefalik, okülovestibüler, öksürük ve öğürme refleksleri yok"
+      ],
+      [
+       "Apne testi",
+       "PaCO₂ ≥ 60 mmHg ve bazalin ≥ 20 mmHg üstünde iken solunum çabası yok"
+      ],
+      [
+       "Yardımcı testler",
+       "Apne testi yapılamıyorsa veya mevzuat gerektiriyorsa (BTA, sintigrafi, EEG, TKD)"
+      ]
+     ],
+     "refs": [
+      "aanbd23",
+      "trorgan"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ölüm nedeni zinciri örneği: (a) Beyin herniasyonu, (b) Akut subdural hematom, (c) Düşme (adli olgu ise belge savcılıkça)."
+     ],
+     "refs": [
+      "trorgan"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Beyin ölümü kavramı 1968'de Harvard Tıp Fakültesi komitesinin 'geri dönüşümsüz koma' tanımıyla ortaya çıktı; organ naklinin gelişimiyle tıbbi ve hukuki bir zorunluluk haline geldi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "ÖBS'de neden zinciri.",
+      "Adli şüphede belge yok.",
+      "'Kardiyak arrest' neden değil.",
+      "Beyin ölümünde taklitçileri dışla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Spinal refleksler (Lazarus işareti) beyin ölümüyle uyumludur.",
+      "Hipotermi ve sedatif etkisi beyin ölümü değerlendirmesini geçersiz kılar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aileye ölüm haberini sessiz bir odada, açık ve net 'öldü' kelimesiyle ver; örtmeceden kaçın.",
+      "Ölüm belgesini düzenlemeden önce adli olgu olup olmadığına karar ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Evde ölü bulunan 80 yaşında, bilinen metastatik kanser hastası; travma bulgusu yok, ailesi ve aile hekimi kayıtları mevcut.",
+     "question": "Belge?",
+     "answer": "Doğal ölüm ve adli şüphe yoksa ÖBS'den ölüm belgesi: (a) doğrudan neden olarak klinik tablo (ör. kanser kaşeksisi veya pnömoni; 'kardiyak arrest' değil), (c) altta yatan metastatik kanser; şüphe varsa savcılığa bildirim."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aanbd23",
+   "title": "Pediatric and adult brain death/death by neurologic criteria determination: 2023 consensus practice guideline",
+   "authors": "Greer DM, et al.",
+   "journal": "Neurology. 2023;101(24):1112-1132",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Greer+pediatric+adult+brain+death+neurologic+criteria+2023+consensus+practice+guideline"
+  },
+  {
+   "id": "trorgan",
+   "title": "Organ ve Doku Nakli Hizmetleri Yönetmeliği (beyin ölümü tanısı) ve Ölüm Bildirim Sistemi",
+   "authors": "T.C. Sağlık Bakanlığı",
+   "journal": "Resmî Gazete (güncel hali)",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnosis of brain death in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=brain%20death%20determination"
+  }
+ ]
+}
