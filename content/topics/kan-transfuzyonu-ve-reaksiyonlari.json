@@ -1,0 +1,201 @@
+{
+ "id": "kan-transfuzyonu-ve-reaksiyonlari",
+ "title": "Kan transfüzyonu ve reaksiyonları",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AABB 2023 + derlemeler",
+ "summary": [
+  "Eritrosit: çoğu stabil hastada Hb < 7 g/dL (kardiyak cerrahi, ortopedi, KVH'de < 7,5-8). Aktif kanama ve şokta Hb'ye değil kliniğe göre.",
+  "Trombosit: profilaktik < 10.000; kanama veya girişimde < 50.000; intrakraniyal kanama veya nöroşirürjide < 100.000.",
+  "TDP 10-15 mL/kg; kriyopresipitat kanayan hastada fibrinojen < 150 mg/dL.",
+  "Herhangi bir reaksiyonda transfüzyonu durdur, hasta kimliğini ve ürünü kontrol et, kan merkezine bildir.",
+  "Masif kanamada 1:1:1 oranlı ürün, kalsiyum ve traneksamik asit (travma)."
+ ],
+ "sections": [
+  {
+   "key": "reaksiyon",
+   "title": "Reaksiyonlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Reaksiyon",
+      "Zaman ve bulgu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Akut hemolitik (ABO uyumsuzluğu)",
+       "Dakikalar; ateş, yan ağrısı, hipotansiyon, hemoglobinüri, DİK",
+       "Durdur, sıvı, idrar çıkışı > 1 mL/kg/saat, DAT, hemoliz testleri"
+      ],
+      [
+       "Febril non-hemolitik",
+       "Ateş ve titreme, stabil",
+       "Durdur, hemolizi dışla, parasetamol"
+      ],
+      [
+       "Alerjik (ürtiker)",
+       "Yalnız ürtiker",
+       "Antihistaminik; düzelirse yavaşça devam edilebilir"
+      ],
+      [
+       "Anafilaksi (IgA eksikliği)",
+       "Hipotansiyon, bronkospazm, anjiyoödem",
+       "Adrenalin IM, durdur"
+      ],
+      [
+       "TRALI",
+       "6 saat içinde nonkardiyojenik pulmoner ödem, hipoksi, ateş, hipotansiyon",
+       "Destek, ventilasyon; diüretik yararsız"
+      ],
+      [
+       "TACO",
+       "Sıvı yüklenmesi, hipertansiyon, BNP yüksek",
+       "Durdur, diüretik, NIV"
+      ],
+      [
+       "Septik (özellikle trombosit)",
+       "Ateş, hipotansiyon, titreme",
+       "Durdur, kültürler (hasta ve ürün), geniş spektrumlu antibiyotik"
+      ],
+      [
+       "Gecikmiş hemolitik",
+       "3-14 gün; Hb düşüşü, sarılık",
+       "DAT, antikor taraması"
+      ],
+      [
+       "Masif transfüzyon",
+       "Hipokalsemi, hiperkalemi, hipotermi, koagülopati",
+       "Kalsiyum, ısıtıcı, ürün oranı"
+      ]
+     ],
+     "refs": [
+      "transreak"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bir ünite eritrosit erişkinde Hb'yi yaklaşık 1 g/dL artırır.",
+      "Işınlanmış ürün: transfüzyonla ilişkili graft-versus-host hastalığı riski olanlarda (immünsüpresyon, akraba bağışı)."
+     ],
+     "refs": [
+      "aabb23",
+      "transreak"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TRALI ve TACO transfüzyona bağlı ölümlerin en sık iki nedenidir; ikisi de pulmoner ödem yapar ama tedavileri zıttır: TACO'da diüretik yararlı, TRALI'de değildir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hb < 7.",
+      "Reaksiyon: durdur, kontrol et, bildir.",
+      "TRALI: 6 saat, nonkardiyojenik.",
+      "TACO: diüretik."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ABO uyumsuzluğu en sık kimlik hatasından kaynaklanır.",
+      "IgA eksikliği olan hastada anafilaksi; yıkanmış ürün.",
+      "Sitrat iyonize kalsiyumu düşürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Transfüzyon başlarken ilk 15 dakika hastanın yanında kal; ciddi reaksiyonların çoğu bu sürede başlar.",
+      "Yaşlı ve kalp yetmezliği olan hastada üniteyi yavaş ver ve sıvı dengesini izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Transfüzyondan 2 saat sonra ağır nefes darlığı, SpO2 %82, KB 88/50, ateş; grafide bilateral infiltrat, BNP normal.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "TRALI olası: transfüzyonu durdur, oksijen ve gerekirse ventilasyon (koruyucu), hemodinamik destek, diüretik verme; kan merkezine bildir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aabb23",
+   "title": "Red blood cell transfusion: 2023 AABB international guidelines",
+   "authors": "Carson JL, et al.",
+   "journal": "JAMA. 2023;330(19):1892-1902",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Carson+red+blood+cell+transfusion+2023+AABB+international+guidelines"
+  },
+  {
+   "id": "transreak",
+   "title": "Transfusion reactions: prevention, diagnosis, and treatment",
+   "authors": "Delaney M, et al.",
+   "journal": "Lancet. 2016;388(10061):2825-2836",
+   "year": 2016,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Delaney+transfusion+reactions+prevention+diagnosis+treatment+Lancet+2016"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the patient with a suspected acute transfusion reaction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=transfusion%20reactions"
+  }
+ ]
+}

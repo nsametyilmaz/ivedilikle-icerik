@@ -1,0 +1,207 @@
+{
+ "id": "hemofili",
+ "title": "Hemofili",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Dünya Hemofili Federasyonu (WFH) 2020",
+ "summary": [
+  "Hemofili A: faktör VIII, hemofili B: faktör IX eksikliği; ciddi hastalıkta (< %1) kendiliğinden eklem ve kas kanamaları.",
+  "Önce faktör, sonra tetkik: kafa travması veya ciddi kanama şüphesinde BT'yi beklemeden faktör replasmanı.",
+  "Hastanın hematoloji merkezini ve tedavi kartını kullan; çoğu hasta dozunu bilir ve faktörünü yanında taşır.",
+  "İnhibitörü olan hastada baypas ajanları (rFVIIa); emisizumab kullananlarda aPCC'den kaçın (trombotik mikroanjiyopati).",
+  "IM enjeksiyon yapma; NSAİİ ve aspirinden kaçın; mukozal kanamada traneksamik asit."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Faktör dozu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "fakt",
+     "title": "Faktör replasman dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "hedef",
+       "label": "Hedef düzey artışı",
+       "unit": "%",
+       "default": 80,
+       "min": 10,
+       "max": 100,
+       "step": 5
+      },
+      {
+       "id": "tip",
+       "label": "Hemofili tipi (1 = A, 2 = B)",
+       "unit": "",
+       "default": 1,
+       "min": 1,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "tip == 1 ? kg*hedef*0.5 : kg*hedef*1",
+       "unit": "U",
+       "decimals": 0
+      }
+     ],
+     "note": "FVIII: her 1 U/kg düzeyi yaklaşık %2 artırır (doz = kg × hedef × 0,5). FIX (plazma kaynaklı veya standart rekombinant): 1 U/kg yaklaşık %1 artırır (doz = kg × hedef); uzun etkili ürünlerde farklıdır [T]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kanama",
+      "Hedef faktör düzeyi"
+     ],
+     "rows": [
+      [
+       "Kafa içi, boğaz-boyun, GİS, iliopsoas, majör cerrahi",
+       "%80-100"
+      ],
+      [
+       "Eklem (hemartroz), kas",
+       "%40-60"
+      ],
+      [
+       "Mukozal, diş",
+       "Traneksamik asit ± düşük doz faktör"
+      ]
+     ],
+     "refs": [
+      "wfh20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Diğer",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hafif hemofili A ve von Willebrand hastalığı tip 1: desmopressin 0,3 µg/kg IV (en çok 20 µg) [T].",
+      "İliopsoas kanaması kalça fleksiyon kontraktürü ve femoral sinir basısı yapar; apandisiti taklit eder."
+     ],
+     "refs": [
+      "wfh20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hemofili 'kraliyet hastalığı' olarak bilinir: Kraliçe Victoria taşıyıcıydı ve hastalık Rus, İspanyol ve Alman kraliyet ailelerine yayıldı; genetik analizler bunun hemofili B olduğunu gösterdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce faktör, sonra BT.",
+      "FVIII: kg × hedef × 0,5.",
+      "FIX: kg × hedef.",
+      "IM enjeksiyon yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hemofilide aPTT uzun, PT ve trombosit normal.",
+      "X'e bağlı resesif; erkekler etkilenir.",
+      "Emisizumab FVIII'i taklit eden bispesifik antikordur; aPTT'yi normalleştirir (laboratuvar yanıltıcı)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hemofili hastasının şikâyetini ciddiye al: 'eklemimde bir sıcaklık var' bile kanamanın erken belirtisidir.",
+      "Faktör ürününü hasta getirmişse onu kullan; eczaneden temin süresi uzun olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ağır hemofili A'lı 22 yaşında, 70 kg, merdivenden düşüp başını çarpmış; nörolojik muayene normal.",
+     "question": "Yaklaşım?",
+     "answer": "BT'den önce FVIII 3500 U (70 × 100 × 0,5) ile %100 hedefle; ardından BT; hematoloji ile izlem ve tekrar dozlar."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wfh20",
+   "title": "WFH guidelines for the management of hemophilia, 3rd edition",
+   "authors": "Srivastava A, et al.",
+   "journal": "Haemophilia. 2020;26 Suppl 6:1-158",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Srivastava+WFH+guidelines+management+hemophilia+3rd+edition+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hemophilia A and B: Routine management including prophylaxis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hemophilia%20bleeding%20emergency"
+  }
+ ]
+}

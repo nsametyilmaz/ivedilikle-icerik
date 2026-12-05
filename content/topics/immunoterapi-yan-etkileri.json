@@ -1,0 +1,174 @@
+{
+ "id": "immunoterapi-yan-etkileri",
+ "title": "İmmünoterapi yan etkileri",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASCO 2021 irAE rehberi",
+ "summary": [
+  "İmmün kontrol noktası inhibitörleri (pembrolizumab, nivolumab, ipilimumab, atezolizumab) her organda otoimmün yan etki (irAE) yapabilir.",
+  "Sık: dermatit, kolit, tiroidit, hepatit, pnömonit; ciddi ve sinsi: miyokardit, hipofizit, adrenal yetmezlik, tip 1 diyabet (DKA), miyozit, ensefalit.",
+  "Derece 2'de ilacı beklet ± prednizon 0,5-1 mg/kg; derece 3-4'te ilacı kes ve metilprednizolon 1-2 mg/kg.",
+  "Miyokardit nadir ama ölümcül (%25-50); troponin, EKG, ekokardiyografi; yüksek doz steroid.",
+  "Her ateşli hastada enfeksiyonu da dışla; steroidle iyileşmeyen kolitte infliksimab (onkoloji)."
+ ],
+ "sections": [
+  {
+   "key": "derece",
+   "title": "Derece ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Organ",
+      "Ciddi bulgu",
+      "İlk yaklaşım"
+     ],
+     "rows": [
+      [
+       "Kolit",
+       "≥ 7 dışkılama/gün, kanlı dışkı, karın ağrısı",
+       "Metilprednizolon 1-2 mg/kg; C. difficile dışla; BT"
+      ],
+      [
+       "Pnömonit",
+       "Hipoksi, yaygın infiltrat",
+       "Metilprednizolon; enfeksiyon için ampirik antibiyotik"
+      ],
+      [
+       "Hepatit",
+       "AST/ALT > 5 × normal",
+       "Metilprednizolon; diğer nedenleri dışla"
+      ],
+      [
+       "Miyokardit",
+       "Troponin yüksekliği, ileti bozukluğu, kalp yetmezliği",
+       "Metilprednizolon 1 g/gün; kardiyoloji, monitör"
+      ],
+      [
+       "Endokrin",
+       "Hipotansiyon, hiponatremi, hipoglisemi; DKA",
+       "Stres dozu hidrokortizon (100 mg); DKA protokolü"
+      ],
+      [
+       "Nörolojik",
+       "Güçsüzlük, miyastenik kriz, Guillain-Barré",
+       "Metilprednizolon, IVIG/plazmaferez; nöroloji"
+      ]
+     ],
+     "refs": [
+      "ascoirae21"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Endokrin irAE'lerde (tiroid, adrenal, diyabet) yüksek doz steroid gerekmez; hormon yerine konur.",
+      "Adrenal yetmezlik şüphesinde kortizol örneği al, ama tedaviyi bekletme."
+     ],
+     "refs": [
+      "ascoirae21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kontrol noktası inhibitörlerini geliştiren James Allison ve Tasuku Honjo 2018 Nobel Tıp Ödülü'nü aldı; ilacın yan etkileri, bağışıklık sisteminin 'freni' kaldırıldığında ne olduğunu gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her organ etkilenebilir.",
+      "Derece 3-4: ilacı kes, steroid.",
+      "Miyokardit: troponin.",
+      "Endokrin: hormon replasmanı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İpilimumab (anti-CTLA-4) en sık kolit ve hipofizit yapar; anti-PD-1 tiroidit ve pnömonit.",
+      "irAE'ler tedaviden aylar sonra, ilaç kesildikten sonra bile başlayabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kanser hastasına 'immünoterapi alıyor musunuz?' diye ayrıca sor; kemoterapi ile karıştırılır.",
+      "Hastanın onkoloji kartını veya ilaç adını kaydet; onkoloğa erken haber ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Melanom için nivolumab + ipilimumab alan hasta, günde 9 kez sulu ishal, karın ağrısı.",
+     "question": "Yaklaşım?",
+     "answer": "Derece 3 kolit: immünoterapiyi kes, sıvı ve elektrolit, C. difficile ve dışkı kültürü, BT, IV metilprednizolon 1-2 mg/kg, onkoloji; 3 günde yanıt yoksa infliksimab."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ascoirae21",
+   "title": "Management of immune-related adverse events in patients treated with immune checkpoint inhibitor therapy: ASCO guideline update",
+   "authors": "Schneider BJ, et al.",
+   "journal": "J Clin Oncol. 2021;39(36):4073-4126",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schneider+management+immune-related+adverse+events+immune+checkpoint+inhibitor+ASCO+guideline+update+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Toxicities associated with immune checkpoint inhibitors",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=immune%20checkpoint%20inhibitor%20toxicity"
+  }
+ ]
+}

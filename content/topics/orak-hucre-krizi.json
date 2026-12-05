@@ -1,0 +1,192 @@
+{
+ "id": "orak-hucre-krizi",
+ "title": "Orak hücre krizi",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NHLBI 2014 + ASH 2020 ağrı kılavuzu",
+ "summary": [
+  "Vazo-oklüzif ağrı krizi: başvurudan sonra 60 dakika içinde IV veya SC opioid; 15-30 dakikada bir yeniden değerlendir.",
+  "Akut göğüs sendromu: yeni infiltrat + ateş veya solunum belirtisi; antibiyotik (seftriakson + makrolid), oksijen, insentif spirometri, transfüzyon.",
+  "Ateş (≥ 38,5 °C): fonksiyonel aspleni; kültürler ve hemen seftriakson.",
+  "Akut inme: acil kan değişimi (exchange) transfüzyonu; çocukta TCD taraması önemli.",
+  "Splenik sekestrasyon (çocuk) ve aplastik kriz (parvovirüs B19): ani Hb düşüşü, transfüzyon."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Komplikasyonlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Vazo-oklüzif kriz",
+       "Kemik, sırt, göğüs ağrısı",
+       "Hızlı opioid (hasta planına göre), NSAİİ (böbrek uygunsa), sıvı ihtiyaca göre (bolus değil), ısı"
+      ],
+      [
+       "Akut göğüs sendromu",
+       "Göğüs ağrısı, ateş, hipoksi, yeni infiltrat",
+       "Seftriakson + azitromisin, oksijen, insentif spirometri, basit veya exchange transfüzyon"
+      ],
+      [
+       "Ateş",
+       "Pnömokok sepsisi riski",
+       "Kan kültürü, seftriakson"
+      ],
+      [
+       "İnme",
+       "Fokal defisit",
+       "Exchange transfüzyon (HbS < %30), görüntüleme"
+      ],
+      [
+       "Splenik sekestrasyon",
+       "Dalak büyümesi, Hb düşüşü, şok",
+       "Transfüzyon (az miktarda)"
+      ],
+      [
+       "Aplastik kriz",
+       "Retikülositopeni",
+       "Transfüzyon, izolasyon (parvovirüs)"
+      ],
+      [
+       "Priapizm",
+       "> 4 saat",
+       "Aspirasyon + fenilefrin"
+      ]
+     ],
+     "refs": [
+      "nhlbiscd14",
+      "ashscd20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Transfüzyon hedefi Hb ≤ 10 g/dL; aşırı transfüzyon viskoziteyi artırır.",
+      "Oksijen yalnız hipoksemide.",
+      "Hidroksiüre kronik tedavide kriz sıklığını azaltır."
+     ],
+     "refs": [
+      "nhlbiscd14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Orak hücre taşıyıcılığı sıtmaya karşı kısmi koruma sağlar; bu yüzden geni Akdeniz, Afrika ve Orta Doğu gibi sıtmanın yaygın olduğu bölgelerde, Türkiye'de de Çukurova bölgesinde sıktır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "60 dakika içinde opioid.",
+      "Ateş = seftriakson.",
+      "ATS: antibiyotik + transfüzyon.",
+      "İnme: exchange."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut göğüs sendromu orak hücre hastalarında en sık ölüm nedenlerinden biridir.",
+      "Fonksiyonel aspleni kapsüllü bakterilere (pnömokok) yatkınlık yapar.",
+      "Parvovirüs B19 aplastik kriz yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın bireysel ağrı planı veya önceki etkili dozları varsa onu kullan; 'ilaç arayıcı' önyargısından kaçın.",
+      "Vazo-oklüzif krizdeki hastada göğüs ağrısı başlarsa akciğer grafisi tekrarla; ATS sinsi gelişir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "19 yaşında orak hücre hastası, 2 gündür sırt ağrısı; bugün ateş 38,6, göğüs ağrısı, SpO2 %90, grafide yeni sol alt lob infiltratı.",
+     "question": "Tedavi?",
+     "answer": "Akut göğüs sendromu: seftriakson + azitromisin, oksijen, insentif spirometri, analjezi, hematoloji ile transfüzyon (Hb düşükse basit; ağırsa exchange)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nhlbiscd14",
+   "title": "Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members",
+   "authors": "Yawn BP, et al.",
+   "journal": "JAMA. 2014;312(10):1033-1048",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Yawn+management+sickle+cell+disease+2014+expert+panel+JAMA"
+  },
+  {
+   "id": "ashscd20",
+   "title": "American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain",
+   "authors": "Brandow AM, et al.",
+   "journal": "Blood Adv. 2020;4(12):2656-2701",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Brandow+ASH+2020+guidelines+sickle+cell+disease+acute+chronic+pain"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the management and prognosis of sickle cell disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sickle%20cell%20disease%20acute%20complications"
+  }
+ ]
+}

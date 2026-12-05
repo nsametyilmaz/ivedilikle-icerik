@@ -1,0 +1,164 @@
+{
+ "id": "hiperviskozite",
+ "title": "Hiperviskozite",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Nedenler: paraproteinemi (Waldenström makroglobulinemisi, IgM; miyelom), lökostaz (AML'de lökosit > 100.000), polisitemi.",
+  "Belirtiler: mukozal kanama, görme bozukluğu (retinal ven dolgunluğu, kanama), nörolojik belirtiler (baş ağrısı, vertigo, konfüzyon), kalp yetmezliği.",
+  "Paraproteinemide plazmaferez; lökostazda lökoferez + hidroksiüre ve hızlı kemoterapi.",
+  "Viskozite azaltılmadan eritrosit transfüzyonundan kaçın.",
+  "Hidrasyon ve hematoloji ile acil koordinasyon."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Nedene göre",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Waldenström (IgM)",
+       "Yüksek total protein, rulo dizilimi",
+       "Plazmaferez (1-2 seans belirtileri hızla düzeltir), sonra kemoterapi"
+      ],
+      [
+       "Multipl miyelom (IgA, IgG3)",
+       "Böbrek yetmezliği, hiperkalsemi, kemik ağrısı",
+       "Plazmaferez, tedavi"
+      ],
+      [
+       "Lökostaz (AML, KML blastik kriz)",
+       "Lökosit > 100.000, hipoksi, nörolojik bulgu",
+       "Hidroksiüre, lökoferez (seçilmiş), TLS profilaksisi, acil kemoterapi"
+      ],
+      [
+       "Polisitemi",
+       "Hematokrit > %55-60",
+       "Flebotomi"
+      ]
+     ],
+     "refs": [
+      "hipervis"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lökostazda kan gazında yalancı hipoksemi (lökositler örnekte oksijen tüketir); nabız oksimetresine güven.",
+      "Lökostazda yalancı hiperkalemi ve hipoglisemi de görülebilir."
+     ],
+     "refs": [
+      "hipervis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fundoskopide 'sosis dizisi' görünümlü genişlemiş ve segmentlere ayrılmış retinal venler hiperviskozitenin klasik bulgusudur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "IgM: plazmaferez.",
+      "Lökostaz: hidroksiüre + lökoferez.",
+      "Transfüzyonu geciktir.",
+      "Hidrasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Waldenström makroglobulinemisi en sık hiperviskozite nedenidir (IgM pentamer).",
+      "Lökostazda yalancı hipoksemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Görme bulanıklığı ve burun kanamasıyla gelen yaşlı hastada total protein-albümin farkına bak.",
+      "Lökosit sayısı çok yüksek hastada anemiyi transfüzyonla düzeltmeden önce hematolojiye danış."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında erkek, burun kanaması, bulanık görme, baş ağrısı; total protein 11,5, albümin 3,0, IgM çok yüksek.",
+     "question": "Yaklaşım?",
+     "answer": "Waldenström'e bağlı hiperviskozite: hidrasyon, acil plazmaferez için hematoloji, transfüzyondan kaçın, göz muayenesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hipervis",
+   "title": "Hyperviscosity syndrome (derleme)",
+   "authors": "Gertz MA.",
+   "journal": "Blood (Hematology Am Soc Hematol Educ Program). 2018",
+   "year": 2018,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gertz+acute+hyperviscosity+syndromes+and+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hyperviscosity syndromes",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hyperviscosity%20syndrome"
+  }
+ ]
+}

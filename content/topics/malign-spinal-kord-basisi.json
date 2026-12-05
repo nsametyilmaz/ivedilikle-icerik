@@ -1,0 +1,153 @@
+{
+ "id": "malign-spinal-kord-basisi",
+ "title": "Malign spinal kord basısı",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG234 (2023)",
+ "summary": [
+  "Kanserli hastada yeni sırt ağrısı spinal metastaz kabul edilir, aksi kanıtlanana kadar.",
+  "Uyarıcılar: torakal ağrı, gece veya yatarken artan ağrı, öksürük ve ıkınmayla artan ağrı, kuşak tarzı ağrı, güçsüzlük, his kaybı, idrar-gaita yakınması.",
+  "Nörolojik bulgu varsa 24 saat içinde tüm omurga MR.",
+  "Deksametazon 16 mg yükleme (oral veya IV), ardından günde 16 mg; mide koruması ve kan şekeri izlemi.",
+  "Kesin tedavi: cerrahi dekompresyon ve/veya radyoterapi; ayrıntı için Nöroloji bölümündeki 'Spinal kord basısı' konusuna bak."
+ ],
+ "sections": [
+  {
+   "key": "ozet",
+   "title": "Acil adımlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Muayene",
+       "Kas gücü, his seviyesi, rektal tonus, mesane (rezidü)"
+      ],
+      [
+       "Görüntüleme",
+       "Tüm omurga MR (çoklu seviye sık); MR yapılamıyorsa BT"
+      ],
+      [
+       "Steroid",
+       "Deksametazon 16 mg, sonra 16 mg/gün"
+      ],
+      [
+       "Konsültasyon",
+       "Onkoloji, radyasyon onkolojisi, beyin/omurga cerrahisi"
+      ],
+      [
+       "Ağrı ve tromboprofilaksi",
+       "Opioid; hareketsiz hastada DVT profilaksisi"
+      ]
+     ],
+     "refs": [
+      "niceng234"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tanı anında yürüyebilen hastaların çoğu tedaviden sonra da yürür; yürüyemeyenlerde bu oran belirgin düşer. Bu yüzden zaman kaybetmemek fonksiyonel sonucun en güçlü belirleyicisidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kanser + sırt ağrısı = metastaz şüphesi.",
+      "Tüm omurga MR.",
+      "Deksametazon 16 mg.",
+      "Yürüme durumu prognozu belirler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık torakal omurgada görülür.",
+      "En sık nedenler: meme, akciğer, prostat kanseri, miyelom."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Onkoloji hastasında ağrıyı 'bilinen kemik metastazı' diye geçiştirme; yeni nörolojik bulguyu ara.",
+      "Steroidi MR'ı beklemeden başlat (lenfoma şüphesi yoksa)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Prostat kanserli 72 yaşında erkek, 2 haftadır gece artan sırt ağrısı, bugün bacaklarda güçsüzlük ve idrar yapamama.",
+     "question": "Yaklaşım?",
+     "answer": "Deksametazon 16 mg, mesane kateteri, acil tüm omurga MR, onkoloji ve omurga cerrahisi ile aynı gün karar."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng234",
+   "title": "Spinal metastases and metastatic spinal cord compression (NG234)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng234"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical features and diagnosis of neoplastic epidural spinal cord compression",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=malignant%20spinal%20cord%20compression"
+  }
+ ]
+}

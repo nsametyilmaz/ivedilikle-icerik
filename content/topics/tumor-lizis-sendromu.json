@@ -1,0 +1,160 @@
+{
+ "id": "tumor-lizis-sendromu",
+ "title": "Tümör lizis sendromu",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Howard 2011 (NEJM) + Cairo-Bishop",
+ "summary": [
+  "Hızlı hücre yıkımı: hiperkalemi, hiperfosfatemi, hiperürisemi, hipokalsemi; AKI, aritmi, nöbet.",
+  "Yüksek risk: Burkitt lenfoma, ALL, yüksek lökositli AML, yüksek tümör yükü; kemoterapiden sonra 12-72 saat, nadiren kendiliğinden.",
+  "Önleme ve tedavi: agresif hidrasyon (2-3 L/m²/gün), allopurinol veya rasburikaz.",
+  "Rasburikaz 0,2 mg/kg: G6PD eksikliğinde kontrendike (hemoliz, methemoglobinemi).",
+  "Asemptomatik hipokalsemiyi tedavi etme (kalsiyum fosfat çökmesi); semptomatikse düşük doz kalsiyum glukonat."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Cairo-Bishop laboratuvar ölçütü (2 veya daha fazla)",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Ürik asit",
+       "≥ 8 mg/dL"
+      ],
+      [
+       "Potasyum",
+       "≥ 6 mmol/L"
+      ],
+      [
+       "Fosfat",
+       "≥ 4,5 mg/dL (erişkin)"
+      ],
+      [
+       "Kalsiyum",
+       "≤ 7 mg/dL"
+      ]
+     ],
+     "refs": [
+      "tlsnejm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Klinik TLS: laboratuvar TLS + AKI, aritmi veya nöbet.",
+      "Hiperkalemi tedavisi standart; diyaliz eşiği düşük tutulmalı (fosfat ve potasyum hızla yükselir).",
+      "İdrar alkalinizasyonu artık önerilmez (kalsiyum fosfat çökmesini artırır)."
+     ],
+     "refs": [
+      "tlsnejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Rasburikaz ürik asidi suda çok daha iyi çözünen allantoine çevirir; ürik asit düzeyini saatler içinde düşürür. Ancak örnek oda sıcaklığında beklerse enzim tüpte de çalışır ve ürik asit yanlış düşük çıkar; örnek buzda taşınmalıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "K, P, ürik asit yüksek; Ca düşük.",
+      "Hidrasyon.",
+      "Rasburikaz öncesi G6PD.",
+      "Asemptomatik hipokalsemiye kalsiyum yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TLS en sık hematolojik malignitelerde, özellikle Burkitt lenfomada görülür.",
+      "Hiperfosfatemi sekonder hipokalsemiye yol açar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yeni tanı lösemi veya lenfoma ile gelen hastada kemoterapi öncesi de TLS laboratuvarlarını iste.",
+      "Rasburikaz alan hastanın ürik asit örneğini buzla laboratuvara gönder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Burkitt lenfoma, kemoterapiden 24 saat sonra K 6,4, fosfat 8,2, ürik asit 14, kalsiyum 6,8 (asemptomatik), kreatinin 2,6.",
+     "question": "Tedavi?",
+     "answer": "Klinik TLS (AKI): hiperkalemi tedavisi, agresif hidrasyon (idrar çıkışı izlemi), rasburikaz 0,2 mg/kg (G6PD normalse), kalsiyum verme (asemptomatik), nefroloji ile acil diyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tlsnejm",
+   "title": "The tumor lysis syndrome",
+   "authors": "Howard SC, Jones DP, Pui CH.",
+   "journal": "N Engl J Med. 2011;364(19):1844-1854",
+   "year": 2011,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Howard+Jones+Pui+tumor+lysis+syndrome+NEJM+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Tumor lysis syndrome: Prevention and treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tumor%20lysis%20syndrome%20treatment"
+  }
+ ]
+}

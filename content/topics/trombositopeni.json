@@ -1,0 +1,245 @@
+{
+ "id": "trombositopeni",
+ "title": "Trombositopeni",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASH 2019 İTP + ASH 2018 HIT",
+ "summary": [
+  "Önce yalancı trombositopeniyi (EDTA kümeleşmesi) periferik yayma veya sitratlı tüple dışla.",
+  "Acil nedenler: TTP/HÜS, DİK, HIT, ilaç, sepsis, lösemi, HELLP.",
+  "İTP: izole trombositopeni; kanama veya < 30.000'de steroid (deksametazon 40 mg/gün 4 gün veya prednizon 1 mg/kg) ± IVIG 1 g/kg.",
+  "Hayatı tehdit eden kanamada: trombosit transfüzyonu + IVIG + yüksek doz steroid ± traneksamik asit.",
+  "HIT: heparini kes, heparin dışı antikoagülan (argatroban, fondaparinuks, DOAK) başla; trombosit verme."
+ ],
+ "sections": [
+  {
+   "key": "hit",
+   "title": "HIT ve 4T skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "4t",
+     "title": "4T skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "t1",
+       "label": "Trombositopeni (2: > %50 düşüş ve nadir ≥ 20.000; 1: %30-50 veya nadir 10-19.000; 0: < %30 veya < 10.000)",
+       "unit": "",
+       "default": 2,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "t2",
+       "label": "Zamanlama (2: heparin sonrası 5-10. gün veya son 30 günde maruziyet ile ≤ 1 gün; 1: > 10. gün veya belirsiz; 0: < 4 gün, yeni maruziyet yok)",
+       "unit": "",
+       "default": 2,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "t3",
+       "label": "Tromboz (2: yeni tromboz, deri nekrozu, sistemik reaksiyon; 1: ilerleyen/tekrarlayan veya şüpheli; 0: yok)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "t4",
+       "label": "Başka neden (2: yok; 1: olası; 0: kesin)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "4T",
+       "expr": "t1 + t2 + t3 + t4",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "0-3 düşük (HIT olasılığı < %5; heparine devam edilebilir); 4-5 orta, 6-8 yüksek: heparini kes, heparin dışı antikoagülan başla, anti-PF4 testi."
+    },
+    {
+     "type": "list",
+     "items": [
+      "HIT'te varfarini trombosit > 150.000 olana kadar başlama (venöz gangren); başlanmışsa K vitamini ver.",
+      "HIT'te trombosit transfüzyonu yalnız kanama veya yüksek riskli girişimde."
+     ],
+     "refs": [
+      "ashhit18",
+      "4t"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "itp",
+   "title": "İTP ve diğer",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "İTP, trombosit ≥ 30.000 ve kanama yok",
+       "Gözlem, hematoloji polikliniği"
+      ],
+      [
+       "İTP, < 30.000 veya mukozal kanama",
+       "Deksametazon 40 mg/gün 4 gün veya prednizon 1 mg/kg"
+      ],
+      [
+       "İTP, hızlı yükselme gerekli",
+       "IVIG 1 g/kg (1-2 gün)"
+      ],
+      [
+       "İTP, hayatı tehdit eden kanama",
+       "Trombosit transfüzyonu + IVIG + metilprednizolon 1 g; TXA"
+      ],
+      [
+       "Çocukta İTP",
+       "Çoğu kendiliğinden düzelir; kanama yoksa gözlem"
+      ]
+     ],
+     "refs": [
+      "ashitp19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "HIT paradoks bir hastalıktır: trombosit düşük olduğu halde asıl risk kanama değil trombozdur; antikor trombositleri aktive eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yalancı trombositopeniyi dışla.",
+      "İTP: steroid ± IVIG.",
+      "HIT: heparini kes, heparin dışı antikoagülan.",
+      "4T ≥ 4 ise test ve tedavi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HIT tipik olarak heparin başladıktan 5-10 gün sonra gelişir.",
+      "İTP bir dışlama tanısıdır; yaymada büyük trombositler.",
+      "HELLP: hemoliz, karaciğer enzim yüksekliği, düşük trombosit."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yeni trombositopenisi olan hastanın ilaç listesini gözden geçir (heparin, vankomisin, linezolid, kinin, valproat).",
+      "İTP hastasına IM enjeksiyon ve NSAİİ önerme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ortopedik cerrahi sonrası enoksaparin alan hasta, 7. gün trombosit 250.000'den 95.000'e düşmüş; sağ bacakta yeni DVT.",
+     "question": "Yaklaşım?",
+     "answer": "4T: 2 + 2 + 2 + 2 = 8 (yüksek). Enoksaparini kes, argatroban veya fondaparinuks başla, anti-PF4 testi; trombosit verme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ashitp19",
+   "title": "American Society of Hematology 2019 guidelines for immune thrombocytopenia",
+   "authors": "Neunert C, et al.",
+   "journal": "Blood Adv. 2019;3(23):3829-3866",
+   "year": 2019,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Neunert+American+Society+of+Hematology+2019+guidelines+immune+thrombocytopenia"
+  },
+  {
+   "id": "ashhit18",
+   "title": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia",
+   "authors": "Cuker A, et al.",
+   "journal": "Blood Adv. 2018;2(22):3360-3392",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cuker+ASH+2018+guidelines+heparin-induced+thrombocytopenia"
+  },
+  {
+   "id": "4t",
+   "title": "Evaluation of pretest clinical score (4 T's) for the diagnosis of heparin-induced thrombocytopenia",
+   "authors": "Lo GK, et al.",
+   "journal": "J Thromb Haemost. 2006;4(4):759-765",
+   "year": 2006,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lo+evaluation+pretest+clinical+score+4+T's+heparin-induced+thrombocytopenia+2006"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with unexplained thrombocytopenia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=thrombocytopenia%20evaluation"
+  }
+ ]
+}

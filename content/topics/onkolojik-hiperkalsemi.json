@@ -1,0 +1,169 @@
+{
+ "id": "onkolojik-hiperkalsemi",
+ "title": "Onkolojik hiperkalsemi",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Endocrine Society 2023",
+ "summary": [
+  "Malignite hastanede hiperkalseminin en sık nedenidir; çoğu PTHrP (humoral), osteolitik metastaz veya kalsitriol aracılı.",
+  "Belirtiler: yorgunluk, konfüzyon, poliüri, dehidratasyon, kabızlık, bulantı, kısa QT.",
+  "Tedavi: IV serum fizyolojik (idrar 100-150 mL/saat), ardından zoledronik asit 4 mg veya denosumab (böbrek yetmezliğinde).",
+  "Kalsitonin 4 U/kg hızlı ama kısa süreli etki eder (ağır hiperkalsemide köprü).",
+  "Furosemid yalnız hacim yüklenmesinde; ayrıntılı hesap için Elektrolit bölümündeki 'Kalsiyum ve magnezyum bozuklukları' konusuna bak."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Etki başlangıcı"
+     ],
+     "rows": [
+      [
+       "Serum fizyolojik",
+       "1-2 L bolus, sonra idrar çıkışına göre",
+       "Saatler"
+      ],
+      [
+       "Kalsitonin",
+       "4 U/kg SC/IM, 12 saatte bir (48 saatten fazla etkisiz)",
+       "4-6 saat"
+      ],
+      [
+       "Zoledronik asit",
+       "4 mg IV 15 dakikada (böbrek fonksiyonuna göre ayar)",
+       "2-4 gün"
+      ],
+      [
+       "Denosumab",
+       "120 mg SC (bifosfonata dirençli veya böbrek yetmezliği)",
+       "Günler"
+      ],
+      [
+       "Glukokortikoid",
+       "Lenfoma veya kalsitriol aracılı hiperkalsemide",
+       "Günler"
+      ]
+     ],
+     "refs": [
+      "escahm23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağır hiperkalsemi ve böbrek yetmezliğinde diyaliz (düşük kalsiyumlu diyalizat).",
+      "Düzeltilmiş Ca = ölçülen Ca + 0,8 × (4 − albümin); mümkünse iyonize kalsiyum."
+     ],
+     "refs": [
+      "escahm23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Malignite hiperkalsemisi kötü prognoz göstergesidir: tanıdan sonraki ortanca sağkalım tarihsel olarak birkaç ay civarındaydı; yeni tedavilerle uzasa da hastayla hedefleri konuşmak gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "SF ile hidrasyon.",
+      "Kalsitonin köprü.",
+      "Zoledronik asit veya denosumab.",
+      "Furosemid rutin değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık mekanizma PTHrP salınımıdır (skuamöz hücreli kanserler).",
+      "Denosumab sonrası hipokalsemi riski."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Konfüzyonla gelen kanser hastasında ilk istenecek tetkiklerden biri kalsiyumdur.",
+      "Kalsiyum içeren sıvılar ve tiazidleri kes."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Akciğer skuamöz hücreli kanseri olan hasta, 3 gündür uykuya meyil; düzeltilmiş Ca 15,2 mg/dL, kreatinin 1,6.",
+     "question": "Tedavi?",
+     "answer": "SF bolus ve idrar çıkışı izlemi, kalsitonin 4 U/kg, zoledronik asit 4 mg (böbreğe göre ayarla) veya denosumab; onkoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "escahm23",
+   "title": "Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline",
+   "authors": "El-Hajj Fuleihan G, et al.",
+   "journal": "J Clin Endocrinol Metab. 2023;108(3):507-528",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=El-Hajj+Fuleihan+treatment+hypercalcemia+malignancy+Endocrine+Society+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hypercalcemia of malignancy: Mechanisms",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypercalcemia%20of%20malignancy%20treatment"
+  }
+ ]
+}

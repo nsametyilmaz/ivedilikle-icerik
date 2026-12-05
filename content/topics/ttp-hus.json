@@ -1,0 +1,223 @@
+{
+ "id": "ttp-hus",
+ "title": "TTP/HUS",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ISTH 2020 TTP kılavuzu + PLASMIC",
+ "summary": [
+  "Trombotik mikroanjiyopati: mikroanjiyopatik hemolitik anemi (şistosit, LDH yüksek, haptoglobin düşük, Coombs negatif) + trombositopeni + organ hasarı.",
+  "TTP (ADAMTS13 < %10): nörolojik bulgular, ateş, böbrek hasarı genellikle hafif; tedavi edilmezse mortalite %90.",
+  "TTP şüphesinde ADAMTS13 sonucunu beklemeden acil plazma değişimi + steroid; kaplasizumab eklenebilir.",
+  "Trombosit transfüzyonu hayatı tehdit eden kanama dışında verilmez.",
+  "HÜS: STEC (çocukta kanlı ishal sonrası) destek tedavisi; atipik HÜS'te ekulizumab."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "PLASMIC skoru",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "plasmic",
+     "title": "PLASMIC skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Trombosit < 30.000",
+       "points": 1
+      },
+      {
+       "label": "Hemoliz (retikülosit > %2,5, haptoglobin saptanamaz veya indirekt bilirubin > 2 mg/dL)",
+       "points": 1
+      },
+      {
+       "label": "Aktif kanser yok",
+       "points": 1
+      },
+      {
+       "label": "Solid organ veya kök hücre nakli yok",
+       "points": 1
+      },
+      {
+       "label": "MCV < 90 fL",
+       "points": 1
+      },
+      {
+       "label": "INR < 1,5",
+       "points": 1
+      },
+      {
+       "label": "Kreatinin < 2,0 mg/dL",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 4,
+       "label": "Düşük olasılık (şiddetli ADAMTS13 eksikliği < %5)",
+       "level": "low"
+      },
+      {
+       "min": 5,
+       "max": 5,
+       "label": "Orta olasılık",
+       "level": "mid"
+      },
+      {
+       "min": 6,
+       "max": 7,
+       "label": "Yüksek olasılık: plazma değişimi",
+       "level": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "TTP (edinsel)",
+       "Plazma değişimi (acil, günlük), metilprednizolon 1 g/gün 3 gün veya prednizon 1 mg/kg, kaplasizumab, rituksimab"
+      ],
+      [
+       "Plazma değişimi hemen yapılamıyorsa",
+       "TDP infüzyonu (köprü)"
+      ],
+      [
+       "STEC-HÜS",
+       "Destek, sıvı, diyaliz; antibiyotik ve antimotilite yok"
+      ],
+      [
+       "Atipik HÜS",
+       "Ekulizumab veya ravulizumab (meningokok aşısı/profilaksi)"
+      ]
+     ],
+     "refs": [
+      "isthttp20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TTP'nin klasik beşlisi (ateş, nörolojik bulgu, böbrek hasarı, MAHA, trombositopeni) hastaların yalnız küçük bir kısmında birlikte görülür; tanı için beşini birden bekleme."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "MAHA + trombositopeni = TMA.",
+      "PLASMIC ≥ 6: plazma değişimi.",
+      "Trombosit verme.",
+      "STEC-HÜS: antibiyotik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TTP'de ADAMTS13 aktivitesi < %10.",
+      "Periferik yaymada şistositler (parçalanmış eritrositler).",
+      "Gebelik, HIV, ilaçlar (kinin, klopidogrel, kalsinörin inhibitörü) TMA tetikleyebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Trombositopeni + anemiyle gelen hastada periferik yaymaya kendin bak veya hematolojiden iste; şistosit tanıyı hızlandırır.",
+      "Plazmaferez merkezini erken ara; transfer gerekebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında kadın, konfüzyon, peteşi; trombosit 12.000, Hb 8, LDH 1400, şistosit bol, INR 1,1, kreatinin 1,3, MCV 88.",
+     "question": "Yaklaşım?",
+     "answer": "PLASMIC 7: TTP yüksek olasılık. Acil plazma değişimi (yoksa TDP), metilprednizolon, kaplasizumab için hematoloji; trombosit transfüzyonu yok; ADAMTS13 örneğini tedavi öncesi al."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "isthttp20",
+   "title": "ISTH guideline for the treatment of thrombotic thrombocytopenic purpura",
+   "authors": "Zheng XL, et al.",
+   "journal": "J Thromb Haemost. 2020;18(10):2496-2502",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zheng+ISTH+guideline+treatment+thrombotic+thrombocytopenic+purpura+2020"
+  },
+  {
+   "id": "plasmic",
+   "title": "Derivation and external validation of the PLASMIC score for rapid assessment of adults with thrombotic microangiopathies",
+   "authors": "Bendapudi PK, et al.",
+   "journal": "Lancet Haematol. 2017;4(4):e157-e164",
+   "year": 2017,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bendapudi+PLASMIC+score+thrombotic+microangiopathies+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnosis of immune TTP",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=thrombotic%20thrombocytopenic%20purpura"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 22,
+ "contentVersion": 23,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1838,79 +1838,144 @@
    "id": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
    "title": "Antikoagülan ilgili kanama ve geri döndürme",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kanamayı majör (hayatı tehdit eden, kritik bölge: kafa içi, perikard, spinal, retroperiton, kompartman) veya majör olmayan diye sınıfla.",
+   "kind": "topic"
   },
   {
    "id": "kan-transfuzyonu-ve-reaksiyonlari",
    "title": "Kan transfüzyonu ve reaksiyonları",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Eritrosit: çoğu stabil hastada Hb < 7 g/dL (kardiyak cerrahi, ortopedi, KVH'de < 7,5-8). Aktif kanama ve şokta Hb'ye değil kliniğe göre.",
+   "kind": "topic"
   },
   {
    "id": "orak-hucre-krizi",
    "title": "Orak hücre krizi",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Vazo-oklüzif ağrı krizi: başvurudan sonra 60 dakika içinde IV veya SC opioid; 15-30 dakikada bir yeniden değerlendir.",
+   "kind": "topic"
   },
   {
    "id": "ttp-hus",
    "title": "TTP/HUS",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Trombotik mikroanjiyopati: mikroanjiyopatik hemolitik anemi (şistosit, LDH yüksek, haptoglobin düşük, Coombs negatif) + trombositopeni + organ hasarı.",
+   "kind": "topic"
   },
   {
    "id": "dic",
-   "title": "DIC",
+   "title": "DİK (dissemine intravasküler koagülasyon)",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "DİK bir hastalık değil, altta yatan hastalığın (sepsis, travma, malignite, obstetrik komplikasyon, ağır pankreatit) sonucudur.",
+   "kind": "topic"
   },
   {
    "id": "trombositopeni",
    "title": "Trombositopeni",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Önce yalancı trombositopeniyi (EDTA kümeleşmesi) periferik yayma veya sitratlı tüple dışla.",
+   "kind": "topic"
   },
   {
    "id": "hemofili",
    "title": "Hemofili",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Hemofili A: faktör VIII, hemofili B: faktör IX eksikliği; ciddi hastalıkta (< %1) kendiliğinden eklem ve kas kanamaları.",
+   "kind": "topic"
   },
   {
    "id": "tumor-lizis-sendromu",
    "title": "Tümör lizis sendromu",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hızlı hücre yıkımı: hiperkalemi, hiperfosfatemi, hiperürisemi, hipokalsemi; AKI, aritmi, nöbet.",
+   "kind": "topic"
   },
   {
    "id": "hiperviskozite",
    "title": "Hiperviskozite",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Nedenler: paraproteinemi (Waldenström makroglobulinemisi, IgM; miyelom), lökostaz (AML'de lökosit > 100.000), polisitemi.",
+   "kind": "topic"
   },
   {
    "id": "vks-sendromu",
-   "title": "VKS sendromu",
+   "title": "Vena kava superior (VKS) sendromu",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "En sık neden malignite (akciğer kanseri, lenfoma); giderek artan bir oranı kateter ve cihaz ilişkili trombozdur.",
+   "kind": "topic"
   },
   {
    "id": "malign-spinal-kord-basisi",
    "title": "Malign spinal kord basısı",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Kanserli hastada yeni sırt ağrısı spinal metastaz kabul edilir, aksi kanıtlanana kadar.",
+   "kind": "topic"
   },
   {
    "id": "onkolojik-hiperkalsemi",
    "title": "Onkolojik hiperkalsemi",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Malignite hastanede hiperkalseminin en sık nedenidir; çoğu PTHrP (humoral), osteolitik metastaz veya kalsitriol aracılı.",
+   "kind": "topic"
   },
   {
    "id": "immunoterapi-yan-etkileri",
-   "title": "Immunoterapi yan etkileri",
+   "title": "İmmünoterapi yan etkileri",
    "chapter": "hematoloji-ve-onkoloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İmmün kontrol noktası inhibitörleri (pembrolizumab, nivolumab, ipilimumab, atezolizumab) her organda otoimmün yan etki (irAE) yapabilir.",
+   "kind": "topic"
   },
   {
    "id": "genel-zehirli-hasta-yaklasimi-ve-toksidromlar",
@@ -4119,6 +4184,97 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-immunoterapi-yan-etkileri-v1",
+   "date": "2026-12-05",
+   "topicId": "immunoterapi-yan-etkileri",
+   "title": "İmmünoterapi yan etkileri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-onkolojik-hiperkalsemi-v1",
+   "date": "2026-12-05",
+   "topicId": "onkolojik-hiperkalsemi",
+   "title": "Onkolojik hiperkalsemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-malign-spinal-kord-basisi-v1",
+   "date": "2026-12-05",
+   "topicId": "malign-spinal-kord-basisi",
+   "title": "Malign spinal kord basısı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-vks-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "vks-sendromu",
+   "title": "Vena kava superior (VKS) sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hiperviskozite-v1",
+   "date": "2026-12-05",
+   "topicId": "hiperviskozite",
+   "title": "Hiperviskozite eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tumor-lizis-sendromu-v1",
+   "date": "2026-12-05",
+   "topicId": "tumor-lizis-sendromu",
+   "title": "Tümör lizis sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hemofili-v1",
+   "date": "2026-12-05",
+   "topicId": "hemofili",
+   "title": "Hemofili eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-trombositopeni-v1",
+   "date": "2026-12-05",
+   "topicId": "trombositopeni",
+   "title": "Trombositopeni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dic-v1",
+   "date": "2026-12-05",
+   "topicId": "dic",
+   "title": "DİK (dissemine intravasküler koagülasyon) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ttp-hus-v1",
+   "date": "2026-12-05",
+   "topicId": "ttp-hus",
+   "title": "TTP/HUS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-orak-hucre-krizi-v1",
+   "date": "2026-12-05",
+   "topicId": "orak-hucre-krizi",
+   "title": "Orak hücre krizi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kan-transfuzyonu-ve-reaksiyonlari-v1",
+   "date": "2026-12-05",
+   "topicId": "kan-transfuzyonu-ve-reaksiyonlari",
+   "title": "Kan transfüzyonu ve reaksiyonları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-antikoagulan-ilgili-kanama-ve-geri-dondurme-v1",
+   "date": "2026-12-05",
+   "topicId": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
+   "title": "Antikoagülan ilgili kanama ve geri döndürme eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-solunum-yolu-viral-enfeksiyonlari-v1",
    "date": "2026-12-05",

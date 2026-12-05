@@ -1,0 +1,228 @@
+{
+ "id": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
+ "title": "Antikoagülan ilgili kanama ve geri döndürme",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACC 2020 uzman uzlaşı yolu",
+ "summary": [
+  "Kanamayı majör (hayatı tehdit eden, kritik bölge: kafa içi, perikard, spinal, retroperiton, kompartman) veya majör olmayan diye sınıfla.",
+  "Son doz saati, böbrek fonksiyonu ve ilaç düzeyi (varsa) karar için önemlidir.",
+  "Varfarin + majör kanama: 4F-PKK (INR'ye göre 25-50 U/kg) + IV K vitamini 10 mg.",
+  "Dabigatran: idarusizumab 5 g IV. Xa inhibitörleri: andeksanet alfa veya 4F-PKK 50 U/kg [T].",
+  "Heparin: protamin (son 2-3 saatteki doz için 1 mg / 100 U); enoksaparin: son 8 saatte 1 mg / 1 mg (kısmi etki)."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Dozlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "pkk",
+     "title": "Varfarin için 4F-PKK dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 80,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "inr",
+       "label": "INR",
+       "unit": "",
+       "default": 4.5,
+       "min": 1.5,
+       "max": 15,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "4F-PKK doz/kg (INR 2-<4: 25, 4-6: 35, > 6: 50 U/kg)",
+       "expr": "inr > 6 ? 50 : (inr >= 4 ? 35 : 25)",
+       "unit": "U/kg",
+       "decimals": 0
+      },
+      {
+       "label": "Toplam 4F-PKK (en çok 100 kg'a göre)",
+       "expr": "(inr > 6 ? 50 : (inr >= 4 ? 35 : 25)) * min(kg, 100)",
+       "unit": "U",
+       "decimals": 0
+      }
+     ],
+     "note": "Alternatif sabit doz: 1000-1500 U (ACC 2020). Her zaman K vitamini 10 mg IV ile birlikte. 30 dakika sonra INR kontrolü."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Geri döndürme",
+      "Ek"
+     ],
+     "rows": [
+      [
+       "Varfarin",
+       "4F-PKK + K vitamini 10 mg IV (yavaş)",
+       "PKK yoksa TDP 10-15 mL/kg (hacim yükü)"
+      ],
+      [
+       "Dabigatran",
+       "İdarusizumab 5 g IV (2 × 2,5 g)",
+       "Yoksa 4F-PKK 50 U/kg; diyaliz edilebilir"
+      ],
+      [
+       "Apiksaban, rivaroksaban, edoksaban",
+       "Andeksanet alfa (varsa) veya 4F-PKK 50 U/kg [T]",
+       "Son 2-4 saatte alındıysa aktif kömür"
+      ],
+      [
+       "Anfraksiyone heparin",
+       "Protamin 1 mg / 100 U (son 2-3 saatteki doz), en çok 50 mg",
+       "Yavaş IV, anafilaksiye dikkat"
+      ],
+      [
+       "Enoksaparin",
+       "Son 8 saatte: 1 mg protamin / 1 mg enoksaparin; 8-12 saat: 0,5 mg / 1 mg",
+       "Yalnız kısmi nötralizasyon"
+      ],
+      [
+       "Antiagregan",
+       "Trombosit transfüzyonu rutin değil (intrakraniyal kanamada zararlı olabilir)",
+       "Desmopressin 0,3 µg/kg düşünülebilir [T]"
+      ],
+      [
+       "Trombolitik",
+       "Kriyopresipitat (fibrinojen > 150-200 mg/dL), traneksamik asit",
+       ""
+      ]
+     ],
+     "refs": [
+      "accbleed20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "genel",
+   "title": "Genel yaklaşım",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Majör olmayan kanamada yerel önlemler (bası, tampon, cerrahi hemostaz) ve antikoagülanın geçici kesilmesi çoğu zaman yeterli.",
+      "Antikoagülanı yeniden başlatma kararını kanama yeri ve tromboz riski birlikte belirler; genellikle yeniden başlamak yararlıdır."
+     ],
+     "refs": [
+      "accbleed20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Varfarin etkisi INR normale dönse de K vitamini verilmezse saatler sonra geri döner (rebound); çünkü PKK'nın yarılanma ömrü varfarinden kısadır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Varfarin: PKK + K vitamini.",
+      "Dabigatran: idarusizumab.",
+      "Xa: andeksanet veya PKK.",
+      "Heparin: protamin.",
+      "Antiagregana trombosit yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "4F-PKK faktör II, VII, IX, X ve protein C, S içerir.",
+      "Protamin enoksaparini yalnız yaklaşık %60 nötralize eder; fondaparinuksu etkilemez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kafa travmalı ve antikoagülan kullanan yaşlıda BT sonucunu beklerken geri döndürme ajanını hazırla.",
+      "Hastanın son antikoagülan dozunun saatini yakınlarından mutlaka öğren."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 kg, varfarin kullanan hasta, GİS kanaması ve şok; INR 4,5.",
+     "question": "Geri döndürme?",
+     "answer": "4F-PKK 35 U/kg = 2800 U + K vitamini 10 mg IV; resüsitasyon, transfüzyon, endoskopi; 30 dakika sonra INR."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "accbleed20",
+   "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+   "authors": "Tomaselli GF, et al.",
+   "journal": "J Am Coll Cardiol. 2020;76(5):594-622",
+   "year": 2020,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of warfarin-associated bleeding or supratherapeutic INR",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=anticoagulant%20reversal%20bleeding"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "vks-sendromu",
+ "title": "Vena kava superior (VKS) sendromu",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Wilson 2007 (NEJM) + derlemeler",
+ "summary": [
+  "En sık neden malignite (akciğer kanseri, lenfoma); giderek artan bir oranı kateter ve cihaz ilişkili trombozdur.",
+  "Belirtiler: yüz ve boyunda ödem, kolda şişlik, göğüs duvarında venöz dolgunluk, dispne, öne eğilince artan baş dolgunluğu.",
+  "Acil olan durumlar: stridor/laringeal ödem ve beyin ödemi (konfüzyon, koma); bunlarda acil endovasküler stent.",
+  "Tanı: kontrastlı toraks BT; doku tanısı olmadan steroid veya radyoterapi verme (lenfoma tanısını bozar).",
+  "Başını yükselt, oksijen; üst ekstremiteden damar yolu ve kontrast vermekten mümkünse kaçın."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Stridor, laringeal ödem, koma",
+       "Havayolu, acil endovasküler stent (girişimsel radyoloji)"
+      ],
+      [
+       "Stabil, tanı yok",
+       "BT + doku tanısı (biyopsi) öncelikli; steroid verme"
+      ],
+      [
+       "Küçük hücreli akciğer kanseri, lenfoma",
+       "Kemoterapi (hızlı yanıt)"
+      ],
+      [
+       "Kateter ilişkili tromboz",
+       "Antikoagülasyon ± kateter çıkarılması, gerekirse trombektomi"
+      ]
+     ],
+     "refs": [
+      "svcnejm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Steroid yalnız steroide duyarlı tümörde (lenfoma, timoma) veya radyoterapi ödeminde; havayolu tehdidinde uzmanla [T].",
+      "Diüretik etkinliği kanıtlanmamıştır."
+     ],
+     "refs": [
+      "svcnejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "VKS sendromunu ilk kez 1757'de William Hunter sifilitik aort anevrizmasına bağlı olarak tanımladı; antibiyotikler öncesi en sık nedenler sifiliz ve tüberkülozdu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Malignite veya kateter.",
+      "Stridor veya beyin ödemi: stent.",
+      "Önce doku tanısı.",
+      "Baş yukarı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "VKS sendromunun en sık nedeni akciğer kanseridir (özellikle küçük hücreli).",
+      "Pemberton bulgusu: kollar başın üstüne kaldırılınca yüzde pletore ve dispne."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kemoterapi portu olan hastada yeni kol ve yüz şişliği: kateter trombozunu düşün.",
+      "Entübasyon gerekirse zor havayolu hazırlığıyla, deneyimli kişi tarafından yap; ödem hızla artabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında sigara içen erkek, 2 haftadır artan yüz ve boyun şişliği, sabahları belirgin; stridor yok, bilinç açık.",
+     "question": "Yaklaşım?",
+     "answer": "Başı yükselt, kontrastlı toraks BT; mediastinal kitle görülürse acil steroid vermeden onkoloji ve göğüs cerrahisi ile biyopsi planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "svcnejm",
+   "title": "Superior vena cava syndrome with malignant causes",
+   "authors": "Wilson LD, Detterbeck FC, Yahalom J.",
+   "journal": "N Engl J Med. 2007;356(18):1862-1869",
+   "year": 2007,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wilson+superior+vena+cava+syndrome+malignant+causes+NEJM+2007"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Malignancy-related superior vena cava syndrome",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=superior%20vena%20cava%20syndrome"
+  }
+ ]
+}

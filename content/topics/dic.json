@@ -1,0 +1,218 @@
+{
+ "id": "dic",
+ "title": "DİK (dissemine intravasküler koagülasyon)",
+ "chapter": "hematoloji-ve-onkoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ISTH 2001 skoru + ISTH 2013 rehberi",
+ "summary": [
+  "DİK bir hastalık değil, altta yatan hastalığın (sepsis, travma, malignite, obstetrik komplikasyon, ağır pankreatit) sonucudur.",
+  "Laboratuvar: trombositopeni, uzamış PT, düşük fibrinojen, yüksek D-dimer; zamanla değişen değerler tek ölçümden değerlidir.",
+  "ISTH skoru ≥ 5 aşikâr DİK.",
+  "Tedavi altta yatan nedeni düzeltmektir; ürün yalnız kanayan veya girişim gereken hastaya.",
+  "Akut promiyelositik lösemide (APL) DİK: hemen ATRA ve hematoloji."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "ISTH skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "isth",
+     "title": "ISTH aşikâr DİK skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "plt",
+       "label": "Trombosit",
+       "unit": "×10³/mm³",
+       "default": 60,
+       "min": 1,
+       "max": 600,
+       "step": 1
+      },
+      {
+       "id": "dd",
+       "label": "D-dimer (0 artmamış, 2 orta artış, 3 belirgin artış)",
+       "unit": "",
+       "default": 3,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "pt",
+       "label": "PT uzaması (normalin üstünde)",
+       "unit": "saniye",
+       "default": 4,
+       "min": 0,
+       "max": 60,
+       "step": 0.5
+      },
+      {
+       "id": "fib",
+       "label": "Fibrinojen",
+       "unit": "g/L",
+       "default": 1.2,
+       "min": 0,
+       "max": 10,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Skor",
+       "expr": "(plt < 50 ? 2 : (plt <= 100 ? 1 : 0)) + dd + (pt > 6 ? 2 : (pt >= 3 ? 1 : 0)) + (fib < 1 ? 1 : 0)",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≥ 5: aşikâr DİK; günlük tekrarla. < 5: aşikâr olmayan DİK olabilir, 1-2 günde tekrarla. Fibrinojen 1 g/L = 100 mg/dL."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Ürün"
+     ],
+     "rows": [
+      [
+       "Kanama + trombosit < 50.000",
+       "Trombosit"
+      ],
+      [
+       "Kanama + uzamış PT/aPTT",
+       "TDP 15-30 mL/kg"
+      ],
+      [
+       "Kanama + fibrinojen < 1,5 g/L",
+       "Kriyopresipitat veya fibrinojen konsantresi"
+      ],
+      [
+       "Trombozun baskın olduğu DİK (purpura fulminans, malignite)",
+       "Profilaktik veya terapötik heparin (uzman)"
+      ]
+     ],
+     "refs": [
+      "isthdic"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Traneksamik asit genellikle DİK'te kontrendikedir (tromboz); APL ve hiperfibrinolitik durumlar istisna olabilir [T]."
+     ],
+     "refs": [
+      "isthdic"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "DİK'in eski adı 'tüketim koagülopatisi'dir: pıhtılaşma faktörleri ve trombositler damar içinde yaygın pıhtılar oluşturarak tükenir, sonuçta hasta hem tromboz hem kanama yaşar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Nedeni tedavi et.",
+      "ISTH ≥ 5.",
+      "Ürün yalnız kanamada.",
+      "APL: hemen ATRA."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "DİK'te fibrinojen düşük, D-dimer yüksek; TTP'de koagülasyon testleri normaldir.",
+      "En sık DİK nedeni sepsistir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Septik hastada trombosit düşüşünü ve PT uzamasını günlük izle; DİK'i erken yakala.",
+      "Yeni tanı lösemide yaygın ekimoz ve kanamada APL'yi düşün; hematoloji ile aynı saatte ATRA başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Septik şokta hasta, venöz yollardan sızıntı; trombosit 38.000, PT 7 sn uzamış, fibrinojen 0,8 g/L, D-dimer belirgin yüksek.",
+     "question": "Skor ve tedavi?",
+     "answer": "ISTH = 2 + 3 + 2 + 1 = 8: aşikâr DİK. Sepsisin kaynak kontrolü ve antibiyotik; kanama varken trombosit, TDP ve kriyopresipitat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "isthdic",
+   "title": "Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH)",
+   "authors": "Taylor FB Jr, et al.",
+   "journal": "Thromb Haemost. 2001;86(5):1327-1330",
+   "year": 2001,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Taylor+towards+definition+scoring+system+disseminated+intravascular+coagulation+ISTH+2001"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Disseminated intravascular coagulation in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=disseminated%20intravascular%20coagulation"
+  }
+ ]
+}
