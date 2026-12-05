@@ -1,0 +1,177 @@
+{
+ "id": "solunum-yolu-viral-enfeksiyonlari",
+ "title": "Solunum yolu viral enfeksiyonları",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IDSA influenza (2019) ve COVID-19 kılavuzları",
+ "summary": [
+  "İnfluenza: yatan, ağır veya yüksek riskli hastada semptom süresine bakmadan oseltamivir 75 mg 2x1, 5 gün.",
+  "COVID-19: oksijen gerektiren yatan hastada deksametazon 6 mg/gün 10 gün; yüksek riskli ayaktan hastada ilk 5 günde nirmatrelvir/ritonavir (ilaç etkileşimlerine dikkat) veya remdesivir 3 gün.",
+  "RSV: yaşlı ve kalp-akciğer hastalarında ağır olabilir; tedavi destekleyici, yaşlılara aşı önerilir.",
+  "Test sonucu tedaviyi değiştirecekse yap (yatış, yüksek risk, enfeksiyon kontrolü).",
+  "Bakteriyel süperenfeksiyonu (özellikle influenza sonrası S. aureus pnömonisi) düşün."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Tedavi özeti",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hastalık",
+      "Kim",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "İnfluenza",
+       "Yatan, ağır, yüksek risk (≥ 65 yaş, gebe, kronik hastalık, < 2 yaş, immünsüpresyon)",
+       "Oseltamivir 75 mg 2x1, 5 gün (böbrek yetmezliğinde azalt); çocukta kiloya göre; alternatif baloksavir tek doz (gebe ve ağır hastada değil)"
+      ],
+      [
+       "COVID-19, ayaktan yüksek risk",
+       "İlk 5 gün",
+       "Nirmatrelvir/ritonavir 5 gün (etkileşim kontrolü) veya remdesivir 3 gün IV"
+      ],
+      [
+       "COVID-19, oksijen gerektiren",
+       "Yatan",
+       "Deksametazon 6 mg 10 gün + remdesivir; ağır inflamasyonda tosilizumab veya barisitinib"
+      ],
+      [
+       "RSV",
+       "Yaşlı, kronik hastalık",
+       "Destek; antiviral rutin değil"
+      ]
+     ],
+     "refs": [
+      "idsaflu19",
+      "idsacovid"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Oksijen ihtiyacı olmayan COVID-19'da deksametazon zarar verebilir.",
+      "Nirmatrelvir/ritonavir: statin, antiaritmik, DOAK, kalsinörin inhibitörü, bazı antipsikotiklerle ciddi etkileşim; Liverpool COVID etkileşim veri tabanına bak.",
+      "Maske ve izolasyon: sağlık çalışanları için cerrahi maske, aerosol oluşturan işlemlerde N95/FFP2."
+     ],
+     "refs": [
+      "idsaflu19",
+      "idsacovid"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1918 influenza pandemisinde ölümlerin büyük kısmı virüsün kendisinden değil, onu izleyen bakteriyel pnömonilerden kaynaklandı; antibiyotik öncesi dönemdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yatan influenza: oseltamivir, süreden bağımsız.",
+      "COVID + oksijen: deksametazon.",
+      "Nirmatrelvir: etkileşim kontrolü.",
+      "Süperenfeksiyonu düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Oseltamivir nöraminidaz inhibitörüdür; baloksavir endonükleaz inhibitörüdür.",
+      "RECOVERY çalışması: oksijen alan COVID-19 hastasında deksametazon mortaliteyi azalttı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Grip mevsiminde yaşlı ve kronik hastada test sonucunu beklemeden oseltamivir başlat.",
+      "Ritonavir içeren ilacı reçete ederken hastanın tüm ilaç listesini al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında KOAH'lı, 4 gündür ateş, öksürük; influenza A pozitif, SpO2 %91, grafide yeni infiltrat.",
+     "question": "Tedavi?",
+     "answer": "Oseltamivir 75 mg 2x1 (süreye bakmadan), bakteriyel süperenfeksiyon için seftriakson ± S. aureus kapsamı (ağırsa), KOAH alevlenme tedavisi, damlacık izolasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsaflu19",
+   "title": "Clinical practice guidelines by the IDSA: 2018 update on diagnosis, treatment, chemoprophylaxis, and institutional outbreak management of seasonal influenza",
+   "authors": "Uyeki TM, et al.",
+   "journal": "Clin Infect Dis. 2019;68(6):e1-e47",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Uyeki+IDSA+2018+update+seasonal+influenza+guideline"
+  },
+  {
+   "id": "idsacovid",
+   "title": "IDSA Guidelines on the Treatment and Management of Patients with COVID-19",
+   "authors": "Infectious Diseases Society of America",
+   "journal": "IDSA",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Seasonal influenza in nonpregnant adults: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=influenza%20treatment%20adults"
+  }
+ ]
+}

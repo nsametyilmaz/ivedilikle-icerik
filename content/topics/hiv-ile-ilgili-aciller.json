@@ -1,0 +1,171 @@
+{
+ "id": "hiv-ile-ilgili-aciller",
+ "title": "HIV ile ilgili aciller",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NIH/CDC/IDSA fırsatçı enfeksiyon kılavuzu",
+ "summary": [
+  "CD4 sayısı riski belirler: < 200 PCP, < 100 toksoplazma ve kriptokok, < 50 CMV ve MAC.",
+  "PCP: subakut nefes darlığı, kuru öksürük, eforla desatürasyon, LDH yüksek; TMP-SMX + (PaO2 < 70 veya A-a > 35 ise) prednizon.",
+  "Halkasal kontrastlanan beyin lezyonu: toksoplazma (veya lenfoma); başağrısı ve ateş: kriptokok menenjiti (açılış basıncı yüksek).",
+  "Yeni HIV tanısı acilde konabilir: test önerisi rutin olmalı; tanı alan hastayı enfeksiyon hastalıklarına yönlendir.",
+  "Antiretroviral ilaçların etkileşimleri sık (özellikle ritonavir/kobisistat ile)."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Fırsatçı enfeksiyonlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hastalık (CD4)",
+      "Bulgu",
+      "Tedavi (özet)"
+     ],
+     "rows": [
+      [
+       "PCP (< 200)",
+       "Subakut dispne, hipoksi, bilateral interstisyel infiltrat, LDH yüksek",
+       "TMP-SMX 15-20 mg/kg/gün (TMP) 3-4 doza, 21 gün; PaO2 < 70: prednizon 40 mg 2x1 5 gün, 40 mg 5 gün, 20 mg 11 gün"
+      ],
+      [
+       "Toksoplazma (< 100)",
+       "Fokal defisit, nöbet, halkasal kontrastlanan lezyonlar",
+       "Pirimetamin + sülfadiazin + folinik asit (alternatif TMP-SMX)"
+      ],
+      [
+       "Kriptokok menenjiti (< 100)",
+       "Baş ağrısı, ateş, yüksek açılış basıncı",
+       "Amfoterisin B (lipozomal) + flusitozin; tekrarlanan LP ile basınç düşürme; ART'yi 4-6 hafta ertele"
+      ],
+      [
+       "CMV retiniti (< 50)",
+       "Görme kaybı, uçuşan cisimler",
+       "Gansiklovir veya valgansiklovir; göz"
+      ],
+      [
+       "Tüberküloz (her düzeyde)",
+       "Ateş, gece terlemesi, atipik grafi",
+       "İzolasyon, balgam ve GeneXpert; 4'lü tedavi"
+      ]
+     ],
+     "refs": [
+      "dhhsoi"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "İmmün yeniden yapılanma sendromu (IRIS): ART başladıktan sonraki haftalarda bilinen enfeksiyonun paradoks kötüleşmesi.",
+      "Abakavir aşırı duyarlılığı (HLA-B*5701): ateş, döküntü, GİS ve solunum belirtileri; ilacı kes ve bir daha verme.",
+      "PCP profilaksisi: CD4 < 200'de TMP-SMX 1x1."
+     ],
+     "refs": [
+      "dhhsoi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Etkin antiretroviral tedaviyle virüsü baskılanmış (saptanamayan düzeyde) kişiler HIV'i cinsel yolla bulaştırmaz: 'Saptanamayan = Bulaştırmayan' (U=U)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "CD4 eşikleri: 200, 100, 50.",
+      "PCP: TMP-SMX + steroid (PaO2 < 70).",
+      "Kriptokok: açılış basıncı.",
+      "ART etkileşimlerini kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "PCP'de pnömotoraks gelişebilir.",
+      "Toksoplazma ile lenfoma ayrımı: tedaviye 2 haftada yanıt, EBV PCR, talyum SPECT.",
+      "Kriptokok antijeni (CrAg) serum ve BOS'ta tanı koydurur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "HIV'li hastaya yeni ilaç yazmadan önce (ör. statin, kortikosteroid, benzodiazepin) etkileşim kontrolü yap (Liverpool HIV etkileşim veri tabanı).",
+      "CD4 sayısı bilinmiyorsa lenfosit sayısı < 1000 düşük CD4'ü düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "34 yaşında, 3 haftadır kuru öksürük ve eforla nefes darlığı; oda havasında PaO2 62, LDH yüksek, grafide bilateral interstisyel infiltrat. Hızlı HIV testi pozitif.",
+     "question": "Tedavi?",
+     "answer": "PCP: TMP-SMX 15-20 mg/kg/gün (TMP) + PaO2 < 70 olduğundan prednizon 40 mg 2x1; tüberküloz için izolasyon ve balgam; enfeksiyon hastalıkları konsültasyonu, CD4 ve viral yük."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dhhsoi",
+   "title": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV",
+   "authors": "NIH/CDC/HIVMA-IDSA",
+   "journal": "clinicalinfo.hiv.gov",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the HIV-infected patient in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=HIV%20emergency%20department%20opportunistic%20infections"
+  }
+ ]
+}

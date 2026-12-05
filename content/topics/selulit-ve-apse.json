@@ -1,0 +1,183 @@
+{
+ "id": "selulit-ve-apse",
+ "title": "Selülit ve apse",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IDSA 2014 + WSES 2022 deri ve yumuşak doku enfeksiyonu",
+ "summary": [
+  "Pürülan olmayan selülit (çoğunlukla streptokok): sefaleksin veya sefazolin; tedavi süresi 5 gün (yanıt yoksa uzat).",
+  "Apse: insizyon ve drenaj esastır; küçük-orta apsede TMP-SMX veya klindamisin eklemek iyileşmeyi artırır.",
+  "MRSA riski (önceki MRSA, IV ilaç kullanımı, pürülan lezyon): TMP-SMX, doksisiklin, klindamisin; ağırda vankomisin.",
+  "Ultrason selülit ile apseyi ayırmada muayeneden daha iyidir.",
+  "Muayeneyle orantısız ağrı, hızlı yayılım, büller, krepitasyon, sistemik toksisite: nekrotizan enfeksiyon."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi (erişkin)"
+     ],
+     "rows": [
+      [
+       "Pürülan olmayan selülit, hafif",
+       "Sefaleksin 500 mg 4x1 veya amoksisilin-klavulanat; 5 gün"
+      ],
+      [
+       "Pürülan olmayan selülit, sistemik bulgu",
+       "Sefazolin 1-2 g IV 8 saatte bir; MRSA riski varsa vankomisin eklenir"
+      ],
+      [
+       "Apse, basit",
+       "İnsizyon ve drenaj ± TMP-SMX 160/800 mg 2x1 (veya klindamisin 300 mg 3x1), 5-7 gün"
+      ],
+      [
+       "Apse + sistemik bulgu, immünsüpresyon, büyük veya çoklu lezyon",
+       "Drenaj + antibiyotik (MRSA kapsayan)"
+      ],
+      [
+       "Ağır, sepsis",
+       "Vankomisin + piperasilin-tazobaktam; nekrotizan şüphede cerrahi"
+      ],
+      [
+       "Hayvan ısırığı ile ilişkili",
+       "Amoksisilin-klavulanat (Pasteurella)"
+      ],
+      [
+       "Tatlı su veya tuzlu su teması",
+       "Aeromonas (doksisiklin + siprofloksasin), Vibrio vulnificus (doksisiklin + seftriakson)"
+      ]
+     ],
+     "refs": [
+      "idsassti14",
+      "wsesssti22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Selülitin sınırlarını kalemle işaretle; ilk 24-48 saatte hafif ilerleme beklenebilir.",
+      "Ekstremiteyi elevasyona al; tinea pedis, ödem ve venöz yetmezliği tedavi et (tekrarı azaltır).",
+      "İki taraflı 'selülit' çoğunlukla staz dermatiti veya lipodermatoskleroz olur; ateş yoksa antibiyotikten önce düşün."
+     ],
+     "refs": [
+      "idsassti14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İki taraflı bacak kızarıklığı nadiren selülittir; çalışmalarda selülit tanısıyla yatırılan hastaların yaklaşık üçte birinin aslında 'yalancı selülit' (staz dermatiti, kontakt dermatit, gut) olduğu bulundu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Pürülan değil: streptokok, sefaleksin.",
+      "Apse: drenaj + TMP-SMX.",
+      "5 gün çoğu zaman yeterli.",
+      "Ultrasonla apse ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Erizipel: üst dermis ve lenfatik, keskin sınırlı, yükseltili; çoğunlukla A grubu streptokok.",
+      "Orbital selülit ile preseptal selülit ayrımı: göz hareketlerinde ağrı veya kısıtlılık, proptozis = orbital (BT, IV antibiyotik)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Drenaj sonrası kaviteyi tamponla doldurmak rutin olarak gerekmez; ılık kompres ve 48 saatte kontrol yeterli.",
+      "Diyabetik hastada ayak selülitinde kemik tutulumunu (probe-to-bone) ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında, uylukta 4 cm, fluktuan, kızarık şişlik; ateş yok. Ultrasonda sıvı koleksiyonu.",
+     "question": "Tedavi?",
+     "answer": "İnsizyon ve drenaj, TMP-SMX 160/800 mg 2x1 5-7 gün, ılık kompres, 48 saat sonra kontrol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsassti14",
+   "title": "Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the IDSA",
+   "authors": "Stevens DL, et al.",
+   "journal": "Clin Infect Dis. 2014;59(2):e10-e52",
+   "year": 2014,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+practice+guidelines+skin+soft+tissue+infections+2014+update+IDSA"
+  },
+  {
+   "id": "wsesssti22",
+   "title": "WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections",
+   "authors": "Sartelli M, et al.",
+   "journal": "World J Emerg Surg. 2022;17:3",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sartelli+global+clinical+pathways+skin+soft+tissue+infections+WSES+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute cellulitis and erysipelas in adults: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cellulitis%20treatment%20adults"
+  }
+ ]
+}

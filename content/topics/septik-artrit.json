@@ -1,0 +1,232 @@
+{
+ "id": "septik-artrit",
+ "title": "Septik artrit",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler + Kocher kriterleri",
+ "summary": [
+  "Akut sıcak, şiş, ağrılı eklem septik artrit dışlanana kadar ortopedik acildir.",
+  "Antibiyotikten önce artrosentez: hücre sayımı, Gram boyama, kültür, kristal.",
+  "Sinovyal lökosit > 50.000/mm³ septik artriti destekler; daha düşük değer dışlamaz. Kristal varlığı enfeksiyonu dışlamaz.",
+  "Ampirik: vankomisin + seftriakson (gonokok ve gram negatif kapsar); cerrahi veya artroskopik drenaj.",
+  "Çocukta kalça ağrısı: Kocher kriterleri septik artriti geçici sinovitten ayırmaya yardımcı."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sinovyal lökosit (/mm³)",
+      "Yorum"
+     ],
+     "rows": [
+      [
+       "< 2000",
+       "Non-inflamatuvar"
+      ],
+      [
+       "2000-50.000",
+       "İnflamatuvar (kristal, romatoid); septik dışlanmaz"
+      ],
+      [
+       "> 50.000",
+       "Septik artrit olasılığı yüksek (LR yaklaşık 4-7)"
+      ],
+      [
+       "> 100.000",
+       "Septik artrit olasılığı çok yüksek"
+      ]
+     ],
+     "refs": [
+      "septikart"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "kocher",
+     "title": "Kocher kriterleri (çocuk, kalça)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yük verememe",
+       "points": 1
+      },
+      {
+       "label": "Ateş > 38,5 °C",
+       "points": 1
+      },
+      {
+       "label": "Sedimentasyon > 40 mm/saat",
+       "points": 1
+      },
+      {
+       "label": "Lökosit > 12.000/mm³",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Septik artrit olasılığı < %1",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 1,
+       "label": "Yaklaşık %3",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "max": 2,
+       "label": "Yaklaşık %40",
+       "level": "mid",
+       "note": "Ultrason ve aspirasyon düşün"
+      },
+      {
+       "min": 3,
+       "max": 4,
+       "label": "%93-99",
+       "level": "high",
+       "note": "Aspirasyon ve ortopedi"
+      }
+     ],
+     "note": "CRP > 2 mg/dL eklenmesi (Caird) ayırt ediciliği artırır. Validasyon çalışmalarında oranlar daha düşük bulundu."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kan kültürü + artrosentez sonrası hemen ampirik antibiyotik: vankomisin 15-20 mg/kg + seftriakson 2 g/gün.",
+      "Genç cinsel aktif hastada gonokok (göçmen poliartralji, tenosinovit, püstüler döküntü): seftriakson 1 g/gün.",
+      "Eklem drenajı: tekrarlanan iğne aspirasyonu, artroskopi veya açık drenaj (ortopedi).",
+      "Protez eklem: ortopediye danışmadan antibiyotik başlama (stabil hastada), kültür önemli."
+     ],
+     "refs": [
+      "septikart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Septik artritte kristal saptanması enfeksiyonu dışlamaz; gut ve enfeksiyon birlikte görülebilir, bu yüzden kültür her zaman gönderilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Antibiyotikten önce artrosentez.",
+      "> 50.000 septik düşündürür.",
+      "Vankomisin + seftriakson.",
+      "Drenaj şart."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık etken S. aureus; genç cinsel aktif erişkinde N. gonorrhoeae.",
+      "Orak hücrede Salmonella osteomiyeliti ve septik artriti.",
+      "Çocukta septik kalça acil cerrahi drenaj gerektirir (avasküler nekroz riski)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Selülit üzerinden eklem ponksiyonu yapma; farklı giriş yeri seç.",
+      "Ponksiyon sıvısını kan kültür şişesine de inokule et; üreme oranı artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında, diyabetik, sağ dizde 2 gündür şişlik, ateş 38,4. Artrosentezde lökosit 85.000, Gram boyamada gram pozitif kok.",
+     "question": "Tedavi?",
+     "answer": "Septik artrit: kan kültürü, vankomisin + seftriakson, ortopedi ile acil drenaj (artroskopik veya tekrarlanan aspirasyon)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "septikart",
+   "title": "Septic arthritis of native joints",
+   "authors": "Ross JJ.",
+   "journal": "Infect Dis Clin North Am. 2017;31(2):203-218",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ross+septic+arthritis+of+native+joints+Infect+Dis+Clin+North+Am+2017"
+  },
+  {
+   "id": "kocher",
+   "title": "Differentiating between septic arthritis and transient synovitis of the hip in children (Kocher kriterleri)",
+   "authors": "Kocher MS, et al.",
+   "journal": "J Bone Joint Surg Am. 1999;81(12):1662-1670",
+   "year": 1999,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kocher+differentiating+septic+arthritis+transient+synovitis+hip+children+1999"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Septic arthritis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=septic%20arthritis%20adults"
+  }
+ ]
+}

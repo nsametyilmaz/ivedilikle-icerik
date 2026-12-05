@@ -1,0 +1,192 @@
+{
+ "id": "seyahat-donusu-ates",
+ "title": "Seyahat dönüşü ateş",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC Yellow Book 2026",
+ "summary": [
+  "İlk soru: sıtma olabilir mi? Endemik bölgeden dönen her ateşli hastada sıtma dışlanana kadar test et.",
+  "Öykü: nereye, ne zaman (kuluçka), ne yaptı (tatlı su, hayvan, böcek ısırığı, cinsel temas, çiğ gıda), aşı ve profilaksi.",
+  "Viral hemorajik ateş riski (Ebola, Marburg, Lassa; son 21 gün içinde temas): hemen izolasyon ve halk sağlığına bildirim.",
+  "Sık nedenler: sıtma, dang, tifo, riketsiyoz, chikungunya, influenza ve COVID-19, seyahatçi ishali.",
+  "Dang şüphesinde NSAİİ ve aspirin verme (kanama riski)."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Bölgeye ve kuluçkaya göre",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Öncelikli düşün"
+     ],
+     "rows": [
+      [
+       "Sahra altı Afrika",
+       "Sıtma (falciparum), riketsiyoz (Afrika kene ısırığı ateşi), şistozomiyaz (Katayama), tifo"
+      ],
+      [
+       "Güney ve Güneydoğu Asya",
+       "Dang, tifo/paratifo, sıtma, chikungunya, leptospiroz, Japon ensefaliti"
+      ],
+      [
+       "Latin Amerika",
+       "Dang, chikungunya, Zika, sıtma, leptospiroz"
+      ],
+      [
+       "Orta Doğu ve Arap Yarımadası",
+       "Bruselloz, MERS (deve teması, hacı-umre), tifo"
+      ]
+     ],
+     "refs": [
+      "yellow26"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kuluçka",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "< 10 gün",
+       "Dang, chikungunya, influenza, riketsiyoz, VHF (2-21 gün)"
+      ],
+      [
+       "10-21 gün",
+       "Sıtma (falciparum), tifo, leptospiroz"
+      ],
+      [
+       "> 21 gün",
+       "Sıtma (vivax/ovale), tüberküloz, hepatit, amip apsesi, bruselloz"
+      ]
+     ],
+     "refs": [
+      "yellow26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dang",
+   "title": "Dang ve tifo (özet)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dang uyarı belirtileri: karın ağrısı, sürekli kusma, sıvı birikimi, mukozal kanama, letarji, karaciğer büyümesi, hematokrit artışı ile trombosit düşüşü; ateş düşerken kritik faz.",
+      "Dang tedavisi destekleyici: parasetamol, sıvı (plazma kaçağına göre dikkatli), NSAİİ yok.",
+      "Tifo: kademeli artan ateş, karın ağrısı, göreceli bradikardi, gül lekeleri; kan kültürü; seftriakson veya azitromisin (kinolon direnci yaygın)."
+     ],
+     "refs": [
+      "yellow26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dang dört serotipe sahiptir; bir serotiple enfekte olan kişi farklı bir serotiple yeniden enfekte olursa antikor bağımlı güçlenme nedeniyle ağır dang riski artar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce sıtma.",
+      "Kuluçkaya göre düşün.",
+      "VHF riskinde izolasyon.",
+      "Dangda NSAİİ yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Eozinofili + seyahat: helmint (şistozomiyaz, strongiloidiaz).",
+      "MERS: Arap Yarımadası, deve teması, ağır pnömoni.",
+      "Göreceli bradikardi (Faget bulgusu): tifo, legionella, sarı humma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hacı ve umreden dönen hastalarda solunum yolu enfeksiyonu salgınlarını (influenza, meningokok, MERS) düşün ve maske kullan.",
+      "Seyahat öncesi alınan sıtma profilaksisi sıtmayı tamamen dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Tayland'dan 5 gün önce dönen 28 yaşında kadın, ateş, retroorbital ağrı, döküntü, trombosit 85.000. Sıtma testleri negatif.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Dang olası (NS1 antijeni veya PCR). Parasetamol, oral sıvı, NSAİİ yok; uyarı belirtileri ve trombosit-hematokrit izlemi; uyarı belirtisi varsa yatış."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "yellow26",
+   "title": "CDC Yellow Book: Health Information for International Travel",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC, 2026",
+   "year": 2026,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/yellow-book/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Fever in the returning traveler",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=fever%20returning%20traveler"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "mesleki-kan-temasi-pep",
+ "title": "Mesleki kan teması (PEP)",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC mesleki maruziyet (2013) ve temas sonrası profilaksi (2025) kılavuzları",
+ "summary": [
+  "Hemen yarayı sabunlu suyla yıka, mukozayı bol suyla irrigasyon yap; yarayı sıkma, çamaşır suyu veya dezenfektan uygulama.",
+  "Kaynak hastadan onam alarak hızlı HIV, HBsAg ve anti-HCV testi iste.",
+  "HIV PEP mümkünse 2 saat içinde, en geç 72 saatte başla; 28 gün: tercih edilen rejim integraz inhibitörü bazlı (ör. bictegravir/emtrisitabin/tenofovir alafenamid veya dolutegravir + tenofovir/emtrisitabin) [T: Türkiye'de bulunabilirlik].",
+  "HBV: aşısız veya yanıtsız çalışanda kaynak HBsAg pozitif veya bilinmiyorsa HBİG + aşı; aşılı ve anti-HBs ≥ 10 mIU/mL ise işlem yok.",
+  "HCV için profilaksi yok; erken HCV RNA ile takip ve gerekirse tedavi."
+ ],
+ "sections": [
+  {
+   "key": "risk",
+   "title": "Risk ve takip",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Virüs",
+      "Perkütan bulaş riski (yaklaşık)",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "HIV",
+       "%0,3 (mukoza %0,09)",
+       "PEP 28 gün; HIV testi başlangıç, 6. hafta ve 4. ay (4. kuşak test)"
+      ],
+      [
+       "HBV",
+       "%6-30 (HBeAg durumuna göre)",
+       "Aşı durumuna göre HBİG ± aşı"
+      ],
+      [
+       "HCV",
+       "Yaklaşık %0,2-1,8",
+       "Başlangıç anti-HCV; 3-6 haftada HCV RNA; pozitifse tedavi"
+      ]
+     ],
+     "refs": [
+      "cdcopep",
+      "cdchbv13"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "PEP öncesi: gebelik testi, kreatinin, karaciğer testleri; ilaç etkileşimi kontrolü.",
+      "Kaynak HIV negatif çıkarsa (ve akut HIV belirtisi yoksa) PEP kesilir.",
+      "Kaynak HIV pozitif ve viral yükü saptanamıyorsa da PEP önerilir (bulaş riski çok düşük ama sıfır değil; uzman görüşü).",
+      "Mesleki temas olayını iş sağlığı birimine bildir; kayıt tutulması yasal haktır."
+     ],
+     "refs": [
+      "cdcopep",
+      "cdcnpep25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Mesleki HIV bulaşı belgelenmiş vaka sayısı PEP ve güvenli iğne uygulamalarının yaygınlaşmasından sonra dramatik biçimde azaldı; ABD'de 1999'dan sonra doğrulanmış yalnız bir vaka bildirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yıka, sıkma.",
+      "Kaynak testleri hızlı.",
+      "HIV PEP 2 saat içinde, en geç 72 saat, 28 gün.",
+      "HBV: aşı durumuna bak.",
+      "HCV: takip."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En yüksek bulaş riski içi boş, kanlı iğne batmasıdır.",
+      "HBV, HIV ve HCV arasında en bulaşıcı olanı HBV'dir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Gece nöbetinde PEP ilacına ulaşma yolunu (eczane, enfeksiyon kliniği) önceden öğren; ilk dozu geciktirme.",
+      "Çalışanın aşı kartında anti-HBs düzeyi yazıyorsa test beklemeden kararı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hemşire, HIV durumu bilinmeyen hastaya kullanılan içi boş iğneyle derin batma yaşamış; hemşire aşılı, anti-HBs 120 mIU/mL. Kaynak hastanın hızlı HIV testi pozitif.",
+     "question": "Yaklaşım?",
+     "answer": "Yarayı yıka; HIV PEP hemen başla (28 gün, integraz inhibitörü bazlı), gebelik testi ve başlangıç testleri; HBV için işlem yok (anti-HBs ≥ 10); kaynak ve çalışan için HCV testi; takip 6. hafta ve 4. ay."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdcopep",
+   "title": "Updated US Public Health Service guidelines for the management of occupational exposures to HIV and recommendations for postexposure prophylaxis",
+   "authors": "Kuhar DT, et al.",
+   "journal": "Infect Control Hosp Epidemiol. 2013;34(9):875-892",
+   "year": 2013,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kuhar+updated+US+Public+Health+Service+guidelines+occupational+exposures+HIV+postexposure+prophylaxis"
+  },
+  {
+   "id": "cdcnpep25",
+   "title": "Antiretroviral postexposure prophylaxis after sexual, injection drug use, or other nonoccupational exposure to HIV: CDC recommendations, United States, 2025",
+   "authors": "Tanner MR, et al.",
+   "journal": "MMWR Recomm Rep. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CDC+2025+nonoccupational+postexposure+prophylaxis+HIV+recommendations+MMWR"
+  },
+  {
+   "id": "cdchbv13",
+   "title": "CDC guidance for evaluating health-care personnel for hepatitis B virus protection and for administering postexposure management",
+   "authors": "Schillie S, et al.",
+   "journal": "MMWR Recomm Rep. 2013;62(RR-10):1-19",
+   "year": 2013,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schillie+CDC+guidance+health-care+personnel+hepatitis+B+postexposure+management+2013"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of health care personnel exposed to HIV",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=occupational%20HIV%20exposure%20PEP"
+  }
+ ]
+}

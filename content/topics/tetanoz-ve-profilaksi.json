@@ -1,0 +1,169 @@
+{
+ "id": "tetanoz-ve-profilaksi",
+ "title": "Tetanoz ve profilaksi",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC yara profilaksisi",
+ "summary": [
+  "Her yarada aşı öyküsünü ve yaranın türünü (temiz-küçük veya kirli-büyük) değerlendir.",
+  "Temiz küçük yara: son dozdan 10 yıl geçtiyse Td; aşı < 3 doz veya bilinmiyorsa Td.",
+  "Kirli veya büyük yara: son dozdan 5 yıl geçtiyse Td; aşı < 3 doz veya bilinmiyorsa Td + TİG 250 IU (farklı bölgeye).",
+  "Tetanoz hastalığı: trismus, risus sardonicus, opistotonus, uyaranla tetiklenen ağrılı spazmlar; bilinç açık.",
+  "Hastalık tedavisi: TİG, yara debridmanı, metronidazol, benzodiazepin ve magnezyumla spazm kontrolü, havayolu, yoğun bakım; iyileşince aşı serisi."
+ ],
+ "sections": [
+  {
+   "key": "profilaksi",
+   "title": "Profilaksi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Aşı öyküsü",
+      "Temiz küçük yara",
+      "Kirli/büyük yara"
+     ],
+     "rows": [
+      [
+       "Bilinmiyor veya < 3 doz",
+       "Td",
+       "Td + TİG 250 IU"
+      ],
+      [
+       "≥ 3 doz",
+       "Son doz > 10 yıl ise Td",
+       "Son doz > 5 yıl ise Td"
+      ]
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ayrıntılı doz ve uygulama bilgisi için İlaçlar sekmesinde 'Tetanoz aşısı (Td) ve tetanoz immünoglobulini (TİG)'."
+    }
+   ]
+  },
+  {
+   "key": "hastalik",
+   "title": "Tetanoz hastalığı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kuluçka 3-21 gün (genellikle 8); yara kaynak bulunamayabilir.",
+      "Tanı kliniktir; spatula testi: farinkse dokununca öğürme yerine dişlerle ısırma.",
+      "TİG 500 IU IM (3000-6000 IU da kullanılır) [T]; metronidazol 500 mg IV 6-8 saatte bir; debridman.",
+      "Spazm: benzodiazepin (yüksek doz), magnezyum sülfat, gerekirse nöromüsküler blokaj ve ventilasyon; sessiz ve karanlık oda.",
+      "Otonom disfonksiyon (labil KB, taşikardi, aritmi): magnezyum, kısa etkili ajanlar.",
+      "Hastalık bağışıklık bırakmaz: aşı serisi başlanır."
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tetanoz toksini o kadar güçlüdür ki hastalığa yol açan miktar bağışıklık yanıtı oluşturmaya yetmez; bu yüzden tetanoz geçiren kişi de aşılanmalıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Temiz: 10 yıl; kirli: 5 yıl.",
+      "< 3 doz + kirli: Td + TİG.",
+      "Hastalıkta TİG + metronidazol + spazm kontrolü.",
+      "İyileşince aşı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tetanoz toksini inhibitör nöronlarda GABA ve glisin salınımını engeller.",
+      "Neonatal tetanoz göbek bakımının kötü olduğu ve annenin aşısız olduğu yerlerde görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aşı kartı olmayan yaşlı hastayı 'aşısız' kabul et; çoğu Türkiye'de yaşlı erişkin seriyi tamamlamamıştır.",
+      "Td'yi uygularken aile hekimine 1. ay ve 6-12. ay dozları için yönlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında, 10 gün önce bahçede ayağına diken batmış; şimdi çene açamama ve boyunda kasılmalar.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Tetanoz: sessiz ortam, havayolu hazırlığı, TİG IM, metronidazol, yara debridmanı, benzodiazepin ve magnezyum, yoğun bakım; iyileşince Td serisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdctet",
+   "title": "Tetanus: clinical care and wound management (prophylaxis)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC",
+   "year": 2024,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/tetanus/hcp/clinical-care/index.html"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Tetanus",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tetanus%20treatment"
+  }
+ ]
+}

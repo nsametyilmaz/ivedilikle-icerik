@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 21,
+ "contentVersion": 22,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1706,61 +1706,111 @@
    "id": "selulit-ve-apse",
    "title": "Selülit ve apse",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Pürülan olmayan selülit (çoğunlukla streptokok): sefaleksin veya sefazolin; tedavi süresi 5 gün (yanıt yoksa uzat).",
+   "kind": "topic"
   },
   {
    "id": "septik-artrit",
    "title": "Septik artrit",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Akut sıcak, şiş, ağrılı eklem septik artrit dışlanana kadar ortopedik acildir.",
+   "kind": "topic"
   },
   {
    "id": "osteomiyelit",
    "title": "Osteomiyelit",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Diyabetik ayak: kemiğe ulaşan yara (probe-to-bone pozitif), sedimentasyon > 70 mm/saat, kemik görünen ülser osteomiyelit düşündürür.",
+   "kind": "topic"
   },
   {
    "id": "hiv-ile-ilgili-aciller",
    "title": "HIV ile ilgili aciller",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "CD4 sayısı riski belirler: < 200 PCP, < 100 toksoplazma ve kriptokok, < 50 CMV ve MAC.",
+   "kind": "topic"
   },
   {
    "id": "sitma",
    "title": "Sıtma",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Son 1 yıl içinde (falciparum için çoğunlukla 1 ay) endemik bölgeye seyahat eden her ateşli hastada sıtmayı düşün.",
+   "kind": "topic"
   },
   {
    "id": "tetanoz-ve-profilaksi",
    "title": "Tetanoz ve profilaksi",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Her yarada aşı öyküsünü ve yaranın türünü (temiz-küçük veya kirli-büyük) değerlendir.",
+   "kind": "topic"
   },
   {
    "id": "kuduz-profilaksisi",
    "title": "Kuduz profilaksisi",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yara bakımı ilk ve en önemli adım: sabunlu suyla en az 15 dakika yıka, sonra antiseptik uygula.",
+   "kind": "topic"
   },
   {
    "id": "mesleki-kan-temasi-pep",
    "title": "Mesleki kan teması (PEP)",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hemen yarayı sabunlu suyla yıka, mukozayı bol suyla irrigasyon yap; yarayı sıkma, çamaşır suyu veya dezenfektan uygulama.",
+   "kind": "topic"
   },
   {
    "id": "seyahat-donusu-ates",
    "title": "Seyahat dönüşü ateş",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "İlk soru: sıtma olabilir mi? Endemik bölgeden dönen her ateşli hastada sıtma dışlanana kadar test et.",
+   "kind": "topic"
   },
   {
    "id": "kkka-ve-zoonozlar",
    "title": "KKKA ve zoonozlar",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "KKKA: Türkiye'de endemik (özellikle İç ve Doğu Karadeniz, İç Anadolu; Nisan-Eylül); kene ısırığı veya hasta hayvan ve insan kanı-vücut sıvısıyla temas.",
+   "kind": "topic"
   },
   {
    "id": "toksik-sok-sendromu",
@@ -1777,7 +1827,12 @@
    "id": "solunum-yolu-viral-enfeksiyonlari",
    "title": "Solunum yolu viral enfeksiyonları",
    "chapter": "enfeksiyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İnfluenza: yatan, ağır veya yüksek riskli hastada semptom süresine bakmadan oseltamivir 75 mg 2x1, 5 gün.",
+   "kind": "topic"
   },
   {
    "id": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
@@ -4064,6 +4119,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-solunum-yolu-viral-enfeksiyonlari-v1",
+   "date": "2026-12-05",
+   "topicId": "solunum-yolu-viral-enfeksiyonlari",
+   "title": "Solunum yolu viral enfeksiyonları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kkka-ve-zoonozlar-v1",
+   "date": "2026-12-05",
+   "topicId": "kkka-ve-zoonozlar",
+   "title": "KKKA ve zoonozlar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-seyahat-donusu-ates-v1",
+   "date": "2026-12-05",
+   "topicId": "seyahat-donusu-ates",
+   "title": "Seyahat dönüşü ateş eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-mesleki-kan-temasi-pep-v1",
+   "date": "2026-12-05",
+   "topicId": "mesleki-kan-temasi-pep",
+   "title": "Mesleki kan teması (PEP) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kuduz-profilaksisi-v1",
+   "date": "2026-12-05",
+   "topicId": "kuduz-profilaksisi",
+   "title": "Kuduz profilaksisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tetanoz-ve-profilaksi-v1",
+   "date": "2026-12-05",
+   "topicId": "tetanoz-ve-profilaksi",
+   "title": "Tetanoz ve profilaksi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sitma-v1",
+   "date": "2026-12-05",
+   "topicId": "sitma",
+   "title": "Sıtma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hiv-ile-ilgili-aciller-v1",
+   "date": "2026-12-05",
+   "topicId": "hiv-ile-ilgili-aciller",
+   "title": "HIV ile ilgili aciller eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-osteomiyelit-v1",
+   "date": "2026-12-05",
+   "topicId": "osteomiyelit",
+   "title": "Osteomiyelit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-septik-artrit-v1",
+   "date": "2026-12-05",
+   "topicId": "septik-artrit",
+   "title": "Septik artrit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-selulit-ve-apse-v1",
+   "date": "2026-12-05",
+   "topicId": "selulit-ve-apse",
+   "title": "Selülit ve apse eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-oglisemik-dka-sglt2-v1",
    "date": "2026-12-05",

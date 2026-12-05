@@ -1,0 +1,168 @@
+{
+ "id": "kuduz-profilaksisi",
+ "title": "Kuduz profilaksisi",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Sağlık Bakanlığı Kuduz Profilaksi Rehberi 2019",
+ "summary": [
+  "Yara bakımı ilk ve en önemli adım: sabunlu suyla en az 15 dakika yıka, sonra antiseptik uygula.",
+  "Kategori I (dokunma, sağlam derinin yalanması): profilaksi yok. Kategori II (kanamasız sıyrık): aşı. Kategori III (deriyi delen ısırık, mukoza teması, baş-boyun, parmak uçları): aşı + kuduz immünoglobulini.",
+  "Aşı şeması: 0, 3, 7 ve 14-28. günlerde IM (deltoid; küçük çocukta uyluk); alternatif 0. gün 2 doz, 7 ve 21. gün birer doz.",
+  "Sağlıklı ve gözlenebilen kedi-köpek 10 gün izlenir; hayvan sağlıklı kalırsa aşı kesilir.",
+  "Türkiye verilerine göre kemirgen ve kümes hayvanı temasında profilaksi gerekmez; yarasa temasında il kuduz merkezine danış."
+ ],
+ "sections": [
+  {
+   "key": "kategori",
+   "title": "Temas kategorileri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kategori",
+      "Temas",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "I",
+       "Dokunma, besleme, sağlam derinin yalanması",
+       "Profilaksi yok"
+      ],
+      [
+       "II",
+       "Kanamasız tırmalama veya sıyrık",
+       "Yara bakımı + aşı"
+      ],
+      [
+       "III",
+       "Deriyi delen ısırık, mukozada salya, baş-boyun ve parmak uçları",
+       "Yara bakımı + aşı + KİG"
+      ],
+      [
+       "IV (Türkiye)",
+       "Kuduz riski olan yabani hayvan",
+       "Gözlem beklemeden aşı ± KİG"
+      ]
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "KİG: insan kaynaklı 20 IU/kg, at kaynaklı 40 IU/kg; mümkün olanın tamamı yara içine ve çevresine, kalanı uzak bir bölgeye IM; ilk aşıdan sonraki 7 gün içinde.",
+      "Önceden tam aşılı kişi: 0 ve 3. gün aşı, KİG yok.",
+      "Yara mümkünse dikilmez; gerekirse KİG uygulandıktan sonra gevşek dikiş.",
+      "Tetanoz profilaksisi ve gerekirse antibiyotik (amoksisilin-klavulanat).",
+      "Ayrıntılı doz hesabı: İlaçlar sekmesinde 'Kuduz aşısı ve kuduz immünoglobulini'."
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de her yıl yüz binlerce kişi riskli temas nedeniyle kuduz profilaksisi alır; insan kuduz vakaları ise çok nadirdir. Bu tablo profilaksinin etkinliğini gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "15 dakika yıka.",
+      "Kat. II aşı, kat. III aşı + KİG.",
+      "0-3-7-14/28.",
+      "Kedi-köpek 10 gün gözlem."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kuduz virüsü periferik sinirlerle MSS'ye ilerler; baş-boyun ısırıklarında kuluçka kısa.",
+      "KİG ilk aşı dozundan 7 gün sonra verilmez.",
+      "Hidrofobi ve aerofobi ensefalitik kuduzun klasik bulgularıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastayı ilçe veya il kuduz aşı merkezine yönlendirirken aşı kartını doldur ve sonraki dozların tarihlerini yaz.",
+      "Hayvanın sahibini ve gözlem olanağını kayda geçir; bildirim formunu doldur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında, sokak köpeği tarafından bacağından ısırılmış, kanamalı delici yara; köpek kaçmış.",
+     "question": "Profilaksi?",
+     "answer": "Kategori III, hayvan gözlenemiyor: yarayı 15 dakika yıka, insan KİG 20 IU/kg (yaraya infiltrasyon), aşı 0-3-7-14/28, tetanoz profilaksisi, amoksisilin-klavulanat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tckuduz",
+   "title": "Kuduz Profilaksi Rehberi",
+   "authors": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+   "journal": "Ankara, 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/depo/Yayinlarimiz/Rehberler/Kuduz_Profilaksi_Rehberi.pdf"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Rabies immune globulin and vaccine",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=rabies%20postexposure%20prophylaxis"
+  }
+ ]
+}

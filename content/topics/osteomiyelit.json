@@ -1,0 +1,177 @@
+{
+ "id": "osteomiyelit",
+ "title": "Osteomiyelit",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IWGDF/IDSA 2023 + IDSA 2015 vertebral osteomiyelit",
+ "summary": [
+  "Diyabetik ayak: kemiğe ulaşan yara (probe-to-bone pozitif), sedimentasyon > 70 mm/saat, kemik görünen ülser osteomiyelit düşündürür.",
+  "Vertebral osteomiyelit: yeni veya artan sırt ağrısı + ateş veya bakteriyemi, IV ilaç kullanımı, yakın girişim; MR tanı koydurur.",
+  "Stabil hastada antibiyotikten önce kemik biyopsisi veya kan kültürü ile etkeni belirle.",
+  "Sepsis, nörolojik defisit veya epidural apsede beklemeden ampirik antibiyotik (vankomisin + seftriakson veya sefepim) ve cerrahi.",
+  "Direkt grafi erken dönemde normal olabilir (2 hafta)."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Tipler ve yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Diyabetik ayak",
+       "Derin ülser, probe-to-bone, yüksek sedimentasyon",
+       "Grafi, MR; kemik kültürü; ampirik antibiyotik enfeksiyon şiddetine göre; damar değerlendirmesi"
+      ],
+      [
+       "Vertebral",
+       "Sırt ağrısı + ateş, IV madde kullanımı, bakteriyemi",
+       "MR, kan kültürü, BT eşliğinde biyopsi; nörolojik bulguda acil cerrahi"
+      ],
+      [
+       "Hematojen (çocuk)",
+       "Metafizde ağrı, topallama, ateş",
+       "MR, kan kültürü; sefazolin veya MRSA riskinde klindamisin/vankomisin"
+      ],
+      [
+       "Travma sonrası, protez",
+       "Açık kırık, implant",
+       "Ortopedi; kültür"
+      ]
+     ],
+     "refs": [
+      "iwgdf23",
+      "idsavo15"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Diyabetik ayakta orta-ağır enfeksiyon ampirik: amoksisilin-klavulanat veya ampisilin-sulbaktam; ağırda piperasilin-tazobaktam ± vankomisin.",
+      "Tedavi süresi genellikle 6 hafta; cerrahi rezeksiyonla kısalabilir."
+     ],
+     "refs": [
+      "iwgdf23",
+      "idsavo15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Probe-to-bone testi (steril metal sondayla kemiğe dokunma) diyabetik ayak yarasında osteomiyelit için basit ve oldukça değerli bir yatak başı testidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Probe-to-bone + sedimentasyon.",
+      "MR en iyi görüntüleme.",
+      "Stabilse önce kültür.",
+      "Nörolojik defisit = acil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Vertebral osteomiyelitte en sık etken S. aureus.",
+      "IV ilaç kullanıcılarında Pseudomonas da etken olabilir.",
+      "Brucella spondiliti Türkiye'de önemli bir vertebral enfeksiyon nedenidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "IV madde kullanan ve sırt ağrısı olan hastayı nörolojik muayenesiz taburcu etme; epidural apseyi düşün.",
+      "Diyabetik ayak yarasını ayakkabı ve çorap çıkarılmış halde muayene et ve fotoğrafla kaydet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "IV eroin kullanan 32 yaşında, 2 haftadır bel ağrısı, ateş 38,7, bacaklarda yeni güçsüzlük.",
+     "question": "Yaklaşım?",
+     "answer": "Vertebral osteomiyelit + epidural apse şüphesi: kan kültürleri, vankomisin + sefepim hemen (nörolojik defisit), acil MR (gadolinyumlu), beyin cerrahisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "iwgdf23",
+   "title": "IWGDF/IDSA guidelines on the diagnosis and treatment of diabetes-related foot infections (IWGDF/IDSA 2023)",
+   "authors": "Senneville É, et al.",
+   "journal": "Clin Infect Dis. 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Senneville+IWGDF+IDSA+guidelines+diabetes-related+foot+infections+2023"
+  },
+  {
+   "id": "idsavo15",
+   "title": "2015 IDSA clinical practice guidelines for the diagnosis and treatment of native vertebral osteomyelitis in adults",
+   "authors": "Berbari EF, et al.",
+   "journal": "Clin Infect Dis. 2015;61(6):e26-e46",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berbari+2015+IDSA+native+vertebral+osteomyelitis+adults"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Vertebral osteomyelitis and discitis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=vertebral%20osteomyelitis"
+  }
+ ]
+}

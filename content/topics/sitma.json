@@ -1,0 +1,189 @@
+{
+ "id": "sitma",
+ "title": "Sıtma",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WHO sıtma kılavuzu 2025 + CDC",
+ "summary": [
+  "Son 1 yıl içinde (falciparum için çoğunlukla 1 ay) endemik bölgeye seyahat eden her ateşli hastada sıtmayı düşün.",
+  "Tanı: kalın ve ince yayma ve/veya hızlı tanı testi; negatifse 12-24 saat arayla toplam 3 kez tekrarla.",
+  "Ağır sıtma: bilinç bozukluğu, halsizlik (prostrasyon), tekrarlayan nöbet, asidoz, hipoglisemi, ağır anemi, AKI, sarılık, pulmoner ödem, kanama, şok veya yüksek parazitemi.",
+  "Ağır sıtmada IV artesunat 2,4 mg/kg (< 20 kg çocukta 3 mg/kg) 0, 12, 24. saatte, sonra günde bir; oral alınca tam kür artemisinin kombinasyonu.",
+  "Komplike olmayan falciparum: artemeter-lumefantrin (4 tablet 0 ve 8. saatte, sonra 2x1 2 gün; yağlı yiyecekle)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve ağırlık",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Belirtiler özgül değil: ateş, titreme, baş ağrısı, kas ağrısı, ishal, öksürük; ateş periyodik olmayabilir.",
+      "Laboratuvar: trombositopeni (çok sık), anemi, hiperbilirubinemi, AKI, hipoglisemi.",
+      "Parazitemi > %2 (sıtmaya bağışık olmayan gezginde) veya > %5-10 yüksek risk kabul edilir.",
+      "Türkiye'de sıtma bildirimi zorunludur; ilaçlar İl Sağlık/Halk Sağlığı Müdürlüğü aracılığıyla sağlanır [T]."
+     ],
+     "refs": [
+      "whomal",
+      "yellow26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "artes",
+     "title": "IV artesunat dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz (≥ 20 kg: 2,4 mg/kg; < 20 kg: 3 mg/kg)",
+       "expr": "kg >= 20 ? 2.4*kg : 3*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "0, 12 ve 24. saatte, sonra oral alana kadar günde bir. Tedaviden 1-3 hafta sonra gecikmiş hemoliz için Hb kontrolü."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Artesunat yoksa IV kinin (yükleme 20 mg/kg tuz, 4 saatte; sonra 10 mg/kg 8 saatte bir) [T]; hipoglisemi ve QT uzamasına dikkat.",
+      "P. vivax ve ovale: klorokin veya artemisinin kombinasyonu + karaciğer (hipnozoit) için primakin (G6PD testi sonrası).",
+      "Destek: glukoz izlemi (hipoglisemi sık), dikkatli sıvı (pulmoner ödem riski), nöbet tedavisi, gerekirse diyaliz."
+     ],
+     "refs": [
+      "whomal"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Artemisinin, Çin halk tıbbında kullanılan pelin otundan (Artemisia annua) elde edildi; bu buluş Tu Youyou'ya 2015 Nobel Tıp Ödülü'nü kazandırdı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Seyahat + ateş = sıtma düşün.",
+      "3 kez yayma.",
+      "Ağır sıtma: IV artesunat.",
+      "Glukozu izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "P. falciparum en ağır seyreden türdür; serebral sıtma yapar.",
+      "P. vivax ve ovale karaciğerde hipnozoit bırakır; nüks için primakin gerekir.",
+      "Primakin G6PD eksikliğinde hemoliz yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ateşli hastaya her zaman 'son bir yılda yurt dışına çıktınız mı?' diye sor; özellikle Afrika dönüşü işçiler ve hacı-umre dönüşü hastalar.",
+      "Tek negatif yayma sıtmayı dışlamaz; hastayı izlemde tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Nijerya'dan 2 hafta önce dönen 45 yaşında inşaat işçisi, ateş, konfüzyon; trombosit 42.000, glukoz 52, parazitemi %8 (P. falciparum).",
+     "question": "Tedavi?",
+     "answer": "Ağır sıtma: IV artesunat 168 mg (2,4 mg/kg; 70 kg) 0, 12, 24. saatte ve sonra günlük; dekstroz, yoğun bakım, dikkatli sıvı; bildirim."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "whomal",
+   "title": "WHO guidelines for malaria",
+   "authors": "World Health Organization",
+   "journal": "WHO, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://www.who.int/publications/i/item/guidelines-for-malaria"
+  },
+  {
+   "id": "yellow26",
+   "title": "CDC Yellow Book: Health Information for International Travel",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC, 2026",
+   "year": 2026,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/yellow-book/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of severe malaria",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=severe%20malaria%20treatment"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "kkka-ve-zoonozlar",
+ "title": "KKKA ve zoonozlar",
+ "chapter": "enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Sağlık Bakanlığı rehberleri + WHO",
+ "summary": [
+  "KKKA: Türkiye'de endemik (özellikle İç ve Doğu Karadeniz, İç Anadolu; Nisan-Eylül); kene ısırığı veya hasta hayvan ve insan kanı-vücut sıvısıyla temas.",
+  "Ateş, kas ağrısı, baş ağrısı, bulantı; ardından kanama. Trombositopeni, lökopeni, AST/ALT, CK ve LDH yüksekliği, uzamış PT/aPTT tipiktir.",
+  "Şüphede: standart, temas ve damlacık önlemleri; kan örneği PCR için; İl Sağlık Müdürlüğü'ne bildirim.",
+  "Tedavi destekleyici (trombosit, TDP, sıvı); ribavirinin yararı kesin değil [T].",
+  "Keneyi ince uçlu pensle deriye yakın tutup düz çekerek çıkar; yakma, yağ veya ezme yok."
+ ],
+ "sections": [
+  {
+   "key": "kkka",
+   "title": "KKKA",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kuluçka: kene ısırığından sonra 1-3 gün (en çok 9), kan veya doku temasından sonra 5-6 gün (en çok 13).",
+      "Ağır hastalık göstergeleri: trombosit < 20.000, aPTT > 60 sn, AST > 700, ALT > 900 U/L, bilinç bozukluğu, ekimoz ve masif kanama [T].",
+      "Sağlık çalışanı teması (iğne batması, mukoza): iş sağlığı ve enfeksiyon hastalıkları ile ribavirin profilaksisi tartışılır [T].",
+      "Kene ısırığı sonrası belirtisiz kişi: 10 gün ateş ve halsizlik açısından izlem; rutin tetkik ve profilaksi gerekmez."
+     ],
+     "refs": [
+      "tczoo",
+      "whocchf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zoonoz",
+   "title": "Diğer zoonozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hastalık",
+      "Bulaş",
+      "İpucu",
+      "Tedavi (erişkin)"
+     ],
+     "rows": [
+      [
+       "Bruselloz",
+       "Pastörize edilmemiş süt ürünleri, hayvan teması",
+       "Dalgalı ateş, terleme, eklem ağrısı, sakroileit, hepatosplenomegali",
+       "Doksisiklin 6 hafta + rifampisin 6 hafta veya gentamisin 7 gün"
+      ],
+      [
+       "Tularemi",
+       "Kontamine su (Türkiye'de sık), kemirgen",
+       "Orofaringeal form: farenjit + boyunda süpüre lenfadenopati",
+       "Gentamisin veya streptomisin; hafifte siprofloksasin veya doksisiklin"
+      ],
+      [
+       "Şarbon (deri)",
+       "Hasta hayvan, deri ve et",
+       "Ağrısız siyah eskar, çevresinde belirgin ödem",
+       "Siprofloksasin veya doksisiklin 7-10 gün; bildirim"
+      ],
+      [
+       "Leptospiroz",
+       "Sıçan idrarıyla kontamine su",
+       "Konjonktival kızarıklık, baldır ağrısı, sarılık, AKI (Weil)",
+       "Doksisiklin; ağırda penisilin veya seftriakson"
+      ],
+      [
+       "Q ateşi",
+       "Doğum yapan hayvan, aerosol",
+       "Pnömoni, hepatit, endokardit",
+       "Doksisiklin"
+      ]
+     ],
+     "refs": [
+      "tczoo"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "KKKA Türkiye'de ilk kez 2002'de Tokat ve çevresinde tanımlandı; o tarihten bu yana binlerce vaka bildirildi ve Türkiye dünyada en çok vaka görülen ülkelerden biri oldu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kene + ateş + trombositopeni = KKKA düşün.",
+      "İzolasyon ve bildirim.",
+      "Keneyi pensle düz çek.",
+      "Bruselloz: doksisiklin + rifampisin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "KKKA etkeni Nairovirus; vektör Hyalomma keneleri.",
+      "Tularemi Türkiye'de çoğunlukla su kaynaklı salgınlarla ve orofaringeal formda görülür.",
+      "Şarbon deri lezyonu ağrısızdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaz aylarında çiftçi, hayvancı veya piknik yapan ateşli hastada kene ısırığını sor ve tüm vücudu muayene et.",
+      "KKKA şüpheli hastanın kanını alırken eldiven, önlük, göz koruması ve N95 maske (aerosol oluşturan işlemlerde) kullan."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Haziranda Tokat'tan gelen 55 yaşında çiftçi, 3 gün önce kene ısırığı, ateş, kas ağrısı, diş eti kanaması; trombosit 28.000, AST 640, CK 1800.",
+     "question": "Yaklaşım?",
+     "answer": "KKKA şüphesi: izolasyon (temas ve damlacık), PCR için örnek, bildirim, trombosit ve TDP desteği, sıvı, yakın izlem; enfeksiyon hastalıkları ile ribavirin tartışılır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tczoo",
+   "title": "Zoonotik ve vektörel hastalıklar (KKKA, bruselloz, tularemi, şarbon, kuduz) rehberleri",
+   "authors": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+   "journal": "hsgm.saglik.gov.tr",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/"
+  },
+  {
+   "id": "whocchf",
+   "title": "Crimean-Congo haemorrhagic fever: fact sheet",
+   "authors": "World Health Organization",
+   "journal": "WHO",
+   "year": 2023,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Crimean-Congo hemorrhagic fever",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Crimean-Congo%20hemorrhagic%20fever"
+  }
+ ]
+}
