@@ -1,0 +1,155 @@
+{
+ "id": "ani-isitme-kaybi",
+ "title": "Ani işitme kaybı",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAO-HNS 2019",
+ "summary": [
+  "Ani sensörinöral işitme kaybı (SNİK): 72 saat içinde gelişen, ardışık 3 frekansta ≥ 30 dB kayıp; otolojik acil.",
+  "İlk adım iletim tipi (buşon, otit, yabancı cisim) ile sensörinöral ayrımı: Weber ve Rinne (diyapazon).",
+  "SNİK'te Weber sağlam kulağa lateralize olur, Rinne normal (hava > kemik).",
+  "Tedavi: 2 hafta içinde başlanırsa oral steroid (prednizolon 1 mg/kg, en çok 60 mg, 7-14 gün) veya intratimpanik steroid; KBB'ye erken yönlendir.",
+  "Eşlik eden nörolojik bulgu (vertigo + ataksi, diplopi): posterior dolaşım inmesi (AICA) olabilir."
+ ],
+ "sections": [
+  {
+   "key": "muayene",
+   "title": "Diyapazon testleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "İletim tipi (etkilenen kulak)",
+      "Sensörinöral (etkilenen kulak)"
+     ],
+     "rows": [
+      [
+       "Weber (512 Hz, alın ortası)",
+       "Etkilenen kulağa lateralize",
+       "Sağlam kulağa lateralize"
+      ],
+      [
+       "Rinne (mastoid → kulak önü)",
+       "Kemik > hava (negatif)",
+       "Hava > kemik (pozitif)"
+      ]
+     ],
+     "refs": [
+      "aaosnhl19"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tek taraflı SNİK'te vestibüler schwannoma için MR (KBB tarafından).",
+      "Rutin laboratuvar ve BT önerilmez.",
+      "Spontan düzelme %30-65; prognoz yaş, kayıp derecesi ve vertigoya bağlı."
+     ],
+     "refs": [
+      "aaosnhl19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ani işitme kaybı yaşayanların bir kısmı sabah uyanınca fark eder; çoğu 'kulak tıkanıklığı' sanıp başvuruyu geciktirir. Diyapazon testi 1 dakikada iletim tipinden ayırır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Weber ve Rinne.",
+      "SNİK = otolojik acil.",
+      "Steroid 2 hafta içinde.",
+      "AICA inmesini düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Weber SNİK'te sağlam kulağa, iletim tipinde hasta kulağa lateralize olur.",
+      "Ani SNİK'in çoğu idiyopatiktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Telefonunda diyapazon uygulaması yerine gerçek 512 Hz diyapazon kullan.",
+      "Diyabetik hastada steroid başlarken kan şekeri planı yap."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "48 yaşında kadın, sabah uyanınca sol kulakta işitme azlığı ve çınlama; kulak zarı normal, Weber sağa lateralize, Rinne iki tarafta pozitif.",
+     "question": "Yaklaşım?",
+     "answer": "Sol ani SNİK: nörolojik muayene (inme dışlama), prednizolon 1 mg/kg (en çok 60 mg), birkaç gün içinde KBB ve odyometri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaosnhl19",
+   "title": "Clinical practice guideline: sudden hearing loss (update)",
+   "authors": "Chandrasekhar SS, et al.",
+   "journal": "Otolaryngol Head Neck Surg. 2019;161(1_suppl):S1-S45",
+   "year": 2019,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chandrasekhar+clinical+practice+guideline+sudden+hearing+loss+update+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Sudden sensorineural hearing loss in adults: Evaluation, management, and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sudden%20sensorineural%20hearing%20loss"
+  }
+ ]
+}

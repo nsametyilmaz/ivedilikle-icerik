@@ -1,0 +1,181 @@
+{
+ "id": "anjiyoodem-acei-herediter",
+ "title": "Anjiyoödem (ACEi, herediter)",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WAO/EAACI 2021 HAE rehberi",
+ "summary": [
+  "Bradikinin aracılı anjiyoödemde (ACE inhibitörü, herediter, edinsel C1-inhibitör eksikliği) ürtiker ve kaşıntı yoktur; adrenalin, antihistaminik ve steroid genellikle etkisizdir.",
+  "Önce havayolu: dil, ağız tabanı, larenks tutulumu; fiberoptik değerlendirme, gerekirse uyanık fiberoptik entübasyon.",
+  "ACE inhibitörü anjiyoödemi: ilacı kalıcı olarak kes; çoğu 24-72 saatte geriler. İkatibant RKÇ'de plaseboya üstün bulunmadı.",
+  "Herediter anjiyoödem atağı: C1-inhibitör konsantresi 20 U/kg IV veya ikatibant 30 mg SC; bulunamazsa taze donmuş plazma.",
+  "Histamin aracılı anjiyoödem (alerjik, ürtikerli): anafilaksi gibi tedavi et (adrenalin IM)."
+ ],
+ "sections": [
+  {
+   "key": "ayrim",
+   "title": "Ayrım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Histaminerjik",
+      "Bradikinin aracılı"
+     ],
+     "rows": [
+      [
+       "Ürtiker, kaşıntı",
+       "Var",
+       "Yok"
+      ],
+      [
+       "Başlangıç",
+       "Dakikalar",
+       "Saatler"
+      ],
+      [
+       "Süre",
+       "< 24 saat",
+       "2-5 gün"
+      ],
+      [
+       "Tetikleyici",
+       "Alerjen, NSAİİ",
+       "ACEi, travma, diş tedavisi, östrojen"
+      ],
+      [
+       "Tedavi",
+       "Adrenalin, antihistaminik, steroid",
+       "C1-INH, ikatibant, TDP; havayolu"
+      ]
+     ],
+     "refs": [
+      "waohae21",
+      "aceianj"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "ARB, DPP-4 inhibitörleri ve sakubitril-valsartan da bradikinin aracılı anjiyoödem yapabilir.",
+      "Herediter anjiyoödemde karın ağrısı atakları (barsak duvarı ödemi) sık; gereksiz laparotomiye yol açabilir.",
+      "Tanı: C4 düşük (HAE), C1-INH düzeyi/fonksiyonu."
+     ],
+     "refs": [
+      "waohae21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ACE inhibitörü anjiyoödemi tedavinin ilk haftalarında olabileceği gibi yıllar sonra da başlayabilir; Afrika kökenli hastalarda riski birkaç kat yüksektir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ürtiker yok = bradikinin.",
+      "Havayolu önce.",
+      "ACEi'yi kes.",
+      "HAE: C1-INH veya ikatibant."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Herediter anjiyoödem otozomal dominant, C1-inhibitör eksikliği veya fonksiyon bozukluğu.",
+      "ACE inhibitörleri bradikinin yıkımını azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Dil şişliğiyle gelen hastanın ilaç listesinde ACE inhibitörünü ara; sık kaçırılır.",
+      "Ses değişikliği, stridor ve salya varsa erken entübasyon kararı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "62 yaşında, 3 yıldır ramipril kullanan kadın; uyanınca dil ve alt dudakta belirgin şişlik, kaşıntı ve ürtiker yok, ses normal.",
+     "question": "Yaklaşım?",
+     "answer": "ACE inhibitörü anjiyoödemi: ramipril kalıcı olarak kesilir, fiberoptik larenks değerlendirmesi, havayolu ekibi hazır, monitörde izlem; adrenalin ve antihistaminik etkisi sınırlı; ilerlerse uyanık fiberoptik entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "waohae21",
+   "title": "The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update",
+   "authors": "Maurer M, et al.",
+   "journal": "Allergy. 2022;77(7):1961-1990",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Maurer+WAO+EAACI+guideline+hereditary+angioedema+2021+revision"
+  },
+  {
+   "id": "aceianj",
+   "title": "Randomized trial of icatibant for angiotensin-converting enzyme inhibitor-induced upper airway angioedema",
+   "authors": "Sinert R, et al.",
+   "journal": "J Allergy Clin Immunol Pract. 2017;5(5):1402-1409",
+   "year": 2017,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sinert+icatibant+angiotensin+converting+enzyme+inhibitor+angioedema+randomized"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: ACE inhibitor-induced angioedema",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hereditary%20angioedema%20acute%20treatment"
+  }
+ ]
+}

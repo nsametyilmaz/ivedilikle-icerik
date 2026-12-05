@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 31,
+ "contentVersion": 33,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3169,55 +3169,100 @@
    "id": "epistaksis",
    "title": "Epistaksis",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "%90 anterior (Kiesselbach pleksusu); posterior kanama daha yaşlı, hipertansif ve antikoagülanlı hastada, daha ağır.",
+   "kind": "topic"
   },
   {
    "id": "peritonsiller-apse",
    "title": "Peritonsiller apse",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Boğaz ağrısı + 'sıcak patates' sesi + trismus + uvula deviasyonu + tonsil üst kutbunda tek taraflı şişlik.",
+   "kind": "topic"
   },
   {
    "id": "derin-boyun-enfeksiyonlari",
    "title": "Derin boyun enfeksiyonları",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ludwig anjini: submandibular, sublingual ve submental boşlukların iki taraflı selüliti; çoğu diş kaynaklı (2. ve 3. alt azılar).",
+   "kind": "topic"
   },
   {
    "id": "epiglottit",
    "title": "Epiglottit",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hib aşısıyla çocuklarda nadirleşti; bugün daha çok erişkinlerde (streptokok, S. aureus, Hib).",
+   "kind": "topic"
   },
   {
    "id": "anjiyoodem-acei-herediter",
    "title": "Anjiyoödem (ACEi, herediter)",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Bradikinin aracılı anjiyoödemde (ACE inhibitörü, herediter, edinsel C1-inhibitör eksikliği) ürtiker ve kaşıntı yoktur; adrenalin, antihistaminik ve steroid genellikle etkisizdir.",
+   "kind": "topic"
   },
   {
    "id": "ani-isitme-kaybi",
    "title": "Ani işitme kaybı",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ani sensörinöral işitme kaybı (SNİK): 72 saat içinde gelişen, ardışık 3 frekansta ≥ 30 dB kayıp; otolojik acil.",
+   "kind": "topic"
   },
   {
    "id": "trakeostomi-acilleri",
    "title": "Trakeostomi acilleri",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce hastanın trakeostomili (üst havayolu açık) mi yoksa laringektomili (ağızla bağlantı yok) mi olduğunu öğren: başucu tabelası, hasta kartı.",
+   "kind": "topic"
   },
   {
    "id": "dis-travmasi-ve-avulsiyon",
    "title": "Diş travması ve avülsiyon",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Daimi diş avülsiyonu: dişi kökünden tutma, tacından tut; kirliyse 10 sn suyla durula, hemen yerine yerleştir (ideal: 15-20 dk içinde).",
+   "kind": "topic"
   },
   {
    "id": "dental-enfeksiyon",
    "title": "Dental enfeksiyon",
    "chapter": "kbb-ve-dis",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Pulpitis ve lokal periapikal apsede antibiyotik çoğu zaman gerekmez; asıl tedavi diş hekiminin drenaj ve kanal tedavisi veya çekimidir.",
+   "kind": "topic"
   },
   {
    "id": "anafilaksi",
@@ -4484,6 +4529,69 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-dental-enfeksiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "dental-enfeksiyon",
+   "title": "Dental enfeksiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dis-travmasi-ve-avulsiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "dis-travmasi-ve-avulsiyon",
+   "title": "Diş travması ve avülsiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-trakeostomi-acilleri-v1",
+   "date": "2026-12-05",
+   "topicId": "trakeostomi-acilleri",
+   "title": "Trakeostomi acilleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ani-isitme-kaybi-v1",
+   "date": "2026-12-05",
+   "topicId": "ani-isitme-kaybi",
+   "title": "Ani işitme kaybı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-anjiyoodem-acei-herediter-v1",
+   "date": "2026-12-05",
+   "topicId": "anjiyoodem-acei-herediter",
+   "title": "Anjiyoödem (ACEi, herediter) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-epiglottit-v1",
+   "date": "2026-12-05",
+   "topicId": "epiglottit",
+   "title": "Epiglottit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-derin-boyun-enfeksiyonlari-v1",
+   "date": "2026-12-05",
+   "topicId": "derin-boyun-enfeksiyonlari",
+   "title": "Derin boyun enfeksiyonları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-peritonsiller-apse-v1",
+   "date": "2026-12-05",
+   "topicId": "peritonsiller-apse",
+   "title": "Peritonsiller apse eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-epistaksis-v1",
+   "date": "2026-12-05",
+   "topicId": "epistaksis",
+   "title": "Epistaksis eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ani-gorme-kaybi-v1",
    "date": "2026-12-05",

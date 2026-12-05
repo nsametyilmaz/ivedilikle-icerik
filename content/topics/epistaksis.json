@@ -1,0 +1,179 @@
+{
+ "id": "epistaksis",
+ "title": "Epistaksis",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAO-HNS 2020 burun kanaması rehberi",
+ "summary": [
+  "%90 anterior (Kiesselbach pleksusu); posterior kanama daha yaşlı, hipertansif ve antikoagülanlı hastada, daha ağır.",
+  "İlk adım: hasta öne eğik oturur, burun yumuşak kısmından 10-15 dakika kesintisiz bası.",
+  "Pıhtıları sümkürt, vazokonstriktör (oksimetazolin veya adrenalinli pamuk) + topikal anestezik; kanayan noktayı gör.",
+  "Görülen nokta: gümüş nitrat koterizasyonu (tek taraf septum). Durmazsa ön tampon (emilebilir veya şişen tampon).",
+  "Posterior kanama veya ön tampona rağmen süren kanama: posterior balon/Foley tamponu, KBB; antikoagülasyonu tek başına kesme kararını hekimle ver."
+ ],
+ "sections": [
+  {
+   "key": "adim",
+   "title": "Basamaklı yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "Uygulama"
+     ],
+     "rows": [
+      [
+       "1. Bası",
+       "10-15 dk, öne eğik, burun kanatlarına"
+      ],
+      [
+       "2. Vazokonstriktör",
+       "Oksimetazolin sprey veya pamuk (adrenalin 1:10.000 + lidokain)"
+      ],
+      [
+       "3. Kaynağı gör",
+       "Işık, spekulum, aspirasyon"
+      ],
+      [
+       "4. Koter",
+       "Gümüş nitrat, 5-10 sn, kanama noktasının çevresinden merkeze; iki tarafa aynı anda yapma (septum perforasyonu)"
+      ],
+      [
+       "5. Ön tampon",
+       "Şişen tampon (SF ile ıslat) veya emilebilir hemostatik malzeme"
+      ],
+      [
+       "6. Posterior",
+       "Çift balonlu kateter veya Foley; monitör, yatış, KBB"
+      ]
+     ],
+     "refs": [
+      "aaoepi20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Topikal traneksamik asit (500 mg / 5 mL'ye batırılmış pamuk) bazı çalışmalarda yararlı, NoPAC çalışmasında üstün bulunmadı [T].",
+      "Tampon sonrası profilaktik sistemik antibiyotik rutin önerilmez.",
+      "Tekrarlayan kanamada kanama bozukluğu, HHT (Osler-Weber-Rendu) ve tümörü düşün."
+     ],
+     "refs": [
+      "aaoepi20",
+      "nopac"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kiesselbach pleksusu septumun ön kısmında beş arterin birleştiği bölgedir: ön ve arka etmoidal, sfenopalatin, büyük palatin ve üst dudak arterinin septal dalı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "15 dk bası.",
+      "Vazokonstriktör + anestezik.",
+      "Görülen noktaya koter.",
+      "Posterior: balon ve KBB."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Posterior kanamanın kaynağı genellikle sfenopalatin arterdir.",
+      "Posterior tamponlu hastada hipoksi ve bradikardi (nazopulmoner refleks) görülebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastaya basıyı sen göster; çoğu hasta burun kemiğine bastırır veya her dakika bırakıp bakar.",
+      "Hipertansiyonu acil düşürmek kanamayı durdurmaz; ağrı ve kaygıyı tedavi et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "75 yaşında, apiksaban kullanan erkek; 1 saattir sağ burundan kanama, 15 dk bası ve oksimetazoline rağmen ağızdan kan geliyor, ön septumda kaynak görülmüyor.",
+     "question": "Yaklaşım?",
+     "answer": "Posterior kanama şüphesi: hemogram, kan grubu, sıvı; posterior balon tamponu, monitör, KBB, yatış; apiksaban için kanama ciddiyetine göre karar (bkz. Antikoagülan ilgili kanama)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaoepi20",
+   "title": "Clinical practice guideline: nosebleed (epistaxis)",
+   "authors": "Tunkel DE, et al.",
+   "journal": "Otolaryngol Head Neck Surg. 2020;162(1_suppl):S1-S38",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tunkel+clinical+practice+guideline+nosebleed+epistaxis+2020"
+  },
+  {
+   "id": "nopac",
+   "title": "Tranexamic acid for epistaxis (NoPAC randomized controlled trial)",
+   "authors": "Reuben A, et al.",
+   "journal": "Emerg Med J. 2021;38(10):e5 / Health Technol Assess 2021",
+   "year": 2021,
+   "type": "study",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Reuben+NoPAC+tranexamic+acid+epistaxis+randomised"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with epistaxis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=epistaxis"
+  }
+ ]
+}

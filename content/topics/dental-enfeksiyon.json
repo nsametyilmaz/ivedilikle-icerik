@@ -1,0 +1,154 @@
+{
+ "id": "dental-enfeksiyon",
+ "title": "Dental enfeksiyon",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ADA 2019 antibiyotik rehberi",
+ "summary": [
+  "Pulpitis ve lokal periapikal apsede antibiyotik çoğu zaman gerekmez; asıl tedavi diş hekiminin drenaj ve kanal tedavisi veya çekimidir.",
+  "Antibiyotik endikasyonu: sistemik bulgular (ateş, halsizlik), yayılan şişlik veya selülit, lenfadenopati, ağız açmada kısıtlılık.",
+  "Seçim: amoksisilin 500 mg günde 3 kez veya penisilin V 500 mg günde 4 kez, 3-7 gün; alerjide azitromisin veya klindamisin (C. difficile riski).",
+  "Analjezi: ibuprofen 400 mg + parasetamol 1 g kombinasyonu opioidlerden daha etkili.",
+  "Yayılma bulgusu (ağız tabanı şişliği, trismus, yutma güçlüğü, boyun şişliği): derin boyun enfeksiyonu, BT ve KBB/çene cerrahisi."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Karar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Antibiyotik",
+      "Diğer"
+     ],
+     "rows": [
+      [
+       "Pulpitis, lokal ağrı",
+       "Hayır",
+       "Analjezi, diş hekimi"
+      ],
+      [
+       "Lokal apse, sistemik bulgu yok",
+       "Hayır (drenaj hemen yapılamıyorsa düşünülebilir)",
+       "Drenaj, diş hekimi"
+      ],
+      [
+       "Sistemik bulgu veya yayılan şişlik",
+       "Evet",
+       "Diş hekimi 24 saat içinde"
+      ],
+      [
+       "Trismus, ağız tabanı, boyun şişliği",
+       "IV",
+       "BT, cerrahi, havayolu"
+      ]
+     ],
+     "refs": [
+      "adaab19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Diş ağrısı için yazılan antibiyotikler, toplumdaki antibiyotik reçetelerinin önemli bir kısmını oluşturur; oysa çoğu diş ağrısında antibiyotik ağrıyı azaltmaz."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Drenaj asıl tedavi.",
+      "Sistemik bulgu varsa antibiyotik.",
+      "İbuprofen + parasetamol.",
+      "Yayılmayı ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alt azı dişlerin enfeksiyonu submandibular boşluğa yayılır (Ludwig).",
+      "Üst köpek dişi enfeksiyonu kavernöz sinüs trombozuna yol açabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Fluktuasyon veren intraoral apseyi acilde küçük bir insizyonla drene edebilirsin.",
+      "Diş ağrısı için tekrar tekrar gelen hastaya opioid yerine diş hekimine erişim planı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, 3 gündür alt azı diş ağrısı ve yanakta şişlik, ateş 38,3 °C, ağız açıklığı normal, ağız tabanı yumuşak.",
+     "question": "Yaklaşım?",
+     "answer": "Sistemik bulgulu odontojenik enfeksiyon: amoksisilin 500 mg günde 3 kez (veya ağır ise IV), ibuprofen + parasetamol, 24 saat içinde diş hekimi; trismus veya ağız tabanı şişliği gelişirse BT."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "adaab19",
+   "title": "Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling (ADA)",
+   "authors": "Lockhart PB, et al.",
+   "journal": "J Am Dent Assoc. 2019;150(11):906-921",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lockhart+antibiotic+use+urgent+management+pulpal+periapical+dental+pain+ADA+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Complications, diagnosis, and treatment of odontogenic infections",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=dental%20abscess%20antibiotics"
+  }
+ ]
+}

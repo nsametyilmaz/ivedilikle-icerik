@@ -1,0 +1,171 @@
+{
+ "id": "trakeostomi-acilleri",
+ "title": "Trakeostomi acilleri",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NTSP 2012 algoritması",
+ "summary": [
+  "Önce hastanın trakeostomili (üst havayolu açık) mi yoksa laringektomili (ağızla bağlantı yok) mi olduğunu öğren: başucu tabelası, hasta kartı.",
+  "Her iki boşluğa (yüz ve stoma) oksijen ver; trakeostomi tüpünden kapnografi ile açıklığı değerlendir.",
+  "Tıkanma şüphesi: iç kanülü çıkar, kafı söndür, aspirasyon sondası geçir. Sonda geçmiyorsa tüpü çıkar.",
+  "Tüp çıktıktan sonra: laringektomide stomadan, trakeostomide ağızdan veya stomadan oksijenasyon ve ventilasyon (pediatrik maske stomaya).",
+  "Trakeostomiden kanama: küçükse lokal; ilk 3-4 hafta sonra masif kanama trakeo-innominat fistül: kafı aşırı şişir, parmakla öne bası, acil cerrahi."
+ ],
+ "sections": [
+  {
+   "key": "algoritma",
+   "title": "NTSP yaklaşımı (kısaca)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Uygulama"
+     ],
+     "rows": [
+      [
+       "1",
+       "Yardım çağır; yüz ve stomaya yüksek akım O₂"
+      ],
+      [
+       "2",
+       "Kapnografi / nefes kontrolü; spontan soluyor mu?"
+      ],
+      [
+       "3",
+       "Ek parçaları ve iç kanülü çıkar"
+      ],
+      [
+       "4",
+       "Aspirasyon sondası geçiyor mu? Geçiyorsa aspire et"
+      ],
+      [
+       "5",
+       "Geçmiyorsa kafı söndür; düzelmiyorsa tüpü çıkar"
+      ],
+      [
+       "6",
+       "Nefes alıyorsa O₂ ver; almıyorsa: ağız-burun (yalnız trakeostomi) veya stoma yoluyla ventilasyon"
+      ],
+      [
+       "7",
+       "Gerekirse stomadan küçük tüp/endotrakeal tüp (fiberoptik ile) veya ağızdan entübasyon (yalnız trakeostomi)"
+      ]
+     ],
+     "refs": [
+      "ntsp"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yeni açılmış trakeostomide (< 7 gün) trakt oturmamıştır; körlemesine yeniden takma yanlış yola (pretrakeal) girebilir.",
+      "Laringektomili hastada ağızdan entübasyon mümkün değildir."
+     ],
+     "refs": [
+      "ntsp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Trakeostomi en eski cerrahi girişimlerden biridir; Mısır tabletlerinde ve antik Hint metinlerinde tasvir edildiği düşünülür. Ancak trakeo-innominat arter fistülü gibi komplikasyonlar modern uzun süreli kullanımla ortaya çıkmıştır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Trakeostomi mi laringektomi mi?",
+      "Yüz ve stomaya O₂.",
+      "İç kanül, kaf, sonda.",
+      "Masif kanama: kafı şişir, bası."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Trakeo-innominat fistülden önce genellikle küçük 'uyarıcı kanama' görülür.",
+      "Laringektomili hastada üst havayolu ile trakea bağlantısı yoktur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acilde trakeostomili hasta için yedek tüp (aynı ve bir boy küçük), obturatör ve aspiratör hazır tut.",
+      "Ailenin ve hastanın kendi bakım bilgisini kullan; çoğu tüpü evde kendileri değiştirir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ev ventilatöründeki trakeostomili hasta, ani desatürasyon ve kapnografide dalga yok; aspirasyon sondası ilerlemiyor.",
+     "question": "Yaklaşım?",
+     "answer": "Tüp tıkanması: iç kanülü çıkar, kafı söndür; düzelmiyorsa tüpü çıkar; ağızdan ve stomadan O₂; stomadan yeni tüp veya ağızdan entübasyon (laringektomi değilse)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ntsp",
+   "title": "Multidisciplinary guidelines for the management of tracheostomy and laryngectomy airway emergencies (NTSP)",
+   "authors": "McGrath BA, et al.",
+   "journal": "Anaesthesia. 2012;67(9):1025-1041",
+   "year": 2012,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McGrath+multidisciplinary+guidelines+tracheostomy+laryngectomy+airway+emergencies+2012"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of tracheostomy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tracheostomy%20emergency"
+  }
+ ]
+}

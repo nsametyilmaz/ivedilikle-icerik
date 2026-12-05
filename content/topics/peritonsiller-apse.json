@@ -1,0 +1,158 @@
+{
+ "id": "peritonsiller-apse",
+ "title": "Peritonsiller apse",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AFP 2017",
+ "summary": [
+  "Boğaz ağrısı + 'sıcak patates' sesi + trismus + uvula deviasyonu + tonsil üst kutbunda tek taraflı şişlik.",
+  "Ayırıcı tanı peritonsiller selülitten: USG (intraoral veya submandibular) veya BT.",
+  "Tedavi: iğne aspirasyonu veya insizyon-drenaj + antibiyotik; ağrı, sıvı ve tek doz steroid (deksametazon 10 mg) yararlı olabilir.",
+  "Antibiyotik: amoksisilin-klavulanat veya klindamisin (penisilin alerjisinde) 10-14 gün.",
+  "Aspirasyon güvenliği: iğneyi üst kutupta, 1 cm'den derin sokma (karotis medial ve arkada); iğne koruyucusunu keserek derinlik sınırla."
+ ],
+ "sections": [
+  {
+   "key": "islem",
+   "title": "İğne aspirasyonu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Hazırlık",
+       "Oturur pozisyon, ışık, aspiratör, topikal anestezik sprey, lidokain-adrenalin infiltrasyonu"
+      ],
+      [
+       "İğne",
+       "18G iğne, 10 mL enjektör; iğne koruyucusunun ucu 1 cm bırakılarak kesilir"
+      ],
+      [
+       "Yer",
+       "En çok şişen nokta, genellikle üst kutup (tonsil üst kutbu ile uvula tabanının kesişim noktası)"
+      ],
+      [
+       "Sonuç",
+       "Pü gelmezse daha aşağıda dene; yine yoksa BT veya KBB"
+      ]
+     ],
+     "refs": [
+      "pta"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağır trismus, havayolu tehlikesi, sepsis, tekrarlayan apse veya başarısız aspirasyonda KBB (tonsillektomi seçeneği)."
+     ],
+     "refs": [
+      "pta"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Peritonsiller apse baş-boyunun en sık derin enfeksiyonudur ve genellikle ergen ve genç erişkinlerde görülür; sigara içmek önemli bir risk faktörüdür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Trismus + uvula deviasyonu.",
+      "USG ile apseyi doğrula.",
+      "Aspirasyon 1 cm'den derin değil.",
+      "Antibiyotik 10-14 gün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Uvula sağlıklı tarafa itilir.",
+      "Karotis arter tonsilin yaklaşık 2,5 cm arkasında ve lateralindedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İntraoral USG için endokaviter prob kullan; apse boşluğunu ve karotisi görerek aspire et.",
+      "Hasta oral alamıyorsa IV sıvı ve IV antibiyotikle başla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "20 yaşında, 4 gündür boğaz ağrısı, ağzını 2 cm açabiliyor, uvula sağa itilmiş, sol üst tonsil kutbunda dalgalı şişlik.",
+     "question": "Yaklaşım?",
+     "answer": "Sol peritonsiller apse: analjezi, IV sıvı, intraoral USG eşliğinde iğne aspirasyonu, deksametazon 10 mg, amoksisilin-klavulanat 10-14 gün; başarısızsa KBB."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pta",
+   "title": "Peritonsillar abscess (review)",
+   "authors": "Galioto NJ.",
+   "journal": "Am Fam Physician. 2017;95(8):501-506",
+   "year": 2017,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Galioto+peritonsillar+abscess+Am+Fam+Physician+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Peritonsillar cellulitis and abscess",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=peritonsillar%20abscess"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "epiglottit",
+ "title": "Epiglottit",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Hib aşısıyla çocuklarda nadirleşti; bugün daha çok erişkinlerde (streptokok, S. aureus, Hib).",
+  "Bulgular: ani boğaz ağrısı, yutma güçlüğü ve yutkunurken şiddetli ağrı, salya, boğuk ses, tripod pozisyonu; boğaz muayenesi orantısız normal olabilir.",
+  "Çocukta: ağzını açtırmaya, boğaza dil basacağı koymaya ve damar yolu açmaya çalışma; ağlatmak tıkanmayı tetikleyebilir. Ebeveyn kucağında tut, ameliyathaneye götür.",
+  "Erişkinde: stabilse fiberoptik nazofaringolaringoskopi tanı koyar; lateral boyun grafisinde 'başparmak' işareti.",
+  "Tedavi: havayolu güvenliği (gerekirse ameliyathanede, cerrahi havayolu hazır), seftriakson 2 g IV (± vankomisin), deksametazon düşünülebilir."
+ ],
+ "sections": [
+  {
+   "key": "havayolu",
+   "title": "Havayolu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Stridor, solunum sıkıntısı, hızlı ilerleme",
+       "Ameliyathane, deneyimli anestezi + KBB, uyanık fiberoptik entübasyon; cerrahi havayolu hazır"
+      ],
+      [
+       "Stabil erişkin, havayolu sıkıntısı yok",
+       "Yoğun bakımda yakın izlem, IV antibiyotik"
+      ],
+      [
+       "Ani tıkanma",
+       "Torba-maske çoğu zaman etkili olabilir; başarısızsa krikotirotomi"
+      ]
+     ],
+     "refs": [
+      "epiglot"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ABD'nin ilk başkanı George Washington'ın 1799'daki ölümünün, belirtiler ve hızlı seyir göz önüne alındığında akut epiglottite bağlı olduğu düşünülür; o dönem tedavisi kan alma idi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Salya + yutma ağrısı + boğuk ses.",
+      "Çocuğu ağlatma.",
+      "Ameliyathanede havayolu.",
+      "Seftriakson."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Lateral grafide başparmak işareti.",
+      "Hasta hiç yutkunamıyorsa (salya) havayolu tehlikesi yüksektir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Erişkinde 'boğaz ağrısı ama tonsil normal' tablosunda epiglottiti düşün.",
+      "Hastayı tetkik için yalnız gönderme; havayolu malzemesi ve hekim eşlik etsin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "42 yaşında erkek, 6 saattir şiddetli boğaz ağrısı, salyasını yutamıyor, sesi boğuk, öne eğik oturuyor; orofarenks normal görünüyor.",
+     "question": "Yaklaşım?",
+     "answer": "Epiglottit şüphesi: oturur pozisyonda tut, O₂, anestezi ve KBB çağır, havayolu stabilse fiberoptik muayene; seftriakson 2 g IV; gerekirse ameliyathanede uyanık entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "epiglot",
+   "title": "Adult epiglottitis: review / acute epiglottitis in adults",
+   "authors": "Guldfred LA, et al. / Mathoera RB, et al.",
+   "journal": "J Laryngol Otol 2008 / derleme",
+   "year": 2008,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=acute+epiglottitis+adults+review+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Epiglottitis (supraglottitis): Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=epiglottitis%20adult"
+  }
+ ]
+}

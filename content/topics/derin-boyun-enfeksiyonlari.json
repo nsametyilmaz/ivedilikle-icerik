@@ -1,0 +1,164 @@
+{
+ "id": "derin-boyun-enfeksiyonlari",
+ "title": "Derin boyun enfeksiyonları",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Ludwig anjini: submandibular, sublingual ve submental boşlukların iki taraflı selüliti; çoğu diş kaynaklı (2. ve 3. alt azılar).",
+  "Retrofaringeal apse: çoğu < 5 yaş; ateş, boyun sertliği, boynu uzatamama (ekstansiyon), salya, stridor.",
+  "Havayolu en büyük tehlike: dil ve ağız tabanı yukarı-geri itilir; uyanık fiberoptik entübasyon veya cerrahi havayolu planı (KBB ve anestezi hazır).",
+  "Tetkik: kontrastlı boyun BT (havayolu güvenliyse); lateral boyun grafisinde prevertebral yumuşak doku genişlemesi.",
+  "IV geniş spektrumlu antibiyotik (ampisilin-sulbaktam veya piperasilin-tazobaktam ± vankomisin), cerrahi drenaj."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Boşluklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Boşluk",
+      "Kaynak",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "Submandibular (Ludwig)",
+       "Alt azı dişler",
+       "Ağız tabanında tahta sertliği, dil yukarıda, salya"
+      ],
+      [
+       "Parafaringeal",
+       "Tonsil, diş, parotis",
+       "Trismus, lateral boyun şişliği; karotis ve jugular tutulum"
+      ],
+      [
+       "Retrofaringeal",
+       "Çocukta lenf nodu, erişkinde travma veya yabancı cisim",
+       "Boyun ekstansiyonunda kısıtlılık"
+      ],
+      [
+       "Prevertebral / tehlike boşluğu",
+       "",
+       "Mediastene yayılım (mediastinit)"
+      ]
+     ],
+     "refs": [
+      "boyunenf"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lemierre sendromu: orofarenks enfeksiyonu sonrası internal juguler ven septik tromboflebiti (Fusobacterium necrophorum), septik akciğer embolileri.",
+      "Lateral grafide C2 önünde prevertebral doku > 7 mm (erişkin) veya C6 önünde > 22 mm anormal."
+     ],
+     "refs": [
+      "boyunenf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ludwig anjini adını 1836'da hastalığı tanımlayan Alman hekim Wilhelm Friedrich von Ludwig'den alır; antibiyotiklerden önce ölüm oranı %50'nin üzerindeydi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce havayolu.",
+      "Kontrastlı BT.",
+      "Geniş spektrum IV antibiyotik.",
+      "Cerrahi drenaj."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ludwig anjini en sık diş enfeksiyonundan kaynaklanır.",
+      "Lemierre: Fusobacterium necrophorum + juguler ven trombozu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağız tabanı şiş ve salya akan hastayı sırtüstü yatırma; oturur pozisyonda tut ve havayolu ekibini çağır.",
+      "Sedasyonu ve RSI'yı dikkatle planla; 'yapamazsam ne yaparım' (krikotirotomi) hazır olsun."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında erkek, 3 gündür alt azı diş ağrısı; şimdi ağız tabanında sert şişlik, dil yukarı itilmiş, salya akıyor, ses boğuk, SpO₂ %95.",
+     "question": "Yaklaşım?",
+     "answer": "Ludwig anjini: oturur pozisyon, O₂, anestezi ve KBB ile acil havayolu planı (uyanık fiberoptik, ön boyun erişimi hazır), IV ampisilin-sulbaktam + gerekirse vankomisin, deksametazon düşünülebilir, BT havayolu güvenliyse, cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "boyunenf",
+   "title": "Deep neck space infections (review)",
+   "authors": "Almutairi DM, et al. / Vieira F, et al.",
+   "journal": "Otolaryngol Clin North Am 2008 / derleme",
+   "year": 2008,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=deep+neck+space+infections+Ludwig+angina+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Deep neck space infections in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Ludwig%20angina"
+  }
+ ]
+}

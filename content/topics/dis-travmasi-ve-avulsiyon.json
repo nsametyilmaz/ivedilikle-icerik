@@ -1,0 +1,158 @@
+{
+ "id": "dis-travmasi-ve-avulsiyon",
+ "title": "Diş travması ve avülsiyon",
+ "chapter": "kbb-ve-dis",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IADT 2020",
+ "summary": [
+  "Daimi diş avülsiyonu: dişi kökünden tutma, tacından tut; kirliyse 10 sn suyla durula, hemen yerine yerleştir (ideal: 15-20 dk içinde).",
+  "Hemen yerleştirilemiyorsa saklama: süt, SF, hastanın tükürüğü (yanağında) veya özel saklama solüsyonu; suda saklama.",
+  "Ağız dışında kuru süre 60 dakikayı geçerse prognoz kötüleşir.",
+  "Süt dişi (yaklaşık 6 yaş altında) yerine yerleştirilmez (daimi diş tomurcuğuna zarar).",
+  "Yerine konan diş esnek atelle sabitlenir; tetanoz, antibiyotik (doksisiklin > 12 yaş veya amoksisilin) ve 24-48 saatte diş hekimi."
+ ],
+ "sections": [
+  {
+   "key": "kirik",
+   "title": "Diş kırıkları (Ellis)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sınıf",
+      "Tutulum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Ellis I",
+       "Mine",
+       "Pürüzleri düzelt, diş hekimine rutin"
+      ],
+      [
+       "Ellis II",
+       "Dentin (sarı)",
+       "Kalsiyum hidroksit veya cam iyonomer ile kapat, 24 saatte diş hekimi"
+      ],
+      [
+       "Ellis III",
+       "Pulpa (pembe, kanama)",
+       "Diş acil; nemli gazlı bezle kapat, analjezi"
+      ]
+     ],
+     "refs": [
+      "iadt20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kayıp diş parçası bulunamazsa aspirasyon (akciğer grafisi) ve dudak içinde yabancı cisim düşün."
+     ],
+     "refs": [
+      "iadt20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Avülse dişin kök yüzeyindeki periodontal ligament hücreleri kurudukça ölür; sütte saklanan diş, bu hücreleri saatlerce canlı tutabilir. Bu yüzden 'süte koy' kuralı okul ve spor kulüplerinde öğretilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tacından tut.",
+      "Hemen yerine koy.",
+      "Süt veya tükürük.",
+      "Süt dişi yerine konmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Avülse daimi dişte en önemli prognostik faktör ağız dışı kuru süredir.",
+      "Ellis III kırıkta pulpa açığa çıkmıştır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Telefonda arayan ebeveyne dişi tacından tutup yıkamadan (ya da 10 sn durulayıp) yerine koymasını öğret.",
+      "Yüz travmalı hastada diş sayısını kontrol et; eksik diş aspirasyon olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "14 yaşında, basketbolda üst ön kesici dişi çıkmış, 20 dakikadır sütte.",
+     "question": "Yaklaşım?",
+     "answer": "Daimi diş avülsiyonu: dişi SF ile nazikçe durula, yuvayı yıka, dişi tacından tutarak yerine yerleştir, esnek atel (diş hekimi), doksisiklin, tetanoz; 24-48 saatte diş hekimi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "iadt20",
+   "title": "International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth",
+   "authors": "Fouad AF, et al.",
+   "journal": "Dent Traumatol. 2020;36(4):331-342",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Fouad+IADT+guidelines+avulsion+permanent+teeth+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of dental injuries in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=tooth%20avulsion"
+  }
+ ]
+}
