@@ -2849,6 +2849,13 @@
  ],
  "changelog": [
   {
+   "id": "2026-12-05-baglanti",
+   "date": "2026-12-05",
+   "topicId": "",
+   "title": "Güncelleme sistemi çalışıyor",
+   "note": "Bu bildirimi görüyorsan İVEDİLİKLE içerik sunucusuna bağlandı. Yeni konular bu şekilde gelecek."
+  },
+  {
    "id": "2026-12-05-adr",
    "date": "2026-12-05",
    "topicId": "adrenalin",
