@@ -1,0 +1,693 @@
+{
+ "id": "pulmoner-emboli",
+ "title": "Pulmoner emboli",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. 2026 AHA/ACC kategorileri ikincil kaynaktan özetlendi; tam metinle karşılaştır.",
+ "mainGuideline": "2026 AHA/ACC çok dernekli akut PE kılavuzu + ESC 2019",
+ "summary": [
+  "Önce klinik olasılık (gestalt, Wells, Geneva), sonra D-dimer stratejisi, en son görüntüleme.",
+  "Düşük olasılıkta PERC'in 8 ölçütü negatifse test gerekmez.",
+  "D-dimer eşiğini yaşa (yaş × 10) veya klinik olasılığa (YEARS, PEGeD) göre ayarlamak gereksiz BT'yi azaltır.",
+  "2026 AHA/ACC kılavuzu 'masif / submasif' yerine A-E klinik kategorilerini getirdi.",
+  "Tedavide DOAC ilk seçenek; sistemik tromboliz yalnızca hemodinamik bozulmada."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı: klinik olasılık",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Şüpheli PE: tanı akışı",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "PE şüphesi, hemodinamik olarak stabil"
+      },
+      {
+       "kind": "decision",
+       "text": "Klinik olasılık düşük mü (< %15)?",
+       "yes": "PERC uygula",
+       "no": "Sonraki adım"
+      },
+      {
+       "kind": "decision",
+       "text": "PERC 8/8 negatif mi?",
+       "yes": "Test gerekmez, PE dışlandı",
+       "no": "D-dimer"
+      },
+      {
+       "kind": "step",
+       "text": "Olasılığa veya yaşa göre ayarlı D-dimer (YEARS, PEGeD, yaş × 10)"
+      },
+      {
+       "kind": "decision",
+       "text": "D-dimer eşiğin altında mı?",
+       "yes": "PE dışlandı",
+       "no": "BT pulmoner anjiyografi"
+      },
+      {
+       "kind": "end",
+       "text": "Yüksek olasılık: D-dimer istemeden doğrudan BTPA, beklerken antikoagülan"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Klinik şüpheyi önce klinik izlenimle (gestalt) veya bir skorla sınıflandır. Olasılık düşükse PERC, orta-düşükse ayarlı D-dimer, yüksekse doğrudan görüntüleme.",
+     "refs": [
+      "esc2019",
+      "acep2018"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**PERC (8 ölçüt):** yalnızca klinik olasılık düşükken (< %15) kullanılır. Hepsi negatifse D-dimer istemeye gerek yok.",
+     "refs": [
+      "acep2018"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yaş ≥ 50",
+      "Nabız ≥ 100/dk",
+      "SpO2 < %95 (oda havası)",
+      "Hemoptizi",
+      "Östrojen kullanımı",
+      "Geçirilmiş DVT/PE",
+      "Tek taraflı bacak şişliği",
+      "Son 4 haftada hastane yatışı gerektiren cerrahi veya travma"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Wells ölçütü",
+      "Puan"
+     ],
+     "rows": [
+      [
+       "DVT klinik bulguları",
+       "3"
+      ],
+      [
+       "PE, alternatif tanılardan daha olası",
+       "3"
+      ],
+      [
+       "Nabız > 100",
+       "1,5"
+      ],
+      [
+       "Son 4 haftada immobilizasyon veya cerrahi",
+       "1,5"
+      ],
+      [
+       "Geçirilmiş DVT/PE",
+       "1,5"
+      ],
+      [
+       "Hemoptizi",
+       "1"
+      ],
+      [
+       "Aktif kanser",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İki düzeyli Wells: ≤ 4 'PE olası değil', > 4 'PE olası'."
+    },
+    {
+     "type": "calc",
+     "id": "wells-pe",
+     "title": "Wells skoru (PE)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "DVT klinik bulguları",
+       "points": 3
+      },
+      {
+       "label": "PE, alternatif tanılardan daha olası",
+       "points": 3
+      },
+      {
+       "label": "Nabız > 100/dk",
+       "points": 1.5
+      },
+      {
+       "label": "Son 4 haftada immobilizasyon veya cerrahi",
+       "points": 1.5
+      },
+      {
+       "label": "Geçirilmiş DVT/PE",
+       "points": 1.5
+      },
+      {
+       "label": "Hemoptizi",
+       "points": 1
+      },
+      {
+       "label": "Aktif kanser",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "max": 4,
+       "label": "PE olası değil (≤ 4)",
+       "level": "low",
+       "note": "D-dimer (PEGeD'de < 1000 eşiği)"
+      },
+      {
+       "min": 4.5,
+       "label": "PE olası (> 4)",
+       "level": "high",
+       "note": "Doğrudan BTPA"
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "perc",
+     "title": "PERC",
+     "mode": "sum",
+     "note": "Yalnızca klinik olasılık düşükse kullan.",
+     "items": [
+      {
+       "label": "Yaş ≥ 50",
+       "points": 1
+      },
+      {
+       "label": "Nabız ≥ 100/dk",
+       "points": 1
+      },
+      {
+       "label": "SpO2 < %95",
+       "points": 1
+      },
+      {
+       "label": "Hemoptizi",
+       "points": 1
+      },
+      {
+       "label": "Östrojen kullanımı",
+       "points": 1
+      },
+      {
+       "label": "Geçirilmiş DVT/PE",
+       "points": 1
+      },
+      {
+       "label": "Tek taraflı bacak şişliği",
+       "points": 1
+      },
+      {
+       "label": "Son 4 haftada yatış gerektiren cerrahi/travma",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "max": 0,
+       "label": "PERC negatif",
+       "level": "low",
+       "note": "Düşük olasılıkta test gerekmez"
+      },
+      {
+       "min": 1,
+       "label": "PERC pozitif",
+       "level": "high",
+       "note": "D-dimer iste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tani-ddimer",
+   "title": "Tanı: D-dimer ve görüntüleme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Strateji",
+      "Kural"
+     ],
+     "rows": [
+      [
+       "Yaşa göre ayarlı",
+       "50 yaş üstünde eşik = yaş × 10 µg/L (FEU)"
+      ],
+      [
+       "YEARS",
+       "3 ölçüt: DVT bulgusu, hemoptizi, PE en olası tanı. Hiçbiri yoksa D-dimer < 1000, en az biri varsa < 500 ng/mL ise PE dışlanır"
+      ],
+      [
+       "PEGeD",
+       "Wells ≤ 4: D-dimer < 1000; Wells 4,5-6: < 500 ng/mL ise dışlanır"
+      ],
+      [
+       "Gebelik (adapte YEARS)",
+       "DVT bulgusu varsa önce bacak kompresyon USG; sonra YEARS ölçütleri + D-dimer"
+      ]
+     ],
+     "refs": [
+      "esc2019",
+      "aha2026"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ddimer-yas",
+     "title": "Yaşa göre D-dimer eşiği",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 72,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Eşik",
+       "expr": "max(500, yas*10)",
+       "unit": "µg/L FEU",
+       "decimals": 0
+      }
+     ],
+     "note": "50 yaş ve altında eşik 500. Laboratuvarın birimine dikkat (FEU / DDU)."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "72 yaşında kadın, Wells 1,5 (yalnızca taşikardi), D-dimer 640 µg/L FEU.",
+     "steps": [
+      "Wells ≤ 4: PE olası değil, D-dimer uygun.",
+      "Standart eşik 500: 640 pozitif, BT gerekirdi.",
+      "Yaşa göre eşik: 72 × 10 = 720.",
+      "640 < 720: negatif."
+     ],
+     "result": "Yaşa göre eşik ile PE dışlanır, BT'ye gerek kalmaz."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**BT pulmoner anjiyografi:** standart görüntüleme.",
+      "**V/Q sintigrafisi:** kontrast alerjisi, ileri böbrek yetmezliği, gebelikte (normal grafide) alternatif.",
+      "**Bacak kompresyon USG:** proksimal DVT görülürse çoğu durumda PE tedavisi için yeterlidir.",
+      "**Ekokardiyografi:** şoktaki hastada BT'ye gidemiyorsa sağ ventrikül yüklenmesi tedaviyi başlatmayı haklı çıkarabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "title": "Risk sınıflaması (2026 A-E)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "2026 AHA/ACC kılavuzu 'masif', 'submasif' ve 'düşük risk' terimlerini bırakıp beş klinik kategori tanımladı.",
+     "refs": [
+      "aha2026",
+      "litfl2026"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kategori",
+      "Tanım",
+      "Ne yapılır"
+     ],
+     "rows": [
+      [
+       "A: subklinik",
+       "Başka nedenle çekilen görüntülemede rastlantısal, semptomsuz PE",
+       "Acil servisten taburculuk mümkün"
+      ],
+      [
+       "B: semptomatik, düşük ağırlık",
+       "PESI I-II, sPESI 0 veya Hestia 0",
+       "Erken taburculuk genellikle önerilir"
+      ],
+      [
+       "C: semptomatik, yüksek ağırlık",
+       "PESI III-V, sPESI ≥ 1 veya Hestia ≥ 1; C1-C3 sağ ventrikül ve biyobelirteçe göre",
+       "Troponin veya BNP + laktat; PERT"
+      ],
+      [
+       "D: başlangıç halinde kardiyopulmoner yetmezlik",
+       "Normotansif şok veya yetmezlik öncesi tablo (laktat, kreatinin yükseliyor)",
+       "İleri tedaviler düşünülebilir"
+      ],
+      [
+       "E: kardiyopulmoner yetmezlik",
+       "E1 kalıcı hipotansiyon/kardiyojenik şok; E2 dirençli şok veya arrest",
+       "E1: ileri tedavi makul; E2: sistemik tromboliz makul"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Herhangi bir kategoriye solunum bulgusu (hipoksi, takipne, artan O2 ihtiyacı) varsa **R** eki eklenir."
+    },
+    {
+     "type": "p",
+     "text": "**sPESI (her biri 1 puan):** yaş > 80, kanser, kronik kalp veya akciğer hastalığı, nabız ≥ 110, sistolik KB < 100 mmHg, SpO2 < %90.",
+     "refs": [
+      "esc2019"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "spesi",
+     "title": "sPESI",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş > 80",
+       "points": 1
+      },
+      {
+       "label": "Kanser",
+       "points": 1
+      },
+      {
+       "label": "Kronik kalp yetmezliği veya kronik akciğer hastalığı",
+       "points": 1
+      },
+      {
+       "label": "Nabız ≥ 110/dk",
+       "points": 1
+      },
+      {
+       "label": "Sistolik KB < 100 mmHg",
+       "points": 1
+      },
+      {
+       "label": "SpO2 < %90",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "max": 0,
+       "label": "sPESI 0: düşük ağırlık",
+       "level": "low",
+       "note": "2026: kategori B, ayaktan tedavi adayı"
+      },
+      {
+       "min": 1,
+       "label": "sPESI ≥ 1: yüksek ağırlık",
+       "level": "high",
+       "note": "2026: kategori C, troponin/BNP + laktat, eko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Klinik olasılık orta-yüksekse ve kanama riski kabul edilebilirse görüntüleme beklenirken antikoagülasyon başla.",
+      "Uygun hastada **DOAC**, VKA'ya tercih edilir. Parenteral gerekiyorsa **DMAH**, fraksiyone olmayan heparine tercih edilir.",
+      "UFH: reperfüzyon olasılığı yüksekse, ağır böbrek yetmezliğinde veya aşırı obezitede.",
+      "C-E kategorisinde biyobelirteç (troponin/BNP) + laktat ve PERT aktivasyonu.",
+      "A-C2 kategorisinde sistemik tromboliz zararlıdır; kateter tedavileri rutin değildir.",
+      "Hipotansiyonda: dikkatli sıvı (en fazla ~500 mL), norepinefrin, gerekirse dobutamin.",
+      "Kalıcı hipotansiyon/arrest: sistemik tromboliz, kontrendikeyse kateter veya cerrahi embolektomi, VA-ECMO."
+     ],
+     "refs": [
+      "aha2026",
+      "esc2019"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Apiksaban",
+       "10 mg 2x1 7 gün, sonra 5 mg 2x1"
+      ],
+      [
+       "Rivaroksaban",
+       "15 mg 2x1 21 gün, sonra 20 mg 1x1"
+      ],
+      [
+       "Enoksaparin",
+       "1 mg/kg SC 2x1"
+      ],
+      [
+       "UFH",
+       "80 U/kg IV bolus, 18 U/kg/saat infüzyon (aPTT ile)"
+      ],
+      [
+       "Alteplaz (stabil olmayan PE)",
+       "100 mg, 2 saatte IV"
+      ],
+      [
+       "Alteplaz (hızlandırılmış, arrest)",
+       "0,6 mg/kg 15 dakikada (en fazla 50 mg)"
+      ]
+     ],
+     "refs": [
+      "esc2019"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "C-E kategorisinde derin sedasyon ve entübasyondan kaçın: indüksiyon ve pozitif basınç sağ ventrikülü çöktürüp arreste yol açabilir. Gerekiyorsa hemodinamiyi en az bozan ilaçla, vazopresör hazırken."
+    }
+   ]
+  },
+  {
+   "key": "disposition",
+   "title": "Yatış ve taburculuk",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "A ve B kategorisinde (Hestia 0 veya sPESI 0) ayaktan tedavi makul; sosyal destek ve ilaca erişim sağlanmalı.",
+      "C1 ve üzeri: serviste veya monitörlü yatakta izlem; C3-D-E yoğun bakım ve PERT.",
+      "Taburculukta ilk hafta içinde kontrol, 3. ayda değerlendirme ve en az 1 yıl kronik tromboembolik hastalık açısından semptom sorgusu.",
+      "3-6 aydan uzun tedavi gerekirse yarım doz apiksaban veya rivaroksaban önerilir.",
+      "Antikoagüle hastaya rutin VKF filtresi zararlıdır; yalnızca antikoagülasyon kontrendikeyse, çıkarılabilir filtre."
+     ],
+     "refs": [
+      "aha2026",
+      "litfl2026"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "2026 kılavuzu, PE için AHA/ACC'nin yayımladığı **ilk resmi kılavuz**. 2011'deki belge bir bilimsel bildiriydi; acil tıp (ACEP) ve göğüs hastalıkları (CHEST) dahil 10 derneğin ortak metni."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "YEARS çalışmasında klinik olasılığa göre D-dimer eşiği yükseltilince BT ihtiyacı yaklaşık %14 azaldı; 3 aylık takipte kaçan PE oranı güvenli sınırlarda kaldı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "**PERC = 8:** Yaş, Nabız, SpO2, Hemoptizi, Östrojen, Geçirilmiş VTE, Tek bacak şişliği, Cerrahi/travma. Yalnızca düşük olasılıkta.",
+      "**Yaş × 10:** 50 yaş üstünde D-dimer eşiği.",
+      "**YEARS 0 → 1000, ≥ 1 → 500.**",
+      "**sPESI 6 madde:** Yaş > 80, Kanser, Kardiyopulmoner hastalık, Nabız ≥ 110, SKB < 100, SpO2 < 90.",
+      "Alteplaz: 100 mg / 2 saat; arrestte 0,6 mg/kg / 15 dk."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "PE'de en sık EKG bulgusu sinüs taşikardisidir; S1Q3T3 klasik ama düşük duyarlılıklı.",
+      "**McConnell bulgusu:** sağ ventrikül serbest duvarı akinetik, apeks korunmuş. Akut PE için özgüllüğü yüksek.",
+      "Akciğer grafisi: Westermark (oligemi), Hampton tümseği (kama şeklinde infarkt). Çoğu zaman grafi normaldir.",
+      "Yüksek riskli PE'de tedavi: sistemik tromboliz. Kontrendikasyonda cerrahi veya kateter embolektomi.",
+      "Gebelikte tercih edilen antikoagülan DMAH; DOAC ve varfarin kullanılmaz.",
+      "60/60 bulgusu (pulmoner akselerasyon zamanı < 60 ms ve triküspit gradyanı < 60 mmHg) akut PE'yi düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Önce olasılığı yaz, sonra D-dimer iste. Yüksek olasılıklı hastada D-dimer istemek yalnızca zaman kaybettirir.",
+      "PERC'i 'herkes için tarama' olarak kullanma; gestalt düşük değilse geçersiz.",
+      "Hipotansif PE hastasına litrelerce sıvı verme; sağ ventrikülü daha da genişletir. Erken norepinefrin.",
+      "Şoktaki hastada BT'ye gitmeden önce yatak başı eko: dilate sağ ventrikül + DVT USG pozitifse tedaviye başlanabilir.",
+      "Senkopla gelen hastada PE'yi açıklanamayan taşikardi, hipoksi veya DVT bulgusu varsa ara; her senkopa rutin PE taraması gerekmez.",
+      "Konsültasyonda kategoriyi söyle: 'C2, troponin yüksek, sağ ventrikül dilate, normotansif' tek cümlede durumu anlatır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Vaka 1",
+     "text": "58 yaşında erkek, 2 gün önce başlayan nefes darlığı. KB 118/76, nabız 112, SpO2 %91. BTPA'da bilateral PE. Troponin yüksek, ekoda sağ ventrikül dilate. Laktat 1,4.",
+     "question": "2026 kategorisi nedir, tromboliz verilir mi?",
+     "answer": "Normotansif, sPESI ≥ 1 (nabız ≥ 110), sağ ventrikül dilatasyonu ve troponin yüksekliği var: kategori C (alt kategori sağ ventrikül + biyobelirteçe göre C2-C3), hipoksi nedeniyle R eki. Sistemik tromboliz rutin değildir; DMAH ile antikoagülasyon, monitörlü izlem ve PERT. Laktat yükselir veya KB düşerse D-E kategorisine geçer ve ileri tedavi gündeme gelir."
+    },
+    {
+     "type": "case",
+     "title": "Vaka 2",
+     "text": "31 yaşında kadın, oral kontraseptif kullanıyor, plöretik göğüs ağrısı. Nabız 88, SpO2 %98. Klinik izlenimin düşük olasılık.",
+     "question": "PERC ile test gerekmez mi?",
+     "answer": "Hayır. Östrojen kullanımı PERC ölçütlerinden biri, PERC pozitif. D-dimer istenir; negatifse PE dışlanır."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2026-02",
+     "old": "Masif / submasif / düşük risk (AHA 2011) ve ESC 2019 dört düzeyli risk.",
+     "new": "AHA/ACC 2026: A-E klinik kategorileri ve R eki.",
+     "refs": [
+      "aha2026"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026-02",
+     "old": "Uzun süreli tedavide tam doz DOAC.",
+     "new": "3-6 aydan uzun tedavide yarım doz apiksaban veya rivaroksaban önerilir.",
+     "refs": [
+      "aha2026"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha2026",
+   "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+   "authors": "Creager MA, et al.",
+   "journal": "J Am Coll Cardiol. 2026;87(13). doi:10.1016/j.jacc.2025.11.005",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41712898/"
+  },
+  {
+   "id": "esc2019",
+   "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+   "authors": "Konstantinides SV, Meyer G, et al.",
+   "journal": "Eur Heart J. 2020;41(4):543-603",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehz405"
+  },
+  {
+   "id": "acep2018",
+   "title": "ACEP Clinical Policy: Suspected acute pulmonary embolism",
+   "authors": "Wolf SJ, et al.",
+   "journal": "Ann Emerg Med. 2018;71(5):e59-e109",
+   "year": 2018,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acep.org/patient-care/clinical-policies/"
+  },
+  {
+   "id": "years2017",
+   "title": "YEARS çalışması: Simplified diagnostic management of suspected pulmonary embolism",
+   "authors": "van der Hulle T, et al.",
+   "journal": "Lancet. 2017;390:289-297",
+   "year": 2017,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=YEARS+van+der+Hulle+2017+Lancet"
+  },
+  {
+   "id": "litfl2026",
+   "title": "LITFL: Goodbye Massive and Submassive",
+   "authors": "Life in the Fast Lane",
+   "journal": "2026",
+   "year": 2026,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://litfl.com/goodbye-massive-and-submassive/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pulmonary embolism in adults: Approach to diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/clinical-presentation-evaluation-and-diagnosis-of-the-nonpregnant-adult-with-suspected-acute-pulmonary-embolism"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "id": "anafilaksi",
+ "title": "Anafilaksi",
+ "chapter": "alerji-ve-immunoloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WAO Anafilaksi Rehberi 2020 + JTF Practice Parameter 2023 + GA2LEN 2024 tanımı",
+ "summary": [
+  "Anafilaksi hızlı ilerleyen, ölümcül olabilen sistemik alerjik reaksiyondur; tanı kliniktir.",
+  "İlk ve tek hayat kurtarıcı ilaç IM adrenalindir: 0,01 mg/kg (1 mg/mL), erişkinde en fazla 0,5 mg, uyluk ön-yan yüz, 5 dakikada bir tekrar.",
+  "Antihistaminik ve steroid adrenalinin yerini tutmaz; steroidin bifazik reaksiyonu önlediğine dair kanıt yok.",
+  "İki doz IM adrenaline yanıt yoksa refrakter anafilaksi: IV adrenalin infüzyonu ve sıvı.",
+  "Taburcu ederken iki oto-enjektör, yazılı eylem planı ve alerji polikliniği."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "WAO 2020 ölçütlerine göre aşağıdakilerden **biri** varsa anafilaksi olasılığı yüksektir:",
+     "refs": [
+      "wao2020"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**1.** Dakikalar-saatler içinde başlayan deri/mukoza tutulumu (yaygın ürtiker, kaşıntı, kızarıklık, dudak-dil-uvula ödemi) **ve** şunlardan en az biri: solunum sıkıntısı (dispne, wheezing, stridor, hipoksemi), kan basıncı düşüklüğü veya son organ bulgusu (senkop, inkontinans, hipotoni), ciddi GİS bulguları (kramp tarzı karın ağrısı, tekrarlayan kusma).",
+      "**2.** Bilinen ya da yüksek olasılıklı bir alerjene maruziyetten sonra deri bulgusu olmasa bile akut hipotansiyon, bronkospazm veya larinks tutulumu."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "GA2LEN 2024 uzlaşı raporu bu iki eski tanımı (NIAID/FAAN 2006 ve WAO 2020) tek bir tanım ve klinik destek aracı ile değiştirmeyi öneriyor. Pratikte mantık aynı: hızlı başlangıç + en az iki sistem ya da alerjen sonrası tek başına hayatı tehdit eden bulgu.",
+     "refs": [
+      "ga2len2024"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Hipotansiyon (sistolik)"
+     ],
+     "rows": [
+      [
+       "1 ay - 1 yaş",
+       "< 70 mmHg"
+      ],
+      [
+       "1 - 10 yaş",
+       "< 70 + (2 × yaş) mmHg"
+      ],
+      [
+       "11 - 17 yaş",
+       "< 90 mmHg"
+      ],
+      [
+       "Erişkin",
+       "< 90 mmHg veya bazalin %30'undan fazla düşüş"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Triptaz:** Belirtiler başladıktan sonra mümkün olan en kısa sürede (ideal 30 dk - 2 saat), bazal değer için en az 24 saat sonra tekrar. Akut değer > 1,2 × bazal + 2 ng/mL ise mast hücre aktivasyonunu destekler. Normal triptaz anafilaksiyi dışlamaz (özellikle besin anafilaksisinde).",
+     "refs": [
+      "wao2020",
+      "jtf2023"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Ayırıcı tanı:** vazovagal senkop (bradikardi, soluk-soğuk deri, ürtiker yok), astım atağı, panik atak, ACE inhibitörü / herediter anjiyoödem (ürtiker ve kaşıntı yok, adrenaline yanıt zayıf), skombroid zehirlenme, sepsis, karsinoid."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Anafilaksi: ilk 10 dakika",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Anafilaksi şüphesi"
+      },
+      {
+       "kind": "step",
+       "text": "Tetikleyiciyi durdur, yardım çağır, sırtüstü pozisyon"
+      },
+      {
+       "kind": "step",
+       "text": "IM adrenalin 0,01 mg/kg (en fazla 0,5 mg), uyluk ön-yan"
+      },
+      {
+       "kind": "step",
+       "text": "O2, damar yolu, hipotansiyonda sıvı bolusu"
+      },
+      {
+       "kind": "decision",
+       "text": "5 dakikada düzelme var mı?",
+       "yes": "Gözlem, ek tedaviler",
+       "no": "IM adrenalini tekrarla"
+      },
+      {
+       "kind": "decision",
+       "text": "2 doz IM + sıvıya rağmen sürüyor mu?",
+       "yes": "Refrakter: IV adrenalin infüzyonu",
+       "no": "Gözlem süresine göre izlem"
+      },
+      {
+       "kind": "end",
+       "text": "Beta-bloker kullanıyorsa glukagon; arrestte ALS algoritması"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Tetikleyiciyi durdur (infüzyon, kontrast, ilaç). Arı iğnesi varsa kazıyarak çıkar.",
+      "**IM adrenalin** hemen, uyluk ön-yan yüzüne. Tanıdan emin olmayı bekleme.",
+      "Pozisyon: sırtüstü, bacaklar yukarı. Solunum sıkıntısında yarı oturur. Gebede sol yan. Hastayı aniden ayağa kaldırma veya oturtma.",
+      "Yüksek akım O2, iki geniş damar yolu, monitör.",
+      "Hipotansiyonda kristaloid bolus: erişkinde 500-1000 mL, çocukta 10-20 mL/kg, yanıta göre tekrar.",
+      "5 dakikada yanıt yoksa IM adrenalini tekrarla.",
+      "2 doz IM adrenalin + sıvıya rağmen devam ediyorsa: **refrakter anafilaksi** → IV adrenalin infüzyonu, yoğun bakım/anestezi desteği."
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "adrenalin-im",
+     "title": "IM adrenalin dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.01*kg, kg<40 ? 0.3 : 0.5)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "1 mg/mL ampulden hacim",
+       "expr": "min(0.01*kg, kg<40 ? 0.3 : 0.5)",
+       "unit": "mL",
+       "decimals": 2
+      }
+     ],
+     "note": "Çocukta üst sınır 0,3 mg (burada 40 kg altı çocuk kabul edildi [T]); erişkinde 0,5 mg."
+    },
+    {
+     "type": "calc",
+     "id": "adrenalin-inf",
+     "title": "IV adrenalin infüzyon hızı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Hedef doz",
+       "unit": "mcg/kg/dk",
+       "default": 0.1,
+       "min": 0.01,
+       "max": 1,
+       "step": 0.01
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki adrenalin",
+       "unit": "mg / 100 mL",
+       "default": 1,
+       "min": 0.5,
+       "max": 10,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/100",
+       "unit": "mcg/mL",
+       "decimals": 0
+      },
+      {
+       "label": "İnfüzyon hızı",
+       "expr": "doz*kg*60/(mg*1000/100)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "Hesap yardımcısıdır; kurumunun infüzyon protokolüyle karşılaştır."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "80 kg erişkin, iki doz IM adrenaline rağmen KB 75/40.",
+     "steps": [
+      "1 mg adrenalin 100 mL SF içinde: 10 mcg/mL.",
+      "Başlangıç 0,1 mcg/kg/dk × 80 kg = 8 mcg/dk.",
+      "8 mcg/dk × 60 = 480 mcg/saat.",
+      "480 ÷ 10 = 48 mL/saat."
+     ],
+     "result": "48 mL/saat ile başla, KB ve nabza göre titre et."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Adrenalin IM (1 mg/mL)",
+       "0,01 mg/kg; erişkin en fazla 0,5 mg, çocuk en fazla 0,3 mg",
+       "5 dakikada bir tekrar edilebilir"
+      ],
+      [
+       "Oto-enjektör",
+       "< 25 kg: 0,15 mg; ≥ 25 kg: 0,3 mg",
+       "Bazı ülkelerde 0,5 mg seçeneği var"
+      ],
+      [
+       "Adrenalin IV infüzyon",
+       "0,05-0,1 mcg/kg/dk ile başla, yanıta göre titre et",
+       "Yalnızca monitörde, refrakter vakada [T]"
+      ],
+      [
+       "Glukagon (beta-bloker kullanan)",
+       "1-5 mg IV 5 dk'da, sonra 5-15 mcg/dk infüzyon",
+       "Kusma yapar; havayolunu koru"
+      ],
+      [
+       "Salbutamol nebül",
+       "2,5-5 mg",
+       "Adrenaline ek, bronkospazm sürüyorsa"
+      ],
+      [
+       "H1 antihistaminik",
+       "Örn. setirizin 10 mg PO veya feniramin IV",
+       "Yalnızca deri bulguları için, hayat kurtarmaz"
+      ],
+      [
+       "Steroid",
+       "Rutin önerilmez",
+       "Refrakter vaka veya eşlik eden astımda düşünülebilir"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Perfüzyonu olan hastaya **1 mg IV bolus adrenalin verilmez**. 1 mg bolus yalnızca kardiyak arrestte. Yanlış konsantrasyon ve IV bolus, anafilaksideki ilaç hatalarının başında gelir."
+    }
+   ]
+  },
+  {
+   "key": "disposition",
+   "title": "Gözlem ve taburculuk",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bifazik reaksiyon (ilk tablo düzeldikten sonra yeni tetikleyici olmadan tekrar) olguların yaklaşık %5'inde görülür; çoğu ilk 12 saatte olur. Risk: ağır ilk reaksiyon ve birden fazla doz adrenalin gereksinimi.",
+     "refs": [
+      "jtf2023"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Önerilen gözlem"
+     ],
+     "rows": [
+      [
+       "Tek doz adrenaline hızlı ve tam yanıt, düşük risk",
+       "En az 2 saat"
+      ],
+      [
+       "2 doz adrenalin gerekti veya önceki bifazik reaksiyon",
+       "En az 6 saat"
+      ],
+      [
+       "Ağır reaksiyon, > 2 doz adrenalin, refrakter vaka",
+       "12 saat veya yatış"
+      ]
+     ],
+     "refs": [
+      "rcuk2021"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Taburculukta **2 adet adrenalin oto-enjektörü** reçete et ve kullanımı göster.",
+      "Yazılı anafilaksi eylem planı ve tetikleyiciden kaçınma bilgisi.",
+      "Alerji-immünoloji polikliniğine sevk; bazal triptaz için kontrol.",
+      "Beta-bloker / ACE inhibitörü kullanımını gözden geçir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "**Alfa-gal sendromu:** Bazı kene ısırıkları, kırmızı ete karşı IgE oluşturur. Reaksiyon etten 3-6 saat sonra, çoğu zaman gece başlar. Bu yüzden 'gece sebepsiz anafilaksi' öyküsünde akşam yemeğini sormak tanı koydurabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anafilaksilerin yaklaşık %10-20'sinde hiç deri bulgusu olmaz. Ürtiker yokluğu anafilaksiyi dışlamaz; özellikle izole hipotansiyon ile gelen ilaç ve arı reaksiyonlarında."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Steroidlerin bifazik reaksiyonu önlediği fikri yıllarca rutin uygulamayı belirledi, ama sistematik derlemeler bunu desteklemedi. JTF ve Resuscitation Council UK artık rutin steroid önermiyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "**0,01 - 0,5 - 5:** 0,01 mg/kg, en fazla 0,5 mg, 5 dakikada bir.",
+      "**IM = 1 mg/mL (eski adıyla 1:1000).** IV infüzyon için seyreltilir.",
+      "Uyluk ön-yan yüz, deltoidden daha hızlı ve yüksek kan düzeyi sağlar.",
+      "Triptaz: erken al (ilk 2 saat), 24 saat sonra bazal.",
+      "Beta-bloker kullanan + dirençli hipotansiyon = glukagon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Anafilakside ilk basamak ilaç: IM adrenalin (antihistaminik veya steroid şıkları çeldiricidir).",
+      "Beta-bloker kullanan hastada adrenaline dirençli anafilaksi → glukagon.",
+      "**Kounis sendromu:** Alerjik reaksiyonla birlikte akut koroner sendrom (mast hücre mediatörleriyle koroner vazospazm veya plak rüptürü).",
+      "ACE inhibitörü anjiyoödemi bradikinin aracılıdır; ürtiker ve kaşıntı yoktur, adrenalin/antihistaminik/steroide yanıt zayıftır.",
+      "Ani pozisyon değişikliğinde 'boş ventrikül' sendromu ile arrest gelişebilir; hasta sırtüstü tutulur.",
+      "Triptaz zamanlaması ve 20% + 2 formülü (akut > 1,2 × bazal + 2)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Adrenalini ampulden **1 mL'lik insülin enjektörüyle** çek; 70 kg erişkin için 0,5 mL. Yanlış doz riski en aza iner.",
+      "Şüphedeysen ver: IM adrenalinin ciddi yan etkisi nadirdir, gecikmiş adrenalin ise ölümle ilişkilidir.",
+      "IV kontrast veya antibiyotik infüzyonu sırasında hipotansiyon + taşikardi gördüğünde önce infüzyonu kapat, sonra adrenalin.",
+      "Refrakter vakada infüzyon hazırlanırken IM dozları aksatma.",
+      "Taburculukta oto-enjektörün eczanede bulunup bulunmadığını sor; yoksa hastaya ampul + enjektörle uygulamayı göster [T].",
+      "Dosyaya tetikleyiciyi, verilen adrenalin dozlarını ve saatlerini yaz; triptaz örneğinin saati sonradan yorum için önemli."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Vaka 1",
+     "text": "45 yaşında kadın, IV seftriakson başladıktan 5 dakika sonra baş dönmesi. KB 78/40, nabız 128. Deride bulgu yok, akciğerler temiz.",
+     "question": "Deri bulgusu yokken anafilaksi denir mi, ne yaparsın?",
+     "answer": "Evet. Olası alerjene maruziyetten sonra akut hipotansiyon tek başına yeterli (WAO 2020 ölçüt 2). İnfüzyonu durdur, sırtüstü bacaklar yukarı, 0,5 mg IM adrenalin, sıvı bolusu, 5 dakikada yanıtsızsa tekrar."
+    },
+    {
+     "type": "case",
+     "title": "Vaka 2",
+     "text": "68 yaşında erkek, metoprolol kullanıyor, arı sokması sonrası anafilaksi. İki doz IM adrenalin ve 2 L sıvıya rağmen KB 70/40.",
+     "question": "Bir sonraki ilaç?",
+     "answer": "Beta-bloker kullanımına bağlı dirençli anafilaksi: glukagon 1-5 mg IV 5 dakikada, ardından infüzyon. Aynı anda IV adrenalin infüzyonu başlatılır. Kusmaya karşı havayolunu koru."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "Anafilakside rutin IV steroid ve H1 antihistaminik, bifazik reaksiyonu önlemek için.",
+     "new": "Rutin steroid önerilmez; antihistaminik yalnızca deri bulgularının rahatlatılması için.",
+     "refs": [
+      "jtf2023",
+      "rcuk2021"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "İki farklı tanı ölçütü (NIAID/FAAN 2006 ve WAO 2020).",
+     "new": "GA2LEN 2024 uzlaşısı tek tanım ve klinik destek aracı öneriyor.",
+     "refs": [
+      "ga2len2024"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wao2020",
+   "title": "World Allergy Organization Anaphylaxis Guidance 2020",
+   "authors": "Cardona V, Ansotegui IJ, Ebisawa M, et al.",
+   "journal": "World Allergy Organ J. 2020;13(10):100472",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33204386/"
+  },
+  {
+   "id": "ga2len2024",
+   "title": "Anaphylaxis definition, overview, and clinical support tool: 2024 consensus report (GA2LEN)",
+   "authors": "Dribin TE, et al. [T]",
+   "journal": "J Allergy Clin Immunol. 2025;156(2):406-417",
+   "year": 2025,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39880313/"
+  },
+  {
+   "id": "jtf2023",
+   "title": "Anaphylaxis: 2023 practice parameter update (Joint Task Force)",
+   "authors": "Golden DBK, Wang J, Waserman S, et al. [T]",
+   "journal": "Ann Allergy Asthma Immunol. 2024;132(2):124-176 [T]",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://www.aafp.org/afp/2024/1100/practice-guidelines-anaphylaxis"
+  },
+  {
+   "id": "rcuk2021",
+   "title": "Emergency treatment of anaphylaxis: Guidelines for healthcare providers",
+   "authors": "Resuscitation Council UK",
+   "journal": "2021",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment"
+  },
+  {
+   "id": "tr2021",
+   "title": "Anafilaksi Cep Rehberi 2021",
+   "authors": "Türkiye Ulusal Alerji ve Klinik İmmünoloji Derneği (AID)",
+   "journal": "2021",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.aid.org.tr/wp-content/uploads/2021/03/Anafilaksi-Cep-Rehberi_2021.pdf"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Anaphylaxis: Emergency treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/anaphylaxis-emergency-treatment"
+  }
+ ]
+}

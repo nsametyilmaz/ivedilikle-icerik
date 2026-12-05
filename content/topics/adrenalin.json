@@ -1,0 +1,450 @@
+{
+ "id": "adrenalin",
+ "title": "Adrenalin (epinefrin)",
+ "kind": "drug",
+ "chapter": "ilac-resusitasyon-vazoaktif",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AHA/ERC 2025 resüsitasyon kılavuzları, WAO 2020 anafilaksi rehberi",
+ "summary": [
+  "Alfa ve beta adrenerjik agonist: vazokonstriksiyon, inotropi, kronotropi, bronkodilatasyon, mast hücre stabilizasyonu.",
+  "Türkiye'de ampul genellikle 1 mg/1 mL (1 mg/mL) [T]. IV bolus için 0,1 mg/mL'ye seyreltilir.",
+  "Arrestte 1 mg IV/IO 3-5 dakikada bir; anafilakside 0,5 mg IM; şokta infüzyon.",
+  "En sık hata: konsantrasyon karışıklığı ve perfüzyonu olan hastaya IV bolus."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Kardiyak arrest",
+       "1 mg IV/IO, 3-5 dakikada bir",
+       "0,01 mg/kg IV/IO (0,1 mg/mL'den 0,1 mL/kg), en fazla 1 mg"
+      ],
+      [
+       "Anafilaksi",
+       "0,5 mg IM (1 mg/mL), 5 dakikada bir",
+       "0,01 mg/kg IM, en fazla 0,3 mg"
+      ],
+      [
+       "Refrakter anafilaksi",
+       "0,05-0,1 mcg/kg/dk IV infüzyon, titre",
+       "Aynı, mcg/kg/dk ile"
+      ],
+      [
+       "Semptomatik bradikardi",
+       "2-10 mcg/dk infüzyon",
+       "0,1-1 mcg/kg/dk infüzyon [T]"
+      ],
+      [
+       "Şok (vazopresör/inotrop)",
+       "0,05-0,5 mcg/kg/dk infüzyon",
+       "0,05-1 mcg/kg/dk [T]"
+      ],
+      [
+       "Push-dose (geçici hipotansiyon)",
+       "10-20 mcg IV, 2-5 dakikada bir",
+       "Önerilmez / uzman"
+      ],
+      [
+       "Krup (nebül)",
+       "-",
+       "0,5 mL/kg 1 mg/mL (en fazla 5 mL), nebülize"
+      ]
+     ],
+     "refs": [
+      "aha2025",
+      "wao2020"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "adr-arrest-cocuk",
+     "title": "Arrest dozu (çocuk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 1,
+       "max": 100,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.01*kg,1)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "0,1 mg/mL'den hacim",
+       "expr": "min(0.01*kg,1)/0.1",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "adr-im",
+     "title": "Anafilaksi IM dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz (1 mg/mL)",
+       "expr": "min(0.01*kg, kg<40 ? 0.3 : 0.5)",
+       "unit": "mg = mL",
+       "decimals": 2
+      }
+     ],
+     "note": "Çocuk üst sınırı 0,3 mg için 40 kg altı çocuk kabul edildi [T]."
+    },
+    {
+     "type": "calc",
+     "id": "adr-inf",
+     "title": "İnfüzyon hızı (mcg/kg/dk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 0.1,
+       "min": 0.01,
+       "max": 2,
+       "step": 0.01
+      },
+      {
+       "id": "mg",
+       "label": "Adrenalin",
+       "unit": "mg",
+       "default": 4,
+       "min": 0.5,
+       "max": 20,
+       "step": 0.5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 10,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "adr-krup",
+     "title": "Krup nebül",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 12,
+       "min": 2,
+       "max": 60,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "1 mg/mL adrenalin",
+       "expr": "min(0.5*kg,5)",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "SF ile 4-5 mL'ye tamamlanabilir [T]. Etki 1-2 saat sürer; en az 2 saat gözlem."
+    }
+   ]
+  },
+  {
+   "key": "hazirlama",
+   "title": "Hazırlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "example",
+     "title": "Push-dose adrenalin (10 mcg/mL)",
+     "text": "1 mg/mL ampulden başlarsan:",
+     "steps": [
+      "1 mL adrenalini (1 mg) 9 mL SF ile 10 mL'ye seyrelt: 0,1 mg/mL (100 mcg/mL).",
+      "Bu karışımdan 1 mL al, 9 mL SF ile 10 mL'ye tamamla: 10 mcg/mL.",
+      "1-2 mL (10-20 mcg) IV, 2-5 dakikada bir."
+     ],
+     "result": "Enjektörü 'ADRENALİN 10 mcg/mL' diye etiketle; arrest dozu (0,1 mg/mL) ile karışmasın."
+    },
+    {
+     "type": "example",
+     "title": "Örnek: şokta infüzyon",
+     "text": "80 kg hasta, 4 mg adrenalin 250 mL SF içinde (16 mcg/mL), hedef 0,1 mcg/kg/dk.",
+     "steps": [
+      "0,1 × 80 = 8 mcg/dk",
+      "8 × 60 = 480 mcg/saat",
+      "480 ÷ 16 = 30 mL/saat"
+     ],
+     "result": "30 mL/saat."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Arrest ve anafilakside mutlak kontrendikasyon yoktur.** Diğer endikasyonlarda dikkat edilecekler:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hipertrofik obstrüktif kardiyomiyopati: çıkış yolu obstrüksiyonunu artırabilir.",
+      "Ciddi koroner arter hastalığı, taşiaritmi: iskemi ve aritmi riski.",
+      "Kokain/amfetamin toksisitesi ile hipertansiyon: alfa etkisi artar.",
+      "Feokromositoma.",
+      "Dar açılı glokom (sistemik kullanımda göreceli) [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Sık:** taşikardi, çarpıntı, tremor, anksiyete, baş ağrısı, solukluk.",
+      "**Kardiyak:** ventriküler aritmi, hipertansiyon, miyokard iskemisi, stres kardiyomiyopatisi (özellikle IV bolus hatalarında).",
+      "**Metabolik:** hiperglisemi, hipokalemi, laktat yükselmesi (beta-2 aracılı tip B laktik asidoz).",
+      "**Lokal:** ekstravazasyonda doku iskemisi, nekroz; tedavide fentolamin infiltrasyonu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta-blokerler",
+       "Adrenaline yanıt azalır (anafilakside glukagon). Selektif olmayanlarda karşılanmamış alfa etkisi: ciddi hipertansiyon + refleks bradikardi."
+      ],
+      [
+       "TCA, MAO inhibitörleri",
+       "Presör etki ve aritmi riski artar."
+      ],
+      [
+       "Halojenli inhalasyon anestezikleri",
+       "Ventriküler aritmi riski."
+      ],
+      [
+       "Kokain, amfetamin",
+       "Sempatomimetik etki artar."
+      ],
+      [
+       "Digoksin",
+       "Aritmi riski artar."
+      ],
+      [
+       "Alfa blokerler, antipsikotikler",
+       "Alfa etkisi bloke: vazodilatasyon, beklenenden az KB yanıtı."
+      ],
+      [
+       "İnsülin, oral antidiyabetikler",
+       "Hiperglisemi; doz ayarı gerekebilir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Parmak, burun, penis, kulağa adrenalinli lokal anestezik yapılmaz' kuralı büyük ölçüde prokainin eski asitli formülasyonlarına dayanıyor. Modern çalışmalarda adrenalinli lidokainle dijital blokta nekroz bildirilmedi; yine de kurum pratiğine uy."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PARAMEDIC2 (NEJM 2018): hastane dışı arrestte adrenalin 30 günlük sağkalımı artırdı (%3,2'ye karşı %2,4), ama iyi nörolojik sonuçlu sağkalımı anlamlı artırmadı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "**1 mg/mL = IM** (anafilaksi). **0,1 mg/mL = IV** (arrest). **10 mcg/mL = push-dose.**",
+      "Şoklanamayan ritimde adrenalin mümkün olan en erken zamanda; şoklanabilir ritimde 3. şoktan sonra [T: ERC 2025 ile kontrol et].",
+      "Çocuk arrest: 0,01 mg/kg = 0,1 mL/kg (0,1 mg/mL).",
+      "IM için uyluk ön-yan yüz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Beta-bloker kullanan hastada adrenaline dirençli anafilaksi → glukagon.",
+      "Selektif olmayan beta-bloker + adrenalin → hipertansif kriz ve refleks bradikardi.",
+      "Adrenalinin beta-2 etkisi laktatı yükseltir; şokta laktat klirensini yorumlarken akılda tut.",
+      "Krupta nebül adrenalin sonrası 'rebound' için gözlem gerekir; deksametazon birlikte verilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Arrest arabasında 1 mg/mL ve 0,1 mg/mL adrenalini farklı yerde ve etiketli tut.",
+      "Periferik damar yolundan düşük doz infüzyon, büyük ve proksimal bir venden kısa süreli verilebilir; ekstravazasyona karşı sık kontrol et [T].",
+      "Push-dose adrenalin indüksiyon sonrası hipotansiyonda köprüdür, sıvı ve infüzyonun yerini tutmaz.",
+      "İnfüzyon başlarken laktat ve kan şekeri yükselmesini beklenen yan etki olarak not et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Vaka",
+     "text": "Asistan, anafilaksili 70 kg hastaya 'adrenalin 0,5 mg ver' istemini IV bolus olarak uygulamak üzere.",
+     "question": "Ne yaparsın?",
+     "answer": "Durdur. Perfüzyonu olan hastada adrenalin IM verilir: 1 mg/mL'den 0,5 mL uyluğa. IV bolus yalnızca arrestte (1 mg). IV gerekiyorsa seyreltilmiş infüzyon olarak, monitörle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha2025",
+   "title": "2025 American Heart Association Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+  },
+  {
+   "id": "wao2020",
+   "title": "World Allergy Organization Anaphylaxis Guidance 2020",
+   "authors": "Cardona V, et al.",
+   "journal": "World Allergy Organ J. 2020;13(10):100472",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33204386/"
+  },
+  {
+   "id": "paramedic2",
+   "title": "A Randomized Trial of Epinephrine in Out-of-Hospital Cardiac Arrest (PARAMEDIC2)",
+   "authors": "Perkins GD, et al.",
+   "journal": "N Engl J Med. 2018;379:711-721",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806842"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate (Lexicomp): Epinephrine drug information",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/epinephrine-adrenaline-drug-information"
+  }
+ ]
+}

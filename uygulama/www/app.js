@@ -1,0 +1,550 @@
+/* İVEDİLİKLE arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
+(function () {
+'use strict';
+
+// ---------- köprü ----------
+const A = window.Android || (function () {
+  const ls = window.localStorage;
+  const get = (p) => { const x = new XMLHttpRequest(); x.open('GET', (window.CONTENT_ROOT || '../content/') + p, false); x.send(); return x.status === 200 || x.status === 0 ? x.responseText : null; };
+  return {
+    read: get, prefGet: (k, d) => ls.getItem('js_' + k) ?? d, prefSet: (k, v) => ls.setItem('js_' + k, v),
+    unread: () => ls.getItem('unread') || '[]', setUnread: (j) => ls.setItem('unread', j),
+    baseUrl: () => '', baseUrlOverride: () => '', defaultBaseUrl: () => '', setBaseUrl: () => {},
+    lastSync: () => 0, lastSyncError: () => '', notifications: () => true, setNotifications: () => {},
+    imageUrl: (s) => (window.CONTENT_ROOT || '../content/') + s, version: () => 'web', openUrl: (u) => window.open(u),
+    setBars: () => {}, sync: () => setTimeout(() => App.onSync({ ok: false, error: 'Tarayıcı önizlemesi', updated: [], changes: [] }), 300),
+  };
+})();
+
+// ---------- yardımcılar ----------
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const FOLD = { 'ı': 'i', 'I': 'i', 'İ': 'i', 'î': 'i', 'Î': 'i', 'ş': 's', 'Ş': 's', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u', 'û': 'u', 'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c', 'â': 'a', 'Â': 'a' };
+/** Türkçe karakter ve büyük/küçük harf duyarsız; her karakter tek karaktere eşlenir, konumlar korunur. */
+function fold(s) { let o = ''; for (const c of String(s)) { const f = FOLD[c]; o += f !== undefined ? f : (c.toLowerCase().length === 1 ? c.toLowerCase() : c); } return o; }
+
+/** Düz metni (** kalın ve aranan kelime vurgusuyla) güvenli HTML'e çevirir. */
+function rich(text, hl) {
+  hl = hl === undefined ? S.highlight : hl;
+  const parts = String(text ?? '').split('**');
+  let out = '';
+  parts.forEach((p, i) => {
+    let h = '';
+    if (hl) {
+      const f = fold(p); let pos = 0, at;
+      while ((at = f.indexOf(hl, pos)) >= 0) { h += esc(p.slice(pos, at)) + '<mark>' + esc(p.slice(at, at + hl.length)) + '</mark>'; pos = at + hl.length; }
+      h += esc(p.slice(pos));
+    } else h = esc(p);
+    out += i % 2 ? '<b>' + h + '</b>' : h;
+  });
+  return out;
+}
+const num = (v, d) => (isFinite(v) ? v.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d }) : '–');
+const parseNum = (s) => { const v = parseFloat(String(s).replace(',', '.')); return isNaN(v) ? NaN : v; };
+const pref = (k, d) => { try { const v = A.prefGet(k, null); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+const setPref = (k, v) => A.prefSet(k, JSON.stringify(v));
+
+const IC = {
+  home: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  book: '<path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z M12 6v13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  pill: '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-40 12 12)" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.3 8.8l5.4 6.4" stroke="currentColor" stroke-width="1.8"/>',
+  calc: '<rect x="5" y="3" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8.5 12h1M11.5 12h1M14.5 12h1M8.5 15.5h1M11.5 15.5h1M14.5 15.5h1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  bell: '<path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z M10 20.5a2 2 0 004 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  search: '<circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  gear: '<circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  back: '<path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+  close: '<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  chev: '<path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+  minus: '<text x="12" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">A−</text>',
+  plus: '<text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">A+</text>',
+};
+const icon = (n) => '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>';
+
+// ---------- durum ----------
+const S = {
+  index: null, topics: {}, stack: [{ v: 'home' }], unread: new Set(), highlight: '',
+  query: '', searchIdx: null, syncing: false, syncMsg: '',
+  theme: pref('theme', 'sepya'), scale: pref('scale', 1),
+};
+
+function loadIndex() {
+  S.index = JSON.parse(A.read('index.json'));
+  S.topics = {}; S.searchIdx = null;
+  try { S.unread = new Set(JSON.parse(A.unread())); } catch (e) { S.unread = new Set(); }
+}
+function meta(id) { return S.index.topics.find((t) => t.id === id); }
+function chapter(id) { return S.index.chapters.find((c) => c.id === id); }
+const ready = (m) => m && m.status !== 'planned';
+function topic(id) {
+  if (!(id in S.topics)) { try { S.topics[id] = JSON.parse(A.read('topics/' + id + '.json')); } catch (e) { S.topics[id] = null; } }
+  return S.topics[id];
+}
+function pagesOf(t) { return [{ key: 'ozet', title: 'Özet' }].concat(t.sections.map((s) => ({ key: s.key, title: s.title, minutes: s.minutes }))).concat([{ key: 'kaynaklar', title: 'Kaynaklar' }]); }
+function readSet(id) { return new Set(pref('read_' + id, [])); }
+function markRead(id, key) { const s = readSet(id); s.add(key); setPref('read_' + id, [...s]); }
+function clearUnread(id) { if (S.unread.delete(id)) A.setUnread(JSON.stringify([...S.unread])); }
+
+function applyTheme() {
+  const dark = S.theme === 'gece' || (S.theme === 'sistem' && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.body.classList.toggle('gece', dark);
+  document.documentElement.style.setProperty('--scale', S.scale);
+  A.setBars(dark ? '#16181B' : '#F6F2E9', dark);
+}
+
+// ---------- gezinme ----------
+const cur = () => S.stack[S.stack.length - 1];
+function go(view) { saveScroll(); S.stack.push(view); render(true); }
+function tab(v) { saveScroll(); S.stack = [{ v }]; render(true); }
+function back() { if (S.stack.length <= 1) return false; saveScroll(); S.stack.pop(); render(false); return true; }
+function openTopic(id, page, block, q) {
+  clearUnread(id);
+  go({ v: 'reader', id, page: page ?? -1, block: block ?? -1, q: q || '' });
+}
+function saveScroll() {
+  const c = cur(); if (!c) return;
+  c.scroll = window.scrollY;
+  if (c.v === 'reader' && c.curPage != null) setPref('scr_' + c.id + '_' + c.curPage, window.scrollY);
+}
+
+// ---------- ekranlar ----------
+function header(title, sub) {
+  return '<div class="top"><h1>' + title + (sub ? '<span class="sub">' + esc(sub) + '</span>' : '') + '</h1>' +
+    '<button class="icon" data-act="search" aria-label="Ara">' + icon('search') + '</button>' +
+    '<button class="icon" data-act="settings" aria-label="Ayarlar">' + icon('gear') + '</button></div>';
+}
+function bar(title, extra) {
+  return '<div class="bar"><button class="icon" data-act="back" aria-label="Geri">' + icon('back') + '</button><div class="title">' + esc(title) + '</div>' + (extra || '') + '</div>';
+}
+function topicRow(m) {
+  const r = ready(m);
+  const rd = r ? readSet(m.id).size : 0;
+  const info = r ? (m.minutes || 0) + ' dk' + (rd ? ' · ' + rd + ' bölüm okundu' : '') + (m.status === 'draft' ? ' · taslak' : '') : '';
+  return '<div class="row ' + (r ? '' : 'off') + '" ' + (r ? 'data-open="' + esc(m.id) + '"' : '') + '>' +
+    '<span class="dot ' + (S.unread.has(m.id) ? '' : 'no') + '"></span>' +
+    '<div class="grow"><div>' + esc(m.title) + '</div>' + (info ? '<div class="small muted">' + info + '</div>' : '') + '</div>' +
+    (r ? '<span class="chev">' + icon('chev') + '</span>' : '<span class="small muted">yakında</span>') + '</div>';
+}
+
+function vHome() {
+  const idx = S.index;
+  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İVEDİLİKLE</span>', 'İçerik: ' + idx.updatedAt);
+  h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Tüm konularda ve ilaçlarda ara</span></div>';
+  const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
+  if (ready(lm)) {
+    const t = topic(lastId);
+    if (t) {
+      const pages = pagesOf(t), p = Math.min(pref('sec_' + lastId, 0), pages.length - 1), rd = readSet(lastId).size;
+      h += '<div class="card tap" data-open="' + esc(lastId) + '"><div class="label">Kaldığın yer</div>' +
+        '<div style="font-size:1.2rem;font-weight:600;margin-top:4px">' + esc(lm.title) + '</div>' +
+        '<div class="muted small">Bölüm ' + (p + 1) + '/' + pages.length + ': ' + esc(pages[p].title) + '</div>' +
+        '<div class="progress"><div style="width:' + Math.round(100 * Math.min(1, rd / pages.length)) + '%"></div></div>' +
+        '<button class="btn full" data-open="' + esc(lastId) + '">Devam et</button></div>';
+    }
+  }
+  const un = idx.changelog.filter((c) => S.unread.has(c.topicId));
+  if (un.length) {
+    h += '<div class="h2">Güncellenenler</div>';
+    un.slice(0, 3).forEach((c) => { h += '<div class="card tap" data-open="' + esc(c.topicId) + '"><span class="pill new">YENİ</span> <b>' + esc(c.title) + '</b><div class="small">' + esc(c.note) + '</div></div>'; });
+  }
+  for (const [kind, name] of [['topic', 'konular'], ['drug', 'ilaçlar']]) {
+    const all = idx.topics.filter((t) => (t.kind || 'topic') === kind), rd = all.filter(ready);
+    h += '<div class="h2">Hazır ' + name + ' <span class="muted small">(' + rd.length + '/' + all.length + ')</span></div><div style="padding:0 8px">' + rd.map(topicRow).join('') + '</div>';
+  }
+  h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
+  return h;
+}
+
+function vChapters(kind) {
+  const idx = S.index, c = cur();
+  const chs = idx.chapters.filter((x) => (x.kind || 'topic') === kind).sort((a, b) => a.no - b.no);
+  const all = idx.topics.filter((t) => (t.kind || 'topic') === kind);
+  let h = header(kind === 'drug' ? 'İlaçlar' : 'Konular', all.length + (kind === 'drug' ? ' ilaçtan ' : ' konudan ') + all.filter(ready).length + ' tanesi hazır');
+  chs.forEach((ch) => {
+    const ts = idx.topics.filter((t) => t.chapter === ch.id), r = ts.filter(ready).length, open = c.open === ch.id;
+    h += '<div class="card tap" data-chapter="' + esc(ch.id) + '"><div style="display:flex;align-items:center;gap:8px"><div style="flex:1;min-width:0">' +
+      '<div style="font-weight:600">' + (kind === 'topic' ? ch.no + '. ' : '') + esc(ch.title) + '</div>' +
+      '<div class="small muted" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + r + '/' + ts.length + ' hazır' + (ch.mainSources ? ' · ' + esc(ch.mainSources) : '') + '</div></div>' +
+      '<span class="chev" style="transform:rotate(' + (open ? 270 : 90) + 'deg)">' + icon('chev') + '</span></div>' +
+      (open ? '<div style="margin:8px -8px 0;border-top:1px solid var(--line);padding-top:4px">' + ts.sort((a, b) => ready(b) - ready(a)).map(topicRow).join('') + '</div>' : '') + '</div>';
+  });
+  return h;
+}
+
+function allCalcs() {
+  const out = [];
+  S.index.topics.filter(ready).forEach((m) => {
+    const t = topic(m.id); if (!t) return;
+    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + si + ':' + bi, page: si + 1, block: bi }); }));
+  });
+  return out;
+}
+function vCalcs() {
+  const c = cur(), calcs = allCalcs();
+  let h = header('Hesaplayıcılar', calcs.length + ' skor ve doz hesaplayıcı');
+  calcs.forEach((x) => {
+    if (c.open === x.key) {
+      h += '<div style="margin:8px 16px">' + blockHtml(x.b, null, x.key) + '<div style="display:flex"><button class="btn ghost" data-goto="' + esc(x.m.id) + '" data-page="' + x.page + '" data-block="' + x.block + '">' + esc(x.m.title) + ' sayfasına git</button><span style="flex:1"></span><button class="btn ghost" data-calcopen="">Kapat</button></div></div>';
+    } else h += '<div class="card tap" data-calcopen="' + esc(x.key) + '"><div style="font-weight:600">🧮 ' + esc(x.b.title) + '</div><div class="small muted">' + esc(x.m.title) + '</div></div>';
+  });
+  return h;
+}
+
+function syncText() {
+  const t = A.lastSync(), e = A.lastSyncError();
+  let s = t ? 'Son kontrol: ' + new Date(t).toLocaleString('tr-TR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : 'Henüz sunucuyla eşitlenmedi';
+  return e ? s + ' · ' + e : s;
+}
+function vUpdates() {
+  let h = header('Güncellenenler', syncText());
+  h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
+  const list = S.index.changelog.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+  if (!list.length) h += '<div class="empty">Henüz güncelleme yok.</div>';
+  list.forEach((c) => {
+    h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (S.unread.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
+      '<span class="small muted">' + esc(c.date) + '</span><div style="font-weight:600">' + esc(c.title) + '</div><div class="small">' + esc(c.note) + '</div></div>';
+  });
+  return h;
+}
+
+function vSettings() {
+  let h = bar('Ayarlar');
+  h += '<div class="card"><div style="font-weight:600">Görünüm</div><div class="seg">' +
+    [['sepya', 'Sepya'], ['gece', 'Gece'], ['sistem', 'Sistem']].map(([k, l]) => '<button data-theme="' + k + '" class="' + (S.theme === k ? 'on' : '') + '">' + l + '</button>').join('') +
+    '</div><div class="small">Yazı boyutu: %' + Math.round(S.scale * 100) + '</div><input type="range" min="0.85" max="1.4" step="0.05" value="' + S.scale + '" data-scale></div>';
+  h += '<div class="card"><label class="switch"><div style="flex:1"><div style="font-weight:600">Güncelleme bildirimleri</div><div class="small muted">Yeni veya güncellenen sayfa olduğunda haber ver</div></div><input type="checkbox" data-notif ' + (A.notifications() ? 'checked' : '') + '></label></div>';
+  const def = A.defaultBaseUrl();
+  h += '<div class="card"><div style="font-weight:600">İçerik sunucusu</div><div class="small muted">' + (def ? 'Varsayılan: ' + esc(def) : 'Varsayılan adres henüz yok.') + ' Boş bırakılırsa varsayılan kullanılır.</div>' +
+    '<input class="field" data-url placeholder="https://…/content" value="' + esc(A.baseUrlOverride()) + '"><button class="btn" data-act="saveurl">Kaydet ve kontrol et</button>' +
+    '<div class="small muted" style="margin-top:8px">' + esc(syncText()) + (S.syncMsg ? '<br>' + esc(S.syncMsg) : '') + '</div></div>';
+  h += '<div class="card"><div style="font-weight:600">Hakkında</div><div class="small">İVEDİLİKLE ' + esc(A.version()) + ' · içerik ' + esc(S.index.updatedAt) + ' (v' + S.index.contentVersion + ')</div>' +
+    '<p class="small muted">Özetler kılavuz, textbook ve meta-analizlerden kendi cümlelerimizle hazırlanmıştır. Ücretli kaynaklar (UpToDate vb.) yalnızca bağlantı olarak yer alır ve kendi hesabınla açılır. Uygulama şifre saklamaz.</p></div>';
+  return h;
+}
+
+// ---------- arama ----------
+const SKIP = new Set(['type', 'kind', 'id', 'refs', 'expr', 'level', 'mode', 'src', 'points', 'min', 'max', 'step', 'default', 'decimals', 'ordered', 'minutes']);
+function flat(o) {
+  if (Array.isArray(o)) return o.map(flat).join(' ');
+  if (o && typeof o === 'object') return Object.keys(o).filter((k) => !SKIP.has(k)).map((k) => flat(o[k])).join(' ');
+  return typeof o === 'string' ? o.replace(/\*\*/g, '') : '';
+}
+const BLOCK_LABEL = { case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesaplama', flow: 'Akış şeması', table: 'Tablo', change: 'Ne değişti' };
+const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat' };
+function buildSearch() {
+  const E = [];
+  const add = (m, page, pageTitle, block, label, text, isTitle) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle });
+  S.index.topics.forEach((m) => {
+    add(m, 0, '', -1, (chapter(m.chapter) || {}).title || '', m.title, true);
+    if (!ready(m)) return;
+    const t = topic(m.id); if (!t) return;
+    (t.summary || []).forEach((s) => add(m, 0, 'Özet', -1, '', s));
+    t.sections.forEach((sec, si) => {
+      add(m, si + 1, sec.title, -1, '', sec.title);
+      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx); });
+    });
+    (t.sources || []).forEach((s, i) => add(m, t.sections.length + 1, 'Kaynaklar', i, 'Kaynak', [s.title, s.authors, s.journal].join(' ')));
+  });
+  S.searchIdx = E;
+}
+function search(q) {
+  const n = fold(q.trim()); if (n.length < 2) return [];
+  if (!S.searchIdx) buildSearch();
+  const hits = [];
+  for (const e of S.searchIdx) {
+    const at = e.f.indexOf(n); if (at < 0) continue;
+    let score = (e.isTitle ? 100 : 0) + (at === 0 || !/[a-z0-9]/.test(e.f[at - 1]) ? 10 : 0) + (ready(e.m) ? 5 : 0);
+    let st = Math.max(0, at - 40); if (st > 0) { const sp = e.text.lastIndexOf(' ', st); st = sp < 0 ? st : sp + 1; }
+    const en = Math.min(e.text.length, at + n.length + 90);
+    hits.push({ e, score, snip: (st > 0 ? '…' : '') + e.text.slice(st, en) + (en < e.text.length ? '…' : '') });
+  }
+  return hits.sort((a, b) => b.score - a.score).slice(0, 200);
+}
+function vSearch() {
+  let h = bar('Ara');
+  h += '<div class="searchbox">' + icon('search') + '<input id="q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Hastalık, ilaç, bulgu, skor…" value="' + esc(S.query) + '">' +
+    '<button class="icon" data-act="clearq" style="width:36px;height:36px' + (S.query ? '' : ';display:none') + '">' + icon('close') + '</button></div><div id="results"></div>';
+  return h;
+}
+function renderResults() {
+  const box = $('#results'); if (!box) return;
+  const q = S.query, n = fold(q.trim()), hits = search(q);
+  const pages = new Set(hits.map((x) => x.e.m.id)).size;
+  let h = '<div class="small muted" style="padding:6px 24px">' + (n.length < 2 ? 'En az 2 harf yaz. Türkçe karakter fark etmez (ı/i, ş/s, ç/c…).' : hits.length ? hits.length + ' yerde geçiyor · ' + pages + ' sayfa' : 'Sonuç yok') + '</div>';
+  hits.forEach(({ e, snip }) => {
+    const r = ready(e.m);
+    const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
+    h += '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
+      '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
+      (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
+  });
+  box.innerHTML = h;
+  const cb = $('[data-act=clearq]'); if (cb) cb.style.display = q ? '' : 'none';
+}
+
+// ---------- okuyucu ----------
+function vReader(c) {
+  const t = topic(c.id);
+  if (!t) return bar('Bulunamadı') + '<div class="empty">Bu sayfa henüz yok.</div>';
+  const pages = pagesOf(t);
+  if (c.curPage == null) c.curPage = Math.min(pages.length - 1, Math.max(0, c.page >= 0 ? c.page : pref('sec_' + c.id, 0)));
+  const p = c.curPage, pg = pages[p];
+  setPref('sec_' + c.id, p); setPref('lastTopic', c.id);
+  S.highlight = c.q || '';
+  const rd = readSet(c.id);
+  let h = bar(t.title, '<button class="icon" data-act="smaller" aria-label="Küçült">' + icon('minus') + '</button><button class="icon" data-act="bigger" aria-label="Büyüt">' + icon('plus') + '</button>');
+  h += '<div class="chips" id="chips">' + pages.map((x, i) => '<button class="chip ' + (i === p ? 'on' : '') + '" data-page="' + i + '">' + (rd.has(x.key) && i !== p ? '✓ ' : '') + esc(x.title) + '</button>').join('') + '</div>';
+  h += '<div class="page"><div><h2>' + esc(pg.title) + '</h2>' + (pg.minutes ? '<div class="small muted">≈ ' + pg.minutes + ' dk okuma</div>' : '') + '</div>';
+  if (pg.key === 'ozet') {
+    if (t.status === 'draft' && t.reviewNote) h += '<div class="draft">✎ ' + esc(t.reviewNote) + '</div>';
+    h += '<div class="small muted">Son güncelleme: ' + esc(t.updatedAt) + ' · sürüm ' + t.version + (t.mainGuideline ? '<br>Dayanak: ' + esc(t.mainGuideline) : '') + '</div>';
+    h += '<ul class="b">' + t.summary.map((s) => '<li>' + rich(s) + '</li>').join('') + '</ul>';
+    h += '<div class="toc"><div style="font-weight:600">Bu sayfada</div>' + t.sections.map((s, i) => '<div class="row" data-page="' + (i + 1) + '"><div class="grow">' + (rd.has(s.key) ? '✓ ' : '') + esc(s.title) + '</div><span class="small muted">' + s.minutes + ' dk</span></div>').join('') + '</div>';
+  } else if (pg.key === 'kaynaklar') {
+    t.sources.forEach((s, i) => { h += '<div data-b="' + i + '">' + sourceHtml(s) + '</div>'; });
+    h += '<p class="small muted">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
+  } else {
+    t.sections[p - 1].blocks.forEach((b, i) => { h += '<div data-b="' + i + '">' + blockHtml(b, t, c.id + ':' + p + ':' + i) + '</div>'; });
+  }
+  h += '</div>';
+  h += '<div class="navbar"><button class="btn tonal" data-act="prev" ' + (p === 0 ? 'disabled' : '') + '>‹ Önceki</button><span class="count">' + (p + 1) + '/' + pages.length + '</span><button class="btn" data-act="next">' + (p < pages.length - 1 ? 'Sonraki ›' : 'Bitir ✓') + '</button></div>';
+  return h;
+}
+function setPage(n) {
+  const c = cur(); saveScroll();
+  c.curPage = n; c.jump = null; c.scroll = pref('scr_' + c.id + '_' + n, 0);
+  render(false);
+}
+
+function refs(b, t) {
+  if (!b.refs || !t) return '';
+  const names = b.refs.map((r) => { const s = (t.sources || []).find((x) => x.id === r); if (!s) return null; const a = (s.authors || '').split(',')[0].replace(/ et al\.?/, '').trim(); return a && s.year ? a + ' ' + s.year : s.title.slice(0, 30); }).filter(Boolean);
+  return names.length ? '<div class="refs">Kaynak: ' + esc(names.join(', ')) + '</div>' : '';
+}
+function list(items, ordered) { const tg = ordered ? 'ol' : 'ul'; return '<' + tg + ' class="b">' + (items || []).map((x) => '<li>' + rich(x) + '</li>').join('') + '</' + tg + '>'; }
+
+function blockHtml(b, t, key) {
+  switch (b.type) {
+    case 'p': return '<p>' + rich(b.text) + '</p>' + refs(b, t);
+    case 'list': return list(b.items, b.ordered) + refs(b, t);
+    case 'table': {
+      const hd = b.headers || [], rows = b.rows || [];
+      let h = '<div class="tbl">';
+      if (hd.length <= 2) {
+        h += '<div class="tr th">' + hd.map((x, i) => '<div class="c' + Math.min(i, 1) + '" style="font-weight:600">' + esc(x) + '</div>').join('') + '</div>';
+        rows.forEach((r) => { h += '<div class="tr">' + r.map((x, i) => '<div class="c' + Math.min(i, 1) + '">' + rich(x) + '</div>').join('') + '</div>'; });
+      } else rows.forEach((r) => { h += '<div class="stack"><div class="t">' + rich(r[0]) + '</div>' + r.slice(1).map((x, i) => '<div><span class="k">' + esc(hd[i + 1] || '') + ': </span>' + rich(x) + '</div>').join('') + '</div>'; });
+      return h + '</div>' + refs(b, t);
+    }
+    case 'callout': {
+      const lab = { interesting: '💡 Bu bilgi enteresan', reminder: '📌 Hatırlatma', exam: '🎯 Sınavda çıkar', practice: '🩺 Pratikte işine yarar', warning: '⚠️ Dikkat' }[b.kind] || '';
+      return '<div class="box ' + esc(b.kind || 'warning') + '"><div class="bt">' + esc(b.title || lab) + '</div>' + (b.text ? '<div>' + rich(b.text) + '</div>' : '') + (b.items ? list(b.items) : '') + '</div>' + refs(b, t);
+    }
+    case 'flow': {
+      let h = '<div class="flow"><div class="ft">🧭 ' + esc(b.title || 'Akış') + '</div>';
+      (b.steps || []).forEach((s, i) => {
+        if (i) h += '<div class="arrow">↓</div>';
+        h += '<div class="st ' + esc(s.kind || 'step') + '">' + (s.kind === 'decision' ? '◆ ' : '') + rich(s.text) +
+          (s.kind === 'decision' ? '<div class="br"><div><span class="yes">Evet</span><br>' + rich(s.yes) + '</div><div><span class="no">Hayır</span><br>' + rich(s.no) + '</div></div>' : '') + '</div>';
+      });
+      return h + '</div>' + refs(b, t);
+    }
+    case 'calc': return calcHtml(b, key);
+    case 'example':
+      return '<div class="ex"><div class="et">✏️ ' + esc(b.title || 'Örnek hesaplama') + '</div>' + (b.text ? '<p>' + rich(b.text) + '</p>' : '') + list(b.steps, true) + (b.result ? '<div class="result"><b>Sonuç:</b> ' + rich(b.result) + '</div>' : '') + '</div>';
+    case 'case': {
+      const open = S.highlight && fold(b.answer || '').includes(S.highlight);
+      return '<div class="case"><div class="et">🚑 ' + esc(b.title || 'Vaka') + '</div><p>' + rich(b.text) + '</p><p class="q"><b>Soru:</b> ' + rich(b.question) + '</p>' +
+        '<button class="btn tonal full" data-reveal ' + (open ? 'style="display:none"' : '') + '>Cevabı göster</button><div class="ans" ' + (open ? '' : 'style="display:none"') + '>' + rich(b.answer) + '</div></div>';
+    }
+    case 'change':
+      return '<div class="chg"><div class="small muted">' + esc(b.date) + '</div><div class="old"><div class="k">Eski</div>' + rich(b.old) + '</div><div class="nw"><div class="k">Yeni</div>' + rich(b.new) + '</div>' + refs(b, t) + '</div>';
+    case 'image':
+      return '<figure class="img" style="margin:0"><img loading="lazy" src="' + esc(/^https?:/.test(b.src) ? b.src : A.imageUrl(b.src)) + '" alt="' + esc(b.caption || '') + '">' + (b.caption ? '<figcaption class="small muted">' + rich(b.caption) + '</figcaption>' : '') + '</figure>';
+    default: return b.text ? '<p>' + rich(b.text) + '</p>' : '';
+  }
+}
+
+function sourceHtml(s) {
+  const lic = { 'open-commercial': ['open', 'Açık lisans (CC BY)'], 'open-nc': ['open', 'Açık, ticari olmayan'], 'free-copyright': ['free', 'Ücretsiz okunur, telifli'], paid: ['paid', 'Ücretli / abonelik'] }[s.license] || ['free', s.license || ''];
+  return '<div class="card src" style="margin:0"><div style="font-weight:600">' + rich(s.title) + '</div>' +
+    (s.authors ? '<div class="small muted">' + rich(s.authors) + '</div>' : '') + (s.journal ? '<div class="small muted">' + rich(s.journal) + '</div>' : '') +
+    '<div style="display:flex;align-items:center;gap:8px;margin-top:10px"><span class="lic ' + lic[0] + '">' + esc(lic[1]) + '</span><span style="flex:1"></span>' +
+    (s.url ? '<button class="btn" data-url="' + esc(s.url) + '">Orijinali aç</button>' : '') + '</div></div>';
+}
+
+// ---------- hesaplayıcılar ----------
+/** Güvenli formül değerlendirici: sayılar, değişkenler, + - * / ( ), karşılaştırma, ?: ve min/max/round/abs/sqrt/pow. */
+function evalExpr(src, vars) {
+  let i = 0;
+  const sk = () => { while (i < src.length && /\s/.test(src[i])) i++; };
+  const eat = (t) => { sk(); if (src.startsWith(t, i)) { i += t.length; return true; } return false; };
+  const tern = () => { const c = cmp(); if (eat('?')) { const a = tern(); if (!eat(':')) throw 0; const b = tern(); return c ? a : b; } return c; };
+  const cmp = () => { let l = add(); for (;;) { if (eat('<=')) l = +(l <= add()); else if (eat('>=')) l = +(l >= add()); else if (eat('<')) l = +(l < add()); else if (eat('>')) l = +(l > add()); else if (eat('==')) l = +(l == add()); else return l; } };
+  const add = () => { let l = mul(); for (;;) { if (eat('+')) l += mul(); else if (eat('-')) l -= mul(); else return l; } };
+  const mul = () => { let l = un(); for (;;) { if (eat('*')) l *= un(); else if (eat('/')) l /= un(); else return l; } };
+  const un = () => (eat('-') ? -un() : prim());
+  const F = { min: Math.min, max: Math.max, round: Math.round, abs: Math.abs, sqrt: Math.sqrt, pow: Math.pow };
+  const prim = () => {
+    sk();
+    if (eat('(')) { const v = tern(); if (!eat(')')) throw 0; return v; }
+    const m = /^[0-9.]+/.exec(src.slice(i)); if (m) { i += m[0].length; return parseFloat(m[0]); }
+    const id = /^[A-Za-z_][A-Za-z0-9_]*/.exec(src.slice(i)); if (!id) throw 0; i += id[0].length;
+    if (eat('(')) { const args = []; if (!eat(')')) { do args.push(tern()); while (eat(',')); if (!eat(')')) throw 0; } if (!F[id[0]]) throw 0; return F[id[0]](...args); }
+    if (!(id[0] in vars)) throw 0; return vars[id[0]];
+  };
+  const v = tern(); sk(); if (i < src.length) throw 0; return v;
+}
+const calcState = {};
+function calcHtml(b, key) {
+  let h = '<div class="calc" data-calc="' + esc(key) + '"><div class="ct">🧮 ' + esc(b.title) + '</div>';
+  if (b.mode === 'formula') {
+    const st = calcState[key] || (calcState[key] = Object.fromEntries((b.inputs || []).map((x) => [x.id, String(x.default ?? 0).replace('.', ',')])));
+    (b.inputs || []).forEach((x) => {
+      h += '<div class="inp"><div class="nm">' + esc(x.label) + '<span class="u">' + esc(x.unit || '') + '</span></div><button data-step="-1" data-in="' + esc(x.id) + '">−</button>' +
+        '<input inputmode="decimal" data-in="' + esc(x.id) + '" value="' + esc(st[x.id]) + '"><button data-step="1" data-in="' + esc(x.id) + '">+</button></div>';
+    });
+    h += '<div class="res" data-out></div>';
+  } else {
+    const st = calcState[key] || (calcState[key] = {});
+    (b.items || []).forEach((x, i) => {
+      h += '<label class="it ' + (st[i] ? 'on' : '') + '"><input type="checkbox" data-item="' + i + '" ' + (st[i] ? 'checked' : '') + '><span>' + rich(x.label) + '</span><span class="pt">+' + num(x.points ?? 1, (x.points ?? 1) % 1 ? 1 : 0) + '</span></label>';
+    });
+    h += '<div class="res" data-out></div>';
+  }
+  if (b.note) h += '<div class="note">' + rich(b.note) + '</div>';
+  return h + '</div>';
+}
+function findCalc(key) {
+  const [id, p, bi] = key.split(':'); const t = topic(id);
+  return t && t.sections[+p - 1] && t.sections[+p - 1].blocks[+bi];
+}
+function updateCalc(el) {
+  const key = el.dataset.calc, b = findCalc(key); if (!b) return;
+  const out = $('[data-out]', el), st = calcState[key];
+  if (b.mode === 'formula') {
+    const vars = {}; (b.inputs || []).forEach((x) => { vars[x.id] = parseNum(st[x.id]); });
+    out.innerHTML = (b.outputs || []).map((o) => { let v; try { v = evalExpr(o.expr, vars); } catch (e) { v = NaN; } return '<div class="out"><span class="nm">' + esc(o.label) + '</span><span class="v">' + num(v, o.decimals ?? 1) + '</span><span>' + esc(o.unit || '') + '</span></div>'; }).join('');
+  } else {
+    const items = b.items || []; let tot = 0; items.forEach((x, i) => { if (st[i]) tot += x.points ?? 1; });
+    const band = (b.bands || []).find((x) => tot >= (x.min ?? -Infinity) && tot <= (x.max ?? Infinity));
+    out.innerHTML = '<div style="display:flex;align-items:center"><span class="big" style="flex:1">Toplam: ' + num(tot, tot % 1 ? 1 : 0) + '</span><button class="btn ghost" data-reset>Sıfırla</button></div>' +
+      (band ? '<div class="lv-' + esc(band.level || '') + '">' + esc(band.label) + '</div>' + (band.note ? '<div class="small">' + esc(band.note) + '</div>' : '') : '');
+  }
+}
+
+// ---------- çizim ----------
+function render(fresh) {
+  const c = cur();
+  document.body.classList.toggle('reader', c.v === 'reader');
+  if (c.v !== 'reader') S.highlight = '';
+  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, reader: () => vReader(c) }[c.v]();
+  $('#app').innerHTML = html;
+  renderTabs();
+  document.querySelectorAll('[data-calc]').forEach(updateCalc);
+  if (c.v === 'search') {
+    renderResults();
+    const q = $('#q'); if (fresh) setTimeout(() => q.focus(), 50);
+    q.addEventListener('input', () => { S.query = q.value; renderResults(); });
+  }
+  if (c.v === 'reader') {
+    const chips = $('#chips .chip.on'); if (chips) chips.scrollIntoView({ inline: 'center', block: 'nearest' });
+    if (c.jump !== null && c.block >= 0 && c.page === c.curPage) {
+      const el = document.querySelector('[data-b="' + c.block + '"]');
+      c.jump = null;
+      if (el) { requestAnimationFrame(() => { window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 120); }); return; }
+    }
+    if (fresh && c.page >= 0) { window.scrollTo(0, 0); return; }
+    if (fresh) { window.scrollTo(0, pref('scr_' + c.id + '_' + c.curPage, 0)); return; }
+  }
+  window.scrollTo(0, fresh ? 0 : c.scroll || 0);
+}
+function renderTabs() {
+  const root = S.stack[0].v;
+  const T = [['home', 'Ana sayfa', 'home'], ['topics', 'Konular', 'book'], ['drugs', 'İlaçlar', 'pill'], ['calcs', 'Hesapla', 'calc'], ['updates', 'Güncel', 'bell']];
+  $('#tabs').innerHTML = T.map(([v, l, ic]) => '<button data-tab="' + v + '" class="' + (root === v ? 'on' : '') + '"><span class="ic">' + icon(ic) + '</span>' + l +
+    (v === 'updates' && S.unread.size ? '<span class="badge">' + S.unread.size + '</span>' : '') + '</button>').join('');
+}
+
+// ---------- olaylar ----------
+document.addEventListener('click', (ev) => {
+  const el = ev.target.closest('[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
+  if (!el) return;
+  const d = el.dataset, c = cur();
+  if (d.tab) return tab(d.tab);
+  if (d.url) { ev.stopPropagation(); return A.openUrl(d.url); }
+  if (d.open) return openTopic(d.open);
+  if (d.goto) return openTopic(d.goto, +d.page, +d.block, d.q || '');
+  if ('reveal' in d) { el.style.display = 'none'; el.nextElementSibling.style.display = ''; return; }
+  if (d.step) {
+    const calc = el.closest('[data-calc]'), b = findCalc(calc.dataset.calc), inp = (b.inputs || []).find((x) => x.id === d.in);
+    const st = calcState[calc.dataset.calc];
+    let v = parseNum(st[d.in]); if (isNaN(v)) v = inp.default || 0;
+    v = Math.min(inp.max ?? 1e9, Math.max(inp.min ?? 0, Math.round((v + (+d.step) * (inp.step || 1)) * 1000) / 1000));
+    st[d.in] = String(v).replace('.', ','); $('input[data-in="' + d.in + '"]', calc).value = st[d.in];
+    return updateCalc(calc);
+  }
+  if ('reset' in d) { const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc] = {}; calc.querySelectorAll('input[type=checkbox]').forEach((x) => { x.checked = false; x.parentElement.classList.remove('on'); }); return updateCalc(calc); }
+  if ('calcopen' in d) { c.open = d.calcopen; return render(false); }
+  if (d.chapter) { c.scroll = window.scrollY; c.open = c.open === d.chapter ? '' : d.chapter; return render(false); }
+  if (d.theme) { S.theme = d.theme; setPref('theme', S.theme); applyTheme(); return render(false); }
+  if (d.page !== undefined && c.v === 'reader') return setPage(+d.page);
+  switch (d.act) {
+    case 'search': return go({ v: 'search' });
+    case 'settings': return go({ v: 'settings' });
+    case 'back': return back();
+    case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
+    case 'sync': return doSync();
+    case 'saveurl': A.setBaseUrl($('[data-url]') ? $('input[data-url]').value : ''); return doSync();
+    case 'smaller': S.scale = Math.max(0.85, +(S.scale - 0.1).toFixed(2)); setPref('scale', S.scale); return applyTheme();
+    case 'bigger': S.scale = Math.min(1.4, +(S.scale + 0.1).toFixed(2)); setPref('scale', S.scale); return applyTheme();
+    case 'prev': return setPage(c.curPage - 1);
+    case 'next': {
+      const t = topic(c.id), pages = pagesOf(t);
+      markRead(c.id, pages[c.curPage].key);
+      if (c.curPage < pages.length - 1) return setPage(c.curPage + 1);
+      return back();
+    }
+  }
+});
+document.addEventListener('change', (ev) => {
+  const el = ev.target;
+  if (el.dataset.item !== undefined) {
+    const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc][el.dataset.item] = el.checked;
+    el.parentElement.classList.toggle('on', el.checked); return updateCalc(calc);
+  }
+  if ('notif' in el.dataset) return A.setNotifications(el.checked);
+});
+document.addEventListener('input', (ev) => {
+  const el = ev.target;
+  if (el.dataset.in && el.tagName === 'INPUT') { const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc][el.dataset.in] = el.value; return updateCalc(calc); }
+  if ('scale' in el.dataset) { S.scale = +el.value; setPref('scale', S.scale); applyTheme(); const lab = el.previousElementSibling; if (lab) lab.textContent = 'Yazı boyutu: %' + Math.round(S.scale * 100); }
+});
+let scrollT;
+window.addEventListener('scroll', () => { clearTimeout(scrollT); scrollT = setTimeout(saveScroll, 300); }, { passive: true });
+
+function doSync() {
+  if (S.syncing) return;
+  S.syncing = true; S.syncMsg = '';
+  if (['updates', 'settings'].includes(cur().v)) render(false);
+  A.sync();
+}
+
+// ---------- dışa açık ----------
+window.App = {
+  back,
+  tab,
+  openFromNotification(id) { loadIndex(); S.stack = [{ v: 'home' }]; openTopic(id); },
+  onResume() { const before = S.index.updatedAt; loadIndex(); if (cur().v !== 'reader' || S.index.updatedAt !== before) render(false); else renderTabs(); },
+  onSync(r) {
+    S.syncing = false;
+    S.syncMsg = r.ok ? (r.changes.length || r.updated.length ? r.changes.length + ' yenilik indirildi' : 'Her şey güncel') : (r.error || 'Bağlantı kurulamadı');
+    if (r.ok) loadIndex();
+    if (cur().v !== 'reader') render(false); else renderTabs();
+  },
+};
+
+loadIndex();
+applyTheme();
+render(true);
+doSync();
+})();

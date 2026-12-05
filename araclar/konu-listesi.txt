@@ -1,0 +1,109 @@
+ | 
+1. Resüsitasyon
+ | Erişkin BLS, erişkin ALS, şoklanabilir ritimler, PEA/asistoli, geri döndürülebilir nedenler (4H-4T), ROSC sonrası bakım, hedefe yönelik sıcaklık yönetimi, ECPR, gebelikte arrest, travmatik arrest, boğulmada arrest, resüsitasyonu sonlandırma ve etik, prognostikasyon
+ | AHA 2025, ERC 2025, ILCOR
+ | 
+2. Şok ve kritik bakım
+ | Şok yaklaşımı, hipovolemik/hemorajik şok, kardiyojenik şok, obstrüktif şok, vazopresör ve inotroplar, sıvı tedavisi, laktat, mekanik ventilasyon başlangıcı, ARDS, acil serviste yoğun bakım hastası
+ | SSC, ESICM, WikEM
+ | 
+3. Havayolu
+ | Zor havayolu tahmini, RSI ilaçları, preoksijenasyon ve apneik oksijenasyon, video/direkt laringoskopi, supraglottik cihazlar, krikotirotomi, NIV (CPAP/BiPAP), HFNC, uyanık entübasyon, fizyolojik zor havayolu, yabancı cisim aspirasyonu
+ | DAS, AHA, LITFL
+ | 
+4. Kardiyovasküler
+ | Göğüs ağrısı yaklaşımı, STEMİ, NSTE-AKS, hs-troponin algoritmaları, akut kalp yetmezliği, AF ve flütter, SVT, VT ve geniş QRS taşikardi, bradikardi ve AV bloklar, pacemaker/ICD sorunları, senkop, aort diseksiyonu, AAA rüptürü, hipertansif acil, perikardit, miyokardit, tamponad, endokardit, akut kapak acilleri, ani kardiyak ölüm sendromları (Brugada, uzun QT, HCM, WPW), periferik arter oklüzyonu, DVT
+ | ESC, ACC/AHA, ACEP
+ | 
+5. Pulmoner
+ | Pulmoner emboli, astım atağı, KOAH alevlenmesi, pnömoni (TKP), pnömotoraks, plevral efuzyon, hemoptizi, akut solunum yetmezliği, üst solunum yolu obstrüksiyonu
+ | ESC, GINA, GOLD, BTS, ATS/IDSA
+ | 
+6. Nöroloji
+ | Akut iskemik inme ve tromboliz/trombektomi, TIA, intraserebral kanama, subaraknoid kanama, baş ağrısı yaklaşımı, migren, status epileptikus, ilk nöbet, bilinç bozukluğu ve koma, deliryum, vertigo (HINTS), Guillain-Barré, miyastenik kriz, spinal kord basısı, kauda ekina, serebral venöz tromboz, menenjit ve ensefalit, Bell paralizisi
+ | AHA/ASA, ESO, ACEP, NICE
+ | 
+7. Gastrointestinal
+ | Karın ağrısı yaklaşımı, üst GIS kanama, alt GIS kanama, akut pankreatit, akut kolesistit ve kolanjit, apandisit, ince bağırsak obstrüksiyonu, volvulus, mezenter iskemi, divertikülit, perforasyon, insüler herni, akut karaciğer yetmezliği, sirozun komplikasyonları (SBP, ensefalopati, varis), gastroenterit, yabancı cisim yutma, anorektal aciller
+ | WSES, ACG, ESGE, Tokyo Guidelines
+ | 
+8. Renal ve üriner
+ | Akut böbrek hasarı, renal kolik, üriner sistem enfeksiyonu ve piyelonefrit, akut idrar retansiyonu, testis torsiyonu, epididimit, Fournier gangreni, priapizm, hematüri, diyaliz hastasının acilleri, rabdomiyoliz
+ | KDIGO, EAU
+ | 
+9. Sıvı, elektrolit, asit-baz
+ | Hiperkalemi, hipokalemi, hiponatremi, hipernatremi, kalsiyum ve magnezyum bozuklukları, fosfat, kan gazı yorumu, metabolik asidoz ve anyon açığı, metabolik alkaloz, osmolar açık
+ | UK Kidney Assoc., ESE, LITFL
+ | 
+10. Endokrin
+ | Diyabetik ketoasidoz, hiperozmolar hiperglisemik durum, hipoglisemi, adrenal kriz, tiroid fırtınası, miksödem koma, feokromositoma krizi, öglisemik DKA (SGLT2)
+ | ADA, JBDS, ES
+ | 
+11. Enfeksiyon
+ | Sepsis ve septik şok, ateşli nötropeni, nekrotizan yumuşak doku enfeksiyonu, selülit ve apse, septik artrit, osteomiyelit, HIV ile ilgili aciller, sıtma, tetanoz ve profilaksi, kuduz profilaksisi, mesleki kan teması (PEP), seyahat dönüşü ateş, KKKA ve zoonozlar, toksik şok sendromu, solunum yolu viral enfeksiyonları
+ | SSC, IDSA, WHO, CDC, Sağlık Bakanlığı
+ | 
+12. Hematoloji ve onkoloji
+ | Antikoagülan ilgili kanama ve geri döndürme, kan transfüzyonu ve reaksiyonları, orak hücre krizi, TTP/HUS, DIC, trombositopeni, hemofili, tümör lizis sendromu, hiperviskozite, VKS sendromu, malign spinal kord basısı, onkolojik hiperkalsemi, immunoterapi yan etkileri
+ | ESC, ISTH, BSH, ASCO
+ | 
+13. Toksikoloji
+ | Genel zehirli hasta yaklaşımı ve toksidromlar, aktif kömür ve dekontaminasyon, parasetamol, salisilat, TCA, beta-bloker ve KKB, digoksin, lityum, antipsikotik ve serotonin sendromu, NMS, opioid, benzodiazepin, alkol ve yoksunluk, toksik alkoller (metanol, etilen glikol), karbon monoksit, siyanür, organofosfat, demir, sülfonilüre, kostik madde, mantar zehirlenmesi, deli bal, uyarıcılar (kokain, amfetamin), sentetik kannabinoidler, methemoglobinemi, yılan ve akrep sokması, arı sokması, lipid emulsiyon tedavisi, antidot listesi
+ | LITFL, WikEM, AACT/EAPCCT, UZEM
+ | 
+14. Çevresel aciller
+ | Hipotermi, sıcak çarpması, donma, boğulma, elektrik ve yıldırım yaralanması, dalgıç hastalığı, yüksek irtifa hastalığı, hayvan ısırıkları
+ | WMS, ERC özel durumlar
+ | 
+15. Travma
+ | Primer ve sekonder bakı, hemorajik şok ve masif transfüzyon, TXA, kafa travması ve BT kuralları, servikal omurga (NEXUS, Kanada C-spine), spinal kord yaralanması, toraks travması, abdominal travma ve FAST, pelvik kırık, üriner sistem travması, ekstremite vasküler yaralanması, kompartman sendromu, yanıklar ve sıvı tedavisi, inhalasyon hasarı, maksillofasiyal travma, penetran boyun yaralanması, geriatrik travma, gebe travması, pediatrik travma
+ | ATLS, WSES, NICE, EAST
+ | 
+16. Ortopedi ve yumuşak doku
+ | Omuz çıkığı ve redüksiyon, dirsek, el bileği ve el kırıkları, kalça kırığı, diz yaralanmaları (Ottawa), ayak bileği (Ottawa), bel ağrısı ve kırmızı bayraklar, gut ve psödogut, tendon yaralanmaları, yara bakımı ve sütür, ampütasyon
+ | AAOS, NICE, WikEM
+ | 
+17. Obstetri ve jinekoloji
+ | Ektopik gebelik, erken gebelik kanaması, preeklampsi ve eklampsi, HELLP, acil doğum, postpartum kanama, plasenta dekolmanı ve previa, gebelikte tromboemboli, over torsiyonu, PID, vajinal kanama, cinsel saldırı sonrası yaklaşım, acil kontrasepsiyon, gebelikte ilaç ve görüntüleme
+ | ACOG, RCOG, ESHRE
+ | 
+18. Pediatri
+ | Pediatrik BLS/ALS, neonatal resüsitasyon, ateşli çocuk ve ateşli bebek (0-90 gün), bronşiyolit, krup, pediatrik astım, pnömoni, dehidratasyon ve gastroenterit, febril konvülsiyon, pediatrik kafa travması (PECARN), invajinasyon, pilor stenozu, DKA (çocuk), çocuk istismarı, Kawasaki ve MIS-C, pediatrik sedasyon, çocukta yabancı cisim (yutma, kulak, burun), yenidoğan acilleri, pediatrik ilaç dozları
+ | AHA/ERC pediatrik, AAP, NICE, PECARN
+ | 
+19. Göz
+ | Kırmızı göz, akut açı kapanma glokomu, santral retinal arter tıkanıklığı, kimyasal göz yanığı, globus rüptürü, retrobülber hematom ve lateral kantotomi, korneal abrazyon ve yabancı cisim, ani görme kaybı
+ | AAO, RCOphth
+ | 
+20. KBB ve diş
+ | Epistaksis, peritonsiller apse, derin boyun enfeksiyonları, epiglottit, anjiyoödem (ACEi, herediter), ani işitme kaybı, trakeostomi acilleri, diş travması ve avülsiyon, dental enfeksiyon
+ | AAO-HNS, ENT UK
+ | 
+21. Alerji ve immünoloji
+ | Anafilaksi, ürtiker ve anjiyoödem, ilaç alerjisi, kontrast reaksiyonu
+ | WAO, EAACI, Türk Anafilaksi Rehberi (isteğe bağlı)
+ | 
+22. Dermatoloji
+ | SJS/TEN, DRESS, eritroderma, pemfigus, nekrotizan fasiit ayırıcı tanısı, peteşi ve purpura, herpes zoster, uyuz ve bit
+ | BAD, WikEM
+ | 
+23. Psikiyatri ve davranış
+ | Ajite hastanın yönetimi ve kimyasal sınırlama, intihar riski değerlendirmesi, akut psikoz, alkol yoksunluğu ve deliryum tremens, madde kullanım bozukluğu, panik atak, katatoni, tıbbi açıdan stabil ilan etme
+ | ACEP, NICE, BETA
+ | 
+24. Geriatri ve özel gruplar
+ | Düşen yaşlı, geriatrik deliryum, polifarmasi, kırılganlık, palyatif bakım ve son dönem, böbrek nakilli hasta, LVAD hastası, obez hasta
+ | ACEP GED, AGS Beers
+ | 
+25. Analjezi, sedasyon, girişimler
+ | Acil serviste analjezi (multimodal), ketamin, prosedürel sedasyon, rejyonal bloklar (femoral, fasya iliaka, serratus), santral venöz kateter, arteriyel kateter, intraosseöz erişim, göğüs tüpü, perikardiyosentez, lomber ponksiyon, parasentez, torasentez, kardiyoversiyon, transkutan pace, artrosentez
+ | Roberts &amp; Hedges (referans), ACEP, LITFL
+ | 
+26. POCUS ve görüntüleme
+ | eFAST, RUSH, akciğer USG (BLUE), kardiyak POCUS, DVT USG, aort USG, göz USG, USG eşliğinde damar yolu, EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa), röntgen ve BT okuma temelleri, kontrast nefropatisi
+ | ACEP USG, LITFL EKG
+ | 
+27. Hastane öncesi, afet, yönetim
+ | Triyaj sistemleri, çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu), KBRN, ateşli silah yaralanması, hasta güvenliği ve transfer, adli rapor ve olgular, aydınlatılmış onam ve tıbbi hukuk, ölüm belgesi ve beyin ölümü, acil serviste kalabalık
+ | Triyaj sistemleri, çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu), KBRN, ateşli silah yaralanması, hasta güvenliği ve transfer, adli rapor ve olgular, aydınlatılmış onam ve tıbbi hukuk, ölüm belgesi ve beyin ölümü, acil serviste kalabalık
+ | WHO, Sağlık Bakanlığı, ACEP

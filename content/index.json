@@ -1,0 +1,2873 @@
+{
+ "schema": 1,
+ "contentVersion": 1,
+ "updatedAt": "2026-12-05",
+ "chapters": [
+  {
+   "id": "resusitasyon",
+   "no": 1,
+   "title": "Resüsitasyon",
+   "mainSources": "AHA 2025, ERC 2025, ILCOR",
+   "kind": "topic"
+  },
+  {
+   "id": "sok-ve-kritik-bakim",
+   "no": 2,
+   "title": "Şok ve kritik bakım",
+   "mainSources": "SSC, ESICM, WikEM",
+   "kind": "topic"
+  },
+  {
+   "id": "havayolu",
+   "no": 3,
+   "title": "Havayolu",
+   "mainSources": "DAS, AHA, LITFL",
+   "kind": "topic"
+  },
+  {
+   "id": "kardiyovaskuler",
+   "no": 4,
+   "title": "Kardiyovasküler",
+   "mainSources": "ESC, ACC/AHA, ACEP",
+   "kind": "topic"
+  },
+  {
+   "id": "pulmoner",
+   "no": 5,
+   "title": "Pulmoner",
+   "mainSources": "ESC, GINA, GOLD, BTS, ATS/IDSA",
+   "kind": "topic"
+  },
+  {
+   "id": "noroloji",
+   "no": 6,
+   "title": "Nöroloji",
+   "mainSources": "AHA/ASA, ESO, ACEP, NICE",
+   "kind": "topic"
+  },
+  {
+   "id": "gastrointestinal",
+   "no": 7,
+   "title": "Gastrointestinal",
+   "mainSources": "WSES, ACG, ESGE, Tokyo Guidelines",
+   "kind": "topic"
+  },
+  {
+   "id": "renal-ve-uriner",
+   "no": 8,
+   "title": "Renal ve üriner",
+   "mainSources": "KDIGO, EAU",
+   "kind": "topic"
+  },
+  {
+   "id": "sivi-elektrolit-asit-baz",
+   "no": 9,
+   "title": "Sıvı, elektrolit, asit-baz",
+   "mainSources": "UK Kidney Assoc., ESE, LITFL",
+   "kind": "topic"
+  },
+  {
+   "id": "endokrin",
+   "no": 10,
+   "title": "Endokrin",
+   "mainSources": "ADA, JBDS, ES",
+   "kind": "topic"
+  },
+  {
+   "id": "enfeksiyon",
+   "no": 11,
+   "title": "Enfeksiyon",
+   "mainSources": "SSC, IDSA, WHO, CDC, Sağlık Bakanlığı",
+   "kind": "topic"
+  },
+  {
+   "id": "hematoloji-ve-onkoloji",
+   "no": 12,
+   "title": "Hematoloji ve onkoloji",
+   "mainSources": "ESC, ISTH, BSH, ASCO",
+   "kind": "topic"
+  },
+  {
+   "id": "toksikoloji",
+   "no": 13,
+   "title": "Toksikoloji",
+   "mainSources": "LITFL, WikEM, AACT/EAPCCT, UZEM",
+   "kind": "topic"
+  },
+  {
+   "id": "cevresel-aciller",
+   "no": 14,
+   "title": "Çevresel aciller",
+   "mainSources": "WMS, ERC özel durumlar",
+   "kind": "topic"
+  },
+  {
+   "id": "travma",
+   "no": 15,
+   "title": "Travma",
+   "mainSources": "ATLS, WSES, NICE, EAST",
+   "kind": "topic"
+  },
+  {
+   "id": "ortopedi-ve-yumusak-doku",
+   "no": 16,
+   "title": "Ortopedi ve yumuşak doku",
+   "mainSources": "AAOS, NICE, WikEM",
+   "kind": "topic"
+  },
+  {
+   "id": "obstetri-ve-jinekoloji",
+   "no": 17,
+   "title": "Obstetri ve jinekoloji",
+   "mainSources": "ACOG, RCOG, ESHRE",
+   "kind": "topic"
+  },
+  {
+   "id": "pediatri",
+   "no": 18,
+   "title": "Pediatri",
+   "mainSources": "AHA/ERC pediatrik, AAP, NICE, PECARN",
+   "kind": "topic"
+  },
+  {
+   "id": "goz",
+   "no": 19,
+   "title": "Göz",
+   "mainSources": "AAO, RCOphth",
+   "kind": "topic"
+  },
+  {
+   "id": "kbb-ve-dis",
+   "no": 20,
+   "title": "KBB ve diş",
+   "mainSources": "AAO-HNS, ENT UK",
+   "kind": "topic"
+  },
+  {
+   "id": "alerji-ve-immunoloji",
+   "no": 21,
+   "title": "Alerji ve immünoloji",
+   "mainSources": "WAO, EAACI, Türk Anafilaksi Rehberi (isteğe bağlı)",
+   "kind": "topic"
+  },
+  {
+   "id": "dermatoloji",
+   "no": 22,
+   "title": "Dermatoloji",
+   "mainSources": "BAD, WikEM",
+   "kind": "topic"
+  },
+  {
+   "id": "psikiyatri-ve-davranis",
+   "no": 23,
+   "title": "Psikiyatri ve davranış",
+   "mainSources": "ACEP, NICE, BETA",
+   "kind": "topic"
+  },
+  {
+   "id": "geriatri-ve-ozel-gruplar",
+   "no": 24,
+   "title": "Geriatri ve özel gruplar",
+   "mainSources": "ACEP GED, AGS Beers",
+   "kind": "topic"
+  },
+  {
+   "id": "analjezi-sedasyon-girisimler",
+   "no": 25,
+   "title": "Analjezi, sedasyon, girişimler",
+   "mainSources": "Roberts & Hedges (referans), ACEP, LITFL",
+   "kind": "topic"
+  },
+  {
+   "id": "pocus-ve-goruntuleme",
+   "no": 26,
+   "title": "POCUS ve görüntüleme",
+   "mainSources": "ACEP USG, LITFL EKG",
+   "kind": "topic"
+  },
+  {
+   "id": "hastane-oncesi-afet-yonetim",
+   "no": 27,
+   "title": "Hastane öncesi, afet, yönetim",
+   "mainSources": "Triyaj sistemleri, çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu), KBRN, ateşli silah yaralanması, hasta güvenliği ve transfer, adli rapor ve olgular, aydınlatılmış onam ve tıbbi hukuk, ölüm belgesi ve beyin ölümü, acil serviste kalabalık",
+   "kind": "topic"
+  },
+  {
+   "id": "ilac-resusitasyon-vazoaktif",
+   "no": 1,
+   "title": "Resüsitasyon ve vazoaktif ilaçlar",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-havayolu-sedasyon",
+   "no": 2,
+   "title": "Havayolu, sedasyon ve analjezi",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-kardiyovaskuler",
+   "no": 3,
+   "title": "Kardiyovasküler",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-noroloji-psikiyatri",
+   "no": 4,
+   "title": "Nöroloji ve psikiyatri",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-antidot",
+   "no": 5,
+   "title": "Antidotlar",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-solunum-alerji",
+   "no": 6,
+   "title": "Solunum ve alerji",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-enfeksiyon",
+   "no": 7,
+   "title": "Antimikrobiyaller",
+   "mainSources": "",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-gis-metabolik",
+   "no": 8,
+   "title": "GİS, endokrin ve metabolik",
+   "mainSources": "",
+   "kind": "drug"
+  }
+ ],
+ "topics": [
+  {
+   "id": "eriskin-bls",
+   "title": "Erişkin BLS",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "eriskin-als",
+   "title": "Erişkin ALS",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "soklanabilir-ritimler",
+   "title": "Şoklanabilir ritimler",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "pea-asistoli",
+   "title": "PEA/asistoli",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "geri-dondurulebilir-nedenler-4h-4t",
+   "title": "Geri döndürülebilir nedenler (4H-4T)",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "rosc-sonrasi-bakim",
+   "title": "ROSC sonrası bakım",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "hedefe-yonelik-sicaklik-yonetimi",
+   "title": "Hedefe yönelik sıcaklık yönetimi",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "ecpr",
+   "title": "ECPR",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "gebelikte-arrest",
+   "title": "Gebelikte arrest",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "travmatik-arrest",
+   "title": "Travmatik arrest",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "bogulmada-arrest",
+   "title": "Boğulmada arrest",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "resusitasyonu-sonlandirma-ve-etik",
+   "title": "Resüsitasyonu sonlandırma ve etik",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "prognostikasyon",
+   "title": "Prognostikasyon",
+   "chapter": "resusitasyon",
+   "status": "planned"
+  },
+  {
+   "id": "sok-yaklasimi",
+   "title": "Şok yaklaşımı",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "hipovolemik-hemorajik-sok",
+   "title": "Hipovolemik/hemorajik şok",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "kardiyojenik-sok",
+   "title": "Kardiyojenik şok",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "obstruktif-sok",
+   "title": "Obstrüktif şok",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "vazopresor-ve-inotroplar",
+   "title": "Vazopresör ve inotroplar",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "sivi-tedavisi",
+   "title": "Sıvı tedavisi",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "laktat",
+   "title": "Laktat",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "mekanik-ventilasyon-baslangici",
+   "title": "Mekanik ventilasyon başlangıcı",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "ards",
+   "title": "ARDS",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "acil-serviste-yogun-bakim-hastasi",
+   "title": "Acil serviste yoğun bakım hastası",
+   "chapter": "sok-ve-kritik-bakim",
+   "status": "planned"
+  },
+  {
+   "id": "zor-havayolu-tahmini",
+   "title": "Zor havayolu tahmini",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "rsi-ilaclari",
+   "title": "RSI ilaçları",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "preoksijenasyon-ve-apneik-oksijenasyon",
+   "title": "Preoksijenasyon ve apneik oksijenasyon",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "video-direkt-laringoskopi",
+   "title": "Video/direkt laringoskopi",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "supraglottik-cihazlar",
+   "title": "Supraglottik cihazlar",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "krikotirotomi",
+   "title": "Krikotirotomi",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "niv-cpap-bipap",
+   "title": "NIV (CPAP/BiPAP)",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "hfnc",
+   "title": "HFNC",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "uyanik-entubasyon",
+   "title": "Uyanık entübasyon",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "fizyolojik-zor-havayolu",
+   "title": "Fizyolojik zor havayolu",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "yabanci-cisim-aspirasyonu",
+   "title": "Yabancı cisim aspirasyonu",
+   "chapter": "havayolu",
+   "status": "planned"
+  },
+  {
+   "id": "gogus-agrisi-yaklasimi",
+   "title": "Göğüs ağrısı yaklaşımı",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "stemi",
+   "title": "STEMİ",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "nste-aks",
+   "title": "NSTE-AKS",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "hs-troponin-algoritmalari",
+   "title": "Hs-troponin algoritmaları",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "akut-kalp-yetmezligi",
+   "title": "Akut kalp yetmezliği",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "af-ve-flutter",
+   "title": "AF ve flütter",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "svt",
+   "title": "SVT",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "vt-ve-genis-qrs-tasikardi",
+   "title": "VT ve geniş QRS taşikardi",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "bradikardi-ve-av-bloklar",
+   "title": "Bradikardi ve AV bloklar",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "pacemaker-icd-sorunlari",
+   "title": "Pacemaker/ICD sorunları",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "senkop",
+   "title": "Senkop",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "aort-diseksiyonu",
+   "title": "Aort diseksiyonu",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "aaa-rupturu",
+   "title": "AAA rüptürü",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "hipertansif-acil",
+   "title": "Hipertansif acil",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "perikardit",
+   "title": "Perikardit",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "miyokardit",
+   "title": "Miyokardit",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "tamponad",
+   "title": "Tamponad",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "endokardit",
+   "title": "Endokardit",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "akut-kapak-acilleri",
+   "title": "Akut kapak acilleri",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "ani-kardiyak-olum-sendromlari-brugada-uzun-qt-hcm-wpw",
+   "title": "Ani kardiyak ölüm sendromları (Brugada, uzun QT, HCM, WPW)",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "periferik-arter-okluzyonu",
+   "title": "Periferik arter oklüzyonu",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "dvt",
+   "title": "DVT",
+   "chapter": "kardiyovaskuler",
+   "status": "planned"
+  },
+  {
+   "id": "pulmoner-emboli",
+   "title": "Pulmoner emboli",
+   "chapter": "pulmoner",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 24,
+   "summary": "Önce klinik olasılık (gestalt, Wells, Geneva), sonra D-dimer stratejisi, en son görüntüleme.",
+   "kind": "topic"
+  },
+  {
+   "id": "astim-atagi",
+   "title": "Astım atağı",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "koah-alevlenmesi",
+   "title": "KOAH alevlenmesi",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "pnomoni-tkp",
+   "title": "Pnömoni (TKP)",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "pnomotoraks",
+   "title": "Pnömotoraks",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "plevral-efuzyon",
+   "title": "Plevral efuzyon",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "hemoptizi",
+   "title": "Hemoptizi",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "akut-solunum-yetmezligi",
+   "title": "Akut solunum yetmezliği",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "ust-solunum-yolu-obstruksiyonu",
+   "title": "Üst solunum yolu obstrüksiyonu",
+   "chapter": "pulmoner",
+   "status": "planned"
+  },
+  {
+   "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
+   "title": "Akut iskemik inme ve tromboliz/trombektomi",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "tia",
+   "title": "TIA",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "intraserebral-kanama",
+   "title": "Intraserebral kanama",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "subaraknoid-kanama",
+   "title": "Subaraknoid kanama",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "bas-agrisi-yaklasimi",
+   "title": "Baş ağrısı yaklaşımı",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "migren",
+   "title": "Migren",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "status-epileptikus",
+   "title": "Status epileptikus",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "ilk-nobet",
+   "title": "Ilk nöbet",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "bilinc-bozuklugu-ve-koma",
+   "title": "Bilinç bozukluğu ve koma",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "deliryum",
+   "title": "Deliryum",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "vertigo-hints",
+   "title": "Vertigo (HINTS)",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "guillain-barr",
+   "title": "Guillain-Barré",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "miyastenik-kriz",
+   "title": "Miyastenik kriz",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "spinal-kord-basisi",
+   "title": "Spinal kord basısı",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "kauda-ekina",
+   "title": "Kauda ekina",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "serebral-venoz-tromboz",
+   "title": "Serebral venöz tromboz",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "menenjit-ve-ensefalit",
+   "title": "Menenjit ve ensefalit",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "bell-paralizisi",
+   "title": "Bell paralizisi",
+   "chapter": "noroloji",
+   "status": "planned"
+  },
+  {
+   "id": "karin-agrisi-yaklasimi",
+   "title": "Karın ağrısı yaklaşımı",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "ust-gis-kanama",
+   "title": "Üst GIS kanama",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "alt-gis-kanama",
+   "title": "Alt GIS kanama",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "akut-pankreatit",
+   "title": "Akut pankreatit",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "akut-kolesistit-ve-kolanjit",
+   "title": "Akut kolesistit ve kolanjit",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "apandisit",
+   "title": "Apandisit",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "ince-bagirsak-obstruksiyonu",
+   "title": "Ince bağırsak obstrüksiyonu",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "volvulus",
+   "title": "Volvulus",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "mezenter-iskemi",
+   "title": "Mezenter iskemi",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "divertikulit",
+   "title": "Divertikülit",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "perforasyon",
+   "title": "Perforasyon",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "insuler-herni",
+   "title": "Insüler herni",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "akut-karaciger-yetmezligi",
+   "title": "Akut karaciğer yetmezliği",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "sirozun-komplikasyonlari-sbp-ensefalopati-varis",
+   "title": "Sirozun komplikasyonları (SBP, ensefalopati, varis)",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "gastroenterit",
+   "title": "Gastroenterit",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "yabanci-cisim-yutma",
+   "title": "Yabancı cisim yutma",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "anorektal-aciller",
+   "title": "Anorektal aciller",
+   "chapter": "gastrointestinal",
+   "status": "planned"
+  },
+  {
+   "id": "akut-bobrek-hasari",
+   "title": "Akut böbrek hasarı",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "renal-kolik",
+   "title": "Renal kolik",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "uriner-sistem-enfeksiyonu-ve-piyelonefrit",
+   "title": "Üriner sistem enfeksiyonu ve piyelonefrit",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "akut-idrar-retansiyonu",
+   "title": "Akut idrar retansiyonu",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "testis-torsiyonu",
+   "title": "Testis torsiyonu",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "epididimit",
+   "title": "Epididimit",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "fournier-gangreni",
+   "title": "Fournier gangreni",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "priapizm",
+   "title": "Priapizm",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "hematuri",
+   "title": "Hematüri",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "diyaliz-hastasinin-acilleri",
+   "title": "Diyaliz hastasının acilleri",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "rabdomiyoliz",
+   "title": "Rabdomiyoliz",
+   "chapter": "renal-ve-uriner",
+   "status": "planned"
+  },
+  {
+   "id": "hiperkalemi",
+   "title": "Hiperkalemi",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "hipokalemi",
+   "title": "Hipokalemi",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "hiponatremi",
+   "title": "Hiponatremi",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "hipernatremi",
+   "title": "Hipernatremi",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "kalsiyum-ve-magnezyum-bozukluklari",
+   "title": "Kalsiyum ve magnezyum bozuklukları",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "fosfat",
+   "title": "Fosfat",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "kan-gazi-yorumu",
+   "title": "Kan gazı yorumu",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "metabolik-asidoz-ve-anyon-acigi",
+   "title": "Metabolik asidoz ve anyon açığı",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "metabolik-alkaloz",
+   "title": "Metabolik alkaloz",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "osmolar-acik",
+   "title": "Osmolar açık",
+   "chapter": "sivi-elektrolit-asit-baz",
+   "status": "planned"
+  },
+  {
+   "id": "diyabetik-ketoasidoz",
+   "title": "Diyabetik ketoasidoz",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "hiperozmolar-hiperglisemik-durum",
+   "title": "Hiperozmolar hiperglisemik durum",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "hipoglisemi",
+   "title": "Hipoglisemi",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "adrenal-kriz",
+   "title": "Adrenal kriz",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "tiroid-firtinasi",
+   "title": "Tiroid fırtınası",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "miksodem-koma",
+   "title": "Miksödem koma",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "feokromositoma-krizi",
+   "title": "Feokromositoma krizi",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "oglisemik-dka-sglt2",
+   "title": "Öglisemik DKA (SGLT2)",
+   "chapter": "endokrin",
+   "status": "planned"
+  },
+  {
+   "id": "sepsis-ve-septik-sok",
+   "title": "Sepsis ve septik şok",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "atesli-notropeni",
+   "title": "Ateşli nötropeni",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "nekrotizan-yumusak-doku-enfeksiyonu",
+   "title": "Nekrotizan yumuşak doku enfeksiyonu",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "selulit-ve-apse",
+   "title": "Selülit ve apse",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "septik-artrit",
+   "title": "Septik artrit",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "osteomiyelit",
+   "title": "Osteomiyelit",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "hiv-ile-ilgili-aciller",
+   "title": "HIV ile ilgili aciller",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "sitma",
+   "title": "Sıtma",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "tetanoz-ve-profilaksi",
+   "title": "Tetanoz ve profilaksi",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "kuduz-profilaksisi",
+   "title": "Kuduz profilaksisi",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "mesleki-kan-temasi-pep",
+   "title": "Mesleki kan teması (PEP)",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "seyahat-donusu-ates",
+   "title": "Seyahat dönüşü ateş",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "kkka-ve-zoonozlar",
+   "title": "KKKA ve zoonozlar",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "toksik-sok-sendromu",
+   "title": "Toksik şok sendromu",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "solunum-yolu-viral-enfeksiyonlari",
+   "title": "Solunum yolu viral enfeksiyonları",
+   "chapter": "enfeksiyon",
+   "status": "planned"
+  },
+  {
+   "id": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
+   "title": "Antikoagülan ilgili kanama ve geri döndürme",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "kan-transfuzyonu-ve-reaksiyonlari",
+   "title": "Kan transfüzyonu ve reaksiyonları",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "orak-hucre-krizi",
+   "title": "Orak hücre krizi",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "ttp-hus",
+   "title": "TTP/HUS",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "dic",
+   "title": "DIC",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "trombositopeni",
+   "title": "Trombositopeni",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "hemofili",
+   "title": "Hemofili",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "tumor-lizis-sendromu",
+   "title": "Tümör lizis sendromu",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "hiperviskozite",
+   "title": "Hiperviskozite",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "vks-sendromu",
+   "title": "VKS sendromu",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "malign-spinal-kord-basisi",
+   "title": "Malign spinal kord basısı",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "onkolojik-hiperkalsemi",
+   "title": "Onkolojik hiperkalsemi",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "immunoterapi-yan-etkileri",
+   "title": "Immunoterapi yan etkileri",
+   "chapter": "hematoloji-ve-onkoloji",
+   "status": "planned"
+  },
+  {
+   "id": "genel-zehirli-hasta-yaklasimi-ve-toksidromlar",
+   "title": "Genel zehirli hasta yaklaşımı ve toksidromlar",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "aktif-komur-ve-dekontaminasyon",
+   "title": "Aktif kömür ve dekontaminasyon",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "parasetamol",
+   "title": "Parasetamol",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "salisilat",
+   "title": "Salisilat",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "tca",
+   "title": "TCA",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "beta-bloker-ve-kkb",
+   "title": "Beta-bloker ve KKB",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "digoksin",
+   "title": "Digoksin",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "lityum",
+   "title": "Lityum",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "antipsikotik-ve-serotonin-sendromu",
+   "title": "Antipsikotik ve serotonin sendromu",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "nms",
+   "title": "NMS",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "opioid",
+   "title": "Opioid",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "benzodiazepin",
+   "title": "Benzodiazepin",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "alkol-ve-yoksunluk",
+   "title": "Alkol ve yoksunluk",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "toksik-alkoller-metanol-etilen-glikol",
+   "title": "Toksik alkoller (metanol, etilen glikol)",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "karbon-monoksit",
+   "title": "Karbon monoksit",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "siyanur",
+   "title": "Siyanür",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "organofosfat",
+   "title": "Organofosfat",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "demir",
+   "title": "Demir",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "sulfonilure",
+   "title": "Sülfonilüre",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "kostik-madde",
+   "title": "Kostik madde",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "mantar-zehirlenmesi",
+   "title": "Mantar zehirlenmesi",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "deli-bal",
+   "title": "Deli bal",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "uyaricilar-kokain-amfetamin",
+   "title": "Uyarıcılar (kokain, amfetamin)",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "sentetik-kannabinoidler",
+   "title": "Sentetik kannabinoidler",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "methemoglobinemi",
+   "title": "Methemoglobinemi",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "yilan-ve-akrep-sokmasi",
+   "title": "Yılan ve akrep sokması",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "ari-sokmasi",
+   "title": "Arı sokması",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "lipid-emulsiyon-tedavisi",
+   "title": "Lipid emulsiyon tedavisi",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "antidot-listesi",
+   "title": "Antidot listesi",
+   "chapter": "toksikoloji",
+   "status": "planned"
+  },
+  {
+   "id": "hipotermi",
+   "title": "Hipotermi",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "sicak-carpmasi",
+   "title": "Sıcak çarpması",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "donma",
+   "title": "Donma",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "bogulma",
+   "title": "Boğulma",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "elektrik-ve-yildirim-yaralanmasi",
+   "title": "Elektrik ve yıldırım yaralanması",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "dalgic-hastaligi",
+   "title": "Dalgıç hastalığı",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "yuksek-irtifa-hastaligi",
+   "title": "Yüksek irtifa hastalığı",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "hayvan-isiriklari",
+   "title": "Hayvan ısırıkları",
+   "chapter": "cevresel-aciller",
+   "status": "planned"
+  },
+  {
+   "id": "primer-ve-sekonder-baki",
+   "title": "Primer ve sekonder bakı",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "hemorajik-sok-ve-masif-transfuzyon",
+   "title": "Hemorajik şok ve masif transfüzyon",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "txa",
+   "title": "TXA",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "kafa-travmasi-ve-bt-kurallari",
+   "title": "Kafa travması ve BT kuralları",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "servikal-omurga-nexus-kanada-c-spine",
+   "title": "Servikal omurga (NEXUS, Kanada C-spine)",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "spinal-kord-yaralanmasi",
+   "title": "Spinal kord yaralanması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "toraks-travmasi",
+   "title": "Toraks travması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "abdominal-travma-ve-fast",
+   "title": "Abdominal travma ve FAST",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "pelvik-kirik",
+   "title": "Pelvik kırık",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "uriner-sistem-travmasi",
+   "title": "Üriner sistem travması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "ekstremite-vaskuler-yaralanmasi",
+   "title": "Ekstremite vasküler yaralanması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "kompartman-sendromu",
+   "title": "Kompartman sendromu",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "yaniklar-ve-sivi-tedavisi",
+   "title": "Yanıklar ve sıvı tedavisi",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "inhalasyon-hasari",
+   "title": "Inhalasyon hasarı",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "maksillofasiyal-travma",
+   "title": "Maksillofasiyal travma",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "penetran-boyun-yaralanmasi",
+   "title": "Penetran boyun yaralanması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "geriatrik-travma",
+   "title": "Geriatrik travma",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "gebe-travmasi",
+   "title": "Gebe travması",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-travma",
+   "title": "Pediatrik travma",
+   "chapter": "travma",
+   "status": "planned"
+  },
+  {
+   "id": "omuz-cikigi-ve-reduksiyon",
+   "title": "Omuz çıkığı ve redüksiyon",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "dirsek",
+   "title": "Dirsek",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "el-bilegi-ve-el-kiriklari",
+   "title": "El bileği ve el kırıkları",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "kalca-kirigi",
+   "title": "Kalça kırığı",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "diz-yaralanmalari-ottawa",
+   "title": "Diz yaralanmaları (Ottawa)",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "ayak-bilegi-ottawa",
+   "title": "Ayak bileği (Ottawa)",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "bel-agrisi-ve-kirmizi-bayraklar",
+   "title": "Bel ağrısı ve kırmızı bayraklar",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "gut-ve-psodogut",
+   "title": "Gut ve psödogut",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "tendon-yaralanmalari",
+   "title": "Tendon yaralanmaları",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "yara-bakimi-ve-sutur",
+   "title": "Yara bakımı ve sütür",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "amputasyon",
+   "title": "Ampütasyon",
+   "chapter": "ortopedi-ve-yumusak-doku",
+   "status": "planned"
+  },
+  {
+   "id": "ektopik-gebelik",
+   "title": "Ektopik gebelik",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "erken-gebelik-kanamasi",
+   "title": "Erken gebelik kanaması",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "preeklampsi-ve-eklampsi",
+   "title": "Preeklampsi ve eklampsi",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "hellp",
+   "title": "HELLP",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "acil-dogum",
+   "title": "Acil doğum",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "postpartum-kanama",
+   "title": "Postpartum kanama",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "plasenta-dekolmani-ve-previa",
+   "title": "Plasenta dekolmanı ve previa",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "gebelikte-tromboemboli",
+   "title": "Gebelikte tromboemboli",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "over-torsiyonu",
+   "title": "Over torsiyonu",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "pid",
+   "title": "PID",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "vajinal-kanama",
+   "title": "Vajinal kanama",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "cinsel-saldiri-sonrasi-yaklasim",
+   "title": "Cinsel saldırı sonrası yaklaşım",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "acil-kontrasepsiyon",
+   "title": "Acil kontrasepsiyon",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "gebelikte-ilac-ve-goruntuleme",
+   "title": "Gebelikte ilaç ve görüntüleme",
+   "chapter": "obstetri-ve-jinekoloji",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-bls-als",
+   "title": "Pediatrik BLS/ALS",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "neonatal-resusitasyon",
+   "title": "Neonatal resüsitasyon",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "atesli-cocuk-ve-atesli-bebek-0-90-gun",
+   "title": "Ateşli çocuk ve ateşli bebek (0-90 gün)",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "bronsiyolit",
+   "title": "Bronşiyolit",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "krup",
+   "title": "Krup",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-astim",
+   "title": "Pediatrik astım",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pnomoni",
+   "title": "Pnömoni",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "dehidratasyon-ve-gastroenterit",
+   "title": "Dehidratasyon ve gastroenterit",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "febril-konvulsiyon",
+   "title": "Febril konvülsiyon",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-kafa-travmasi-pecarn",
+   "title": "Pediatrik kafa travması (PECARN)",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "invajinasyon",
+   "title": "Invajinasyon",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pilor-stenozu",
+   "title": "Pilor stenozu",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "dka-cocuk",
+   "title": "DKA (çocuk)",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "cocuk-istismari",
+   "title": "Çocuk istismarı",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "kawasaki-ve-mis-c",
+   "title": "Kawasaki ve MIS-C",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-sedasyon",
+   "title": "Pediatrik sedasyon",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "cocukta-yabanci-cisim-yutma-kulak-burun",
+   "title": "Çocukta yabancı cisim (yutma, kulak, burun)",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "yenidogan-acilleri",
+   "title": "Yenidoğan acilleri",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "pediatrik-ilac-dozlari",
+   "title": "Pediatrik ilaç dozları",
+   "chapter": "pediatri",
+   "status": "planned"
+  },
+  {
+   "id": "kirmizi-goz",
+   "title": "Kırmızı göz",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "akut-aci-kapanma-glokomu",
+   "title": "Akut açı kapanma glokomu",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "santral-retinal-arter-tikanikligi",
+   "title": "Santral retinal arter tıkanıklığı",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "kimyasal-goz-yanigi",
+   "title": "Kimyasal göz yanığı",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "globus-rupturu",
+   "title": "Globus rüptürü",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "retrobulber-hematom-ve-lateral-kantotomi",
+   "title": "Retrobülber hematom ve lateral kantotomi",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "korneal-abrazyon-ve-yabanci-cisim",
+   "title": "Korneal abrazyon ve yabancı cisim",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "ani-gorme-kaybi",
+   "title": "Ani görme kaybı",
+   "chapter": "goz",
+   "status": "planned"
+  },
+  {
+   "id": "epistaksis",
+   "title": "Epistaksis",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "peritonsiller-apse",
+   "title": "Peritonsiller apse",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "derin-boyun-enfeksiyonlari",
+   "title": "Derin boyun enfeksiyonları",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "epiglottit",
+   "title": "Epiglottit",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "anjiyoodem-acei-herediter",
+   "title": "Anjiyoödem (ACEi, herediter)",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "ani-isitme-kaybi",
+   "title": "Ani işitme kaybı",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "trakeostomi-acilleri",
+   "title": "Trakeostomi acilleri",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "dis-travmasi-ve-avulsiyon",
+   "title": "Diş travması ve avülsiyon",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "dental-enfeksiyon",
+   "title": "Dental enfeksiyon",
+   "chapter": "kbb-ve-dis",
+   "status": "planned"
+  },
+  {
+   "id": "anafilaksi",
+   "title": "Anafilaksi",
+   "chapter": "alerji-ve-immunoloji",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Anafilaksi hızlı ilerleyen, ölümcül olabilen sistemik alerjik reaksiyondur; tanı kliniktir.",
+   "kind": "topic"
+  },
+  {
+   "id": "urtiker-ve-anjiyoodem",
+   "title": "Ürtiker ve anjiyoödem",
+   "chapter": "alerji-ve-immunoloji",
+   "status": "planned"
+  },
+  {
+   "id": "ilac-alerjisi",
+   "title": "Ilaç alerjisi",
+   "chapter": "alerji-ve-immunoloji",
+   "status": "planned"
+  },
+  {
+   "id": "kontrast-reaksiyonu",
+   "title": "Kontrast reaksiyonu",
+   "chapter": "alerji-ve-immunoloji",
+   "status": "planned"
+  },
+  {
+   "id": "sjs-ten",
+   "title": "SJS/TEN",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "dress",
+   "title": "DRESS",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "eritroderma",
+   "title": "Eritroderma",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "pemfigus",
+   "title": "Pemfigus",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "nekrotizan-fasiit-ayirici-tanisi",
+   "title": "Nekrotizan fasiit ayırıcı tanısı",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "petesi-ve-purpura",
+   "title": "Peteşi ve purpura",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "herpes-zoster",
+   "title": "Herpes zoster",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "uyuz-ve-bit",
+   "title": "Uyuz ve bit",
+   "chapter": "dermatoloji",
+   "status": "planned"
+  },
+  {
+   "id": "ajite-hastanin-yonetimi-ve-kimyasal-sinirlama",
+   "title": "Ajite hastanın yönetimi ve kimyasal sınırlama",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "intihar-riski-degerlendirmesi",
+   "title": "Intihar riski değerlendirmesi",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "akut-psikoz",
+   "title": "Akut psikoz",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "alkol-yoksunlugu-ve-deliryum-tremens",
+   "title": "Alkol yoksunluğu ve deliryum tremens",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "madde-kullanim-bozuklugu",
+   "title": "Madde kullanım bozukluğu",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "panik-atak",
+   "title": "Panik atak",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "katatoni",
+   "title": "Katatoni",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "tibbi-acidan-stabil-ilan-etme",
+   "title": "Tıbbi açıdan stabil ilan etme",
+   "chapter": "psikiyatri-ve-davranis",
+   "status": "planned"
+  },
+  {
+   "id": "dusen-yasli",
+   "title": "Düşen yaşlı",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "geriatrik-deliryum",
+   "title": "Geriatrik deliryum",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "polifarmasi",
+   "title": "Polifarmasi",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "kirilganlik",
+   "title": "Kırılganlık",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "palyatif-bakim-ve-son-donem",
+   "title": "Palyatif bakım ve son dönem",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "bobrek-nakilli-hasta",
+   "title": "Böbrek nakilli hasta",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "lvad-hastasi",
+   "title": "LVAD hastası",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "obez-hasta",
+   "title": "Obez hasta",
+   "chapter": "geriatri-ve-ozel-gruplar",
+   "status": "planned"
+  },
+  {
+   "id": "acil-serviste-analjezi-multimodal",
+   "title": "Acil serviste analjezi (multimodal)",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "ketamin",
+   "title": "Ketamin",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "prosedurel-sedasyon",
+   "title": "Prosedürel sedasyon",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "rejyonal-bloklar-femoral-fasya-iliaka-serratus",
+   "title": "Rejyonal bloklar (femoral, fasya iliaka, serratus)",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "santral-venoz-kateter",
+   "title": "Santral venöz kateter",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "arteriyel-kateter",
+   "title": "Arteriyel kateter",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "intraosseoz-erisim",
+   "title": "Intraosseöz erişim",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "gogus-tupu",
+   "title": "Göğüs tüpü",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "perikardiyosentez",
+   "title": "Perikardiyosentez",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "lomber-ponksiyon",
+   "title": "Lomber ponksiyon",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "parasentez",
+   "title": "Parasentez",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "torasentez",
+   "title": "Torasentez",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "kardiyoversiyon",
+   "title": "Kardiyoversiyon",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "transkutan-pace",
+   "title": "Transkutan pace",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "artrosentez",
+   "title": "Artrosentez",
+   "chapter": "analjezi-sedasyon-girisimler",
+   "status": "planned"
+  },
+  {
+   "id": "efast",
+   "title": "EFAST",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "rush",
+   "title": "RUSH",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "akciger-usg-blue",
+   "title": "Akciğer USG (BLUE)",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "kardiyak-pocus",
+   "title": "Kardiyak POCUS",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "dvt-usg",
+   "title": "DVT USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "aort-usg",
+   "title": "Aort USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "goz-usg",
+   "title": "Göz USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "usg-esliginde-damar-yolu",
+   "title": "USG eşliğinde damar yolu",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa",
+   "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "rontgen-ve-bt-okuma-temelleri",
+   "title": "Röntgen ve BT okuma temelleri",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "kontrast-nefropatisi",
+   "title": "Kontrast nefropatisi",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "planned"
+  },
+  {
+   "id": "triyaj-sistemleri",
+   "title": "Triyaj sistemleri",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "coklu-yaralanma-ve-afet-tibbi-deprem-ezilme-sendromu",
+   "title": "Çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu)",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "kbrn",
+   "title": "KBRN",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "atesli-silah-yaralanmasi",
+   "title": "Ateşli silah yaralanması",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "hasta-guvenligi-ve-transfer",
+   "title": "Hasta güvenliği ve transfer",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "adli-rapor-ve-olgular",
+   "title": "Adli rapor ve olgular",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "aydinlatilmis-onam-ve-tibbi-hukuk",
+   "title": "Aydınlatılmış onam ve tıbbi hukuk",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "olum-belgesi-ve-beyin-olumu",
+   "title": "Ölüm belgesi ve beyin ölümü",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "acil-serviste-kalabalik",
+   "title": "Acil serviste kalabalık",
+   "chapter": "hastane-oncesi-afet-yonetim",
+   "status": "planned"
+  },
+  {
+   "id": "adrenalin",
+   "title": "Adrenalin (epinefrin)",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Alfa ve beta adrenerjik agonist: vazokonstriksiyon, inotropi, kronotropi, bronkodilatasyon, mast hücre stabilizasyonu."
+  },
+  {
+   "id": "ilac-amiodaron",
+   "title": "Amiodaron",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-atropin",
+   "title": "Atropin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-adenozin",
+   "title": "Adenozin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-noradrenalin",
+   "title": "Noradrenalin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-dopamin",
+   "title": "Dopamin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-dobutamin",
+   "title": "Dobutamin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-vazopressin",
+   "title": "Vazopressin",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-kalsiyum-glukonat-klorur",
+   "title": "Kalsiyum (glukonat/klorür)",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-sodyum-bikarbonat",
+   "title": "Sodyum bikarbonat",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-magnezyum-sulfat",
+   "title": "Magnezyum sülfat",
+   "chapter": "ilac-resusitasyon-vazoaktif",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-ketamin",
+   "title": "Ketamin",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-etomidat",
+   "title": "Etomidat",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-propofol",
+   "title": "Propofol",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-midazolam",
+   "title": "Midazolam",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-rokuronyum",
+   "title": "Roküronyum",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-suksinilkolin",
+   "title": "Süksinilkolin",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-fentanil",
+   "title": "Fentanil",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-morfin",
+   "title": "Morfin",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-parasetamol-iv",
+   "title": "Parasetamol IV",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-deksketoprofen-nsaii",
+   "title": "Deksketoprofen / NSAİİ",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-sugammadeks",
+   "title": "Sugammadeks",
+   "chapter": "ilac-havayolu-sedasyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-asetilsalisilik-asit",
+   "title": "Asetilsalisilik asit",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-klopidogrel-tikagrelor",
+   "title": "Klopidogrel / tikagrelor",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-heparin-ufh",
+   "title": "Heparin (UFH)",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-enoksaparin",
+   "title": "Enoksaparin",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-alteplaz-tenekteplaz",
+   "title": "Alteplaz / tenekteplaz",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-nitrogliserin",
+   "title": "Nitrogliserin",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-metoprolol-esmolol",
+   "title": "Metoprolol / esmolol",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-diltiazem",
+   "title": "Diltiazem",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-labetalol",
+   "title": "Labetalol",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-furosemid",
+   "title": "Furosemid",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-digoksin",
+   "title": "Digoksin",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-diazepam",
+   "title": "Diazepam",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-levetirasetam",
+   "title": "Levetirasetam",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-fenitoin",
+   "title": "Fenitoin",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-valproat",
+   "title": "Valproat",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-haloperidol",
+   "title": "Haloperidol",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-olanzapin",
+   "title": "Olanzapin",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-mannitol-hipertonik-salin",
+   "title": "Mannitol / hipertonik salin",
+   "chapter": "ilac-noroloji-psikiyatri",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-n-asetilsistein",
+   "title": "N-asetilsistein",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-nalokson",
+   "title": "Nalokson",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-flumazenil",
+   "title": "Flumazenil",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-atropin-pralidoksim",
+   "title": "Atropin + pralidoksim",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-hidroksokobalamin",
+   "title": "Hidroksokobalamin",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-metilen-mavisi",
+   "title": "Metilen mavisi",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-glukagon",
+   "title": "Glukagon",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-lipid-emulsiyonu",
+   "title": "Lipid emülsiyonu",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-fomepizol-etanol",
+   "title": "Fomepizol / etanol",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-digoksin-fab",
+   "title": "Digoksin Fab",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-aktif-komur",
+   "title": "Aktif kömür",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-protamin",
+   "title": "Protamin",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-prothrombin-kompleks-konsantresi",
+   "title": "Prothrombin kompleks konsantresi",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-idarusizumab-andeksanet",
+   "title": "İdarusizumab / andeksanet",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-k-vitamini",
+   "title": "K vitamini",
+   "chapter": "ilac-antidot",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-salbutamol",
+   "title": "Salbutamol",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-ipratropium",
+   "title": "İpratropium",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-metilprednizolon-prednizolon",
+   "title": "Metilprednizolon / prednizolon",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-deksametazon",
+   "title": "Deksametazon",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-feniramin-setirizin",
+   "title": "Feniramin / setirizin",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-ikatibant-c1-inhibitor",
+   "title": "Ikatibant / C1-inhibitör",
+   "chapter": "ilac-solunum-alerji",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-seftriakson",
+   "title": "Seftriakson",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-piperasilin-tazobaktam",
+   "title": "Piperasilin-tazobaktam",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-meropenem",
+   "title": "Meropenem",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-vankomisin",
+   "title": "Vankomisin",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-ampisilin-sulbaktam",
+   "title": "Ampisilin-sulbaktam",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-klaritromisin-azitromisin",
+   "title": "Klaritromisin / azitromisin",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-asiklovir",
+   "title": "Asiklovir",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-tetanoz-asisi-ve-tig",
+   "title": "Tetanoz aşısı ve TIG",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-kuduz-asisi-ve-immunoglobulin",
+   "title": "Kuduz aşısı ve immünoglobulin",
+   "chapter": "ilac-enfeksiyon",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-ondansetron",
+   "title": "Ondansetron",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-metoklopramid",
+   "title": "Metoklopramid",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-pantoprazol",
+   "title": "Pantoprazol",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-oktreotid-terlipressin",
+   "title": "Oktreotid / terlipressin",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-traneksamik-asit",
+   "title": "Traneksamik asit",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-insulin-dka",
+   "title": "İnsülin (DKA)",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-dekstroz",
+   "title": "Dekstroz",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-hidrokortizon",
+   "title": "Hidrokortizon",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-potasyum-replasmani",
+   "title": "Potasyum replasmanı",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  },
+  {
+   "id": "ilac-kalsiyum-glukonat-hiperkalemi",
+   "title": "Kalsiyum glukonat (hiperkalemi)",
+   "chapter": "ilac-gis-metabolik",
+   "status": "planned",
+   "kind": "drug"
+  }
+ ],
+ "changelog": [
+  {
+   "id": "2026-12-05-adr",
+   "date": "2026-12-05",
+   "topicId": "adrenalin",
+   "title": "Adrenalin ilaç sayfası eklendi",
+   "note": "Endikasyona göre doz hesaplayıcılar, kontrendikasyon, yan etki ve etkileşimler (taslak)."
+  },
+  {
+   "id": "2026-12-05-pe",
+   "date": "2026-12-05",
+   "topicId": "pulmoner-emboli",
+   "title": "Pulmoner emboli eklendi",
+   "note": "2026 AHA/ACC A-E kategorileri ve ESC 2019 ile ilk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ana",
+   "date": "2026-12-05",
+   "topicId": "anafilaksi",
+   "title": "Anafilaksi eklendi",
+   "note": "WAO 2020, JTF 2023 ve GA2LEN 2024 ile ilk sürüm (taslak)."
+  }
+ ]
+}
