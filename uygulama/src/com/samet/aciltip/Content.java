@@ -243,7 +243,7 @@ public class Content {
             PendingIntent pi = PendingIntent.getActivity(ctx, 2, it, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             Notification n = new Notification.Builder(ctx, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notif)
-                .setContentTitle("İVEDİLİKLE " + a.optString("versionName") + " hazır")
+                .setContentTitle("İvedilikle " + a.optString("versionName") + " hazır")
                 .setContentText(a.optString("notes", "Güncellemek için dokun"))
                 .setStyle(new Notification.BigTextStyle().bigText(a.optString("notes", "Güncellemek için dokun")))
                 .setContentIntent(pi)

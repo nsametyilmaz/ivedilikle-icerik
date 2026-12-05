@@ -1,4 +1,4 @@
-/* İVEDİLİKLE arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
+/* İvedilikle arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
 (function () {
 'use strict';
 
@@ -113,7 +113,7 @@ function updateBanner() {
   const st = S.upd || {};
   const busy = st.state === 'downloading' || st.state === 'installing';
   return '<div class="card" id="updbanner" style="border-color:var(--primary)"><div class="label">Yeni sürüm</div>' +
-    '<div style="font-weight:600;margin-top:2px">İVEDİLİKLE ' + esc(u.versionName) + ' hazır</div>' +
+    '<div style="font-weight:600;margin-top:2px">İvedilikle ' + esc(u.versionName) + ' hazır</div>' +
     (u.notes ? '<div class="small">' + esc(u.notes) + '</div>' : '') +
     (st.state === 'downloading' ? '<div class="progress"><div style="width:' + Math.max(3, st.pct) + '%"></div></div>' : '') +
     (st.msg ? '<div class="small ' + (st.state === 'error' ? '' : 'muted') + '" style="margin:6px 0' + (st.state === 'error' ? ';color:var(--high)' : '') + '">' + esc(st.msg) + (st.state === 'downloading' && st.pct >= 0 ? ' %' + st.pct : '') + '</div>' : '') +
@@ -142,7 +142,7 @@ function topicRow(m) {
 
 function vHome() {
   const idx = S.index;
-  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İVEDİLİKLE</span>', 'İçerik: ' + idx.updatedAt);
+  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İvedilikle</span>', 'İçerik: ' + idx.updatedAt);
   h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Tüm konularda ve ilaçlarda ara</span></div>';
   h += updateBanner();
   const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
@@ -232,7 +232,7 @@ function vSettings() {
   h += '<div class="card"><div style="font-weight:600">İçerik sunucusu</div><div class="small muted">' + (def ? 'Varsayılan: ' + esc(def) : 'Varsayılan adres henüz yok.') + ' Boş bırakılırsa varsayılan kullanılır.</div>' +
     '<input class="field" data-url placeholder="https://…/content" value="' + esc(A.baseUrlOverride()) + '"><button class="btn" data-act="saveurl">Kaydet ve kontrol et</button>' +
     '<div class="small muted" style="margin-top:8px">' + esc(syncText()) + (S.syncMsg ? '<br>' + esc(S.syncMsg) : '') + '</div></div>';
-  h += '<div class="card"><div style="font-weight:600">Hakkında</div><div class="small">İVEDİLİKLE ' + esc(A.version()) + ' · içerik ' + esc(S.index.updatedAt) + ' (v' + S.index.contentVersion + ')</div>' +
+  h += '<div class="card"><div style="font-weight:600">Hakkında</div><div class="small">İvedilikle ' + esc(A.version()) + ' · içerik ' + esc(S.index.updatedAt) + ' (v' + S.index.contentVersion + ')</div>' +
     '<p class="small muted">Özetler kılavuz, textbook ve meta-analizlerden kendi cümlelerimizle hazırlanmıştır. Ücretli kaynaklar (UpToDate vb.) yalnızca bağlantı olarak yer alır ve kendi hesabınla açılır. Uygulama şifre saklamaz.</p></div>';
   return h;
 }
