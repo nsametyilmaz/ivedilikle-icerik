@@ -1,0 +1,289 @@
+{
+ "id": "pnomotoraks",
+ "title": "Pnömotoraks",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BTS plevral hastalık kılavuzu 2023",
+ "summary": [
+  "Önce tansiyon pnömotoraksı ekarte et: hemodinamik bozulma + tek taraflı bulgu = hemen dekompresyon, grafi bekleme.",
+  "Primer spontan pnömotoraks, belirti azsa boyutundan bağımsız konservatif izlenebilir.",
+  "Belirtili primer spontan pnömotoraksta seçenekler: iğne aspirasyonu, ambulatuvar cihaz veya göğüs tüpü; hastanın tercihine göre.",
+  "Sekonder pnömotoraks (altta akciğer hastalığı, ≥ 50 yaş ve sigara): çoğunlukla yatış ve küçük çaplı göğüs tüpü.",
+  "Sigarayı bırakma, uçuş ve dalış önerileri taburculuğun parçasıdır."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Spontan pnömotoraks (BTS 2023)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Pnömotoraks şüphesi"
+      },
+      {
+       "kind": "decision",
+       "text": "Hemodinamik bozulma, tansiyon bulguları?",
+       "yes": "İğne veya parmak torakostomi ile dekompresyon, sonra göğüs tüpü",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Yüksek riskli özellik var mı? (hemodinamik bozulma, belirgin hipoksi, iki taraflı, altta akciğer hastalığı, ≥ 50 yaş ve sigara, hemotoraks)",
+       "yes": "Göğüs tüpü (küçük çaplı, ≤ 14 F, Seldinger) ve yatış",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Belirti var mı?",
+       "yes": "Hastanın önceliklerine göre: iğne aspirasyonu, ambulatuvar cihaz veya göğüs tüpü",
+       "no": "Konservatif izlem: ayaktan, 2-4 gün sonra kontrol grafisi"
+      },
+      {
+       "kind": "end",
+       "text": "Göğüs cerrahisi: tekrarlayan, kalıcı hava kaçağı, iki taraflı, hemotoraks, yüksek riskli meslek"
+      }
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "BTS 2023 kılavuzu karar verirken boyutun yerine belirtiyi ve yüksek riskli özellikleri öne çıkarır. Boyut yine de girişim yapılacak hastada güvenli giriş noktasını gösterir: hilus hizasında göğüs duvarı ile akciğer kenarı arası ≥ 2 cm büyük pnömotoraks kabul edilir.",
+     "refs": [
+      "btspl23"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "collins",
+     "title": "Pnömotoraks yüzdesi (Collins)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "a",
+       "label": "Apeks ile plevra arası (A)",
+       "unit": "cm",
+       "default": 3,
+       "min": 0,
+       "max": 20,
+       "step": 0.5
+      },
+      {
+       "id": "b",
+       "label": "Üst yarının orta noktasında (B)",
+       "unit": "cm",
+       "default": 1,
+       "min": 0,
+       "max": 15,
+       "step": 0.5
+      },
+      {
+       "id": "c",
+       "label": "Alt yarının orta noktasında (C)",
+       "unit": "cm",
+       "default": 1,
+       "min": 0,
+       "max": 15,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Pnömotoraks büyüklüğü",
+       "expr": "min(100, 4.2 + 4.7*(a+b+c))",
+       "unit": "%",
+       "decimals": 0
+      }
+     ],
+     "note": "Ayakta PA akciğer grafisinde ölçülür. Yaklaşık bir tahmindir; BT'den hesaplanan hacmi taklit eder."
+    }
+   ]
+  },
+  {
+   "key": "tansiyon",
+   "title": "Tansiyon pnömotoraks",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Klinik tanıdır: solunum sıkıntısı, hipoksi, taşikardi, hipotansiyon, tek taraflı azalmış solunum sesleri; trakea deviasyonu ve juguler dolgunluk geç bulgudur.",
+      "Ventile hastada ani yükselen hava yolu basıncı, düşen SpO2 ve hipotansiyon tansiyonu düşündürmeli.",
+      "Erişkinde iğne dekompresyonu: 4.-5. interkostal aralık, orta aksiller hattın hemen önü (ATLS 10) veya 2. interkostal aralık, midklaviküler hat; en az 5 cm (tercihen 8 cm) kateter.",
+      "İğne başarısızsa veya pozitif basınçlı ventilasyondaki hastada parmak torakostomi, ardından göğüs tüpü."
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "taburcu",
+   "title": "Taburculuk önerileri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Sigara",
+       "Bırak; tütün ve esrar nüks riskini belirgin artırır"
+      ],
+      [
+       "Uçak yolculuğu",
+       "Pnömotoraks radyolojik olarak tamamen düzelene kadar uçma [T: birçok merkez düzelmeden sonra 1-2 hafta bekletir]"
+      ],
+      [
+       "Dalış",
+       "Kalıcı olarak kaçın; ancak cerrahi plörektomi sonrası uzman görüşüyle değerlendirilebilir"
+      ],
+      [
+       "Geri dönüş",
+       "Nefes darlığı veya göğüs ağrısı artarsa hemen gel"
+      ],
+      [
+       "Kontrol",
+       "Göğüs hastalıkları polikliniği, 2-4 hafta içinde"
+      ]
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PSP çalışmasında (Avustralya-Yeni Zelanda) orta-büyük primer spontan pnömotoraksı konservatif izlenen hastaların %85'inden fazlası girişim olmadan iyileşti ve 8 haftada sonuçlar girişim grubundan daha kötü değildi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Primer spontan pnömotoraks tipik olarak uzun boylu, ince, genç, sigara içen erkeklerde olur; apikal büller (bleb) çoğu zaman görüntülemede görülür."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Katamenial pnömotoraks adet döneminde, çoğunlukla sağda görülür ve torasik endometriozisle ilişkilidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tansiyon = klinik tanı, grafi bekleme.",
+      "Belirti azsa konservatif.",
+      "Yüksek risk = göğüs tüpü.",
+      "Küçük çaplı tüp yeterli.",
+      "Sigarayı bırak, düzelene kadar uçma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Primer spontan pnömotoraksta nüks oranı ilk yıl yaklaşık %30'dur.",
+      "Sekonder pnömotoraksın en sık nedeni KOAH'tır.",
+      "Büyük pnömotoraksı hızlı boşaltmak re-ekspansiyon pulmoner ödemine yol açabilir.",
+      "Büllöz akciğerde büyük bül pnömotoraksı taklit eder; emin değilsen BT."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ultrasonda kayma (sliding) ve B çizgisi varlığı o noktada pnömotoraksı dışlar; akciğer noktası (lung point) tanı koydurur.",
+      "Göğüs tüpünü 'güvenli üçgen'e yerleştir: latissimus dorsi ön kenarı, pektoralis major lateral kenarı ve meme başı hizasının üstü.",
+      "İğne aspirasyonu sonrası pnömotoraks küçüldüyse ve belirtiler geçtiyse hasta taburcu edilebilir; açık bir dönüş planı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "21 yaşında, sigara içen erkek. 1 gündür sağ göğüs ağrısı, hafif nefes darlığı. SpO2 %97, nabız 88/dk. Grafide sağda hilus hizasında 2,5 cm pnömotoraks.",
+     "question": "Seçenekler?",
+     "answer": "Primer spontan, yüksek riskli özellik yok, hafif belirti. Konservatif izlem (ayaktan, 2-4 gün sonra kontrol grafisi) veya hasta isterse iğne aspirasyonu/ambulatuvar cihaz. Sigara bırakma ve uçuş önerileri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "btspl23",
+   "title": "British Thoracic Society Guideline for pleural disease",
+   "authors": "Roberts ME, et al.",
+   "journal": "Thorax. 2023;78(Suppl 3):s1-s42",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+  },
+  {
+   "id": "psptrial",
+   "title": "Conservative versus interventional treatment for spontaneous pneumothorax",
+   "authors": "Brown SGA, et al.",
+   "journal": "N Engl J Med. 2020;382(5):405-415",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31995686/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of primary spontaneous pneumothorax in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=primary%20spontaneous%20pneumothorax%20treatment"
+  }
+ ]
+}

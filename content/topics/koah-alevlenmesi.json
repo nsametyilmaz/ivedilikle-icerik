@@ -1,0 +1,389 @@
+{
+ "id": "koah-alevlenmesi",
+ "title": "KOAH alevlenmesi",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "GOLD 2026",
+ "summary": [
+  "Tanım: ≤ 14 gün içinde kötüleşen nefes darlığı ve/veya öksürük ve balgam; taklitçileri (pnömoni, kalp yetmezliği, pulmoner emboli, pnömotoraks) ekarte et.",
+  "Oksijen hedefi SpO2 %88-92; kan gazına bak.",
+  "Kısa etkili bronkodilatör (salbutamol ± ipratropium) + prednizolon 40 mg 5 gün.",
+  "Antibiyotik: balgam pürülansı artmışsa (artı nefes darlığı veya balgam miktarında artış) ya da ventilasyon gerekiyorsa; 5-7 gün.",
+  "pH ≤ 7,35 ve PaCO2 ≥ 45 mmHg: noninvaziv ventilasyon (NIV)."
+ ],
+ "sections": [
+  {
+   "key": "siddet",
+   "title": "Şiddet (Roma sınıflaması)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Şiddet",
+      "Ölçütler"
+     ],
+     "rows": [
+      [
+       "Hafif",
+       "Dispne VAS < 5, SS < 24/dk, nabız < 95/dk, istirahat SpO2 ≥ %92 ve bazale göre düşüş ≤ %3, CRP < 10 mg/L (bakıldıysa)"
+      ],
+      [
+       "Orta",
+       "Şu 5 ölçütten ≥ 3'ü: dispne VAS ≥ 5, SS ≥ 24/dk, nabız ≥ 95/dk, SpO2 < %92 veya düşüş > %3, CRP ≥ 10 mg/L. Kan gazında hipoksemi (PaO2 ≤ 60 mmHg) ve/veya asidozsuz hiperkapni olabilir"
+      ],
+      [
+       "Ağır",
+       "Hiperkapni (PaCO2 > 45 mmHg) + asidoz (pH < 7,35)"
+      ]
+     ],
+     "refs": [
+      "rome",
+      "gold26"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "GOLD 2026 alevlenme bölümünü tamamen yeniden yazdı: taklitçiler, tedavi yeri, yüksek akışlı nazal oksijen (YANO) endikasyonları ve Roma şiddet sınıflaması ayrı şekillerle verildi. Ayrıca tek bir orta alevlenme bile idame tedavisini yükseltmeyi düşündürecek kadar önemli kabul ediliyor.",
+     "refs": [
+      "gold26"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Taklitçi veya eşlik eden durum",
+      "İpucu ve test"
+     ],
+     "rows": [
+      [
+       "Pnömoni",
+       "Ateş, konsolidasyon; akciğer grafisi"
+      ],
+      [
+       "Pulmoner emboli",
+       "Belirgin hipoksemi, açıklanamayan kötüleşme; Wells, D-dimer, BT anjiyo"
+      ],
+      [
+       "Kalp yetmezliği",
+       "Ödem, BNP/NT-proBNP, ekokardiyografi"
+      ],
+      [
+       "Pnömotoraks",
+       "Ani başlangıç, tek taraflı azalmış ses; grafi veya USG"
+      ],
+      [
+       "Aritmi, akut koroner sendrom",
+       "EKG, troponin"
+      ]
+     ],
+     "refs": [
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "KOAH alevlenmesi (acil)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kan gazı, akciğer grafisi, EKG, tam kan, CRP"
+      },
+      {
+       "kind": "step",
+       "text": "Kontrollü oksijen: hedef SpO2 %88-92 (venturi maske), 30-60 dakika sonra kan gazını tekrarla"
+      },
+      {
+       "kind": "step",
+       "text": "Salbutamol 2,5-5 mg ± ipratropium 0,5 mg nebül (basınçlı hava ile; oksijenle verirsen süreyi kısa tut)"
+      },
+      {
+       "kind": "step",
+       "text": "Prednizolon 40 mg PO, 5 gün"
+      },
+      {
+       "kind": "step",
+       "text": "Pürülan balgam varsa antibiyotik, 5-7 gün"
+      },
+      {
+       "kind": "decision",
+       "text": "pH ≤ 7,35 ve PaCO2 ≥ 45 mmHg?",
+       "yes": "NIV (BiPAP); 1-2 saat sonra kan gazı",
+       "no": "Kontrollü oksijen ve izlem"
+      },
+      {
+       "kind": "decision",
+       "text": "NIV başarısız veya kontrendike mi?",
+       "yes": "Entübasyon ve invaziv ventilasyon",
+       "no": "Servis veya taburculuk değerlendirmesi"
+      },
+      {
+       "kind": "end",
+       "text": "Taburculuk: inhaler tekniği, idame tedavinin gözden geçirilmesi, pulmoner rehabilitasyon, 1-4 hafta içinde kontrol"
+      }
+     ],
+     "refs": [
+      "gold26",
+      "ersniv",
+      "reduce"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Antibiyotik (ampirik) [T]",
+      "Kimde"
+     ],
+     "rows": [
+      [
+       "Amoksisilin-klavulanat 875/125 mg 2x1 veya doksisiklin 100 mg 2x1",
+       "Psödomonas riski yok"
+      ],
+      [
+       "Levofloksasin 750 mg 1x1 veya siprofloksasin 500-750 mg 2x1",
+       "Psödomonas riski (sık antibiyotik, ağır KOAH, önceki üreme, bronşektazi)"
+      ]
+     ],
+     "refs": [
+      "gold26"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anthonisen ölçütleri: nefes darlığında artış, balgam miktarında artış, balgam pürülansında artış. GOLD, antibiyotiği üç ölçütün hepsi varsa veya pürülans + bir diğeri varsa ya da mekanik ventilasyon gerekiyorsa önerir.",
+     "refs": [
+      "gold26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Metilksantinler (teofilin, aminofilin) yan etkileri nedeniyle önerilmez.",
+     "refs": [
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "decaf",
+   "title": "DECAF skoru",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "decafskor",
+     "title": "DECAF (hastane içi mortalite tahmini)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Dispne: eMRCD 5a (yardımsız yıkanma/giyinme yapabiliyor ama evden çıkamıyor)",
+       "points": 1
+      },
+      {
+       "label": "Dispne: eMRCD 5b (yıkanma/giyinmede yardım gerekiyor) [5a yerine]",
+       "points": 2
+      },
+      {
+       "label": "Eozinopeni (< 0,05 x10⁹/L)",
+       "points": 1
+      },
+      {
+       "label": "Grafide konsolidasyon",
+       "points": 1
+      },
+      {
+       "label": "Asidemi (pH < 7,30)",
+       "points": 1
+      },
+      {
+       "label": "Atriyal fibrilasyon (öykü dahil)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Düşük risk (mortalite yaklaşık %1-2): erken taburculuk veya evde bakım düşünülebilir",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "max": 2,
+       "label": "Orta risk (yaklaşık %5)",
+       "level": "mid"
+      },
+      {
+       "min": 3,
+       "label": "Yüksek risk (≥ %15): yoğun izlem, tedavi hedeflerini konuş",
+       "level": "high"
+      }
+     ],
+     "note": "Dispne için iki maddeden yalnız birini işaretle. Mortalite oranları türetme kohortundan yaklaşık değerlerdir [T]."
+    },
+    {
+     "type": "p",
+     "text": "DECAF, hastaneye yatırılan KOAH alevlenmelerinde hastane içi ölüm riskini tahmin eder ve hastaneye yatış kararında değil, yatan hastada risk sınıflamasında geliştirilmiştir.",
+     "refs": [
+      "decaf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yüksek akışlı oksijen (örneğin %100 rezervuarlı maske) KOAH hastasında PaCO2'yi yükseltir; bunun asıl nedeni solunum dürtüsünün baskılanması değil, ventilasyon-perfüzyon uyumsuzluğunun bozulması ve Haldane etkisidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "REDUCE çalışmasında 5 günlük prednizolon, 14 günlük tedaviye göre yeniden alevlenme açısından daha kötü değildi ve toplam steroid yükü belirgin azaldı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hedef SpO2 %88-92.",
+      "Prednizolon 40 mg x 5 gün.",
+      "Pürülan balgam = antibiyotik.",
+      "pH ≤ 7,35 + PaCO2 ≥ 45 = NIV.",
+      "Taklitçileri (PE, pnömoni, KY) unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "NIV, hiperkapnik asidotik KOAH alevlenmesinde entübasyon ve mortaliteyi azaltır (güçlü öneri).",
+      "Nebülizatörü oksijenle çalıştırmak hiperkapniyi artırabilir; basınçlı hava tercih edilir.",
+      "Alevlenmelerin en sık nedeni viral ve bakteriyel solunum yolu enfeksiyonlarıdır.",
+      "Kan eozinofil sayısı yüksekse steroide yanıt daha iyidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ambulansta yüksek akışlı oksijenle gelmiş KOAH hastasında oksijeni aniden kesme: rebound hipoksemi olur; venturiye geçerek titre et.",
+      "NIV başladıktan sonra 1-2 saatte pH ve solunum sayısı düzelmiyorsa entübasyonu geciktirme.",
+      "Hastanın bilinen bazal SpO2'si ve kan gazı varsa hedefi ona göre bireyselleştir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında erkek, KOAH. 3 gündür artan nefes darlığı ve yeşil balgam. Ambulansta %100 oksijenle gelmiş, uykulu. Kan gazı: pH 7,24, PaCO2 78 mmHg.",
+     "question": "Ne yaparsın?",
+     "answer": "Oksijeni venturi maskeyle %88-92 hedefine düşür, bronkodilatör, steroid, antibiyotik ve hemen NIV. 1 saat sonra kan gazı; bilinç kötüleşir veya pH düzelmezse entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gold26",
+   "title": "Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report",
+   "authors": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+   "journal": "GOLD, 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://goldcopd.org/2026-gold-report/"
+  },
+  {
+   "id": "rome",
+   "title": "An updated definition and severity classification of COPD exacerbations: the Rome proposal",
+   "authors": "Celli BR, et al.",
+   "journal": "Am J Respir Crit Care Med. 2021;204(11):1251-1258",
+   "year": 2021,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34570991/"
+  },
+  {
+   "id": "reduce",
+   "title": "Short-term vs conventional glucocorticoid therapy in acute exacerbations of COPD: the REDUCE randomized clinical trial",
+   "authors": "Leuppi JD, et al.",
+   "journal": "JAMA. 2013;309(21):2223-2231",
+   "year": 2013,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23695200/"
+  },
+  {
+   "id": "decaf",
+   "title": "The DECAF Score: predicting hospital mortality in exacerbations of COPD",
+   "authors": "Steer J, et al.",
+   "journal": "Thorax. 2012;67(11):970-976",
+   "year": 2012,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22895999/"
+  },
+  {
+   "id": "ersniv",
+   "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
+   "authors": "Rochwerg B, et al.",
+   "journal": "Eur Respir J. 2017;50(2):1602426",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28860265/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: COPD exacerbations: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=COPD%20exacerbation%20management"
+  }
+ ]
+}

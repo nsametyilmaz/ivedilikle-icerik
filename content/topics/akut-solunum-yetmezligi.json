@@ -1,0 +1,459 @@
+{
+ "id": "akut-solunum-yetmezligi",
+ "title": "Akut solunum yetmezliği: oksijen, YANO ve NIV",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BTS oksijen 2017 + ERS/ATS NIV 2017 + ERS YANO 2022",
+ "summary": [
+  "Tip 1 (hipoksemik): PaO2 < 60 mmHg. Tip 2 (hiperkapnik): PaCO2 > 45 mmHg ve pH < 7,35.",
+  "Oksijen hedefi çoğu hastada SpO2 %94-98, hiperkapni riski olanda %88-92.",
+  "Hipoksemik solunum yetmezliğinde yüksek akışlı nazal oksijen (YANO) standart oksijene ve NIV'e tercih edilebilir.",
+  "NIV'in en güçlü endikasyonları: hiperkapnik asidotik KOAH alevlenmesi ve kardiyojenik pulmoner ödem.",
+  "NIV veya YANO başarısızlığını erken tanı: entübasyonu geciktirmek mortaliteyi artırır."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve hesaplamalar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "aa",
+     "title": "Alveolar-arteriyel (A-a) oksijen farkı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "fio2",
+       "label": "FiO2",
+       "unit": "%",
+       "default": 21,
+       "min": 21,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "pao2",
+       "label": "PaO2",
+       "unit": "mmHg",
+       "default": 60,
+       "min": 20,
+       "max": 600,
+       "step": 1
+      },
+      {
+       "id": "paco2",
+       "label": "PaCO2",
+       "unit": "mmHg",
+       "default": 40,
+       "min": 10,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 50,
+       "min": 1,
+       "max": 110,
+       "step": 1
+      },
+      {
+       "id": "patm",
+       "label": "Atmosfer basıncı",
+       "unit": "mmHg",
+       "default": 760,
+       "min": 500,
+       "max": 800,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Alveolar PO2 (PAO2)",
+       "expr": "fio2/100*(patm-47) - paco2/0.8",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "A-a farkı",
+       "expr": "fio2/100*(patm-47) - paco2/0.8 - pao2",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "Yaşa göre beklenen üst sınır",
+       "expr": "yas/4 + 4",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "PaO2/FiO2",
+       "expr": "pao2/(fio2/100)",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "A-a farkı normalse hipoksinin nedeni hipoventilasyon (veya düşük inspire O2), artmışsa V/Q uyumsuzluğu, şant veya difüzyon bozukluğudur. Yüksek rakımda atmosfer basıncını düzelt."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "A-a farkı",
+      "Oksijene yanıt",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Hipoventilasyon",
+       "Normal",
+       "İyi",
+       "Opioid, nöromüsküler hastalık"
+      ],
+      [
+       "V/Q uyumsuzluğu",
+       "Artmış",
+       "İyi",
+       "KOAH, astım, PE, pnömoni"
+      ],
+      [
+       "Şant",
+       "Artmış",
+       "Zayıf",
+       "ARDS, lober pnömoni, intrakardiyak şant"
+      ],
+      [
+       "Difüzyon bozukluğu",
+       "Artmış",
+       "İyi",
+       "İnterstisyel akciğer hastalığı"
+      ]
+     ],
+     "refs": [
+      "btso2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "oksijen",
+   "title": "Oksijen ve YANO",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Hedef SpO2"
+     ],
+     "rows": [
+      [
+       "Çoğu akut hasta",
+       "%94-98"
+      ],
+      [
+       "Hiperkapnik solunum yetmezliği riski (KOAH, obezite hipoventilasyonu, nöromüsküler hastalık, kifoskolyoz)",
+       "%88-92"
+      ],
+      [
+       "Kardiyak arrest, şok, CO zehirlenmesi",
+       "Başlangıçta yüksek akış (rezervuarlı maske 15 L/dk), sonra titre et"
+      ]
+     ],
+     "refs": [
+      "btso2"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ERS 2022 kılavuzu hipoksemik akut solunum yetmezliğinde YANO'yu standart oksijene (entübasyonu azaltır) ve NIV'e tercih etmeyi önerir (koşullu). Hiperkapnik KOAH alevlenmesinde ise önce NIV denenmeli; NIV'i tolere edemeyen hastada YANO denenebilir.",
+     "refs": [
+      "ershfnc"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "roxi",
+     "title": "ROX indeksi (YANO başarısı)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "spo2",
+       "label": "SpO2",
+       "unit": "%",
+       "default": 92,
+       "min": 50,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "fio2",
+       "label": "FiO2",
+       "unit": "%",
+       "default": 50,
+       "min": 21,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "ss",
+       "label": "Solunum sayısı",
+       "unit": "/dk",
+       "default": 26,
+       "min": 5,
+       "max": 70,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "ROX",
+       "expr": "spo2/(fio2/100)/ss",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "YANO başladıktan 2, 6 ve 12 saat sonra ≥ 4,88: başarı olasılığı yüksek. 2. saatte < 2,85, 6. saatte < 3,47, 12. saatte < 3,85: başarısızlık riski yüksek; entübasyonu değerlendir."
+    },
+    {
+     "type": "list",
+     "items": [
+      "YANO başlangıç: akış 40-60 L/dk, FiO2 hedef SpO2'ye göre, ısı 37 °C."
+     ],
+     "refs": [
+      "ershfnc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "niv",
+   "title": "Noninvaziv ventilasyon (NIV)",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Öneri gücü (ERS/ATS 2017)"
+     ],
+     "rows": [
+      [
+       "KOAH alevlenmesi, pH ≤ 7,35 ve hiperkapni",
+       "Güçlü"
+      ],
+      [
+       "Kardiyojenik pulmoner ödem (BiPAP veya CPAP)",
+       "Güçlü"
+      ],
+      [
+       "İmmünsüpresif hastada hipoksemik yetmezlik",
+       "Koşullu"
+      ],
+      [
+       "Göğüs travması (hipoksemik)",
+       "Koşullu"
+      ],
+      [
+       "Postoperatif solunum yetmezliği",
+       "Koşullu"
+      ],
+      [
+       "Ekstübasyon sonrası yüksek riskli hastada önleyici",
+       "Koşullu"
+      ],
+      [
+       "Palyatif amaçlı nefes darlığı",
+       "Koşullu"
+      ]
+     ],
+     "refs": [
+      "ersniv"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Başlangıç ayarı (BiPAP) [T]",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "IPAP",
+       "10-12 cmH2O; tolere ettikçe 2-3 cmH2O artırarak 15-20 (en çok 25-30)"
+      ],
+      [
+       "EPAP",
+       "4-5 cmH2O (obez veya kardiyojenik ödemde 6-10)"
+      ],
+      [
+       "FiO2",
+       "Hedef SpO2'ye göre"
+      ],
+      [
+       "Kontrol",
+       "1-2 saat sonra kan gazı, solunum sayısı, bilinç"
+      ]
+     ],
+     "refs": [
+      "ersniv",
+      "btso2"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Kontrendikasyonlar: kardiyak arrest veya solunum durması, havayolunu koruyamama, bilinç bozukluğu (hiperkapnik koma hariç, deneyimli ekiple), aktif kusma veya üst GİS kanaması, yüz travması, drene edilmemiş pnömotoraks, hemodinamik instabilite, uyumsuz hasta.",
+     "refs": [
+      "ersniv"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "NIV başarısızlığı göstergeleri: 1-2 saatte pH ve PaCO2'de düzelme olmaması, artan solunum sayısı, bilinç kötüleşmesi, kusma, hemodinamik bozulma. Hipoksemik yetmezlikte NIV sırasında yüksek tidal volüm (> 9,5 mL/kg) başarısızlığı öngörür.",
+     "refs": [
+      "ersniv"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "YANO yalnız oksijen vermez: üst havayolu ölü boşluğunu yıkayarak CO2'yi azaltır ve ağız kapalıyken her 10 L/dk akış için yaklaşık 1 cmH2O PEEP etkisi oluşturur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hiperoksi zararsız değildir: akut hastalarda liberal oksijen ile mortalite artışı gösteren meta-analizler bulunur; bu nedenle üst hedef %96-98 civarında tutulur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tip 1: PaO2 < 60; tip 2: PaCO2 > 45 + pH < 7,35.",
+      "Hedef %94-98; KOAH riskinde %88-92.",
+      "Hipoksemide YANO, hiperkapnide NIV.",
+      "1-2 saatte düzelme yoksa entübasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "A-a farkı normal olan hipoksemi: hipoventilasyon veya düşük inspire O2.",
+      "Şantta oksijene yanıt zayıftır.",
+      "NIV'in kardiyojenik pulmoner ödemde entübasyon ihtiyacını azalttığı gösterilmiştir.",
+      "ROX = (SpO2/FiO2)/SS."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "NIV'i maske uyumu ve başında birinin durmasıyla başlat; ilk dakikalarda hastaya maskeyi elle tutmak uyumu artırır.",
+      "Venöz kan gazı pH ve PCO2 takibi için çoğu zaman yeterlidir; oksijenizasyonu SpO2 ile izle.",
+      "Hipoksemik hastada NIV/YANO başarısızlığını beklerken entübasyon ekibini ve ilaçlarını hazır tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında kadın, pnömoni. 15 L/dk rezervuarlı maskede SpO2 %89, SS 34/dk, konuşabiliyor, hemodinamik stabil.",
+     "question": "Sonraki adım?",
+     "answer": "YANO başlat (60 L/dk, FiO2 %80-100). 2. saatte ROX hesapla; ROX < 2,85 veya klinik kötüleşmede gecikmeden entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "btso2",
+   "title": "BTS guideline for oxygen use in adults in healthcare and emergency settings",
+   "authors": "O'Driscoll BR, et al.",
+   "journal": "Thorax. 2017;72(Suppl 1):ii1-ii90",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28507176/"
+  },
+  {
+   "id": "ersniv",
+   "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
+   "authors": "Rochwerg B, et al.",
+   "journal": "Eur Respir J. 2017;50(2):1602426",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28860265/"
+  },
+  {
+   "id": "ershfnc",
+   "title": "ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure",
+   "authors": "Oczkowski S, et al.",
+   "journal": "Eur Respir J. 2022;59(4):2101574",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/"
+  },
+  {
+   "id": "rox",
+   "title": "An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy (ROX)",
+   "authors": "Roca O, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;199(11):1368-1376",
+   "year": 2019,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Roca+ROX+index+nasal+high-flow+Am+J+Respir+Crit+Care+Med+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Noninvasive ventilation in adults with acute respiratory failure: Practical aspects of initiation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=noninvasive%20ventilation%20acute%20respiratory%20failure%20initiation"
+  }
+ ]
+}

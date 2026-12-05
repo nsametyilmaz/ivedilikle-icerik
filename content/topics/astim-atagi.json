@@ -1,0 +1,368 @@
+{
+ "id": "astim-atagi",
+ "title": "Astım atağı",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "GINA 2025 + BTS/SIGN akut astım",
+ "summary": [
+  "Şiddeti hızla belirle: konuşma, solunum sayısı, nabız, SpO2, PEF. Sessiz göğüs, bilinç bulanıklığı, bitkinlik = hayatı tehdit eden atak.",
+  "İlk saat: kısa etkili beta-2 agonist (salbutamol) 20 dakikada bir, ağır atakta ipratropium ekle.",
+  "Oksijen: hedef SpO2 erişkinde %93-95, çocukta %94-98.",
+  "Erken sistemik steroid: prednizolon 40-50 mg/gün 5-7 gün (ilk saatte verilmeli).",
+  "Yanıtsız ağır atakta IV magnezyum sülfat 2 g 20 dakikada.",
+  "Normal veya yükselen PaCO2 ağır atakta kötü işarettir: yoğun bakım ve entübasyona hazırlan."
+ ],
+ "sections": [
+  {
+   "key": "siddet",
+   "title": "Şiddet değerlendirmesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Hafif-orta",
+      "Ağır",
+      "Hayatı tehdit eden"
+     ],
+     "rows": [
+      [
+       "Konuşma",
+       "Cümle veya kelime grupları",
+       "Tek tek kelime",
+       "Konuşamaz"
+      ],
+      [
+       "Pozisyon",
+       "Oturmayı tercih eder",
+       "Öne eğilmiş oturur",
+       "Bitkin, uykulu"
+      ],
+      [
+       "Solunum sayısı",
+       "Artmış",
+       "> 30/dk",
+       "Yorgun, yetersiz solunum çabası"
+      ],
+      [
+       "Nabız",
+       "100-120/dk",
+       "> 120/dk",
+       "Bradikardi, aritmi, hipotansiyon"
+      ],
+      [
+       "SpO2 (oda havası)",
+       "%90-95",
+       "< %90",
+       "< %92 ile birlikte diğer bulgular"
+      ],
+      [
+       "PEF (beklenen veya en iyi değere göre)",
+       "> %50",
+       "≤ %50",
+       "< %33"
+      ],
+      [
+       "Diğer",
+       "Yardımcı solunum kası yok veya hafif",
+       "Yardımcı solunum kası belirgin",
+       "Sessiz göğüs, siyanoz, konfüzyon"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "btsnice24"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "BTS/SIGN sınıflamasında ağır atak eşikleri biraz farklıdır: PEF %33-50, solunum sayısı ≥ 25/dk, nabız ≥ 110/dk, tek nefeste cümleyi bitirememe. Hayatı tehdit eden atakta PaCO2 normal aralıktadır (4,6-6,0 kPa, 35-45 mmHg); yükselmiş PaCO2 'ölüme yakın astım' demektir.",
+     "refs": [
+      "btsnice24"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "pef",
+     "title": "PEF yüzdesi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "olc",
+       "label": "Ölçülen PEF",
+       "unit": "L/dk",
+       "default": 200,
+       "min": 50,
+       "max": 900,
+       "step": 10
+      },
+      {
+       "id": "en",
+       "label": "Kişisel en iyi veya beklenen PEF",
+       "unit": "L/dk",
+       "default": 500,
+       "min": 100,
+       "max": 900,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "PEF yüzdesi",
+       "expr": "olc/en*100",
+       "unit": "%",
+       "decimals": 0
+      }
+     ],
+     "note": "> %50 hafif-orta, %33-50 ağır, < %33 hayatı tehdit eden (BTS). Hasta çok dispneikse PEF ölçmeye zorlama."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acil tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Acilde astım atağı (erişkin)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Şiddeti değerlendir, oksijen (hedef %93-95)"
+      },
+      {
+       "kind": "step",
+       "text": "Salbutamol: ölçülü doz inhaler + aralık odacığı 4-10 puf veya nebül 2,5-5 mg; ilk saat 20 dakikada bir"
+      },
+      {
+       "kind": "step",
+       "text": "Ağır atakta ipratropium 0,5 mg nebül, ilk saat 20 dakikada bir (3 doz)"
+      },
+      {
+       "kind": "step",
+       "text": "Prednizolon 40-50 mg PO (yutamıyorsa metilprednizolon 40 mg IV veya hidrokortizon 100 mg IV)"
+      },
+      {
+       "kind": "decision",
+       "text": "1 saat sonunda yanıt yetersiz mi?",
+       "yes": "Magnezyum sülfat 2 g IV 20 dakikada; sürekli salbutamol nebül; yoğun bakıma danış",
+       "no": "PEF ve klinik izlem, taburculuk değerlendirmesi"
+      },
+      {
+       "kind": "decision",
+       "text": "Bitkinlik, bilinç bozukluğu, yükselen PaCO2 var mı?",
+       "yes": "Deneyimli kişi tarafından entübasyon (ketamin ile indüksiyon), yoğun bakım",
+       "no": "Tedaviye devam"
+      },
+      {
+       "kind": "end",
+       "text": "Taburculukta: inhaler kortikosteroid içeren tedavi, eylem planı, 2-7 gün içinde kontrol"
+      }
+     ],
+     "refs": [
+      "gina25",
+      "btsnice24",
+      "mgcochrane"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Erişkin",
+      "Çocuk (≥ 6 yaş) [T]"
+     ],
+     "rows": [
+      [
+       "Salbutamol",
+       "4-10 puf aralık odacığıyla veya 2,5-5 mg nebül, 20 dakikada bir",
+       "4-10 puf aralık odacığıyla, 20 dakikada bir"
+      ],
+      [
+       "İpratropium",
+       "0,5 mg nebül, 20 dakikada bir, 3 doz",
+       "0,25 mg nebül, 20 dakikada bir, 3 doz"
+      ],
+      [
+       "Prednizolon",
+       "40-50 mg/gün, 5-7 gün",
+       "1-2 mg/kg/gün (en çok 40 mg), 3-5 gün"
+      ],
+      [
+       "Magnezyum sülfat",
+       "2 g IV, 20 dakikada",
+       "40 mg/kg IV (en çok 2 g), 20 dakikada"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "btsnice24"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Sedatif ve rutin antibiyotik verme. Aminofilin ve IV beta-agonist rutin önerilmez; yan etkiler fazla, ek fayda az.",
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vent",
+   "title": "Entübe astım hastası",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Büyük tüp (≥ 8,0) seç; ketamin bronkodilatör etkisi nedeniyle uygun indüksiyon ajanıdır.",
+      "Hedef: hava hapsini azaltmak. Düşük solunum sayısı (8-10/dk), düşük tidal volüm (6-8 mL/kg), uzun ekspiryum süresi (I:E 1:4-1:5).",
+      "İzin verilen hiperkapni: pH > 7,15-7,20 kabul edilebilir.",
+      "Plato basıncı < 30 cmH2O hedefle; otoPEEP'i izle.",
+      "Ani hipotansiyon veya arrestte: hastayı ventilatörden ayır, göğsü elle bastırarak havayı boşalt, tansiyon pnömotoraksı ekarte et."
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Astımdan ölümlerin önemli bir kısmında hasta veya hekim atağın şiddetini hafife almıştır; ölümcül atakların çoğu hastaneye ulaşmadan olur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ağır atakta 'normal' PaCO2 güven vermemeli: hiperventile olması beklenen hastada normal PaCO2 yorgunluğun ilk işaretidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "GINA 2019'dan beri hafif astımda bile tek başına kısa etkili beta-agonist önerilmiyor; çünkü yalnız SABA kullanımı ağır atak ve ölüm riskini artırıyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "SABA 20 dakikada bir, ilk saat.",
+      "Ağır atakta ipratropium ekle.",
+      "Steroidi ilk saatte ver.",
+      "Yanıtsızsa magnezyum 2 g IV.",
+      "Sessiz göğüs = hayatı tehdit eden."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hayatı tehdit eden atak bulguları: PEF < %33, SpO2 < %92, sessiz göğüs, siyanoz, zayıf solunum çabası, aritmi, bitkinlik, bilinç değişikliği, hipotansiyon.",
+      "Ölüme yakın astım: yükselmiş PaCO2 veya mekanik ventilasyon ihtiyacı.",
+      "Pulsus paradoksus (> 10-12 mmHg) ağır atağı düşündürür ama yokluğu dışlamaz.",
+      "Salbutamolün yan etkileri: taşikardi, tremor, hipokalemi, laktik asidoz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ölçülü doz inhaler + aralık odacığı, nebül kadar etkilidir ve daha hızlı hazırlanır.",
+      "Salbutamole bağlı laktik asidoz, hastanın kötüleştiği sanılarak daha çok salbutamol verilmesine yol açabilir; kliniğe bak.",
+      "Taburcu ederken inhaler tekniğini kontrol et ve yalnız SABA ile gönderme: inhaler steroid içeren tedavi başlat.",
+      "Bir yıl içinde ağır atak geçiren hasta yüksek risklidir; taburculuk eşiğini yükselt."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında kadın, astım. Tek kelimeyle konuşuyor, SS 32/dk, nabız 128/dk, SpO2 %89, PEF beklenenin %30'u. Göğüste hışıltı azalmış.",
+     "question": "Şiddet ve ilk adımlar?",
+     "answer": "Hayatı tehdit eden atak (PEF < %33, sessizleşen göğüs). Oksijen, ardışık salbutamol + ipratropium nebül, steroid, magnezyum 2 g IV, kan gazı; yoğun bakım ve deneyimli havayolu ekibine haber ver."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
+   "authors": "Global Initiative for Asthma (GINA)",
+   "journal": "GINA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "btsnice24",
+   "title": "Asthma: diagnosis, monitoring and chronic asthma management (BTS/NICE/SIGN NG245) ve BTS/SIGN akut astım bölümü",
+   "authors": "BTS, NICE, SIGN",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.brit-thoracic.org.uk/quality-improvement/guidelines/asthma/"
+  },
+  {
+   "id": "mgcochrane",
+   "title": "Intravenous magnesium sulfate for treating adults with acute asthma in the emergency department",
+   "authors": "Kew KM, et al.",
+   "journal": "Cochrane Database Syst Rev. 2014;(5):CD010909",
+   "year": 2014,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://doi.org/10.1002/14651858.CD010909.pub2"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute exacerbations of asthma in adults: Emergency department and inpatient management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20asthma%20exacerbation%20adults%20emergency"
+  }
+ ]
+}

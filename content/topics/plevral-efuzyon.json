@@ -1,0 +1,330 @@
+{
+ "id": "plevral-efuzyon",
+ "title": "Plevral efüzyon",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "BTS plevral hastalık kılavuzu 2023",
+ "summary": [
+  "İki taraflı efüzyon + kalp yetmezliği, siroz veya nefrotik sendrom klinik olarak uyumluysa önce altta yatan nedeni tedavi et; rutin torasentez gerekmez.",
+  "Tek taraflı veya açıklanamayan efüzyonda ultrason eşliğinde tanısal torasentez.",
+  "Light ölçütleri eksüda/transüda ayrımını yapar; diüretik alan hastada yanlışlıkla eksüda çıkabilir.",
+  "Parapnömonik efüzyonda pH < 7,2, pürülan sıvı veya Gram boyamada/kültürde bakteri = göğüs tüpü.",
+  "Torasentez ve göğüs tüpü daima ultrason eşliğinde."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "light",
+     "title": "Light ölçütleri",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "pp",
+       "label": "Plevral protein",
+       "unit": "g/dL",
+       "default": 4,
+       "min": 0,
+       "max": 10,
+       "step": 0.1
+      },
+      {
+       "id": "sp",
+       "label": "Serum protein",
+       "unit": "g/dL",
+       "default": 6.5,
+       "min": 1,
+       "max": 12,
+       "step": 0.1
+      },
+      {
+       "id": "pl",
+       "label": "Plevral LDH",
+       "unit": "U/L",
+       "default": 300,
+       "min": 0,
+       "max": 10000,
+       "step": 10
+      },
+      {
+       "id": "sl",
+       "label": "Serum LDH",
+       "unit": "U/L",
+       "default": 250,
+       "min": 10,
+       "max": 10000,
+       "step": 10
+      },
+      {
+       "id": "ust",
+       "label": "Serum LDH üst sınırı",
+       "unit": "U/L",
+       "default": 250,
+       "min": 100,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Protein oranı (> 0,5 eksüda)",
+       "expr": "pp/sp",
+       "unit": "",
+       "decimals": 2
+      },
+      {
+       "label": "LDH oranı (> 0,6 eksüda)",
+       "expr": "pl/sl",
+       "unit": "",
+       "decimals": 2
+      },
+      {
+       "label": "Plevral LDH / üst sınırın 2/3'ü (> 1 eksüda)",
+       "expr": "pl/(ust*2/3)",
+       "unit": "",
+       "decimals": 2
+      },
+      {
+       "label": "Eksüda mı? (1 = evet, 0 = hayır)",
+       "expr": "max(pp/sp>0.5, max(pl/sl>0.6, pl>ust*2/3)) ? 1 : 0",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Tek bir ölçüt bile eksüda demektir. Diüretik alan kalp yetmezliği hastasında eksüda çıkarsa serum-plevral albümin farkına bak: > 1,2 g/dL ise transüda."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Plevral sıvı testi",
+      "Ne düşündürür"
+     ],
+     "rows": [
+      [
+       "pH < 7,2",
+       "Komplike parapnömonik efüzyon veya ampiyem (drenaj); ayrıca malignite, romatoid, TB, özofagus rüptürü"
+      ],
+      [
+       "Glukoz < 60 mg/dL",
+       "Komplike parapnömonik, romatoid artrit, TB, malignite"
+      ],
+      [
+       "Pürülan görünüm",
+       "Ampiyem"
+      ],
+      [
+       "Hematokrit sıvı/kan > 0,5",
+       "Hemotoraks"
+      ],
+      [
+       "Trigliserit > 110 mg/dL",
+       "Şilotoraks"
+      ],
+      [
+       "Amilaz yüksek",
+       "Pankreatit, özofagus rüptürü, malignite"
+      ],
+      [
+       "Lenfosit baskın eksüda",
+       "Tüberküloz, malignite; ADA bak (Türkiye'de TB önemli)"
+      ]
+     ],
+     "refs": [
+      "btspl23",
+      "light"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tanısal torasentezde: protein, LDH, pH (kan gazı cihazında, havasız enjektörle), glukoz, hücre sayımı, Gram boyama ve kültür (kan kültür şişesine de inokule et), sitoloji (≥ 25-50 mL).",
+      "Antikoagülan kullanan hastada küçük çaplı tanısal ponksiyon için rutin olarak kesmek gerekmez [T]; terapötik drenajda bireysel karar ver."
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Plevral enfeksiyon",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Pnömoni + efüzyon"
+      },
+      {
+       "kind": "step",
+       "text": "Ultrason eşliğinde tanısal torasentez"
+      },
+      {
+       "kind": "decision",
+       "text": "Pürülan sıvı veya pH < 7,2 veya Gram/kültür pozitif mi?",
+       "yes": "Göğüs tüpü (küçük çaplı) + antibiyotik",
+       "no": "Antibiyotik, yakın izlem"
+      },
+      {
+       "kind": "decision",
+       "text": "Drenaj yetersiz, septasyonlu sıvı?",
+       "yes": "İntraplevral tPA 10 mg + DNaz 5 mg, günde 2 kez, 3 gün; göğüs cerrahisine danış",
+       "no": "Tüp drenajına devam"
+      },
+      {
+       "kind": "end",
+       "text": "Antibiyotik süresi genellikle en az 3-6 hafta (kurum protokolü)"
+      }
+     ],
+     "refs": [
+      "btspl23",
+      "mist2"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Terapötik torasentezde bir seferde 1-1,5 L'den fazla boşaltma veya hasta göğüs ağrısı, öksürük hissederse dur (re-ekspansiyon ödemi riski).",
+      "Malign efüzyonda tekrarlayan semptomatik birikimde kalıcı plevral kateter veya plörodez."
+     ],
+     "refs": [
+      "btspl23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Light ölçütleri 1972'de tanımlandı ve hâlâ kullanılıyor; eksüdaların neredeyse tamamını yakalar ama transüdaların yaklaşık %25'ini de yanlışlıkla eksüda olarak sınıflar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Plevral sıvının pH'sını ölçerken havayla temas veya lidokain karışması sonucu yanlış yükseltir veya düşürür; heparinli kan gazı enjektörüyle havasız al."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tek taraflı efüzyon = torasentez.",
+      "Light: protein 0,5, LDH 0,6, 2/3.",
+      "pH < 7,2 = göğüs tüpü.",
+      "Her zaman ultrasonla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık transüda nedeni kalp yetmezliği, en sık eksüda nedeni parapnömonik efüzyondur.",
+      "Meigs sendromu: over fibromu + asit + plevral efüzyon.",
+      "Ampiyemin evreleri: eksüdatif, fibrinopürülan, organizasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ultrasonda septasyon görmek drenajın zor olacağını düşündürür; göğüs hastalıkları veya cerrahiye erken danış.",
+      "Kalp yetmezliği tanılı hastada efüzyon tek taraflıysa, ateş veya plöretik ağrı varsa transüda varsayma; ponksiyon yap.",
+      "Torasentez sonrası rutin akciğer grafisi gerekmez; belirti, ultrason veya çoklu giriş varsa çek."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında erkek, 7 gündür pnömoni tedavisi altında ateşi düşmüyor. USG'de sağda septasyonlu efüzyon. Torasentezde bulanık sıvı, pH 7,05.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Komplike parapnömonik efüzyon / ampiyem. Küçük çaplı göğüs tüpü, antibiyotik (anaerop kapsayan), yetersiz drenajda intraplevral tPA + DNaz, göğüs cerrahisi konsültasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "btspl23",
+   "title": "British Thoracic Society Guideline for pleural disease",
+   "authors": "Roberts ME, et al.",
+   "journal": "Thorax. 2023;78(Suppl 3):s1-s42",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+  },
+  {
+   "id": "light",
+   "title": "Pleural effusions: the diagnostic separation of transudates and exudates",
+   "authors": "Light RW, et al.",
+   "journal": "Ann Intern Med. 1972;77(4):507-513",
+   "year": 1972,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/4642731/"
+  },
+  {
+   "id": "mist2",
+   "title": "Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2)",
+   "authors": "Rahman NM, et al.",
+   "journal": "N Engl J Med. 2011;365(6):518-526",
+   "year": 2011,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rahman+intrapleural+tissue+plasminogen+activator+DNase+pleural+infection+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnostic evaluation of a pleural effusion in adults: Initial testing",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pleural%20effusion%20evaluation%20adults"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "ust-solunum-yolu-obstruksiyonu",
+ "title": "Üst solunum yolu obstrüksiyonu",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2015 + AHA/ERC 2025 (yabancı cisim)",
+ "summary": [
+  "Stridor, ses değişikliği, salya akıtma, yutamama ve 'tripod' pozisyon tehlike işaretleridir.",
+  "Hastayı rahat ettiği pozisyonda (genellikle oturur) tut; sırtüstü yatırma ve gereksiz uyaranlardan kaçın.",
+  "Kritik daralmada en deneyimli ekip, iki plan birden: uyanık fiberoptik entübasyon ve hazır boyun önü erişim (krikotirotomi).",
+  "Anjiyoödemin nedenini ayır: histaminerjik (anafilaksi, adrenalin) veya bradikinin aracılı (ACE inhibitörü, herediter; adrenalin yetersiz).",
+  "Yabancı cisimde etkisiz öksürük: 5 sırta vuruş + 5 karın baskısı; bilinç kaybında KPR."
+ ],
+ "sections": [
+  {
+   "key": "nedenler",
+   "title": "Nedenler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu",
+      "Özel yaklaşım"
+     ],
+     "rows": [
+      [
+       "Yabancı cisim",
+       "Ani başlangıç, yemek sırasında, çocuk",
+       "Öksürük etkisizse sırta vuruş + karın baskısı; laringoskopi ve Magill pensi"
+      ],
+      [
+       "Anafilaksi",
+       "Ürtiker, hipotansiyon, bronkospazm",
+       "Adrenalin 0,5 mg IM (bkz. Anafilaksi)"
+      ],
+      [
+       "Bradikinin aracılı anjiyoödem",
+       "Ürtiker yok, ACE inhibitörü, aile öyküsü; dil ve dudak",
+       "C1-inhibitör veya ikatibant (herediterde), TDP [T]; havayoluna erken karar"
+      ],
+      [
+       "Epiglotit",
+       "Erişkinde boğaz ağrısı ile orantısız yutma güçlüğü, ateş, boğuk ses",
+       "Nazofaringoskopi, seftriakson ± MRSA kapsamı, yoğun bakım"
+      ],
+      [
+       "Derin boyun enfeksiyonu (Ludwig, retrofaringeal apse)",
+       "Ağız tabanında şişlik, trismus, boyun ağrısı",
+       "BT (hasta stabilse), IV antibiyotik, KBB/çene cerrahisi"
+      ],
+      [
+       "İnhalasyon yanığı",
+       "Yüzde yanık, kurum, ses kısıklığı",
+       "Erken entübasyon eşiği düşük (bkz. Yanıklar)"
+      ],
+      [
+       "Tümör, travma, hematom",
+       "Yavaş ilerleyen veya travma öyküsü",
+       "Uzman ekip, cerrahi havayolu"
+      ]
+     ],
+     "refs": [
+      "das15"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Erişkinde ses kısıklığı ile birlikte inspiratuvar stridor laringeal veya üst trakeal darlığı düşündürür. Dinlenme sırasında stridor ciddi daralmanın işaretidir.",
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yonetim",
+   "title": "Havayolu yönetimi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Kritik üst havayolu daralması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Oturur pozisyon, oksijen (gerekirse heliyoks), en deneyimli kişiyi ve KBB/anesteziyi çağır"
+      },
+      {
+       "kind": "step",
+       "text": "Nedene yönelik: adrenalin IM ve nebül, steroid, antibiyotik, bradikinin anjiyoödeminde C1-inhibitör veya ikatibant"
+      },
+      {
+       "kind": "decision",
+       "text": "Hasta stabil ve zaman var mı?",
+       "yes": "Nazofaringoskopi ile değerlendir; ameliyathanede uyanık fiberoptik entübasyon",
+       "no": "Acilde 'çift hazırlık': boyun önü işaretli, krikotirotomi seti açık"
+      },
+      {
+       "kind": "decision",
+       "text": "Entübe edilemiyor, oksijenlenemiyor (CICO)?",
+       "yes": "Bistüri-buji-tüp krikotirotomi",
+       "no": "Devam"
+      },
+      {
+       "kind": "end",
+       "text": "Yoğun bakım; ekstübasyon öncesi kaçak testi ve uzman değerlendirmesi"
+      }
+     ],
+     "refs": [
+      "das15"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Boyun önü erişim için krikotiroid membranı önceden ultrason veya parmakla işaretle ('laryngeal handshake').",
+      "Hızlı seri entübasyonda kas gevşetici daralmış havayolunu tamamen kapatabilir; spontan solunumu koruyan uyanık teknikler tercih edilir.",
+      "Heliyoks (helyum-oksijen) laminer akışı artırarak geçici rahatlama sağlar ama kesin tedavi değildir ve FiO2'yi kısıtlar."
+     ],
+     "refs": [
+      "das15"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "Erişkinde yabancı cisim tıkanması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Öksürük etkili mi?"
+      },
+      {
+       "kind": "decision",
+       "text": "Etkili öksürük?",
+       "yes": "Öksürmeye teşvik et, izle",
+       "no": "5 sırta vuruş, sonra 5 karın baskısı; dönüşümlü sürdür"
+      },
+      {
+       "kind": "decision",
+       "text": "Bilinç kaybı?",
+       "yes": "KPR başlat; her havayolu açışında ağızda görünen cismi çıkar",
+       "no": "Dönüşümlü vuruş ve baskıya devam"
+      },
+      {
+       "kind": "end",
+       "text": "Laringoskopi + Magill pensi; başarısızsa krikotirotomi"
+      }
+     ],
+     "refs": [
+      "aha25bls",
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ACE inhibitörü anjiyoödemi tedavinin yıllar sonra bile ortaya çıkabilir ve siyahi hastalarda daha sıktır; ilaç kesildikten sonra haftalarca tekrarlayabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İkatibant herediter anjiyoödemde etkili olsa da ACE inhibitörü anjiyoödeminde yapılan randomize çalışmada plaseboya üstün bulunmadı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Erişkin epiglotitte hasta çocuklardaki kadar 'toksik' görünmeyebilir; boğaz muayenesi normal ama ağrı çok şiddetliyse aklına gelmeli."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Oturur pozisyon, sakin ortam.",
+      "En deneyimli kişi + boyun önü hazır.",
+      "Bradikinin anjiyoödemi: adrenalin yetmez.",
+      "Etkisiz öksürük: 5 sırt + 5 karın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Epiglotitte lateral boyun grafisinde 'başparmak' işareti.",
+      "Krupta posteroanterior grafide 'çan kulesi (steeple)' işareti.",
+      "Ludwig anjini: bilateral submandibuler, sublingual ve submental boşluk selüliti; en sık odontojenik.",
+      "C1-esteraz inhibitörü eksikliği herediter anjiyoödemin nedenidir; C4 düşüktür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağır üst havayolu daralmasında hastayı tomografiye tek başına gönderme: yatırınca havayolu kapanabilir.",
+      "Nebül adrenalin (1 mg/mL'den 5 mL) ödemli üst havayolunda geçici rahatlama sağlar; anafilaksi dışındaki nedenlerde de denenebilir [T].",
+      "ACE inhibitörü kullanan, dil ve dudak şişliği olan hastada tedaviye yanıt yavaştır; gözlem süresini uzun tut ve ilacı kalıcı olarak kes."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "62 yaşında kadın, ramipril kullanıyor. 3 saattir artan dil ve dudak şişliği, ürtiker yok. Konuşması boğuklaşıyor, salyasını yutamıyor.",
+     "question": "Yaklaşım?",
+     "answer": "Bradikinin aracılı anjiyoödem. Oturur pozisyon, en deneyimli havayolu ekibi ve KBB; boyun önü işaretli, set açık. Ulaşılabilirse C1-inhibitör veya TDP [T]; adrenalin denenebilir ama yanıt sınırlı. Kötüleşmede uyanık fiberoptik entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "aha25bls",
+   "title": "Part 7: Adult Basic Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency airway management in the adult with direct airway trauma or obstruction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=upper%20airway%20obstruction%20adult%20emergency"
+  }
+ ]
+}

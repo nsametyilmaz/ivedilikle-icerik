@@ -1,0 +1,343 @@
+{
+ "id": "pnomoni-tkp",
+ "title": "Toplum kökenli pnömoni",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATS/IDSA 2019 + ATS 2025 güncellemesi",
+ "summary": [
+  "Tanı: klinik + görüntüleme (akciğer grafisi; deneyimli elde akciğer USG kabul edilebilir alternatif).",
+  "Şiddet: CURB-65 (veya PSI) yatış kararına yardım eder; IDSA/ATS ağır pnömoni ölçütleri yoğun bakım ihtiyacını gösterir.",
+  "Yatan hastada beta-laktam + makrolid ya da tek başına solunum florokinolonu.",
+  "Ağır pnömonide sistemik kortikosteroid önerilir (2025, koşullu); ağır olmayanda önerilmez.",
+  "Süre: klinik stabiliteye ulaşan hastada çoğunlukla 5 gün; ayaktan hastada 3-5 gün yeterli olabilir."
+ ],
+ "sections": [
+  {
+   "key": "siddet",
+   "title": "Şiddet ve yatış",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "curb65",
+     "title": "CURB-65",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Konfüzyon (yeni)",
+       "points": 1
+      },
+      {
+       "label": "Üre > 7 mmol/L (> 42 mg/dL; BUN > 19 mg/dL)",
+       "points": 1
+      },
+      {
+       "label": "Solunum sayısı ≥ 30/dk",
+       "points": 1
+      },
+      {
+       "label": "Sistolik < 90 veya diyastolik ≤ 60 mmHg",
+       "points": 1
+      },
+      {
+       "label": "Yaş ≥ 65",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Düşük risk (30 günlük mortalite < %3): ayaktan tedavi düşünülebilir",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "max": 2,
+       "label": "Orta risk (yaklaşık %9-13): kısa yatış veya yakın izlem",
+       "level": "mid"
+      },
+      {
+       "min": 3,
+       "label": "Yüksek risk (> %15-20): yatış; 4-5 puanda yoğun bakımı değerlendir",
+       "level": "high"
+      }
+     ],
+     "note": "Türkiye'de laboratuvar genellikle üreyi mg/dL verir; BUN = üre / 2,14."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "IDSA/ATS ağır pnömoni ölçütleri",
+      ""
+     ],
+     "rows": [
+      [
+       "Majör (1 tanesi yeterli)",
+       "Vazopressör gerektiren septik şok; mekanik ventilasyon gerektiren solunum yetmezliği"
+      ],
+      [
+       "Minör (≥ 3 tanesi)",
+       "SS ≥ 30/dk; PaO2/FiO2 ≤ 250; multilober infiltrat; konfüzyon; BUN ≥ 20 mg/dL; lökosit < 4000/mm³; trombosit < 100.000/mm³; ateş < 36 °C; agresif sıvı gerektiren hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ATS/IDSA, ayaktan veya yatarak tedavi kararında PSI'yı CURB-65'e tercih eder; ancak her iki skor da klinik yargının yerine geçmez. Hipoksemi, sosyal durum ve oral alamama skorda yoktur.",
+     "refs": [
+      "idsacap19",
+      "curb65"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Ampirik tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Önerilen ampirik tedavi [T]"
+     ],
+     "rows": [
+      [
+       "Ayaktan, ek hastalık yok",
+       "Amoksisilin 1 g 3x1 veya doksisiklin 100 mg 2x1 (makrolid yalnız pnömokok direnci < %25 ise)"
+      ],
+      [
+       "Ayaktan, ek hastalık var (kalp, akciğer, karaciğer, böbrek hastalığı, diyabet, alkol, malignite, asplenia)",
+       "Amoksisilin-klavulanat veya sefuroksim/sefpodoksim + makrolid (veya doksisiklin); ya da tek başına levofloksasin 750 mg veya moksifloksasin 400 mg"
+      ],
+      [
+       "Yatan, ağır değil",
+       "Ampisilin-sulbaktam 1,5-3 g 6 saatte bir veya seftriakson 1-2 g/gün veya sefotaksim 1-2 g 8 saatte bir + azitromisin 500 mg/gün (veya klaritromisin 500 mg 2x1); ya da tek başına solunum florokinolonu"
+      ],
+      [
+       "Ağır (yoğun bakım)",
+       "Beta-laktam + makrolid veya beta-laktam + solunum florokinolonu"
+      ],
+      [
+       "MRSA riski (önceki üreme, son 90 günde yatış + IV antibiyotik)",
+       "Vankomisin veya linezolid ekle; kültür ve nazal MRSA PCR ile kısalt"
+      ],
+      [
+       "Psödomonas riski",
+       "Piperasilin-tazobaktam, sefepim, seftazidim, meropenem veya imipenem"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Türkiye'de pnömokokta makrolid direnci yüksektir; makroliti tek ajan olarak kullanma. Yerel direnç verilerini ve kurum protokolünü kontrol et.",
+     "refs": [
+      "idsacap19"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Soru",
+      "ATS 2025 güncellemesi"
+     ],
+     "rows": [
+      [
+       "Tanıda akciğer USG",
+       "Deneyimli kullanıcıda akciğer grafisine kabul edilebilir alternatif (koşullu)"
+      ],
+      [
+       "Ayaktan, ek hastalığı yok, solunum virüsü pozitif",
+       "Ampirik antibiyotik vermemeyi öner (koşullu, çok düşük kanıt)"
+      ],
+      [
+       "Ayaktan tedavi süresi",
+       "Klinik stabiliteye ulaştıysa < 5 gün (en az 3 gün) (koşullu)"
+      ],
+      [
+       "Kortikosteroid, ağır olmayan yatan hasta",
+       "Önerilmez (güçlü)"
+      ],
+      [
+       "Kortikosteroid, ağır pnömoni",
+       "Önerilir (koşullu)"
+      ]
+     ],
+     "refs": [
+      "atscap25"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "CAPE COD çalışmasında ağır pnömonide hidrokortizon (200 mg/gün infüzyon, 4 veya 8 gün, sonra azaltarak) 28 günlük mortaliteyi azalttı. Çalışmaya influenza pnömonisi ve septik şok hastaları alınmadı; bu gruplara genelleme yaparken dikkatli ol.",
+     "refs": [
+      "capecod"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ek",
+   "title": "Testler ve özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yatan hastada kan kültürü ve balgam kültürü: ağır pnömoni veya MRSA/Psödomonas riski varsa.",
+      "Pnömokok ve Legionella idrar antijeni: ağır pnömonide.",
+      "Grip sezonunda influenza testi; pozitifse oseltamivir (yatan hastada belirtinin süresine bakmadan).",
+      "Prokalsitonin antibiyotiği başlamamak için tek başına kullanılmaz.",
+      "Aspirasyon pnömonisinde ampiyem veya akciğer apsesi yoksa rutin anaerop kapsamı eklenmez."
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "CURB-65'teki 'C' konfüzyon değil 'yeni konfüzyon'dur; demans hastasında bazal duruma göre değerlendirilmelidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pnömoniden ölümlerin bir kısmı enfeksiyondan değil, sonraki haftalarda gelişen kardiyovasküler olaylardan (miyokard enfarktüsü, aritmi, kalp yetmezliği) kaynaklanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "CURB-65: konfüzyon, üre, SS ≥ 30, hipotansiyon, yaş ≥ 65.",
+      "Yatanda beta-laktam + makrolid.",
+      "Ağır pnömoni: steroid düşün.",
+      "Antibiyotik ilk saatlerde, septik şokta ilk 1 saatte."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "IDSA/ATS ağır pnömoni: 1 majör veya ≥ 3 minör ölçüt.",
+      "Atipik etkenler: Mycoplasma, Chlamydophila, Legionella (hiponatremi, ishal, yüksek ateş, göreceli bradikardi).",
+      "Hızlı ilerleyen, kavitasyonlu pnömoni + influenza sonrası: S. aureus (PVL) düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ayaktan tedavi kararında hipoksemiyi (SpO2 < %92) skordan bağımsız olarak yatış nedeni say.",
+      "Antibiyotik başlamadan önce kültür al ama antibiyotiği kültür için geciktirme.",
+      "Pnömoni sanılan hastada kalp yetmezliği, pulmoner emboli ve malignite ayırıcı tanıda kalsın; 6-8 hafta sonra kontrol grafisi (özellikle sigara içen > 50 yaş)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında erkek, KOAH. 2 gündür ateş, öksürük. Konfüze, SS 32/dk, KB 95/55, üre 60 mg/dL. Grafide sağ alt lob konsolidasyonu.",
+     "question": "CURB-65 ve tedavi?",
+     "answer": "CURB-65 = 5 (konfüzyon, üre, SS, diyastolik ≤ 60, yaş). Yatış ve yoğun bakım değerlendirmesi. Kültürler, seftriakson + azitromisin; ağır pnömoni ölçütlerini kontrol et, kontrendikasyon yoksa hidrokortizonu düşün."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsacap19",
+   "title": "Diagnosis and treatment of adults with community-acquired pneumonia. An official ATS/IDSA clinical practice guideline",
+   "authors": "Metlay JP, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;200(7):e45-e67",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/"
+  },
+  {
+   "id": "atscap25",
+   "title": "Diagnosis and management of community-acquired pneumonia: 2025 ATS clinical practice guideline update",
+   "authors": "Jones BE, Ramirez JA, et al.",
+   "journal": "Am J Respir Crit Care Med. 2025 (çevrimiçi)",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1164/rccm.202507-1692ST"
+  },
+  {
+   "id": "curb65",
+   "title": "Defining community acquired pneumonia severity on presentation to hospital: an international derivation and validation study (CURB-65)",
+   "authors": "Lim WS, et al.",
+   "journal": "Thorax. 2003;58(5):377-382",
+   "year": 2003,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12728155/"
+  },
+  {
+   "id": "capecod",
+   "title": "Hydrocortisone in severe community-acquired pneumonia (CAPE COD)",
+   "authors": "Dequin PF, et al.",
+   "journal": "N Engl J Med. 2023;388(21):1931-1941",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36942789/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Community-acquired pneumonia in adults: Assessing severity and determining the appropriate site of care",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=community-acquired%20pneumonia%20severity%20site%20of%20care"
+  }
+ ]
+}

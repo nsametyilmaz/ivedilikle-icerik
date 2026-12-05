@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -826,49 +826,89 @@
    "id": "astim-atagi",
    "title": "Astım atağı",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Şiddeti hızla belirle: konuşma, solunum sayısı, nabız, SpO2, PEF. Sessiz göğüs, bilinç bulanıklığı, bitkinlik = hayatı tehdit eden atak.",
+   "kind": "topic"
   },
   {
    "id": "koah-alevlenmesi",
    "title": "KOAH alevlenmesi",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Tanım: ≤ 14 gün içinde kötüleşen nefes darlığı ve/veya öksürük ve balgam; taklitçileri (pnömoni, kalp yetmezliği, pulmoner emboli, pnömotoraks) ekarte et.",
+   "kind": "topic"
   },
   {
    "id": "pnomoni-tkp",
-   "title": "Pnömoni (TKP)",
+   "title": "Toplum kökenli pnömoni",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Tanı: klinik + görüntüleme (akciğer grafisi; deneyimli elde akciğer USG kabul edilebilir alternatif).",
+   "kind": "topic"
   },
   {
    "id": "pnomotoraks",
    "title": "Pnömotoraks",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Önce tansiyon pnömotoraksı ekarte et: hemodinamik bozulma + tek taraflı bulgu = hemen dekompresyon, grafi bekleme.",
+   "kind": "topic"
   },
   {
    "id": "plevral-efuzyon",
-   "title": "Plevral efuzyon",
+   "title": "Plevral efüzyon",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "İki taraflı efüzyon + kalp yetmezliği, siroz veya nefrotik sendrom klinik olarak uyumluysa önce altta yatan nedeni tedavi et; rutin torasentez gerekmez.",
+   "kind": "topic"
   },
   {
    "id": "hemoptizi",
    "title": "Hemoptizi",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Hayatı tehdit eden hemoptizide ölüm nedeni çoğunlukla kan kaybı değil, havayolunun kanla dolması ve asfiksidir.",
+   "kind": "topic"
   },
   {
    "id": "akut-solunum-yetmezligi",
-   "title": "Akut solunum yetmezliği",
+   "title": "Akut solunum yetmezliği: oksijen, YANO ve NIV",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 19,
+   "summary": "Tip 1 (hipoksemik): PaO2 < 60 mmHg. Tip 2 (hiperkapnik): PaCO2 > 45 mmHg ve pH < 7,35.",
+   "kind": "topic"
   },
   {
    "id": "ust-solunum-yolu-obstruksiyonu",
    "title": "Üst solunum yolu obstrüksiyonu",
    "chapter": "pulmoner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Stridor, ses değişikliği, salya akıtma, yutamama ve 'tripod' pozisyon tehlike işaretleridir.",
+   "kind": "topic"
   },
   {
    "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
@@ -3188,6 +3228,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ust-solunum-yolu-obstruksiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "ust-solunum-yolu-obstruksiyonu",
+   "title": "Üst solunum yolu obstrüksiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-solunum-yetmezligi-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-solunum-yetmezligi",
+   "title": "Akut solunum yetmezliği: oksijen, YANO ve NIV eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hemoptizi-v1",
+   "date": "2026-12-05",
+   "topicId": "hemoptizi",
+   "title": "Hemoptizi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-plevral-efuzyon-v1",
+   "date": "2026-12-05",
+   "topicId": "plevral-efuzyon",
+   "title": "Plevral efüzyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pnomotoraks-v1",
+   "date": "2026-12-05",
+   "topicId": "pnomotoraks",
+   "title": "Pnömotoraks eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pnomoni-tkp-v1",
+   "date": "2026-12-05",
+   "topicId": "pnomoni-tkp",
+   "title": "Toplum kökenli pnömoni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-koah-alevlenmesi-v1",
+   "date": "2026-12-05",
+   "topicId": "koah-alevlenmesi",
+   "title": "KOAH alevlenmesi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-astim-atagi-v1",
+   "date": "2026-12-05",
+   "topicId": "astim-atagi",
+   "title": "Astım atağı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-pediatrik-travma-v1",
    "date": "2026-12-05",

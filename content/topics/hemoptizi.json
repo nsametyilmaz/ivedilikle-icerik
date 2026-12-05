@@ -1,0 +1,240 @@
+{
+ "id": "hemoptizi",
+ "title": "Hemoptizi",
+ "chapter": "pulmoner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Masif hemoptizi derlemeleri (Chest 2020)",
+ "summary": [
+  "Hayatı tehdit eden hemoptizide ölüm nedeni çoğunlukla kan kaybı değil, havayolunun kanla dolması ve asfiksidir.",
+  "Kanayan tarafı biliyorsan hastayı o taraf aşağıda yatır.",
+  "Entübasyon gerekiyorsa büyük tüp (≥ 8,0) kullan: bronkoskopiye olanak verir.",
+  "Toraks BT anjiyografi kanama yerini ve nedenini gösterir; bronşiyal arter embolizasyonu ilk tercih girişimdir.",
+  "Antikoagülasyonu geri döndür, traneksamik asit (nebül veya IV) düşün."
+ ],
+ "sections": [
+  {
+   "key": "tanim",
+   "title": "Tanım ve nedenler",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Masif hemoptizi için 100-1000 mL/24 saat arası birçok eşik kullanılmıştır. Pratikte miktardan çok etkisi önemlidir: havayolu tıkanması, gaz değişiminde bozulma veya hemodinamik instabilite yapan her hemoptizi hayatı tehdit edicidir.",
+     "refs": [
+      "hemop"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Nedenler"
+     ],
+     "rows": [
+      [
+       "Havayolu",
+       "Bronşektazi, bronşit, akciğer kanseri, yabancı cisim"
+      ],
+      [
+       "Parankim",
+       "Tüberküloz, pnömoni, akciğer apsesi, aspergillom, kistik fibrozis"
+      ],
+      [
+       "Damar",
+       "Pulmoner emboli, arteriyovenöz malformasyon, mitral stenoz, aort anevrizması-bronş fistülü"
+      ],
+      [
+       "Sistemik",
+       "Antikoagülan, koagülopati, vaskülit (diffüz alveolar hemoraji), Goodpasture"
+      ],
+      [
+       "İyatrojenik",
+       "Bronkoskopi, biyopsi, pulmoner arter kateteri; trakeostomi sonrası trakeo-innominat fistül"
+      ]
+     ],
+     "refs": [
+      "hemop"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kanamaların büyük çoğunluğu (%90) yüksek basınçlı bronşiyal arterlerden gelir; bu nedenle bronşiyal arter embolizasyonu etkilidir.",
+     "refs": [
+      "hemop"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hayatı tehdit eden hemoptizi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Havayolu, oksijen, iki geniş damar yolu, kan grubu"
+      },
+      {
+       "kind": "step",
+       "text": "Kanayan taraf biliniyorsa o taraf aşağıda yatır"
+      },
+      {
+       "kind": "step",
+       "text": "Antikoagülan ve antiagregan geri döndür; koagülopatiyi düzelt"
+      },
+      {
+       "kind": "step",
+       "text": "Traneksamik asit: 500 mg nebül 8 saatte bir veya 1 g IV [T]"
+      },
+      {
+       "kind": "decision",
+       "text": "Havayolu korunamıyor veya ağır hipoksi var mı?",
+       "yes": "Büyük tüple entübasyon (≥ 8,0); gerekirse sağlam tarafa selektif ana bronş entübasyonu; acil bronkoskopi",
+       "no": "Toraks BT anjiyografi"
+      },
+      {
+       "kind": "end",
+       "text": "Bronşiyal arter embolizasyonu (girişimsel radyoloji); başarısızsa cerrahi"
+      }
+     ],
+     "refs": [
+      "hemop",
+      "txainh"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sol akciğer kanıyorsa: tüpü bronkoskop eşliğinde sağ ana bronşa ilerlet. Sağ akciğer kanıyorsa sol ana bronşa ilerletmek mümkündür ama sağ üst lob bronşu kapanabilir.",
+      "Çift lümenli tüp teorik olarak ideal olsa da acilde yerleştirmesi zordur ve bronkoskopiyi kısıtlar.",
+      "Trakeostomili hastada kanama (özellikle 3. gün ile 6. hafta arası): kaf balonunu aşırı şişir; olmuyorsa trakeostomi deliğinden parmakla innominat arteri sternuma doğru bastır ve hemen cerrahiye haber ver."
+     ],
+     "refs": [
+      "hemop"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nebülize traneksamik asit (500 mg, günde 3 kez) randomize bir çalışmada hemoptizinin 5 gün içinde kesilme oranını plaseboya göre belirgin artırdı ve girişim ihtiyacını azalttı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hemoptizide hacim tahmini güvenilmezdir: 'bir bardak kan' diyen hasta genellikle abartır, ama küçük miktarlar da (yaklaşık 150 mL ölü boşluk) asfiksi yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ölüm nedeni asfiksi.",
+      "Kanayan taraf aşağı.",
+      "Büyük tüp (≥ 8,0).",
+      "BT anjiyo, sonra embolizasyon.",
+      "TXA ve antikoagülan geri döndürme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hemoptizinin %90 kaynağı bronşiyal arterlerdir.",
+      "Hematemez ile ayrım: hemoptizide kan köpüklü, alkali, parlak kırmızıdır.",
+      "Diffüz alveolar hemorajide hemoptizi olmayabilir; açıklanamayan anemi + infiltrat + hipoksi.",
+      "Rasmussen anevrizması: tüberküloz kavitesi duvarındaki pulmoner arter anevrizması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağızdan gelen kanın kaynağını netleştir: burun (posterior epistaksis) veya gastrointestinal kanama hemoptiziyi taklit eder.",
+      "Bronkoskopi ve girişimsel radyoloji ekiplerini erken ara; gece saatlerinde ulaşım zaman alır.",
+      "Hafif hemoptizi ve normal grafi ile gelen > 40 yaş sigara içen hastayı malignite açısından poliklinik takibine yönlendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "48 yaşında erkek, eski tüberküloz. Son 1 saatte yaklaşık 300 mL kan tükürmüş. SpO2 %88, nabız 120/dk. Grafide sol üst lobda kavite.",
+     "question": "İlk adımlar?",
+     "answer": "Sol tarafı aşağı yatır, oksijen, damar yolu, kan grubu, koagülasyon, TXA. Kötüleşirse büyük tüple entübasyon (gerekirse sağ ana bronşa). BT anjiyo ve acil bronşiyal arter embolizasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "hemop",
+   "title": "Managing massive hemoptysis",
+   "authors": "Davidson K, Shojaee S.",
+   "journal": "Chest. 2020;157(1):77-88",
+   "year": 2020,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31374211/"
+  },
+  {
+   "id": "txainh",
+   "title": "Inhaled tranexamic acid for hemoptysis treatment: a randomized controlled trial",
+   "authors": "Wand O, et al.",
+   "journal": "Chest. 2018;154(6):1379-1384",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30321510/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of life-threatening hemoptysis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=life-threatening%20hemoptysis"
+  }
+ ]
+}
