@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 24,
+ "contentVersion": 25,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2597,67 +2597,122 @@
    "id": "omuz-cikigi-ve-reduksiyon",
    "title": "Omuz çıkığı ve redüksiyon",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Çıkıkların %95'i öne (anterior) çıkıktır: kol hafif abdüksiyon ve dış rotasyonda, omuz yuvarlaklığı kaybolmuş (apoletli omuz).",
+   "kind": "topic"
   },
   {
    "id": "dirsek",
-   "title": "Dirsek",
+   "title": "Dirsek yaralanmaları",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Erişkinde dirsek ekstansiyonunu tam yapabiliyorsa kırık olasılığı çok düşüktür (dirsek ekstansiyon testi) [T].",
+   "kind": "topic"
   },
   {
    "id": "el-bilegi-ve-el-kiriklari",
    "title": "El bileği ve el kırıkları",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Distal radius kırığı en sık üst ekstremite kırığıdır; Colles (dorsal açılanma) en sık tip.",
+   "kind": "topic"
   },
   {
    "id": "kalca-kirigi",
    "title": "Kalça kırığı",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Yaşlıda düşme sonrası kalça ağrısı, bacakta kısalık ve dış rotasyon: kalça kırığı.",
+   "kind": "topic"
   },
   {
    "id": "diz-yaralanmalari-ottawa",
    "title": "Diz yaralanmaları (Ottawa)",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ottawa diz kuralı akut diz travmasında gereksiz grafiyi azaltır; duyarlılığı yaklaşık %98-100.",
+   "kind": "topic"
   },
   {
    "id": "ayak-bilegi-ottawa",
-   "title": "Ayak bileği (Ottawa)",
+   "title": "Ayak bileği yaralanmaları (Ottawa)",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ottawa ayak bileği ve orta ayak kuralları kırığı dışlamada duyarlılığı yaklaşık %98'dir (meta-analiz).",
+   "kind": "topic"
   },
   {
    "id": "bel-agrisi-ve-kirmizi-bayraklar",
    "title": "Bel ağrısı ve kırmızı bayraklar",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Akut bel ağrısının %90'dan fazlası mekanik ve kendini sınırlayıcıdır; kırmızı bayrak yoksa görüntüleme gerekmez.",
+   "kind": "topic"
   },
   {
    "id": "gut-ve-psodogut",
    "title": "Gut ve psödogut",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Akut monoartritte septik artrit dışlanana kadar artrosentez; kristal görülmesi enfeksiyonu dışlamaz.",
+   "kind": "topic"
   },
   {
    "id": "tendon-yaralanmalari",
    "title": "Tendon yaralanmaları",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Eldeki kesilerde her tendonu tek tek ve dirence karşı muayene et; kısmi kesiler hareketi koruyabilir.",
+   "kind": "topic"
   },
   {
    "id": "yara-bakimi-ve-sutur",
    "title": "Yara bakımı ve sütür",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "İrigasyon temiz musluk suyu veya SF ile yapılabilir; enfeksiyon oranı farkı yoktur. Hacim önemli (yaklaşık 50-100 mL/cm).",
+   "kind": "topic"
   },
   {
    "id": "amputasyon",
-   "title": "Ampütasyon",
+   "title": "Travmatik amputasyon ve replantasyon",
    "chapter": "ortopedi-ve-yumusak-doku",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce yaşam: kanama kontrolü (doğrudan bası, turnike), ATLS yaklaşımı.",
+   "kind": "topic"
   },
   {
    "id": "ektopik-gebelik",
@@ -4224,6 +4279,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-amputasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "amputasyon",
+   "title": "Travmatik amputasyon ve replantasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yara-bakimi-ve-sutur-v1",
+   "date": "2026-12-05",
+   "topicId": "yara-bakimi-ve-sutur",
+   "title": "Yara bakımı ve sütür eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tendon-yaralanmalari-v1",
+   "date": "2026-12-05",
+   "topicId": "tendon-yaralanmalari",
+   "title": "Tendon yaralanmaları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gut-ve-psodogut-v1",
+   "date": "2026-12-05",
+   "topicId": "gut-ve-psodogut",
+   "title": "Gut ve psödogut eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bel-agrisi-ve-kirmizi-bayraklar-v1",
+   "date": "2026-12-05",
+   "topicId": "bel-agrisi-ve-kirmizi-bayraklar",
+   "title": "Bel ağrısı ve kırmızı bayraklar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ayak-bilegi-ottawa-v1",
+   "date": "2026-12-05",
+   "topicId": "ayak-bilegi-ottawa",
+   "title": "Ayak bileği yaralanmaları (Ottawa) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-diz-yaralanmalari-ottawa-v1",
+   "date": "2026-12-05",
+   "topicId": "diz-yaralanmalari-ottawa",
+   "title": "Diz yaralanmaları (Ottawa) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kalca-kirigi-v1",
+   "date": "2026-12-05",
+   "topicId": "kalca-kirigi",
+   "title": "Kalça kırığı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-el-bilegi-ve-el-kiriklari-v1",
+   "date": "2026-12-05",
+   "topicId": "el-bilegi-ve-el-kiriklari",
+   "title": "El bileği ve el kırıkları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dirsek-v1",
+   "date": "2026-12-05",
+   "topicId": "dirsek",
+   "title": "Dirsek yaralanmaları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-omuz-cikigi-ve-reduksiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "omuz-cikigi-ve-reduksiyon",
+   "title": "Omuz çıkığı ve redüksiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-hayvan-isiriklari-v1",
    "date": "2026-12-05",

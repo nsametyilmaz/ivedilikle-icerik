@@ -1,0 +1,176 @@
+{
+ "id": "gut-ve-psodogut",
+ "title": "Gut ve psödogut",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACR 2020 gut + EULAR CPPD",
+ "summary": [
+  "Akut monoartritte septik artrit dışlanana kadar artrosentez; kristal görülmesi enfeksiyonu dışlamaz.",
+  "Gut: monosodyum ürat, negatif çift kırılımlı iğne şekilli kristaller; psödogut (CPPD): pozitif zayıf çift kırılımlı eşkenar dörtgen kristaller.",
+  "Akut gut tedavisi: NSAİİ, kolşisin (düşük doz) veya steroid; seçim komorbiditeye göre.",
+  "Atak sırasında ürat düşürücü (allopurinol) başlanabilir; kullanıyorsa kesme.",
+  "Serum ürik asit atakta normal olabilir."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Akut atak tedavisi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Kolşisin",
+       "İlk 24 saatte 1 mg, 1 saat sonra 0,5 mg; sonra 0,5 mg günde 1-2 kez",
+       "Böbrek yetmezliği, CYP3A4 / P-gp inhibitörleri (klaritromisin)"
+      ],
+      [
+       "NSAİİ (naproksen, indometazin)",
+       "Tam doz, 5-7 gün",
+       "Böbrek, GİS kanama, KY"
+      ],
+      [
+       "Prednizolon",
+       "30-40 mg/gün 5 gün (veya azaltarak)",
+       "Diyabet"
+      ],
+      [
+       "İntraartiküler steroid",
+       "Büyük eklemde",
+       "Septik artrit dışlandıktan sonra"
+      ]
+     ],
+     "refs": [
+      "acrgout20",
+      "eularcppd"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Psödogut tedavisi gutla benzerdir; altta yatan hiperparatiroidi, hemokromatozis, hipomagnezemiyi ara.",
+      "Grafide kondrokalsinoz (diz menisküsü, el bileği üçgen fibrokartilaj) CPPD'yi düşündürür."
+     ],
+     "refs": [
+      "eularcppd"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gut tarihte 'kralların hastalığı' olarak anılırdı; et, alkol ve şeker zengin diyetle ilişkiliydi. Ürik asit kristalleri ilk kez 17. yüzyılda Leeuwenhoek'in mikroskobuyla görüldü."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce septik artriti dışla.",
+      "Gut: negatif, iğne.",
+      "CPPD: pozitif, eşkenar dörtgen.",
+      "Allopurinolü kesme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Podagra: 1. MTP eklemi gutu.",
+      "Psödogut en sık dizde.",
+      "Tiazid ve düşük doz aspirin ürik asidi yükseltir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kolşisin zehirlenmesi ciddi ve gecikmelidir; yüksek doz rejim önermeyin.",
+      "Ateşli monoartritte sinovyal sıvı kültürü ve Gram boyamasını istemeden hastayı gut diye taburcu etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında erkek, gece başlayan sağ ayak başparmağında kızarık, sıcak, çok ağrılı şişlik; ateş yok, kreatinin normal, tiazid kullanıyor.",
+     "question": "Tedavi?",
+     "answer": "Klinik gut (podagra): naproksen veya düşük doz kolşisin ya da prednizolon; tiazidi gözden geçir, poliklinikte ürat düşürücü planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acrgout20",
+   "title": "2020 American College of Rheumatology guideline for the management of gout",
+   "authors": "FitzGerald JD, et al.",
+   "journal": "Arthritis Care Res. 2020;72(6):744-760",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=FitzGerald+2020+American+College+of+Rheumatology+guideline+management+of+gout"
+  },
+  {
+   "id": "eularcppd",
+   "title": "EULAR recommendations for calcium pyrophosphate deposition",
+   "authors": "Zhang W, et al.",
+   "journal": "Ann Rheum Dis. 2011;70(4):571-575",
+   "year": 2011,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=EULAR+recommendations+calcium+pyrophosphate+deposition+management+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of gout flares",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20gout%20treatment"
+  }
+ ]
+}

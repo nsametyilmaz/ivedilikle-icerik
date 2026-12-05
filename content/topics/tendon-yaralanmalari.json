@@ -1,0 +1,180 @@
+{
+ "id": "tendon-yaralanmalari",
+ "title": "Tendon yaralanmaları",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAOS Aşil rehberi + derlemeler",
+ "summary": [
+  "Eldeki kesilerde her tendonu tek tek ve dirence karşı muayene et; kısmi kesiler hareketi koruyabilir.",
+  "Fleksör tendon kesisi (özellikle zon II, 'kimsenin bölgesi'): el cerrahisi; acilde deri kapatılıp atel.",
+  "Ekstansör tendon kesileri bazen acilde onarılabilir (zon IV-VI, deneyimliyse) [T].",
+  "Çekiç parmak (mallet finger): DİF ekstansiyon ateli 6-8 hafta, sürekli; atel çıkarılırsa süre baştan başlar.",
+  "Aşil tendon yırtığı: Thompson testi; konservatif (fonksiyonel ortez) ve cerrahi tedavi benzer sonuç verir, karar ortopediyle."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Sık yaralanmalar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yaralanma",
+      "Muayene",
+      "Acilde"
+     ],
+     "rows": [
+      [
+       "Fleksör digitorum profundus (FDP)",
+       "PİF tutulurken DİF fleksiyonu",
+       "Atel, 1 hafta içinde el cerrahisi"
+      ],
+      [
+       "Fleksör digitorum süperfisialis (FDS)",
+       "Diğer parmaklar ekstansiyonda tutulurken PİF fleksiyonu",
+       "Atel, el cerrahisi"
+      ],
+      [
+       "Jersey finger (FDP avülsiyonu)",
+       "Yüzük parmağı DİF fleksiyonu yok",
+       "Erken cerrahi (7-10 gün)"
+      ],
+      [
+       "Çekiç parmak",
+       "DİF aktif ekstansiyon yok",
+       "DİF ekstansiyon ateli (PİF serbest)"
+      ],
+      [
+       "Butonniere",
+       "PİF fleksiyon, DİF hiperekstansiyon (gecikmiş)",
+       "PİF ekstansiyon ateli"
+      ],
+      [
+       "Aşil yırtığı",
+       "Thompson pozitif, palpe edilen boşluk",
+       "Ekin pozisyonunda atel (equinus), ortopedi"
+      ],
+      [
+       "Kuadriseps / patellar tendon",
+       "Düz bacak kaldıramıyor",
+       "Ekstansiyonda atel, ortopedi (erken cerrahi)"
+      ]
+     ],
+     "refs": [
+      "ashil"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Florokinolon ve steroid kullanımı tendon yırtığı riskini artırır.",
+      "Aşil yırtığının yaklaşık %20'si ilk başvuruda kaçırılır; yürüyebiliyor olması yırtığı dışlamaz."
+     ],
+     "refs": [
+      "ashil"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Aşil tendonu vücudun en güçlü tendonudur ve koşarken vücut ağırlığının 10-12 katı yük taşır; buna karşın orta kısmının kanlanması zayıf olduğu için yırtıkların çoğu kalkaneusun 2-6 cm üstünde olur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her tendonu tek tek test et.",
+      "Fleksör: el cerrahisi.",
+      "Çekiç parmak: kesintisiz atel.",
+      "Thompson testi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Zon II fleksör tendon yaralanması en kötü prognozlu bölgedir.",
+      "Jersey finger en sık yüzük parmağında.",
+      "Butonniere: santral kayma (central slip) yaralanması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Cam kesisinde grafi ile yabancı cisim ara; tendon muayenesini yarayı açıp doğrudan görerek de yap.",
+      "Çekiç parmakta kemik avülsiyonu varsa grafi çek; büyük fragman ve subluksasyonda el cerrahisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "40 yaşında erkek, haftasonu basketbolda ani 'arkadan tekme yemiş' hissi; topallayarak yürüyor, Thompson testi pozitif.",
+     "question": "Yaklaşım?",
+     "answer": "Akut Aşil yırtığı: ekin pozisyonunda atel, koltuk değneği, yük verme yok, ortopedi ile konservatif veya cerrahi kararı; DVT riski konuşulmalı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ashil",
+   "title": "AAOS clinical practice guideline on acute Achilles tendon rupture",
+   "authors": "Chiodo CP, et al.",
+   "journal": "J Bone Joint Surg Am. 2010;92(14):2466-2468",
+   "year": 2010,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chiodo+AAOS+acute+Achilles+tendon+rupture+guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Flexor tendon injury of the hand",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=flexor%20tendon%20injury"
+  }
+ ]
+}

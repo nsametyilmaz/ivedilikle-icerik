@@ -1,0 +1,220 @@
+{
+ "id": "kalca-kirigi",
+ "title": "Kalça kırığı",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE CG124 + AAOS 2021",
+ "summary": [
+  "Yaşlıda düşme sonrası kalça ağrısı, bacakta kısalık ve dış rotasyon: kalça kırığı.",
+  "Grafi normal ve şüphe sürüyorsa MR (veya MR yoksa BT); gizli kırık %5-10.",
+  "Erken analjezi: parasetamol + gerekirse opioid; fasiya iliaka veya femoral sinir bloğu önerilir (opioid ihtiyacı ve deliryumu azaltır).",
+  "Cerrahi ideal olarak 24-48 saat içinde; antikoagülanlı hastada geri döndürme planı ortopedi ve anesteziyle.",
+  "Düşmenin nedenini ara: senkop, inme, enfeksiyon, ilaç, hipoglisemi; deliryumu tara."
+ ],
+ "sections": [
+  {
+   "key": "blok",
+   "title": "Fasiya iliaka bloğu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "fib",
+     "title": "Fasiya iliaka bloğu: lokal anestezik üst sınır",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 60,
+       "min": 30,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "kons",
+       "label": "Bupivakain/levobupivakain konsantrasyonu",
+       "unit": "%",
+       "default": 0.25,
+       "min": 0.125,
+       "max": 0.5,
+       "step": 0.125
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bupivakain üst doz (2 mg/kg)",
+       "expr": "min(2*kg, 150)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Bu konsantrasyonda en çok hacim",
+       "expr": "min(2*kg, 150) / (kons*10)",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Tipik uygulama: %0,25 bupivakain veya levobupivakain 30-40 mL (yaşlı ve zayıfta azalt). Bupivakain üst doz 2 mg/kg, en çok 150 mg [T]. Lipid emülsiyonunu hazır bulundur (LAST)."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ultrason eşliğinde inguinal ligamanın üstünden (suprainguinal) veya altından enjeksiyon.",
+      "Blok sonrası bacakta güçsüzlük olur; düşme önlemi."
+     ],
+     "refs": [
+      "fibcoch",
+      "nicecg124"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tip",
+   "title": "Kırık tipleri",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Not"
+     ],
+     "rows": [
+      [
+       "İntrakapsüler (femur boynu)",
+       "Avasküler nekroz riski; ayrışmışsa genellikle artroplasti"
+      ],
+      [
+       "Ekstrakapsüler (intertrokanterik, subtrokanterik)",
+       "Daha çok kan kaybı; internal tespit"
+      ]
+     ],
+     "refs": [
+      "aaoship21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kalça kırığı geçiren yaşlıların yaklaşık dörtte biri bir yıl içinde ölür; bu oran birçok kanser türüyle yarışır. Erken cerrahi, iyi analjezi ve ortogeriatrik bakım sonuçları belirgin iyileştirir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kısalık ve dış rotasyon.",
+      "Grafi normalse MR.",
+      "Fasiya iliaka bloğu.",
+      "Düşmenin nedenini ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Femur boynu kırıklarında Garden sınıflaması kullanılır.",
+      "Gizli kalça kırığında en duyarlı tetkik MR'dır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acilde bloğu erken yap; hasta grafiye ve yatağa daha rahat taşınır.",
+      "Uzun süre yerde kalmış hastada rabdomiyoliz, basınç yarası ve hipotermi ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "84 yaşında kadın, evde düşmüş; sağ bacak kısa ve dış rotasyonda, ağrı 9/10, kreatinin normal, 55 kg.",
+     "question": "Yaklaşım?",
+     "answer": "Grafi, parasetamol, ultrason eşliğinde fasiya iliaka bloğu (%0,25 bupivakain 30 mL, 75 mg < 110 mg), EKG ve düşme nedenleri, deliryum taraması, ortopedi ile 24-48 saatte cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nicecg124",
+   "title": "Hip fracture: management (CG124)",
+   "authors": "NICE",
+   "journal": "2011, güncelleme 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg124"
+  },
+  {
+   "id": "aaoship21",
+   "title": "Management of hip fractures in older adults: AAOS evidence-based clinical practice guideline",
+   "authors": "American Academy of Orthopaedic Surgeons",
+   "journal": "J Am Acad Orthop Surg. 2022;30(20):e1291-e1296",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AAOS+management+hip+fractures+older+adults+guideline+2021"
+  },
+  {
+   "id": "fibcoch",
+   "title": "Peripheral nerve blocks for hip fractures",
+   "authors": "Guay J, et al.",
+   "journal": "Cochrane Database Syst Rev. 2020;11:CD001159",
+   "year": 2020,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Guay+peripheral+nerve+blocks+hip+fractures+Cochrane+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hip fractures in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hip%20fracture%20management"
+  }
+ ]
+}

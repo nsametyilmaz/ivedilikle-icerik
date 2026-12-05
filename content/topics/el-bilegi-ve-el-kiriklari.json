@@ -1,0 +1,192 @@
+{
+ "id": "el-bilegi-ve-el-kiriklari",
+ "title": "El bileği ve el kırıkları",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAOS 2020 distal radius + Cochrane 2015 skafoid",
+ "summary": [
+  "Distal radius kırığı en sık üst ekstremite kırığıdır; Colles (dorsal açılanma) en sık tip.",
+  "Skafoid kırığı: enfiye çukuru hassasiyeti, skafoid tüberkül hassasiyeti, başparmak aksiyel yüklemede ağrı. İlk grafi normal olabilir.",
+  "Skafoid şüphesinde başparmak spika atel ve 7-14 gün sonra tekrar grafi veya erken MR/BT; avasküler nekroz riski.",
+  "Boksör kırığı (5. metakarp boynu): rotasyon kusuru yoksa çoğu konservatif; yumruk ısırığı yarasını ara.",
+  "Perilunat çıkık ve lunat çıkığı kaçırılmaya yatkın; lateral grafide kapitat-lunat-radius hizasına bak."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Sık kırıklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kırık",
+      "İpucu",
+      "İlk yaklaşım"
+     ],
+     "rows": [
+      [
+       "Colles",
+       "Çatal sırtı deformitesi",
+       "Hematom bloğu veya Bier bloğu ile redüksiyon, atel"
+      ],
+      [
+       "Smith",
+       "Volar açılanma",
+       "Çoğu cerrahi"
+      ],
+      [
+       "Barton",
+       "Eklem içi dudak kırığı + subluksasyon",
+       "Cerrahi"
+      ],
+      [
+       "Skafoid",
+       "Enfiye çukuru hassasiyeti",
+       "Başparmak spika atel; tekrar görüntüleme"
+      ],
+      [
+       "Boksör (5. metakarp boynu)",
+       "Kemik çıkıntısı kayıp, rotasyon?",
+       "Ulnar oluk atel; rotasyon kusurunda ortopedi"
+      ],
+      [
+       "Bennett / Rolando",
+       "1. metakarp tabanı eklem içi",
+       "Cerrahi (ortopedi/el cerrahisi)"
+      ],
+      [
+       "Gamekeeper (kayakçı başparmağı)",
+       "Başparmak MKF ulnar kollateral bağ",
+       "Spika atel; Stener lezyonunda cerrahi"
+      ]
+     ],
+     "refs": [
+      "aaosdrf20",
+      "skafoid"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kabul edilebilir distal radius dizilimi (erişkin, yaklaşık): radyal kısalma < 3 mm, dorsal açılanma < 10°, eklem içi basamak < 2 mm [T].",
+      "Redüksiyon sonrası median sinir muayenesi (akut karpal tünel).",
+      "Parmakta rotasyon kusuru: parmaklar bükülünce birbirinin üstüne biniyorsa (makaslama)."
+     ],
+     "refs": [
+      "aaosdrf20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Skafoid kanlanmasını distalden proksimale alır; bu yüzden proksimal kutup kırıkları kansız kalabilir ve avasküler nekroz riski kırığın yerine göre %30'a kadar çıkabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Enfiye çukuru = skafoid gibi davran.",
+      "Redüksiyon sonrası median sinir.",
+      "Rotasyonu kontrol et.",
+      "Perilunat çıkığı kaçırma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "FOOSH (gergin el üstüne düşme) en sık mekanizma.",
+      "Terry Thomas işareti: skafolunat aralık > 3 mm (skafolunat bağ yırtığı).",
+      "Lunat çıkığında lateral grafide 'devrilmiş çay fincanı'."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hematom bloğu: kırık hattına aspirasyonla kan gelince 10 mL %1 lidokain; çoğu redüksiyon için yeterli.",
+      "El bileği burkulması tanısı koymadan önce skafoidi ve distal radius büyüme plağını (çocuk) düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "22 yaşında kaykaycı, gergin el üstüne düşmüş; enfiye çukurunda hassasiyet, 4 yönlü skafoid grafisi normal.",
+     "question": "Yaklaşım?",
+     "answer": "Klinik skafoid kırığı: başparmak spika atel, analjezi; erken MR (varsa) veya 10-14 gün sonra tekrar değerlendirme ve grafi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaosdrf20",
+   "title": "Management of distal radius fractures: AAOS evidence-based clinical practice guideline",
+   "authors": "American Academy of Orthopaedic Surgeons",
+   "journal": "AAOS 2020",
+   "year": 2020,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AAOS+distal+radius+fractures+clinical+practice+guideline+2020"
+  },
+  {
+   "id": "skafoid",
+   "title": "Diagnosis of scaphoid fracture: systematic review",
+   "authors": "Mallee WH, et al.",
+   "journal": "Cochrane Database Syst Rev. 2015;(6):CD010023",
+   "year": 2015,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mallee+computed+tomography+versus+magnetic+resonance+imaging+scaphoid+fracture+Cochrane"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Distal radius fractures in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=distal%20radius%20fracture"
+  }
+ ]
+}

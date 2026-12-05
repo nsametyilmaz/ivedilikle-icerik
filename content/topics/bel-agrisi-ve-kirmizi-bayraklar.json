@@ -1,0 +1,188 @@
+{
+ "id": "bel-agrisi-ve-kirmizi-bayraklar",
+ "title": "Bel ağrısı ve kırmızı bayraklar",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACP 2017 + NICE NG59",
+ "summary": [
+  "Akut bel ağrısının %90'dan fazlası mekanik ve kendini sınırlayıcıdır; kırmızı bayrak yoksa görüntüleme gerekmez.",
+  "Kırmızı bayraklar ciddi nedenleri (kauda ekina, kanser, enfeksiyon, kırık, AAA) düşündürür.",
+  "Kauda ekina: idrar retansiyonu (veya taşma inkontinansı), eyer anestezisi, iki taraflı siyatik, güçsüzlük: acil MR.",
+  "Tedavi: aktif kal, ısı, NSAİİ; kas gevşetici kısa süre. Opioidler ve parasetamol tek başına zayıf etkili; yatak istirahati önerilmez.",
+  "Mesane rezidüsü > 200 mL kauda ekina olasılığını artırır; normal rezidü onu dışlamaz."
+ ],
+ "sections": [
+  {
+   "key": "bayrak",
+   "title": "Kırmızı bayraklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Düşündüren",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "Kauda ekina / kord basısı",
+       "Eyer anestezisi, idrar-gaita bozukluğu, iki taraflı veya ilerleyen nörolojik defisit"
+      ],
+      [
+       "Malignite",
+       "Kanser öyküsü, kilo kaybı, gece ağrısı, > 50 yaş"
+      ],
+      [
+       "Enfeksiyon (epidural apse, osteomiyelit)",
+       "Ateş, IV ilaç kullanımı, immünsüpresyon, yakın zamanda girişim veya bakteriyemi"
+      ],
+      [
+       "Kırık",
+       "Travma, osteoporoz, uzun süreli steroid, ileri yaş"
+      ],
+      [
+       "Vasküler (AAA, diseksiyon)",
+       "Ani şiddetli ağrı, hipotansiyon, pulsatil kitle, > 50 yaş"
+      ],
+      [
+       "Aksiyel spondiloartrit",
+       "< 45 yaş, sabah tutukluğu, hareketle azalan ağrı"
+      ]
+     ],
+     "refs": [
+      "niceng59",
+      "acpbel17"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Spinal epidural apse: ateş yalnız hastaların yaklaşık yarısında; CRP/ESR yüksekliği ve risk faktörü varsa MR.",
+      "Siyatikte düz bacak kaldırma testi duyarlı, çapraz düz bacak kaldırma özgüldür."
+     ],
+     "refs": [
+      "acpbel17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bel ağrısı dünyada engelli yaşanan yılların bir numaralı nedenidir; ancak akut ataklarda hastaların çoğu 6 hafta içinde belirgin düzelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kırmızı bayrak yoksa görüntüleme yok.",
+      "Kauda ekina: acil MR.",
+      "Aktif kal.",
+      "Epidural apseyi unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kauda ekinanın en duyarlı bulgusu idrar retansiyonudur.",
+      "L5 kökü: ayak başparmağı dorsifleksiyonu; S1: aşil refleksi ve plantar fleksiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kauda ekina şüphesinde perianal his ve anal tonusu muayene et, mesane ultrasonu ile rezidüye bak.",
+      "Kanser öyküsü olan hastada yeni bel ağrısını metastaz gibi değerlendir (bkz. Malign spinal kord basısı)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "42 yaşında erkek, 3 gündür bel ağrısı, bugün iki bacağa yayılan ağrı, perianal uyuşma ve idrar yapmakta zorluk; rezidü 450 mL.",
+     "question": "Yaklaşım?",
+     "answer": "Kauda ekina sendromu: mesane kateteri, acil lomber MR, beyin cerrahisi; analjezi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acpbel17",
+   "title": "Noninvasive treatments for acute, subacute, and chronic low back pain: ACP clinical practice guideline",
+   "authors": "Qaseem A, et al.",
+   "journal": "Ann Intern Med. 2017;166(7):514-530",
+   "year": 2017,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Qaseem+noninvasive+treatments+low+back+pain+ACP+2017"
+  },
+  {
+   "id": "niceng59",
+   "title": "Low back pain and sciatica in over 16s (NG59)",
+   "authors": "NICE",
+   "journal": "2016, güncelleme 2020",
+   "year": 2020,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng59"
+  },
+  {
+   "id": "niceng234",
+   "title": "Spinal metastases and metastatic spinal cord compression (NG234)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng234"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of low back pain in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=low%20back%20pain%20red%20flags"
+  }
+ ]
+}

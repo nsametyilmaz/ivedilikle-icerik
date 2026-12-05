@@ -1,0 +1,186 @@
+{
+ "id": "omuz-cikigi-ve-reduksiyon",
+ "title": "Omuz çıkığı ve redüksiyon",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Cochrane 2014 + FARES çalışması",
+ "summary": [
+  "Çıkıkların %95'i öne (anterior) çıkıktır: kol hafif abdüksiyon ve dış rotasyonda, omuz yuvarlaklığı kaybolmuş (apoletli omuz).",
+  "Redüksiyon öncesi ve sonrası nörovasküler muayene: aksiller sinir (deltoid üstü his).",
+  "İlk çıkık, travma > 40 yaş veya kırık şüphesinde redüksiyon öncesi grafi; tekrarlayan atraumatik çıkıkta grafi atlanabilir [T].",
+  "Sedasyonsuz yöntemler (FARES, Cunningham, dış rotasyon, skapular manipülasyon) çoğu hastada başarılıdır; intraartiküler lidokain sedasyona alternatiftir.",
+  "Arka çıkık nöbet ve elektrik çarpmasında; kol iç rotasyonda kilitli, AP grafide 'ampul işareti' — kaçırılmaya yatkın."
+ ],
+ "sections": [
+  {
+   "key": "yontem",
+   "title": "Redüksiyon yöntemleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yöntem",
+      "Kısaca",
+      "Not"
+     ],
+     "rows": [
+      [
+       "FARES",
+       "Kol ekstansiyonda, hafif traksiyon; dikey küçük salınımlarla yavaşça abdüksiyon, 90° üstünde dış rotasyon",
+       "Sedasyonsuz yüksek başarı"
+      ],
+      [
+       "Cunningham",
+       "Hasta oturur, dirsek 90° fleksiyonda; biseps, deltoid ve trapez masajı, omuzları geriye çekme",
+       "Sabır ve gevşeme gerekir"
+      ],
+      [
+       "Dış rotasyon (Hennepin)",
+       "Kol yanda, dirsek 90°; yavaşça dış rotasyon",
+       "Tek kişi"
+      ],
+      [
+       "Skapular manipülasyon",
+       "Skapula alt ucunu içe, üst ucunu dışa itme",
+       "Yüzükoyun veya oturur"
+      ],
+      [
+       "Stimson",
+       "Yüzükoyun, kol sarkık, bileğe 2-5 kg ağırlık, 15-20 dk",
+       "Gözetim gerekir"
+      ],
+      [
+       "Hipokrat / traksiyon-karşı traksiyon",
+       "Sedasyonla",
+       "Daha travmatik"
+      ]
+     ],
+     "refs": [
+      "omuzcoch",
+      "fares"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "İntraartiküler lidokain: %1 lidokain 20 mL lateral akromion altından eklem içine.",
+      "Redüksiyon sonrası grafi, kol askısı; ortopedi poliklinik kontrolü (genç hastada tekrar riski yüksek, yaşlıda rotator manşet yırtığı)."
+     ],
+     "refs": [
+      "omuzcoch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hipokrat yöntemi 2400 yıldır kullanılıyor: hekim ayağını hastanın koltuk altına koyup kolu çeker. Bugün daha nazik yöntemler varken, bu teknik hâlâ eski bir öğretinin yaşayan örneği."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anterior en sık.",
+      "Aksiller siniri muayene et.",
+      "Önce sedasyonsuz yöntem dene.",
+      "Arka çıkığı kaçırma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hill-Sachs: humerus başı posterolateral çökme kırığı; Bankart: glenoid ön dudak lezyonu.",
+      "Arka çıkık: nöbet, elektrik çarpması; 'ampul' görünümü.",
+      "Luxatio erecta: kol başın üstünde kilitli (alt çıkık)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın kasları gevşemeden yapılan zorlama başarısız olur; konuş, rahatlat, zaman ver.",
+      "Yaşlı hastada redüksiyon sonrası kolu kaldıramıyorsa rotator manşet yırtığını düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında hentbolcu, ilk kez sağ omuz çıkığı; deltoid üstü his normal, grafide kırık yok.",
+     "question": "Yaklaşım?",
+     "answer": "Sedasyonsuz FARES veya Cunningham; başarısızsa intraartiküler lidokain veya prosedürel sedasyon; redüksiyon sonrası nörovasküler muayene, grafi, askı, ortopedi kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "omuzcoch",
+   "title": "Closed reduction methods for acute anterior shoulder dislocation",
+   "authors": "Hanchard NC, et al.",
+   "journal": "Cochrane Database Syst Rev. 2014;(4):CD004962",
+   "year": 2014,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hanchard+closed+reduction+anterior+shoulder+dislocation+Cochrane"
+  },
+  {
+   "id": "fares",
+   "title": "Comparison of FARES, Kocher, and Hippocratic methods for reduction of anterior shoulder dislocation",
+   "authors": "Sayegh FE, et al.",
+   "journal": "J Bone Joint Surg Am. 2009;91(12):2775-2782",
+   "year": 2009,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sayegh+FARES+shoulder+reduction+2009"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Shoulder dislocation and reduction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=anterior%20shoulder%20dislocation%20reduction"
+  }
+ ]
+}

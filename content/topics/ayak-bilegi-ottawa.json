@@ -1,0 +1,196 @@
+{
+ "id": "ayak-bilegi-ottawa",
+ "title": "Ayak bileği yaralanmaları (Ottawa)",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Ottawa ayak bileği kuralları + Bachmann 2003 meta-analizi",
+ "summary": [
+  "Ottawa ayak bileği ve orta ayak kuralları kırığı dışlamada duyarlılığı yaklaşık %98'dir (meta-analiz).",
+  "Malleol bölgesinde ağrı + kuralın herhangi bir maddesi: ayak bileği grafisi. Orta ayakta ağrı + madde: ayak grafisi.",
+  "Lateral bağ burkulması: RICE, erken yük verme ve fonksiyonel destek (ateller), alçıdan daha iyi.",
+  "Maisonneuve: medial malleol hasarı + proksimal fibula kırığı; fibula başını muayene et.",
+  "5. metatars tabanı avülsiyonu ile Jones kırığı (diafiz-metafiz bileşkesi) ayrımı önemlidir: Jones kırığı kaynamama riski taşır."
+ ],
+ "sections": [
+  {
+   "key": "kural",
+   "title": "Ottawa ayak bileği kuralı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ottawaayak",
+     "title": "Ottawa ayak bileği ve orta ayak kuralı",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Lateral malleol arka kenar veya ucunda (distal 6 cm) hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Medial malleol arka kenar veya ucunda (distal 6 cm) hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "5. metatars tabanında hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Naviküler kemikte hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Hemen ve acilde 4 adım yük veremiyor",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Grafi gerekmez",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 5,
+       "label": "Grafi çek (malleol maddeleri: ayak bileği; 5. metatars ve naviküler: ayak)",
+       "level": "high"
+      }
+     ],
+     "note": "18 yaş altında da kullanılabilir (çocukta duyarlılık yüksek) [T]; zehirlenme, bilinç bozukluğu, his kaybı ve dikkat dağıtıcı yaralanmada güvenilmez."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Jones kırığı: ortopedi, yük vermeme; avülsiyon kırığı: yürüme botu ile yük verme.",
+      "Ayak bileği burkulmasında Weber sınıflaması: A (sindesmoz altı, stabil), B (sindesmoz seviyesi), C (üstü, instabil)."
+     ],
+     "refs": [
+      "ottawaankle",
+      "ottawaankle_ma"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ottawa ayak bileği kuralı yayımlanmadan önce acile ayak bileği travmasıyla gelen hemen herkesin grafisi çekiliyordu ve bunların yalnızca %15 kadarında kırık vardı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Arka kenar ve uç, 6 cm.",
+      "4 adım.",
+      "Fibula başını muayene et.",
+      "Jones kırığı farklıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ottawa kuralı kırığı dışlar, tanı koymaz (özgüllük düşük).",
+      "Maisonneuve kırığı: proksimal fibula + sindesmoz hasarı.",
+      "Aşil tendon yırtığında Thompson testi pozitiftir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Burkulmada erken hareket ve yük verme iyileşmeyi hızlandırır; uzun süre alçı önermeyin.",
+      "Diyabetik nöropatili hastada Ottawa kuralını kullanma (Charcot ayak riski)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında kadın, merdivende ayak bileği içe dönmüş; lateral malleol önünde şişlik ve hassasiyet, kemik ucunda ve arka kenarda hassasiyet yok, topallayarak 4 adım yürüyor.",
+     "question": "Grafi gerekli mi?",
+     "answer": "Ottawa negatif: grafi gerekmez. Lateral bağ burkulması: buz, elevasyon, NSAİİ, fonksiyonel destek ve erken yük verme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ottawaankle",
+   "title": "Decision rules for the use of radiography in acute ankle injuries (Ottawa ankle rules)",
+   "authors": "Stiell IG, et al.",
+   "journal": "JAMA. 1993;269(9):1127-1132",
+   "year": 1993,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stiell+Ottawa+ankle+rules+JAMA+1993+implementation"
+  },
+  {
+   "id": "ottawaankle_ma",
+   "title": "Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review",
+   "authors": "Bachmann LM, et al.",
+   "journal": "BMJ. 2003;326(7386):417",
+   "year": 2003,
+   "type": "meta-analysis",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bachmann+Ottawa+ankle+rules+systematic+review+BMJ+2003"
+  },
+  {
+   "id": "ashil",
+   "title": "AAOS clinical practice guideline on acute Achilles tendon rupture",
+   "authors": "Chiodo CP, et al.",
+   "journal": "J Bone Joint Surg Am. 2010;92(14):2466-2468",
+   "year": 2010,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chiodo+AAOS+acute+Achilles+tendon+rupture+guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ankle sprain in adults: Evaluation and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Ottawa%20ankle%20rules"
+  }
+ ]
+}

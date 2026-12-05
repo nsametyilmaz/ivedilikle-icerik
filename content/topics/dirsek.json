@@ -1,0 +1,171 @@
+{
+ "id": "dirsek",
+ "title": "Dirsek yaralanmaları",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAOS 2012 suprakondiler kırık rehberi + derlemeler",
+ "summary": [
+  "Erişkinde dirsek ekstansiyonunu tam yapabiliyorsa kırık olasılığı çok düşüktür (dirsek ekstansiyon testi) [T].",
+  "Grafide arka yağ yastığı her zaman patolojiktir (gizli kırık); ön yağ yastığının kalkması ('yelken işareti') da önemli.",
+  "Çocukta suprakondiler humerus kırığı: brakiyal arter ve median/ön interosseöz sinir (OK işareti) hasarı; kompartman.",
+  "Dadı dirseği (radius başı subluksasyonu, 1-4 yaş): hiperpronasyon veya supinasyon-fleksiyon ile redüksiyon; grafi gerekmez.",
+  "Dirsek çıkığı genellikle arkaya; redüksiyon öncesi ve sonrası nörovasküler muayene."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Sık tablolar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Radius başı kırığı (erişkin)",
+       "Lateral hassasiyet, supinasyon ağrılı, yağ yastığı",
+       "Kısa süreli askı, erken hareket"
+      ],
+      [
+       "Suprakondiler kırık (çocuk)",
+       "Düşme, dirsekte şişlik; Gartland I-III",
+       "Tip I: alçı; II-III: ortopedi (cerrahi); nabızsız el acil"
+      ],
+      [
+       "Lateral kondil kırığı (çocuk)",
+       "Lateral hassasiyet, ince fragman",
+       "Kaymalı ise cerrahi; sık kaçırılır"
+      ],
+      [
+       "Olekranon kırığı",
+       "Aktif ekstansiyon yok",
+       "Ayrışmış ise cerrahi"
+      ],
+      [
+       "Dadı dirseği",
+       "Kol yanda pronasyonda, kullanmıyor, şişlik yok",
+       "Hiperpronasyon (daha başarılı) veya supinasyon-fleksiyon"
+      ]
+     ],
+     "refs": [
+      "suprakon"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ön humeral çizgi lateral grafide kapitellumun orta üçte birinden geçmelidir; geçmiyorsa suprakondiler kırık.",
+      "Radyokapitellar çizgi her projeksiyonda kapitellumdan geçmelidir; geçmiyorsa radius başı çıkığı (Monteggia'yı ara).",
+      "Çocukta ossifikasyon merkezleri sırası CRITOE: Kapitellum, Radius başı, İç (medial) epikondil, Troklea, Olekranon, Dış (lateral) epikondil."
+     ],
+     "refs": [
+      "suprakon"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dadı dirseği adını çocuğun elinden tutup ani çeken veya kaldıran yetişkinlerden alır; anüler ligaman radius başının üzerinden kayar. Redüksiyonda duyulan 'klik' sesi çoğu zaman hekimin en tatmin edici anlarından biridir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Arka yağ yastığı = kırık.",
+      "Suprakondiler: nabız ve sinir.",
+      "Dadı dirseği: grafi yok.",
+      "Monteggia'yı ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Monteggia: ulna proksimal kırığı + radius başı çıkığı. Galeazzi: radius distal kırığı + distal radioulnar eklem çıkığı.",
+      "Suprakondiler kırıkta en sık yaralanan sinir ön interosseöz sinirdir (OK işareti yapamaz).",
+      "Volkmann iskemik kontraktürü kompartman sendromunun geç sonucudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Dadı dirseği redüksiyonundan 10-15 dk sonra çocuğun kolu kullanıp kullanmadığını gözle; kullanmıyorsa grafi.",
+      "Çocukta karşılaştırmalı dirsek grafisi rutin değildir ama ossifikasyon merkezi şüphesinde yardımcıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 yaşında çocuk ağaçtan düşmüş; dirsek çok şiş, el soğuk, radial nabız alınamıyor; grafide Gartland III suprakondiler kırık.",
+     "question": "Yaklaşım?",
+     "answer": "Acil ortopedi: hafif fleksiyonda nazik atel, analjezi; el perfüzyonu bozuksa acil kapalı redüksiyon ve tespit. Kompartmanı izle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "suprakon",
+   "title": "AAOS clinical practice guideline: management of pediatric supracondylar humerus fractures",
+   "authors": "Mulpuri K, et al.",
+   "journal": "J Am Acad Orthop Surg. 2012;20(5):328-330",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AAOS+pediatric+supracondylar+humerus+fractures+guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of elbow injuries in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=elbow%20injury%20evaluation"
+  }
+ ]
+}

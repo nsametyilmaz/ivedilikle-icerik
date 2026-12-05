@@ -1,0 +1,261 @@
+{
+ "id": "yara-bakimi-ve-sutur",
+ "title": "Yara bakımı ve sütür",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AFP 2017 + sistematik derlemeler",
+ "summary": [
+  "İrigasyon temiz musluk suyu veya SF ile yapılabilir; enfeksiyon oranı farkı yoktur. Hacim önemli (yaklaşık 50-100 mL/cm).",
+  "Kapatma zamanı: çoğu yara 18-24 saat içinde güvenle kapatılabilir; yüz ve saçlı deri daha geç bile kapatılabilir.",
+  "Temiz basit yaralarda profilaktik antibiyotik gerekmez; ısırık, el yarası, ağır kirlenme ve açık kırık istisnadır.",
+  "Steril eldiven yerine temiz eldiven basit yaralarda enfeksiyonu artırmaz.",
+  "Parmak ve burunda adrenalinli lidokain güvenlidir."
+ ],
+ "sections": [
+  {
+   "key": "la",
+   "title": "Lokal anestezik dozu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "la",
+     "title": "Lokal anestezik üst doz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "kons",
+       "label": "Lidokain konsantrasyonu",
+       "unit": "%",
+       "default": 1,
+       "min": 0.5,
+       "max": 2,
+       "step": 0.5
+      },
+      {
+       "id": "adr",
+       "label": "Adrenalin (0 yok, 1 var)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Üst doz",
+       "expr": "adr == 1 ? min(7*kg, 500) : min(4.5*kg, 300)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "En çok hacim",
+       "expr": "(adr == 1 ? min(7*kg, 500) : min(4.5*kg, 300)) / (kons*10)",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Lidokain: adrenalinsiz 4,5 mg/kg (en çok 300 mg), adrenalinli 7 mg/kg (en çok 500 mg). %1 = 10 mg/mL. Bupivakain: 2 mg/kg (adrenalinli 3 mg/kg) [T]."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağrıyı azaltmak: tamponlama (lidokaine 1/10 sodyum bikarbonat), ısıtma, ince iğne, yavaş ve yara kenarından enjeksiyon."
+     ],
+     "refs": [
+      "yarabmj"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sutur",
+   "title": "Sütür seçimi ve alınma zamanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Sütür",
+      "Alınma"
+     ],
+     "rows": [
+      [
+       "Yüz",
+       "6/0 monoflaman",
+       "5 gün"
+      ],
+      [
+       "Saçlı deri",
+       "Zımba veya 4/0; saç düğümü (hair apposition)",
+       "7-10 gün"
+      ],
+      [
+       "Gövde, kol",
+       "4/0",
+       "7-10 gün"
+      ],
+      [
+       "El",
+       "4/0-5/0",
+       "10-14 gün"
+      ],
+      [
+       "Bacak, eklem üstü",
+       "4/0",
+       "10-14 gün"
+      ],
+      [
+       "Çocukta yüz ve basit yara",
+       "Doku yapıştırıcısı veya emilebilir sütür",
+       ""
+      ]
+     ],
+     "refs": [
+      "yarabmj"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tetanoz profilaksisini her yarada kontrol et (bkz. Enfeksiyon bölümü).",
+      "Yabancı cisim şüphesinde grafi (cam çoğu zaman görünür) veya ultrason."
+     ],
+     "refs": [
+      "yarabmj",
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Musluk suyunun steril SF kadar güvenli olduğu birçok randomize çalışma ve Cochrane derlemesiyle gösterildi; sütür için 'altın saat' kavramı ise çoğu yarada artık geçerli değil."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bol irigasyon.",
+      "Lidokain: 4,5 / 7 mg/kg.",
+      "Basit yaraya antibiyotik yok.",
+      "Tetanozu kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Vermilyon sınırını geçen dudak yarasında ilk sütür vermilyon sınırına konur.",
+      "Kaş traş edilmez (tekrar uzamayabilir, kenar kaybolur)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Çocukta yüz yarasında doku yapıştırıcısı hızlı ve ağrısızdır; gerilimli yerlerde kullanma.",
+      "Taburcu ederken yara bakımı, yıkama zamanı ve enfeksiyon belirtilerini yaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 kg erkek, önkolda 8 cm temiz kesi, 6 saat önce; %1 lidokain adrenalinsiz kullanılacak.",
+     "question": "En fazla ne kadar lidokain?",
+     "answer": "4,5 × 70 = 315 mg, üst sınır 300 mg: %1 lidokainden en çok 30 mL. Bol irigasyon, 4/0 sütür, 10 günde alma, tetanoz kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "yarabmj",
+   "title": "Management of traumatic lacerations / wound closure in the emergency department",
+   "authors": "Forsch RT, Little SH, Williams C.",
+   "journal": "Am Fam Physician. 2017;95(10):628-636",
+   "year": 2017,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Forsch+laceration+repair+Am+Fam+Physician+2017"
+  },
+  {
+   "id": "yarazaman",
+   "title": "Time to wound closure and wound infection: systematic review",
+   "authors": "Zehtabchi S, et al.",
+   "journal": "Ann Emerg Med. 2012 / Acad Emerg Med 2014",
+   "year": 2014,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zehtabchi+time+to+laceration+closure+infection+systematic+review"
+  },
+  {
+   "id": "cdctet",
+   "title": "Tetanus: clinical care and wound management (prophylaxis)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC",
+   "year": 2024,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/tetanus/hcp/clinical-care/index.html"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Skin laceration repair with sutures",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=laceration%20repair"
+  }
+ ]
+}

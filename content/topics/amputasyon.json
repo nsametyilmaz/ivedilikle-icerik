@@ -1,0 +1,164 @@
+{
+ "id": "amputasyon",
+ "title": "Travmatik amputasyon ve replantasyon",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Önce yaşam: kanama kontrolü (doğrudan bası, turnike), ATLS yaklaşımı.",
+  "Ampute parça: SF ile nemlendirilmiş gazlı beze sar, temiz poşete koy, poşeti buzlu suya yerleştir; doğrudan buza temas yok.",
+  "Soğuk iskemi süresi: parmak 12-24 saat, kas içeren proksimal parça yaklaşık 6 saat [T].",
+  "Replantasyon için güçlü adaylar: başparmak, çoklu parmak, el bileği ve önkol (özellikle temiz kesi), çocukta hemen her parça.",
+  "Profilaktik antibiyotik (sefazolin), tetanoz, analjezi; replantasyon merkezine erken haber."
+ ],
+ "sections": [
+  {
+   "key": "karar",
+   "title": "Replantasyon kararı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Lehte",
+      "Aleyhte"
+     ],
+     "rows": [
+      [
+       "Başparmak",
+       "Ezilme veya avülsiyon ile yaygın hasar"
+      ],
+      [
+       "Çoklu parmak",
+       "Tek parmak (özellikle zon II, işaret veya serçe) [T]"
+      ],
+      [
+       "El, bilek, önkol seviyesi",
+       "Uzun sıcak iskemi"
+      ],
+      [
+       "Çocuk",
+       "Ciddi komorbidite, çoklu travma"
+      ],
+      [
+       "Temiz (giyotin) kesi",
+       "Kirli, kontamine yara"
+      ]
+     ],
+     "refs": [
+      "replant"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Güdüğü SF ile yıka, nemli gazlı bezle kapat, yükselt; damar klemplemekten kaçın.",
+      "Parsiyel amputasyonda parçayı hizalı atelle, soğuk paket dışarıdan.",
+      "Son kararı replantasyon cerrahı verir; hastaya beklentiyi acilde vaat etme."
+     ],
+     "refs": [
+      "replant"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk başarılı kol replantasyonu 1962'de Boston'da 12 yaşındaki bir çocukta yapıldı; mikrocerrahinin gelişimiyle bugün parmak ucu replantasyonu bile mümkün."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce kanama.",
+      "Nemli gazlı bez + poşet + buzlu su.",
+      "Doğrudan buz yok.",
+      "Erken replantasyon merkezi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ampute parça doğrudan buza konursa donma hasarı olur.",
+      "Kas içeren parçalar iskemiye daha duyarlıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "112 veya sevk eden ekibe parçanın nasıl taşınacağını telefonda tarif et.",
+      "Parmak ucu amputasyonlarının çoğu (kemik açıkta değilse) sekonder iyileşmeyle iyi sonuç verir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Marangoz, testereyle başparmağını proksimal falanks seviyesinden kesmiş; parça kuru kağıt havluda getirilmiş, 1 saat önce.",
+     "question": "Yaklaşım?",
+     "answer": "Güdükte kanama kontrolü, parçayı SF ile nemli gazlı beze sar, poşet ve buzlu suya koy; sefazolin, tetanoz, analjezi; replantasyon merkezine hemen haber (başparmak güçlü endikasyon)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "replant",
+   "title": "Replantation of the upper extremity: indications and outcomes",
+   "authors": "Sabapathy SR, et al.",
+   "journal": "J Hand Surg Asian Pac Vol. 2016",
+   "year": 2016,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=replantation+digit+indications+review+hand+surgery"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of finger, hand, and wrist fractures",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=digit%20amputation%20replantation"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "diz-yaralanmalari-ottawa",
+ "title": "Diz yaralanmaları (Ottawa)",
+ "chapter": "ortopedi-ve-yumusak-doku",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Ottawa diz kuralı (Stiell 1995)",
+ "summary": [
+  "Ottawa diz kuralı akut diz travmasında gereksiz grafiyi azaltır; duyarlılığı yaklaşık %98-100.",
+  "Bağ yaralanmaları: ön çapraz bağ (Lachman en duyarlı), medial kollateral bağ, menisküs (McMurray, Thessaly).",
+  "Akut hemartroz (2 saat içinde şişlik): ön çapraz bağ yırtığı, osteokondral kırık veya patella çıkığı düşün.",
+  "Diz çıkığı (tibiofemoral) kendiliğinden yerine oturmuş olabilir; popliteal arter yaralanması: ABI < 0,9 ise BT anjiyografi.",
+  "Ekstansör mekanizma (kuadriseps veya patellar tendon) yırtığı: düz bacak kaldırma yapamaz."
+ ],
+ "sections": [
+  {
+   "key": "kural",
+   "title": "Ottawa diz kuralı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ottawadiz",
+     "title": "Ottawa diz kuralı",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş ≥ 55",
+       "points": 1
+      },
+      {
+       "label": "Yalnız patellada hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Fibula başında hassasiyet",
+       "points": 1
+      },
+      {
+       "label": "Dizi 90° bükemiyor",
+       "points": 1
+      },
+      {
+       "label": "Hemen ve acilde 4 adım yük veremiyor (topallayarak da olsa)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Grafi gerekmez",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 5,
+       "label": "Diz grafisi çek",
+       "level": "high"
+      }
+     ],
+     "note": "18 yaş üstü (çocukta da kullanılabilir, 5 yaş üstünde doğrulandı [T]); bilinç bozukluğu, çoklu travma ve 7 günden eski yaralanmada uygulanmaz."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Pittsburgh kuralı alternatiftir: düşme veya künt travma + yaş < 12 veya > 50 ya da 4 adım yürüyememe."
+     ],
+     "refs": [
+      "ottawaknee"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ottawa kuralları acil tıpta kanıta dayalı karar kurallarının öncüsüdür; Ian Stiell'in ekibi bu kurallarla Kanada'da gereksiz grafi sayısını yaklaşık üçte bir azalttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ottawa: 5 madde.",
+      "Hemartroz = ön çapraz bağ?",
+      "Diz çıkığı: ABI.",
+      "Düz bacak kaldırma testi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Segond kırığı (lateral tibia platosu avülsiyonu) ön çapraz bağ yırtığına işaret eder.",
+      "Unhappy triad: ön çapraz bağ, medial kollateral bağ, medial menisküs.",
+      "Tibia platosu kırığı grafide gözden kaçabilir; lipohemartroz (yağ-sıvı seviyesi) eklem içi kırığı gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Akut dizde muayene ağrı nedeniyle sınırlı olabilir; hastaya bir hafta sonra yeniden muayene için kontrol öner.",
+      "Diz çıkığı şüphesinde normal nabız popliteal arter yaralanmasını dışlamaz; ABI ölç."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 yaşında futbolcu, ani dönüş sonrası 'pat' sesi ve 1 saatte belirgin şişlik; 4 adım yürüyebiliyor, kemik hassasiyeti yok, dizi 90° bükebiliyor.",
+     "question": "Grafi gerekli mi?",
+     "answer": "Ottawa negatif: grafi gerekmez. Hemartroz ön çapraz bağ yırtığını düşündürür: buz, kompresyon, ağrı kesici, koltuk değneği, ortopedi kontrolü ve MR."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ottawaknee",
+   "title": "Derivation of a decision rule for the use of radiography in acute knee injuries (Ottawa knee rule)",
+   "authors": "Stiell IG, et al.",
+   "journal": "Ann Emerg Med. 1995;26(4):405-413",
+   "year": 1995,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stiell+Ottawa+knee+rule+derivation+1995"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with knee pain likely of musculoskeletal origin",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Ottawa%20knee%20rule"
+  }
+ ]
+}
