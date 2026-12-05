@@ -1,0 +1,170 @@
+{
+ "id": "bobrek-nakilli-hasta",
+ "title": "Böbrek nakilli hasta",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "KDIGO 2009 + derlemeler",
+ "summary": [
+  "Ateş, kreatinin yükselmesi veya greft bölgesinde ağrı: rejeksiyon, enfeksiyon, obstrüksiyon veya ilaç toksisitesi; nakil merkezine erken haber.",
+  "Bağışıklık baskılayıcı ilaçları kesme; IV gerekiyorsa nakil ekibiyle planla.",
+  "Takrolimus ve siklosporin ile güçlü etkileşimler: makrolidler, azoller, diltiazem/verapamil düzeyi artırır; rifampisin, karbamazepin, fenitoin azaltır.",
+  "Fırsatçı enfeksiyonlar: CMV, PJP, BK virüsü, listeria, tüberküloz; ateş bulgusu baskılanmış olabilir.",
+  "Kronik steroid kullanan hastada stres dozu (hidrokortizon 100 mg IV) düşün; NSAİİ ve nefrotoksik ilaçlardan kaçın."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tetkik ve adım"
+     ],
+     "rows": [
+      [
+       "Kreatinin yüksek",
+       "Greft Doppler USG, idrar, ilaç düzeyi (takrolimus), hacim durumu"
+      ],
+      [
+       "Ateş",
+       "Kültürler, akciğer grafisi, CMV PCR; düşük eşikle geniş spektrum antibiyotik"
+      ],
+      [
+       "İshal",
+       "C. difficile, CMV kolit; mikofenolat yan etkisi"
+      ],
+      [
+       "Görüntüleme",
+       "Greft sağ veya sol iliak fossada; kontrast kararını nefrolojiyle ver"
+      ]
+     ],
+     "refs": [
+      "kdigotx09",
+      "nakil"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Antibiyotik seçerken etkileşim: klaritromisin ve eritromisin yerine azitromisin (daha az etkileşim) tercih edilebilir; florokinolonlar ve beta-laktamlar genellikle güvenli.",
+      "Hiperkalemi ve hipomagnezemi kalsinörin inhibitörleriyle sık."
+     ],
+     "refs": [
+      "nakil"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk başarılı böbrek nakli 1954'te Boston'da tek yumurta ikizleri arasında yapıldı; bağışıklık baskılayıcı ilaçlar olmadan uyumlu olabilmesinin nedeni ikizlerin genetik olarak aynı olmasıydı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Nakil merkezini ara.",
+      "İmmünsüpresanı kesme.",
+      "Takrolimus etkileşimleri.",
+      "Ateş: geniş spektrum."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut rejeksiyon en sık ilk 6 ayda görülür.",
+      "PJP profilaksisi (TMP-SMX) nakil sonrası ilk aylarda rutindir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yeni ilaç başlamadan önce eczacı veya nakil ekibiyle etkileşimi kontrol et.",
+      "Greft üzerinden kan alma ve damar yolu açma (fistül kolunda) yapma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yıl önce böbrek nakli olan, takrolimus kullanan hasta; sinüzit için klaritromisin başlanmış, şimdi tremor ve kreatinin 1,2'den 2,4'e yükselmiş.",
+     "question": "Yaklaşım?",
+     "answer": "Takrolimus toksisitesi (klaritromisin etkileşimi): klaritromisini kes, takrolimus düzeyi, sıvı, K ve Mg, greft Doppler; nakil ekibi ile doz ayarı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kdigotx09",
+   "title": "KDIGO clinical practice guideline for the care of kidney transplant recipients",
+   "authors": "KDIGO",
+   "journal": "Am J Transplant 2009;9 Suppl 3",
+   "year": 2009,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://kdigo.org/guidelines/transplant-recipient/"
+  },
+  {
+   "id": "nakil",
+   "title": "Emergency department care of kidney transplant recipients (review)",
+   "authors": "Unterman S, et al.",
+   "journal": "Ann Emerg Med. 2009;54(6):820-827",
+   "year": 2009,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Unterman+kidney+transplant+recipients+emergency+department"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Kidney transplantation in adults: Overview of care of the adult kidney transplant recipient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=kidney%20transplant%20recipient%20emergency"
+  }
+ ]
+}

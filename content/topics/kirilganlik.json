@@ -1,0 +1,179 @@
+{
+ "id": "kirilganlik",
+ "title": "Kırılganlık",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Klinik Kırılganlık Ölçeği (Rockwood)",
+ "summary": [
+  "Kırılganlık (frailty), yaştan bağımsız olarak fizyolojik rezervin azalmasıdır; küçük bir stres (enfeksiyon, ilaç) büyük işlev kaybına yol açar.",
+  "Klinik Kırılganlık Ölçeği (KKÖ) hastanın 2 hafta önceki durumuna göre 1-9 arasında puanlanır; acilde hızlı ve geçerlidir.",
+  "KKÖ ≥ 5 kırılgan: daha yüksek ölüm, yatış ve komplikasyon riski; tedavi hedefleri hasta ve ailesiyle konuşulmalı.",
+  "Kırılganlık tek başına yoğun bakım veya tedaviyi reddetme nedeni değildir; ortak karar vermenin bir parçasıdır.",
+  "Kırılgan hastada travma ve sepsis bulguları silik olabilir."
+ ],
+ "sections": [
+  {
+   "key": "kko",
+   "title": "Klinik Kırılganlık Ölçeği",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Puan",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "1",
+       "Çok iyi: güçlü, aktif"
+      ],
+      [
+       "2",
+       "İyi: hastalık yok, ara sıra aktif"
+      ],
+      [
+       "3",
+       "İdare ediyor: tıbbi sorunları kontrol altında, düzenli yürüyüş dışında aktif değil"
+      ],
+      [
+       "4",
+       "Çok hafif kırılgan: bağımsız ama belirtiler aktiviteyi sınırlıyor, 'yavaşlamış'"
+      ],
+      [
+       "5",
+       "Hafif kırılgan: alışveriş, ulaşım, ev işlerinde yardım gerekir"
+      ],
+      [
+       "6",
+       "Orta kırılgan: dış aktivitelerde ve ev içinde yardım, banyoda yardım"
+      ],
+      [
+       "7",
+       "Ağır kırılgan: kişisel bakımda tamamen bağımlı (fiziksel veya kognitif), ama stabil"
+      ],
+      [
+       "8",
+       "Çok ağır kırılgan: tamamen bağımlı, yaşamının sonuna yaklaşıyor"
+      ],
+      [
+       "9",
+       "Terminal: beklenen yaşam < 6 ay"
+      ]
+     ],
+     "refs": [
+      "cfs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "KKÖ COVID-19 salgınında yoğun bakım kararlarında yaygın kullanıldı; ancak yazarları, ölçeğin tek başına kaynak ayırma aracı olarak değil, bütüncül değerlendirmenin parçası olarak kullanılması gerektiğini vurguladı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "2 hafta önceki duruma göre puanla.",
+      "≥ 5 kırılgan.",
+      "Hedefleri konuş.",
+      "Bulgular silik olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "KKÖ 65 yaş altında ve stabil engellilerde (ör. serebral palsi) geçerli değildir.",
+      "Kırılgan yaşlıda ateş olmadan sepsis görülebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yakınına 'iki hafta önce neler yapabiliyordu?' diye sor.",
+      "Kırılgan hastada taburculuk öncesi evde destek, düşme riski ve ilaç yönetimini planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "84 yaşında kadın, pnömoni; 2 hafta önce evde yürüteçle dolaşıyor, banyo ve giyinmede kızının yardımına ihtiyaç duyuyormuş.",
+     "question": "KKÖ?",
+     "answer": "KKÖ 6 (orta kırılgan): yatış, deliryum önlemleri, tedavi hedeflerini hasta ve ailesiyle konuş; yoğun bakım kararında bütüncül değerlendirme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cfs",
+   "title": "A global clinical measure of fitness and frailty in elderly people (Clinical Frailty Scale)",
+   "authors": "Rockwood K, et al.",
+   "journal": "CMAJ. 2005;173(5):489-495",
+   "year": 2005,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rockwood+global+clinical+measure+fitness+frailty+elderly+people+CMAJ+2005"
+  },
+  {
+   "id": "geda14",
+   "title": "Geriatric emergency department guidelines (ACEP, AGS, ENA, SAEM)",
+   "authors": "Carpenter CR, et al.",
+   "journal": "Ann Emerg Med. 2014;63(5):e7-e25 / GED 2.0 2024",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=geriatric+emergency+department+guidelines+ACEP+AGS+ENA+SAEM"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Frailty",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=clinical%20frailty%20scale%20emergency"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "geriatrik-deliryum",
+ "title": "Geriatrik deliryum",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE CG103 + 4AT",
+ "summary": [
+  "Yaşlı acil hastalarının yaklaşık %10'unda deliryum vardır ve çoğu gözden kaçar; özellikle hipoaktif tip.",
+  "4AT 2 dakikada yapılan, eğitim gerektirmeyen geçerli bir tarama aracıdır.",
+  "Deliryum bir tıbbi acildir: enfeksiyon, ilaç, metabolik bozukluk, idrar retansiyonu, kabızlık, ağrı, hipoksi, inme gibi nedenleri ara.",
+  "İlaç dışı önlemler önce: gözlük ve işitme cihazı, oryantasyon, aile varlığı, uyku düzeni, hidrasyon, mobilizasyon.",
+  "Antipsikotik yalnız kendine veya başkasına zarar riski veya ağır sıkıntıda, düşük doz ve kısa süre (haloperidol 0,5 mg); benzodiazepin yalnız alkol/benzodiazepin yoksunluğunda."
+ ],
+ "sections": [
+  {
+   "key": "4at",
+   "title": "4AT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "4at",
+     "title": "4AT deliryum taraması",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "uyan",
+       "label": "Uyanıklık (0 normal, 4 belirgin anormal: uykulu veya ajite)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 4,
+       "step": 4
+      },
+      {
+       "id": "amt",
+       "label": "AMT4: yaş, doğum tarihi, yer, yıl (0 hatasız, 1 bir hata, 2 iki veya daha fazla hata)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "dikkat",
+       "label": "Dikkat: ayları geriye sayma (0 ≥ 7 ay doğru, 1 başlar ama < 7, 2 yapamaz)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "akut",
+       "label": "Akut değişiklik veya dalgalanma (0 yok, 4 var)",
+       "unit": "",
+       "default": 4,
+       "min": 0,
+       "max": 4,
+       "step": 4
+      }
+     ],
+     "outputs": [
+      {
+       "label": "4AT",
+       "expr": "uyan + amt + dikkat + akut",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≥ 4: olası deliryum ± kognitif bozukluk; 1-3: olası kognitif bozukluk; 0: deliryum ve ağır kognitif bozukluk olası değil."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden (DELIRIUM)",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "İlaçlar",
+       "Antikolinerjik, benzodiazepin, opioid, steroid"
+      ],
+      [
+       "Elektrolit, endokrin",
+       "Hiponatremi, hipoglisemi, hiperkalsemi"
+      ],
+      [
+       "Düşük oksijen / perfüzyon",
+       "Pnömoni, KY, AKS"
+      ],
+      [
+       "Enfeksiyon",
+       "İdrar, akciğer, deri"
+      ],
+      [
+       "Retansiyon",
+       "İdrar, gaita"
+      ],
+      [
+       "İntrakranial",
+       "İnme, subdural hematom"
+      ],
+      [
+       "Ağrı, uykusuzluk, çevre değişikliği",
+       ""
+      ]
+     ],
+     "refs": [
+      "nicecg103",
+      "4at"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acilde deliryum gelişen yaşlıların 6 aylık ölüm riski deliryumu olmayanların yaklaşık iki katıdır; deliryum, yaşlı beynin 'troponini' gibi kabul edilebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her yaşlıya 4AT.",
+      "Hipoaktif tipi kaçırma.",
+      "Nedeni bul.",
+      "Önce ilaç dışı önlem."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Deliryumun ana özellikleri: akut başlangıç, dalgalanma, dikkat bozukluğu.",
+      "Demans hastalarında deliryum riski yüksektir; ikisi birlikte olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yakınından 'bazal' durumunu öğren: her zaman böyle mi?",
+      "Acil sedyesinde uzun bekleyen yaşlıyı sık değerlendir; bekleme süresi deliryumu artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "86 yaşında kadın, kızına göre 2 gündür 'farklı', uykulu; uyandırılınca cevap veriyor ama yaşını ve yılı bilmiyor, ayları geriye sayamıyor.",
+     "question": "4AT ve yaklaşım?",
+     "answer": "4AT = 4 (uyanıklık) + 2 + 2 + 4 = 12: deliryum. Neden araştırması (idrar, akciğer, glukoz, Na, ilaçlar, retansiyon), ilaç dışı önlemler, yatış."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nicecg103",
+   "title": "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103)",
+   "authors": "NICE",
+   "journal": "2010, güncelleme 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg103"
+  },
+  {
+   "id": "4at",
+   "title": "Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis",
+   "authors": "Tieges Z, et al.",
+   "journal": "Age Ageing. 2021;50(3):733-743",
+   "year": 2021,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tieges+diagnostic+accuracy+4AT+delirium+systematic+review+meta-analysis+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnosis of delirium and confusional states",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=delirium%20older%20adults%20emergency"
+  }
+ ]
+}

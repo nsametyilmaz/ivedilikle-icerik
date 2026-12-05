@@ -1,0 +1,185 @@
+{
+ "id": "lvad-hastasi",
+ "title": "LVAD hastası",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2017 + Long 2019",
+ "summary": [
+  "Sürekli akımlı LVAD'de nabız genellikle alınamaz; KB Doppler ile ölçülür (ilk duyulan ses ≈ ortalama arter basıncı), hedef OAB 70-90 mmHg [T].",
+  "Önce cihazı dinle (uğultu) ve kontrolörün alarmlarına bak; hastanın VAD koordinatörünü ve bakım verenini ara (kart ve çanta yanındadır).",
+  "Yanıtsız hastada: cihaz çalışmıyorsa veya OAB < 50 mmHg ve ETCO₂ < 20 mmHg ise göğüs basısı yap (AHA 2017).",
+  "Sık sorunlar: GİS kanama (AVM, antikoagülasyon), pompa trombozu (hemoliz, LDH yüksek, güç artışı), driveline enfeksiyonu, aritmi, inme, emme olayı (hipovolemi).",
+  "VT/VF çoğu zaman tolere edilebilir; hemodinamiye göre kardiyoversiyon veya defibrilasyon (pedler pompadan uzak) güvenlidir."
+ ],
+ "sections": [
+  {
+   "key": "sorun",
+   "title": "Sorunlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Emme olayı (suction)",
+       "Düşük akım alarmı, hipotansiyon, hipovolemi, aritmi",
+       "Sıvı bolusu, hızı düşürme (koordinatör)"
+      ],
+      [
+       "Pompa trombozu",
+       "Güç artışı, koyu idrar, LDH > 2,5 kat",
+       "Heparin, VAD merkezi"
+      ],
+      [
+       "GİS kanama",
+       "Melena, anemi",
+       "Transfüzyon, antikoagülasyonun koordinatörle ayarı, endoskopi"
+      ],
+      [
+       "Driveline enfeksiyonu",
+       "Çıkış yerinde akıntı, ateş",
+       "Kültür, antibiyotik (stafilokok, psödomonas)"
+      ],
+      [
+       "Sağ kalp yetmezliği",
+       "JVD, ödem, düşük akım",
+       "İnotrop, VAD merkezi"
+      ],
+      [
+       "İnme",
+       "Fokal bulgu",
+       "BT; tromboliz genellikle kontrendike (antikoagülasyon), trombektomi düşünülebilir"
+      ]
+     ],
+     "refs": [
+      "lvadaha17",
+      "lvadrev"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "SpO₂ ve nabız oksimetre nabız olmadığından ölçülemeyebilir; arter kan gazı veya serebral oksimetri.",
+      "Driveline kablosunu ve bataryayı asla ayırma; MR çekilmez."
+     ],
+     "refs": [
+      "lvadrev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sürekli akımlı LVAD'li bir kişinin nabzı alınamaz ve 'kalp sesi' yerine sürekli bir uğultu duyulur; sağlıklı göründükleri halde klasik ölçümlerle 'nabızsız' olabilirler."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Doppler ile OAB.",
+      "Cihazı dinle, koordinatörü ara.",
+      "OAB < 50 + ETCO₂ < 20: CPR.",
+      "Kablo ve bataryaya dokunma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "LVAD hastalarında edinilmiş von Willebrand sendromu GİS kanamaya katkıda bulunur.",
+      "Pompa trombozunun en iyi göstergelerinden biri LDH yüksekliğidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın yanındaki yedek batarya ve kontrolörü acile getirtin.",
+      "Defibrilasyon pedlerini pompadan uzak (ön-arka) yerleştir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "LVAD'li 58 yaşında erkek, baş dönmesi ve melena; Doppler OAB 58 mmHg, kontrolörde düşük akım alarmı, Hb 6,8.",
+     "question": "Yaklaşım?",
+     "answer": "GİS kanama + emme olayı: eritrosit transfüzyonu, sıvı, VAD koordinatörü ile antikoagülasyon kararı, gastroenteroloji (endoskopi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "lvadaha17",
+   "title": "Cardiopulmonary resuscitation in adults and children with mechanical circulatory support: AHA scientific statement",
+   "authors": "Peberdy MA, et al.",
+   "journal": "Circulation. 2017;135(24):e1115-e1134",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Peberdy+cardiopulmonary+resuscitation+mechanical+circulatory+support+scientific+statement+2017"
+  },
+  {
+   "id": "lvadrev",
+   "title": "Left ventricular assist devices: an emergency medicine review",
+   "authors": "Long B, et al.",
+   "journal": "Am J Emerg Med. 2019;37(8):1562-1570",
+   "year": 2019,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Long+left+ventricular+assist+devices+emergency+medicine+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Management of long-term mechanical circulatory support during acute illness",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=LVAD%20emergency"
+  }
+ ]
+}

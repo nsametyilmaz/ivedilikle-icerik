@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 38,
+ "contentVersion": 39,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3488,49 +3488,89 @@
    "id": "dusen-yasli",
    "title": "Düşen yaşlı",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yaşlıda düşme bir tanı değil belirtidir: neden (senkop, aritmi, inme, enfeksiyon, ilaç, hipoglisemi, ortostatik hipotansiyon) ve sonuç (yaralanma) ayrı ayrı araştırılır.",
+   "kind": "topic"
   },
   {
    "id": "geriatrik-deliryum",
    "title": "Geriatrik deliryum",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yaşlı acil hastalarının yaklaşık %10'unda deliryum vardır ve çoğu gözden kaçar; özellikle hipoaktif tip.",
+   "kind": "topic"
   },
   {
    "id": "polifarmasi",
    "title": "Polifarmasi",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yaşlılarda acil başvuruların önemli bir kısmı ilaç yan etkisine bağlıdır: en sık antikoagülanlar, antidiyabetikler (insülin, sülfonilüre), opioidler, antiagregan.",
+   "kind": "topic"
   },
   {
    "id": "kirilganlik",
    "title": "Kırılganlık",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kırılganlık (frailty), yaştan bağımsız olarak fizyolojik rezervin azalmasıdır; küçük bir stres (enfeksiyon, ilaç) büyük işlev kaybına yol açar.",
+   "kind": "topic"
   },
   {
    "id": "palyatif-bakim-ve-son-donem",
    "title": "Palyatif bakım ve son dönem",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Palyatif bakım tedaviyi bırakmak değil, belirtileri kontrol edip hastanın hedeflerine uygun bakım vermektir.",
+   "kind": "topic"
   },
   {
    "id": "bobrek-nakilli-hasta",
    "title": "Böbrek nakilli hasta",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ateş, kreatinin yükselmesi veya greft bölgesinde ağrı: rejeksiyon, enfeksiyon, obstrüksiyon veya ilaç toksisitesi; nakil merkezine erken haber.",
+   "kind": "topic"
   },
   {
    "id": "lvad-hastasi",
    "title": "LVAD hastası",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Sürekli akımlı LVAD'de nabız genellikle alınamaz; KB Doppler ile ölçülür (ilk duyulan ses ≈ ortalama arter basıncı), hedef OAB 70-90 mmHg [T].",
+   "kind": "topic"
   },
   {
    "id": "obez-hasta",
    "title": "Obez hasta",
    "chapter": "geriatri-ve-ozel-gruplar",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Obez hastada havayolu: güç maske ventilasyonu ve hızlı desatürasyon; rampa pozisyonu (kulak tragusu-sternum hizası), baş yukarı, NIV/HFNC ile preoksijenasyon.",
+   "kind": "topic"
   },
   {
    "id": "acil-serviste-analjezi-multimodal",
@@ -4624,6 +4664,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-obez-hasta-v1",
+   "date": "2026-12-05",
+   "topicId": "obez-hasta",
+   "title": "Obez hasta eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-lvad-hastasi-v1",
+   "date": "2026-12-05",
+   "topicId": "lvad-hastasi",
+   "title": "LVAD hastası eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bobrek-nakilli-hasta-v1",
+   "date": "2026-12-05",
+   "topicId": "bobrek-nakilli-hasta",
+   "title": "Böbrek nakilli hasta eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-palyatif-bakim-ve-son-donem-v1",
+   "date": "2026-12-05",
+   "topicId": "palyatif-bakim-ve-son-donem",
+   "title": "Palyatif bakım ve son dönem eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kirilganlik-v1",
+   "date": "2026-12-05",
+   "topicId": "kirilganlik",
+   "title": "Kırılganlık eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-polifarmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "polifarmasi",
+   "title": "Polifarmasi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-geriatrik-deliryum-v1",
+   "date": "2026-12-05",
+   "topicId": "geriatrik-deliryum",
+   "title": "Geriatrik deliryum eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dusen-yasli-v1",
+   "date": "2026-12-05",
+   "topicId": "dusen-yasli",
+   "title": "Düşen yaşlı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-tibbi-acidan-stabil-ilan-etme-v1",
    "date": "2026-12-05",

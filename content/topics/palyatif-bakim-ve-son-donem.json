@@ -1,0 +1,164 @@
+{
+ "id": "palyatif-bakim-ve-son-donem",
+ "title": "Palyatif bakım ve son dönem",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Palyatif bakım tedaviyi bırakmak değil, belirtileri kontrol edip hastanın hedeflerine uygun bakım vermektir.",
+  "Hedef görüşmesi: hasta ne biliyor, ne istiyor, neden korkuyor? Tıbbi gerçekleri sade dille anlat; ortak karar ver.",
+  "Dispne: opioid (morfin) dispneyi güvenle azaltır; fan, pozisyon, hipoksemide O₂.",
+  "Son saatler: hırıltılı solunum (ölüm hırıltısı) için pozisyon ve antikolinerjik; terminal ajitasyonda midazolam.",
+  "Yasal çerçeve ve 'canlandırma yapılmasın' kararları ülkeye göre değişir; kurum politikası ve aile ile birlikte belgelenmiş karar [T]."
+ ],
+ "sections": [
+  {
+   "key": "ilac",
+   "title": "Belirti kontrolü (opioid naif erişkin)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Belirti",
+      "İlaç ve doz"
+     ],
+     "rows": [
+      [
+       "Ağrı / dispne",
+       "Morfin 2,5-5 mg oral veya 1-2,5 mg SC/IV, gerekirse 1-2 saatte bir"
+      ],
+      [
+       "Bulantı",
+       "Haloperidol 0,5-1 mg SC/oral veya metoklopramid 10 mg"
+      ],
+      [
+       "Terminal ajitasyon",
+       "Midazolam 2,5-5 mg SC, gerekirse tekrar"
+      ],
+      [
+       "Ölüm hırıltısı",
+       "Butilskopolamin 20 mg SC veya glikopirolat 0,2 mg SC; pozisyon"
+      ],
+      [
+       "Anksiyete",
+       "Lorazepam 0,5-1 mg dil altı"
+      ]
+     ],
+     "refs": [
+      "palyatif"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Opioid kullanan hastada ani doz için günlük toplam dozun yaklaşık 1/6'sı kullanılır.",
+      "Opioidlerle birlikte laksatif başla.",
+      "Son dönemde oral alım azalması normaldir; agresif IV sıvı ödem ve sekresyonları artırabilir."
+     ],
+     "refs": [
+      "palyatif"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Modern palyatif bakım hareketini 1967'de Londra'da St Christopher's Hospice'i kuran hemşire, sosyal hizmet uzmanı ve hekim Cicely Saunders başlattı; 'toplam ağrı' kavramıyla fiziksel, ruhsal, sosyal ve manevi acıyı birlikte ele aldı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hedefleri sor.",
+      "Morfin dispneyi azaltır.",
+      "Hırıltıya antikolinerjik.",
+      "Kararları belgele."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Uygun dozda opioid son dönem hastada yaşamı kısaltmaz.",
+      "Çift etki ilkesi: amaç belirti kontrolüyse öngörülen yan etki etik olarak kabul edilebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aileye sessiz, özel bir alan sağla; ölüm hırıltısının hastaya acı vermediğini açıkla.",
+      "Hastanın evde bakım ekibine veya palyatif servise erken ulaş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Metastatik akciğer kanserli 74 yaşında erkek, artan nefes darlığı; hasta ve ailesi entübasyon istemediğini belirtiyor, opioid kullanmıyor.",
+     "question": "Yaklaşım?",
+     "answer": "Hedeflere uygun bakım: oturur pozisyon, fan, hipoksemide O₂, morfin 1-2 mg SC/IV, anksiyete için lorazepam; kararları kayda geçir, palyatif ekip."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "palyatif",
+   "title": "Palliative care in the emergency department (review)",
+   "authors": "Lamba S, Quest TE / Wang DH.",
+   "journal": "Ann Emerg Med 2011 / Am J Hosp Palliat Care 2017",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=palliative+care+emergency+department+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Palliative care: Overview of symptoms in advanced illness",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=palliative%20care%20emergency%20department%20dyspnea"
+  }
+ ]
+}

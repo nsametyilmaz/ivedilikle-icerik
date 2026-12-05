@@ -1,0 +1,238 @@
+{
+ "id": "obez-hasta",
+ "title": "Obez hasta",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Janmahasatian 2005 + SOBA/AAGBI 2015",
+ "summary": [
+  "Obez hastada havayolu: güç maske ventilasyonu ve hızlı desatürasyon; rampa pozisyonu (kulak tragusu-sternum hizası), baş yukarı, NIV/HFNC ile preoksijenasyon.",
+  "İlaç dozu: lipofilik ve hidrofilik ilaçlar farklı ağırlık ölçütleri gerektirir (gerçek, ideal, yağsız veya düzeltilmiş ağırlık).",
+  "Fizik muayene ve görüntüleme sınırlı; masa ve cihaz kilo sınırlarını kontrol et.",
+  "Obezite hipoventilasyon sendromunda hiperkapni; yüksek O₂ hiperkapniyi artırabilir, hedef SpO₂ %88-92.",
+  "Basınç yarası, DVT, kompartman ve rabdomiyoliz riski; uygun boy KB manşonu (yanlış yüksek ölçüm)."
+ ],
+ "sections": [
+  {
+   "key": "kilo",
+   "title": "Ağırlık hesapları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "obez",
+     "title": "İdeal, yağsız ve düzeltilmiş ağırlık",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "boy",
+       "label": "Boy",
+       "unit": "cm",
+       "default": 170,
+       "min": 140,
+       "max": 210,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Gerçek ağırlık",
+       "unit": "kg",
+       "default": 130,
+       "min": 40,
+       "max": 300,
+       "step": 1
+      },
+      {
+       "id": "cins",
+       "label": "Cinsiyet (1 erkek, 2 kadın)",
+       "unit": "",
+       "default": 1,
+       "min": 1,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "VKİ",
+       "expr": "kg / pow(boy/100, 2)",
+       "unit": "kg/m²",
+       "decimals": 1
+      },
+      {
+       "label": "İdeal ağırlık (Devine)",
+       "expr": "(cins == 1 ? 50 : 45.5) + 0.91*(boy - 152.4)",
+       "unit": "kg",
+       "decimals": 0
+      },
+      {
+       "label": "Yağsız ağırlık (Janmahasatian)",
+       "expr": "cins == 1 ? 9270*kg / (6680 + 216*kg/pow(boy/100, 2)) : 9270*kg / (8780 + 244*kg/pow(boy/100, 2))",
+       "unit": "kg",
+       "decimals": 0
+      },
+      {
+       "label": "Düzeltilmiş ağırlık",
+       "expr": "((cins == 1 ? 50 : 45.5) + 0.91*(boy - 152.4)) + 0.4*(kg - ((cins == 1 ? 50 : 45.5) + 0.91*(boy - 152.4)))",
+       "unit": "kg",
+       "decimals": 0
+      }
+     ],
+     "note": "Düzeltilmiş ağırlık = ideal + 0,4 × (gerçek − ideal)."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Ağırlık ölçütü"
+     ],
+     "rows": [
+      [
+       "Süksinilkolin",
+       "Gerçek ağırlık"
+      ],
+      [
+       "Roküronyum",
+       "İdeal (veya yağsız) ağırlık"
+      ],
+      [
+       "Propofol (indüksiyon), etomidat, ketamin",
+       "Yağsız ağırlık"
+      ],
+      [
+       "Fentanil, morfin",
+       "Yağsız ağırlık; titre et"
+      ],
+      [
+       "Heparin yükleme",
+       "Gerçek ağırlık (protokol üst sınırıyla)"
+      ],
+      [
+       "Enoksaparin tedavi",
+       "Gerçek ağırlık; anti-Xa izlemi düşün"
+      ],
+      [
+       "Vankomisin yükleme",
+       "Gerçek ağırlık (en çok 3 g)"
+      ],
+      [
+       "Aminoglikozid",
+       "Düzeltilmiş ağırlık"
+      ]
+     ],
+     "refs": [
+      "obezdoz",
+      "obezaw"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yağsız ağırlık gerçek ağırlıkla doğrusal artmaz; çok obez bir kişide gerçek ağırlık iki katına çıksa bile yağsız ağırlık yalnızca biraz artar. Bu yüzden indüksiyon ilaçlarını gerçek ağırlığa göre vermek ciddi hipotansiyon yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Rampa pozisyonu.",
+      "NIV ile preoksijenasyon.",
+      "Doğru ağırlık ölçütü.",
+      "Uygun KB manşonu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Obez hastada fonksiyonel rezidüel kapasite azalır, desatürasyon hızlanır.",
+      "Süksinilkolin gerçek ağırlıkla dozlanır (psödokolinesteraz artışı)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyon öncesi rampa için battaniye veya özel yastık kullan; kulak memesi sternumla aynı hizada olsun.",
+      "Krikotiroid membranı entübasyon öncesi USG ile işaretle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "170 cm, 130 kg erkek, RSI gerekecek.",
+     "question": "Ağırlıklar ve dozlar?",
+     "answer": "İdeal ≈ 66 kg, yağsız ≈ 73 kg. Ketamin 1 mg/kg yağsıza göre ≈ 73 mg, roküronyum 1,2 mg/kg ideale göre ≈ 80 mg (veya süksinilkolin 1,5 mg/kg gerçek ağırlıkla ≈ 195 mg); rampa ve NIV ile preoksijenasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "obezdoz",
+   "title": "Quantification of lean bodyweight / drug dosing in obesity",
+   "authors": "Janmahasatian S, et al. / Erstad BL.",
+   "journal": "Clin Pharmacokinet. 2005;44(10):1051-1065",
+   "year": 2005,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Janmahasatian+quantification+lean+bodyweight+2005"
+  },
+  {
+   "id": "obezaw",
+   "title": "Peri-operative management of the obese surgical patient (Association of Anaesthetists / SOBA)",
+   "authors": "Nightingale CE, et al.",
+   "journal": "Anaesthesia. 2015;70(7):859-876",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nightingale+peri-operative+management+obese+surgical+patient+2015"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency airway management in the morbidly obese patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=obese%20patient%20drug%20dosing"
+  }
+ ]
+}

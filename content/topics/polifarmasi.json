@@ -1,0 +1,194 @@
+{
+ "id": "polifarmasi",
+ "title": "Polifarmasi",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AGS Beers 2023 + STOPP/START v3",
+ "summary": [
+  "Yaşlılarda acil başvuruların önemli bir kısmı ilaç yan etkisine bağlıdır: en sık antikoagülanlar, antidiyabetikler (insülin, sülfonilüre), opioidler, antiagregan.",
+  "Her yaşlıda ilaç listesi: reçeteli, reçetesiz, bitkisel; son değişiklikler.",
+  "Beers ve STOPP ölçütleri potansiyel uygunsuz ilaçları tanımlar.",
+  "Acilde yeni ilaç başlarken etkileşim, böbrek fonksiyonu (kreatinin klirensi) ve düşme riskini düşün.",
+  "'Önce zarar verme': kaçınılması gereken ilaçları başlatma, mümkünse kes veya aile hekimine bildir."
+ ],
+ "sections": [
+  {
+   "key": "beers",
+   "title": "Yaşlıda kaçınılacak sık acil ilaçlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sorun",
+      "Alternatif"
+     ],
+     "rows": [
+      [
+       "Birinci kuşak antihistaminik (difenhidramin, hidroksizin)",
+       "Antikolinerjik, deliryum, düşme",
+       "İkinci kuşak antihistaminik"
+      ],
+      [
+       "Benzodiazepin, Z ilaçları",
+       "Deliryum, düşme, kırık",
+       "Uyku hijyeni; gerekirse düşük doz melatonin"
+      ],
+      [
+       "Kas gevşetici (siklobenzaprin, metokarbamol)",
+       "Sedasyon, antikolinerjik",
+       "Parasetamol, topikal NSAİİ"
+      ],
+      [
+       "NSAİİ (uzun süreli)",
+       "GİS kanama, AKI, KY",
+       "Parasetamol, topikal"
+      ],
+      [
+       "Meperidin (petidin)",
+       "Nörotoksik metabolit",
+       "Diğer opioidler düşük doz"
+      ],
+      [
+       "Sülfonilüre (glibenklamid)",
+       "Uzun hipoglisemi",
+       "DPP-4i, insülin dikkatle"
+      ],
+      [
+       "Metoklopramid",
+       "Ekstrapiramidal",
+       "Ondansetron (QT)"
+      ],
+      [
+       "Nitrofurantoin (KrKl < 30)",
+       "Etkisiz, toksik",
+       "Başka antibiyotik"
+      ]
+     ],
+     "refs": [
+      "beers23",
+      "stopp3"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kreatinin klirensini Cockcroft-Gault ile hesapla; serum kreatinin normal görünse bile yaşlıda klirens düşük olabilir."
+     ],
+     "refs": [
+      "beers23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Beers ölçütlerini 1991'de geriatrist Mark Beers huzurevi sakinleri için hazırladı; bugün dünya çapında en çok kullanılan uygunsuz ilaç listesidir ve her 3-4 yılda bir güncellenir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İlaç listesi.",
+      "Beers ve STOPP.",
+      "KrKl hesapla.",
+      "Antikolinerjikten kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yaşlıda ilaç ilişkili acil başvuruların en sık nedeni varfarin, insülin ve oral antidiyabetiklerdir.",
+      "'Reçete kaskadı': yan etkiyi yeni bir ilaçla tedavi etmek."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastadan ilaç kutularını getirmesini iste; listeler çoğu zaman eksiktir.",
+      "Taburcu reçetesinde yeni ilacın neden başlandığını ve ne kadar süreceğini yaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 yaşında erkek, kaşıntı için hidroksizin başlanmış; 2 gün sonra konfüzyon ve idrar retansiyonu.",
+     "question": "Yaklaşım?",
+     "answer": "Antikolinerjik yan etki (Beers): hidroksizini kes, mesane kateteri, deliryum değerlendirmesi; kaşıntı için ikinci kuşak antihistaminik veya nemlendirici."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "beers23",
+   "title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults",
+   "authors": "2023 AGS Beers Criteria Update Expert Panel",
+   "journal": "J Am Geriatr Soc. 2023;71(7):2052-2081",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=2023+American+Geriatrics+Society+Beers+Criteria+update"
+  },
+  {
+   "id": "stopp3",
+   "title": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+   "authors": "O'Mahony D, et al.",
+   "journal": "Eur Geriatr Med. 2023;14(4):625-632",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=O'Mahony+STOPP+START+version+3+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Drug prescribing for older adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Beers%20criteria%20emergency"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "dusen-yasli",
+ "title": "Düşen yaşlı",
+ "chapter": "geriatri-ve-ozel-gruplar",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Dünya Düşme Rehberi 2022",
+ "summary": [
+  "Yaşlıda düşme bir tanı değil belirtidir: neden (senkop, aritmi, inme, enfeksiyon, ilaç, hipoglisemi, ortostatik hipotansiyon) ve sonuç (yaralanma) ayrı ayrı araştırılır.",
+  "Antikoagülan kullanan yaşlıda düşük enerjili kafa travmasında BT eşiği düşük tutulur.",
+  "Uzun süre yerde kalma: rabdomiyoliz, basınç yarası, hipotermi, dehidratasyon, aspirasyon pnömonisi.",
+  "Ayağa kalkma ve yürüme testi (Timed Up and Go > 12-15 sn) yüksek düşme riskini gösterir.",
+  "Taburculukta düşmeyi artıran ilaçları (benzodiazepin, antipsikotik, antihipertansif, antikolinerjik) gözden geçir, ev güvenliği ve fizyoterapi öner."
+ ],
+ "sections": [
+  {
+   "key": "neden",
+   "title": "Değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Alan",
+      "Kontrol"
+     ],
+     "rows": [
+      [
+       "Olayın kendisi",
+       "Tanıklı mı, bilinç kaybı, prodrom, ne kadar yerde kaldı?"
+      ],
+      [
+       "Kardiyovasküler",
+       "EKG, ortostatik KB, üfürüm (aort darlığı)"
+      ],
+      [
+       "Nörolojik",
+       "Fokal bulgu, yürüyüş, kognisyon, deliryum (4AT)"
+      ],
+      [
+       "İlaçlar",
+       "Yeni başlanan veya doz artırılan, alkol"
+      ],
+      [
+       "Laboratuvar",
+       "Glukoz, elektrolit (Na), hemogram, CK (uzun yatış), böbrek"
+      ],
+      [
+       "Yaralanma",
+       "Kalça, el bileği, kafa, servikal omurga, kotlar"
+      ]
+     ],
+     "refs": [
+      "worldfalls22",
+      "geda14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yaşlıda servikal omurga yaralanması düşük enerjili düşmelerde de olur (özellikle C1-C2); Kanada servikal kuralı 65 yaş üstünü yüksek risk sayar."
+     ],
+     "refs": [
+      "worldfalls22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "65 yaş üstündeki her üç kişiden biri yılda en az bir kez düşer; düşenlerin çoğu düşme korkusu nedeniyle aktivitesini kısıtlar, bu da kas kaybını ve yeni düşmeleri artıran bir kısır döngü yaratır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Düşme bir belirtidir.",
+      "Neden + yaralanma.",
+      "Yerde kalma süresi.",
+      "İlaçları gözden geçir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ortostatik hipotansiyon: ayağa kalkınca 3 dk içinde sistolikte ≥ 20 veya diyastolikte ≥ 10 mmHg düşüş.",
+      "Yaşlıda kot kırığı sayısı arttıkça pnömoni ve ölüm riski artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu etmeden önce hastayı yürüt: yürüyemeyen yaşlıyı eve gönderme.",
+      "Yalnız yaşıyorsa sosyal destek ve acil çağrı cihazı konuş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "82 yaşında, yeni başlanan doksazosin ile tuvalete kalkarken düşmüş; 6 saat yerde kalmış, kafa travması yok, KB yatarken 140/80, ayakta 105/65.",
+     "question": "Yaklaşım?",
+     "answer": "Ortostatik hipotansiyon (ilaç): doksazosini kes veya değiştir; CK, böbrek, elektrolit (uzun yatış), basınç alanları, yaralanma taraması; yürüme değerlendirmesi ve ev desteği."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "worldfalls22",
+   "title": "World guidelines for falls prevention and management for older adults: a global initiative",
+   "authors": "Montero-Odasso M, et al.",
+   "journal": "Age Ageing. 2022;51(9):afac205",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Montero-Odasso+world+guidelines+falls+prevention+management+older+adults+2022"
+  },
+  {
+   "id": "geda14",
+   "title": "Geriatric emergency department guidelines (ACEP, AGS, ENA, SAEM)",
+   "authors": "Carpenter CR, et al.",
+   "journal": "Ann Emerg Med. 2014;63(5):e7-e25 / GED 2.0 2024",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=geriatric+emergency+department+guidelines+ACEP+AGS+ENA+SAEM"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Falls in older persons: Risk factors and patient evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=falls%20elderly%20emergency"
+  }
+ ]
+}
