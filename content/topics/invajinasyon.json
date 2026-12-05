@@ -1,0 +1,162 @@
+{
+ "id": "invajinasyon",
+ "title": "İnvajinasyon",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "6 ay-3 yaş arasında en sık akut obstrüksiyon nedeni; çoğu ileokolik ve idiyopatik (lenfoid hiperplazi).",
+  "Klasik: aralıklı kolik karın ağrısı (bacakları karına çekme), arada sakin dönem, kusma; 'frambuaz jölesi' dışkı geç bulgu.",
+  "Bazen yalnız letarji veya uykuya meyil ile gelir; açıklanamayan letarjik bebekte düşün.",
+  "Tanı: USG (hedef veya 'donut' işareti), duyarlılık ve özgüllük > %95.",
+  "Tedavi: radyolojik (hava veya hidrostatik) lavman redüksiyonu, başarı %80-90; peritonit, perforasyon veya şokta cerrahi."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Stabilizasyon",
+       "Damar yolu, sıvı bolusu, analjezi, NG (kusma varsa)"
+      ],
+      [
+       "Tanı",
+       "USG; düz grafi normal olabilir"
+      ],
+      [
+       "Redüksiyon",
+       "Radyolojide lavman; cerrahi ekip haberdar"
+      ],
+      [
+       "Kontrendikasyon",
+       "Peritonit, serbest hava, şok"
+      ],
+      [
+       "Sonrası",
+       "Tekrar riski %10 (çoğu ilk 24-72 saatte)"
+      ]
+     ],
+     "refs": [
+      "invaj"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "3 aydan küçük veya 5 yaştan büyük çocukta patolojik öncü nokta (Meckel divertikülü, polip, lenfoma, Henoch-Schönlein purpurası) daha olasıdır."
+     ],
+     "refs": [
+      "invaj"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hava lavmanıyla redüksiyon tekniği 1920'lerde Çin'de geliştirildi ve batıda ancak 1980'lerde yaygınlaştı; bugün dünyada en çok kullanılan yöntemlerden biri."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Aralıklı ağrı + sakin dönem.",
+      "Letarjik bebek.",
+      "USG: hedef işareti.",
+      "Lavman redüksiyonu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Klasik üçlü (ağrı, kusma, kanlı dışkı) hastaların yalnız küçük bir kısmında bulunur.",
+      "Rotavirüs aşısı sonrası küçük bir risk artışı bildirilmiştir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Muayene sakin dönemde normal olabilir; ağrı atağını gözlemek için bekle ve tekrar muayene et.",
+      "POCUS ile hedef işaretini acilde görmek tanıyı hızlandırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "10 aylık bebek, 15-20 dakikada bir ağlama atakları, arada uykulu, 3 kez kusma; sağ üst kadranda sosis benzeri kitle.",
+     "question": "Yaklaşım?",
+     "answer": "İnvajinasyon: damar yolu ve sıvı, analjezi, USG (hedef işareti), cerrahi ekip bilgilendirilerek radyolojik hava lavmanı redüksiyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "invaj",
+   "title": "Intussusception: an update / pediatric intussusception review",
+   "authors": "Applegate KE, et al. / Marsicovetere P, et al.",
+   "journal": "Pediatr Radiol 2009 / J Pediatr Health Care 2017",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pediatric+intussusception+diagnosis+management+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Intussusception in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=intussusception"
+  }
+ ]
+}

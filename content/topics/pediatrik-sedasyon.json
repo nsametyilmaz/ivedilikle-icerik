@@ -1,0 +1,191 @@
+{
+ "id": "pediatrik-sedasyon",
+ "title": "Pediatrik sedasyon",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAP/AAPD 2019 + ACEP 2014",
+ "summary": [
+  "Önce ilaçsız yöntemler ve analjezi: ebeveyn varlığı, dikkat dağıtma, lokal anestezi, intranazal fentanil.",
+  "Ketamin acilde çocuk sedasyonunda en sık ve güvenli seçenektir: IV 1-1,5 mg/kg, IM 4-5 mg/kg; havayolu refleksleri ve solunum korunur.",
+  "Açlık süresi sedasyonu geciktirmek için tek başına neden değildir (ACEP); aspirasyon riski çok düşüktür.",
+  "Hazırlık: monitör (SpO₂, kapnografi), yaşa uygun havayolu malzemesi, aspiratör, oksijen, deneyimli ikinci kişi.",
+  "Taburculuk: başlangıç bilinç düzeyine dönüş, yardımsız oturma (yaşa uygun), sıvı alabilme."
+ ],
+ "sections": [
+  {
+   "key": "ilac",
+   "title": "İlaçlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Ketamin IV",
+       "1-1,5 mg/kg, gerekirse 0,5 mg/kg ek",
+       "Kusma (%10), laringospazm (nadir), çıkış ajitasyonu"
+      ],
+      [
+       "Ketamin IM",
+       "4-5 mg/kg",
+       "Damar yolu yokken"
+      ],
+      [
+       "Midazolam intranazal",
+       "0,2-0,3 mg/kg (en çok 10 mg)",
+       "Anksiyoliz, kısa işlemler"
+      ],
+      [
+       "Fentanil intranazal",
+       "1,5 µg/kg (en çok 100 µg)",
+       "Analjezi (kırık, yanık)"
+      ],
+      [
+       "Propofol",
+       "1 mg/kg, sonra 0,5 mg/kg",
+       "Analjezi yok; hipotansiyon, apne"
+      ],
+      [
+       "Ketofol",
+       "Ketamin + propofol 0,5 + 0,5 mg/kg",
+       "Daha az kusma"
+      ],
+      [
+       "Azot protoksit (%50-70)",
+       "İnhaler",
+       "Kısa işlemler, > 4 yaş"
+      ]
+     ],
+     "refs": [
+      "aapsed19",
+      "acepsed14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ketamin kontrendikasyonları: 3 aydan küçük (göreceli), aktif solunum yolu enfeksiyonu (laringospazm), psikoz, ağır kardiyovasküler hastalık.",
+      "Laringospazm: çene itme, larenks çentiğine bası (Larson noktası), pozitif basınçlı O₂; düzelmezse düşük doz süksinilkolin.",
+      "Ondansetron ketamin ilişkili kusmayı azaltır."
+     ],
+     "refs": [
+      "aapsed19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketamin 1960'larda Vietnam savaşında sahada kullanılan bir anestezik olarak yaygınlaştı; çocuklarda halüsinasyon ve kabus gibi çıkış reaksiyonları erişkinlere göre çok daha azdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce analjezi.",
+      "Ketamin IV 1-1,5, IM 4-5 mg/kg.",
+      "Kapnografi.",
+      "Açlık kural değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ketamin disosiyatif bir ajandır; nistagmus normaldir.",
+      "Sedasyon derinlikleri: minimal, orta, derin, genel anestezi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İntranazal ilaçlar için atomizer kullan, iki burun deliğine böl; damar yolu gerekmeden hızlı etki.",
+      "Sedasyon öncesi ebeveyne kusma ve çıkış ajitasyonu olasılığını anlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "5 yaşında, 18 kg, alında 4 cm kesi; çok huzursuz, damar yolu yok.",
+     "question": "Seçenek?",
+     "answer": "Ketamin IM 4-5 mg/kg (72-90 mg) veya intranazal midazolam 0,3 mg/kg (5,4 mg) + lokal anestezi; monitör, havayolu malzemesi hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aapsed19",
+   "title": "Guidelines for monitoring and management of pediatric patients before, during, and after sedation: update 2019",
+   "authors": "Coté CJ, Wilson S; AAP, AAPD",
+   "journal": "Pediatrics. 2019;143(6):e20191000",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cote+Wilson+guidelines+monitoring+management+pediatric+sedation+2019"
+  },
+  {
+   "id": "acepsed14",
+   "title": "Clinical policy: procedural sedation and analgesia in the emergency department",
+   "authors": "Godwin SA, et al. (ACEP)",
+   "journal": "Ann Emerg Med. 2014;63(2):247-258",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Godwin+ACEP+clinical+policy+procedural+sedation+analgesia+emergency+department+2014"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Procedural sedation in children: Selection of medications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20procedural%20sedation%20ketamine"
+  }
+ ]
+}

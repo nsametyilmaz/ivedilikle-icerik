@@ -1,0 +1,223 @@
+{
+ "id": "pediatrik-bls-als",
+ "title": "Pediatrik BLS/ALS",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 Pediatrik Yaşam Desteği",
+ "summary": [
+  "Çocukta arrest çoğunlukla hipoksik veya dolaşım yetmezliği kökenlidir; solunum ve dolaşımı erken tanı ve destek en önemli adımdır.",
+  "BLS: 5 kurtarıcı solukla başla, sonra 15:2 (tek kurtarıcı sağlık çalışanı da 15:2 kullanabilir); bası derinliği göğsün 1/3'ü (bebekte ≈ 4 cm, çocukta ≈ 5 cm), hız 100-120/dk.",
+  "Adrenalin 10 µg/kg IV/IO (en çok 1 mg), 3-5 dakikada bir; şok edilemeyen ritimde en kısa sürede.",
+  "Şok edilebilen ritim: 4 J/kg; 3. ve 5. şoktan sonra amiodaron 5 mg/kg (en çok 300 mg).",
+  "Geri döndürülebilir nedenler (4H-4T); çocukta hipoksi ve hipovolemi en sık."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Arrest dozları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "pals",
+     "title": "Pediatrik arrest dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 3,
+       "max": 80,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Adrenalin (10 µg/kg, en çok 1 mg)",
+       "expr": "min(0.01*kg, 1)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Adrenalin 0,1 mg/mL hacmi",
+       "expr": "min(0.01*kg, 1)*10",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "Defibrilasyon 4 J/kg",
+       "expr": "4*kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "Amiodaron 5 mg/kg (en çok 300 mg)",
+       "expr": "min(5*kg, 300)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "SF bolusu 10 mL/kg",
+       "expr": "10*kg",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "%10 dekstroz 2 mL/kg",
+       "expr": "2*kg",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Adrenalin 1 mg/mL ampul 9 mL SF ile 10 mL'ye sulandırılırsa 0,1 mg/mL olur. Defibrilasyonda üst sınır erişkin dozudur [T]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Bası tekniği",
+      "Derinlik"
+     ],
+     "rows": [
+      [
+       "Bebek (< 1 yaş)",
+       "İki başparmak sarma tekniği (iki kişi) veya iki parmak",
+       "≈ 4 cm"
+      ],
+      [
+       "Çocuk",
+       "Tek veya iki el",
+       "≈ 5 cm"
+      ],
+      [
+       "Ergen",
+       "İki el",
+       "5-6 cm"
+      ]
+     ],
+     "refs": [
+      "erc25pls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "periarrest",
+   "title": "Arrest öncesi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bradikardi < 60/dk + kötü perfüzyon: önce oksijenasyon ve ventilasyon, düzelmezse bası ve adrenalin.",
+      "SVT: stabilde vagal manevra, adenozin 0,1 mg/kg hızlı bolus (en çok 6 mg), ikinci doz 0,2 mg/kg (en çok 12 mg); instabilde senkronize kardiyoversiyon 1 J/kg, sonra 2 J/kg.",
+      "Şokta sıvı bolusu 10 mL/kg, her bolustan sonra yeniden değerlendir."
+     ],
+     "refs": [
+      "erc25pls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocuklarda hastane dışı arrestlerin çoğu evde ve uyku sırasında görülür; bebeklerde ani beklenmedik ölüm en sık nedendir. Hastane içinde ise arrestlerin çoğundan önce saatler süren solunum veya dolaşım bozulması vardır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "5 kurtarıcı soluk, 15:2.",
+      "Adrenalin 10 µg/kg.",
+      "4 J/kg.",
+      "Amiodaron 5 mg/kg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Çocukta en sık arrest ritmi asistoli veya nabızsız elektriksel aktivitedir.",
+      "Bebekte nabız brakiyal, çocukta karotis veya femoral arterden alınır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Arrest geldiğinde ilk iş kiloyu tahmin et ve dozları bir kâğıda veya tahtaya yaz; bant veya bu hesaplayıcıyı kullan.",
+      "İO yolu bebekte ve çocukta 60 saniye içinde damar yolu açılamazsa hemen tercih edilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4 yaşında, tahmini 16 kg çocuk havuzdan çıkarılmış; nabız yok, monitörde asistoli.",
+     "question": "Dozlar?",
+     "answer": "5 kurtarıcı soluk, 15:2 CPR, İO yol, adrenalin 0,16 mg (0,1 mg/mL'den 1,6 mL) 3-5 dakikada bir; hipoksi ve hipotermi düzeltilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25pls",
+   "title": "European Resuscitation Council Guidelines 2025: Paediatric Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cprguidelines.eu/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pediatric advanced life support (PALS)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20cardiac%20arrest"
+  }
+ ]
+}

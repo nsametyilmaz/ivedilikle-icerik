@@ -1,0 +1,171 @@
+{
+ "id": "bronsiyolit",
+ "title": "Bronşiyolit",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAP 2014 + NICE NG9",
+ "summary": [
+  "2 yaş altında (en sık 2-6 ay) viral alt solunum yolu enfeksiyonu; en sık RSV. Burun akıntısı, öksürük, sonra hışıltı, raller, çekilme.",
+  "Tanı kliniktir; rutin akciğer grafisi, kan tetkiki ve viral test gerekmez.",
+  "Tedavi destekleyicidir: burun aspirasyonu, beslenme ve sıvı desteği, gerekirse oksijen (SpO₂ < %90-92).",
+  "Salbutamol, adrenalin, steroid, antibiyotik ve göğüs fizyoterapisi rutin önerilmez.",
+  "Ağır vakada yüksek akımlı nazal kanül (HFNC) veya CPAP; apne özellikle prematüre ve < 2 aylık bebekte."
+ ],
+ "sections": [
+  {
+   "key": "yatis",
+   "title": "Yatış ve risk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yatış düşündüren",
+      "Ciddi hastalık riski"
+     ],
+     "rows": [
+      [
+       "SpO₂ sürekli < %90-92",
+       "Prematürite (< 35 hafta)"
+      ],
+      [
+       "Solunum sayısı > 60-70/dk, belirgin çekilme, inleme",
+       "< 3 aylık"
+      ],
+      [
+       "Beslenmenin < %50-75'e düşmesi, dehidratasyon",
+       "Hemodinamik anlamlı konjenital kalp hastalığı"
+      ],
+      [
+       "Apne",
+       "Kronik akciğer hastalığı, immün yetmezlik, nöromüsküler hastalık"
+      ]
+     ],
+     "refs": [
+      "aapbronch14",
+      "niceng9"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Beslenemeyen bebekte nazogastrik veya IV sıvı (izotonik).",
+      "Hipertonik salin yalnız yatan hastada ve yatış süresini kısaltmak için düşünülebilir [T].",
+      "Hastalık 3-5. günde en ağır olur; öksürük 3-4 hafta sürebilir."
+     ],
+     "refs": [
+      "aapbronch14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yeni uzun etkili monoklonal antikor nirsevimab ve gebelikte uygulanan RSV aşısı, uygulandıkları ülkelerde bebeklerde RSV'ye bağlı yatışları belirgin azalttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Klinik tanı.",
+      "Destek tedavisi.",
+      "Bronkodilatör ve steroid rutin değil.",
+      "Apneye dikkat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık etken RSV.",
+      "Bronşiyolitte rutin akciğer grafisi gereksiz antibiyotik kullanımını artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Muayeneden önce burnu aspire et; çekilme ve SpO₂ çoğu zaman belirgin düzelir.",
+      "Aileye 3-5. günde kötüleşebileceğini ve dönüş belirtilerini (beslenememe, apne, çekilme) anlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 aylık bebek, 3 gündür burun akıntısı ve öksürük; solunum sayısı 64, subkostal çekilme, SpO₂ %89, beslenmesi yarıya inmiş.",
+     "question": "Yaklaşım?",
+     "answer": "Orta-ağır bronşiyolit: burun aspirasyonu, O₂ (gerekirse HFNC), NG veya IV sıvı, yatış ve apne izlemi; salbutamol ve steroid rutin değil."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aapbronch14",
+   "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis",
+   "authors": "Ralston SL, et al.",
+   "journal": "Pediatrics. 2014;134(5):e1474-e1502",
+   "year": 2014,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ralston+bronchiolitis+clinical+practice+guideline+Pediatrics+2014"
+  },
+  {
+   "id": "niceng9",
+   "title": "Bronchiolitis in children: diagnosis and management (NG9)",
+   "authors": "NICE",
+   "journal": "2015, güncelleme 2021",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng9"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Bronchiolitis in infants and children: Treatment, outcome, and prevention",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=bronchiolitis%20treatment"
+  }
+ ]
+}

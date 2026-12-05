@@ -1,0 +1,305 @@
+{
+ "id": "pediatrik-ilac-dozlari",
+ "title": "Pediatrik ilaç dozları",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 + APLS + ilaç kartları",
+ "summary": [
+  "Gerçek kilo bilinmiyorsa uzunluğa dayalı bant veya yaş formülü kullan; formül tahminleri bant kadar doğru değildir.",
+  "Her dozu iki kez kontrol et; çocuk dozları erişkin üst sınırını geçmemelidir.",
+  "Dozları mL olarak yaz ve sözel siparişte tekrar ettir (kapalı döngü iletişim).",
+  "Resüsitasyon dozları için Pediatrik BLS/ALS konusundaki hesaplayıcıyı da kullan.",
+  "İlaçlar sekmesinde her ilacın ayrıntılı kartı (doz, kontrendikasyon, etkileşim) vardır."
+ ],
+ "sections": [
+  {
+   "key": "kilo",
+   "title": "Kilo ve ekipman",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "pedkilo",
+     "title": "Yaşa göre kilo ve endotrakeal tüp",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 4,
+       "min": 1,
+       "max": 12,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Tahmini kilo (APLS)",
+       "expr": "yas <= 5 ? 2*yas + 8 : 3*yas + 7",
+       "unit": "kg",
+       "decimals": 0
+      },
+      {
+       "label": "Kaflı tüp iç çapı (yaş/4 + 3,5)",
+       "expr": "yas/4 + 3.5",
+       "unit": "mm",
+       "decimals": 1
+      },
+      {
+       "label": "Oral tüp derinliği (yaş/2 + 12)",
+       "expr": "yas/2 + 12",
+       "unit": "cm",
+       "decimals": 1
+      }
+     ],
+     "note": "1 yaş altında kilo ≈ (ay/2) + 4. Kaflı tüp, kafsızdan 0,5 mm küçük seçilir; yanında yarım boy küçük ve büyük tüp hazır tut."
+    }
+   ]
+  },
+  {
+   "key": "doz",
+   "title": "Sık acil dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "peddoz",
+     "title": "Sık kullanılan pediatrik dozlar",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 15,
+       "min": 2,
+       "max": 80,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Parasetamol 15 mg/kg (en çok 1 g)",
+       "expr": "min(15*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "İbuprofen 10 mg/kg (en çok 400 mg)",
+       "expr": "min(10*kg, 400)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Adrenalin IM anafilaksi 0,01 mg/kg (en çok 0,5 mg)",
+       "expr": "min(0.01*kg, 0.5)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Midazolam bukkal/IN 0,3 mg/kg (en çok 10 mg)",
+       "expr": "min(0.3*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Lorazepam IV 0,1 mg/kg (en çok 4 mg)",
+       "expr": "min(0.1*kg, 4)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Levetirasetam 60 mg/kg (en çok 4500 mg)",
+       "expr": "min(60*kg, 4500)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Ketamin IV 1-2 mg/kg (üst)",
+       "expr": "2*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Roküronyum 1 mg/kg",
+       "expr": "kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Seftriakson 50 mg/kg (en çok 2 g; menenjitte 100 mg/kg, en çok 4 g/gün)",
+       "expr": "min(50*kg, 2000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Deksametazon krup 0,6 mg/kg (en çok 16 mg)",
+       "expr": "min(0.6*kg, 16)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Ondansetron 0,15 mg/kg (en çok 8 mg)",
+       "expr": "min(0.15*kg, 8)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Salbutamol nebül",
+       "expr": "kg < 20 ? 2.5 : 5",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Dozlar tipik acil dozlarıdır; böbrek yetmezliği, yenidoğan ve özel durumlarda ilgili ilaç kartını ve kaynağı kontrol et [T]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İlaç ve doz"
+     ],
+     "rows": [
+      [
+       "Anafilaksi",
+       "Adrenalin IM 0,01 mg/kg (1 mg/mL), en çok 0,5 mg; 5 dk'da tekrar"
+      ],
+      [
+       "Status epileptikus",
+       "Midazolam bukkal 0,3 mg/kg veya IV lorazepam 0,1 mg/kg; sonra levetirasetam 60 mg/kg"
+      ],
+      [
+       "Hipoglisemi",
+       "%10 dekstroz 2 mL/kg"
+      ],
+      [
+       "Hiperkalemi",
+       "Kalsiyum glukonat %10 0,5 mL/kg (en çok 20 mL); salbutamol; insülin 0,1 U/kg + dekstroz"
+      ],
+      [
+       "SVT",
+       "Adenozin 0,1 mg/kg (en çok 6 mg), sonra 0,2 mg/kg (en çok 12 mg)"
+      ],
+      [
+       "Opioid zehirlenmesi",
+       "Nalokson 0,1 mg/kg (en çok 2 mg); bağımlı ergende düşük dozla başla"
+      ]
+     ],
+     "refs": [
+      "erc25pls",
+      "apls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Broselow bandı 1985'te iki acil hekimi tarafından geliştirildi; çocuğun boyu üzerinden kilo tahmini yaparak renk kodlu bölgelerde ilaç dozlarını ve ekipman boylarını tek bakışta gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kilo: 2 × yaş + 8 (1-5), 3 × yaş + 7 (6-12).",
+      "Tüp: yaş/4 + 3,5.",
+      "Erişkin dozunu aşma.",
+      "Çift kontrol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Çocuklarda en sık ilaç hatası 10 kat doz hatasıdır (ondalık nokta).",
+      "Adrenalin IM anafilakside uyluk ön-dış yüzüne yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ondalık sayılarda başa sıfır koy (0,5 mg), sona sıfır koyma (5,0 değil 5).",
+      "Ailenin bildiği güncel kiloyu sor; çoğu zaman en doğru bilgidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 yaşında, kilo bilinmiyor, anafilaksi.",
+     "question": "Doz?",
+     "answer": "Tahmini kilo 3 × 6 + 7 = 25 kg; adrenalin IM 0,25 mg (1 mg/mL'den 0,25 mL) uyluk dış yüzüne, 5 dakikada yanıt yoksa tekrar."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25pls",
+   "title": "European Resuscitation Council Guidelines 2025: Paediatric Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cprguidelines.eu/"
+  },
+  {
+   "id": "apls",
+   "title": "Advanced Paediatric Life Support (APLS) ağırlık tahmini formülleri",
+   "authors": "Advanced Life Support Group",
+   "journal": "7. baskı, 2023",
+   "year": 2023,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.alsg.org/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Pediatric advanced life support (PALS)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20drug%20dosing%20emergency"
+  }
+ ]
+}

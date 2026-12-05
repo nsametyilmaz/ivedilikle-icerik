@@ -1,0 +1,180 @@
+{
+ "id": "neonatal-resusitasyon",
+ "title": "Neonatal resüsitasyon",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 Yenidoğan Yaşam Desteği",
+ "summary": [
+  "Yenidoğanların çoğu yalnız kurulanma, ısıtma ve uyarılmayla solumaya başlar; az bir kısmı ventilasyon, çok azı göğüs basısı gerektirir.",
+  "İyi durumdaki bebekte kordon klempini en az 60 saniye geciktir.",
+  "Solumuyorsa: hava yolunu aç, 5 şişirme solunumu (2-3 sn, term bebekte 30 cmH₂O), sonra 30/dk ventilasyon. Göğüs kalkmıyorsa önce maskeyi ve pozisyonu düzelt.",
+  "Etkin ventilasyona rağmen 30 saniye sonra kalp hızı < 60/dk ise 3:1 göğüs basısı ve %100 oksijen.",
+  "Adrenalin IV/UVK 20 µg/kg (10-30 µg/kg); sıvı 10 mL/kg; glukoz."
+ ],
+ "sections": [
+  {
+   "key": "spo2",
+   "title": "Hedefler ve oksijen",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Zaman",
+      "Kabul edilebilir preduktal SpO₂ (sağ el)"
+     ],
+     "rows": [
+      [
+       "2 dk",
+       "%65"
+      ],
+      [
+       "5 dk",
+       "%85"
+      ],
+      [
+       "10 dk",
+       "%90"
+      ]
+     ],
+     "refs": [
+      "erc25nls"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Gebelik haftası",
+      "Başlangıç O₂"
+     ],
+     "rows": [
+      [
+       "≥ 32 hafta",
+       "%21 (oda havası)"
+      ],
+      [
+       "28-31 hafta",
+       "%21-30"
+      ],
+      [
+       "< 28 hafta",
+       "%30"
+      ]
+     ],
+     "refs": [
+      "erc25nls"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kalp hızını göğüs dinleme veya EKG ile değerlendir; EKG nabız oksimetreden daha hızlı ve doğrudur.",
+      "Mekonyumlu ve canlı olmayan bebekte rutin trakeal aspirasyon önerilmez; havayolu tıkanıklığı varsa aspirasyon.",
+      "Prematürede (< 32 hafta) kurulamadan plastik torba veya sargı, ısıtıcı; ısıyı 36,5-37,5 °C tut."
+     ],
+     "refs": [
+      "erc25nls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yenidoğan resüsitasyonunda en sık yapılan hata etkisiz ventilasyondur: göğüs kalkmadan göğüs basısına geçmek yararsızdır. Kılavuzun neredeyse tamamı 'önce akciğerleri havalandır' fikrine dayanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kurula, ısıt, uyar.",
+      "5 şişirme solunumu.",
+      "KH < 60: 3:1 bası.",
+      "Adrenalin 20 µg/kg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yenidoğanda bası-ventilasyon oranı 3:1'dir (dakikada 90 bası, 30 soluk).",
+      "Göbek ven kateteri yenidoğanda en hızlı damar yoludur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Doğum öncesi ekibi ve malzemeyi kontrol et: ısıtıcı, havlu, uygun boy maske, aspiratör, nabız oksimetre.",
+      "Acilde doğumda bebek iyi görünse bile ısı kaybını önle; hipotermi yenidoğan için ciddi risktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Acilde doğan term bebek, kurulanıp uyarılmasına rağmen solumuyor, kalp hızı 80/dk.",
+     "question": "Yaklaşım?",
+     "answer": "Havayolunu aç, 5 şişirme solunumu (oda havası), göğüs kalkışını kontrol et, 30/dk ventilasyon; 30 sn sonra kalp hızını değerlendir; < 60 ise 3:1 bası ve %100 O₂."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25nls",
+   "title": "European Resuscitation Council Guidelines 2025: Newborn Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cprguidelines.eu/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Neonatal resuscitation in the delivery room",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=neonatal%20resuscitation"
+  }
+ ]
+}

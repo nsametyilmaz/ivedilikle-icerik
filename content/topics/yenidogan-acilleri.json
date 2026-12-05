@@ -1,0 +1,189 @@
+{
+ "id": "yenidogan-acilleri",
+ "title": "Yenidoğan acilleri",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "THE MISFITS + AAP 2022 bilirubin",
+ "summary": [
+  "Ağır hasta yenidoğanda ayırıcı tanı için 'THE MISFITS': Travma (istismar), Heart (kalp), Endokrin, Metabolik, Inborn errors (doğumsal metabolik), Sepsis, Formül hataları, Intestinal felaketler, Toksinler, Seizure (nöbet).",
+  "Sepsis şüphesinde beklemeden ampisilin + gentamisin (veya sefotaksim/seftazidim) ± asiklovir.",
+  "Duktusa bağımlı kalp hastalığı (ilk 2 hafta, siyanoz veya şok, kalp yetmezliği): prostaglandin E1 infüzyonu; apne riski.",
+  "Hipoglisemi: %10 dekstroz 2 mL/kg; konjenital adrenal hiperplazide (tuz kaybı) hidrokortizon.",
+  "İlk 24 saatte sarılık her zaman patolojiktir; bilirubin eşikleri gebelik haftası ve risk faktörlerine göre (AAP 2022)."
+ ],
+ "sections": [
+  {
+   "key": "misfits",
+   "title": "Hızlı yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "İlk tedavi"
+     ],
+     "rows": [
+      [
+       "Sepsis",
+       "Ateş veya hipotermi, beslenememe, letarji",
+       "Ampisilin 50 mg/kg + gentamisin 4-5 mg/kg; HSV şüphesinde asiklovir 20 mg/kg"
+      ],
+      [
+       "Duktusa bağımlı kalp",
+       "Hiperoksi testine yanıtsız siyanoz, femoral nabız zayıf, şok",
+       "Alprostadil (PGE1) 0,05-0,1 µg/kg/dk [T]; apneye hazırlık"
+      ],
+      [
+       "Hipoglisemi",
+       "Titreme, letarji, nöbet",
+       "%10 dekstroz 2 mL/kg"
+      ],
+      [
+       "KAH (tuz kaybı)",
+       "Kusma, şok, hiponatremi, hiperkalemi, belirsiz genitalya",
+       "SF, hidrokortizon 25-50 mg/m² (≈ 12,5-25 mg)"
+      ],
+      [
+       "Doğumsal metabolik hastalık",
+       "Hiperamonyemi, asidoz, ketonüri, açıklanamayan ensefalopati",
+       "Beslenmeyi kes, %10 dekstroz, metabolik merkez"
+      ],
+      [
+       "Malrotasyon-volvulus",
+       "Safralı kusma",
+       "NG, sıvı, acil cerrahi"
+      ],
+      [
+       "Nekrotizan enterokolit",
+       "Prematüre, distansiyon, kanlı dışkı",
+       "NG, antibiyotik, cerrahi"
+      ]
+     ],
+     "refs": [
+      "misfits"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bilirubin: yenidoğan sarılığında fototerapi eşiğini AAP 2022 eğrilerinden belirle; ilk 24 saatte sarılık, hızlı artış veya nörolojik bulguda acil.",
+      "Akut bilirubin ensefalopatisi: letarji, hipotoni, tiz ağlama, opistotonus: acil kan değişimi."
+     ],
+     "refs": [
+      "aapbili22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fototerapi, 1950'lerde İngiltere'de bir hemşirenin güneş ışığı alan pencere kenarındaki bebeklerin sarılığının azaldığını fark etmesiyle keşfedildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "THE MISFITS.",
+      "Sepsis: ampisilin + gentamisin.",
+      "Siyanoz + şok: PGE1.",
+      "Safralı kusma: volvulus."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yenidoğanda siyanoz + şok + ilk 2 hafta: duktus kapanması ile ortaya çıkan kalp hastalığı (sol kalp tıkanıklığı, ör. hipoplastik sol kalp, koarktasyon).",
+      "Fizyolojik sarılık ilk 24 saatten sonra başlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağır hasta yenidoğanda kan şekerine ilk dakikalarda bak.",
+      "Annenin gebelik ve doğum bilgilerini (GBS, uzun süren membran rüptürü, HSV) sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "10 günlük bebek, beslenememe ve gri renk; femoral nabızlar zayıf, karaciğer büyük, SpO₂ ölçülemiyor.",
+     "question": "Yaklaşım?",
+     "answer": "Duktusa bağımlı sol kalp tıkanıklığı şüphesi (ör. koarktasyon): PGE1 infüzyonu, havayolu hazırlığı (apne), sepsis tetkiki ve antibiyotik, kan şekeri, çocuk kardiyolojisi ve EKO."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "misfits",
+   "title": "The critically ill infant: THE MISFITS mnemonic (derleme)",
+   "authors": "Brousseau T, Sharieff GQ.",
+   "journal": "Pediatr Emerg Care. 2006 / Emerg Med Clin North Am",
+   "year": 2006,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Brousseau+Sharieff+newborn+emergencies+first+30+days"
+  },
+  {
+   "id": "aapbili22",
+   "title": "Clinical practice guideline revision: management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation",
+   "authors": "Kemper AR, et al.",
+   "journal": "Pediatrics. 2022;150(3):e2022058859",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kemper+hyperbilirubinemia+newborn+35+weeks+guideline+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the ill-appearing infant (younger than 90 days of age)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=neonatal%20emergencies"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "pediatrik-astim",
+ "title": "Pediatrik astım atağı",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "GINA 2025 + PRAM skoru",
+ "summary": [
+  "Şiddeti değerlendir (PRAM skoru, SpO₂, konuşma, bilinç); 'sessiz akciğer' ağır atak bulgusudur.",
+  "Salbutamol ölçülü doz inhaler + aralık odası (spacer), nebülizer kadar etkilidir: ilk saatte 20 dakikada bir.",
+  "Orta-ağır atakta ipratropium (ilk saatte 3 doz) ve erken sistemik steroid.",
+  "Ağır ve yanıtsız atakta IV magnezyum sülfat 40-50 mg/kg (en çok 2 g) 20 dakikada.",
+  "SpO₂ hedefi %94-98. Kan gazında normal veya yüksek pCO₂ yorgunluğu gösterir."
+ ],
+ "sections": [
+  {
+   "key": "pram",
+   "title": "PRAM skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "pram",
+     "title": "PRAM (Pediatrik Solunum Değerlendirme Ölçeği)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "sat",
+       "label": "SpO₂ (0: ≥ %95, 1: %92-94, 2: < %92)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "supra",
+       "label": "Suprasternal çekilme (0 yok, 2 var)",
+       "unit": "",
+       "default": 2,
+       "min": 0,
+       "max": 2,
+       "step": 2
+      },
+      {
+       "id": "skalen",
+       "label": "Skalen kas kasılması (0 yok, 2 var)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 2
+      },
+      {
+       "id": "hava",
+       "label": "Hava girişi (0 normal, 1 bazallerde azalmış, 2 yaygın azalmış, 3 yok/minimal)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "wh",
+       "label": "Hışıltı (0 yok, 1 yalnız ekspiratuvar, 2 insp + eksp, 3 stetoskopsuz duyulur veya sessiz akciğer)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "PRAM",
+       "expr": "sat + supra + skalen + hava + wh",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "0-3 hafif, 4-7 orta, 8-12 ağır."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Salbutamol MDI + spacer (100 µg/puf)",
+       "≤ 6 yaş 6 puf, > 6 yaş 12 puf; ilk saatte 20 dk'da bir [T]"
+      ],
+      [
+       "Salbutamol nebül",
+       "< 20 kg 2,5 mg, ≥ 20 kg 5 mg"
+      ],
+      [
+       "İpratropium bromür",
+       "250 µg (< 20 kg) veya 500 µg, ilk saatte 3 doz"
+      ],
+      [
+       "Prednizolon",
+       "1-2 mg/kg (en çok 40 mg) 3-5 gün"
+      ],
+      [
+       "Deksametazon",
+       "0,3-0,6 mg/kg (en çok 16 mg) 1-2 doz"
+      ],
+      [
+       "Magnezyum sülfat IV",
+       "40-50 mg/kg (en çok 2 g) 20 dakikada"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "pram"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Spacer ile verilen inhaler, çocuklarda nebülizere en az eşit etkilidir, daha az taşikardi yapar ve acilde kalış süresini kısaltır; üstelik çocuk evde de aynı yöntemi kullanabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Spacer + salbutamol.",
+      "Erken steroid.",
+      "Ağırda IV Mg.",
+      "Normal pCO₂ = yorgunluk."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sessiz akciğer hayatı tehdit eden atak bulgusudur.",
+      "5 yaş altında tekrarlayan hışıltının çoğu viral tetiklenir; astım tanısı zorlaşır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu ederken spacer kullanımını göster ve yazılı eylem planı ver.",
+      "Antibiyotik rutin değildir; ateş ve fokal bulgu yoksa vermeyin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "7 yaşında astımlı, SpO₂ %91, suprasternal çekilme, yaygın azalmış hava girişi, insp ve eksp hışıltı, skalen kasılma yok.",
+     "question": "PRAM ve tedavi?",
+     "answer": "PRAM = 2 + 2 + 0 + 2 + 2 = 8 (ağır): O₂, salbutamol + ipratropium 20 dk'da bir, prednizolon veya deksametazon; 1 saatte yanıt yoksa IV magnezyum ve yatış."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention (2025 update)",
+   "authors": "Global Initiative for Asthma",
+   "journal": "ginasthma.org",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "pram",
+   "title": "The Pediatric Respiratory Assessment Measure: a valid clinical score for assessing acute asthma severity from toddlers to teenagers",
+   "authors": "Ducharme FM, et al.",
+   "journal": "J Pediatr. 2008;152(4):476-480",
+   "year": 2008,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ducharme+Pediatric+Respiratory+Assessment+Measure+PRAM+2008"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute asthma exacerbations in children younger than 12 years: Emergency department management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20asthma%20exacerbation"
+  }
+ ]
+}

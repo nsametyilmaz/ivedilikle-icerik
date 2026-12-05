@@ -1,0 +1,192 @@
+{
+ "id": "cocukta-yabanci-cisim-yutma-kulak-burun",
+ "title": "Çocukta yabancı cisim (yutma, kulak, burun)",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NASPGHAN 2015 + Poison Control düğme pil rehberi",
+ "summary": [
+  "Düğme pil özofagusta = acil: 2 saat içinde mukozal yanık başlar; acil endoskopi.",
+  "Düğme pil yutulduysa ve 12 saat geçmediyse, 1 yaş üstünde endoskopiye kadar bal (10 mL, 10 dakikada bir, en çok 6 doz) verilebilir.",
+  "Birden fazla mıknatıs (veya mıknatıs + metal) barsak duvarlarını sıkıştırıp perforasyon yapar: acil gastroenteroloji/cerrahi.",
+  "Özofagusta bozuk para: belirti yoksa 12-24 saat içinde çıkarılır; salya, yutamama veya solunum belirtisi varsa acil.",
+  "Kulakta canlı böcek: önce lidokain veya mineral yağ ile öldür, sonra çıkar. Burunda pil veya mıknatıs: acil çıkar (septum nekrozu)."
+ ],
+ "sections": [
+  {
+   "key": "goruntu",
+   "title": "Grafi ve karar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Cisim",
+      "Yer",
+      "Karar"
+     ],
+     "rows": [
+      [
+       "Düğme pil",
+       "Özofagus",
+       "Acil endoskopi (< 2 saat)"
+      ],
+      [
+       "Düğme pil",
+       "Mide ve ötesi",
+       "Belirti yoksa ve > 5 yaşsa, pil < 20 mm ise izlem; aksi halde endoskopi [T]"
+      ],
+      [
+       "Çoklu mıknatıs",
+       "Herhangi",
+       "Acil gastroenteroloji/cerrahi"
+      ],
+      [
+       "Sivri cisim",
+       "Özofagus veya mide",
+       "Endoskopi"
+      ],
+      [
+       "Bozuk para",
+       "Özofagus",
+       "Belirtisizse 24 saat içinde; belirtiliyse acil"
+      ],
+      [
+       "Bozuk para",
+       "Mide",
+       "İzlem; 2-4 haftada geçmezse endoskopi"
+      ],
+      [
+       "Gıda tıkanması",
+       "Özofagus",
+       "Salyasını yutamıyorsa acil endoskopi"
+      ]
+     ],
+     "refs": [
+      "naspghanfb",
+      "ncpcbattery"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Düğme pil AP grafide 'çift halka' veya 'hale', lateralde basamak görünümü verir; parayla karıştırma.",
+      "Burunda yabancı cisim: 'anne öpücüğü' (karşı burun deliği kapalıyken ağızdan kısa güçlü üfleme) veya ambu ile pozitif basınç.",
+      "Kulakta pil: sıvı damlatma yok, hemen çıkar."
+     ],
+     "refs": [
+      "naspghanfb",
+      "ncpcbattery"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "20 mm'lik lityum düğme pil özofagusta sıkıştığında, çevredeki dokuda hidroksit oluşturarak 2 saat içinde ciddi yanık yapabilir; balın koruyucu bir tabaka oluşturduğu hayvan çalışmaları sonrası ilk yardım önerilerine girdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Pil özofagusta: < 2 saat.",
+      "Bal: > 1 yaş, ≤ 12 saat.",
+      "Çoklu mıknatıs: acil.",
+      "Böceği önce öldür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Özofagusun en sık takılma yeri krikofaringeal bölgedir (üst özofagus sfinkteri).",
+      "Düğme pil burunda septum perforasyonu yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ne yuttuğu bilinmeyen çocukta boyun-göğüs-karın grafisini tek filmde çek; pil şüphesinde büyütüp kenarı incele.",
+      "Endoskopi beklerken çocuğu aç tut (bal hariç)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında çocuk, 1 saat önce kumanda pilini yutmuş olabilir; salya artışı var, grafide üst özofagusta çift halkalı yuvarlak opasite.",
+     "question": "Yaklaşım?",
+     "answer": "Özofagusta düğme pil: bal 10 mL 10 dakikada bir, acil endoskopi (< 2 saat); hiçbir şey kusturma."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "naspghanfb",
+   "title": "Management of ingested foreign bodies in children: NASPGHAN Endoscopy Committee clinical report",
+   "authors": "Kramer RE, et al.",
+   "journal": "J Pediatr Gastroenterol Nutr. 2015;60(4):562-574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kramer+management+ingested+foreign+bodies+children+NASPGHAN+2015"
+  },
+  {
+   "id": "ncpcbattery",
+   "title": "Button Battery Ingestion Triage and Treatment Guideline",
+   "authors": "National Capital Poison Center (Poison Control)",
+   "journal": "poison.org",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.poison.org/battery/guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Foreign bodies of the esophagus and gastrointestinal tract in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=button%20battery%20ingestion"
+  }
+ ]
+}

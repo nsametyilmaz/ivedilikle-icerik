@@ -1,0 +1,225 @@
+{
+ "id": "dka-cocuk",
+ "title": "Çocukta DKA",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ISPAD 2022 + PECARN FLUID",
+ "summary": [
+  "Tanı: kan şekeri > 200 mg/dL (veya bilinen diyabet), pH < 7,3 veya HCO₃ < 18, ketonemi (β-hidroksibutirat ≥ 3 mmol/L).",
+  "Sıvı: şokta 20 mL/kg, şok yoksa 10-20 mL/kg izotonik bolus (20-30 dk); kalan açık 24-48 saatte, izotonik veya 0,45-0,9 NaCl.",
+  "İnsülin: sıvıdan 1 saat sonra 0,05-0,1 U/kg/saat infüzyon, bolus yok.",
+  "Potasyum: idrar çıkışı varsa ve K < 5,5 ise sıvıya 40 mmol/L.",
+  "Beyin ödemi en korkulan komplikasyon: baş ağrısı, bradikardi, hipertansiyon, bilinç bozulması; mannitol veya %3 NaCl hemen."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Sıvı hesabı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "dkac",
+     "title": "Çocuk DKA sıvı ve insülin",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 30,
+       "min": 3,
+       "max": 80,
+       "step": 1
+      },
+      {
+       "id": "dh",
+       "label": "Tahmini dehidratasyon",
+       "unit": "%",
+       "default": 7,
+       "min": 3,
+       "max": 10,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bolus 10 mL/kg",
+       "expr": "10*kg",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İdame (4-2-1)",
+       "expr": "kg <= 10 ? 4*kg : (kg <= 20 ? 40 + 2*(kg-10) : 60 + (kg-20))",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Açık 48 saate yayılırsa",
+       "expr": "kg*dh*10/48",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Toplam hız (idame + açık)",
+       "expr": "(kg <= 10 ? 4*kg : (kg <= 20 ? 40 + 2*(kg-10) : 60 + (kg-20))) + kg*dh*10/48",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "İnsülin 0,05-0,1 U/kg/saat",
+       "expr": "0.1*kg",
+       "unit": "U/saat (üst)",
+       "decimals": 1
+      }
+     ],
+     "note": "Ortalama DKA'da dehidratasyon %5-10 kabul edilir; hafif DKA %5, orta %7, ağır %10. Kan şekeri 250-300 mg/dL altına inince sıvıya %5-10 dekstroz ekle; insülini kesme."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Beyin ödemi tedavisi",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Mannitol",
+       "0,5-1 g/kg IV, 10-15 dk"
+      ],
+      [
+       "veya %3 NaCl",
+       "2,5-5 mL/kg IV, 10-15 dk"
+      ],
+      [
+       "Ek",
+       "Başı 30° kaldır, sıvı hızını azalt, yoğun bakım; görüntüleme tedaviyi geciktirmemeli"
+      ]
+     ],
+     "refs": [
+      "ispad22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bikarbonat önerilmez (beyin ödemi riski); yalnız ağır asidozda hayatı tehdit eden hiperkalemi gibi istisnalarda.",
+      "PECARN FLUID çalışması: sıvı hızı ve NaCl konsantrasyonu nörolojik sonucu etkilemedi; şok düzeltilirken sıvıdan korkulmamalı."
+     ],
+     "refs": [
+      "ispad22",
+      "pecarnfluid"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Beyin ödeminin uzun süre hızlı sıvıya bağlandığı düşünüldü; PECARN FLUID çalışması 1255 DKA atağında bunun böyle olmadığını, beyin ödeminin daha çok DKA'nın kendisiyle ilişkili olduğunu gösterdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bolus 10-20 mL/kg.",
+      "İnsülin 0,05-0,1 U/kg/saat, bolus yok.",
+      "K 40 mmol/L.",
+      "Beyin ödemi: mannitol veya %3 NaCl."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Beyin ödemi en sık tedavinin 4-12. saatinde görülür.",
+      "Yeni tanı, < 5 yaş, ağır asidoz, düşük pCO₂ ve yüksek BUN beyin ödemi riskini artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Saatlik nörolojik muayene ve kan şekeri; 2-4 saatte bir elektrolit ve kan gazı.",
+      "Kusma ve karın ağrısıyla gelen çocukta 'gastroenterit' demeden önce kan şekerine bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "9 yaşında, 30 kg, yeni tanı; KŞ 520, pH 7,08, HCO₃ 6, K 5,0; şok yok.",
+     "question": "İlk saatler?",
+     "answer": "Ağır DKA (%10 dehidratasyon kabul): SF 10 mL/kg (300 mL) 30 dk, sonra idame + açık 48 saate (≈ 70 + 63 = 133 mL/saat); 1. saatten sonra insülin 0,05-0,1 U/kg/saat; K 40 mmol/L; saatlik nörolojik izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ispad22",
+   "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state",
+   "authors": "Glaser N, et al.",
+   "journal": "Pediatr Diabetes. 2022;23(7):835-856",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Glaser+ISPAD+2022+diabetic+ketoacidosis+hyperglycemic+hyperosmolar+state"
+  },
+  {
+   "id": "pecarnfluid",
+   "title": "Clinical trial of fluid infusion rates for pediatric diabetic ketoacidosis (PECARN FLUID)",
+   "authors": "Kuppermann N, et al.",
+   "journal": "N Engl J Med. 2018;378(24):2275-2287",
+   "year": 2018,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kuppermann+fluid+infusion+rates+pediatric+diabetic+ketoacidosis+NEJM+2018"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diabetic ketoacidosis in children: Treatment and complications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20diabetic%20ketoacidosis"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "atesli-cocuk-ve-atesli-bebek-0-90-gun",
+ "title": "Ateşli çocuk ve ateşli bebek (0-90 gün)",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAP 2021 + PECARN 2019 + NICE NG143",
+ "summary": [
+  "Ateş: rektal ≥ 38 °C. 90 günden küçük bebekte ciddi bakteriyel enfeksiyon (idrar yolu enfeksiyonu en sık, bakteriyemi, menenjit) riski yüksektir.",
+  "Toksik görünümlü her bebek: tam sepsis tetkiki (idrar, kan, BOS), hemen antibiyotik ve yatış.",
+  "İyi görünümlü 8-60 günlük bebekte AAP 2021 yaşa göre basamaklı yaklaşım önerir.",
+  "Antibiyotik: ≤ 28 gün ampisilin + seftazidim (veya gentamisin); > 28 gün seftriakson (menenjit dozu 100 mg/kg/gün). HSV riski varsa asiklovir.",
+  "3 ay-3 yaş aşılı çocukta en sık ciddi bakteriyel enfeksiyon idrar yolu enfeksiyonudur."
+ ],
+ "sections": [
+  {
+   "key": "aap",
+   "title": "İyi görünümlü 8-60 günlük bebek (AAP 2021)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Tetkik",
+      "Karar"
+     ],
+     "rows": [
+      [
+       "8-21 gün",
+       "İdrar, kan kültürü, BOS",
+       "Yatış + parenteral antibiyotik"
+      ],
+      [
+       "22-28 gün",
+       "İdrar, kan kültürü, inflamatuvar belirteçler (İB)",
+       "İB anormalse BOS ve yatış; normal ve idrar normalse BOS yapılabilir veya yapılmayabilir, yakın izlem [T]"
+      ],
+      [
+       "29-60 gün",
+       "İdrar, kan kültürü, İB",
+       "İB normal + idrar normal: evden izlem (24-36 saatte kontrol); idrar pozitif: oral antibiyotik; İB anormal: BOS düşün"
+      ]
+     ],
+     "refs": [
+      "aapfebinf21"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Anormal İB (AAP): prokalsitonin > 0,5 ng/mL, CRP > 2 mg/dL, mutlak nötrofil > 4000-5200/mm³ veya ateş > 38,5 °C [T].",
+      "PECARN kuralı (≤ 60 gün): idrar negatif + nötrofil ≤ 4090/mm³ + prokalsitonin ≤ 1,71 ng/mL: düşük risk.",
+      "Bronşiyolit veya grip gibi viral enfeksiyonda idrar yolu enfeksiyonu riski azalır ama sıfır değildir."
+     ],
+     "refs": [
+      "aapfebinf21",
+      "pecarnfi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "trafik",
+   "title": "Daha büyük çocuk (NICE trafik ışığı)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kırmızı (yüksek risk)",
+      "Sarı (orta)"
+     ],
+     "rows": [
+      [
+       "Soluk, alacalı veya siyanotik görünüm",
+       "Solukluk (ebeveyn ifadesiyle)"
+      ],
+      [
+       "Uyandırılamıyor, zayıf veya tiz ağlama",
+       "Uyanması zor, aktivite azalmış"
+      ],
+      [
+       "İnleme, solunum sayısı > 60, belirgin çekilme",
+       "Burun kanadı solunumu, SpO₂ ≤ %95, raller"
+      ],
+      [
+       "Deri turgoru azalmış",
+       "Kapiller dolum ≥ 3 sn, idrar azalmış, mukoza kuru"
+      ],
+      [
+       "3 ay altında ≥ 38 °C; solmayan döküntü, ense sertliği, status, fokal bulgu",
+       "3-6 ay ≥ 39 °C, ≥ 5 gün ateş, eklem veya ekstremitede şişlik"
+      ]
+     ],
+     "refs": [
+      "niceng143"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Rutin konjuge pnömokok ve Hib aşıları, aşılı çocuklarda gizli bakteriyemiyi %1'in altına düşürdü; bu yüzden 3 aydan büyük, iyi görünümlü, aşıları tam çocukta kan sayımı ve kültür rutin olarak gerekmez."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0-21 gün: tam tetkik + yatış.",
+      "İdrar her bebekte.",
+      "≤ 28 gün: ampisilin.",
+      "Toksik görünüm: yaşa bakma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yenidoğanda en sık etkenler: GBS, E. coli, Listeria (ampisilin bu yüzden).",
+      "Yenidoğanda seftriakson hiperbilirubinemi ve kalsiyumlu sıvılarla çökme nedeniyle tercih edilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İdrar örneğini kateterle al; torba idrarı kültür için güvenilmez.",
+      "Ebeveynin 'bu bebek normal değil' cümlesini ciddiye al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 günlük bebek, 38,4 °C ateş, iyi görünümlü, aşıları yaşına uygun; idrar tahlili normal, prokalsitonin 0,2, CRP 0,5 mg/dL, nötrofil 3200.",
+     "question": "Yaklaşım?",
+     "answer": "29-60 gün, İB normal, idrar normal: kan kültürü alındıktan sonra BOS gerekmez; antibiyotiksiz evde izlem ve 24-36 saatte kontrol (aile güvenilir ve ulaşım uygunsa)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aapfebinf21",
+   "title": "Evaluation and management of well-appearing febrile infants 8 to 60 days old (AAP clinical practice guideline)",
+   "authors": "Pantell RH, et al.",
+   "journal": "Pediatrics. 2021;148(2):e2021052228",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pantell+well-appearing+febrile+infants+8+to+60+days+AAP+2021"
+  },
+  {
+   "id": "pecarnfi",
+   "title": "A clinical prediction rule to identify febrile infants 60 days and younger at low risk for serious bacterial infections (PECARN)",
+   "authors": "Kuppermann N, et al.",
+   "journal": "JAMA Pediatr. 2019;173(4):342-351",
+   "year": 2019,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kuppermann+PECARN+febrile+infants+60+days+low+risk+JAMA+Pediatr+2019"
+  },
+  {
+   "id": "niceng143",
+   "title": "Fever in under 5s: assessment and initial management (NG143)",
+   "authors": "NICE",
+   "journal": "2019, güncelleme 2021",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng143"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: The febrile infant (29 to 90 days of age): Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=febrile%20infant"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "pediatrik-kafa-travmasi-pecarn",
+ "title": "Pediatrik kafa travması (PECARN)",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "PECARN (Kuppermann 2009)",
+ "summary": [
+  "Çocuklarda BT radyasyonu ilerde kanser riskini artırır; PECARN kuralı gereksiz BT'yi güvenle azaltır.",
+  "PECARN < 2 yaş ve ≥ 2 yaş için ayrı kurallardır; yüksek risk bulgusu varsa BT, ara riskte gözlem veya BT.",
+  "Ara riskte 4-6 saat gözlem çoğu zaman BT ihtiyacını ortadan kaldırır; kötüleşme, çoklu bulgu, ebeveyn tercihi veya < 3 ay BT lehine.",
+  "Bebekte öyküyle uyumsuz kafa travması: istismar (bkz. Çocuk istismarı).",
+  "Sarsıntı (konküzyon) sonrası 24-48 saat bilişsel ve fiziksel dinlenme, sonra kademeli dönüş."
+ ],
+ "sections": [
+  {
+   "key": "pecarn",
+   "title": "PECARN",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "< 2 yaş",
+      "≥ 2 yaş"
+     ],
+     "rows": [
+      [
+       "GKS < 15, bilinç değişikliği, palpabl kafatası kırığı → BT (ciTBI riski ≈ %4,4)",
+       "GKS < 15, bilinç değişikliği, kafa tabanı kırığı bulgusu → BT (≈ %4,3)"
+      ],
+      [
+       "Oksipital/paryetal/temporal hematom, ≥ 5 sn bilinç kaybı, ağır mekanizma, ebeveyne göre normal değil → gözlem veya BT (≈ %0,9)",
+       "Bilinç kaybı, kusma, ağır mekanizma, şiddetli baş ağrısı → gözlem veya BT (≈ %0,8)"
+      ],
+      [
+       "Hiçbiri → BT gerekmez (< %0,02)",
+       "Hiçbiri → BT gerekmez (< %0,05)"
+      ]
+     ],
+     "refs": [
+      "pecarn"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağır mekanizma: araçtan fırlama, devrilme, araçta ölüm; kasksız yaya veya bisikletliye araç çarpması; < 2 yaşta > 0,9 m, ≥ 2 yaşta > 1,5 m düşme; yüksek hızlı cisimle darbe.",
+      "Kural GKS 14-15 ve 24 saat içinde gelen çocuklar için geçerlidir; penetran travma, bilinen beyin tümörü, kanama bozukluğu, VP şant varsa uygulanmaz."
+     ],
+     "refs": [
+      "pecarn"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PECARN kuralı 42.000'den fazla çocukla geliştirildi ve doğrulandı; bugüne kadar yapılmış en büyük pediatrik acil tıp çalışmalarından biridir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "< 2 ve ≥ 2 yaş ayrı.",
+      "Ara riskte gözlem.",
+      "İstismarı düşün.",
+      "Konküzyonda kademeli dönüş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ciTBI: ölüm, nöroşirürji, ≥ 2 gece yatış ile entübasyon gerektiren beyin hasarı.",
+      "Bebekte frontal dışı (oksipital, paryetal, temporal) skalp hematomu daha anlamlıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Gözlem süresince çocuğun beslenmesini, oyun oynamasını ve kusmasını izle; normal davranış güven verir.",
+      "Taburcu yönergesini yazılı ver: tekrarlayan kusma, uykudan uyandırılamama, nöbet, davranış değişikliğinde dönüş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "14 aylık bebek, 60 cm yükseklikteki kanepeden düşmüş; ön alnında şişlik, bilinç kaybı yok, GKS 15, ailesine göre davranışı normal.",
+     "question": "BT gerekli mi?",
+     "answer": "PECARN < 2 yaş: frontal hematom ara risk ölçütü değildir, mekanizma hafif: BT gerekmez; aileyi bilgilendir ve taburcu et."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pecarn",
+   "title": "Identification of children at very low risk of clinically-important brain injuries after head trauma (PECARN)",
+   "authors": "Kuppermann N, et al.",
+   "journal": "Lancet. 2009;374:1160-1170",
+   "year": 2009,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19758692/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Minor head trauma in infants and children: Evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=PECARN%20head%20injury"
+  }
+ ]
+}

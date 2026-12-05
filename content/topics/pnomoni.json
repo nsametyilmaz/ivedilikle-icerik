@@ -1,0 +1,196 @@
+{
+ "id": "pnomoni",
+ "title": "Çocukta toplum kökenli pnömoni",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "PIDS/IDSA 2011 + SAFER ve CAP-IT çalışmaları",
+ "summary": [
+  "Ateş, öksürük, takipne (yaşa göre), çekilme; okul öncesi çocuklarda çoğu viral.",
+  "İyi görünümlü, ayaktan tedavi edilecek çocukta rutin akciğer grafisi ve kan tetkiki gerekmez.",
+  "Ayaktan tedavi: yüksek doz amoksisilin 90 mg/kg/gün 2 doza bölünerek; 5 gün çoğu çocukta yeterli.",
+  "5 yaş üstünde atipik (Mycoplasma) şüphesinde azitromisin.",
+  "Yatış: SpO₂ < %90-92, < 3-6 ay, solunum sıkıntısı, oral alamama, komplikasyon (ampiyem)."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Antibiyotik"
+     ],
+     "rows": [
+      [
+       "Ayaktan, bakteriyel şüphe",
+       "Amoksisilin 90 mg/kg/gün 2 doz (en çok 4 g/gün), 5 gün"
+      ],
+      [
+       "Penisilin alerjisi (hafif)",
+       "Sefuroksim aksetil veya sefdinir; ağır alerjide klindamisin veya levofloksasin"
+      ],
+      [
+       "Atipik şüphe (> 5 yaş)",
+       "Azitromisin 10 mg/kg 1. gün, sonra 5 mg/kg 4 gün"
+      ],
+      [
+       "Yatan, aşılı",
+       "Ampisilin 150-200 mg/kg/gün 4 doz"
+      ],
+      [
+       "Yatan, aşısız veya ağır",
+       "Seftriakson 50-100 mg/kg/gün"
+      ],
+      [
+       "Ampiyem, nekrotizan veya MRSA şüphesi",
+       "+ vankomisin veya klindamisin; göğüs cerrahisi"
+      ]
+     ],
+     "refs": [
+      "pidspneu11",
+      "safer"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Takipne eşiği (WHO)"
+     ],
+     "rows": [
+      [
+       "< 2 ay",
+       "≥ 60/dk"
+      ],
+      [
+       "2-12 ay",
+       "≥ 50/dk"
+      ],
+      [
+       "1-5 yaş",
+       "≥ 40/dk"
+      ],
+      [
+       "> 5 yaş",
+       "≥ 20-30/dk"
+      ]
+     ],
+     "refs": [
+      "pidspneu11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SAFER ve CAP-IT çalışmaları, çocuk pnömonisinde 5 günlük (hatta 3 günlük) amoksisilinin 10 günlük tedavi kadar etkili olduğunu gösterdi; bu, antibiyotik direncine karşı basit ama güçlü bir adımdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Amoksisilin 90 mg/kg/gün.",
+      "5 gün.",
+      "Grafi rutin değil.",
+      "Takipne en iyi bulgu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Takipne çocuk pnömonisinin en duyarlı bulgusudur.",
+      "Okul çağında Mycoplasma en sık atipik etkendir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Solunum sayısını çocuk sakinken tam 1 dakika say.",
+      "Ateş düştükten sonra takipne sürüyorsa pnömoniyi daha çok düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 yaşında, 15 kg, 3 gündür ateş ve öksürük; solunum sayısı 44, sağ bazalde raller, SpO₂ %96, iyi besleniyor.",
+     "question": "Tedavi?",
+     "answer": "Ayaktan pnömoni: amoksisilin 90 mg/kg/gün (yaklaşık 675 mg günde 2 kez) 5 gün; 48-72 saatte kontrol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pidspneu11",
+   "title": "The management of community-acquired pneumonia in infants and children older than 3 months of age: PIDS and IDSA guidelines",
+   "authors": "Bradley JS, et al.",
+   "journal": "Clin Infect Dis. 2011;53(7):e25-e76",
+   "year": 2011,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bradley+management+community-acquired+pneumonia+infants+children+PIDS+IDSA+2011"
+  },
+  {
+   "id": "safer",
+   "title": "Effectiveness of 5 vs 10 days of antibiotics for community-acquired pneumonia in children (SAFER) / CAP-IT",
+   "authors": "Pernica JM, et al. / Bielicki JA, et al.",
+   "journal": "JAMA Pediatr. 2021 / JAMA. 2021",
+   "year": 2021,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=SAFER+CAP-IT+short+course+amoxicillin+children+pneumonia+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Community-acquired pneumonia in children: Outpatient treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20pneumonia"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "pilor-stenozu",
+ "title": "Pilor stenozu",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "2-8 haftalık bebekte (en sık 3-6 hafta) beslenme sonrası fışkırır tarzda safrasız kusma; bebek aç ve hemen tekrar beslenmek ister.",
+  "Metabolik bozukluk: hipokloremik, hipokalemik metabolik alkaloz (geç bulgu, erken tanıda sıklıkla yok).",
+  "Tanı USG: pilor kas kalınlığı ≥ 3 mm, uzunluk ≥ 15-17 mm.",
+  "Önce sıvı ve elektrolit düzelt (alkaloz anestezi sonrası apneye yol açar), sonra piloromiyotomi.",
+  "Safralı kusma pilor stenozu değildir: yenidoğanda malrotasyon ve volvulus dışlanana kadar cerrahi acil."
+ ],
+ "sections": [
+  {
+   "key": "sivi",
+   "title": "Sıvı tedavisi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Bolus (dehidratasyon varsa)",
+       "SF 10-20 mL/kg"
+      ],
+      [
+       "İdame + açık",
+       "%0,9 NaCl + %5 dekstroz, 1,5 kat idame; idrar çıkınca KCl 20 mmol/L"
+      ],
+      [
+       "Hedef",
+       "Cl ≥ 100 mmol/L, HCO₃ < 28-30 mmol/L, normal K, ardından cerrahi"
+      ]
+     ],
+     "refs": [
+      "pilor"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk 2 haftada eritromisin (ve azitromisin) kullanımı pilor stenozu riskini belirgin artırır; bu yüzden yenidoğanda boğmaca tedavisi verilirken aileler bilgilendirilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Fışkırır, safrasız, aç bebek.",
+      "Hipokloremik alkaloz.",
+      "USG ≥ 3 mm.",
+      "Önce elektrolit, sonra cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Zeytin benzeri kitle epigastrik bölgede palpe edilebilir.",
+      "İlk doğan erkek bebeklerde daha sık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Safralı kusan yenidoğanda zaman kaybetmeden cerrahi ve kontrastlı üst GİS grafisi; volvulus saatler içinde barsağı öldürebilir.",
+      "Kusma tarzını ebeveynden ayrıntılı dinle; reflüden ayırt etmek kolaydır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4 haftalık erkek bebek, 1 haftadır her beslenmeden sonra fışkırır kusma, kilo alamıyor; kan gazında pH 7,52, Cl 88, K 3,1.",
+     "question": "Yaklaşım?",
+     "answer": "Pilor stenozu: USG, SF bolus, %0,9 NaCl + %5 dekstroz ve KCl ile alkalozu düzelt, sonra çocuk cerrahisi (piloromiyotomi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pilor",
+   "title": "Infantile hypertrophic pyloric stenosis: review",
+   "authors": "Jobson M, Hall NJ.",
+   "journal": "Arch Dis Child Educ Pract Ed. 2016 / Pediatrics in Review",
+   "year": 2016,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=infantile+hypertrophic+pyloric+stenosis+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Infantile hypertrophic pyloric stenosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pyloric%20stenosis"
+  }
+ ]
+}

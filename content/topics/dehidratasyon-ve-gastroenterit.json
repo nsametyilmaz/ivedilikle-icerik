@@ -1,0 +1,243 @@
+{
+ "id": "dehidratasyon-ve-gastroenterit",
+ "title": "Dehidratasyon ve gastroenterit",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESPGHAN 2014 + Klinik Dehidratasyon Skalası",
+ "summary": [
+  "Akut gastroenteritin çoğu viraldir (rotavirüs, norovirüs); tedavi sıvı tedavisidir.",
+  "Hafif-orta dehidratasyonda oral rehidratasyon solüsyonu (ORS) ilk seçenek; az ve sık (5 mL her 1-2 dakikada).",
+  "Ondansetron (0,15 mg/kg, en çok 8 mg) kusmayı azaltır ve oral rehidratasyon başarısını artırır.",
+  "Ağır dehidratasyon veya şok: 10-20 mL/kg izotonik bolus, tekrar değerlendir.",
+  "Antibiyotik ve antidiyareik (loperamid) rutin önerilmez; probiyotik (L. rhamnosus GG, S. boulardii) ishal süresini kısaltabilir [T]."
+ ],
+ "sections": [
+  {
+   "key": "cds",
+   "title": "Klinik Dehidratasyon Skalası",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "cds",
+     "title": "Klinik Dehidratasyon Skalası (CDS)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "gorunum",
+       "label": "Genel görünüm (0 normal, 1 susamış/huzursuz/letarjik ama uyarılınca huzursuz, 2 uykulu, gevşek, soğuk, terli ± komatöz)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "goz",
+       "label": "Gözler (0 normal, 1 hafif çökük, 2 çok çökük)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "mukoza",
+       "label": "Mukoza (0 nemli, 1 yapışkan, 2 kuru)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "gozyasi",
+       "label": "Gözyaşı (0 var, 1 azalmış, 2 yok)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "CDS",
+       "expr": "gorunum + goz + mukoza + gozyasi",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "0: dehidratasyon yok; 1-4: hafif-orta (ORS 50-100 mL/kg, 4 saatte); 5-8: orta-ağır (IV düşün)."
+    },
+    {
+     "type": "calc",
+     "id": "sivi",
+     "title": "Sıvı açığı ve idame (Holliday-Segar)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 12,
+       "min": 2,
+       "max": 80,
+       "step": 0.5
+      },
+      {
+       "id": "dh",
+       "label": "Dehidratasyon",
+       "unit": "%",
+       "default": 5,
+       "min": 0,
+       "max": 10,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Açık",
+       "expr": "kg*dh*10",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İdame (4-2-1 kuralı)",
+       "expr": "kg <= 10 ? 4*kg : (kg <= 20 ? 40 + 2*(kg-10) : 60 + (kg-20))",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "ORS (4 saatte açık)",
+       "expr": "kg*dh*10/4",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "IV idamede izotonik sıvı (dengeli kristaloid veya SF + %5 dekstroz) önerilir; hipotonik sıvı hiponatremi riski taşır."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ondansetron ağırlığa göre: 8-15 kg 2 mg, 15-30 kg 4 mg, > 30 kg 8 mg oral (ağızda dağılan tablet).",
+      "Kanlı ishal, yüksek ateş, < 3 ay: bakteriyel etken, HÜS (E. coli O157) ve invajinasyonu düşün.",
+      "Glukozu kontrol et (ketotik hipoglisemi)."
+     ],
+     "refs": [
+      "espghan14",
+      "cds"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Oral rehidratasyon solüsyonu 20. yüzyılın en önemli tıbbi buluşlarından biri sayılır; 1971 Bangladeş savaşında mülteci kamplarında kolera ölümlerini %30'dan %3'ün altına düşürdü."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "ORS önce.",
+      "Ondansetron.",
+      "Şokta 10-20 mL/kg.",
+      "İzotonik idame."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Dehidratasyonun en iyi tek bulgusu kilo kaybıdır; klinikte kapiller dolum, deri turgoru ve solunum paterni en yararlı bulgulardır.",
+      "Hipernatremik dehidratasyonda deri hamur kıvamında olur ve klinik bulgular dehidratasyonu az gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "ORS'yi şırınga veya kaşıkla, 1-2 dakikada 5 mL vererek başla; çocuk kussa bile çoğu sıvı emilir.",
+      "Taburcu öncesi ebeveyne ORS'nin evde hazırlanışını ve dönüş belirtilerini anlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında, 12 kg, 2 gündür kusma ve ishal; huzursuz, gözler hafif çökük, mukoza yapışkan, gözyaşı var.",
+     "question": "Skor ve tedavi?",
+     "answer": "CDS 3 (hafif-orta, yaklaşık %5): ondansetron 2 mg, ORS 600 mL'yi 4 saatte (150 mL/saat), az ve sık; tolere ederse taburcu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "espghan14",
+   "title": "ESPGHAN/ESPID evidence-based guidelines for the management of acute gastroenteritis in children in Europe: update 2014",
+   "authors": "Guarino A, et al.",
+   "journal": "J Pediatr Gastroenterol Nutr. 2014;59(1):132-152",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Guarino+ESPGHAN+ESPID+acute+gastroenteritis+children+Europe+2014"
+  },
+  {
+   "id": "cds",
+   "title": "Validation of the Clinical Dehydration Scale for children with acute gastroenteritis",
+   "authors": "Friedman JN, et al. / Goldman RD, et al.",
+   "journal": "J Pediatr. 2004 / Pediatrics. 2008",
+   "year": 2008,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Goldman+validation+clinical+dehydration+scale+children+gastroenteritis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of hypovolemia (dehydration) in children in resource-abundant settings",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20dehydration"
+  }
+ ]
+}

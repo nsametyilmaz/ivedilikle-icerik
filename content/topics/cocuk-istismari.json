@@ -1,0 +1,179 @@
+{
+ "id": "cocuk-istismari",
+ "title": "Çocuk istismarı",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE CG89 + TEN-4-FACESp",
+ "summary": [
+  "İstismar ipuçları: öyküyle uyumsuz veya gelişim düzeyine uymayan yaralanma, değişen öykü, gecikmiş başvuru, tekrarlayan başvurular.",
+  "TEN-4-FACESp ekimoz kuralı: 4 yaş altında gövde, kulak, boyun; frenulum, çene açısı, yanak, göz kapağı, subkonjonktiva; < 4 ayda herhangi bir ekimoz; desenli yara.",
+  "'Nöbetçi yaralanma' (sentinel): yürümeyen bebekte küçük ekimoz veya ağız içi yaralanma ileride ağır istismarın habercisi olabilir.",
+  "2 yaş altında şüphede iskelet taraması; istismarla uyumlu kafa travmasında kranial görüntüleme ve göz dibi muayenesi.",
+  "Türkiye'de şüphe bildirimi yasal zorunluluktur: hastane sosyal hizmeti, polis/savcılık; Çocuk İzlem Merkezi (ÇİM)."
+ ],
+ "sections": [
+  {
+   "key": "bulgu",
+   "title": "Şüphe uyandıran bulgular",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Posterior kot kırıkları",
+       "Yüksek özgüllük (sıkma)"
+      ],
+      [
+       "Metafiz köşe (kova sapı) kırıkları",
+       "Yüksek özgüllük (sarsma, çekme)"
+      ],
+      [
+       "Farklı evrede kırıklar",
+       "Tekrarlayan travma"
+      ],
+      [
+       "Subdural hematom + retina kanamaları",
+       "İstismarla uyumlu kafa travması (sarsılmış bebek)"
+      ],
+      [
+       "Sigara veya ütü yanığı, eldiven-çorap tarzı daldırma yanığı",
+       "Kasıtlı yanık"
+      ],
+      [
+       "Isırık izi (kanin arası > 3 cm)",
+       "Erişkin ısırığı"
+      ]
+     ],
+     "refs": [
+      "nicecg89",
+      "ten4"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ayırıcı tanı: kanama bozukluğu (koagülasyon tetkikleri), osteogenezis imperfekta, Moğol lekesi, kültürel uygulamalar.",
+      "Kardeşleri de değerlendirmeye al.",
+      "Bulguları fotoğraf ve çizimle, ebeveynin ifadesini tırnak içinde, yorumsuz kaydet."
+     ],
+     "refs": [
+      "nicecg89"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sarsılmış bebek sendromu tanımı 1970'lerde yapıldı; sarsılan bebeğin kafası gövdesine göre büyük ve boyun kasları zayıf olduğu için dışarıdan hiçbir yara izi olmadan ölümcül beyin hasarı gelişebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Öykü ile bulgu uyumsuz.",
+      "TEN-4-FACESp.",
+      "< 2 yaş: iskelet taraması.",
+      "Bildirim zorunlu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yürümeyen bebekte ekimoz istismar açısından anlamlıdır ('dolaşmayan bebek morarmaz').",
+      "Retina kanamaları ve subdural hematom birlikteliği istismarla uyumlu kafa travmasını düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aileyi suçlayıcı olmadan, çocuğun güvenliğini öncelikli tutarak konuş; bildirim yükümlülüğünü açıkça belirt.",
+      "Taburcu kararını sosyal hizmet değerlendirmesinden önce verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 aylık bebek, 'kanepeden düştü' öyküsü; kulak arkasında ve gövdede ekimozlar, huzursuz.",
+     "question": "Yaklaşım?",
+     "answer": "TEN-4-FACESp pozitif (< 4 ay, kulak, gövde): kafa BT, iskelet taraması, göz dibi, koagülasyon tetkikleri; sosyal hizmet ve adli bildirim; bebeği güvenli ortamda (yatış) tut."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nicecg89",
+   "title": "Child maltreatment: when to suspect maltreatment in under 18s (CG89)",
+   "authors": "NICE",
+   "journal": "2009, güncelleme 2017",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg89"
+  },
+  {
+   "id": "ten4",
+   "title": "Validation of a clinical decision rule to predict abuse in young children based on bruising characteristics (TEN-4-FACESp)",
+   "authors": "Pierce MC, et al.",
+   "journal": "JAMA Netw Open. 2021;4(4):e215832",
+   "year": 2021,
+   "type": "cohort",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pierce+TEN-4-FACESp+bruising+clinical+decision+rule+abuse+JAMA+Netw+Open+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Physical child abuse: Recognition",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=child%20abuse%20recognition"
+  }
+ ]
+}

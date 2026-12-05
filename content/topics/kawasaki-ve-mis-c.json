@@ -1,0 +1,181 @@
+{
+ "id": "kawasaki-ve-mis-c",
+ "title": "Kawasaki ve MIS-C",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2017 + ACR 2022",
+ "summary": [
+  "Kawasaki: ≥ 5 gün ateş + 5 bulgudan ≥ 4'ü: iki taraflı non-eksüdatif konjonktivit, ağız değişiklikleri (çilek dil, çatlak dudak), döküntü, el-ayak değişiklikleri (ödem, eritem, sonra soyulma), tek taraflı servikal LAP ≥ 1,5 cm.",
+  "İnkomplet Kawasaki (özellikle < 6 ay) sık; ateş + 2-3 bulgu + laboratuvar (CRP, ESR yüksek) veya EKO bulgusu.",
+  "Tedavi: IVIG 2 g/kg (10-12 saatte) + aspirin; 10. günden önce başlanırsa koroner anevrizma riski belirgin azalır.",
+  "MIS-C: SARS-CoV-2 sonrası 2-6 hafta; ateş, yüksek inflamasyon, ≥ 2 organ tutulumu (özellikle kalp, GİS), şok sık.",
+  "MIS-C tedavisi: IVIG + steroid (metilprednizolon 1-2 mg/kg/gün), düşük doz aspirin; şokta yoğun bakım."
+ ],
+ "sections": [
+  {
+   "key": "ayrim",
+   "title": "Kawasaki ve MIS-C",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Kawasaki",
+      "MIS-C"
+     ],
+     "rows": [
+      [
+       "Yaş",
+       "Çoğu < 5 yaş",
+       "Okul çağı ve ergen"
+      ],
+      [
+       "GİS belirtileri",
+       "Az",
+       "Belirgin (karın ağrısı, ishal)"
+      ],
+      [
+       "Şok, miyokard disfonksiyonu",
+       "Nadir",
+       "Sık"
+      ],
+      [
+       "Laboratuvar",
+       "Trombositoz (2. haftada)",
+       "Lenfopeni, trombositopeni, yüksek troponin ve BNP"
+      ],
+      [
+       "Koroner tutulum",
+       "Anevrizma",
+       "Genellikle geçici genişleme"
+      ]
+     ],
+     "refs": [
+      "ahakawa17",
+      "acrmisc"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aspirin: orta (30-50 mg/kg/gün) veya yüksek doz (80-100 mg/kg/gün) ateş düşene kadar, sonra 3-5 mg/kg/gün (EKO normalleşene kadar) [T].",
+      "IVIG'e direnç (36 saat sonra ateş): ikinci IVIG, steroid veya infliksimab."
+     ],
+     "refs": [
+      "ahakawa17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kawasaki hastalığını 1967'de Japon pediatrist Tomisaku Kawasaki 50 çocukla tanımladı; bugün gelişmiş ülkelerde çocuklarda edinsel kalp hastalığının en sık nedenidir ve nedeni hâlâ kesin bilinmiyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "≥ 5 gün ateş + 4/5.",
+      "IVIG 2 g/kg + aspirin.",
+      "10 gün içinde tedavi.",
+      "MIS-C: şok ve GİS."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kawasaki'de en ciddi komplikasyon koroner arter anevrizmasıdır.",
+      "BCG skarında kızarıklık Kawasaki için ipucu olabilir.",
+      "Aspirin + influenza/varisella: Reye sendromu riski."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "5 günden uzun açıklanamayan ateşli çocukta Kawasaki bulgularını tek tek sor; bulgular farklı günlerde gelip geçmiş olabilir.",
+      "Bebekte uzamış ateş ve yüksek CRP'de inkomplet Kawasaki için EKO iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 yaşında, 6 gündür ateş; iki taraflı konjonktival kızarıklık, çatlak dudaklar, gövdede döküntü, ellerde ödem; CRP 12 mg/dL.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Komplet Kawasaki: IVIG 2 g/kg 10-12 saatte + aspirin; EKO, çocuk kardiyolojisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ahakawa17",
+   "title": "Diagnosis, treatment, and long-term management of Kawasaki disease: AHA scientific statement",
+   "authors": "McCrindle BW, et al.",
+   "journal": "Circulation. 2017;135(17):e927-e999",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McCrindle+diagnosis+treatment+long-term+management+Kawasaki+disease+2017"
+  },
+  {
+   "id": "acrmisc",
+   "title": "ACR clinical guidance for MIS-C associated with SARS-CoV-2 (version 3)",
+   "authors": "Henderson LA, et al.",
+   "journal": "Arthritis Rheumatol. 2022;74(4):e1-e20",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Henderson+American+College+of+Rheumatology+clinical+guidance+MIS-C+version+3"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Kawasaki disease: Initial treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Kawasaki%20disease"
+  }
+ ]
+}

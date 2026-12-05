@@ -1,0 +1,159 @@
+{
+ "id": "febril-konvulsiyon",
+ "title": "Febril konvülsiyon",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAP 2011",
+ "summary": [
+  "6 ay-5 yaş, ateşle birlikte, MSS enfeksiyonu ve önceki afebril nöbet olmadan görülen nöbet; çocukların %2-5'inde.",
+  "Basit: jeneralize, < 15 dakika, 24 saatte tek. Komplike: fokal, ≥ 15 dakika veya 24 saatte tekrar.",
+  "Basit febril konvülsiyonda kan tetkiki, EEG ve görüntüleme rutin gerekmez; ateşin nedenini ara.",
+  "LP: menenjit bulgusu varsa; 6-12 ay ve aşıları eksikse veya önceden antibiyotik alıyorsa düşün.",
+  "5 dakikadan uzun süren nöbette benzodiazepin (bkz. Status epileptikus); antipiretikler tekrarı önlemez."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Basit, iyi görünümlü",
+       "Ateş nedenini bul, aileyi bilgilendir, taburcu"
+      ],
+      [
+       "Komplike",
+       "Daha ayrıntılı değerlendirme, gözlem; nörolojik bulgu varsa görüntüleme ve nöroloji"
+      ],
+      [
+       "Menenjit bulgusu, toksik görünüm",
+       "LP, antibiyotik"
+      ],
+      [
+       "Süren nöbet > 5 dk",
+       "Bukkal/intranazal midazolam 0,3 mg/kg (en çok 10 mg) veya IV lorazepam 0,1 mg/kg"
+      ]
+     ],
+     "refs": [
+      "aapfs11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tekrarlama riski yaklaşık %30; < 18 ay, aile öyküsü, düşük ateşte nöbet ve kısa ateş süresi riski artırır.",
+      "Basit febril konvülsiyon sonrası epilepsi riski toplumdan çok az fazladır (%1-2)."
+     ],
+     "refs": [
+      "aapfs11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Febril konvülsiyon çoğu zaman ateşin yükseldiği ilk saatlerde, bazen ateş fark edilmeden önce olur; bu yüzden ateş düşürücüler tekrarı önleyemez ve ailenin suçluluk duymasına gerek yoktur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6 ay-5 yaş.",
+      "Basit: < 15 dk, jeneralize, tek.",
+      "Rutin tetkik yok.",
+      "Antipiretik önlemez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Basit febril konvülsiyonda EEG ve BT/MR endike değildir.",
+      "Komplike febril konvülsiyon epilepsi riskini daha çok artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aileye nöbet sırasında çocuğu yan yatırmayı, ağzına bir şey koymamayı ve 5 dakikayı aşarsa 112'yi aramayı öğret.",
+      "Tekrarlayan uzun nöbetlerde evde bukkal midazolam reçetesi düşünülebilir (nöroloji)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "18 aylık, aşıları tam, 39,5 °C ateş sırasında 2 dk süren jeneralize nöbet; şimdi uyanık ve oyun oynuyor, kulak zarı kızarık.",
+     "question": "Yaklaşım?",
+     "answer": "Basit febril konvülsiyon: akut otit tedavisi, aileyi bilgilendir, rutin tetkik gerekmez, taburcu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aapfs11",
+   "title": "Febrile seizures: guideline for the neurodiagnostic evaluation of the child with a simple febrile seizure",
+   "authors": "American Academy of Pediatrics",
+   "journal": "Pediatrics. 2011;127(2):389-394",
+   "year": 2011,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=neurodiagnostic+evaluation+child+simple+febrile+seizure+Pediatrics+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical features and evaluation of febrile seizures",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=febrile%20seizure"
+  }
+ ]
+}

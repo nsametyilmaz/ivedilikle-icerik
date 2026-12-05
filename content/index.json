@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 26,
+ "contentVersion": 30,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2872,115 +2872,210 @@
    "id": "pediatrik-bls-als",
    "title": "Pediatrik BLS/ALS",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Çocukta arrest çoğunlukla hipoksik veya dolaşım yetmezliği kökenlidir; solunum ve dolaşımı erken tanı ve destek en önemli adımdır.",
+   "kind": "topic"
   },
   {
    "id": "neonatal-resusitasyon",
    "title": "Neonatal resüsitasyon",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yenidoğanların çoğu yalnız kurulanma, ısıtma ve uyarılmayla solumaya başlar; az bir kısmı ventilasyon, çok azı göğüs basısı gerektirir.",
+   "kind": "topic"
   },
   {
    "id": "atesli-cocuk-ve-atesli-bebek-0-90-gun",
    "title": "Ateşli çocuk ve ateşli bebek (0-90 gün)",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Ateş: rektal ≥ 38 °C. 90 günden küçük bebekte ciddi bakteriyel enfeksiyon (idrar yolu enfeksiyonu en sık, bakteriyemi, menenjit) riski yüksektir.",
+   "kind": "topic"
   },
   {
    "id": "bronsiyolit",
    "title": "Bronşiyolit",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "2 yaş altında (en sık 2-6 ay) viral alt solunum yolu enfeksiyonu; en sık RSV. Burun akıntısı, öksürük, sonra hışıltı, raller, çekilme.",
+   "kind": "topic"
   },
   {
    "id": "krup",
    "title": "Krup",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "6 ay-3 yaşta, çoğunlukla parainfluenza; havlar tarzda öksürük, inspiratuvar stridor, ses kısıklığı, gece kötüleşme.",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-astim",
-   "title": "Pediatrik astım",
+   "title": "Pediatrik astım atağı",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Şiddeti değerlendir (PRAM skoru, SpO₂, konuşma, bilinç); 'sessiz akciğer' ağır atak bulgusudur.",
+   "kind": "topic"
   },
   {
    "id": "pnomoni",
-   "title": "Pnömoni",
+   "title": "Çocukta toplum kökenli pnömoni",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ateş, öksürük, takipne (yaşa göre), çekilme; okul öncesi çocuklarda çoğu viral.",
+   "kind": "topic"
   },
   {
    "id": "dehidratasyon-ve-gastroenterit",
    "title": "Dehidratasyon ve gastroenterit",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Akut gastroenteritin çoğu viraldir (rotavirüs, norovirüs); tedavi sıvı tedavisidir.",
+   "kind": "topic"
   },
   {
    "id": "febril-konvulsiyon",
    "title": "Febril konvülsiyon",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "6 ay-5 yaş, ateşle birlikte, MSS enfeksiyonu ve önceki afebril nöbet olmadan görülen nöbet; çocukların %2-5'inde.",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-kafa-travmasi-pecarn",
    "title": "Pediatrik kafa travması (PECARN)",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Çocuklarda BT radyasyonu ilerde kanser riskini artırır; PECARN kuralı gereksiz BT'yi güvenle azaltır.",
+   "kind": "topic"
   },
   {
    "id": "invajinasyon",
-   "title": "Invajinasyon",
+   "title": "İnvajinasyon",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "6 ay-3 yaş arasında en sık akut obstrüksiyon nedeni; çoğu ileokolik ve idiyopatik (lenfoid hiperplazi).",
+   "kind": "topic"
   },
   {
    "id": "pilor-stenozu",
    "title": "Pilor stenozu",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "2-8 haftalık bebekte (en sık 3-6 hafta) beslenme sonrası fışkırır tarzda safrasız kusma; bebek aç ve hemen tekrar beslenmek ister.",
+   "kind": "topic"
   },
   {
    "id": "dka-cocuk",
-   "title": "DKA (çocuk)",
+   "title": "Çocukta DKA",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Tanı: kan şekeri > 200 mg/dL (veya bilinen diyabet), pH < 7,3 veya HCO₃ < 18, ketonemi (β-hidroksibutirat ≥ 3 mmol/L).",
+   "kind": "topic"
   },
   {
    "id": "cocuk-istismari",
    "title": "Çocuk istismarı",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "İstismar ipuçları: öyküyle uyumsuz veya gelişim düzeyine uymayan yaralanma, değişen öykü, gecikmiş başvuru, tekrarlayan başvurular.",
+   "kind": "topic"
   },
   {
    "id": "kawasaki-ve-mis-c",
    "title": "Kawasaki ve MIS-C",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kawasaki: ≥ 5 gün ateş + 5 bulgudan ≥ 4'ü: iki taraflı non-eksüdatif konjonktivit, ağız değişiklikleri (çilek dil, çatlak dudak), döküntü, el-ayak değişiklikleri (ödem, eritem, sonra soyulma), tek taraflı servikal LAP ≥ 1,5 cm.",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-sedasyon",
    "title": "Pediatrik sedasyon",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce ilaçsız yöntemler ve analjezi: ebeveyn varlığı, dikkat dağıtma, lokal anestezi, intranazal fentanil.",
+   "kind": "topic"
   },
   {
    "id": "cocukta-yabanci-cisim-yutma-kulak-burun",
    "title": "Çocukta yabancı cisim (yutma, kulak, burun)",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Düğme pil özofagusta = acil: 2 saat içinde mukozal yanık başlar; acil endoskopi.",
+   "kind": "topic"
   },
   {
    "id": "yenidogan-acilleri",
    "title": "Yenidoğan acilleri",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ağır hasta yenidoğanda ayırıcı tanı için 'THE MISFITS': Travma (istismar), Heart (kalp), Endokrin, Metabolik, Inborn errors (doğumsal metabolik), Sepsis, Formül hataları, Intestinal felaketler, Toksinler, Seizure (nöbet).",
+   "kind": "topic"
   },
   {
    "id": "pediatrik-ilac-dozlari",
    "title": "Pediatrik ilaç dozları",
    "chapter": "pediatri",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Gerçek kilo bilinmiyorsa uzunluğa dayalı bant veya yaş formülü kullan; formül tahminleri bant kadar doğru değildir.",
+   "kind": "topic"
   },
   {
    "id": "kirmizi-goz",
@@ -4349,6 +4444,139 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-pediatrik-ilac-dozlari-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-ilac-dozlari",
+   "title": "Pediatrik ilaç dozları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yenidogan-acilleri-v1",
+   "date": "2026-12-05",
+   "topicId": "yenidogan-acilleri",
+   "title": "Yenidoğan acilleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-cocukta-yabanci-cisim-yutma-kulak-burun-v1",
+   "date": "2026-12-05",
+   "topicId": "cocukta-yabanci-cisim-yutma-kulak-burun",
+   "title": "Çocukta yabancı cisim (yutma, kulak, burun) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pediatrik-sedasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-sedasyon",
+   "title": "Pediatrik sedasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kawasaki-ve-mis-c-v1",
+   "date": "2026-12-05",
+   "topicId": "kawasaki-ve-mis-c",
+   "title": "Kawasaki ve MIS-C eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-cocuk-istismari-v1",
+   "date": "2026-12-05",
+   "topicId": "cocuk-istismari",
+   "title": "Çocuk istismarı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dka-cocuk-v1",
+   "date": "2026-12-05",
+   "topicId": "dka-cocuk",
+   "title": "Çocukta DKA eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pilor-stenozu-v1",
+   "date": "2026-12-05",
+   "topicId": "pilor-stenozu",
+   "title": "Pilor stenozu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-invajinasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "invajinasyon",
+   "title": "İnvajinasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pediatrik-kafa-travmasi-pecarn-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-kafa-travmasi-pecarn",
+   "title": "Pediatrik kafa travması (PECARN) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-febril-konvulsiyon-v1",
+   "date": "2026-12-05",
+   "topicId": "febril-konvulsiyon",
+   "title": "Febril konvülsiyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dehidratasyon-ve-gastroenterit-v1",
+   "date": "2026-12-05",
+   "topicId": "dehidratasyon-ve-gastroenterit",
+   "title": "Dehidratasyon ve gastroenterit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pnomoni-v1",
+   "date": "2026-12-05",
+   "topicId": "pnomoni",
+   "title": "Çocukta toplum kökenli pnömoni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pediatrik-astim-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-astim",
+   "title": "Pediatrik astım atağı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-krup-v1",
+   "date": "2026-12-05",
+   "topicId": "krup",
+   "title": "Krup eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bronsiyolit-v1",
+   "date": "2026-12-05",
+   "topicId": "bronsiyolit",
+   "title": "Bronşiyolit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-atesli-cocuk-ve-atesli-bebek-0-90-gun-v1",
+   "date": "2026-12-05",
+   "topicId": "atesli-cocuk-ve-atesli-bebek-0-90-gun",
+   "title": "Ateşli çocuk ve ateşli bebek (0-90 gün) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-neonatal-resusitasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "neonatal-resusitasyon",
+   "title": "Neonatal resüsitasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pediatrik-bls-als-v1",
+   "date": "2026-12-05",
+   "topicId": "pediatrik-bls-als",
+   "title": "Pediatrik BLS/ALS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-gebelikte-ilac-ve-goruntuleme-v1",
    "date": "2026-12-05",

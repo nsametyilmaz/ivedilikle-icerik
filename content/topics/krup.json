@@ -1,0 +1,223 @@
+{
+ "id": "krup",
+ "title": "Krup",
+ "chapter": "pediatri",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Cochrane 2018 + Westley skoru",
+ "summary": [
+  "6 ay-3 yaşta, çoğunlukla parainfluenza; havlar tarzda öksürük, inspiratuvar stridor, ses kısıklığı, gece kötüleşme.",
+  "Her şiddette tek doz deksametazon 0,15-0,6 mg/kg oral (hafifte 0,15 mg/kg yeterli).",
+  "Orta-ağır krupta nebulize adrenalin (1:1000, 0,5 mL/kg, en çok 5 mL); etkisi 1-2 saat, sonrasında en az 2-3 saat gözlem.",
+  "Çocuğu sakin tut, ebeveynin kucağında muayene et; gereksiz boğaz muayenesi ve girişimden kaçın.",
+  "Ayırıcı tanı: bakteriyel trakeit (toksik görünüm, adrenaline yanıtsız), epiglottit (salya, tripod pozisyonu), yabancı cisim, retrofaringeal apse."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "Westley skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "westley",
+     "title": "Westley krup skoru",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "bilinc",
+       "label": "Bilinç (0 normal, 5 dezoryante)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 5,
+       "step": 5
+      },
+      {
+       "id": "siyanoz",
+       "label": "Siyanoz (0 yok, 4 ajitasyonla, 5 istirahatte)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 5,
+       "step": 1
+      },
+      {
+       "id": "stridor",
+       "label": "Stridor (0 yok, 1 ajitasyonla, 2 istirahatte)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "hava",
+       "label": "Hava girişi (0 normal, 1 azalmış, 2 belirgin azalmış)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 2,
+       "step": 1
+      },
+      {
+       "id": "cekilme",
+       "label": "Çekilme (0 yok, 1 hafif, 2 orta, 3 ağır)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Westley",
+       "expr": "bilinc + siyanoz + stridor + hava + cekilme",
+       "unit": "puan",
+       "decimals": 0
+      }
+     ],
+     "note": "≤ 2 hafif: deksametazon, taburcu. 3-5 orta: deksametazon + gerekirse nebulize adrenalin, gözlem. 6-11 ağır: adrenalin + deksametazon, yatış. ≥ 12: solunum yetmezliği yakın."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Deksametazon",
+       "0,15-0,6 mg/kg oral (en çok 10-16 mg) [T]; kusuyorsa IM/IV"
+      ],
+      [
+       "Prednizolon (alternatif)",
+       "1-2 mg/kg"
+      ],
+      [
+       "Budesonid nebül",
+       "2 mg (kusan çocukta)"
+      ],
+      [
+       "Adrenalin nebül (1:1000)",
+       "0,5 mL/kg (en çok 5 mL)"
+      ]
+     ],
+     "refs": [
+      "krupcoch",
+      "westley"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Krup için uzun yıllar 'buhar' ve nemli hava önerildi; randomize çalışmalar nemlendirilmiş havanın etkisiz olduğunu gösterdi. Gece soğuk havaya çıkınca düzelme ise krupun doğal dalgalanmasıyla açıklanabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Her krupa deksametazon.",
+      "Orta-ağır: adrenalin nebül.",
+      "Adrenalin sonrası 2-3 saat gözlem.",
+      "Çocuğu ağlatma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Boyun AP grafisinde 'çan kulesi' (steeple) işareti.",
+      "Epiglottitte 'başparmak' işareti (lateral grafi).",
+      "Bakteriyel trakeit en sık S. aureus ile."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Oral deksametazonu tablet ezilerek veya IV formu oral verilerek kolayca uygulayabilirsin.",
+      "Taburcu ederken istirahatte stridor olmadığından emin ol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında, gece başlayan havlar öksürük ve istirahatte stridor; hafif çekilme, hava girişi normal, siyanoz yok, bilinç normal.",
+     "question": "Skor ve tedavi?",
+     "answer": "Westley 3 (stridor 2 + çekilme 1): orta krup. Deksametazon 0,6 mg/kg oral, nebulize adrenalin 0,5 mL/kg, 2-3 saat gözlem; istirahatte stridor kalmazsa taburcu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "krupcoch",
+   "title": "Glucocorticoids for croup in children",
+   "authors": "Gates A, et al.",
+   "journal": "Cochrane Database Syst Rev. 2018;8:CD001955",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gates+glucocorticoids+for+croup+in+children+Cochrane+2018"
+  },
+  {
+   "id": "westley",
+   "title": "Nebulized racemic epinephrine by IPPB for the treatment of croup (Westley skoru)",
+   "authors": "Westley CR, Cotton EK, Brooks JG.",
+   "journal": "Am J Dis Child. 1978;132(5):484-487",
+   "year": 1978,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Westley+Cotton+Brooks+nebulized+racemic+epinephrine+croup+1978"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Croup: Clinical features, evaluation, and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=croup%20management"
+  }
+ ]
+}
