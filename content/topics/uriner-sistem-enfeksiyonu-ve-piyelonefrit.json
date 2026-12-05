@@ -1,0 +1,188 @@
+{
+ "id": "uriner-sistem-enfeksiyonu-ve-piyelonefrit",
+ "title": "Üriner sistem enfeksiyonu ve piyelonefrit",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IDSA 2025 komplike ÜSE + EAU 2025",
+ "summary": [
+  "Komplike olmayan sistit (gebe olmayan kadın): nitrofurantoin 100 mg 2x1 5 gün veya fosfomisin 3 g tek doz.",
+  "IDSA 2025: ateş, yan ağrısı, titreme veya böbrek tutulumu, tıkanıklık, kateter veya stent varsa komplike ÜSE (piyelonefrit dahil).",
+  "Komplike ÜSE ampirik: 3./4. kuşak sefalosporin, piperasilin-tazobaktam veya florokinolon; sepsiste karbapenem de seçenek. Son 12 ayda florokinolon kullanana florokinolon verme.",
+  "Süre: düzelen hastada florokinolonla 5-7 gün, diğer ilaçlarla 7 gün (10-14 yerine); gram negatif bakteriyemide 7 gün.",
+  "Nitrofurantoin ve fosfomisin piyelonefritte uygun değildir (doku düzeyi düşük)."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi tablosu",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Ampirik tedavi",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Komplike olmayan sistit (kadın)",
+       "Nitrofurantoin 100 mg 2x1, 5 gün veya fosfomisin 3 g tek doz",
+       "TMP-SMX yalnız direnç < %20 ise (Türkiye'de genellikle yüksek) [T]"
+      ],
+      [
+       "Piyelonefrit, ayaktan",
+       "Seftriakson 1 g IV/IM tek doz, sonra kültüre göre oral; florokinolon (siprofloksasin 500 mg 2x1, 7 gün) yerel direnç düşükse",
+       "Kültür al"
+      ],
+      [
+       "Komplike ÜSE, sepsis yok",
+       "Seftriakson 1-2 g/gün veya piperasilin-tazobaktam veya florokinolon",
+       "Önceki kültürde dirençli ilaçtan kaçın"
+      ],
+      [
+       "Komplike ÜSE, sepsis veya ESBL riski",
+       "Karbapenem (meropenem) veya piperasilin-tazobaktam",
+       "Kültüre göre daralt, oral geç"
+      ],
+      [
+       "Gebede asemptomatik bakteriüri veya sistit",
+       "Sefaleksin, amoksisilin-klavulanat, fosfomisin (kültüre göre)",
+       "Tedavi edilir; piyelonefrit riskini azaltır"
+      ],
+      [
+       "Erkekte ateşsiz ÜSE",
+       "Kültüre göre 7 gün",
+       "Prostatit şüphesinde 10-14 gün"
+      ]
+     ],
+     "refs": [
+      "idsacuti25",
+      "eauinf"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ultrason veya BT: sepsis, 48-72 saatte düzelmeme, taş veya tıkanıklık şüphesi, emfizematöz piyelonefrit (diyabetik).",
+      "Kateterli hastada asemptomatik bakteriüri tedavi edilmez; semptomatik enfeksiyonda kateteri değiştir ve yeni kateterden kültür al.",
+      "Yaşlıda asemptomatik bakteriüri sık; konfüzyonu tek başına ÜSE'ye bağlama."
+     ],
+     "refs": [
+      "idsacuti25",
+      "eauinf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IDSA 2025 kılavuzu, diyabet veya ürolojik anomali tek başına olan hastayı artık otomatik olarak 'komplike' saymıyor; belirleyici olan sistemik bulgular ve tıkanıklık-kateter varlığı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sistit: nitrofurantoin 5 gün veya fosfomisin.",
+      "Piyelonefrit: kültür + seftriakson veya florokinolon.",
+      "Süre 7 gün yeterli.",
+      "Asemptomatik bakteriüri yalnız gebede tedavi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık etken E. coli.",
+      "Gebelikte florokinolon ve 3. trimesterde nitrofurantoin/TMP-SMX dikkat.",
+      "Emfizematöz piyelonefrit: kontrolsüz diyabet, gaz oluşturan bakteri, acil üroloji."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taburcu edeceğin piyelonefrit hastasının kültür sonucunu takip edecek bir sistem kur (telefon veya aile hekimi).",
+      "Hastanın son bir yılda kullandığı antibiyotikleri sor; ampirik seçimi buna göre yap."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında kadın, ateş 38,8, sağ yan ağrısı, kusma yok, sepsis bulgusu yok. 6 ay önce siprofloksasin kullanmış.",
+     "question": "Tedavi?",
+     "answer": "Piyelonefrit (komplike ÜSE): idrar kültürü, son 12 ayda florokinolon kullanımı var: seftriakson 1 g IV, ardından kültüre göre oral tedavi (toplam 7 gün); 48-72 saatte düzelmezse ultrason."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsacuti25",
+   "title": "Complicated urinary tract infections (cUTI): clinical guidelines for treatment and management",
+   "authors": "Infectious Diseases Society of America",
+   "journal": "IDSA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=IDSA+2025+guideline+complicated+urinary+tract+infection"
+  },
+  {
+   "id": "eauinf",
+   "title": "EAU Guidelines on Urological Infections",
+   "authors": "European Association of Urology",
+   "journal": "EAU, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://uroweb.org/guidelines/urological-infections"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute complicated urinary tract infection (including pyelonephritis) in adults and adolescents",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20pyelonephritis%20adults"
+  }
+ ]
+}

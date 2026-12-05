@@ -1,0 +1,198 @@
+{
+ "id": "testis-torsiyonu",
+ "title": "Testis torsiyonu",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EAU pediatrik üroloji + TWIST",
+ "summary": [
+  "Ani başlayan şiddetli skrotal ağrı, bulantı-kusma; en sık yenidoğan ve ergenlik.",
+  "Zaman kritik: ilk 6 saatte kurtarılma oranı > %90, 24 saatten sonra çok düşük.",
+  "Klinik şüphe yüksekse (TWIST ≥ 5) ultrasonu beklemeden acil üroloji ve cerrahi eksplorasyon.",
+  "Kremasterik refleks yokluğu ve testisin yüksek, yatay yerleşimi torsiyonu destekler.",
+  "Cerrahi gecikecekse manuel detorsiyon denenebilir (çoğunlukla içten dışa, 'kitap açar gibi')."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "twist",
+     "title": "TWIST skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Testis şişliği",
+       "points": 2
+      },
+      {
+       "label": "Sert testis",
+       "points": 2
+      },
+      {
+       "label": "Kremasterik refleks yok",
+       "points": 1
+      },
+      {
+       "label": "Bulantı veya kusma",
+       "points": 1
+      },
+      {
+       "label": "Yüksek yerleşimli testis",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 2,
+       "label": "Düşük risk: torsiyon olasılığı düşük, ultrason ile değerlendir",
+       "level": "low"
+      },
+      {
+       "min": 3,
+       "max": 4,
+       "label": "Orta risk: acil Doppler ultrason",
+       "level": "mid"
+      },
+      {
+       "min": 5,
+       "max": 7,
+       "label": "Yüksek risk: görüntülemeyi bekletmeden acil cerrahi",
+       "level": "high"
+      }
+     ],
+     "note": "Çocuklarda geliştirildi; erişkinde de yol gösterici."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Doppler ultrason: azalmış veya olmayan kan akımı, spermatik kordda 'girdap' işareti. Normal akım parsiyel veya aralıklı torsiyonu dışlamaz.",
+      "Ayırıcı tanı: apendiks testis torsiyonu (mavi nokta), epididimit, inkarsere herni, travma, Henoch-Schönlein."
+     ],
+     "refs": [
+      "twist"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Acil skrotal eksplorasyon, detorsiyon ve iki taraflı orşiopeksi.",
+      "Manuel detorsiyon: analjezi sonrası testisi orta hattan dışa (laterale) doğru 'kitap açar gibi' 180-360 derece çevir (torsiyonların çoğu içe doğrudur); ağrı artarsa ters yöne dene. Ağrının azalması başarıyı gösterir ama cerrahi yine gerekir [T]."
+     ],
+     "refs": [
+      "twist"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Torsiyona yatkınlık yaratan 'çan tokmağı' (bell clapper) anomalisi çoğunlukla iki taraflıdır; bu yüzden ameliyatta karşı testis de sabitlenir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "6 saat kuralı.",
+      "TWIST ≥ 5: doğrudan cerrahi.",
+      "Normal Doppler tam güvence değil.",
+      "İki taraflı orşiopeksi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Prehn bulgusu (testisi kaldırınca ağrının azalması) güvenilir değildir.",
+      "Apendiks testis torsiyonunda üst kutupta mavi nokta.",
+      "Yenidoğanda ekstravajinal torsiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Karın ağrısı ve kusma ile gelen ergen erkekte mutlaka skrotumu muayene et; torsiyon karın ağrısı olarak başvurabilir.",
+      "Üroloji ve ameliyathaneyi ultrasonla eş zamanlı haberdar et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "14 yaşında, 2 saattir ani sol skrotal ağrı ve kusma. Testis şiş, sert, yüksek yerleşimli, kremasterik refleks yok.",
+     "question": "Yaklaşım?",
+     "answer": "TWIST 7: yüksek risk. Analjezi, acil üroloji ve cerrahi eksplorasyon; ameliyat gecikecekse manuel detorsiyon denemesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "twist",
+   "title": "Development and initial validation of a scoring system to diagnose testicular torsion in children (TWIST)",
+   "authors": "Barbosa JA, et al.",
+   "journal": "J Urol. 2013;189(5):1859-1864",
+   "year": 2013,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barbosa+scoring+system+diagnose+testicular+torsion+children+TWIST"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Testicular torsion",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=testicular%20torsion"
+  }
+ ]
+}

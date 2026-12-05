@@ -1,0 +1,234 @@
+{
+ "id": "rabdomiyoliz",
+ "title": "Rabdomiyoliz",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler (NEJM) + McMahon skoru",
+ "summary": [
+  "Kas yıkımı: kas ağrısı, güçsüzlük, koyu idrar; CK genellikle normalin 5 katı (> 1000 U/L) üzerinde.",
+  "Nedenler: travma ve ezilme, uzun süre yerde kalma, aşırı egzersiz, nöbet, ilaçlar (statin), alkol ve uyuşturucu, hipertermi, enfeksiyon, elektrolit bozuklukları.",
+  "Ana komplikasyonlar: AKI, hiperkalemi, hipokalsemi (erken), kompartman sendromu, DİK.",
+  "Tedavi: erken ve yeterli izotonik sıvı; bikarbonat ve mannitolün üstünlüğü gösterilmedi.",
+  "McMahon skoru ≥ 6: diyaliz veya ölüm riski artmış."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve risk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Dipstikte kan pozitif, mikroskopide eritrosit yok: miyoglobinüri.",
+      "CK, elektrolitler (K, Ca, fosfat), kreatinin, ürik asit, kan gazı, koagülasyon, EKG.",
+      "Ekstremitede gergin, ağrılı kompartman: kompartman basıncı ölç, fasiotomi."
+     ],
+     "refs": [
+      "rabdonejm"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mcm",
+     "title": "McMahon skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş 51-70",
+       "points": 1.5
+      },
+      {
+       "label": "Yaş 71-80",
+       "points": 2.5
+      },
+      {
+       "label": "Yaş > 80",
+       "points": 3
+      },
+      {
+       "label": "Kadın",
+       "points": 1
+      },
+      {
+       "label": "İlk kreatinin 1,4-2,2 mg/dL",
+       "points": 1.5
+      },
+      {
+       "label": "İlk kreatinin > 2,2 mg/dL",
+       "points": 3
+      },
+      {
+       "label": "İlk kalsiyum < 7,5 mg/dL",
+       "points": 2
+      },
+      {
+       "label": "İlk CK > 40.000 U/L",
+       "points": 2
+      },
+      {
+       "label": "İlk fosfat 4,0-5,4 mg/dL",
+       "points": 1.5
+      },
+      {
+       "label": "İlk fosfat > 5,4 mg/dL",
+       "points": 3
+      },
+      {
+       "label": "İlk bikarbonat < 19 mmol/L",
+       "points": 2
+      },
+      {
+       "label": "Neden nöbet, senkop, egzersiz, statin veya miyozit değil",
+       "points": 3
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 5.5,
+       "label": "Düşük risk (diyaliz veya ölüm yaklaşık %3)",
+       "level": "low"
+      },
+      {
+       "min": 6,
+       "label": "Yüksek risk (yaklaşık %52'ye kadar)",
+       "level": "high",
+       "note": "Yakın izlem, nefroloji"
+      }
+     ],
+     "note": "Yaş, kreatinin ve fosfat maddelerinden yalnız birer tane seç."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İzotonik kristaloid erken başla; hedef idrar çıkışı yaklaşık 200-300 mL/saat (1-3 mL/kg/saat) [T], sıvı yüklenmesine dikkat.",
+      "Hiperkalemiyi tedavi et; hipokalsemiyi yalnız semptomatik veya hiperkalemi varsa düzelt (sonra rebound hiperkalsemi).",
+      "Ezilme yaralanmasında sıvıyı kurtarma öncesi başlat.",
+      "Diyaliz: dirençli hiperkalemi, asidoz, sıvı yüklenmesi, anüri.",
+      "Nefrotoksik ilaçlardan kaçın; statini kes."
+     ],
+     "refs": [
+      "rabdonejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1940'ta Londra bombardımanında enkaz altından çıkarılan kişilerde kurtarıldıktan sonra gelişen böbrek yetmezliğini tanımlayan Bywaters, rabdomiyolizin modern tanımını yaptı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "CK > 5 kat.",
+      "Dipstik kan +, eritrosit yok.",
+      "Erken izotonik sıvı.",
+      "Hiperkalemi ve kompartman sendromu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hipokalsemi erken dönemde (kalsiyum kasta çöker), geç dönemde hiperkalsemi.",
+      "Statin + fibrat veya statin + CYP3A4 inhibitörü (klaritromisin) rabdomiyoliz riskini artırır.",
+      "Ezilme sendromunda kurtarma öncesi sıvı başlanmalıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yerde uzun süre kalmış yaşlı hastada CK, kreatinin ve potasyumu iste, bası bölgelerini muayene et.",
+      "Aşırı egzersiz sonrası koyu idrar şikâyetiyle gelen genç hastayı sıvı tedavisiyle izle; CK'nın zirvesi 24-72 saatte."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında kadın, evde düşüp 2 gün yerde kalmış. CK 52.000, kreatinin 2,4, K 5,9, fosfat 5,8, bikarbonat 17.",
+     "question": "Risk ve tedavi?",
+     "answer": "McMahon: yaş 2,5 + kadın 1 + kreatinin 3 + CK 2 + fosfat 3 + bikarbonat 2 + neden 3 = 16,5: yüksek risk. İzotonik sıvı, hiperkalemi tedavisi, idrar çıkışı izlemi, kompartman muayenesi, nefroloji (diyaliz olasılığı)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rabdonejm",
+   "title": "Rhabdomyolysis and acute kidney injury",
+   "authors": "Bosch X, Poch E, Grau JM.",
+   "journal": "N Engl J Med. 2009;361(1):62-72",
+   "year": 2009,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bosch+rhabdomyolysis+acute+kidney+injury+NEJM+2009"
+  },
+  {
+   "id": "mcmahon",
+   "title": "A risk prediction score for kidney failure or mortality in rhabdomyolysis",
+   "authors": "McMahon GM, et al.",
+   "journal": "JAMA Intern Med. 2013;173(19):1821-1828",
+   "year": 2013,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McMahon+risk+prediction+score+kidney+failure+mortality+rhabdomyolysis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical manifestations and diagnosis of rhabdomyolysis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=rhabdomyolysis"
+  }
+ ]
+}

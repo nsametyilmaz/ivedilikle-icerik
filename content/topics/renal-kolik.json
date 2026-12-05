@@ -1,0 +1,179 @@
+{
+ "id": "renal-kolik",
+ "title": "Renal kolik",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EAU 2025 ürolitiyazis kılavuzu",
+ "summary": [
+  "Yandan kasığa yayılan kolik ağrı, hematüri, bulantı; hasta yerinde duramaz.",
+  "İlk tercih analjezik: NSAİİ (diklofenak, ibuprofen, ketorolak); alternatif metamizol, parasetamol; opioid ikinci basamak.",
+  "Görüntüleme: düşük doz kontrastsız BT altın standart; gebede, çocukta ve gençte ultrason.",
+  "Distal üreter taşı > 5 mm: medikal ekspulsif tedavi (tamsulosin 0,4 mg/gün).",
+  "Ateş + tıkanıklık (enfekte tıkalı böbrek) acil drenaj gerektirir (stent veya nefrostomi)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İdrar tetkiki (hematüri yaklaşık %85'te), kreatinin, gebelik testi; ateşte tam kan, kültür.",
+      "Yaşlıda ilk kez 'renal kolik' AAA'yı taklit edebilir: yatak başı ultrason.",
+      "Ayırıcı tanı: AAA, apandisit, divertikülit, over torsiyonu, ektopik gebelik, piyelonefrit, mezenter iskemi, safra kolik.",
+      "Ultrasonda hidronefroz ve mesane jetinin yokluğu tıkanıklığı destekler."
+     ],
+     "refs": [
+      "eautas"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Taş boyutu",
+      "Kendiliğinden düşme olasılığı (yaklaşık)"
+     ],
+     "rows": [
+      [
+       "< 4-5 mm",
+       "%70-90"
+      ],
+      [
+       "5-10 mm",
+       "%40-50"
+      ],
+      [
+       "> 10 mm",
+       "Düşük; girişim"
+      ]
+     ],
+     "refs": [
+      "eautas"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi ve taburculuk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Diklofenak 75 mg IM/IV veya ketorolak 15-30 mg IV veya ibuprofen; böbrek yetmezliği, ülser, gebelikte NSAİİ'den kaçın.",
+      "Metamizol 1 g IV veya parasetamol 1 g IV; yetersizse morfin titrasyonu.",
+      "Medikal ekspulsif tedavi: tamsulosin 0,4 mg/gün (distal taş > 5 mm), 4 haftaya kadar.",
+      "Acil üroloji: ateş + tıkanıklık, tek böbrek veya iki taraflı tıkanıklık, AKI, dirençli ağrı veya kusma, gebelik komplikasyonu.",
+      "Taburculuk: analjezi, sıvı, idrar süzme, 1-2 hafta içinde kontrol görüntüleme ve üroloji."
+     ],
+     "refs": [
+      "eautas"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Renal kolik ağrısının şiddeti taşın boyutuyla değil tıkanıklığın aniden oluşmasıyla ilişkilidir; küçük bir taş en şiddetli ağrıyı yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "NSAİİ ilk tercih.",
+      "Düşük doz BT veya ultrason.",
+      "> 5 mm distal taş: tamsulosin.",
+      "Ateş + tıkanıklık = acil drenaj.",
+      "Yaşlıda AAA'yı dışla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık taş tipi kalsiyum oksalat.",
+      "Ürik asit taşı radyolüsendir (direkt grafide görünmez, BT'de görünür).",
+      "Struvit taşı üreaz üreten bakterilerle (Proteus) ilişkilidir; staghorn taş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ateşli renal kolikte antibiyotik tek başına yetmez; üroloji ile aynı saatlerde drenaj planla.",
+      "Tekrarlayan taşta BT dozunu sınırlamak için ultrason ve düşük doz BT kullan."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında erkek, sağ yan ağrısı, mikroskopik hematüri, ateş yok, kreatinin normal. BT'de distal üreterde 6 mm taş, hafif hidronefroz.",
+     "question": "Yaklaşım?",
+     "answer": "Diklofenak IM, tamsulosin 0,4 mg/gün, sıvı, idrar süzme; ateş, kusma veya dirençli ağrıda geri gelmesi; 1-2 hafta içinde üroloji kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eautas",
+   "title": "EAU Guidelines on Urolithiasis",
+   "authors": "European Association of Urology",
+   "journal": "EAU, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://uroweb.org/guidelines/urolithiasis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Kidney stones in adults: Diagnosis and acute management of suspected nephrolithiasis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=nephrolithiasis%20acute%20management"
+  }
+ ]
+}

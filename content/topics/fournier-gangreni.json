@@ -1,0 +1,134 @@
+{
+ "id": "fournier-gangreni",
+ "title": "Fournier gangreni",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WSES/SIS-E 2022 deri ve yumuşak doku enfeksiyonu uzlaşısı",
+ "summary": [
+  "Perine, skrotum ve penisin nekrotizan fasiiti; polimikrobiyal.",
+  "Risk: diyabet, alkol, immünsüpresyon, obezite, perianal apse, ürolojik girişim.",
+  "Muayeneyle orantısız ağrı, ödem, krepitasyon, deri renk değişikliği, sistemik toksisite.",
+  "Geniş spektrumlu antibiyotik + klindamisin (toksin baskılama) + acil cerrahi debridman (gecikme mortaliteyi artırır).",
+  "LRINEC skoru düşük olsa da klinik şüphe yüksekse cerrahi eksplorasyon."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tanı kliniktir; BT yayılımı (gaz, fasya kalınlaşması) gösterir ama cerrahiyi geciktirmemeli.",
+      "Antibiyotik: piperasilin-tazobaktam veya meropenem + vankomisin (veya linezolid) + klindamisin.",
+      "Sepsis resüsitasyonu, glukoz kontrolü.",
+      "Acil ve tekrarlanan debridman; gerekirse fekal veya üriner diversiyon.",
+      "Hiperbarik oksijen yardımcı tedavidir, cerrahiyi geciktirmemeli."
+     ],
+     "refs": [
+      "fournier"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastalık adını 1883'te beş genç erkekte açıklanamayan skrotal gangren tanımlayan Fransız venerolog Jean-Alfred Fournier'den alır; bugün ise hastaların çoğu diyabetik ve orta yaşlıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrı muayeneyle orantısız.",
+      "Krepitasyon.",
+      "Antibiyotik + klindamisin.",
+      "Acil debridman."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Fournier gangreninin en önemli risk faktörü diyabettir.",
+      "Mortalite %20-40; debridmanın gecikmesi en önemli belirleyici."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Perianal apseli diyabetik hastanın tüm perinesini muayene et; deri altı krepitasyonu ara.",
+      "Cerrahı ararken 'nekrotizan fasiit şüphesi' ifadesini kullan; aciliyeti netleştirir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında diyabetik erkek, 3 gündür perine ağrısı; skrotumda morarma ve krepitasyon, ateş 39, KB 92/58.",
+     "question": "Yaklaşım?",
+     "answer": "Fournier gangreni + septik şok: sıvı, vazopressör, kültürler, piperasilin-tazobaktam + vankomisin + klindamisin, acil cerrahi debridman."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fournier",
+   "title": "Fournier's gangrene: current practices (derleme) ve WSES/SIS-E yumuşak doku enfeksiyonu kılavuzu 2022",
+   "authors": "Sartelli M, et al.",
+   "journal": "World J Emerg Surg. 2022;17:3",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sartelli+WSES+SIS-E+consensus+conference+skin+soft+tissue+infections+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Necrotizing soft tissue infections",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Fournier%20gangrene"
+  }
+ ]
+}

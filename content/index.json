@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 18,
+ "contentVersion": 19,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1354,67 +1354,122 @@
    "id": "akut-bobrek-hasari",
    "title": "Akut böbrek hasarı",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Tanım (KDIGO): kreatininde 48 saatte ≥ 0,3 mg/dL artış, 7 günde bazalin ≥ 1,5 katı veya 6 saat süren idrar < 0,5 mL/kg/saat.",
+   "kind": "topic"
   },
   {
    "id": "renal-kolik",
    "title": "Renal kolik",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Yandan kasığa yayılan kolik ağrı, hematüri, bulantı; hasta yerinde duramaz.",
+   "kind": "topic"
   },
   {
    "id": "uriner-sistem-enfeksiyonu-ve-piyelonefrit",
    "title": "Üriner sistem enfeksiyonu ve piyelonefrit",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Komplike olmayan sistit (gebe olmayan kadın): nitrofurantoin 100 mg 2x1 5 gün veya fosfomisin 3 g tek doz.",
+   "kind": "topic"
   },
   {
    "id": "akut-idrar-retansiyonu",
    "title": "Akut idrar retansiyonu",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ağrılı, ele gelen mesane ve idrar yapamama; yaşlı erkekte en sık neden BPH.",
+   "kind": "topic"
   },
   {
    "id": "testis-torsiyonu",
    "title": "Testis torsiyonu",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Ani başlayan şiddetli skrotal ağrı, bulantı-kusma; en sık yenidoğan ve ergenlik.",
+   "kind": "topic"
   },
   {
    "id": "epididimit",
    "title": "Epididimit",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yavaş başlayan (günler) skrotal ağrı ve şişlik, epididimde hassasiyet; ateş ve dizüri eşlik edebilir.",
+   "kind": "topic"
   },
   {
    "id": "fournier-gangreni",
    "title": "Fournier gangreni",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Perine, skrotum ve penisin nekrotizan fasiiti; polimikrobiyal.",
+   "kind": "topic"
   },
   {
    "id": "priapizm",
    "title": "Priapizm",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Cinsel uyarı olmadan 4 saatten uzun süren ereksiyon.",
+   "kind": "topic"
   },
   {
    "id": "hematuri",
    "title": "Hematüri",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Makroskopik hematüri, aksi kanıtlanana kadar malignite (mesane, böbrek) açısından araştırılmalı.",
+   "kind": "topic"
   },
   {
    "id": "diyaliz-hastasinin-acilleri",
    "title": "Diyaliz hastasının acilleri",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "En sık hayatı tehdit edenler: hiperkalemi, sıvı yüklenmesi ve pulmoner ödem, damar yolu kanaması, kateter enfeksiyonu ve sepsis.",
+   "kind": "topic"
   },
   {
    "id": "rabdomiyoliz",
    "title": "Rabdomiyoliz",
    "chapter": "renal-ve-uriner",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kas yıkımı: kas ağrısı, güçsüzlük, koyu idrar; CK genellikle normalin 5 katı (> 1000 U/L) üzerinde.",
+   "kind": "topic"
   },
   {
    "id": "hiperkalemi",
@@ -3919,6 +3974,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-rabdomiyoliz-v1",
+   "date": "2026-12-05",
+   "topicId": "rabdomiyoliz",
+   "title": "Rabdomiyoliz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-diyaliz-hastasinin-acilleri-v1",
+   "date": "2026-12-05",
+   "topicId": "diyaliz-hastasinin-acilleri",
+   "title": "Diyaliz hastasının acilleri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hematuri-v1",
+   "date": "2026-12-05",
+   "topicId": "hematuri",
+   "title": "Hematüri eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-priapizm-v1",
+   "date": "2026-12-05",
+   "topicId": "priapizm",
+   "title": "Priapizm eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-fournier-gangreni-v1",
+   "date": "2026-12-05",
+   "topicId": "fournier-gangreni",
+   "title": "Fournier gangreni eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-epididimit-v1",
+   "date": "2026-12-05",
+   "topicId": "epididimit",
+   "title": "Epididimit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-testis-torsiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "testis-torsiyonu",
+   "title": "Testis torsiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-idrar-retansiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-idrar-retansiyonu",
+   "title": "Akut idrar retansiyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-uriner-sistem-enfeksiyonu-ve-piyelonefrit-v1",
+   "date": "2026-12-05",
+   "topicId": "uriner-sistem-enfeksiyonu-ve-piyelonefrit",
+   "title": "Üriner sistem enfeksiyonu ve piyelonefrit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-renal-kolik-v1",
+   "date": "2026-12-05",
+   "topicId": "renal-kolik",
+   "title": "Renal kolik eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-bobrek-hasari-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-bobrek-hasari",
+   "title": "Akut böbrek hasarı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-yabanci-cisim-aspirasyonu-v1",
    "date": "2026-12-05",

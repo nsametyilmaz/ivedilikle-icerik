@@ -1,0 +1,163 @@
+{
+ "id": "hematuri",
+ "title": "Hematüri",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AUA/SUFU mikrohematüri kılavuzu + derlemeler",
+ "summary": [
+  "Makroskopik hematüri, aksi kanıtlanana kadar malignite (mesane, böbrek) açısından araştırılmalı.",
+  "Pıhtı retansiyonu: üç yollu büyük çaplı (20-24 F) kateter, pıhtı aspirasyonu ve sürekli mesane irrigasyonu.",
+  "Antikoagülan kullanımı hematürinin altındaki nedeni ortadan kaldırmaz; araştırma yine gerekir.",
+  "Dipstikte kan pozitif ama mikroskopide eritrosit yoksa miyoglobinüri veya hemoglobinüri düşün.",
+  "Ağrılı hematüri: taş, enfeksiyon; ağrısız hematüri: malignite."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Pıhtı retansiyonu",
+       "Üç yollu kateter, pıhtı boşaltma, sürekli irrigasyon; Hb kontrolü"
+      ],
+      [
+       "Hemodinamik instabilite",
+       "Resüsitasyon, transfüzyon, antikoagülan geri döndürme, acil üroloji (sistoskopi) veya girişimsel radyoloji"
+      ],
+      [
+       "Travma",
+       "BT ürografi veya kontrastlı BT"
+      ],
+      [
+       "Ateş + hematüri",
+       "ÜSE, piyelonefrit"
+      ],
+      [
+       "Proteinüri, ödem, hipertansiyon, AKI",
+       "Glomerülonefrit: idrar sedimenti, nefroloji"
+      ]
+     ],
+     "refs": [
+      "auahem25"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Taburcu edilen makroskopik hematürili hastaya üroloji randevusu (BT ürografi ve sistoskopi) ayarla; özellikle > 35 yaş ve sigara içen.",
+      "Siklofosfamid ve pelvik radyoterapi hemorajik sistite neden olur."
+     ],
+     "refs": [
+      "auahem25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pancar, böğürtlen, rifampisin, fenazopiridin ve porfiri idrarı kırmızıya boyar ama idrarda kan yoktur; 'kırmızı idrar her zaman hematüri değildir'."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Makroskopik hematüri = malignite araştır.",
+      "Pıhtıda üç yollu kateter.",
+      "Antikoagülan nedeni açıklamaz.",
+      "Dipstik pozitif, eritrosit yok: miyoglobin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ağrısız makroskopik hematürinin en sık ciddi nedeni mesane kanseridir.",
+      "Dismorfik eritrositler ve eritrosit silendiri glomerüler kaynağı gösterir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Üç yollu kateterle irrigasyon başlattığında giriş ve çıkış hacimlerini kaydet; çıkış azalırsa kateter tıkanmıştır.",
+      "Pıhtıyı 50 mL'lik kateter uçlu enjektörle elle aspire et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında, apiksaban kullanan, sigara içen erkek; makroskopik hematüri ve 6 saattir idrar yapamıyor. Hb 12,5, hemodinami stabil.",
+     "question": "Yaklaşım?",
+     "answer": "Pıhtı retansiyonu: üç yollu 22 F kateter, pıhtı aspirasyonu, sürekli irrigasyon; Hb izlemi; apiksabanı geçici beklet; üroloji ile BT ürografi ve sistoskopi planla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "auahem25",
+   "title": "Microhematuria: AUA/SUFU guideline",
+   "authors": "Barocas DA, et al.",
+   "journal": "J Urol. 2020;204(4):778-786 (2025 güncellemesi)",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AUA+SUFU+microhematuria+guideline"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of gross hematuria in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=gross%20hematuria%20evaluation"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "epididimit",
+ "title": "Epididimit",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "CDC 2021 cinsel yolla bulaşan enfeksiyon kılavuzu",
+ "summary": [
+  "Yavaş başlayan (günler) skrotal ağrı ve şişlik, epididimde hassasiyet; ateş ve dizüri eşlik edebilir.",
+  "Torsiyonu dışla: ani başlangıç, kusma, yüksek testis, kremasterik refleks yokluğu torsiyonu düşündürür; Doppler'de epididimde artmış akım epididimiti destekler.",
+  "Cinsel yolla bulaşan (klamidya, gonore) olasılığında: seftriakson 500 mg IM tek doz + doksisiklin 100 mg 2x1, 10 gün.",
+  "Enterik organizma olasılığında (yaşlı, enstrümantasyon, insertif anal ilişki): levofloksasin 500 mg/gün 10 gün (insertif anal ilişkide seftriaksonla birlikte).",
+  "Destek: skrotal elevasyon, NSAİİ, partner tedavisi."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Olası etken",
+      "Tedavi (CDC 2021)"
+     ],
+     "rows": [
+      [
+       "Klamidya veya gonore",
+       "Seftriakson 500 mg IM (≥ 150 kg: 1 g) + doksisiklin 100 mg 2x1, 10 gün"
+      ],
+      [
+       "Klamidya, gonore ve enterik (insertif anal ilişki)",
+       "Seftriakson 500 mg IM + levofloksasin 500 mg/gün, 10 gün"
+      ],
+      [
+       "Yalnız enterik (yaşlı, son ürolojik girişim, BPH)",
+       "Levofloksasin 500 mg/gün, 10 gün"
+      ]
+     ],
+     "refs": [
+      "cdcsti21"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tetkik: idrar tetkiki ve kültürü, idrarda klamidya-gonore NAAT; HIV ve sifiliz testi önerilir.",
+      "Apse, testis enfarktı veya yanıtsızlık: ultrason ve üroloji.",
+      "Çocukta epididimit nadirdir; idrar yolu anomalisi araştırılır."
+     ],
+     "refs": [
+      "cdcsti21"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Amiodaron kullanan hastalarda ilaca bağlı, enfeksiyöz olmayan epididimit görülebilir; genellikle doz azaltılınca düzelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce torsiyonu dışla.",
+      "Genç: seftriakson + doksisiklin.",
+      "Yaşlı/enterik: levofloksasin.",
+      "Partner tedavisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "35 yaş altında en sık etken C. trachomatis ve N. gonorrhoeae.",
+      "Epididimitte Doppler'de artmış akım; torsiyonda azalmış veya yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kinolon direnci yüksek bölgelerde enterik epididimitte kültür sonucuna göre tedaviyi düzenle [T].",
+      "Taburcu ederken 72 saatte düzelme yoksa geri gelmesini söyle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında erkek, 3 gündür artan sağ skrotal ağrı, dizüri. Epididim hassas, testis normal yerleşimli, kremasterik refleks var. Doppler'de epididimde artmış akım.",
+     "question": "Tedavi?",
+     "answer": "Seftriakson 500 mg IM + doksisiklin 100 mg 2x1 10 gün, NAAT, HIV-sifiliz testi, skrotal elevasyon, NSAİİ, partner bildirimi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdcsti21",
+   "title": "Sexually Transmitted Infections Treatment Guidelines, 2021 (Epididymitis)",
+   "authors": "Workowski KA, et al. (CDC)",
+   "journal": "MMWR Recomm Rep. 2021;70(4):1-187",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of acute scrotal pain in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20epididymitis"
+  }
+ ]
+}

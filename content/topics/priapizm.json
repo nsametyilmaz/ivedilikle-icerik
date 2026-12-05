@@ -1,0 +1,166 @@
+{
+ "id": "priapizm",
+ "title": "Priapizm",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AUA/SMSNA 2022 priapizm kılavuzu",
+ "summary": [
+  "Cinsel uyarı olmadan 4 saatten uzun süren ereksiyon.",
+  "İskemik (düşük akımlı): ağrılı, sert korpus kavernozum, glans yumuşak; acil.",
+  "Non-iskemik (yüksek akımlı): ağrısız, genellikle travma sonrası arteriyokavernöz fistül; acil değil.",
+  "Ayrım için kavernozal kan gazı: iskemikte koyu kan, pO2 < 30, pCO2 > 60, pH < 7,25.",
+  "İskemik priapizm: aspirasyon ± irrigasyon ve intrakavernöz fenilefrin; sorun sürerse üroloji (şant)."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "İskemik priapizm",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "> 4 saat, ağrılı sert ereksiyon"
+      },
+      {
+       "kind": "step",
+       "text": "Analjezi, penil blok (dorsal veya halka blok)"
+      },
+      {
+       "kind": "step",
+       "text": "Korpus kavernozuma 16-18 G kanülle aspirasyon (kavernozal kan gazı), gerekirse SF ile irrigasyon"
+      },
+      {
+       "kind": "step",
+       "text": "Fenilefrin intrakavernöz 100-200 µg (100-500 µg/mL), 3-5 dakikada bir, en çok 1 saat; monitörle"
+      },
+      {
+       "kind": "decision",
+       "text": "Detümesans var mı?",
+       "yes": "Gözlem ve nedene yönelik tedavi",
+       "no": "Üroloji: cerrahi şant"
+      },
+      {
+       "kind": "end",
+       "text": "Orak hücre hastasında priapizm tedavisi aynı; eş zamanlı hidrasyon, oksijen ve hematoloji"
+      }
+     ],
+     "refs": [
+      "auapri22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nedenler: intrakavernöz ilaçlar, PDE5 inhibitörleri (nadiren), antipsikotikler, trazodon, orak hücre hastalığı, lösemi, kokain.",
+      "Fenilefrinde hipertansiyon, bradikardi ve aritmi açısından izle; kardiyovasküler hastalıkta dikkat."
+     ],
+     "refs": [
+      "auapri22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İskemik priapizm bir tür kompartman sendromudur; 24-48 saatten sonra kalıcı erektil disfonksiyon oranı %90'a yaklaşır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "> 4 saat = priapizm.",
+      "Ağrılı = iskemik = acil.",
+      "Aspirasyon + fenilefrin.",
+      "Orak hücrede de aynı tedavi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Trazodon ve antipsikotikler alfa blokaj ile priapizm yapabilir.",
+      "Non-iskemik priapizm perineal veya penil travma sonrası, ağrısızdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Fenilefrini 1 mL'de 100-200 µg olacak şekilde sulandırıp küçük dozlarla ver; tekrarlar arasında 3-5 dakika bekle.",
+      "Hastaya sorunun tekrarlayabileceğini ve 4 saatten önce başvurması gerektiğini anlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "32 yaşında, orak hücre hastası, 6 saattir ağrılı ereksiyon. Kavernozal kanda pH 7,10.",
+     "question": "Tedavi?",
+     "answer": "İskemik priapizm: penil blok, aspirasyon ve irrigasyon, intrakavernöz fenilefrin 200 µg 3-5 dakikada bir (en çok 1 saat), aynı anda hidrasyon ve oksijen; yanıt yoksa üroloji ile şant."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "auapri22",
+   "title": "Diagnosis and management of priapism: AUA/SMSNA guideline",
+   "authors": "Bivalacqua TJ, et al.",
+   "journal": "J Urol. 2022;208(1):43-52",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bivalacqua+diagnosis+management+priapism+AUA+SMSNA+guideline+2022"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Priapism",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=priapism%20ischemic%20management"
+  }
+ ]
+}

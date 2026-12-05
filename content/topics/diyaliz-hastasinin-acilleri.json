@@ -1,0 +1,187 @@
+{
+ "id": "diyaliz-hastasinin-acilleri",
+ "title": "Diyaliz hastasının acilleri",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "UKKA 2023 hiperkalemi + derlemeler",
+ "summary": [
+  "En sık hayatı tehdit edenler: hiperkalemi, sıvı yüklenmesi ve pulmoner ödem, damar yolu kanaması, kateter enfeksiyonu ve sepsis.",
+  "Seans kaçıran hastada hiperkalemiyi EKG ve kan gazıyla hemen değerlendir; EKG normal olsa da tehlikeli olabilir.",
+  "Pulmoner ödem: oturur pozisyon, NIV, yüksek doz nitrat; diüretik çoğunlukla etkisiz; acil diyaliz.",
+  "Fistül veya greft kanaması: 10-20 dakika parmakla doğrudan bası; çevresel turnike yalnız masif kanamada.",
+  "Fistül kolundan tansiyon ölçme, kan alma ve damar yolu açma."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Durumlar ve yaklaşım",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Hiperkalemi",
+       "Kalsiyum glukonat, insülin-glukoz, salbutamol; acil diyaliz (kesin tedavi)"
+      ],
+      [
+       "Pulmoner ödem",
+       "NIV, nitrat infüzyonu, acil diyaliz"
+      ],
+      [
+       "Fistül kanaması",
+       "Doğrudan bası (10-20 dk), protamin (heparin sonrası), lokal hemostatik; anevrizma rüptürü: turnike ve damar cerrahisi"
+      ],
+      [
+       "Fistül trombozu (titreşim ve üfürüm yok)",
+       "Damar cerrahisi veya girişimsel radyoloji, 24-48 saat içinde"
+      ],
+      [
+       "Tünelli kateter enfeksiyonu, ateş",
+       "Kan kültürleri (kateter ve periferik), vankomisin + gram negatif kapsayan antibiyotik (seftazidim, sefepim)"
+      ],
+      [
+       "Diyaliz sırasında hipotansiyon",
+       "Ultrafiltrasyonu durdur, Trendelenburg, SF bolus; kanama, sepsis, perikardiyal efüzyon, MI düşün"
+      ],
+      [
+       "Dengesizlik (disequilibrium) sendromu",
+       "İlk seanslarda baş ağrısı, bulantı, konfüzyon, nöbet; seansı durdur, hipertonik salin veya mannitol"
+      ],
+      [
+       "Üremik perikardit",
+       "Yoğun diyaliz; tamponadda perikardiyosentez"
+      ]
+     ],
+     "refs": [
+      "ukka23",
+      "dializ"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Diyaliz hastasında böbrekten atılan ilaçların dozunu ayarla (enoksaparin, morfin, gabapentin, vankomisin, metformin yok).",
+      "Morfin yerine fentanil veya hidromorfon tercih et (aktif metabolit birikmesi) [T].",
+      "Gadolinyumlu kontrast: nefrojenik sistemik fibroz riski; gerekirse grup II ajan ve sonrasında diyaliz."
+     ],
+     "refs": [
+      "dializ"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Diyaliz hastalarında ani kardiyak ölüm en sık ölüm nedenidir ve özellikle haftanın en uzun ara döneminden (hafta sonu) sonraki ilk gün sıklaşır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Seans kaçırdıysa K'yı hemen ölç.",
+      "Pulmoner ödem: NIV + nitrat + diyaliz.",
+      "Fistül kanamasında doğrudan bası.",
+      "Fistül koluna dokunma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Diyaliz hastasında süksinilkolin hiperkalemide kontrendikedir.",
+      "Kalsifilaksi: ağrılı, nekrotik deri lezyonları, diyaliz hastalarında."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastanın diyaliz merkezini ve nefroloğunu erkenden ara; acil seans planlamak zaman alır.",
+      "Kuru ağırlığı ve son seans tarihini her diyaliz hastasında sor ve kaydet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hemodiyaliz hastası, iki seans kaçırmış; nefes darlığı, SpO2 %84, ral, KB 190/100, K 6,8, EKG'de sivri T.",
+     "question": "Yaklaşım?",
+     "answer": "Hiperkalemi + pulmoner ödem: kalsiyum glukonat, insülin-glukoz, salbutamol; NIV ve yüksek doz nitrat; acil hemodiyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ukka23",
+   "title": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults",
+   "authors": "UK Kidney Association",
+   "journal": "UKKA, 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ukkidney.org/health-professionals/guidelines/treatment-acute-hyperkalaemia-adults"
+  },
+  {
+   "id": "dializ",
+   "title": "Emergency department management of patients with end-stage renal disease (derleme)",
+   "authors": "Sacchetti A, et al. / derlemeler",
+   "journal": "",
+   "year": 2020,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+department+management+end-stage+renal+disease+dialysis+complications+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the management of chronic kidney disease in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hemodialysis%20complications%20emergency"
+  }
+ ]
+}

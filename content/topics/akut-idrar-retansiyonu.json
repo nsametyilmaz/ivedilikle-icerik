@@ -1,0 +1,135 @@
+{
+ "id": "akut-idrar-retansiyonu",
+ "title": "Akut idrar retansiyonu",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EAU 2025 erkek alt üriner sistem semptomları kılavuzu",
+ "summary": [
+  "Ağrılı, ele gelen mesane ve idrar yapamama; yaşlı erkekte en sık neden BPH.",
+  "Tetikleyiciler: antikolinerjik ve sempatomimetik ilaçlar, opioid, alkol, kabızlık, enfeksiyon, cerrahi sonrası, nörolojik hastalık.",
+  "Üretral kateterle hemen ve tamamen boşalt; kademeli boşaltma veya klempleme gerekmez.",
+  "Alfa bloker (tamsulosin 0,4 mg/gün) başla ve 2-3 gün sonra kateter çekme denemesi (TWOC).",
+  "Nörolojik bulgu, bel ağrısı veya eyer anestezisi: kauda ekina ve spinal kord basısını dışla."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mesane ultrasonu: hacim > 300-400 mL retansiyonu doğrular.",
+      "Kateter takılamıyorsa: daha büyük veya Coudé (kıvrık uçlu) kateter, bol lidokainli jel; olmazsa suprapubik kateter (üroloji).",
+      "Kateter sonrası hematüri (ex vacuo) ve hipotansiyon genellikle geçicidir; post-obstrüktif diürezde (> 200 mL/saat) sıvı ve elektrolit izle.",
+      "Kreatinin ve elektrolitler; tıkanıklığa bağlı AKI.",
+      "Kadında retansiyon nadir: pelvik kitle, prolapsus, nörolojik neden araştır."
+     ],
+     "refs": [
+      "eauluts"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kademeli boşaltma (her 200 mL'de klempleme) ile hematüri ve hipotansiyonun önlenebileceği inancı kanıta dayanmaz; hızlı ve tam boşaltma güvenlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Tam boşalt, klempleme yok.",
+      "Tamsulosin + TWOC.",
+      "İlaçları gözden geçir.",
+      "Nörolojik bulguyu ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık neden BPH.",
+      "Antihistaminikler, trisiklikler ve antikolinerjikler retansiyon yapar.",
+      "Post-obstrüktif diürez: kateter sonrası saatte > 200 mL idrar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kateter takarken penil anestezi için lidokainli jeli üretraya enjekte edip birkaç dakika bekle.",
+      "Taburculukta kateter bakımını ve TWOC randevusunu yazılı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında erkek, soğuk algınlığı için psödoefedrin ve antihistaminik almış; 12 saattir idrar yapamıyor. USG'de mesane 900 mL.",
+     "question": "Yaklaşım?",
+     "answer": "Üretral kateterle tam boşaltma, ilaçları kes, tamsulosin 0,4 mg başla, kreatinin kontrolü, 2-3 gün sonra kateter çekme denemesi (üroloji)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eauluts",
+   "title": "EAU Guidelines on Management of Non-neurogenic Male LUTS (akut idrar retansiyonu)",
+   "authors": "European Association of Urology",
+   "journal": "EAU, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute urinary retention",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20urinary%20retention"
+  }
+ ]
+}

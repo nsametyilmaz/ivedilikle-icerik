@@ -1,0 +1,245 @@
+{
+ "id": "akut-bobrek-hasari",
+ "title": "Akut böbrek hasarı",
+ "chapter": "renal-ve-uriner",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "KDIGO 2012 AKI kılavuzu",
+ "summary": [
+  "Tanım (KDIGO): kreatininde 48 saatte ≥ 0,3 mg/dL artış, 7 günde bazalin ≥ 1,5 katı veya 6 saat süren idrar < 0,5 mL/kg/saat.",
+  "Prerenal, renal (ATN, glomerülonefrit, interstisyel nefrit) ve postrenal (tıkanıklık) nedenleri ayır; postrenali ultrasonla hızla dışla.",
+  "İlaçları gözden geçir: NSAİİ, ACEİ/ARB, diüretik, metformin, aminoglikozid, kontrast; dozları böbrek fonksiyonuna göre ayarla.",
+  "Hipovolemide sıvı ver, ama sıvı yüklenmesinden kaçın; dengeli kristaloid tercih.",
+  "Acil diyaliz endikasyonları (AEIOU): dirençli asidoz, elektrolit (K), intoksikasyon, sıvı yüklenmesi, üremi komplikasyonları."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Evreleme ve hesaplar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "kdigo",
+     "title": "KDIGO evresi ve eGFR (CKD-EPI 2021)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "cr",
+       "label": "Güncel kreatinin",
+       "unit": "mg/dL",
+       "default": 2.4,
+       "min": 0.2,
+       "max": 20,
+       "step": 0.1
+      },
+      {
+       "id": "baz",
+       "label": "Bazal kreatinin",
+       "unit": "mg/dL",
+       "default": 1.0,
+       "min": 0.2,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 65,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      },
+      {
+       "id": "kadin",
+       "label": "Kadın (1) / erkek (0)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Kreatinin oranı",
+       "expr": "cr/baz",
+       "unit": "kat",
+       "decimals": 1
+      },
+      {
+       "label": "KDIGO evresi (kreatinine göre)",
+       "expr": "max(cr/baz >= 3 ? 3 : (cr/baz >= 2 ? 2 : (cr/baz >= 1.5 ? 1 : 0)), cr >= 4 ? 3 : 0)",
+       "unit": "",
+       "decimals": 0
+      },
+      {
+       "label": "eGFR (kararlı durumda geçerli)",
+       "expr": "142 * pow(min(cr/(kadin == 1 ? 0.7 : 0.9), 1), kadin == 1 ? -0.241 : -0.302) * pow(max(cr/(kadin == 1 ? 0.7 : 0.9), 1), -1.2) * pow(0.9938, yas) * (kadin == 1 ? 1.012 : 1)",
+       "unit": "mL/dk/1,73 m²",
+       "decimals": 0
+      }
+     ],
+     "note": "Evre 1: 1,5-1,9 kat veya ≥ 0,3 mg/dL artış; evre 2: 2-2,9 kat; evre 3: ≥ 3 kat, kreatinin ≥ 4 mg/dL veya diyaliz. İdrar ölçütleri ayrıca değerlendirilir. AKI'de kreatinin kararlı olmadığı için eGFR gerçek fonksiyonu olduğundan iyi gösterir."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "İpucu",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Prerenal",
+       "Hipovolemi, BUN/kreatinin > 20, FENa < %1 (diüretik alıyorsa FEÜre < %35)",
+       "Kusma-ishal, kanama, kalp yetmezliği, siroz, NSAİİ/ACEİ"
+      ],
+      [
+       "Renal",
+       "İdrar sedimentinde granüler silendir (ATN), eritrosit silendiri (GN), lökosit silendiri ve eozinofil (AİN)",
+       "Sepsis, rabdomiyoliz, nefrotoksin, vaskülit"
+      ],
+      [
+       "Postrenal",
+       "Ultrasonda hidronefroz, mesanede yüksek rezidü",
+       "BPH, taş, tümör, kateter tıkanıklığı"
+      ]
+     ],
+     "refs": [
+      "kdigoaki"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hemodinamiyi optimize et (MAP ≥ 65), hipovolemiyi düzelt; dengeli kristaloid.",
+      "Nefrotoksinleri kes; kontrastlı tetkik gerekiyorsa tanısal yarar ağır basıyorsa yap (kontrast nefropati riski abartılmış olabilir).",
+      "Diüretik AKI'yi tedavi etmez; yalnız sıvı yüklenmesinde.",
+      "Potasyum, asidoz, sıvı dengesi ve idrar çıkışını izle; mesane sondası tıkanıklık şüphesinde.",
+      "Acil diyaliz: dirençli hiperkalemi, pH < 7,1-7,15, diüretiğe dirençli pulmoner ödem, üremik perikardit veya ensefalopati, diyalizle atılan zehirler (metanol, lityum, salisilat)."
+     ],
+     "refs": [
+      "kdigoaki"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kreatinin ancak böbrek fonksiyonunun yaklaşık yarısı kaybedildikten sonra belirgin yükselir ve 24-48 saat gecikmeli artar; bu yüzden erken AKI'de idrar çıkışı kreatininden daha hızlı uyarı verir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,3 mg/dL / 48 saat veya 1,5 kat.",
+      "Önce postrenali dışla.",
+      "Nefrotoksinleri kes, dozları ayarla.",
+      "AEIOU."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "FENa < %1 prerenal; > %2 ATN.",
+      "Çamur kahvesi renkli granüler silendirler ATN'yi gösterir.",
+      "Hiperkalemi + metabolik asidoz + üremi en sık acil diyaliz endikasyonlarıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı erkekte AKI'de önce mesane ultrasonu yap; sonda takılınca 'AKI' düzelebilir.",
+      "Metformin kullanan AKI hastasında laktik asidozu kan gazıyla kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında, 3 gündür ishal, NSAİİ ve ACEİ kullanıyor. Bazal kreatinin 1,0, şimdi 2,4. İdrar azalmış.",
+     "question": "Evre ve yaklaşım?",
+     "answer": "Kreatinin 2,4 kat: KDIGO evre 2, prerenal (hipovolemi + NSAİİ + ACEİ). İlaçları kes, dengeli kristaloid, potasyum ve idrar izlemi, mesane ultrasonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kdigoaki",
+   "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+   "authors": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+   "journal": "Kidney Int Suppl. 2012;2(1):1-138",
+   "year": 2012,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+  },
+  {
+   "id": "ckdepi21",
+   "title": "New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021)",
+   "authors": "Inker LA, et al.",
+   "journal": "N Engl J Med. 2021;385(19):1737-1749",
+   "year": 2021,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Inker+new+creatinine+cystatin+C+based+equations+estimate+GFR+without+race+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of acute kidney injury among hospitalized adult patients",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20kidney%20injury%20evaluation"
+  }
+ ]
+}
