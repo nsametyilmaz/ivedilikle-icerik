@@ -1,0 +1,285 @@
+{
+ "id": "ilac-vankomisin",
+ "title": "Vankomisin",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ASHP/IDSA 2020 vankomisin uzlaşısı",
+ "summary": [
+  "Glikopeptit: MRSA, metisiline dirençli koagülaz negatif stafilokok, ampisiline dirençli enterokok.",
+  "Ağır hastada yükleme 20-35 mg/kg (gerçek ağırlık, en çok 3 g); idame 15-20 mg/kg 8-12 saatte bir.",
+  "Hedef AUC 400-600 mg.saat/L (veya çukur 15-20 µg/mL, daha az önerilen).",
+  "Hızlı infüzyonda vankomisin infüzyon reaksiyonu ('red man'): 1 g'ı en az 60 dakikada ver.",
+  "Böbrek fonksiyonuna göre doz; piperasilin-tazobaktamla AKI riski."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Ağır MRSA enfeksiyonu, sepsis (MRSA riski), menenjit (ek)",
+       "Yükleme 20-35 mg/kg (en çok 3 g), sonra 15-20 mg/kg 8-12 saatte bir",
+       "15 mg/kg 6 saatte bir (yükleme 20-30 mg/kg [T])"
+      ],
+      [
+       "C. difficile ishali",
+       "125 mg PO 6 saatte bir, 10 gün (IV etkisiz)",
+       "10 mg/kg PO 6 saatte bir (en çok 125 mg)"
+      ]
+     ],
+     "refs": [
+      "vanko20"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "vanko",
+     "title": "Yükleme dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Gerçek ağırlık",
+       "unit": "kg",
+       "default": 80,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "d",
+       "label": "Doz",
+       "unit": "mg/kg",
+       "default": 25,
+       "min": 20,
+       "max": 35,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Yükleme",
+       "expr": "min(d*kg, 3000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "En kısa infüzyon süresi (1 g/saat)",
+       "expr": "min(d*kg, 3000)/1000*60",
+       "unit": "dakika",
+       "decimals": 0
+      }
+     ],
+     "note": "İdame dozunu böbrek fonksiyonu ve düzey/AUC izlemiyle eczacıyla belirle."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "6-12 saat (böbrek yetmezliğinde günler)"
+      ],
+      [
+       "Atılım",
+       "Böbrek"
+      ]
+     ],
+     "refs": [
+      "vanko20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Böbrek yetmezliğinde doz ayarı ve düzey izlemi."
+     ],
+     "refs": [
+      "vanko20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Vankomisin infüzyon reaksiyonu (kızarma, kaşıntı, hipotansiyon): infüzyonu yavaşlat, antihistaminik.",
+      "Nefrotoksisite (yüksek çukur, eşlik eden nefrotoksikler).",
+      "Ototoksisite (nadir).",
+      "Nötropeni, DRESS (uzun kullanım)."
+     ],
+     "refs": [
+      "vanko20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Piperasilin-tazobaktam, aminoglikozid, kontrast, NSAİİ",
+       "Nefrotoksisite artar"
+      ],
+      [
+       "Kas gevşeticiler",
+       "Blok uzayabilir (nadir)"
+      ]
+     ],
+     "refs": [
+      "vanko20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Red man sendromu' adı yerini 'vankomisin infüzyon reaksiyonu' terimine bırakıyor; bu bir alerji değil, hızlı infüzyona bağlı histamin salınımıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yükleme 20-35 mg/kg, en çok 3 g.",
+      "1 g/saat hızla.",
+      "AUC 400-600.",
+      "Böbrek izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Oral vankomisin emilmez; C. difficile tedavisinde kullanılır.",
+      "IV vankomisin C. difficile'de etkisizdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yükleme dozunu böbrek fonksiyonundan bağımsız ver; ayarlama idame dozunda yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "90 kg, MRSA bakteriyemisi şüphesi, kreatinin normal.",
+     "question": "Yükleme?",
+     "answer": "25 mg/kg = 2250 mg IV (en az 2 saat 15 dakikada), sonra 15-20 mg/kg 8-12 saatte bir; düzey/AUC izlemi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "vanko20",
+   "title": "Therapeutic monitoring of vancomycin for serious MRSA infections: a revised consensus guideline (ASHP/IDSA/PIDS/SIDP)",
+   "authors": "Rybak MJ, et al.",
+   "journal": "Am J Health Syst Pharm. 2020;77(11):835-864",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rybak+therapeutic+monitoring+vancomycin+revised+consensus+guideline+2020"
+  },
+  {
+   "id": "dm-vancomycin-hydrochloride-for-injection",
+   "title": "Vancomycin hydrochloride for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Vancomycin+hydrochloride+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

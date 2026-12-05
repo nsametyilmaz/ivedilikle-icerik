@@ -1,0 +1,277 @@
+{
+ "id": "ilac-klaritromisin-azitromisin",
+ "title": "Klaritromisin ve azitromisin",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ATS/IDSA 2019",
+ "summary": [
+  "Makrolidler: atipik patojenler (Mycoplasma, Chlamydophila, Legionella) ve bazı gram pozitifler.",
+  "Yatan pnömonide beta-laktama eklenir: azitromisin 500 mg/gün IV/PO veya klaritromisin 500 mg 2x1.",
+  "Türkiye'de pnömokokta makrolid direnci yüksek: tek başına kullanma.",
+  "QT uzaması; klaritromisin güçlü CYP3A4 inhibitörüdür (statin, kolşisin, KKB, DOAK etkileşimleri).",
+  "Azitromisinin etkileşimi daha az, uzun yarılanma ömrü nedeniyle kısa kür."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Toplum kökenli pnömoni (beta-laktama ek)",
+       "Azitromisin 500 mg/gün IV/PO (3-5 gün) veya klaritromisin 500 mg 2x1",
+       "Azitromisin 10 mg/kg 1. gün, sonra 5 mg/kg/gün 4 gün [T]"
+      ],
+      [
+       "Boğmaca",
+       "Azitromisin 500 mg 1. gün, sonra 250 mg/gün 4 gün",
+       "< 6 ay: 10 mg/kg/gün 5 gün; ≥ 6 ay: 10 mg/kg 1. gün, 5 mg/kg 4 gün"
+      ],
+      [
+       "Klamidya",
+       "Azitromisin 1 g PO tek doz (doksisiklin 100 mg 2x1 7 gün tercih edilir)",
+       "Uzman"
+      ],
+      [
+       "Legionella",
+       "Azitromisin 500 mg/gün IV/PO (veya levofloksasin)",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Azitromisin",
+       "Yarılanma 68 saat; doku düzeyi yüksek"
+      ],
+      [
+       "Klaritromisin",
+       "Yarılanma 3-7 saat; CYP3A4 inhibitörü"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "QT uzaması, hipokalemi, hipomagnezemi, ciddi bradikardi.",
+      "Makrolid aşırı duyarlılığı.",
+      "Klaritromisin: kolşisin, simvastatin, lovastatin, ergotamin ile birlikte."
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "GİS yan etkiler (bulantı, ishal).",
+      "QT uzaması, torsades.",
+      "Kolestatik hepatit.",
+      "Ototoksisite (yüksek doz)."
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Klaritromisin + statin (simvastatin)",
+       "Rabdomiyoliz"
+      ],
+      [
+       "Klaritromisin + kolşisin",
+       "Ölümcül kolşisin toksisitesi"
+      ],
+      [
+       "Klaritromisin + KKB",
+       "Hipotansiyon, AKI"
+      ],
+      [
+       "QT uzatan ilaçlar",
+       "Torsades"
+      ],
+      [
+       "Varfarin, digoksin",
+       "Düzey veya etki artar"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Eritromisinin motilin agonisti etkisi nedeniyle üst GİS kanamasında endoskopi öncesi mideyi boşaltmak için kullanılır (250 mg IV)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Pnömonide beta-laktama ek.",
+      "Tek başına kullanma (direnç).",
+      "QT'ye dikkat.",
+      "Klaritromisin etkileşimleri."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Makrolidler 50S ribozomal alt birime bağlanır.",
+      "Klaritromisin güçlü CYP3A4 inhibitörüdür; azitromisin değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı ve çok ilaç kullanan hastada klaritromisin yerine azitromisin tercih et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Simvastatin ve amlodipin kullanan 75 yaşında hasta, toplum kökenli pnömoni, yatırılıyor.",
+     "question": "Makrolid?",
+     "answer": "Azitromisin 500 mg/gün (klaritromisin simvastatin ve amlodipinle etkileşir); seftriaksonla birlikte; QTc'yi kontrol et."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsacap19",
+   "title": "Diagnosis and treatment of adults with community-acquired pneumonia. An official ATS/IDSA clinical practice guideline",
+   "authors": "Metlay JP, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;200(7):e45-e67",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/"
+  },
+  {
+   "id": "dm-azithromycin",
+   "title": "Azithromycin - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Azithromycin"
+  },
+  {
+   "id": "dm-clarithromycin",
+   "title": "Clarithromycin - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Clarithromycin"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

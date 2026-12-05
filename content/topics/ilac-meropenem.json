@@ -1,0 +1,248 @@
+{
+ "id": "ilac-meropenem",
+ "title": "Meropenem",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "SSC 2026",
+ "summary": [
+  "Karbapenem: ESBL üreten gram negatifler, psödomonas ve anaeropları kapsar.",
+  "1 g IV 8 saatte bir; menenjitte 2 g 8 saatte bir.",
+  "Uzatılmış infüzyon (3 saat) sepsiste önerilir.",
+  "Valproat düzeyini hızla ve belirgin düşürür: birlikte kullanma.",
+  "Gereksiz kullanım karbapenem direncini artırır: ESBL riski veya ağır nozokomiyal enfeksiyonda sakla."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Sepsis (ESBL riski), nozokomiyal enfeksiyon",
+       "1 g IV 8 saatte bir (uzatılmış infüzyon önerilir)",
+       "20 mg/kg 8 saatte bir (en çok 1 g)"
+      ],
+      [
+       "Menenjit",
+       "2 g IV 8 saatte bir",
+       "40 mg/kg 8 saatte bir (en çok 2 g)"
+      ],
+      [
+       "Böbrek yetmezliği (CrCl 26-50)",
+       "1 g 12 saatte bir [T]",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "1 saat"
+      ],
+      [
+       "Atılım",
+       "Böbrek"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Karbapenem anafilaksisi.",
+      "Valproat kullanımı (alternatif seç)."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İshal, C. difficile.",
+      "Nöbet (imipeneme göre daha az).",
+      "Karaciğer enzim yükselmesi."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Valproat",
+       "Valproat düzeyi hızla düşer, nöbet"
+      ],
+      [
+       "Probenesid",
+       "Meropenem düzeyi artar"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karbapenemlerin valproatla etkileşimi o kadar güçlüdür ki valproat dozunu artırmak bile düzeyi tedavi aralığına çıkarmaz."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1 g 8 saatte bir.",
+      "Menenjitte 2 g.",
+      "Valproatla verme.",
+      "Karbapenemi sakla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ESBL üreten Enterobacterales'te ağır enfeksiyonda karbapenem ilk tercihtir.",
+      "Karbapenemler MRSA, Enterococcus faecium ve Stenotrophomonas'ı kapsamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Daha önce ESBL üremesi olan veya son 90 günde geniş spektrumlu antibiyotik alan septik hastada meropenemi düşün; kültür sonuçlarına göre daralt."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Valproat kullanan epilepsi hastası, ESBL'li E. coli ürosepsisi.",
+     "question": "Antibiyotik?",
+     "answer": "Meropenem valproat düzeyini düşürür: ertapenem de aynı etkileşime sahiptir; alternatif (ör. amikasin, duyarlılığa göre) veya antiepileptiği geçici olarak levetirasetama çevir; nörolojiye danış."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "dm-meropenem-for-injection",
+   "title": "Meropenem for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Meropenem+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

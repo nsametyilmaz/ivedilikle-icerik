@@ -1,0 +1,251 @@
+{
+ "id": "ilac-ampisilin-sulbaktam",
+ "title": "Ampisilin-sulbaktam",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ATS/IDSA 2019",
+ "summary": [
+  "Beta-laktam/beta-laktamaz inhibitörü: gram pozitifler, bazı gram negatifler ve anaeroplar.",
+  "1,5-3 g IV 6 saatte bir.",
+  "Toplum kökenli pnömoni (makrolidle), aspirasyon, ısırık enfeksiyonları, diyabetik ayak (hafif-orta), jinekolojik enfeksiyonlar.",
+  "Psödomonas ve ESBL'yi kapsamaz.",
+  "Acinetobacter enfeksiyonunda yüksek doz sulbaktam (uzman)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Toplum kökenli pnömoni (yatan)",
+       "1,5-3 g IV 6 saatte bir + makrolid",
+       "50 mg/kg (ampisilin) 6 saatte bir [T]"
+      ],
+      [
+       "Hayvan veya insan ısırığı (IV gerekiyorsa)",
+       "3 g IV 6 saatte bir",
+       "50 mg/kg (ampisilin) 6 saatte bir"
+      ],
+      [
+       "Aspirasyon pnömonisi, akciğer apsesi",
+       "3 g IV 6 saatte bir",
+       "Aynı"
+      ],
+      [
+       "Böbrek yetmezliği",
+       "CrCl 15-29: 12 saatte bir; 5-14: 24 saatte bir [T]",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "1 saat"
+      ],
+      [
+       "Oral karşılığı",
+       "Amoksisilin-klavulanat"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Penisilin alerjisi.",
+      "Enfeksiyöz mononükleoz (döküntü riski)."
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İshal, C. difficile.",
+      "Döküntü.",
+      "Karaciğer enzim yükselmesi."
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Allopurinol",
+       "Döküntü riski artar"
+      ],
+      [
+       "Metotreksat",
+       "Düzey artar"
+      ]
+     ],
+     "refs": [
+      "idsacap19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ampisilin EBV enfeksiyonu (mononükleoz) olan hastaların büyük çoğunluğunda makülopapüler döküntü yapar; bu gerçek alerji değildir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1,5-3 g 6 saatte bir.",
+      "Isırıkta iyi seçenek.",
+      "Psödomonas yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Isırık yaralarında Pasteurella (kedi, köpek) ve Eikenella (insan) kapsanmalıdır; amoksisilin-klavulanat/ampisilin-sulbaktam uygundur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kedi ısırığı derin delici yaralardır ve sıklıkla enfekte olur; profilaktik antibiyotik eşiğini düşük tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "El sırtında kedi ısırığı, 24 saat sonra yaygın selülit ve lenfanjit.",
+     "question": "Tedavi?",
+     "answer": "Ampisilin-sulbaktam 3 g IV 6 saatte bir (Pasteurella), elevasyon, tetanoz profilaksisi, tendon kılıfı ve eklem tutulumu açısından el cerrahisi değerlendirmesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsacap19",
+   "title": "Diagnosis and treatment of adults with community-acquired pneumonia. An official ATS/IDSA clinical practice guideline",
+   "authors": "Metlay JP, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;200(7):e45-e67",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/"
+  },
+  {
+   "id": "dm-ampicillin-and-sulbactam-for-injection",
+   "title": "Ampicillin and sulbactam for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ampicillin+and+sulbactam+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

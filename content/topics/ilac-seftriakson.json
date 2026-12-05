@@ -1,0 +1,301 @@
+{
+ "id": "ilac-seftriakson",
+ "title": "Seftriakson",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ATS/IDSA 2019 + ESCMID menenjit",
+ "summary": [
+  "Üçüncü kuşak sefalosporin; toplum kökenli pnömoni, menenjit, piyelonefrit, intraabdominal enfeksiyon (metronidazolle) ve gonoreda.",
+  "Erişkin 1-2 g IV/gün; menenjitte 2 g 12 saatte bir.",
+  "Çocukta 50-100 mg/kg/gün; menenjitte 100 mg/kg/gün (en çok 4 g).",
+  "Yenidoğanda IV kalsiyumla birlikte verilmez; hiperbilirubinemide kaçın.",
+  "Psödomonas, enterokok, MRSA ve atipikleri kapsamaz."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Toplum kökenli pnömoni (yatan)",
+       "1-2 g IV/gün + makrolid",
+       "50-75 mg/kg/gün (en çok 2 g)"
+      ],
+      [
+       "Bakteriyel menenjit",
+       "2 g IV 12 saatte bir (+ vankomisin ± ampisilin; deksametazon)",
+       "100 mg/kg/gün, 1-2 doza bölünmüş (en çok 4 g/gün)"
+      ],
+      [
+       "Piyelonefrit, ürosepsis",
+       "1-2 g IV/gün",
+       "50-75 mg/kg/gün"
+      ],
+      [
+       "Gonore",
+       "500 mg IM tek doz (≥ 150 kg: 1 g)",
+       "< 45 kg: 25-50 mg/kg IM (en çok 250 mg) [T]"
+      ],
+      [
+       "Lyme (nörolojik), diğer",
+       "2 g IV/gün",
+       "50-75 mg/kg/gün"
+      ]
+     ],
+     "refs": [
+      "idsacap19",
+      "escmidmen"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ctx-men",
+     "title": "Menenjit dozu (çocuk, 100 mg/kg/gün)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(100*kg, 4000)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Tek dozda veya 50 mg/kg 12 saatte bir olarak bölünebilir."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "6-9 saat (günde tek doz)"
+      ],
+      [
+       "Atılım",
+       "Safra ve böbrek; böbrek yetmezliğinde genellikle doz ayarı gerekmez"
+      ]
+     ],
+     "refs": [
+      "idsacap19",
+      "escmidmen"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sefalosporin anafilaksisi.",
+      "Penisilin alerjisi: ciddi olmayan reaksiyonlarda çapraz risk düşük (< %1-2); anafilakside dikkat.",
+      "Yenidoğan: hiperbilirubinemi; IV kalsiyum içeren sıvılarla eş zamanlı."
+     ],
+     "refs": [
+      "idsacap19",
+      "escmidmen"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Alerjik reaksiyon.",
+      "Safra çamuru (psödolitiyazis), özellikle çocukta.",
+      "C. difficile ishali.",
+      "Nadiren immün hemolitik anemi."
+     ],
+     "refs": [
+      "idsacap19",
+      "escmidmen"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Kalsiyum içeren IV sıvılar (yenidoğan)",
+       "Akciğer ve böbrekte ölümcül çökelti"
+      ],
+      [
+       "Varfarin",
+       "INR artabilir"
+      ]
+     ],
+     "refs": [
+      "idsacap19",
+      "escmidmen"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Seftriaksonun uzun yarılanma ömrü onu ayaktan parenteral antibiyotik tedavisi için ideal kılar; günde tek doz yeterlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1-2 g/gün; menenjitte 2 g x 2.",
+      "Çocuk menenjitte 100 mg/kg/gün.",
+      "Psödomonas yok.",
+      "Yenidoğanda kalsiyumla verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Menenjitte ampirik: seftriakson + vankomisin (+ > 50 yaş, gebe, immünsüpresede ampisilin) + deksametazon.",
+      "Penisilin alerjisinde seftriaksonla çapraz reaksiyon nadirdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Menenjit şüphesinde lomber ponksiyonu bekletmeden antibiyotiği ve deksametazonu ver (kan kültürü al)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "25 yaşında, ateş, ense sertliği, peteşi, KB 90/55.",
+     "question": "Ampirik tedavi?",
+     "answer": "Kan kültürü sonrası hemen seftriakson 2 g IV (12 saatte bir) + deksametazon 10 mg (meningokok sepsisi şüphesinde de), vankomisin; sıvı resüsitasyonu; damlacık izolasyonu ve temaslılara profilaksi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsacap19",
+   "title": "Diagnosis and treatment of adults with community-acquired pneumonia. An official ATS/IDSA clinical practice guideline",
+   "authors": "Metlay JP, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;200(7):e45-e67",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/"
+  },
+  {
+   "id": "escmidmen",
+   "title": "ESCMID guideline: diagnosis and treatment of acute bacterial meningitis",
+   "authors": "van de Beek D, et al.",
+   "journal": "Clin Microbiol Infect. 2016;22 Suppl 3:S37-S62",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=van+de+Beek+ESCMID+guideline+acute+bacterial+meningitis+2016"
+  },
+  {
+   "id": "dm-ceftriaxone-for-injection",
+   "title": "Ceftriaxone for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ceftriaxone+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

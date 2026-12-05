@@ -1,0 +1,252 @@
+{
+ "id": "ilac-piperasilin-tazobaktam",
+ "title": "Piperasilin-tazobaktam",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "SSC 2026",
+ "summary": [
+  "Geniş spektrumlu beta-laktam/beta-laktamaz inhibitörü; psödomonas ve anaeroplar dahil.",
+  "4,5 g IV 6 saatte bir (veya 8 saatte bir uzatılmış infüzyon).",
+  "SSC 2026: sepsiste beta-laktamların uzatılmış veya sürekli infüzyonu önerilir (ilk dozdan sonra).",
+  "Vankomisinle birlikte akut böbrek hasarı riski artabilir.",
+  "Böbrek yetmezliğinde doz ayarla."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Sepsis, nozokomiyal pnömoni, intraabdominal enfeksiyon",
+       "4,5 g IV 6 saatte bir (ilk doz 30 dakikada, sonra 4 saatlik uzatılmış infüzyon önerilir)",
+       "90-100 mg/kg (piperasilin) 6-8 saatte bir (en çok 4 g piperasilin)"
+      ],
+      [
+       "Febril nötropeni",
+       "4,5 g IV 6 saatte bir",
+       "Aynı"
+      ],
+      [
+       "Böbrek yetmezliği (CrCl 20-40)",
+       "3,375 g 6 saatte bir [T]",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "1 saat"
+      ],
+      [
+       "Etki",
+       "Zamana bağlı öldürme: MİK üzerinde kalma süresi önemli (uzatılmış infüzyonun gerekçesi)"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Penisilin anafilaksisi."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Alerji, ishal, C. difficile.",
+      "Trombositopeni, nötropeni (uzun kullanım).",
+      "Hipokalemi.",
+      "Vankomisinle birlikte AKI riski."
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Vankomisin",
+       "Akut böbrek hasarı riski artabilir"
+      ],
+      [
+       "Metotreksat",
+       "Düzey artar"
+      ],
+      [
+       "Aminoglikozidler",
+       "Aynı yoldan karıştırılırsa inaktivasyon"
+      ]
+     ],
+     "refs": [
+      "ssc26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uzatılmış infüzyon ile beta-laktam düzeyinin MİK üzerinde kaldığı süre uzar; SSC 2026 bu stratejiyi sepsiste mortalite yararına dayanarak önerir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4,5 g 6 saatte bir.",
+      "İlk doz hızlı, sonra uzatılmış infüzyon.",
+      "Psödomonas ve anaerop kapsar.",
+      "Vankomisinle AKI'ye dikkat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Beta-laktamlar zamana bağlı öldürür.",
+      "Tazobaktam ESBL'ye karşı güvenilir değildir; ciddi ESBL enfeksiyonunda karbapenem tercih edilir (MERINO)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Septik şokta ilk dozu gecikmeden ver; uzatılmış infüzyon ikinci dozdan itibaren başlatılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kolanjit, septik şok, böbrek fonksiyonu normal.",
+     "question": "Antibiyotik?",
+     "answer": "Kültürlerden sonra piperasilin-tazobaktam 4,5 g IV (ilk doz hızlı, sonra 6 saatte bir uzatılmış infüzyon); ERCP ile kaynak kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ssc26",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+   "authors": "Prescott H, Antonelli M, Alhazzani W, et al.",
+   "journal": "Crit Care Med. 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "id": "dm-piperacillin-and-tazobactam-for-injection",
+   "title": "Piperacillin and tazobactam for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Piperacillin+and+tazobactam+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

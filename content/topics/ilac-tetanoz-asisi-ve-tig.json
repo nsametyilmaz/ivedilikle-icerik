@@ -1,0 +1,250 @@
+{
+ "id": "ilac-tetanoz-asisi-ve-tig",
+ "title": "Tetanoz aşısı (Td) ve tetanoz immünoglobulini (TİG)",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "CDC yara profilaksisi + Sağlık Bakanlığı",
+ "summary": [
+  "Her yarada aşı öyküsünü ve yaranın tetanoz riskini değerlendir.",
+  "Temiz, küçük yara: ≥ 3 doz aşılıysa son dozdan 10 yıl geçtiyse Td; < 3 doz veya bilinmiyorsa Td.",
+  "Kirli veya büyük yara: ≥ 3 doz aşılıysa son dozdan 5 yıl geçtiyse Td; < 3 doz veya bilinmiyorsa Td + TİG 250 IU IM.",
+  "Td ve TİG farklı bölgelere, farklı enjektörlerle.",
+  "Tetanoz hastalığı: TİG (500 IU yeterli olabilir; 3000-6000 IU da kullanılır), metronidazol, yara debridmanı, kas spazmı için benzodiazepin ve magnezyum, yoğun bakım."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Temiz küçük yara, aşı ≥ 3 doz",
+       "Son doz > 10 yıl: Td 0,5 mL IM",
+       "Yaşa uygun aşı"
+      ],
+      [
+       "Temiz küçük yara, aşı < 3 doz veya bilinmiyor",
+       "Td 0,5 mL IM (aşı serisini tamamla)",
+       "Yaşa uygun aşı"
+      ],
+      [
+       "Kirli/büyük yara, aşı ≥ 3 doz",
+       "Son doz > 5 yıl: Td 0,5 mL IM",
+       "Yaşa uygun aşı"
+      ],
+      [
+       "Kirli/büyük yara, aşı < 3 doz veya bilinmiyor",
+       "Td 0,5 mL IM + TİG 250 IU IM (farklı bölge)",
+       "Yaşa uygun aşı + TİG 250 IU"
+      ],
+      [
+       "Tetanoz hastalığı",
+       "TİG 500 IU IM (bazı kaynaklar 3000-6000 IU) [T] + metronidazol 500 mg IV 6-8 saatte bir",
+       "Aynı [T]"
+      ]
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tablo",
+   "title": "Kirli yara örnekleri",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Toprak, dışkı, tükürükle kirlenmiş yaralar.",
+      "Delici yaralar (çivi batması), ısırıklar.",
+      "Ezilme, avülsiyon, yanık, donuk.",
+      "6 saatten eski, nekrotik doku veya yabancı cisim içeren yaralar."
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Td: önceki dozdan sonra anafilaksi; aşıdan sonra 6 hafta içinde Guillain-Barré öyküsü (dikkat).",
+      "TİG: kontrendikasyon nadirdir."
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Td: enjeksiyon yerinde ağrı, şişlik; sık doz yapılırsa Arthus reaksiyonu.",
+      "TİG: enjeksiyon yerinde ağrı, nadiren alerji."
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "TİG ile aynı bölge",
+       "Aşı yanıtı azalabilir; farklı ekstremite kullan"
+      ]
+     ],
+     "refs": [
+      "cdctet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tetanoz toksini (tetanospazmin) inhibitör nöronlardan GABA ve glisin salınımını engeller; aynı aileden botulinum toksini ise asetilkolin salınımını engelleyerek tersine gevşek felç yapar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de tetanoz vakalarının çoğu aşı serisi tamamlanmamış yaşlı erişkinlerde görülür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Temiz: 10 yıl; kirli: 5 yıl.",
+      "< 3 doz + kirli = Td + TİG.",
+      "Farklı bölgelere."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TİG pasif, Td aktif bağışıklık sağlar.",
+      "Tetanozda en erken bulgu çoğunlukla trismustur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aşı kartı yoksa yaşlı hastayı 'aşı bilinmiyor' kabul et.",
+      "Aşı serisini tamamlamak için aile hekimine yönlendir (0, 1. ay, 6-12. ay)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında çiftçi, tarlada paslı çatalla ayağına delici yara; aşı öyküsü bilinmiyor.",
+     "question": "Profilaksi?",
+     "answer": "Kirli yara + aşı bilinmiyor: Td 0,5 mL IM + TİG 250 IU IM (farklı bölge), yara bakımı; aşı serisini tamamla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cdctet",
+   "title": "Tetanus: clinical care and wound management (prophylaxis)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC",
+   "year": 2024,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/tetanus/hcp/clinical-care/index.html"
+  },
+  {
+   "id": "dm-tetanus-immune-globulin",
+   "title": "Tetanus immune globulin - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Tetanus+immune+globulin"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

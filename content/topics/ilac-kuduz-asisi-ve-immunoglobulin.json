@@ -1,0 +1,310 @@
+{
+ "id": "ilac-kuduz-asisi-ve-immunoglobulin",
+ "title": "Kuduz aşısı ve kuduz immünoglobulini",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Sağlık Bakanlığı Kuduz Profilaksi Rehberi 2019",
+ "summary": [
+  "Yara bakımı en önemli adımdır: bol su ve sabunla en az 15 dakika yıka, sonra antiseptik.",
+  "Kategori II (kanamasız sıyrık): aşı. Kategori III (deriyi delen ısırık, mukoza teması, baş-boyun, parmak uçları): aşı + kuduz immünoglobulini (KİG).",
+  "Türkiye şeması: 0, 3, 7 ve 14-28. günlerde birer doz IM (deltoid; küçük çocukta uyluk); alternatif 2-1-1 (0. gün iki doz, 7 ve 21. gün).",
+  "KİG: insan kaynaklı 20 IU/kg, at kaynaklı 40 IU/kg; mümkün olanın tamamı yara içine ve çevresine, kalanı uzak bölgeye IM.",
+  "Önceden tam aşılı kişiye 0 ve 3. günde iki doz yeterli; KİG gerekmez."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Kategori II temas",
+       "Aşı: 0, 3, 7, 14-28. gün (4 doz) IM",
+       "Aynı"
+      ],
+      [
+       "Kategori III temas",
+       "Aşı + KİG (insan 20 IU/kg veya at 40 IU/kg), ilk aşıyla birlikte veya en geç 7 gün içinde",
+       "Aynı"
+      ],
+      [
+       "Önceden tam aşılı kişi",
+       "0 ve 3. gün aşı; KİG yok",
+       "Aynı"
+      ],
+      [
+       "Bağışıklığı baskılanmış kişi",
+       "Vaka bazında; ek doz ve antikor kontrolü gerekebilir",
+       "Aynı"
+      ]
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "kig",
+     "title": "KİG dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 2,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İnsan kaynaklı (20 IU/kg)",
+       "expr": "20*kg",
+       "unit": "IU",
+       "decimals": 0
+      },
+      {
+       "label": "At kaynaklı (40 IU/kg)",
+       "expr": "40*kg",
+       "unit": "IU",
+       "decimals": 0
+      }
+     ],
+     "note": "Doz artırılmaz (aşı yanıtını baskılar). Aşıyla aynı enjektör ve aynı bölge kullanılmaz; gluteal bölgeye yapılmaz."
+    }
+   ]
+  },
+  {
+   "key": "kategori",
+   "title": "Temas kategorileri ve gözlem",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kategori",
+      "Temas",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "I",
+       "Dokunma, besleme, sağlam derinin yalanması",
+       "Profilaksi gerekmez"
+      ],
+      [
+       "II",
+       "Kanamasız küçük tırmalama veya sıyrık",
+       "Yara bakımı + aşı"
+      ],
+      [
+       "III",
+       "Deriyi delen ısırık veya tırmalama; mukozanın salyayla teması; baş-boyun, parmak uçları",
+       "Yara bakımı + aşı + KİG"
+      ],
+      [
+       "IV (Türkiye)",
+       "Kuduz riski olan yabani hayvan teması",
+       "Gözlem beklenmeden aşı ve gerekirse KİG"
+      ]
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sağlıklı ve gözlemlenebilen kedi-köpek 10 gün izlenir; hayvan sağlıklı kalırsa aşı durdurulur.",
+      "Yabani ve gözlemlenemeyen hayvanlarda gözlem beklenmeden profilaksi başlanır.",
+      "Türkiye verilerine göre fare, sıçan, tavşan gibi kemirgenler ve kümes hayvanlarında profilaksi gerekmez; yarasa temasında il kuduz merkeziyle görüş.",
+      "Yara mümkünse dikilmez; gerekirse KİG uygulandıktan sonra az sayıda dikiş."
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Temas sonrası profilakside kontrendikasyon yoktur (gebelik dahil).",
+      "KİG 7. günden sonra verilmez (aşı yanıtı başlamıştır)."
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Aşı: enjeksiyon yerinde ağrı, ateş, baş ağrısı.",
+      "At kaynaklı KİG: serum hastalığı, anafilaksi (adrenalin hazır)."
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Kortikosteroid, immünsüpresifler, klorokin",
+       "Aşı yanıtı azalabilir"
+      ],
+      [
+       "KİG",
+       "Aşıyla aynı bölgeye yapılırsa aşı yanıtını baskılar"
+      ]
+     ],
+     "refs": [
+      "tckuduz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kuduz belirtiler başladıktan sonra neredeyse her zaman ölümcüldür; ancak zamanında ve doğru yapılan temas sonrası profilaksi neredeyse %100 koruyucudur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce yarayı 15 dakika yıka.",
+      "Kat. II: aşı; kat. III: aşı + KİG.",
+      "0-3-7-14/28.",
+      "KİG 20 IU/kg (insan), 40 IU/kg (at)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kuduz virüsü periferik sinirler boyunca merkezi sinir sistemine ilerler; baş-boyun ısırıklarında kuluçka süresi kısadır.",
+      "KİG ilk aşı dozundan sonraki 7. günden sonra verilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "KİG'i parmak ısırıklarında parmak boyunca dikkatle infiltre et; kompartman basıncına ve dolaşıma dikkat.",
+      "Profilaksi takibi için hastayı il kuduz birimine bildir ve aşı kartını ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "8 yaşında, 25 kg çocuk, sahipsiz köpek tarafından yanağından ısırılmış, kanayan yara.",
+     "question": "Profilaksi?",
+     "answer": "Kategori III: yarayı 15 dakika sabunlu suyla yıka, insan KİG 500 IU (20 IU/kg) mümkün olanı yaraya infiltre et, kalanı uyluk IM; aşı 0, 3, 7, 14-28. gün; tetanoz profilaksisi ve antibiyotik (yüz)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tckuduz",
+   "title": "Kuduz Profilaksi Rehberi",
+   "authors": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+   "journal": "Ankara, 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/depo/Yayinlarimiz/Rehberler/Kuduz_Profilaksi_Rehberi.pdf"
+  },
+  {
+   "id": "dm-rabies-immune-globulin-human",
+   "title": "Rabies immune globulin human - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Rabies+immune+globulin+human"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

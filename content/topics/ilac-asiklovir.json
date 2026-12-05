@@ -1,0 +1,278 @@
+{
+ "id": "ilac-asiklovir",
+ "title": "Asiklovir",
+ "kind": "drug",
+ "chapter": "ilac-enfeksiyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Ensefalit kılavuzları + prospektüs",
+ "summary": [
+  "HSV ve VZV'ye etkili nükleozid analoğu.",
+  "HSV ensefaliti şüphesinde hemen 10 mg/kg IV 8 saatte bir (ideal ağırlıkla), 14-21 gün; LP ve PCR sonucu beklenmez.",
+  "Bağışıklığı baskılanmış hastada zona veya yaygın VZV: 10 mg/kg IV 8 saatte bir.",
+  "Zona (bağışıklığı normal, ilk 72 saat): 800 mg PO 5x1, 7 gün (veya valasiklovir 1 g 3x1).",
+  "Nefrotoksisite (kristal nefropati): iyi hidrasyon, böbrek fonksiyonuna göre doz."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "HSV ensefaliti",
+       "10 mg/kg IV 8 saatte bir, 1 saatte infüzyon, 14-21 gün",
+       "3 ay-12 yaş: 10-15 mg/kg (≥ 12 yaş 10 mg/kg) 8 saatte bir; yenidoğan 20 mg/kg 8 saatte bir"
+      ],
+      [
+       "VZV (bağışıklığı baskılanmış, yaygın, viseral)",
+       "10 mg/kg IV 8 saatte bir",
+       "10 mg/kg (veya 500 mg/m²) 8 saatte bir"
+      ],
+      [
+       "Zona (bağışıklığı normal)",
+       "800 mg PO 5x1, 7 gün",
+       "20 mg/kg PO 4x1 (en çok 800 mg), 5 gün [T]"
+      ],
+      [
+       "Genital herpes (ilk atak)",
+       "400 mg PO 3x1, 7-10 gün",
+       "Uzman"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "acv",
+     "title": "Ensefalit dozu (ideal ağırlık)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "boy",
+       "label": "Boy",
+       "unit": "cm",
+       "default": 170,
+       "min": 140,
+       "max": 210,
+       "step": 1
+      },
+      {
+       "id": "cins",
+       "label": "Cinsiyet (1 erkek, 0 kadın)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Gerçek ağırlık",
+       "unit": "kg",
+       "default": 90,
+       "min": 30,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İdeal ağırlık",
+       "expr": "(cins == 1 ? 50 : 45.5) + 0.91*(boy - 152.4)",
+       "unit": "kg",
+       "decimals": 0
+      },
+      {
+       "label": "Doz (10 mg/kg, ideal veya gerçekten küçük olan)",
+       "expr": "10*min(kg, (cins == 1 ? 50 : 45.5) + 0.91*(boy - 152.4))",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Obezde ideal ağırlık kullanılır [T]. CrCl < 50 mL/dk'da doz aralığını uzat. Bol sıvı ver."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Yarılanma ömrü",
+       "2-3 saat (böbrek yetmezliğinde uzar)"
+      ],
+      [
+       "Oral biyoyararlanım",
+       "%15-30 (valasiklovir daha iyi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Böbrek yetmezliğinde doz ayarı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kristal nefropati, akut böbrek hasarı (hızlı infüzyon, dehidratasyon).",
+      "Nörotoksisite (konfüzyon, halüsinasyon, tremor), özellikle böbrek yetmezliğinde.",
+      "Flebit."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Nefrotoksik ilaçlar",
+       "AKI riski"
+      ],
+      [
+       "Probenesid",
+       "Asiklovir düzeyi artar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "HSV ensefalitinde tedavisiz mortalite %70'in üzerindedir; asiklovirle %10-20'ye iner, bu yüzden şüphe anında ampirik başlanır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ensefalit: 10 mg/kg 8 saatte bir, beklemeden.",
+      "İdeal ağırlık.",
+      "Hidrasyon.",
+      "Böbrekte doz ayarı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HSV ensefaliti en sık temporal lobu tutar (MR'da temporal sinyal artışı, EEG'de periyodik lateralize deşarjlar).",
+      "Asiklovir böbrek tübüllerinde kristalleşebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ateş + bilinç değişikliği + nöbet veya davranış değişikliği olan hastada asikloviri lomber ponksiyondan önce başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında kadın, 3 gündür ateş, davranış değişikliği, bugün nöbet. 60 kg, böbrek fonksiyonu normal.",
+     "question": "Tedavi?",
+     "answer": "Asiklovir 600 mg IV 8 saatte bir (1 saatte), menenjit dozunda seftriakson + vankomisin (± ampisilin) ampirik; BT, LP (HSV PCR), MR."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-acyclovir-sodium-injection",
+   "title": "Acyclovir sodium injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Acyclovir+sodium+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

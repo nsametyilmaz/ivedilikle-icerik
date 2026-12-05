@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 13,
+ "contentVersion": 14,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3482,64 +3482,100 @@
    "id": "ilac-seftriakson",
    "title": "Seftriakson",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Üçüncü kuşak sefalosporin; toplum kökenli pnömoni, menenjit, piyelonefrit, intraabdominal enfeksiyon (metronidazolle) ve gonoreda."
   },
   {
    "id": "ilac-piperasilin-tazobaktam",
    "title": "Piperasilin-tazobaktam",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Geniş spektrumlu beta-laktam/beta-laktamaz inhibitörü; psödomonas ve anaeroplar dahil."
   },
   {
    "id": "ilac-meropenem",
    "title": "Meropenem",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Karbapenem: ESBL üreten gram negatifler, psödomonas ve anaeropları kapsar."
   },
   {
    "id": "ilac-vankomisin",
    "title": "Vankomisin",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Glikopeptit: MRSA, metisiline dirençli koagülaz negatif stafilokok, ampisiline dirençli enterokok."
   },
   {
    "id": "ilac-ampisilin-sulbaktam",
    "title": "Ampisilin-sulbaktam",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Beta-laktam/beta-laktamaz inhibitörü: gram pozitifler, bazı gram negatifler ve anaeroplar."
   },
   {
    "id": "ilac-klaritromisin-azitromisin",
-   "title": "Klaritromisin / azitromisin",
+   "title": "Klaritromisin ve azitromisin",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Makrolidler: atipik patojenler (Mycoplasma, Chlamydophila, Legionella) ve bazı gram pozitifler."
   },
   {
    "id": "ilac-asiklovir",
    "title": "Asiklovir",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "HSV ve VZV'ye etkili nükleozid analoğu."
   },
   {
    "id": "ilac-tetanoz-asisi-ve-tig",
-   "title": "Tetanoz aşısı ve TIG",
+   "title": "Tetanoz aşısı (Td) ve tetanoz immünoglobulini (TİG)",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Her yarada aşı öyküsünü ve yaranın tetanoz riskini değerlendir."
   },
   {
    "id": "ilac-kuduz-asisi-ve-immunoglobulin",
-   "title": "Kuduz aşısı ve immünoglobulin",
+   "title": "Kuduz aşısı ve kuduz immünoglobulini",
    "chapter": "ilac-enfeksiyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Yara bakımı en önemli adımdır: bol su ve sabunla en az 15 dakika yıka, sonra antiseptik."
   },
   {
    "id": "ilac-ondansetron",
@@ -3613,6 +3649,69 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-kuduz-asisi-ve-immunoglobulin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-kuduz-asisi-ve-immunoglobulin",
+   "title": "Kuduz aşısı ve kuduz immünoglobulini eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-tetanoz-asisi-ve-tig-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-tetanoz-asisi-ve-tig",
+   "title": "Tetanoz aşısı (Td) ve tetanoz immünoglobulini (TİG) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-asiklovir-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-asiklovir",
+   "title": "Asiklovir eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-klaritromisin-azitromisin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-klaritromisin-azitromisin",
+   "title": "Klaritromisin ve azitromisin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-ampisilin-sulbaktam-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-ampisilin-sulbaktam",
+   "title": "Ampisilin-sulbaktam eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-vankomisin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-vankomisin",
+   "title": "Vankomisin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-meropenem-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-meropenem",
+   "title": "Meropenem eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-piperasilin-tazobaktam-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-piperasilin-tazobaktam",
+   "title": "Piperasilin-tazobaktam eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-seftriakson-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-seftriakson",
+   "title": "Seftriakson eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-ikatibant-c1-inhibitor-v1",
    "date": "2026-12-05",
