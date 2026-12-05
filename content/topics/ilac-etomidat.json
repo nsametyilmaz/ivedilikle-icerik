@@ -1,0 +1,259 @@
+{
+ "id": "ilac-etomidat",
+ "title": "Etomidat",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "DAS + derlemeler",
+ "summary": [
+  "GABA-A agonisti hipnotik; hemodinamiyi en az etkileyen indüksiyon ajanlarından.",
+  "RSI dozu 0,3 mg/kg IV (şokta 0,15-0,2 mg/kg).",
+  "Analjezik etkisi yoktur.",
+  "Tek doz bile adrenal kortizol sentezini 6-24 saat baskılar; septik şokta klinik önemi tartışmalıdır.",
+  "Türkiye'de bulunabilirliği kuruma göre değişir [T]."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "RSI indüksiyonu",
+       "0,3 mg/kg IV (şokta 0,15-0,2 mg/kg)",
+       "0,3 mg/kg IV (> 10 yaş) [T]"
+      ],
+      [
+       "Kısa işlem sedasyonu (kardiyoversiyon)",
+       "0,1-0,15 mg/kg IV [T]",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "eto-doz",
+     "title": "RSI dozu (0,3 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "0.3*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (2 mg/mL)",
+       "expr": "(0.3*kg)/2",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 20 mg/10 mL = 2 mg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "30-60 saniye"
+      ],
+      [
+       "Süre",
+       "3-5 dakika"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Adrenal yetmezlik (göreceli)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Miyoklonus (nöbetle karışabilir), enjeksiyon ağrısı, bulantı-kusma.",
+      "Adrenal baskılanma (11-beta-hidroksilaz inhibisyonu)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Diğer sedatifler",
+       "Etki artar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Etomidat bir dönem yoğun bakımda sürekli sedasyon için kullanıldı; adrenal baskılanmaya bağlı mortalite artışı fark edilince (1983) infüzyon kullanımı bırakıldı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kritik hastalarda etomidat ile ketaminin karşılaştırıldığı randomize çalışmalarda sağkalım farkı tutarlı biçimde gösterilemedi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,3 mg/kg, şokta azalt.",
+      "Analjezi yok.",
+      "Miyoklonus nöbet değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Etomidat 11-beta-hidroksilazı inhibe eder.",
+      "Etomidatın hemodinamik stabilitesi en önemli avantajıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Etomidat sonrası entübasyonda analjezi ve sedasyonu (fentanil, propofol veya midazolam infüzyonu) hemen başlat; etkisi 5 dakikada biter."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hipotansif (KB 85/50) pnömoni hastası, entübasyon gerekiyor, 80 kg.",
+     "question": "İndüksiyon?",
+     "answer": "Ketamin 0,5-1 mg/kg veya etomidat 0,15-0,2 mg/kg + rokuronyum 1,2 mg/kg; noradrenalin hazır veya başlanmış olmalı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-etomidate-injection",
+   "title": "Etomidate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Etomidate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

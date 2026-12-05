@@ -1,0 +1,267 @@
+{
+ "id": "ilac-suksinilkolin",
+ "title": "Süksinilkolin (süksametonyum)",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "DAS 2015",
+ "summary": [
+  "Depolarizan nöromüsküler bloker; en hızlı başlangıç ve en kısa etki süresi.",
+  "RSI 1,5 mg/kg IV (çocukta 2 mg/kg); IV yol yoksa 3-4 mg/kg IM.",
+  "Potasyumu yaklaşık 0,5 mmol/L artırır; hiperkalemi riski olan hastalarda ölümcül olabilir.",
+  "Malign hipertermi tetikleyicisidir.",
+  "Buzdolabında saklanır."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "RSI",
+       "1,5 mg/kg IV (gerçek ağırlık)",
+       "2 mg/kg IV (< 10 kg), 1-1,5 mg/kg (daha büyük) [T]"
+      ],
+      [
+       "IV yol yokken",
+       "3-4 mg/kg IM (en çok 150 mg) [T]",
+       "4 mg/kg IM [T]"
+      ],
+      [
+       "Laringospazm (kurtarma)",
+       "0,1-0,5 mg/kg IV [T]",
+       "Aynı"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sux-rsi",
+     "title": "RSI dozu (1,5 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "1.5*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (20 mg/mL)",
+       "expr": "(1.5*kg)/20",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 100 mg/5 mL = 20 mg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "45-60 saniye"
+      ],
+      [
+       "Süre",
+       "5-10 dakika (psödokolinesteraz eksikliğinde saatler)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperkalemi veya hiperkalemi riski: yanık, ezilme, denervasyon, inme veya omurilik hasarından 24-72 saat sonra; uzun immobilizasyon; rabdomiyoliz.",
+      "Nöromüsküler hastalık (Duchenne ve diğer miyopatiler, ALS, Guillain-Barré).",
+      "Malign hipertermi öyküsü (kişisel veya ailesel).",
+      "Psödokolinesteraz eksikliği (uzamış paralizi)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperkalemi, bradikardi (özellikle çocukta ve ikinci dozda), fasikülasyon ve kas ağrısı.",
+      "Göz içi, mide içi ve kafa içi basıncında hafif artış.",
+      "Malign hipertermi (dantrolen ile tedavi)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Organofosfat zehirlenmesi",
+       "Etki çok uzar"
+      ],
+      [
+       "Magnezyum",
+       "Blok uzayabilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Duchenne musküler distrofisi tanısı konmamış erkek çocuklarda süksinilkolin sonrası hiperkalemik arrest bildirilmiştir; bu nedenle ABD'de çocuklarda rutin kullanıma 'kara kutu' uyarısı eklenmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1,5 mg/kg IV.",
+      "Hiperkalemi riskinde kullanma.",
+      "Malign hipertermi tetikler.",
+      "Çocukta bradikardi (atropin hazır)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yanıktan 24-72 saat sonra süksinilkolin kontrendikedir (reseptör artışı, hiperkalemi).",
+      "Süksinilkolin psödokolinesterazla yıkılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hiperkalemi riskini bilmiyorsan (diyaliz hastası, uzun yatış) rokuronyumu tercih et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Diyaliz hastası, son diyalizden 4 gün geçmiş, bilinç kapalı, entübasyon gerekiyor.",
+     "question": "Süksinilkolin?",
+     "answer": "Hayır; potasyum bilinmiyor ve yüksek olma olasılığı fazla. Rokuronyum 1,2 mg/kg."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-succinylcholine-chloride-injection",
+   "title": "Succinylcholine chloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Succinylcholine+chloride+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "id": "ilac-sugammadeks",
+ "title": "Sugammadeks",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "DAS 2015 + prospektüs",
+ "summary": [
+  "Rokuronyum ve vekuronyumu kapsülleyerek bağlayan, nöromüsküler bloğu geri döndüren ilaç.",
+  "Derin blokta (rokuronyum 1,2 mg/kg sonrası hemen) 16 mg/kg IV; rutin geri döndürmede 2-4 mg/kg.",
+  "Süksinilkolin ve benzilizokinolin blokerleri (atrakuryum, sisatrakuryum) geri döndürmez.",
+  "Entübe edilemiyor-oksijenlenemiyor durumda havayolunu kendiliğinden açmaz; cerrahi havayolu kararını geciktirme.",
+  "Hormonal kontraseptif etkinliğini azaltır: 7 gün ek yöntem."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hemen geri döndürme (rokuronyum 1,2 mg/kg sonrası)",
+       "16 mg/kg IV bolus",
+       "Uzman [T]"
+      ],
+      [
+       "Derin blok (1-2 PTC)",
+       "4 mg/kg IV",
+       "4 mg/kg (2 yaş üstü) [T]"
+      ],
+      [
+       "Orta blok (TOF 2 yanıt)",
+       "2 mg/kg IV",
+       "2 mg/kg (2 yaş üstü) [T]"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sug-16",
+     "title": "Acil geri döndürme (16 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "16*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (100 mg/mL)",
+       "expr": "(16*kg)/100",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Flakon 200 mg/2 mL = 100 mg/mL [T]. 70 kg için 1120 mg (yaklaşık 6 flakon)."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "16 mg/kg'da yaklaşık 1,5-3 dakika"
+      ],
+      [
+       "Atılım",
+       "Böbrek (ağır böbrek yetmezliğinde önerilmez)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ağır böbrek yetmezliği (CrCl < 30 mL/dk) [T].",
+      "Bilinen aşırı duyarlılık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bradikardi (ağır, nadiren arrest), anafilaksi (nadir), bulantı, kusma.",
+      "Hafif koagülasyon testi uzaması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Hormonal kontraseptifler",
+       "Etkinlik azalır; 7 gün ek yöntem"
+      ],
+      [
+       "Toremifen, fusidik asit",
+       "Sugammadeksin etkisini azaltabilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sugammadeks bir siklodekstrindir: rokuronyumu halka yapısının içine hapsederek dolaşımdan çeker; adı 'sugar' (şeker) ve 'gammadex' (gama-siklodekstrin) birleşiminden gelir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Acil: 16 mg/kg.",
+      "Yalnız rokuronyum ve vekuronyum.",
+      "CICO'da cerrahi havayolunu geciktirme.",
+      "Kontraseptif uyarısı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sugammadeks süksinilkolin ve atrakuryumu geri döndürmez.",
+      "Neostigmin derin bloğu geri döndüremez; sugammadeks döndürebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "RSI yapılan acil serviste sugammadeksin yerini ve 16 mg/kg dozunu önceden bil; birden fazla flakon gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 kg hasta, rokuronyum 1,2 mg/kg sonrası entübasyon başarısız, balon-maske ile SpO2 %92'de tutulabiliyor.",
+     "question": "Sugammadeks?",
+     "answer": "Spontan solunuma dönüş için 16 mg/kg = 1280 mg IV düşünülebilir; ancak oksijenizasyon bozulursa beklemeden krikotirotomi (DAS planı)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-sugammadex-injection",
+   "title": "Sugammadex injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Sugammadex+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

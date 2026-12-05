@@ -1,0 +1,257 @@
+{
+ "id": "ilac-deksketoprofen-nsaii",
+ "title": "Deksketoprofen ve diğer NSAİİ'ler",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "Renal kolikte ilk tercih analjezik grubu NSAİİ'dir (opioidden daha az kusma ve ek doz ihtiyacı).",
+  "Deksketoprofen 50 mg IV/IM, 8-12 saatte bir (günlük en çok 150 mg).",
+  "Kas-iskelet ağrısı, dismenore, migren ve dişçilik ağrılarında etkili.",
+  "Böbrek yetmezliği, GİS kanama öyküsü, ağır kalp yetmezliği ve gebeliğin ikinci yarısında kaçın.",
+  "Kısa süreli ve en düşük etkili dozda kullan."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Deksketoprofen",
+       "50 mg IV (15 dakikada) veya IM, 8-12 saatte bir; PO 25 mg 8 saatte bir",
+       "Önerilmez (< 18 yaş) [T]"
+      ],
+      [
+       "Diklofenak",
+       "75 mg IM (derin gluteal), gerekirse bir kez tekrar; PO 50 mg 8 saatte bir",
+       "PO 1 mg/kg [T]"
+      ],
+      [
+       "İbuprofen",
+       "400-800 mg PO 6-8 saatte bir (günlük en çok 2,4 g); IV 400-800 mg [T]",
+       "10 mg/kg PO 6-8 saatte bir (en çok 400 mg)"
+      ],
+      [
+       "Ketorolak (bulunabiliyorsa)",
+       "10-15 mg IV (daha yüksek doz ek analjezi sağlamaz), en çok 5 gün",
+       "0,5 mg/kg [T]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 15-30 dakika"
+      ],
+      [
+       "Tavan etki",
+       "Belirli dozun üstünde analjezi artmaz, yan etki artar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Aktif veya geçirilmiş GİS kanama/ülser.",
+      "Böbrek yetmezliği, hipovolemi, dehidratasyon.",
+      "Ağır kalp yetmezliği.",
+      "Gebelik ≥ 20 hafta (fetal böbrek ve duktus arteriyozus).",
+      "NSAİİ ile tetiklenen astım.",
+      "Koroner bypass cerrahisi çevresi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "GİS kanama, dispepsi.",
+      "Akut böbrek hasarı, hiperkalemi, sıvı tutulumu.",
+      "Kardiyovasküler olay riski (özellikle uzun kullanımda).",
+      "Bronkospazm (aspirine duyarlı astım)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antikoagülan, antiagregan, SSRI",
+       "Kanama riski artar"
+      ],
+      [
+       "ACE inhibitörü/ARB + diüretik ('üçlü vuruş')",
+       "Akut böbrek hasarı"
+      ],
+      [
+       "Lityum, metotreksat",
+       "Düzey artar"
+      ],
+      [
+       "Aspirin (düşük doz)",
+       "İbuprofen kardiyoprotektif etkiyi azaltabilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketorolakta analjezik tavan etki yaklaşık 10 mg'dır; 30 mg vermek ağrıyı daha çok azaltmaz ama yan etki riskini artırır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IM diklofenak enjeksiyonu nadir ama ciddi bir komplikasyon olan Nicolau sendromuna (embolia cutis medicamentosa) yol açabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Renal kolikte ilk tercih.",
+      "Deksketoprofen 50 mg IV.",
+      "Böbrek, mide, kalp, gebelik: dikkat.",
+      "Kısa süre, düşük doz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "NSAİİ'ler siklooksijenaz inhibisyonuyla prostaglandin sentezini azaltır; böbrekte afferent arteriyol vazokonstriksiyonu yapar.",
+      "Üçlü vuruş: ACE inhibitörü/ARB + diüretik + NSAİİ."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Renal kolikte IV NSAİİ ile birlikte parasetamol; opioidi yedekte tut.",
+      "Yaşlı hastada NSAİİ öncesi kreatinin ve kullandığı ilaçları kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında erkek, renal kolik, kreatinin normal, ülser öyküsü yok.",
+     "question": "Analjezi?",
+     "answer": "Deksketoprofen 50 mg IV (veya diklofenak 75 mg IM); yetersizse IV parasetamol ve gerekirse opioid."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-diclofenac-sodium-injection",
+   "title": "Diclofenac sodium injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Diclofenac+sodium+injection"
+  },
+  {
+   "id": "dm-ibuprofen-injection",
+   "title": "Ibuprofen injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ibuprofen+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

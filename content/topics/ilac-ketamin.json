@@ -1,0 +1,310 @@
+{
+ "id": "ilac-ketamin",
+ "title": "Ketamin",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ACEP ketamin sedasyon kılavuzu + DAS",
+ "summary": [
+  "NMDA antagonisti: doza göre analjezi, disosiyatif sedasyon ve anestezi.",
+  "Hemodinamiyi genellikle korur, solunum dürtüsü ve havayolu refleksleri büyük ölçüde korunur, bronkodilatördür.",
+  "RSI 1-2 mg/kg IV (şokta 0,5-1 mg/kg); işlem sedasyonu 1-1,5 mg/kg IV veya 4-5 mg/kg IM; analjezi 0,1-0,3 mg/kg IV.",
+  "Kafa içi basıncı artırdığı yönündeki eski görüş geçerliliğini yitirdi; kafa travmasında kullanılabilir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Hızlı seri entübasyon (RSI)",
+       "1-2 mg/kg IV (şokta 0,5-1 mg/kg)",
+       "1-2 mg/kg IV"
+      ],
+      [
+       "İşlem sedasyonu (disosiyatif)",
+       "1-1,5 mg/kg IV 30-60 saniyede (gerekirse 0,5 mg/kg ek) veya 4-5 mg/kg IM",
+       "1,5-2 mg/kg IV veya 4-5 mg/kg IM"
+      ],
+      [
+       "Analjezi (subdisosiyatif)",
+       "0,1-0,3 mg/kg IV 10-15 dakikada; infüzyon 0,1-0,3 mg/kg/saat [T]",
+       "0,1-0,3 mg/kg IV; intranazal 1 mg/kg [T]"
+      ],
+      [
+       "Ağır ajitasyon",
+       "1-2 mg/kg IV veya 4-5 mg/kg IM",
+       "-"
+      ],
+      [
+       "Status astmatikus (ek tedavi)",
+       "1-2 mg/kg indüksiyon; infüzyon 0,5-2 mg/kg/saat [T]",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "ketacep"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "ket-doz",
+     "title": "Doz hesabı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "d",
+       "label": "Doz",
+       "unit": "mg/kg",
+       "default": 1.0,
+       "min": 0.1,
+       "max": 5,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "d*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 30-60 saniye, IM 3-5 dakika"
+      ],
+      [
+       "Süre",
+       "IV 10-20 dakika, IM 30-60 dakika"
+      ]
+     ],
+     "refs": [
+      "ketacep"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "3 aylıktan küçük bebek (sedasyon için).",
+      "Bilinen şizofreni veya aktif psikoz (göreceli).",
+      "Kontrolsüz hipertansiyon, aort diseksiyonu, akut koroner sendrom (göreceli; sempatomimetik etki).",
+      "Üst solunum yolu enfeksiyonu, posterior farinks işlemleri (laringospazm riski)."
+     ],
+     "refs": [
+      "ketacep"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Uyanma reaksiyonları (erişkinde daha sık); midazolam rutin profilaksi gerekmez, gelişirse tedavi et.",
+      "Laringospazm (nadir), hipersalivasyon, kusma (ondansetron azaltır).",
+      "Taşikardi, hipertansiyon; katekolamini tükenmiş şoktaki hastada miyokard depresyonu ve hipotansiyon.",
+      "Nistagmus ve gözleri açık disosiyasyon beklenen bulgulardır."
+     ],
+     "refs": [
+      "ketacep"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Benzodiazepin, opioid",
+       "Solunum depresyonu artar"
+      ],
+      [
+       "Teofilin",
+       "Nöbet eşiği düşebilir"
+      ]
+     ],
+     "refs": [
+      "ketacep"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketamin disosiyasyonu 'eşik' etkisidir: yaklaşık 1-1,5 mg/kg IV dozda disosiyasyona girildikten sonra ek doz sedasyonu derinleştirmez, yalnız süreyi uzatır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketamin Dünya Sağlık Örgütü temel ilaçlar listesindedir; elektrik ve ventilatör olmayan koşullarda bile güvenle kullanılabilmesi nedeniyle savaş ve afet tıbbında yaygındır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "RSI 1-2 mg/kg, şokta azalt.",
+      "Sedasyon 1-1,5 mg/kg IV, 4-5 IM.",
+      "Analjezi 0,1-0,3 mg/kg.",
+      "Kafa travmasında kullanılabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ketamin bronkodilatördür; astımda tercih edilen indüksiyon ajanıdır.",
+      "Laringospazm en önemli havayolu komplikasyonudur: pozitif basınç, derinleştirme, gerekirse süksinilkolin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Subdisosiyatif dozu bolus yerine 10-15 dakikada ver; baş dönmesi ve disfori azalır.",
+      "Şoktaki hastada ketamin bile hipotansiyon yapabilir; dozu azalt ve vazopressör hazırla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "8 yaşında, 25 kg çocuk, açık önkol kırığı redüksiyonu gerekiyor. Damar yolu yok.",
+     "question": "Sedasyon?",
+     "answer": "Ketamin 4-5 mg/kg IM (100-125 mg), monitörizasyon, havayolu ekipmanı hazır; kusma için ondansetron düşünülebilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ketacep",
+   "title": "Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update",
+   "authors": "Green SM, et al.",
+   "journal": "Ann Emerg Med. 2011;57(5):449-461",
+   "year": 2011,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Green+ketamine+dissociative+sedation+2011+update"
+  },
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-ketamine-hydrochloride-injection",
+   "title": "Ketamine hydrochloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ketamine+hydrochloride+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

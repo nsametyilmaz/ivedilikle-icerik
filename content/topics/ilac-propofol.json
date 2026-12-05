@@ -1,0 +1,300 @@
+{
+ "id": "ilac-propofol",
+ "title": "Propofol",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "DAS + derlemeler",
+ "summary": [
+  "GABA-A agonisti; hızlı başlangıçlı, kısa etkili hipnotik; antiemetik ve antikonvülzan.",
+  "Belirgin hipotansiyon ve solunum depresyonu yapar: şokta dozu azalt veya başka ajan seç.",
+  "RSI 1-2,5 mg/kg; işlem sedasyonu 0,5-1 mg/kg, sonra 0,25-0,5 mg/kg.",
+  "Yoğun bakımda infüzyon 5-50 µg/kg/dk; > 4 mg/kg/saat ve > 48 saatte propofol infüzyon sendromu riski."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "RSI indüksiyonu",
+       "1-2,5 mg/kg IV (yaşlı, şok: 0,5-1 mg/kg)",
+       "2,5-3,5 mg/kg (> 3 yaş) [T]"
+      ],
+      [
+       "İşlem sedasyonu",
+       "0,5-1 mg/kg IV, sonra 3-5 dakikada bir 0,25-0,5 mg/kg",
+       "1 mg/kg, sonra 0,5 mg/kg [T]"
+      ],
+      [
+       "Entübe hastada sedasyon",
+       "5-50 µg/kg/dk (0,3-3 mg/kg/saat)",
+       "Çocukta uzun süreli infüzyon önerilmez"
+      ],
+      [
+       "Dirençli status epileptikus",
+       "1-2 mg/kg bolus, 20-200 µg/kg/dk [T]",
+       "Uzman"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "prop-inf",
+     "title": "İnfüzyon hızı (%1 = 10 mg/mL)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 25,
+       "min": 5,
+       "max": 100,
+       "step": 5
+      },
+      {
+       "id": "mg",
+       "label": "İlaç miktarı",
+       "unit": "mg",
+       "default": 500,
+       "min": 0.5,
+       "max": 2000,
+       "step": 0.5
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 50,
+       "min": 10,
+       "max": 1000,
+       "step": 10
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Konsantrasyon",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "50 mL %1 propofol = 500 mg. Hız mL/saat olarak çıkar."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "30 saniye"
+      ],
+      [
+       "Süre",
+       "5-10 dakika (bolus)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hemodinamik instabilite (göreceli; düşük doz).",
+      "Yumurta veya soya alerjisi gerçek kontrendikasyon değildir (çoğu kaynak).",
+      "Bilinen aşırı duyarlılık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipotansiyon, bradikardi, apne.",
+      "Enjeksiyon ağrısı (lidokain azaltır).",
+      "Propofol infüzyon sendromu: metabolik asidoz, rabdomiyoliz, hiperkalemi, aritmi, böbrek yetmezliği.",
+      "Hipertrigliseridemi, pankreatit; yeşil idrar (zararsız)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Opioid, benzodiazepin",
+       "Solunum depresyonu ve hipotansiyon artar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Propofol emülsiyonu 1,1 kcal/mL enerji sağlar; uzun süreli infüzyonda beslenme hesabına katılmalıdır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ketamin ve propofolün aynı enjektörde karışımı ('ketofol') hemodinamik dalgalanmayı dengelemek için işlem sedasyonunda kullanılır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hipotansiyon yapar.",
+      "RSI 1-2,5, şokta azalt.",
+      "Sedasyon 0,5-1 mg/kg.",
+      "PRIS: > 4 mg/kg/saat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Propofol infüzyon sendromu yüksek doz ve uzun süreli infüzyonla, özellikle çocuklarda görülür.",
+      "Propofol antiemetiktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kardiyoversiyon gibi kısa işlemlerde küçük ve tekrarlanan dozlar hipotansiyonu azaltır.",
+      "Propofol şişesini açtıktan sonra 6-12 saat içinde kullan (enfeksiyon riski)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "40 yaşında, 80 kg, omuz çıkığı redüksiyonu için sedasyon.",
+     "question": "Propofol dozu?",
+     "answer": "0,5-1 mg/kg (40-80 mg) IV yavaşça, gerekirse 3-5 dakikada bir 20-40 mg; kapnografi, oksijen ve balon-maske hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-propofol-injectable-emulsion",
+   "title": "Propofol injectable emulsion - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Propofol+injectable+emulsion"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

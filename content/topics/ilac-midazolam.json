@@ -1,0 +1,292 @@
+{
+ "id": "ilac-midazolam",
+ "title": "Midazolam",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "RAMPART + derlemeler",
+ "summary": [
+  "Kısa etkili benzodiazepin: sedasyon, anksiyoliz, amnezi, antikonvülzan.",
+  "Status epileptikusta IV yol yoksa IM midazolam (10 mg) IV lorazepam kadar etkilidir (RAMPART).",
+  "İntranazal ve bukkal yol çocuk nöbetlerinde pratik.",
+  "Solunum depresyonu ve hipotansiyon; yaşlıda dozu azalt.",
+  "Antidot flumazenil (dikkatli)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Status epileptikus",
+       "10 mg IM (> 40 kg) veya 0,1-0,2 mg/kg IV (en çok 10 mg)",
+       "0,2 mg/kg IM (13-40 kg: 5 mg); intranazal 0,2 mg/kg veya bukkal 0,3 mg/kg (en çok 10 mg)"
+      ],
+      [
+       "İşlem sedasyonu",
+       "0,02-0,05 mg/kg IV (1-2,5 mg), 2-3 dakikada bir titre",
+       "0,05-0,1 mg/kg IV [T]"
+      ],
+      [
+       "Ajitasyon",
+       "2,5-5 mg IV veya 5-10 mg IM",
+       "0,1-0,2 mg/kg IM [T]"
+      ],
+      [
+       "Entübe hastada sedasyon",
+       "0,02-0,1 mg/kg/saat infüzyon",
+       "0,05-0,2 mg/kg/saat [T]"
+      ]
+     ],
+     "refs": [
+      "rampart"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mid-in",
+     "title": "İntranazal nöbet dozu (çocuk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 15,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.2*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "(min(0.2*kg, 10))/5",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "5 mg/mL ampul; her burun deliğine yarısı, atomizörle [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 1-3 dakika, IM 5-15 dakika"
+      ],
+      [
+       "Süre",
+       "IV 30-60 dakika; infüzyonda birikir (yaşlı, obez, karaciğer/böbrek yetmezliği)"
+      ]
+     ],
+     "refs": [
+      "rampart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Akut dar açılı glokom.",
+      "Şok (göreceli).",
+      "Myastenia gravis, ağır solunum yetmezliği (göreceli)."
+     ],
+     "refs": [
+      "rampart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum depresyonu, apne (opioidle birlikte belirgin).",
+      "Hipotansiyon.",
+      "Paradoksal ajitasyon (yaşlı ve çocuk).",
+      "Deliryum (özellikle yoğun bakımda uzun infüzyon)."
+     ],
+     "refs": [
+      "rampart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Opioidler, alkol, propofol",
+       "Solunum depresyonu"
+      ],
+      [
+       "CYP3A4 inhibitörleri (klaritromisin, ketokonazol, ritonavir)",
+       "Etki uzar"
+      ],
+      [
+       "CYP3A4 indükleyicileri (rifampisin, karbamazepin)",
+       "Etki azalır"
+      ]
+     ],
+     "refs": [
+      "rampart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RAMPART çalışmasında ambulans ekiplerinin IM midazolamı, IV lorazepama göre daha fazla hastada nöbeti hastaneye varmadan durdurdu; zaman kazancı damar yolu açma süresinden geldi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Nöbette 10 mg IM.",
+      "Çocukta intranazal 0,2 mg/kg.",
+      "Sedasyonda titre et.",
+      "Yaşlıda azalt."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Midazolam suda çözünür olduğu için IM emilimi iyidir (diazepamın IM emilimi düzensizdir).",
+      "Flumazenil kronik benzodiazepin kullanıcısında nöbet yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sedasyonda midazolam ve fentanili aynı anda büyük dozlarda verme; önce birini titre et.",
+      "Ajite hastada IM midazolam 5-10 mg genellikle 10-15 dakikada etki eder; monitörize et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4 yaşında, 16 kg çocuk, 6 dakikadır süren jeneralize nöbet, damar yolu yok.",
+     "question": "İlk ilaç?",
+     "answer": "Midazolam intranazal 0,2 mg/kg (3,2 mg) veya bukkal 0,3 mg/kg ya da IM 0,2 mg/kg; 5 dakika sonra sürerse ikinci benzodiazepin dozu, sonra ikinci basamak ilaç."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rampart",
+   "title": "Intramuscular versus intravenous therapy for prehospital status epilepticus (RAMPART)",
+   "authors": "Silbergleit R, et al.",
+   "journal": "N Engl J Med. 2012;366(7):591-600",
+   "year": 2012,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Silbergleit+intramuscular+versus+intravenous+prehospital+status+epilepticus"
+  },
+  {
+   "id": "dm-midazolam-injection",
+   "title": "Midazolam injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Midazolam+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

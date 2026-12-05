@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2932,78 +2932,122 @@
    "id": "ilac-ketamin",
    "title": "Ketamin",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "NMDA antagonisti: doza göre analjezi, disosiyatif sedasyon ve anestezi."
   },
   {
    "id": "ilac-etomidat",
    "title": "Etomidat",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "GABA-A agonisti hipnotik; hemodinamiyi en az etkileyen indüksiyon ajanlarından."
   },
   {
    "id": "ilac-propofol",
    "title": "Propofol",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "GABA-A agonisti; hızlı başlangıçlı, kısa etkili hipnotik; antiemetik ve antikonvülzan."
   },
   {
    "id": "ilac-midazolam",
    "title": "Midazolam",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kısa etkili benzodiazepin: sedasyon, anksiyoliz, amnezi, antikonvülzan."
   },
   {
    "id": "ilac-rokuronyum",
-   "title": "Roküronyum",
+   "title": "Rokuronyum",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Nondepolarizan nöromüsküler bloker; RSI dozunda (1,2 mg/kg) süksinilkoline yakın hızda entübasyon koşulu sağlar."
   },
   {
    "id": "ilac-suksinilkolin",
-   "title": "Süksinilkolin",
+   "title": "Süksinilkolin (süksametonyum)",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Depolarizan nöromüsküler bloker; en hızlı başlangıç ve en kısa etki süresi."
   },
   {
    "id": "ilac-fentanil",
    "title": "Fentanil",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Morfinden yaklaşık 50-100 kat güçlü, hızlı başlangıçlı, kısa etkili sentetik opioid."
   },
   {
    "id": "ilac-morfin",
    "title": "Morfin",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Klasik opioid analjezik; titre ederek kullan."
   },
   {
    "id": "ilac-parasetamol-iv",
-   "title": "Parasetamol IV",
+   "title": "Parasetamol (IV)",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Erişkinde 1 g IV 15 dakikada, 6 saatte bir (günlük en çok 4 g)."
   },
   {
    "id": "ilac-deksketoprofen-nsaii",
-   "title": "Deksketoprofen / NSAİİ",
+   "title": "Deksketoprofen ve diğer NSAİİ'ler",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Renal kolikte ilk tercih analjezik grubu NSAİİ'dir (opioidden daha az kusma ve ek doz ihtiyacı)."
   },
   {
    "id": "ilac-sugammadeks",
    "title": "Sugammadeks",
    "chapter": "ilac-havayolu-sedasyon",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Rokuronyum ve vekuronyumu kapsülleyerek bağlayan, nöromüsküler bloğu geri döndüren ilaç."
   },
   {
    "id": "ilac-asetilsalisilik-asit",
@@ -3413,6 +3457,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-sugammadeks-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-sugammadeks",
+   "title": "Sugammadeks eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-deksketoprofen-nsaii-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-deksketoprofen-nsaii",
+   "title": "Deksketoprofen ve diğer NSAİİ'ler eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-parasetamol-iv-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-parasetamol-iv",
+   "title": "Parasetamol (IV) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-morfin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-morfin",
+   "title": "Morfin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-fentanil-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-fentanil",
+   "title": "Fentanil eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-suksinilkolin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-suksinilkolin",
+   "title": "Süksinilkolin (süksametonyum) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-rokuronyum-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-rokuronyum",
+   "title": "Rokuronyum eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-midazolam-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-midazolam",
+   "title": "Midazolam eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-propofol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-propofol",
+   "title": "Propofol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-etomidat-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-etomidat",
+   "title": "Etomidat eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-ketamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-ketamin",
+   "title": "Ketamin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-magnezyum-sulfat-v1",
    "date": "2026-12-05",

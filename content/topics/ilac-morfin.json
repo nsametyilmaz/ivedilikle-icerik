@@ -1,0 +1,267 @@
+{
+ "id": "ilac-morfin",
+ "title": "Morfin",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Klasik opioid analjezik; titre ederek kullan.",
+  "Erişkinde 0,05-0,1 mg/kg IV (2,5-5 mg), 5-15 dakikada bir.",
+  "Histamin salgılatır: hipotansiyon, kaşıntı, bronkospazm.",
+  "Böbrek yetmezliğinde aktif metabolitleri (M6G, M3G) birikir: doz aralığını uzat veya fentanil seç.",
+  "Akut koroner sendromda rutin önerilmez (P2Y12 emilimini geciktirir)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut şiddetli ağrı",
+       "0,05-0,1 mg/kg IV (2,5-5 mg), 5-15 dakikada bir titre",
+       "0,05-0,1 mg/kg IV (en çok 5 mg) [T]"
+      ],
+      [
+       "Akut pulmoner ödem",
+       "Rutin önerilmez",
+       "-"
+      ],
+      [
+       "Palyatif nefes darlığı",
+       "1-2,5 mg IV veya SC, gerektikçe [T]",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mor-doz",
+     "title": "Doz (0,1 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.1*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (10 mg/mL)",
+       "expr": "(min(0.1*kg, 10))/10",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 10 mg/1 mL [T]; 10 mL'ye seyreltip 1 mg/mL ile titre etmek daha güvenlidir. Yaşlıda 0,05 mg/kg ile başla."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 5-10 dakika, zirve 20 dakika"
+      ],
+      [
+       "Süre",
+       "3-4 saat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum depresyonu, korunmamış havayolu.",
+      "Hipotansiyon, şok.",
+      "Ağır astım atağı.",
+      "Paralitik ileus.",
+      "Ağır böbrek yetmezliği (dikkat)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum depresyonu, sedasyon, bulantı-kusma, kaşıntı, hipotansiyon, idrar retansiyonu, kabızlık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Benzodiazepin, alkol",
+       "Solunum depresyonu"
+      ],
+      [
+       "Klopidogrel, tikagrelor, prasugrel",
+       "Emilim gecikir, antiagregan etki gecikir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Morfin adını Yunan rüya tanrısı Morpheus'tan alır; 1804'te Friedrich Sertürner tarafından afyondan saf olarak elde edildi, bitkiden izole edilen ilk alkaloittir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Titre et, 0,05-0,1 mg/kg.",
+      "Böbrek yetmezliğinde birikir.",
+      "AKS'de rutin değil.",
+      "Nalokson hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Morfinin aktif metaboliti morfin-6-glukuronid böbrekle atılır.",
+      "ACS'de morfin P2Y12 inhibitörlerinin emilimini geciktirir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağrıyı sık değerlendir; 'tek doz verdim, bitti' yaklaşımı yetersiz analjeziye yol açar.",
+      "Bulantı profilaksisi için ondansetron ekle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "85 yaşında kadın, kalça kırığı, kreatinin 2,2 mg/dL, ağrı 8/10.",
+     "question": "Analjezi?",
+     "answer": "Femoral veya fasya iliaka bloğu öncelikli; ek olarak düşük doz fentanil (böbrek yetmezliği) veya morfin 1-2 mg titrasyonu, IV parasetamol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-morphine-sulfate-injection",
+   "title": "Morphine sulfate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Morphine+sulfate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  }
+ ]
+}

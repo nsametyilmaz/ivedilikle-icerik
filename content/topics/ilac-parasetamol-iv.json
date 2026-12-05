@@ -1,0 +1,256 @@
+{
+ "id": "ilac-parasetamol-iv",
+ "title": "Parasetamol (IV)",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Prospektüs + derlemeler",
+ "summary": [
+  "Erişkinde 1 g IV 15 dakikada, 6 saatte bir (günlük en çok 4 g).",
+  "< 50 kg veya risk faktörü (karaciğer hastalığı, alkol, malnütrisyon, dehidratasyon) varsa 15 mg/kg ve günlük en çok 60 mg/kg veya 3 g.",
+  "Opioid ihtiyacını azaltır; multimodal analjezinin temel parçası.",
+  "Böbrek kolik ve kas-iskelet ağrısında NSAİİ'den biraz daha az etkili ama daha az yan etkili.",
+  "IV formda doz hataları (mL ile mg karışıklığı) özellikle çocuklarda ölümcül olabilir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Ağrı, ateş (≥ 50 kg)",
+       "1 g IV 15 dakikada, 6 saatte bir (günlük en çok 4 g)",
+       "-"
+      ],
+      [
+       "Ağrı, ateş (< 50 kg veya risk faktörü)",
+       "15 mg/kg, 6 saatte bir (günlük en çok 60 mg/kg, 3 g)",
+       "15 mg/kg IV, 6 saatte bir (günlük en çok 60 mg/kg); < 10 kg: 7,5-10 mg/kg [T]"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "apap-iv",
+     "title": "IV parasetamol dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 2,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "kg >= 50 ? 1000 : 15*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Hacim (10 mg/mL)",
+       "expr": "(kg >= 50 ? 1000 : 15*kg)/10",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "Günlük üst sınır",
+       "expr": "kg >= 50 ? 4000 : min(60*kg, 3000)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Flakon 10 mg/mL [T]. Risk faktörü varsa erişkinde de günlük 3 g'ı geçme. Mililitreyi değil miligramı yaz."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "Analjezi 5-10 dakika, zirve 1 saat"
+      ],
+      [
+       "Süre",
+       "4-6 saat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ağır karaciğer yetmezliği.",
+      "Bilinen aşırı duyarlılık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Terapötik dozda nadir.",
+      "Aşırı dozda hepatotoksisite (bkz. Parasetamol zehirlenmesi).",
+      "Hızlı infüzyonda hipotansiyon (kritik hastada)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Varfarin",
+       "Düzenli yüksek dozda INR artabilir"
+      ],
+      [
+       "Enzim indükleyiciler, alkol",
+       "Hepatotoksisite riski artabilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IV parasetamol oral formdan daha pahalıdır ve yutabilen hastada analjezik üstünlüğü sınırlıdır; oral form da yaklaşık 30-60 dakikada etki eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1 g, 6 saatte bir.",
+      "< 50 kg: 15 mg/kg.",
+      "Günlük 4 g (risk varsa 3 g).",
+      "mL değil mg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "IV parasetamolde çocuklarda en sık hata mg yerine mL ile doz yazılmasıdır (10 kat doz)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hasta evde parasetamol aldıysa son doz saatini sor; toplam günlük dozu hesapla.",
+      "Ağız yolu çalışıyorsa oral form da benzer etkilidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 kg, 80 yaşında kadın, kronik alkol kullanımı yok, karaciğer testleri normal, kalça ağrısı.",
+     "question": "Parasetamol dozu?",
+     "answer": "< 50 kg: 15 mg/kg = yaklaşık 675 mg IV, 6 saatte bir; günlük en çok 60 mg/kg (2,7 g)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-acetaminophen-injection",
+   "title": "Acetaminophen injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Acetaminophen+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

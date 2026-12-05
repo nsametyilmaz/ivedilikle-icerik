@@ -1,0 +1,264 @@
+{
+ "id": "ilac-rokuronyum",
+ "title": "Rokuronyum",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "DAS 2015",
+ "summary": [
+  "Nondepolarizan nöromüsküler bloker; RSI dozunda (1,2 mg/kg) süksinilkoline yakın hızda entübasyon koşulu sağlar.",
+  "Süksinilkolinin kontrendike olduğu hastalarda (hiperkalemi, yanık, nöromüsküler hastalık) tercih.",
+  "Etki süresi uzun (RSI dozunda 45-70 dakika); sugammadeks 16 mg/kg ile hemen geri döndürülebilir.",
+  "Buzdolabında saklanır; oda sıcaklığında yaklaşık 60 gün dayanır [T]."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "RSI",
+       "1,2 mg/kg IV (gerçek ağırlık)",
+       "1-1,2 mg/kg IV"
+      ],
+      [
+       "Rutin entübasyon",
+       "0,6 mg/kg IV",
+       "0,6 mg/kg"
+      ],
+      [
+       "İdame",
+       "0,1-0,2 mg/kg veya infüzyon 5-10 µg/kg/dk [T]",
+       "Aynı"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "roc-rsi",
+     "title": "RSI dozu (1,2 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "1.2*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (10 mg/mL)",
+       "expr": "(1.2*kg)/10",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Flakon 50 mg/5 mL = 10 mg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "1,2 mg/kg'da 45-60 saniye"
+      ],
+      [
+       "Süre",
+       "0,6 mg/kg'da 30-40 dakika, 1,2 mg/kg'da 45-70 dakika"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık (anafilaksi nöromüsküler blokerlerde en sık perioperatif anafilaksi nedenlerindendir).",
+      "Havayolu zorluğu bekleniyorsa uyanık teknikleri düşün; uzun etki 'entübe edilemez, oksijenlenemez' durumda risktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Anafilaksi (nadir).",
+      "Paralizi sırasında farkındalık: sedasyon ve analjeziyi unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Magnezyum, aminoglikozid, volatil anestezikler",
+       "Blok uzar"
+      ],
+      [
+       "Sugammadeks",
+       "Geri döndürür"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sugammadeksin geliştirilmesinden sonra rokuronyum RSI'da süksinilkoline 'geri döndürülebilir' bir alternatif hâline geldi; yine de sugammadeks entübe edilemeyen ve oksijenlenemeyen hastada havayolunu kendiliğinden açmaz."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "RSI 1,2 mg/kg.",
+      "Süksinilkolin kontrendikeyse.",
+      "Sugammadeks 16 mg/kg ile geri döner.",
+      "Paraliziden sonra sedasyon sürsün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Rokuronyum steroid yapılı nondepolarizan blokerdir.",
+      "Fasikülasyon yapmaz, potasyumu artırmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyondan sonra uzun etkili paralizi nedeniyle sedasyon ve analjezinin yeterli olduğundan emin ol (farkındalık riski).",
+      "Dozu düşük verme: 0,6 mg/kg RSI için yetersiz kalabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "3 gündür yatağa bağlı, rabdomiyolizli, K 6,4 mmol/L hasta, entübasyon gerekiyor.",
+     "question": "Kas gevşetici?",
+     "answer": "Süksinilkolin kontrendike (hiperkalemi): rokuronyum 1,2 mg/kg."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "dm-rocuronium-bromide-injection",
+   "title": "Rocuronium bromide injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Rocuronium+bromide+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

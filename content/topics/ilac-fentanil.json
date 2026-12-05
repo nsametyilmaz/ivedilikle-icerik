@@ -1,0 +1,277 @@
+{
+ "id": "ilac-fentanil",
+ "title": "Fentanil",
+ "kind": "drug",
+ "chapter": "ilac-havayolu-sedasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Morfinden yaklaşık 50-100 kat güçlü, hızlı başlangıçlı, kısa etkili sentetik opioid.",
+  "Histamin salgılamaz; hemodinamik olarak morfinden daha stabil.",
+  "Analjezi 0,5-1 µg/kg IV; intranazal 1,5 µg/kg (çocukta pratik).",
+  "Yüksek ve hızlı dozlarda göğüs duvarı rijiditesi; nalokson veya kas gevşetici gerekir.",
+  "Böbrek yetmezliğinde morfine göre daha güvenli."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut ağrı",
+       "0,5-1 µg/kg IV (25-100 µg), 5-10 dakikada bir titre",
+       "1 µg/kg IV; intranazal 1,5 µg/kg (en çok 100 µg)"
+      ],
+      [
+       "RSI ön tedavi (sempatik yanıtı azaltma)",
+       "1-3 µg/kg IV, indüksiyondan 3 dakika önce",
+       "1-2 µg/kg [T]"
+      ],
+      [
+       "İşlem sedasyonu (ek)",
+       "0,5-1 µg/kg IV",
+       "0,5-1 µg/kg"
+      ],
+      [
+       "Entübe hastada analjezi",
+       "25-200 µg/saat infüzyon (0,5-2 µg/kg/saat)",
+       "1-3 µg/kg/saat [T]"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "fen-in",
+     "title": "İntranazal doz (çocuk)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 3,
+       "max": 70,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(1.5*kg, 100)",
+       "unit": "µg",
+       "decimals": 0
+      },
+      {
+       "label": "Hacim (50 µg/mL)",
+       "expr": "min(1.5*kg, 100)/50",
+       "unit": "mL",
+       "decimals": 2
+      }
+     ],
+     "note": "Atomizörle, iki burun deliğine bölerek; tek burun deliğine 1 mL'den fazla verme. 10-15 dakika sonra 0,5-1 µg/kg tekrar edilebilir [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 1-2 dakika, intranazal 5-10 dakika"
+      ],
+      [
+       "Süre",
+       "30-60 dakika (bolus); infüzyonda birikir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum depresyonu, korunmamış havayolu.",
+      "MAO inhibitörü kullanımı (serotonin sendromu riski).",
+      "Bilinen aşırı duyarlılık."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum depresyonu, bradikardi.",
+      "Göğüs duvarı rijiditesi (hızlı yüksek dozda).",
+      "Bulantı, kaşıntı (morfinden az).",
+      "Serotonin sendromu (serotonerjik ilaçlarla)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Benzodiazepin, propofol, alkol",
+       "Solunum depresyonu"
+      ],
+      [
+       "CYP3A4 inhibitörleri",
+       "Etki uzar"
+      ],
+      [
+       "SSRI, MAOİ, linezolid",
+       "Serotonin sendromu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fentanilin morfine göre çok daha lipofilik olması hızlı başlangıcını açıklar; ancak uzun infüzyonda yağ dokusunda birikerek etkisi uzar ('bağlama duyarlı yarılanma ömrü')."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,5-1 µg/kg IV.",
+      "İntranazal 1,5 µg/kg.",
+      "Hızlı yüksek doz: göğüs rijiditesi.",
+      "Böbrek yetmezliğinde tercih."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Fentanil histamin salgılamaz; hipotansiyon ve kaşıntı morfinden azdır.",
+      "Göğüs duvarı rijiditesi naloksonla veya kas gevşeticiyle düzelir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı ve hipovolemik hastada küçük dozlarla (25 µg) titre et.",
+      "İntranazal fentanil, damar yolu açılmadan önce çocuklarda kırık ağrısını hızla kontrol eder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 yaşında, 20 kg, bilek kırığı, ağrı skoru 9/10, damar yolu yok.",
+     "question": "Analjezi?",
+     "answer": "İntranazal fentanil 1,5 µg/kg = 30 µg (50 µg/mL'den 0,6 mL, iki burun deliğine), 10-15 dakika sonra yeniden değerlendir; atel ve buz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dm-fentanyl-citrate-injection",
+   "title": "Fentanyl citrate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Fentanyl+citrate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  }
+ ]
+}
