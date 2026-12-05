@@ -106,6 +106,21 @@ function saveScroll() {
   if (c.v === 'reader' && c.curPage != null) setPref('scr_' + c.id + '_' + c.curPage, window.scrollY);
 }
 
+// ---------- uygulama güncellemesi ----------
+function appUpdate() { try { const j = A.appUpdate ? A.appUpdate() : ''; return j ? JSON.parse(j) : null; } catch (e) { return null; } }
+function updateBanner() {
+  const u = appUpdate(); if (!u) return '';
+  const st = S.upd || {};
+  const busy = st.state === 'downloading' || st.state === 'installing';
+  return '<div class="card" id="updbanner" style="border-color:var(--primary)"><div class="label">Yeni sürüm</div>' +
+    '<div style="font-weight:600;margin-top:2px">İVEDİLİKLE ' + esc(u.versionName) + ' hazır</div>' +
+    (u.notes ? '<div class="small">' + esc(u.notes) + '</div>' : '') +
+    (st.state === 'downloading' ? '<div class="progress"><div style="width:' + Math.max(3, st.pct) + '%"></div></div>' : '') +
+    (st.msg ? '<div class="small ' + (st.state === 'error' ? '' : 'muted') + '" style="margin:6px 0' + (st.state === 'error' ? ';color:var(--high)' : '') + '">' + esc(st.msg) + (st.state === 'downloading' && st.pct >= 0 ? ' %' + st.pct : '') + '</div>' : '') +
+    '<button class="btn full" data-act="update" style="margin-top:8px" ' + (busy ? 'disabled' : '') + '>' + (busy ? 'Lütfen bekle…' : 'Güncelle') + '</button></div>';
+}
+function refreshBanner() { const el = $('#updbanner'); if (el) el.outerHTML = updateBanner(); }
+
 // ---------- ekranlar ----------
 function header(title, sub) {
   return '<div class="top"><h1>' + title + (sub ? '<span class="sub">' + esc(sub) + '</span>' : '') + '</h1>' +
@@ -129,6 +144,7 @@ function vHome() {
   const idx = S.index;
   let h = header('<span class="logo-row"><img src="logo.svg" alt="">İVEDİLİKLE</span>', 'İçerik: ' + idx.updatedAt);
   h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Tüm konularda ve ilaçlarda ara</span></div>';
+  h += updateBanner();
   const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
   if (ready(lm)) {
     const t = topic(lastId);
@@ -195,7 +211,7 @@ function syncText() {
   return e ? s + ' · ' + e : s;
 }
 function vUpdates() {
-  let h = header('Güncellenenler', syncText());
+  let h = header('Güncellenenler', syncText()) + updateBanner();
   h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
   const list = S.index.changelog.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
   if (!list.length) h += '<div class="empty">Henüz güncelleme yok.</div>';
@@ -207,7 +223,7 @@ function vUpdates() {
 }
 
 function vSettings() {
-  let h = bar('Ayarlar');
+  let h = bar('Ayarlar') + updateBanner();
   h += '<div class="card"><div style="font-weight:600">Görünüm</div><div class="seg">' +
     [['sepya', 'Sepya'], ['gece', 'Gece'], ['sistem', 'Sistem']].map(([k, l]) => '<button data-theme="' + k + '" class="' + (S.theme === k ? 'on' : '') + '">' + l + '</button>').join('') +
     '</div><div class="small">Yazı boyutu: %' + Math.round(S.scale * 100) + '</div><input type="range" min="0.85" max="1.4" step="0.05" value="' + S.scale + '" data-scale></div>';
@@ -494,6 +510,7 @@ document.addEventListener('click', (ev) => {
     case 'back': return back();
     case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
     case 'sync': return doSync();
+    case 'update': S.upd = { state: 'downloading', pct: 0, msg: 'İndirme başlıyor' }; refreshBanner(); return A.installUpdate();
     case 'saveurl': A.setBaseUrl($('[data-url]') ? $('input[data-url]').value : ''); return doSync();
     case 'smaller': S.scale = Math.max(0.85, +(S.scale - 0.1).toFixed(2)); setPref('scale', S.scale); return applyTheme();
     case 'bigger': S.scale = Math.min(1.4, +(S.scale + 0.1).toFixed(2)); setPref('scale', S.scale); return applyTheme();
@@ -534,7 +551,10 @@ window.App = {
   back,
   tab,
   openFromNotification(id) { loadIndex(); S.stack = [{ v: 'home' }]; openTopic(id); },
-  onResume() { const before = S.index.updatedAt; loadIndex(); if (cur().v !== 'reader' || S.index.updatedAt !== before) render(false); else renderTabs(); },
+  onUpdateProgress(state, pct, msg) { S.upd = { state, pct, msg }; refreshBanner(); },
+  onResume() {
+    const ue = A.updateError ? A.updateError() : ''; if (ue) S.upd = { state: 'error', pct: 0, msg: ue };
+    if (S.upd && S.upd.state === 'permission') S.upd = null; const before = S.index.updatedAt; loadIndex(); if (cur().v !== 'reader' || S.index.updatedAt !== before) render(false); else renderTabs(); },
   onSync(r) {
     S.syncing = false;
     S.syncMsg = r.ok ? (r.changes.length || r.updated.length ? r.changes.length + ' yenilik indirildi' : 'Her şey güncel') : (r.error || 'Bağlantı kurulamadı');

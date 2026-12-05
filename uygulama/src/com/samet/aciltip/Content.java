@@ -197,6 +197,7 @@ public class Content {
                     }
                 }
                 setUnread(un);
+                checkAppUpdate(base);
                 prefs.edit().putLong("lastSync", System.currentTimeMillis()).putString("lastSyncError", "").apply();
                 res.put("ok", true);
                 res.put("updated", updated);
@@ -208,6 +209,48 @@ public class Content {
             }
             return res;
         }
+    }
+
+    /** content/app.json: {versionCode, versionName, url, notes}. Yeni sürüm varsa saklar, bir kez bildirir. */
+    private void checkAppUpdate(String base) {
+        try {
+            JSONObject a = new JSONObject(new String(fetch(base + "/app.json", true), StandardCharsets.UTF_8));
+            if (a.optInt("versionCode") > Config.VERSION_CODE && !a.optString("url").isEmpty()) {
+                prefs.edit().putString("appUpdate", a.toString()).apply();
+                if (prefs.getInt("notifiedAppVer", 0) < a.optInt("versionCode")) {
+                    prefs.edit().putInt("notifiedAppVer", a.optInt("versionCode")).apply();
+                    notifyAppUpdate(a);
+                }
+            } else prefs.edit().remove("appUpdate").apply();
+        } catch (Exception ignored) { }
+    }
+
+    public String appUpdate() {
+        try {
+            JSONObject a = new JSONObject(prefs.getString("appUpdate", "{}"));
+            return a.optInt("versionCode") > Config.VERSION_CODE ? a.toString() : "";
+        } catch (Exception e) { return ""; }
+    }
+
+    private void notifyAppUpdate(JSONObject a) {
+        try {
+            if (Build.VERSION.SDK_INT >= 33 &&
+                ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return;
+            ensureChannel(ctx);
+            Intent it = new Intent(ctx, MainActivity.class);
+            it.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            it.putExtra("screen", "home");
+            PendingIntent pi = PendingIntent.getActivity(ctx, 2, it, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+            Notification n = new Notification.Builder(ctx, CHANNEL)
+                .setSmallIcon(R.drawable.ic_notif)
+                .setContentTitle("İVEDİLİKLE " + a.optString("versionName") + " hazır")
+                .setContentText(a.optString("notes", "Güncellemek için dokun"))
+                .setStyle(new Notification.BigTextStyle().bigText(a.optString("notes", "Güncellemek için dokun")))
+                .setContentIntent(pi)
+                .setAutoCancel(true)
+                .build();
+            ctx.getSystemService(NotificationManager.class).notify(43, n);
+        } catch (Exception ignored) { }
     }
 
     private void downloadImages(String base, JSONObject topic) {

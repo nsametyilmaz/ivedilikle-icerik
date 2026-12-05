@@ -100,6 +100,7 @@ public class MainActivity extends Activity {
         String screen = i.getStringExtra("screen");
         if (topic != null) js("window.App && App.openFromNotification(" + JSONObject.quote(topic) + ")");
         else if ("updates".equals(screen)) js("window.App && App.tab('updates')");
+        else if ("home".equals(screen)) js("window.App && App.tab('home')");
     }
 
     private void js(String code) {
@@ -162,6 +163,25 @@ public class MainActivity extends Activity {
                     View d = getWindow().getDecorView();
                     d.setSystemUiVisibility(darkTheme ? 0 : View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
                 }
+            });
+        }
+        @JavascriptInterface public String appUpdate() { return content.appUpdate(); }
+        @JavascriptInterface public int versionCode() { return Config.VERSION_CODE; }
+        @JavascriptInterface public String updateError() {
+            String e = content.prefs.getString("updateError", "");
+            content.prefs.edit().remove("updateError").apply();
+            return e;
+        }
+        @JavascriptInterface public void installUpdate() {
+            runOnUiThread(() -> {
+                if (!Updater.ensurePermission(MainActivity.this)) {
+                    js("window.App && App.onUpdateProgress('permission', 0, " + JSONObject.quote("İzin ekranında İVEDİLİKLE için \"Bu kaynaktan izin ver\" seçeneğini aç, sonra geri dönüp Güncelle'ye tekrar bas.") + ")");
+                    return;
+                }
+                String url;
+                try { url = new JSONObject(content.appUpdate()).getString("url"); } catch (Exception e) { return; }
+                new Thread(() -> Updater.downloadAndInstall(MainActivity.this, url, (state, pct, msg) ->
+                    js("window.App && App.onUpdateProgress(" + JSONObject.quote(state) + "," + pct + "," + JSONObject.quote(msg) + ")"))).start();
             });
         }
         @JavascriptInterface public void sync() {

@@ -22,6 +22,7 @@ cat > $OUT/gen/com/samet/aciltip/Config.java <<JAVA
 package com.samet.aciltip;
 public final class Config {
     public static final String VERSION_NAME = "$VER";
+    public static final int VERSION_CODE = $CODE;
     public static final String CONTENT_BASE_URL = "$BASE";
 }
 JAVA
