@@ -1,0 +1,252 @@
+{
+ "id": "ilac-ipratropium",
+ "title": "İpratropium bromür",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "GINA 2025 + GOLD 2026",
+ "summary": [
+  "Kısa etkili muskarinik antagonist: bronkodilatör.",
+  "Ağır astım atağında acilde salbutamole ek: 0,5 mg nebül, 20 dakikada bir, 3 doz (çocukta 0,25 mg).",
+  "KOAH alevlenmesinde salbutamolle birlikte.",
+  "Hafif atakta ek fayda göstermez; ilk saatten sonra rutin sürdürmenin yararı sınırlı."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Ağır astım atağı (ilk saat)",
+       "0,5 mg nebül, 20 dakikada bir, 3 doz; MDI 4-8 puf (20 µg) [T]",
+       "0,25 mg nebül (≥ 6 yaş 0,25-0,5 mg), 20 dakikada bir, 3 doz"
+      ],
+      [
+       "KOAH alevlenmesi",
+       "0,5 mg nebül, 4-8 saatte bir",
+       "-"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "15 dakika, zirve 1-2 saat"
+      ],
+      [
+       "Süre",
+       "4-6 saat"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Atropin veya türevlerine aşırı duyarlılık.",
+      "Dar açılı glokom (maske ile nebülde göze kaçmasın)."
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ağız kuruluğu, öksürük.",
+      "Göze kaçarsa midriyazis ve akut glokom.",
+      "İdrar retansiyonu (prostat hipertrofisi)."
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Diğer antikolinerjikler",
+       "Antikolinerjik etkiler artar"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nebül maskesinden göze kaçan ipratropium tek taraflı midriyaziye yol açabilir; bu tablo kafa içi patolojiyle karıştırılıp gereksiz BT çekilmesine neden olabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağır atakta 0,5 mg, 3 doz.",
+      "Çocukta 0,25 mg.",
+      "Salbutamolle aynı hazne."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İpratropium ağır astımda hastaneye yatışı azaltır; hafif atakta ek yararı yoktur.",
+      "Nebülize ipratropium sonrası tek taraflı midriyazi farmakolojiktir (pilokarpine yanıt vermez)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağız parçalı nebülizer göze kaçmayı önler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Astım atağı, nebül sonrası sol pupil 7 mm, ışık yanıtı yok, nörolojik muayene normal.",
+     "question": "Olası neden?",
+     "answer": "Göze kaçan ipratropiuma bağlı farmakolojik midriyazi; %1 pilokarpin damlası ile daralmaz. Diğer nörolojik bulgu yoksa görüntüleme gerekmeyebilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
+   "authors": "Global Initiative for Asthma (GINA)",
+   "journal": "GINA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "gold26",
+   "title": "Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report",
+   "authors": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+   "journal": "GOLD, 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://goldcopd.org/2026-gold-report/"
+  },
+  {
+   "id": "dm-ipratropium-bromide-inhalation-solution",
+   "title": "Ipratropium bromide inhalation solution - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Ipratropium+bromide+inhalation+solution"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

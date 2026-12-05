@@ -1,0 +1,306 @@
+{
+ "id": "ilac-metilprednizolon-prednizolon",
+ "title": "Metilprednizolon ve prednizolon",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "GINA 2025 + GOLD 2026",
+ "summary": [
+  "Sistemik glukokortikoidler: astım ve KOAH alevlenmesinde iyileşmeyi hızlandırır, nüksü azaltır.",
+  "Astım: prednizolon 40-50 mg/gün 5-7 gün (çocukta 1-2 mg/kg, en çok 40 mg, 3-5 gün).",
+  "KOAH: prednizolon 40 mg/gün 5 gün.",
+  "Oral form IV kadar etkilidir; yutamıyorsa metilprednizolon 40-60 mg IV.",
+  "Anafilakside rutin önerilmez (bifazik reaksiyonu önlediği gösterilmedi)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Astım atağı",
+       "Prednizolon 40-50 mg PO/gün, 5-7 gün (veya metilprednizolon 40-60 mg IV)",
+       "Prednizolon 1-2 mg/kg (en çok 40 mg), 3-5 gün"
+      ],
+      [
+       "KOAH alevlenmesi",
+       "Prednizolon 40 mg/gün, 5 gün",
+       "-"
+      ],
+      [
+       "Ağır anjiyoödem, ürtiker, alerjik reaksiyon (ek)",
+       "Metilprednizolon 40-125 mg IV veya prednizolon 40-50 mg PO",
+       "1-2 mg/kg [T]"
+      ],
+      [
+       "Akut gut, Bell paralizisi, diğer",
+       "Endikasyona göre (ör. Bell paralizisi: prednizolon 50-60 mg/gün 5 gün, sonra azalt) [T]",
+       "-"
+      ],
+      [
+       "Pulse tedavi (vaskülit, MS atağı)",
+       "Metilprednizolon 500-1000 mg IV/gün, 3-5 gün (uzman)",
+       "Uzman"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "esdeger",
+   "title": "Steroid eşdeğer dozları",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Steroid",
+      "Eşdeğer doz (mg)",
+      "Mineralokortikoid etki",
+      "Süre"
+     ],
+     "rows": [
+      [
+       "Hidrokortizon",
+       "20",
+       "Var",
+       "Kısa (8-12 saat)"
+      ],
+      [
+       "Prednizolon",
+       "5",
+       "Az",
+       "Orta (12-36 saat)"
+      ],
+      [
+       "Metilprednizolon",
+       "4",
+       "Çok az",
+       "Orta"
+      ],
+      [
+       "Deksametazon",
+       "0,75",
+       "Yok",
+       "Uzun (36-72 saat)"
+      ]
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kısa süreli kullanımda mutlak kontrendikasyon nadirdir.",
+      "Sistemik mantar enfeksiyonu, kontrolsüz enfeksiyon (dikkat).",
+      "Kontrolsüz diyabet, psikoz öyküsü (dikkat)."
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperglisemi (diyabetikte belirgin).",
+      "Uykusuzluk, ajitasyon, steroid psikozu.",
+      "Hipertansiyon, sıvı tutulumu.",
+      "Uzun kullanımda adrenal baskılanma, osteoporoz, enfeksiyon."
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "İnsülin, oral antidiyabetikler",
+       "Hiperglisemi; doz artışı gerekebilir"
+      ],
+      [
+       "NSAİİ",
+       "GİS kanama riski"
+      ],
+      [
+       "Florokinolonlar",
+       "Tendon rüptürü riski"
+      ]
+     ],
+     "refs": [
+      "gina25",
+      "gold26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Astım atağında 5 günlük steroid kesilirken azaltmaya (taper) gerek yoktur; adrenal baskılanma için genellikle 2-3 haftadan uzun kullanım gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Astım: 40-50 mg, 5-7 gün.",
+      "KOAH: 40 mg, 5 gün.",
+      "Oral = IV.",
+      "Kısa kürde azaltma yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sistemik steroid astım atağında ilk saatte verilmelidir.",
+      "Deksametazonun mineralokortikoid etkisi yoktur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Diyabetik hastaya steroid başlarken kan şekeri takibi ve insülin ayarı planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Astım atağı sonrası taburcu edilen 30 yaşında hasta.",
+     "question": "Steroid reçetesi?",
+     "answer": "Prednizolon 40-50 mg/gün 5-7 gün (azaltmadan kes) + inhaler kortikosteroid içeren idame tedavi + eylem planı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
+   "authors": "Global Initiative for Asthma (GINA)",
+   "journal": "GINA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "gold26",
+   "title": "Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report",
+   "authors": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+   "journal": "GOLD, 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://goldcopd.org/2026-gold-report/"
+  },
+  {
+   "id": "dm-methylprednisolone-sodium-succinate",
+   "title": "Methylprednisolone sodium succinate - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Methylprednisolone+sodium+succinate"
+  },
+  {
+   "id": "dm-prednisolone",
+   "title": "Prednisolone - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Prednisolone"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

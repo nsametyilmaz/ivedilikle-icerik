@@ -1,0 +1,284 @@
+{
+ "id": "ilac-ikatibant-c1-inhibitor",
+ "title": "İkatibant ve C1-esteraz inhibitörü",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "WAO/EAACI herediter anjiyoödem 2021",
+ "summary": [
+  "Herediter anjiyoödem (HAE) atağının tedavisi: bradikinin aracılı, adrenalin ve antihistaminiğe yanıtsız.",
+  "C1-esteraz inhibitörü (plazma kaynaklı) 20 U/kg IV (Berinert) veya 1000 U [T].",
+  "İkatibant (bradikinin B2 reseptör antagonisti) 30 mg SC, 6 saat sonra tekrar (24 saatte en çok 3 doz).",
+  "Hiçbiri yoksa taze donmuş plazma 2 ünite [T].",
+  "ACE inhibitörü anjiyoödeminde randomize çalışmalarda yarar gösterilemedi; havayolu yönetimi öncelikli."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "HAE atağı (ilk tercih seçenekler)",
+       "C1-inhibitör 20 U/kg IV; veya ikatibant 30 mg SC (6 saatte bir, en çok 3 doz/gün)",
+       "C1-inhibitör 20 U/kg IV; ikatibant ≥ 2 yaş kiloya göre (12-25 kg 10 mg ... ≥ 65 kg 30 mg) [T]"
+      ],
+      [
+       "Seçenek yoksa",
+       "Taze donmuş plazma 2 ünite (10-15 mL/kg) [T]",
+       "10 mL/kg [T]"
+      ],
+      [
+       "ACE inhibitörü anjiyoödemi",
+       "Kanıt yetersiz; havayolu ve ilacı kesmek öncelikli; bazı merkezler ikatibant veya TDP dener [T]",
+       "-"
+      ]
+     ],
+     "refs": [
+      "waohae"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "c1inh",
+     "title": "C1-inhibitör (20 U/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "20*kg",
+       "unit": "U",
+       "decimals": 0
+      }
+     ],
+     "note": "Flakon 500 U (Berinert) [T]; yukarı yuvarla."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "İkatibant",
+       "Etki 30-60 dakikada, yarılanma 1-2 saat"
+      ],
+      [
+       "C1-inhibitör",
+       "Etki 30-60 dakikada"
+      ]
+     ],
+     "refs": [
+      "waohae"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İkatibant: gebelikte veri sınırlı; akut koroner iskemide teorik risk.",
+      "C1-inhibitör: bilinen aşırı duyarlılık."
+     ],
+     "refs": [
+      "waohae"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İkatibant: enjeksiyon yerinde ağrı, kızarıklık (çok sık).",
+      "C1-inhibitör: tromboz (yüksek dozda), alerjik reaksiyon."
+     ],
+     "refs": [
+      "waohae"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "ACE inhibitörleri",
+       "HAE'de kontrendike; atak sıklığını artırır"
+      ],
+      [
+       "Östrojen içeren ilaçlar",
+       "HAE ataklarını tetikleyebilir"
+      ]
+     ],
+     "refs": [
+      "waohae"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Herediter anjiyoödem hastalarının çoğunda ürtiker olmaz; karın ağrısı atakları (barsak duvarı ödemi) apandisit sanılıp gereksiz ameliyatlara yol açabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "HAE: adrenalin yetmez.",
+      "C1-inhibitör 20 U/kg.",
+      "İkatibant 30 mg SC.",
+      "Yoksa TDP."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HAE tip 1 ve 2'de C4 düşüktür.",
+      "ACE inhibitörü anjiyoödemi ve HAE bradikinin aracılıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "HAE hastaları genellikle kendi ilaçlarını yanlarında taşır; sor ve kullan.",
+      "Laringeal atakta en deneyimli kişi ve cerrahi havayolu hazırlığı tedavinin parçasıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Bilinen HAE hastası, dilde ve dudakta 3 saattir artan şişlik, ses değişikliği başlıyor; yanında ikatibant var.",
+     "question": "Tedavi?",
+     "answer": "İkatibant 30 mg SC (veya C1-inhibitör 20 U/kg IV), havayolu ekibi ve cerrahi havayolu hazırlığı; yanıtsızsa ikinci doz veya TDP."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "waohae",
+   "title": "The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update",
+   "authors": "Maurer M, et al.",
+   "journal": "Allergy. 2022;77(7):1961-1990",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Maurer+WAO+EAACI+guideline+hereditary+angioedema+2021+revision"
+  },
+  {
+   "id": "dm-icatibant-injection",
+   "title": "Icatibant injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Icatibant+injection"
+  },
+  {
+   "id": "dm-c1-esterase-inhibitor-human",
+   "title": "C1 esterase inhibitor human - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=C1+esterase+inhibitor+human"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

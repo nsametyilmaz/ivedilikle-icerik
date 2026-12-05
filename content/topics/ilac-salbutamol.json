@@ -1,0 +1,274 @@
+{
+ "id": "ilac-salbutamol",
+ "title": "Salbutamol",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "GINA 2025 + GOLD 2026",
+ "summary": [
+  "Kısa etkili beta-2 agonist: hızlı bronkodilatasyon.",
+  "Astım atağında ilk saat 20 dakikada bir: ölçülü doz inhaler + aralık odacığı 4-10 puf veya nebül 2,5-5 mg.",
+  "Ölçülü doz inhaler + aralık odacığı nebül kadar etkilidir.",
+  "Hiperkalemide 10-20 mg nebül potasyumu 0,5-1 mmol/L düşürür.",
+  "Yan etkiler: taşikardi, tremor, hipokalemi, laktik asidoz."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Astım atağı",
+       "4-10 puf (100 µg) aralık odacığıyla veya 2,5-5 mg nebül, ilk saat 20 dakikada bir; sonra 1-4 saatte bir",
+       "≤ 5 yaş: 2-6 puf; ≥ 6 yaş: 4-10 puf; nebül 2,5 mg (< 5 yaş) veya 5 mg"
+      ],
+      [
+       "Ağır astım (sürekli nebül)",
+       "10-15 mg/saat [T]",
+       "0,5 mg/kg/saat (en çok 15-20 mg/saat) [T]"
+      ],
+      [
+       "KOAH alevlenmesi",
+       "2,5-5 mg nebül (± ipratropium), 4-6 saatte bir veya gerektikçe",
+       "-"
+      ],
+      [
+       "Hiperkalemi",
+       "10-20 mg nebül 10-20 dakikada",
+       "2,5-5 mg nebül [T]"
+      ],
+      [
+       "Anafilakside bronkospazm (adrenaline ek)",
+       "2,5-5 mg nebül",
+       "2,5-5 mg nebül"
+      ]
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "5 dakika, zirve 30-60 dakika"
+      ],
+      [
+       "Süre",
+       "4-6 saat"
+      ]
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Taşiaritmi ve ağır koroner hastalıkta dikkat (yüksek doz)."
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Taşikardi, çarpıntı, tremor.",
+      "Hipokalemi, hiperglisemi.",
+      "Laktik asidoz (yüksek doz, tip B).",
+      "Paradoksal bronkospazm (nadir)."
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Beta-blokerler (seçici olmayan)",
+       "Etki azalır, bronkospazm"
+      ],
+      [
+       "Diüretikler, steroidler",
+       "Hipokalemi artar"
+      ],
+      [
+       "Digoksin",
+       "Hipokalemi ile aritmi"
+      ]
+     ],
+     "refs": [
+      "gina25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ölçülü doz inhaler aralık odacığıyla kullanıldığında ilacın akciğere ulaşan miktarı nebülize forma benzer ya da daha fazladır; ayrıca enfeksiyon bulaşı riski daha düşüktür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İlk saat 20 dakikada bir.",
+      "MDI + aralık odacığı = nebül.",
+      "Hiperkalemide 10-20 mg.",
+      "Potasyumu izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Salbutamol hücre içine potasyum alımını artırır (Na-K-ATPaz).",
+      "Astımda yalnız SABA kullanımı artık önerilmiyor (GINA)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Nebül hazırlarken salbutamolü ipratropiumla aynı hazneye koyabilirsin.",
+      "Laktat yükselmesini ve taşikardiyi kötüleşme sanıp dozu artırmadan önce hastanın kliniğine bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 yaşında, 20 kg çocuk, orta şiddette astım atağı, SpO2 %93.",
+     "question": "Salbutamol?",
+     "answer": "Aralık odacığıyla 4-10 puf (100 µg) 20 dakikada bir, ilk saat; oksijen, prednizolon 1-2 mg/kg (en çok 40 mg); ağır atakta ipratropium ekle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
+   "authors": "Global Initiative for Asthma (GINA)",
+   "journal": "GINA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "gold26",
+   "title": "Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report",
+   "authors": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+   "journal": "GOLD, 2026",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://goldcopd.org/2026-gold-report/"
+  },
+  {
+   "id": "dm-albuterol-sulfate-inhalation",
+   "title": "Albuterol sulfate inhalation - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Albuterol+sulfate+inhalation"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

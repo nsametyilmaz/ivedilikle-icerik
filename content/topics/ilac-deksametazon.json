@@ -1,0 +1,310 @@
+{
+ "id": "ilac-deksametazon",
+ "title": "Deksametazon",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Krup Cochrane derlemesi + menenjit kılavuzları",
+ "summary": [
+  "Uzun etkili, mineralokortikoid etkisi olmayan güçlü glukokortikoid.",
+  "Krup: 0,15-0,6 mg/kg PO/IM/IV tek doz (en çok 10-16 mg); 0,15 mg/kg hafif-orta krupta yeterli olabilir.",
+  "Bakteriyel menenjit (erişkin): 10 mg IV 6 saatte bir, 4 gün; ilk antibiyotikten hemen önce veya birlikte.",
+  "Beyin tümörüne bağlı vazojenik ödem: 10 mg IV, sonra 4 mg 6 saatte bir.",
+  "Astım atağında prednizolona alternatif: 0,6 mg/kg (en çok 16 mg) 1-2 doz."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Krup",
+       "-",
+       "0,15-0,6 mg/kg PO/IM/IV tek doz (en çok 10-16 mg) [T]"
+      ],
+      [
+       "Bakteriyel menenjit",
+       "10 mg IV 6 saatte bir, 4 gün (antibiyotikle birlikte veya hemen önce)",
+       "0,15 mg/kg IV 6 saatte bir, 4 gün"
+      ],
+      [
+       "Vazojenik beyin ödemi (tümör)",
+       "10 mg IV, sonra 4 mg 6 saatte bir",
+       "Uzman"
+      ],
+      [
+       "Astım atağı (alternatif)",
+       "12-16 mg PO/IM, 1-2 doz [T]",
+       "0,3-0,6 mg/kg (en çok 16 mg), 1-2 doz"
+      ],
+      [
+       "Postoperatif veya dirençli bulantı-kusma",
+       "4-8 mg IV",
+       "0,1-0,15 mg/kg [T]"
+      ],
+      [
+       "Ağır farenjit (ağrı)",
+       "10 mg PO/IM tek doz [T]",
+       "0,6 mg/kg (en çok 10 mg) [T]"
+      ]
+     ],
+     "refs": [
+      "croupcochrane"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dex-krup",
+     "title": "Krup dozu (0,6 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 12,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.6*kg, 16)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (4 mg/mL)",
+       "expr": "(min(0.6*kg, 16))/4",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 8 mg/2 mL = 4 mg/mL [T]; oral verilebilir. 0,15 mg/kg için sonucu 4'e böl."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "Saatler (krupta 1-2 saatte iyileşme)"
+      ],
+      [
+       "Süre",
+       "36-72 saat"
+      ]
+     ],
+     "refs": [
+      "croupcochrane"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sistemik mantar enfeksiyonu.",
+      "Menenjitte antibiyotik başlandıktan sonra geç verilmesi (yarar azalır)."
+     ],
+     "refs": [
+      "croupcochrane"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hiperglisemi, uykusuzluk, ajitasyon.",
+      "IV hızlı verişte perineal yanma veya kaşıntı.",
+      "Uzun kullanımda steroid yan etkileri."
+     ],
+     "refs": [
+      "croupcochrane"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "CYP3A4 indükleyicileri (fenitoin, rifampisin)",
+       "Deksametazon düzeyi düşer"
+      ],
+      [
+       "İnsülin",
+       "Hiperglisemi"
+      ]
+     ],
+     "refs": [
+      "croupcochrane"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Krupta tek doz deksametazon acil başvuruları ve hastaneye yatışı azaltır; etki birkaç gün sürdüğü için tek doz genellikle yeterlidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bakteriyel menenjitte deksametazonun yararı özellikle pnömokok menenjitinde (mortalite ve işitme kaybı) gösterilmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Krup: 0,15-0,6 mg/kg tek doz.",
+      "Menenjit: 10 mg 6 saatte bir, antibiyotikle.",
+      "Tümör ödemi: 10 mg, sonra 4 mg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Deksametazon menenjitte ilk antibiyotikten önce veya birlikte verilmelidir.",
+      "Deksametazonun mineralokortikoid etkisi yoktur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Krupta oral deksametazon IM kadar etkilidir; çocuğu ağlatmamak için oral ver.",
+      "Tablet yoksa IV ampulü meyve suyuyla ağızdan verebilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "2 yaşında, 12 kg, havlar tarzda öksürük, istirahatte stridor yok.",
+     "question": "Tedavi?",
+     "answer": "Hafif krup: deksametazon 0,15-0,6 mg/kg (2-7 mg) oral tek doz; istirahatte stridor olursa nebül adrenalin."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "croupcochrane",
+   "title": "Glucocorticoids for croup in children",
+   "authors": "Gates A, et al.",
+   "journal": "Cochrane Database Syst Rev. 2018;8:CD001955",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gates+glucocorticoids+for+croup+in+children+Cochrane+2018"
+  },
+  {
+   "id": "gina25",
+   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
+   "authors": "Global Initiative for Asthma (GINA)",
+   "journal": "GINA, 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ginasthma.org/reports/"
+  },
+  {
+   "id": "dm-dexamethasone-sodium-phosphate-injection",
+   "title": "Dexamethasone sodium phosphate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Dexamethasone+sodium+phosphate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

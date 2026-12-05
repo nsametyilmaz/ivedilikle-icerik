@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 12,
+ "contentVersion": 13,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3416,43 +3416,67 @@
    "id": "ilac-salbutamol",
    "title": "Salbutamol",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kısa etkili beta-2 agonist: hızlı bronkodilatasyon."
   },
   {
    "id": "ilac-ipratropium",
-   "title": "İpratropium",
+   "title": "İpratropium bromür",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Kısa etkili muskarinik antagonist: bronkodilatör."
   },
   {
    "id": "ilac-metilprednizolon-prednizolon",
-   "title": "Metilprednizolon / prednizolon",
+   "title": "Metilprednizolon ve prednizolon",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Sistemik glukokortikoidler: astım ve KOAH alevlenmesinde iyileşmeyi hızlandırır, nüksü azaltır."
   },
   {
    "id": "ilac-deksametazon",
    "title": "Deksametazon",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Uzun etkili, mineralokortikoid etkisi olmayan güçlü glukokortikoid."
   },
   {
    "id": "ilac-feniramin-setirizin",
-   "title": "Feniramin / setirizin",
+   "title": "Feniramin ve setirizin (antihistaminikler)",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "H1 antihistaminikler ürtiker ve kaşıntıda etkilidir; anafilakside yalnız deri bulguları için yardımcıdır."
   },
   {
    "id": "ilac-ikatibant-c1-inhibitor",
-   "title": "Ikatibant / C1-inhibitör",
+   "title": "İkatibant ve C1-esteraz inhibitörü",
    "chapter": "ilac-solunum-alerji",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Herediter anjiyoödem (HAE) atağının tedavisi: bradikinin aracılı, adrenalin ve antihistaminiğe yanıtsız."
   },
   {
    "id": "ilac-seftriakson",
@@ -3589,6 +3613,48 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-ikatibant-c1-inhibitor-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-ikatibant-c1-inhibitor",
+   "title": "İkatibant ve C1-esteraz inhibitörü eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-feniramin-setirizin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-feniramin-setirizin",
+   "title": "Feniramin ve setirizin (antihistaminikler) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-deksametazon-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-deksametazon",
+   "title": "Deksametazon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-metilprednizolon-prednizolon-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-metilprednizolon-prednizolon",
+   "title": "Metilprednizolon ve prednizolon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-ipratropium-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-ipratropium",
+   "title": "İpratropium bromür eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-salbutamol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-salbutamol",
+   "title": "Salbutamol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-k-vitamini-v1",
    "date": "2026-12-05",

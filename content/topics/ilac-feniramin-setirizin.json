@@ -1,0 +1,247 @@
+{
+ "id": "ilac-feniramin-setirizin",
+ "title": "Feniramin ve setirizin (antihistaminikler)",
+ "kind": "drug",
+ "chapter": "ilac-solunum-alerji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "WAO 2020 anafilaksi",
+ "summary": [
+  "H1 antihistaminikler ürtiker ve kaşıntıda etkilidir; anafilakside yalnız deri bulguları için yardımcıdır.",
+  "Anafilakside adrenalinin yerini tutmaz ve adrenalini geciktirmemelidir.",
+  "Feniramin (birinci kuşak) 45,5 mg IV/IM; sedasyon ve hipotansiyon yapabilir [T].",
+  "Setirizin (ikinci kuşak) 10 mg PO; sedasyon daha az, ürtikerde tercih.",
+  "H2 bloker (famotidin) ürtikerde ek yarar sağlayabilir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut ürtiker, kaşıntı",
+       "Setirizin 10 mg PO (dirençlide 20 mg [T]); veya feniramin 45,5 mg IV/IM",
+       "Setirizin 2-6 yaş 2,5-5 mg, ≥ 6 yaş 5-10 mg PO; feniramin [T]"
+      ],
+      [
+       "Anafilaksi (adrenalinden sonra, deri bulguları)",
+       "Feniramin 45,5 mg IV yavaş veya setirizin 10 mg PO",
+       "Uzman [T]"
+      ],
+      [
+       "Alerjik reaksiyon (ilaç, besin), hafif",
+       "Setirizin 10 mg PO",
+       "Yaşa göre"
+      ]
+     ],
+     "refs": [
+      "wao20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "Setirizin PO 30-60 dakika; feniramin IV dakikalar"
+      ],
+      [
+       "Süre",
+       "Setirizin 24 saat; feniramin 4-6 saat"
+      ]
+     ],
+     "refs": [
+      "wao20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Birinci kuşak: dar açılı glokom, prostat hipertrofisi, yaşlıda deliryum riski, araç kullanacak hasta.",
+      "Yenidoğan ve prematüre (birinci kuşak)."
+     ],
+     "refs": [
+      "wao20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Birinci kuşak: sedasyon, antikolinerjik etkiler, hızlı IV verişte hipotansiyon; çocukta paradoksal uyarılma.",
+      "İkinci kuşak: hafif sedasyon (setirizin), baş ağrısı."
+     ],
+     "refs": [
+      "wao20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Alkol, benzodiazepin, opioid",
+       "Sedasyon artar (birinci kuşak)"
+      ],
+      [
+       "Diğer antikolinerjikler",
+       "Antikolinerjik etki artar"
+      ]
+     ],
+     "refs": [
+      "wao20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anafilakside antihistaminiklerin hayat kurtardığına dair kanıt yoktur; WAO ve diğer kılavuzlar bunları yalnız adrenalinden sonra, deri bulguları için önerir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Anafilakside adrenalin önce.",
+      "Ürtikerde ikinci kuşak tercih.",
+      "Feniramin sedasyon yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Antihistaminikler hipotansiyon ve havayolu ödemini düzeltmez.",
+      "Birinci kuşak antihistaminikler kan-beyin bariyerini geçer."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Feniramin uygulanan hastaya araç kullanmamasını söyle.",
+      "Akut ürtikerde birkaç gün düzenli ikinci kuşak antihistaminik, gerektiğinde alıma göre olandan daha etkilidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Penisilin sonrası yaygın ürtiker, dudakta hafif şişlik, ses kısıklığı başlıyor, KB normal.",
+     "question": "İlk ilaç?",
+     "answer": "Havayolu tutulumu: anafilaksi. Adrenalin 0,5 mg IM ilk ilaçtır; antihistaminik yalnız ek tedavidir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wao20",
+   "title": "World Allergy Organization anaphylaxis guidance 2020",
+   "authors": "Cardona V, et al.",
+   "journal": "World Allergy Organ J. 2020;13(10):100472",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cardona+World+Allergy+Organization+anaphylaxis+guidance+2020"
+  },
+  {
+   "id": "dm-cetirizine",
+   "title": "Cetirizine - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Cetirizine"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}
