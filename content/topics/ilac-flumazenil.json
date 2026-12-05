@@ -1,0 +1,224 @@
+{
+ "id": "ilac-flumazenil",
+ "title": "Flumazenil",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "LITFL",
+ "summary": [
+  "Benzodiazepin reseptör antagonisti.",
+  "Yalnız benzodiazepin kullanmayan kişide iyatrojenik aşırı sedasyonda (işlem sedasyonu) güvenle kullanılır.",
+  "Kronik benzodiazepin kullanıcısında ve TCA/prokonvülsan birlikteliğinde nöbet riski: zehirlenmede rutin verilmez.",
+  "0,2 mg IV, 1 dakikada bir 0,2 mg, en çok 1 mg.",
+  "Etkisi 1 saat kadar; yeniden sedasyon olabilir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "İyatrojenik benzodiazepin sedasyonu",
+       "0,2 mg IV 15 saniyede; 1 dakikada bir 0,2 mg, en çok 1 mg (gerekirse 20 dakika sonra tekrar)",
+       "0,01 mg/kg (en çok 0,2 mg), en çok 0,05 mg/kg veya 1 mg"
+      ],
+      [
+       "Benzodiazepin zehirlenmesi",
+       "Rutin değil; yalnız seçilmiş hastada, toksikoloji danışmasıyla",
+       "Seçilmiş hastada (ör. tek başına kazara alım) [T]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "1-2 dakika"
+      ],
+      [
+       "Süre",
+       "45-60 dakika"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kronik benzodiazepin kullanımı (yoksunluk nöbeti).",
+      "Epilepsi, benzodiazepinle tedavi edilen nöbet.",
+      "TCA veya bilinmeyen çoklu ilaç alımı, QRS genişliği.",
+      "Artmış kafa içi basıncı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Nöbet, ajitasyon, anksiyete.",
+      "Aritmi.",
+      "Yeniden sedasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Prokonvülsan ilaçlar (TCA, bupropion, tramadol)",
+       "Nöbet riski"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Flumazenil, karaciğer ensefalopatisinde endojen benzodiazepin benzeri maddelerin rolü düşünülerek denenmiş ama kalıcı yarar göstermemiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "0,2 mg, en çok 1 mg.",
+      "Kronik kullanıcıda verme.",
+      "Zehirlenmede rutin değil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Flumazenil kronik kullanıcıda yoksunluk nöbetine yol açar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İşlem sedasyonu sonrası flumazenil verilen hastayı en az 1-2 saat izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Endoskopi için midazolam alan, benzodiazepin kullanmayan 40 yaşında hasta; SpO2 %86, uyandırılamıyor.",
+     "question": "Tedavi?",
+     "answer": "Havayolu ve ventilasyon desteği, flumazenil 0,2 mg IV, 1 dakikada bir tekrar (en çok 1 mg); en az 2 saat izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-flumazenil-injection",
+   "title": "Flumazenil injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Flumazenil+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

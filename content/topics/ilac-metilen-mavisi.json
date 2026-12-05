@@ -1,0 +1,236 @@
+{
+ "id": "ilac-metilen-mavisi",
+ "title": "Metilen mavisi",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "LITFL",
+ "summary": [
+  "Methemoglobinemi antidotu: NADPH-methemoglobin redüktaz yoluyla methemoglobini hemoglobine indirger.",
+  "1-2 mg/kg IV 5 dakikada; 30-60 dakika sonra gerekirse tekrar (toplam en çok 7 mg/kg).",
+  "G6PD eksikliğinde etkisiz ve hemolitik olabilir.",
+  "Güçlü MAO-A inhibitörü: serotonerjik ilaç kullananlarda serotonin sendromu.",
+  "Vazopleji ve dirençli dağılım şokunda da kullanılır (uzman)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Methemoglobinemi (belirtili veya MetHb > %20)",
+       "1-2 mg/kg IV 5 dakikada, gerekirse 30-60 dakika sonra tekrar",
+       "1-2 mg/kg (yenidoğanda 0,3-1 mg/kg) [T]"
+      ],
+      [
+       "Dirençli vazoplejik şok (uzman)",
+       "1-2 mg/kg IV bolus, sonra 0,25-1 mg/kg/saat [T]",
+       "Uzman"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "mb",
+     "title": "Doz (1 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "1*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (10 mg/mL)",
+       "expr": "(1*kg)/10",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "%1 çözelti = 10 mg/mL. 2 mg/kg için hacmi iki katına çıkar."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "G6PD eksikliği.",
+      "Serotonerjik ilaç kullanımı (SSRI, SNRI, MAOİ, linezolid) — göreceli.",
+      "Siyanür tedavisinde nitritle oluşturulmuş methemoglobinemi (siyanür salınır)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mavi-yeşil idrar, mavi cilt.",
+      "SpO2'de geçici yalancı düşüş.",
+      "Yüksek dozda paradoksal methemoglobinemi ve hemoliz.",
+      "Serotonin sendromu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "SSRI, SNRI, MAOİ, linezolid, tramadol",
+       "Serotonin sendromu"
+      ],
+      [
+       "Dapson",
+       "Uzun yarılanma nedeniyle methemoglobinemi tekrarlar; tekrar dozlar gerekebilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Metilen mavisi 1891'de sıtma tedavisinde kullanılan ilk sentetik ilaçtır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1-2 mg/kg, 5 dakikada.",
+      "G6PD'de verme.",
+      "Serotonerjik ilaç sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Metilen mavisine yanıtsız methemoglobinemi: G6PD eksikliği, sülfhemoglobinemi, devam eden maruziyet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Verdikten sonra nabız oksimetresi bir süre daha düşük görünebilir; CO-oksimetri ile takip et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Dapson kullanan HIV hastası, MetHb %28, nefes darlığı.",
+     "question": "Tedavi?",
+     "answer": "Metilen mavisi 1 mg/kg IV; dapsonu kes; tekrarlayan yükselme için 6-12 saatlik izlem ve gerekirse tekrar doz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-methylene-blue-injection",
+   "title": "Methylene blue injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Methylene+blue+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

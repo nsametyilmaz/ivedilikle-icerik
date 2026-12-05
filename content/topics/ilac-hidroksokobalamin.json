@@ -1,0 +1,218 @@
+{
+ "id": "ilac-hidroksokobalamin",
+ "title": "Hidroksokobalamin",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "LITFL",
+ "summary": [
+  "Siyanür zehirlenmesinin tercih edilen antidotu: siyanürü bağlayarak siyanokobalamin oluşturur.",
+  "Erişkinde 5 g IV 15 dakikada (çocukta 70 mg/kg); gerekirse ikinci 5 g.",
+  "Kapalı alan yangınından kurtarılan, şokta veya ağır asidozda (laktat > 8 mmol/L) olan hastada ampirik olarak verilir.",
+  "Cilt ve idrar kırmızıya boyanır; kolorimetrik laboratuvar testlerini ve hemodiyaliz kan kaçağı alarmını etkiler."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Siyanür zehirlenmesi",
+       "5 g IV 15 dakikada; yanıt yetersizse 5 g daha (15 dakika-2 saatte)",
+       "70 mg/kg IV (en çok 5 g)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "hoco",
+     "title": "Çocuk dozu (70 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(70*kg, 5000)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "5 g flakon 200 mL serum fizyolojik ile sulandırılır (25 mg/mL) [T]; bu durumda hacim = doz / 25."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık (göreceli; hayatı tehdit eden durumda verilir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Cilt, mukoza ve idrarda kırmızı renk (günler-haftalar).",
+      "Geçici hipertansiyon.",
+      "Akut böbrek hasarı (oksalat).",
+      "Laboratuvar testlerinde girişim; kan örneklerini önceden al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Sodyum tiyosülfat",
+       "Aynı yoldan verilmez (geçimsiz); ayrı yoldan verilebilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hidroksokobalamin B12 vitamininin bir formudur; 5 g'lık doz günlük B12 ihtiyacının milyonlarca katıdır ama toksisitesi çok düşüktür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "5 g IV 15 dakikada.",
+      "Yangın + şok + laktat > 8.",
+      "Önce kan örneklerini al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hidroksokobalamin, nitritlerden farklı olarak methemoglobin oluşturmaz; duman inhalasyonunda güvenlidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Flakonun acil serviste nerede durduğunu bil; tek flakon 5 g'dır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Fabrika yangını, bilinç kapalı, KB 80/40, laktat 11.",
+     "question": "Antidot?",
+     "answer": "Hidroksokobalamin 5 g IV 15 dakikada (öncesinde kan örnekleri), %100 oksijen, havayolu, vazopressör."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-hydroxocobalamin-for-injection",
+   "title": "Hydroxocobalamin for injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Hydroxocobalamin+for+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

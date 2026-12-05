@@ -1,0 +1,234 @@
+{
+ "id": "ilac-protamin",
+ "title": "Protamin sülfat",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ACC 2020 antikoagülan kanama karar yolu",
+ "summary": [
+  "Heparini (UFH) tam, enoksaparini kısmen (anti-Xa etkisinin yaklaşık %60'ı) nötralize eder.",
+  "UFH: son 2-3 saatte verilen her 100 U heparin için 1 mg (en çok 50 mg).",
+  "Enoksaparin (son 8 saat içinde): her 1 mg enoksaparin için 1 mg; 8-12 saat: 0,5 mg/1 mg.",
+  "Yavaş ver (≤ 5 mg/dk): hızlı verişte hipotansiyon, bradikardi, pulmoner hipertansiyon.",
+  "Balık alerjisi, NPH insülin kullanımı ve vazektomi anafilaksi riskini artırır."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "UFH geri döndürme",
+       "Son 2-3 saatteki her 100 U için 1 mg (infüzyonda saatlik dozun yaklaşık 2,5 katı); en çok 50 mg, 10 dakikada",
+       "Aynı oran [T]"
+      ],
+      [
+       "Enoksaparin (< 8 saat)",
+       "1 mg / 1 mg enoksaparin (en çok 50 mg); kanama sürerse 0,5 mg/1 mg tekrar",
+       "Aynı [T]"
+      ],
+      [
+       "Enoksaparin (8-12 saat)",
+       "0,5 mg / 1 mg enoksaparin",
+       "Aynı [T]"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "prot",
+     "title": "UFH için protamin",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "u",
+       "label": "Son 2-3 saatte verilen heparin",
+       "unit": "U",
+       "default": 3000,
+       "min": 0,
+       "max": 20000,
+       "step": 100
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Protamin",
+       "expr": "min(u/100, 50)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Ampul 50 mg/5 mL = 10 mg/mL [T]. ≤ 5 mg/dk hızla."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen protamin alerjisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipotansiyon, bradikardi, anafilaksi.",
+      "Pulmoner hipertansiyon, sağ kalp yetmezliği.",
+      "Aşırı dozda kendisi antikoagülan etki yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Heparin, DMAH",
+       "Nötralize eder"
+      ],
+      [
+       "Fondaparinuks, DOAK",
+       "Etkisiz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Protamin somon balığı spermasından elde edilen bazik bir proteindir; balık alerjisi olanlarda reaksiyon riski bu yüzden artar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "100 U heparin = 1 mg protamin.",
+      "En çok 50 mg.",
+      "Yavaş ver.",
+      "DMAH'ı kısmen döndürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Protamin fondaparinuksu nötralize etmez.",
+      "NPH insülin kullananlarda protamin duyarlılığı olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Protamin sonrası aPTT'yi 5-15 dakika sonra kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Heparin infüzyonu (1000 U/saat) alan hastada intrakraniyal kanama.",
+     "question": "Protamin?",
+     "answer": "Son 2-3 saatte yaklaşık 2500-3000 U: 25-30 mg protamin 10 dakikada; aPTT kontrolü, nöroşirürji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "accbleed",
+   "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+   "authors": "Tomaselli GF, et al.",
+   "journal": "J Am Coll Cardiol. 2020;76(5):594-622",
+   "year": 2020,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "dm-protamine-sulfate-injection",
+   "title": "Protamine sulfate injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Protamine+sulfate+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

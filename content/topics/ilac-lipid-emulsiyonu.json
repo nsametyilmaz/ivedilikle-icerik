@@ -1,0 +1,225 @@
+{
+ "id": "ilac-lipid-emulsiyonu",
+ "title": "Lipid emülsiyonu (%20)",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AACT 2016 + ASRA LAST",
+ "summary": [
+  "Lokal anestezik sistemik toksisitesinde (LAST) kanıtlanmış antidot.",
+  "1,5 mL/kg bolus 2-3 dakikada (≥ 70 kg'da 100 mL), sonra 0,25 mL/kg/dk; yanıtsızlıkta bolus 1-2 kez ve hız iki katı.",
+  "Diğer lipofilik ilaç zehirlenmelerinde yalnız diğer tedavilere dirençli hayatı tehdit eden durumda.",
+  "İlk 30 dakikada en çok yaklaşık 12 mL/kg.",
+  "Ayrıntı: 'Lipid emülsiyon tedavisi' konusu."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "LAST",
+       "1,5 mL/kg bolus (≥ 70 kg: 100 mL) 2-3 dakikada; 0,25 mL/kg/dk infüzyon (≥ 70 kg: 200-250 mL 15-20 dakikada)",
+       "1,5 mL/kg bolus, 0,25 mL/kg/dk"
+      ],
+      [
+       "Dirençli lipofilik ilaç zehirlenmesi (kurtarma)",
+       "Aynı doz, toksikoloji danışmasıyla",
+       "Aynı"
+      ]
+     ],
+     "refs": [
+      "ile16",
+      "asralast"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yumurta veya soya alerjisi (göreceli; hayatı tehdit eden durumda yarar ağır basar).",
+      "Ağır hiperlipidemi, pankreatit (göreceli)."
+     ],
+     "refs": [
+      "ile16",
+      "asralast"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Laboratuvar testlerinde girişim (lipemi).",
+      "Pankreatit.",
+      "ECMO devresinde ve diyaliz filtresinde tıkanma.",
+      "Yağ embolisi, ARDS (yüksek doz)."
+     ],
+     "refs": [
+      "ile16",
+      "asralast"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Lipofilik ilaçlar (tedavi amaçlı)",
+       "Etkilerini azaltabilir"
+      ]
+     ],
+     "refs": [
+      "ile16",
+      "asralast"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lipid emülsiyon parenteral beslenme ürünüdür; propofolün çözücüsü de benzer bir emülsiyondur ama antidot olarak propofol kullanılmaz (kardiyak depresyon)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1,5 mL/kg bolus.",
+      "0,25 mL/kg/dk.",
+      "LAST'ta kesin, diğerlerinde kurtarma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "LAST tedavisinde propofol lipid emülsiyonun yerine kullanılmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Lipid vermeden önce laboratuvar örneklerini al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Bupivakain ile sinir bloğu sonrası nöbet ve hipotansiyon, 60 kg kadın.",
+     "question": "Lipid dozu?",
+     "answer": "90 mL bolus (1,5 mL/kg) 2-3 dakikada, 15 mL/dk infüzyon; nöbet için benzodiazepin, arrestte KPR ve düşük doz adrenalin."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ile16",
+   "title": "Evidence-based recommendations on the use of intravenous lipid emulsion therapy in poisoning",
+   "authors": "Gosselin S, et al.",
+   "journal": "Clin Toxicol. 2016;54(10):899-923",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://doi.org/10.1080/15563650.2016.1214275"
+  },
+  {
+   "id": "asralast",
+   "title": "The third American Society of Regional Anesthesia and Pain Medicine practice advisory on local anesthetic systemic toxicity: executive summary 2017/2020",
+   "authors": "Neal JM, et al.",
+   "journal": "Reg Anesth Pain Med",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Neal+local+anesthetic+systemic+toxicity+practice+advisory"
+  },
+  {
+   "id": "dm-lipid-injectable-emulsion",
+   "title": "Lipid injectable emulsion - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Lipid+injectable+emulsion"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

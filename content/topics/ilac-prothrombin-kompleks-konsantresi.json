@@ -1,0 +1,248 @@
+{
+ "id": "ilac-prothrombin-kompleks-konsantresi",
+ "title": "Protrombin kompleks konsantresi (4 faktörlü PCC)",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ACC 2020 antikoagülan kanama karar yolu",
+ "summary": [
+  "Faktör II, VII, IX, X (ve protein C, S) içerir.",
+  "Varfarine bağlı majör kanamada K vitaminiyle birlikte ilk tercih (TDP'den hızlı, daha az hacim).",
+  "INR'ye göre doz: 2-4: 25 U/kg; 4-6: 35 U/kg; > 6: 50 U/kg (en çok 2500/3500/5000 U); sabit doz 1000-1500 U da kullanılır.",
+  "Xa inhibitörü (apiksaban, rivaroksaban) kanamasında andeksanet yoksa 50 U/kg (veya 2000 U).",
+  "Tromboz riski vardır."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Varfarin + majör kanama, INR 2-4",
+       "25 U/kg (en çok 2500 U) + K vitamini 10 mg IV",
+       "Uzman"
+      ],
+      [
+       "Varfarin + majör kanama, INR 4-6",
+       "35 U/kg (en çok 3500 U) + K vitamini",
+       "Uzman"
+      ],
+      [
+       "Varfarin + majör kanama, INR > 6",
+       "50 U/kg (en çok 5000 U) + K vitamini",
+       "Uzman"
+      ],
+      [
+       "Sabit doz alternatif",
+       "1000-1500 U [T]",
+       "-"
+      ],
+      [
+       "Xa inhibitörü kanaması",
+       "50 U/kg veya 2000 U (andeksanet yoksa) [T]",
+       "Uzman"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "pcc",
+     "title": "Varfarin için PCC",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "inr",
+       "label": "INR",
+       "unit": "",
+       "default": 3.5,
+       "min": 1.5,
+       "max": 15,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "inr < 4 ? min(25*kg, 2500) : (inr <= 6 ? min(35*kg, 3500) : min(50*kg, 5000))",
+       "unit": "U",
+       "decimals": 0
+      }
+     ],
+     "note": "INR'yi 15-30 dakika sonra kontrol et. K vitamini olmadan etkisi 6-8 saatte geçer."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yakın zamanda tromboembolik olay (göreceli; hayatı tehdit eden kanamada yarar ağır basar).",
+      "HIT öyküsü (heparin içeren ürünler)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Arteriyel ve venöz tromboz (%1-2).",
+      "Alerjik reaksiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antikoagülanlar",
+       "Etkilerini geri döndürür"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PCC, TDP'ye göre INR'yi dakikalar içinde düzeltir; aynı etki için TDP'de litrelerce sıvı gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "INR 2-4: 25; 4-6: 35; > 6: 50 U/kg.",
+      "K vitamini ekle.",
+      "Xa inhibitöründe 50 U/kg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Varfarine bağlı majör kanamada PCC + IV K vitamini önerilir.",
+      "TDP'nin dezavantajları: hacim, çözünme süresi, kan grubu uyumu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kanama ve INR yüksekliği olan hastada PCC'yi ilk tetkiklerden hemen sonra iste; hazırlanması zaman alabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Varfarin kullanan 80 kg hasta, intrakraniyal kanama, INR 4,8.",
+     "question": "Geri döndürme?",
+     "answer": "PCC 35 U/kg = 2800 U + K vitamini 10 mg IV yavaş; 30 dakika sonra INR; nöroşirürji, kan basıncı kontrolü."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "accbleed",
+   "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+   "authors": "Tomaselli GF, et al.",
+   "journal": "J Am Coll Cardiol. 2020;76(5):594-622",
+   "year": 2020,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "dm-prothrombin-complex-concentrate-human",
+   "title": "Prothrombin complex concentrate human - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Prothrombin+complex+concentrate+human"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

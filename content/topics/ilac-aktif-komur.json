@@ -1,0 +1,236 @@
+{
+ "id": "ilac-aktif-komur",
+ "title": "Aktif kömür",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AACT/EAPCCT pozisyon bildirisi",
+ "summary": [
+  "Mide-barsak kanalındaki toksini bağlar; rutin değil, seçilmiş hastada.",
+  "1 g/kg (erişkinde 50 g), tercihen ilk 1 saatte, havayolu korunuyorsa.",
+  "Bağlamadığı maddeler: alkoller, metaller (demir, lityum), kostikler, hidrokarbonlar.",
+  "Tekrarlayan doz: karbamazepin, fenobarbital, dapson, kinin, teofilin.",
+  "Ayrıntı: 'Aktif kömür ve dekontaminasyon' konusu."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Tek doz",
+       "50 g PO (25-100 g)",
+       "1 g/kg (en çok 50 g)"
+      ],
+      [
+       "Tekrarlayan doz",
+       "25 g 4 saatte bir veya 50 g 4-6 saatte bir (ilk dozdan sonra) [T]",
+       "0,5 g/kg 4 saatte bir [T]"
+      ]
+     ],
+     "refs": [
+      "komur05"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "komur",
+     "title": "Doz (1 g/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 20,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(1*kg, 50)",
+       "unit": "g",
+       "decimals": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Korunmamış havayolu, bilinç azalması.",
+      "Kostik, hidrokarbon.",
+      "Barsak tıkanıklığı, perforasyon, ileus.",
+      "Endoskopi planlanan kostik alımı."
+     ],
+     "refs": [
+      "komur05"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kusma, aspirasyon pnömonisi.",
+      "Kabızlık, barsak tıkanıklığı (tekrarlayan doz)."
+     ],
+     "refs": [
+      "komur05"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Oral antidotlar (oral NAC)",
+       "Emilimi azalabilir (klinik önemi düşük)"
+      ]
+     ],
+     "refs": [
+      "komur05"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Aktif kömür, oral alınan ilacın emilimini ilk 1 saatte yaklaşık yarı yarıya azaltır; bu oran zamanla hızla düşer."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "1 g/kg, ilk saat.",
+      "Havayolu güvenli olmalı.",
+      "Bağlamadıklarını bil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tekrarlayan doz aktif kömür enterohepatik ve enteroenterik dolaşımı keser."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kömürü içmeyi reddeden uyanık hastayı zorlama; aspirasyon riski faydasını geçebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Uyanık hasta, 45 dakika önce 3 g teofilin (yavaş salınımlı) almış.",
+     "question": "Kömür?",
+     "answer": "Evet: 50 g aktif kömür, sonra tekrarlayan doz; teofilin düzeyi, potasyum ve EKG; ağır zehirlenmede hemodiyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "komur05",
+   "title": "Position paper: single-dose activated charcoal (AACT/EAPCCT)",
+   "authors": "Chyka PA, et al.",
+   "journal": "Clin Toxicol. 2005;43(2):61-87",
+   "year": 2005,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chyka+position+paper+single-dose+activated+charcoal+2005"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

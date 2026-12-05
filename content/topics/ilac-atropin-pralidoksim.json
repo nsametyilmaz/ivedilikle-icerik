@@ -1,0 +1,251 @@
+{
+ "id": "ilac-atropin-pralidoksim",
+ "title": "Atropin ve pralidoksim (organofosfat)",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Eddleston, Lancet 2008",
+ "summary": [
+  "Organofosfat ve karbamat zehirlenmesinin temel tedavisi atropindir: muskarinik etkiyi bloke eder.",
+  "Atropin 1-3 mg IV, 5 dakikada bir iki katına; hedef kuru göğüs, nabız > 80, sistolik > 80 mmHg.",
+  "Pralidoksim kolinesterazı yeniden aktive eder; 'yaşlanma' olmadan erken verilmeli. WHO: 30 mg/kg bolus, 8 mg/kg/saat.",
+  "Karbamatlarda pralidoksim genellikle gerekmez.",
+  "Ayrıntı: 'Organofosfat ve karbamat zehirlenmesi' konusu."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Atropin (organofosfat)",
+       "1-3 mg IV, 5 dakikada bir iki katına; sonra yükleme dozunun %10-20'si saatte",
+       "0,02-0,05 mg/kg, iki katına çıkararak"
+      ],
+      [
+       "Pralidoksim",
+       "30 mg/kg IV 20 dakikada, sonra 8 mg/kg/saat [T]",
+       "20-50 mg/kg, sonra 10-20 mg/kg/saat [T]"
+      ]
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "pam",
+     "title": "Pralidoksim (WHO rejimi)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Yükleme (30 mg/kg)",
+       "expr": "30*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "İnfüzyon (8 mg/kg/saat)",
+       "expr": "8*kg",
+       "unit": "mg/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Ülkemizde pralidoksim temini için UZEM 114'e danış [T]."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Atropin: organofosfatta mutlak kontrendikasyon yok.",
+      "Pralidoksim: miyastenia gravis (dikkat)."
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Atropin toksisitesi: deliryum, hipertermi, ileus, idrar retansiyonu; infüzyonu durdur, düzelince %20 azaltarak başla.",
+      "Pralidoksim: hızlı verişte laringospazm, kas rijiditesi, taşikardi, hipertansiyon."
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Süksinilkolin",
+       "Organofosfat zehirlenmesinde etkisi uzar; rokuronyum tercih"
+      ]
+     ],
+     "refs": [
+      "opeddleston"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Oksimlerin klinik yararı tartışmalıdır: dimetil organofosfatlarda kolinesteraz birkaç saat içinde 'yaşlanır' ve oksim etkisizleşir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Atropini iki katına çıkar.",
+      "Hedef kuru göğüs.",
+      "Pralidoksim erken."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Organofosfat zehirlenmesinde atropin nikotinik etkileri (kas güçsüzlüğü) düzeltmez; pralidoksim düzeltebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Atropin stoğunu ve eczaneyi erken uyar; tek hastada yüzlerce mg gerekebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Organofosfat içen hasta; 4 doz atropinden sonra göğüs temiz, nabız 95/dk; toplam 15 mg atropin verilmiş.",
+     "question": "İdame?",
+     "answer": "Atropin infüzyonu 1,5-3 mg/saat (yüklemenin %10-20'si), saatlik değerlendirme; pralidoksim 30 mg/kg + 8 mg/kg/saat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "opeddleston",
+   "title": "Management of acute organophosphorus pesticide poisoning",
+   "authors": "Eddleston M, et al.",
+   "journal": "Lancet. 2008;371(9612):597-607",
+   "year": 2008,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17706760/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-pralidoxime-chloride",
+   "title": "Pralidoxime chloride - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Pralidoxime+chloride"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

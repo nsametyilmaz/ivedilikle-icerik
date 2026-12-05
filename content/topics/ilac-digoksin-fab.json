@@ -1,0 +1,263 @@
+{
+ "id": "ilac-digoksin-fab",
+ "title": "Digoksin özgül antikor (Fab)",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "Digoksin-Fab derlemesi 2014",
+ "summary": [
+  "Digoksin ve diğer kardiyak glikozitleri bağlar.",
+  "Endikasyon: hayatı tehdit eden aritmi, akut zehirlenmede K > 5-6 mmol/L, son organ hasarı.",
+  "Kronik zehirlenmede 1-2 flakon; akutta 5-10 flakon; formül: düzey (ng/mL) x kg / 100.",
+  "Fab sonrası serum digoksin düzeyi yanıltıcı yüksek ölçülür.",
+  "Potasyum hızla düşebilir; kalp yetmezliği ve hızlı AF yeniden ortaya çıkabilir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Akut zehirlenme (miktar bilinmiyor)",
+       "5-10 flakon (arrestte 10-20)",
+       "Aynı (sıvı hacmine dikkat)"
+      ],
+      [
+       "Kronik zehirlenme",
+       "1-2 flakon, 1 saat sonra yanıta göre tekrar",
+       "1 flakon [T]"
+      ],
+      [
+       "Hesap (düzeye göre)",
+       "Düzey (ng/mL) x kg / 100",
+       "Aynı"
+      ],
+      [
+       "Hesap (alınan miktara göre)",
+       "Alınan mg x 0,8 / 0,5",
+       "Aynı"
+      ]
+     ],
+     "refs": [
+      "digifab"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "fab2",
+     "title": "Flakon sayısı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "duzey",
+       "label": "Digoksin düzeyi",
+       "unit": "ng/mL",
+       "default": 5,
+       "min": 0,
+       "max": 50,
+       "step": 0.1
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Flakon",
+       "expr": "duzey*kg/100",
+       "unit": "flakon",
+       "decimals": 1
+      }
+     ],
+     "note": "Bir flakon yaklaşık 0,5 mg digoksin bağlar; yukarı yuvarla."
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Koyun proteinine alerji (göreceli)."
+     ],
+     "refs": [
+      "digifab"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hipokalemi, kalp yetmezliği alevlenmesi, hızlı AF.",
+      "Alerjik reaksiyon (nadir)."
+     ],
+     "refs": [
+      "digifab"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Digoksin düzey ölçümü",
+       "Fab sonrası toplam düzey yanıltıcı"
+      ]
+     ],
+     "refs": [
+      "digifab"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Digoksin-Fab zakkum (Nerium oleander) ve yüksükotu zehirlenmelerinde de kullanılır; bu glikozitlere afinitesi daha düşük olduğundan daha yüksek dozlar gerekebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Aritmi, K > 5-6, organ hasarı.",
+      "Kronik 1-2, akut 5-10 flakon.",
+      "Sonra K'yi izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut digoksin zehirlenmesinde hiperkalemi mortaliteyle ilişkilidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Fab pahalı ve sınırlı olabilir; kronik zehirlenmede küçük dozlarla başlayıp titre etmek hem etkili hem ekonomiktir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Akut digoksin alımı, K 6,2 mmol/L, ikinci derece AV blok, 70 kg.",
+     "question": "Fab?",
+     "answer": "Evet: hiperkalemi ve aritmi. Ampirik 5-10 flakon (miktar bilinmiyorsa); sonra potasyumu ve ritmi izle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "digifab",
+   "title": "Digoxin-specific antibody fragments in the treatment of digoxin toxicity",
+   "authors": "Chan BS, Buckley NA.",
+   "journal": "Clin Toxicol. 2014;52(8):824-836",
+   "year": 2014,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25089630/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-digoxin-immune-fab",
+   "title": "Digoxin immune fab - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Digoxin+immune+fab"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

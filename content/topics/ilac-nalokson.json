@@ -1,0 +1,290 @@
+{
+ "id": "ilac-nalokson",
+ "title": "Nalokson",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AHA 2025 özel durumlar",
+ "summary": [
+  "Opioid reseptör antagonisti.",
+  "Hedef solunumu düzeltmek: bağımlı hastada 0,04-0,1 mg IV ile başla, 2-3 dakikada bir artır.",
+  "Apnede 0,4-2 mg IV/IM veya 4 mg intranazal.",
+  "Etkisi 45-90 dakika: uzun etkili opioidlerde infüzyon (uyandıran dozun 2/3'ü saatte).",
+  "Ani yoksunluk: ajitasyon, kusma, nadiren pulmoner ödem."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Opioid zehirlenmesi (solunum depresyonu, bağımlı)",
+       "0,04-0,1 mg IV, 2-3 dakikada bir artır",
+       "0,01 mg/kg IV (titre)"
+      ],
+      [
+       "Opioid zehirlenmesi (apne, bağımlılık yok)",
+       "0,4-2 mg IV/IM/IO, 2-3 dakikada bir; intranazal 4 mg",
+       "0,1 mg/kg (en çok 2 mg) IV/IM/IO"
+      ],
+      [
+       "İnfüzyon",
+       "Uyandıran toplam dozun 2/3'ü saatte",
+       "Aynı"
+      ],
+      [
+       "Opioid kaynaklı kaşıntı veya hafif solunum depresyonu (iyatrojenik)",
+       "0,04 mg IV, titre",
+       "0,001 mg/kg [T]"
+      ]
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "nalo-cocuk",
+     "title": "Çocuk dozu (0,1 mg/kg)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 15,
+       "min": 1,
+       "max": 150,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "min(0.1*kg, 2)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Hacim (0,4 mg/mL)",
+       "expr": "(min(0.1*kg, 2))/0.4",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "Ampul 0,4 mg/mL [T]."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 1-2 dakika, IM/IN 3-5 dakika"
+      ],
+      [
+       "Süre",
+       "45-90 dakika"
+      ]
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Opioid bağımlılığında yüksek bolus (ani yoksunluk) — kontrendikasyon değil, dikkat."
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Akut yoksunluk: ajitasyon, kusma, taşikardi, hipertansiyon.",
+      "Nadir: pulmoner ödem, aritmi, nöbet."
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Opioid analjezikler",
+       "Analjezi de geri döner; ağrı kontrolü bozulur"
+      ]
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nalokson intranazal formlarıyla birçok ülkede reçetesiz satılmaktadır; toplum temelli nalokson dağıtımı aşırı doz ölümlerini azaltmıştır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bağımlıda 0,04-0,1 mg titre.",
+      "Apnede 0,4-2 mg.",
+      "İnfüzyon: 2/3.",
+      "Önce balon-maske."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Nalokson buprenorfini tam geri döndürmeyebilir; yüksek doz gerekir.",
+      "Naloksonun etkisi çoğu opioidden kısadır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Naloksonu 0,4 mg'lık ampulü 10 mL'ye seyrelterek (0,04 mg/mL) 1 mL'lik dozlarla titre et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Metadon programındaki hasta, SS 6/dk, pupiller miyotik.",
+     "question": "Tedavi?",
+     "answer": "Balon-maske, nalokson 0,04-0,1 mg titrasyonu; yanıt sonrası infüzyon (uyandıran dozun 2/3'ü saatte), en az 24 saat izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25sc",
+   "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation. 2025 AHA Guidelines",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "dm-naloxone-hydrochloride-injection",
+   "title": "Naloxone hydrochloride injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Naloxone+hydrochloride+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

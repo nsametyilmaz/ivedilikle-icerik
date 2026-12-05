@@ -1,0 +1,218 @@
+{
+ "id": "ilac-idarusizumab-andeksanet",
+ "title": "İdarusizumab ve andeksanet alfa",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ACC 2020 antikoagülan kanama karar yolu",
+ "summary": [
+  "İdarusizumab: dabigatranı bağlayan monoklonal antikor fragmanı; 5 g IV (2 x 2,5 g).",
+  "Andeksanet alfa: apiksaban ve rivaroksabanı bağlayan rekombinant faktör Xa; düşük veya yüksek doz rejimi.",
+  "Andeksanet yoksa 4 faktörlü PCC 50 U/kg (veya 2000 U) kullanılır.",
+  "Dabigatran hemodiyalizle de uzaklaştırılabilir.",
+  "Türkiye'de andeksanet bulunabilirliği sınırlıdır [T]."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Dabigatran + hayatı tehdit eden kanama veya acil cerrahi",
+       "İdarusizumab 5 g IV (2 flakon 2,5 g, art arda bolus veya 5-10 dakikada)",
+       "Uzman"
+      ],
+      [
+       "Apiksaban veya rivaroksaban (≤ 10 mg) ya da son doz > 8 saat",
+       "Andeksanet düşük doz: 400 mg (30 mg/dk) + 4 mg/dk 120 dakika",
+       "-"
+      ],
+      [
+       "Rivaroksaban > 10 mg veya bilinmiyor, son doz < 8 saat",
+       "Andeksanet yüksek doz: 800 mg (30 mg/dk) + 8 mg/dk 120 dakika",
+       "-"
+      ],
+      [
+       "Andeksanet yoksa (Xa inhibitörü)",
+       "4F-PCC 50 U/kg veya 2000 U [T]",
+       "-"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Andeksanet: tromboz riski yüksek hastada dikkat (iskemik olaylar bildirilmiştir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İdarusizumab: baş ağrısı, hipokalemi, tromboembolik olay (altta yatan risk).",
+      "Andeksanet: tromboembolik olaylar, iskemik inme, kardiyak arrest (ANNEXA-I'de tromboz artışı)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Heparin",
+       "Andeksanet heparin etkisini de bloke eder (sonraki kardiyak cerrahi veya ECMO'da sorun)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ANNEXA-I çalışmasında intrakraniyal kanamada andeksanet hematom büyümesini olağan bakıma göre daha iyi sınırladı ama iskemik inme dahil trombotik olaylar arttı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dabigatran: idarusizumab 5 g.",
+      "Xa inhibitörü: andeksanet veya PCC.",
+      "Diyaliz dabigatranı uzaklaştırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İdarusizumab yalnız dabigatranı geri döndürür.",
+      "Andeksanet heparin etkisini de engeller."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Son DOAK dozunun saatini, dozu ve böbrek fonksiyonunu not et; geri döndürme kararı buna dayanır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Dabigatran kullanan hasta, travmatik subdural hematom, son doz 3 saat önce.",
+     "question": "Geri döndürme?",
+     "answer": "İdarusizumab 5 g IV; nöroşirürji. İdarusizumab yoksa hemodiyaliz düşünülebilir ve PCC denenebilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "accbleed",
+   "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+   "authors": "Tomaselli GF, et al.",
+   "journal": "J Am Coll Cardiol. 2020;76(5):594-622",
+   "year": 2020,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "dm-idarucizumab",
+   "title": "Idarucizumab - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Idarucizumab"
+  },
+  {
+   "id": "dm-andexanet-alfa",
+   "title": "Andexanet alfa - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Andexanet+alfa"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

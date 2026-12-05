@@ -1,0 +1,243 @@
+{
+ "id": "ilac-k-vitamini",
+ "title": "K vitamini (fitomenadion)",
+ "kind": "drug",
+ "chapter": "ilac-antidot",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "ACCP 2012 + ACC 2020",
+ "summary": [
+  "Varfarin ve süperwarfarin (rodentisit) etkisini K vitaminine bağlı faktörlerin yeniden sentezlenmesiyle geri döndürür.",
+  "Etki 6-24 saatte başlar: majör kanamada PCC ile birlikte 5-10 mg IV yavaş.",
+  "Kanamasız yüksek INR'de (> 10) oral 2,5-5 mg; INR 4,5-10'da rutin önerilmez (dozu atla).",
+  "IV verişte nadiren anafilaktoid reaksiyon: 20-30 dakikada seyreltilmiş infüzyon.",
+  "Süperwarfarin zehirlenmesinde haftalar-aylar süren yüksek oral doz gerekir."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "Varfarin + majör kanama",
+       "10 mg IV, 20-30 dakikada (PCC ile)",
+       "Uzman"
+      ],
+      [
+       "INR > 10, kanama yok",
+       "2,5-5 mg PO",
+       "Uzman"
+      ],
+      [
+       "INR 4,5-10, kanama yok",
+       "Varfarini 1-2 doz atla; rutin K vitamini gerekmez",
+       "-"
+      ],
+      [
+       "Süperwarfarin (bromadiolon, brodifakum)",
+       "INR'ye göre 10-50 mg PO/gün veya daha fazla, haftalar-aylar [T]",
+       "Uzman"
+      ],
+      [
+       "Yenidoğan profilaksisi",
+       "-",
+       "1 mg IM (doğumda)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki başlangıcı",
+       "IV 1-2 saatte INR düşmeye başlar, 12-24 saatte tam etki; oral 24 saat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bilinen aşırı duyarlılık.",
+      "Mekanik kapaklı hastada yüksek doz sonraki antikoagülasyonu zorlaştırır (düşük doz tercih)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "IV verişte anafilaktoid reaksiyon (nadir).",
+      "IM verişte koagülopatide hematom."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Varfarin",
+       "Etkisini geri döndürür; yüksek doz sonrası varfarine direnç günlerce sürebilir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Süperwarfarin içeren fare zehirleri haftalarca etkilidir; çocuk tek bir lokma yutmuşsa genellikle risk düşüktür ama kasıtlı alımda aylarca K vitamini gerekebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Majör kanama: 10 mg IV + PCC.",
+      "INR > 10 kanamasız: oral 2,5-5 mg.",
+      "Yavaş infüzyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "K vitamini faktör II, VII, IX ve X ile protein C ve S'nin karboksilasyonu için gereklidir.",
+      "K vitamininin etkisi saatler sürer; acil düzeltmede PCC gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalp kapağı nedeniyle varfarin kullanan ve kanamayan hastada K vitaminini düşük dozda (1-2,5 mg PO) ver; aşırı düzeltmeden kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Varfarin kullanan hasta, INR 12, kanama yok.",
+     "question": "Tedavi?",
+     "answer": "Varfarini durdur, oral K vitamini 2,5-5 mg, 24 saat sonra INR; kanama bulgusu varsa PCC + IV K vitamini."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "accpvka",
+   "title": "Evidence-based management of anticoagulant therapy (Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: ACCP)",
+   "authors": "Holbrook A, et al.",
+   "journal": "Chest. 2012;141(2 Suppl):e152S-e184S",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Holbrook+evidence-based+management+of+anticoagulant+therapy+ACCP+2012"
+  },
+  {
+   "id": "accbleed",
+   "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+   "authors": "Tomaselli GF, et al.",
+   "journal": "J Am Coll Cardiol. 2020;76(5):594-622",
+   "year": 2020,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "dm-phytonadione-injection",
+   "title": "Phytonadione injection - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Phytonadione+injection"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 11,
+ "contentVersion": 12,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3249,108 +3249,168 @@
   },
   {
    "id": "ilac-n-asetilsistein",
-   "title": "N-asetilsistein",
+   "title": "N-asetilsistein (NAC)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Parasetamol zehirlenmesinin antidotu: glutatyonu yeniler, toksik metabolit NAPQI'yi bağlar."
   },
   {
    "id": "ilac-nalokson",
    "title": "Nalokson",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Opioid reseptör antagonisti."
   },
   {
    "id": "ilac-flumazenil",
    "title": "Flumazenil",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Benzodiazepin reseptör antagonisti."
   },
   {
    "id": "ilac-atropin-pralidoksim",
-   "title": "Atropin + pralidoksim",
+   "title": "Atropin ve pralidoksim (organofosfat)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Organofosfat ve karbamat zehirlenmesinin temel tedavisi atropindir: muskarinik etkiyi bloke eder."
   },
   {
    "id": "ilac-hidroksokobalamin",
    "title": "Hidroksokobalamin",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Siyanür zehirlenmesinin tercih edilen antidotu: siyanürü bağlayarak siyanokobalamin oluşturur."
   },
   {
    "id": "ilac-metilen-mavisi",
    "title": "Metilen mavisi",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Methemoglobinemi antidotu: NADPH-methemoglobin redüktaz yoluyla methemoglobini hemoglobine indirger."
   },
   {
    "id": "ilac-glukagon",
    "title": "Glukagon",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Hipoglisemide damar yolu yokken 1 mg IM/SC (çocuk < 25 kg: 0,5 mg)."
   },
   {
    "id": "ilac-lipid-emulsiyonu",
-   "title": "Lipid emülsiyonu",
+   "title": "Lipid emülsiyonu (%20)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Lokal anestezik sistemik toksisitesinde (LAST) kanıtlanmış antidot."
   },
   {
    "id": "ilac-fomepizol-etanol",
-   "title": "Fomepizol / etanol",
+   "title": "Fomepizol ve etanol",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Alkol dehidrogenaz blokajı: metanol ve etilen glikolün toksik metabolitlere dönüşümünü durdurur."
   },
   {
    "id": "ilac-digoksin-fab",
-   "title": "Digoksin Fab",
+   "title": "Digoksin özgül antikor (Fab)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Digoksin ve diğer kardiyak glikozitleri bağlar."
   },
   {
    "id": "ilac-aktif-komur",
    "title": "Aktif kömür",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Mide-barsak kanalındaki toksini bağlar; rutin değil, seçilmiş hastada."
   },
   {
    "id": "ilac-protamin",
-   "title": "Protamin",
+   "title": "Protamin sülfat",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Heparini (UFH) tam, enoksaparini kısmen (anti-Xa etkisinin yaklaşık %60'ı) nötralize eder."
   },
   {
    "id": "ilac-prothrombin-kompleks-konsantresi",
-   "title": "Prothrombin kompleks konsantresi",
+   "title": "Protrombin kompleks konsantresi (4 faktörlü PCC)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Faktör II, VII, IX, X (ve protein C, S) içerir."
   },
   {
    "id": "ilac-idarusizumab-andeksanet",
-   "title": "İdarusizumab / andeksanet",
+   "title": "İdarusizumab ve andeksanet alfa",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "İdarusizumab: dabigatranı bağlayan monoklonal antikor fragmanı; 5 g IV (2 x 2,5 g)."
   },
   {
    "id": "ilac-k-vitamini",
-   "title": "K vitamini",
+   "title": "K vitamini (fitomenadion)",
    "chapter": "ilac-antidot",
-   "status": "planned",
-   "kind": "drug"
+   "status": "draft",
+   "kind": "drug",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Varfarin ve süperwarfarin (rodentisit) etkisini K vitaminine bağlı faktörlerin yeniden sentezlenmesiyle geri döndürür."
   },
   {
    "id": "ilac-salbutamol",
@@ -3529,6 +3589,111 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ilac-k-vitamini-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-k-vitamini",
+   "title": "K vitamini (fitomenadion) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-idarusizumab-andeksanet-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-idarusizumab-andeksanet",
+   "title": "İdarusizumab ve andeksanet alfa eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-prothrombin-kompleks-konsantresi-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-prothrombin-kompleks-konsantresi",
+   "title": "Protrombin kompleks konsantresi (4 faktörlü PCC) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-protamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-protamin",
+   "title": "Protamin sülfat eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-aktif-komur-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-aktif-komur",
+   "title": "Aktif kömür eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-digoksin-fab-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-digoksin-fab",
+   "title": "Digoksin özgül antikor (Fab) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-fomepizol-etanol-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-fomepizol-etanol",
+   "title": "Fomepizol ve etanol eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-lipid-emulsiyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-lipid-emulsiyonu",
+   "title": "Lipid emülsiyonu (%20) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-glukagon-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-glukagon",
+   "title": "Glukagon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-metilen-mavisi-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-metilen-mavisi",
+   "title": "Metilen mavisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-hidroksokobalamin-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-hidroksokobalamin",
+   "title": "Hidroksokobalamin eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-atropin-pralidoksim-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-atropin-pralidoksim",
+   "title": "Atropin ve pralidoksim (organofosfat) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-flumazenil-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-flumazenil",
+   "title": "Flumazenil eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-nalokson-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-nalokson",
+   "title": "Nalokson eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilac-n-asetilsistein-v1",
+   "date": "2026-12-05",
+   "topicId": "ilac-n-asetilsistein",
+   "title": "N-asetilsistein (NAC) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-mannitol-hipertonik-salin-v1",
    "date": "2026-12-05",
