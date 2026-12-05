@@ -2,10 +2,10 @@
  "id": "pulmoner-emboli",
  "title": "Pulmoner emboli",
  "chapter": "pulmoner",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
- "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. 2026 AHA/ACC kategorileri ikincil kaynaktan özetlendi; tam metinle karşılaştır.",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. 2026 AHA/ACC kategorileri ikincil kaynaktan özetlendi; tam metinle karşılaştır.",
  "mainGuideline": "2026 AHA/ACC çok dernekli akut PE kılavuzu + ESC 2019",
  "summary": [
   "Önce klinik olasılık (gestalt, Wells, Geneva), sonra D-dimer stratejisi, en son görüntüleme.",

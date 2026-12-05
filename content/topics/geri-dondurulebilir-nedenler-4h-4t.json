@@ -1,0 +1,289 @@
+{
+ "id": "geri-dondurulebilir-nedenler-4h-4t",
+ "title": "Geri döndürülebilir nedenler (4H-4T)",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 ALS + AHA 2025 Part 10",
+ "summary": [
+  "4H: hipoksi, hipovolemi, hipo/hiperkalemi ve metabolik, hipo/hipertermi.",
+  "4T: tromboz (koroner veya pulmoner), tansiyon pnömotoraks, tamponad, toksinler.",
+  "Her ritim kontrolünde listeyi sesli tara; öykü, muayene, POCUS ve kan gazı en hızlı araçlar.",
+  "Her nedenin kendine özgü tedavisi var; standart ALS tek başına bunları çözmez."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Nedenler ve tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu ve tedavi"
+     ],
+     "rows": [
+      [
+       "Hipoksi",
+       "Boğulma, asfiksi, astım. Yüksek akım O2, ileri havayolu, tüp yerini kapnografiyle doğrula."
+      ],
+      [
+       "Hipovolemi",
+       "Kanama, sepsis, anafilaksi. Sıvı ve kan; kanama kontrolü (turnike, pelvik kuşak), TXA."
+      ],
+      [
+       "Hiperkalemi",
+       "Diyaliz, böbrek yetmezliği, geniş QRS. %10 kalsiyum klorür 10 mL IV, insülin 10 Ü + glukoz 25 g, bikarbonat 50 mmol; ROSC sonrası diyaliz, dirençli olguda ECPR."
+      ],
+      [
+       "Hipokalemi / hipomagnezemi",
+       "Diüretik, kusma. Potasyum ve magnezyum (2 g) replasmanı."
+      ],
+      [
+       "Hipoglisemi",
+       "Kapiller glukoz. %10 dekstroz 250 mL ya da %50 dekstroz 50 mL [T]."
+      ],
+      [
+       "Hipotermi",
+       "< 30 °C: ERC'ye göre en fazla 3 şok ve adrenalin yok; 30-35 °C: ilaç aralıklarını iki katına çıkar. ECLS ile ısıtma."
+      ],
+      [
+       "Hipertermi",
+       "Sıcak çarpması, uyarıcılar. Buzlu su ile hızlı soğutma (≥ 0,15 °C/dk)."
+      ],
+      [
+       "Tromboz, koroner",
+       "Dirençli VF, STEMİ öyküsü. Mekanik CPR ile kateter lab; ECPR."
+      ],
+      [
+       "Tromboz, pulmoner",
+       "DVT, immobilizasyon, dar QRS PEA, dilate sağ ventrikül. Trombolitik (alteplaz 50 mg [T]), CPR'ye 60-90 dk devam."
+      ],
+      [
+       "Tansiyon pnömotoraks",
+       "Travma, ventilasyonda zorluk, tek taraflı solunum sesi yokluğu. İğne veya parmak torakostomi (4-5. aralık, ön aksiller hat)."
+      ],
+      [
+       "Tamponad",
+       "Penetran yaralanma, kalp cerrahisi sonrası, POCUS'ta sıvı. Perikardiyosentez; travmada resüsitatif torakotomi."
+      ],
+      [
+       "Toksinler",
+       "Öykü, kutu, toksidrom. Spesifik antidot (aşağıda), uzamış CPR ve ECPR."
+      ]
+     ],
+     "refs": [
+      "erc25als",
+      "rcuk25als",
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "toksin",
+   "title": "Arrestte antidotlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Toksin",
+      "Antidot (erişkin)"
+     ],
+     "rows": [
+      [
+       "Opioid",
+       "Nalokson (solunum arrestinde; arrestte CPR önceliklidir)"
+      ],
+      [
+       "Lokal anestezik (LAST)",
+       "%20 lipid emülsiyon 1,5 mL/kg bolus, sonra 0,25 mL/kg/dk [T]"
+      ],
+      [
+       "TCA, Na kanal blokerleri",
+       "Sodyum bikarbonat 1-2 mEq/kg bolus"
+      ],
+      [
+       "Beta-bloker",
+       "Glukagon 1-5 mg IV (AHA destek metni), yüksek doz insülin"
+      ],
+      [
+       "Kalsiyum kanal blokeri",
+       "Kalsiyum, yüksek doz insülin, vazopresör"
+      ],
+      [
+       "Digoksin",
+       "Digoksin spesifik Fab"
+      ],
+      [
+       "Siyanür",
+       "Hidroksokobalamin 5 g IV"
+      ]
+     ],
+     "refs": [
+      "aha25sc",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Zehirlenmede genç ve önceden sağlıklı hastalar uzamış CPR ve ECPR'den yarar görebilir; sonlandırma kararında acele etme.",
+     "refs": [
+      "erc25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ERC 2025, arrestte ultrasonun en çok **tamponad ve tansiyon pnömotoraks** için yararlı olduğunu ve izole sağ ventrikül dilatasyonunun PE kanıtı sayılmaması gerektiğini vurguluyor; çünkü arrestte sağ ventrikül zaten genişler."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anımsatıcının İngilizce (4H-4T) ve Türkçe karşılıkları farklı harflerle başlar; ekipte herkesin aynı listeyi okuması için arrest arabasına yapıştırılmış bir kart pratikte çok işe yarar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4H: Hipoksi, Hipovolemi, Hipo/Hiperkalemi (metabolik), Hipo/Hipertermi.",
+      "4T: Tromboz (koroner/pulmoner), Tansiyon pnömotoraks, Tamponad, Toksinler.",
+      "Kalsiyum klorür %10 10 mL ≈ kalsiyum glukonat %10 30 mL."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hiperkalemik arrestte ilk ilaç kalsiyumdur (membran stabilizasyonu).",
+      "PE'ye bağlı arrestte trombolitik verildiyse CPR'ye 60-90 dakika devam edilir.",
+      "Hipotermik arrestte 'ısıtılmadan ölü sayılmaz'."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Arrestte ilk kan gazından (venöz bile olsa) potasyum, glukoz, hemoglobin ve laktatı 2 dakikada alırsın; her arrestte erkenden gaz al.",
+      "Öyküyü getiren kişiye (ambulans ekibi, yakın) ilk 2 dakikada üç soru sor: ne zaman, ne oldu, hangi ilaçları kullanıyor.",
+      "Masif PE şüphesinde trombolitiği ROSC'a kadar ertelemene gerek yok; arrestte bolus verilebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ortopedik ameliyattan 5 gün sonra taburcu olan 55 yaşında kadın, evde nefes darlığı sonrası arrest. Dar QRS'li PEA, POCUS'ta perikardiyal sıvı yok, sağ ventrikül genişlemiş.",
+     "question": "Ne düşünür, ne yaparsın?",
+     "answer": "Postoperatif dönem + dar QRS PEA: masif PE olasılığı yüksek (sağ ventrikül genişlemesi tek başına kanıt değil ama öyküyle uyumlu). Arrestte trombolitik (alteplaz 50 mg IV bolus [T]) ve CPR'ye 60-90 dk devam; mümkünse ECPR."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Arrestte POCUS ile sağ ventrikül dilatasyonu PE lehine yorumlanıyordu.",
+     "new": "İzole sağ ventrikül dilatasyonu PE tanısı için kullanılmamalı (ERC 2025).",
+     "refs": [
+      "erc25als"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "aha25sc",
+   "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation. 2025 AHA Guidelines",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Advanced cardiac life support (ACLS) in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=reversible%20causes%20cardiac%20arrest"
+  }
+ ]
+}

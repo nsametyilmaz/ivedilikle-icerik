@@ -1,0 +1,202 @@
+{
+ "id": "bogulmada-arrest",
+ "title": "Boğulmada arrest",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 10 + ERC 2025 Özel durumlar",
+ "summary": [
+  "Boğulmada arrestin nedeni hipoksidir; bu yüzden soluk, kompresyon kadar önemlidir.",
+  "Sudan çıkarınca CPR solukla birlikte yapılır; eğitimli kurtarıcı solukla başlayabilir (ERC: 5 kurtarıcı soluk).",
+  "AED kullanılabilir ama soluklu CPR'yi geciktirmemeli.",
+  "Servikal omurga yaralanması nadirdir; dalma, kaydırak, alkol öyküsü yoksa rutin immobilizasyon gerekmez.",
+  "Soğuk suda boğulmada hipotermi eşlik eder: ECLS ile ısıtma seçeneğini düşün."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kurtarıcı güvenliği: mümkünse karadan yardım (uzat, at), suya ancak eğitimliysen gir.",
+      "Sudan çıkarınca yanıt ve solunumu değerlendir.",
+      "Solunum yoksa: ERC'ye göre 5 kurtarıcı soluk, ardından 30:2 CPR. AHA: soluklu CPR (Sınıf 1); eğitimli kurtarıcı solukla başlayabilir.",
+      "Oksijen ver; ilk ulaşılan yöntemle ventilasyon (ağızdan ağıza, cep maskesi, maske-balon).",
+      "AED'yi tak ama CPR'yi geciktirme; boğulmada başlangıç ritmi çoğunlukla asistoli veya PEA'dır.",
+      "Mide içeriği ve su sık gelir: yan çevir, aspire et; karın baskısı ile su çıkarmaya çalışma."
+     ],
+     "ordered": true,
+     "refs": [
+      "aha25sc",
+      "erc25sc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Eğitimsiz veya soluk vermek istemeyen kurtarıcı için yalnız kompresyonlu CPR kabul edilebilir (erişkin, Sınıf 2a).",
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "prognoz",
+   "title": "Prognoz ve sonlandırma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "En önemli prognoz belirleyicisi **suda kalma süresi**: 10 dakikanın altında iyi sonuç olasılığı yüksek, 25 dakikanın üstünde çok düşük [T].",
+      "Su sıcaklığı < 6 °C ise koruyucu hipotermi nedeniyle daha uzun süre sonra bile iyi sonuçlar bildirilmiş; ama erişkinde istisnadır.",
+      "Suda kalma süresi 30 dakikayı geçen erişkinde (soğuk su dışı) resüsitasyon başarısı çok düşük [T]."
+     ],
+     "refs": [
+      "erc25sc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hipotermi eşlik ediyorsa (< 30 °C) ECLS ile ısıtma, hipotermik arrest algoritmasına göre değerlendirilir.",
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Boğulan hastaların çoğu çok az su aspire eder (genellikle < 4 mL/kg); hipoksinin asıl nedeni laringospazm ve sürfaktan hasarıdır. Tatlı su ile tuzlu su ayrımının klinik önemi yoktur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Kuru boğulma' ve 'ikincil boğulma' terimleri artık önerilmiyor; birkaç saat sonra ortaya çıkan solunum sıkıntısı, aspirasyona bağlı akciğer hasarıdır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Boğulma = hipoksi: soluksuz CPR olmaz.",
+      "ERC: 5 kurtarıcı soluk, sonra 30:2.",
+      "Rutin boyun immobilizasyonu yok.",
+      "Soğuk su: ECLS'yi düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Boğulmada sudan çıkar çıkmaz soluk verilir; kompresyonla başlama kuralının istisnasıdır (ERC).",
+      "Tatlı su-tuzlu su ayrımı tedaviyi değiştirmez.",
+      "Asemptomatik hastada 4-6 saat gözlem; semptom yoksa taburcu edilebilir [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "ROSC sonrası boğulma hastaları ARDS gelişimine yatkındır: düşük tidal volüm, PEEP.",
+      "Havuz kazasında dalma öyküsü varsa boyun koruması; yoksa havayolu ve soluk önceliklidir.",
+      "Çocukta suda kalma süresini aile genellikle olduğundan kısa söyler; olay yeri ekibinin ifadesini al."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yazın denizde boğulan 30 yaşında erkek, yaklaşık 5 dakika sonra sudan çıkarılıyor. Yanıtsız, solunumu yok.",
+     "question": "İlk adım ne olmalı?",
+     "answer": "Hipoksik arrest: 5 kurtarıcı soluk (ERC), ardından 30:2 CPR, oksijen, AED. Mideden gelen su için yan çevirip aspire et; karın baskısıyla su çıkarmaya çalışma."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Boğulmada CPR yaklaşımı ayrıntılı değildi.",
+     "new": "AHA 2025: soluklu CPR Sınıf 1, eğitimli kurtarıcı solukla başlayabilir, AED'den önce soluklu CPR.",
+     "refs": [
+      "aha25sc"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25sc",
+   "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation. 2025 AHA Guidelines",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+  },
+  {
+   "id": "erc25sc",
+   "title": "ERC Guidelines 2025: Special Circumstances in Resuscitation",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.erc.edu/science-research/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Drowning (submersion injuries)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=drowning"
+  }
+ ]
+}

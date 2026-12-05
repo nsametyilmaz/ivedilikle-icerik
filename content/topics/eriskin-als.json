@@ -1,0 +1,367 @@
+{
+ "id": "eriskin-als",
+ "title": "Erişkin ALS",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 9 + ERC 2025 ALS",
+ "summary": [
+  "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok.",
+  "Adrenalin 1 mg IV/IO, 3-5 dakikada bir. Şoklanamayan ritimde olabildiğince erken, şoklanabilir ritimde ilk şoklar başarısızsa (ERC: 3. şoktan sonra).",
+  "Amiodaron 300 mg (3. şoktan sonra), sonra 150 mg (5. şoktan sonra); alternatif lidokain.",
+  "Damar yolu: önce IV, olmazsa IO (2025 değişikliği: IV öncelikli).",
+  "Rutin kalsiyum, bikarbonat, magnezyum, steroid ve vazopressin önerilmez."
+ ],
+ "sections": [
+  {
+   "key": "algoritma",
+   "title": "Algoritma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Erişkin kardiyak arrest",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Yanıtsız, normal solunum yok: CPR başlat, O2 ver, monitör/defibrilatör tak"
+      },
+      {
+       "kind": "decision",
+       "text": "Ritim şoklanabilir mi? (VF / nabızsız VT)",
+       "yes": "Şok ver, hemen 2 dk CPR",
+       "no": "Hemen 2 dk CPR + en kısa sürede adrenalin 1 mg"
+      },
+      {
+       "kind": "step",
+       "text": "IV (olmazsa IO) damar yolu, kapnografi, gerekiyorsa ileri havayolu"
+      },
+      {
+       "kind": "step",
+       "text": "2 dakikada bir ritim kontrolü; şoklanabilirse yeniden şok"
+      },
+      {
+       "kind": "step",
+       "text": "Şoklanabilir ritimde ilk şoklar başarısızsa adrenalin, 3. şoktan sonra amiodaron 300 mg"
+      },
+      {
+       "kind": "step",
+       "text": "Adrenalini 3-5 dakikada bir tekrarla (yaklaşık her iki döngüde bir)"
+      },
+      {
+       "kind": "step",
+       "text": "Geri döndürülebilir nedenleri ara ve tedavi et (4H-4T)"
+      },
+      {
+       "kind": "decision",
+       "text": "ROSC var mı?",
+       "yes": "ROSC sonrası bakım",
+       "no": "CPR'ye devam; ECPR uygunluğunu düşün"
+      },
+      {
+       "kind": "end",
+       "text": "Uzamış resüsitasyonda ekip ile sonlandırma kararı"
+      }
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilaclar",
+   "title": "İlaçlar ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz ve zamanlama"
+     ],
+     "rows": [
+      [
+       "Adrenalin",
+       "1 mg IV/IO, 3-5 dk'da bir. Şoklanamayan: hemen. Şoklanabilir: AHA 'ilk defibrilasyon denemeleri başarısızsa' (algoritmada 2. şoktan sonra), ERC 3. şoktan sonra."
+      ],
+      [
+       "Amiodaron",
+       "300 mg IV bolus (3. şoktan sonra), gerekirse 150 mg (5. şoktan sonra)."
+      ],
+      [
+       "Lidokain (alternatif)",
+       "AHA: 1-1,5 mg/kg, sonra 0,5-0,75 mg/kg (toplam en fazla 3 mg/kg). ERC: 100 mg, 5. şoktan sonra 50 mg."
+      ],
+      [
+       "Magnezyum",
+       "Yalnızca uzun QT'ye bağlı torsades: 2 g IV. Rutin değil."
+      ],
+      [
+       "Kalsiyum",
+       "Rutin değil. Hiperkalemi, hipokalsemi, kalsiyum kanal blokeri zehirlenmesinde: %10 kalsiyum klorür 10 mL IV."
+      ],
+      [
+       "Sodyum bikarbonat",
+       "Rutin değil. Hiperkalemi ve TCA zehirlenmesinde: 50 mmol (1 mEq/kg) IV."
+      ],
+      [
+       "Trombolitik",
+       "PE şüphesinde: alteplaz 50 mg IV bolus [T]; verdikten sonra CPR'ye 60-90 dk devam et."
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Arteriyel kateteri olan hastada** (yoğun bakım, anjiyo laboratuvarı) ERC 2025: adrenalini 50-100 mikrogramlık IV dozlarla başlat; toplam 1 mg'a yanıt yoksa ekstravazasyonu kontrol et, sonra 3-5 dakikada bir 1 mg.",
+     "refs": [
+      "erc25als"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Vazopressin (tek başına ya da adrenalinle), yüksek doz adrenalin, rutin pacing ve baş yukarı CPR önerilmiyor (Sınıf 3).",
+     "refs": [
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "damar-havayolu",
+   "title": "Damar yolu, havayolu, kapnografi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Damar yolu:** önce IV dene; iki denemede olmazsa IO. Hem AHA hem ERC 2025 artık IV'yi öncelikli öneriyor (IO ile üstünlük gösterilemedi, IV'de daha iyi sonuç eğilimi).",
+      "**Havayolu:** maske-balon, supraglottik araç veya entübasyon; ekibin başarısına göre. Entübasyon yalnızca yüksek başarılı uygulayıcı tarafından (iki denemede > %95), kompresyon arası < 5 saniye. Video laringoskop tercih edilir.",
+      "İleri havayolu yerleştirmek için kompresyonu durdurma; ilk CPR ve defibrilasyon başarısızsa ya da ROSC olunca yerleştir.",
+      "**Kapnografi:** tüp yerini doğrula. EtCO2'nin aniden yükselmesi ROSC'u düşündürür. Kompresyon kalitesi için en az 10, ideal 20 mmHg ve üstü.",
+      "Entübe hastada 20 dakikalık ALS sonrası EtCO2 < 10 mmHg, sonlandırma kararında tek başına değil, diğer bulgularla birlikte kullanılabilir."
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Arrest sırasında mekanik ventilatör kullanılacaksa ERC önerisi: volüm kontrol, 6-8 mL/kg ideal kilo, 10/dk, PEEP 0-5 cmH2O, tepe basınç alarmı 60-70 cmH2O, akım tetikleme kapalı.",
+     "refs": [
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pocus",
+   "title": "Ultrason ve fizyolojiye dayalı CPR",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "POCUS yalnızca deneyimli kişi tarafından ve kompresyonu uzatmadan kullanılmalı; tamponad ve tansiyon pnömotoraksı göstermede değerli.",
+      "Tek başına sağ ventrikül dilatasyonu PE tanısı koydurmaz.",
+      "Kalp hareketsizliği (POCUS) tek başına CPR'yi durdurma nedeni değil; AHA 2025 prognostik amaçlı kullanımını önermiyor.",
+      "Arteriyel kateter varsa diyastolik kan basıncı ≥ 30 mmHg ve EtCO2 ≥ 25 mmHg (ERC) kaliteli CPR hedefidir."
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PARAMEDIC2 çalışmasında (2018) adrenalin 30 günlük sağkalımı artırdı (%3,2'ye karşı %2,4), ama iyi nörolojik sonuçla sağkalımda anlamlı fark çıkmadı. Bu yüzden adrenalin hâlâ öneriliyor ama tartışmalı bir ilaç."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IV ile IO karşılaştıran büyük çalışmalar (IVIO ve PARAMEDIC-3, 2024-2025) IO'nun üstün olmadığını gösterdi. 2025 kılavuzları bu yüzden 'önce IV' dedi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Şoklanamayan ritimde adrenalinin her dakikalık gecikmesi ROSC ve sağkalımı azaltıyor; bu yüzden şoklanamayan ritimde adrenalin 'ilk iş'."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Adrenalin 1 mg, 3-5 dk (her 2 döngüde bir).",
+      "Amiodaron 300 → 150 mg (3. ve 5. şok).",
+      "Lidokain 100 → 50 mg (ERC) ya da 1-1,5 → 0,5-0,75 mg/kg (AHA).",
+      "Önce IV, olmazsa IO.",
+      "EtCO2 ani yükseliş = ROSC olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Şoklanabilir ritimde ilk ilaç şok başarısız olduktan sonra adrenalindir; ilk şoktan önce ilaç verilmez.",
+      "Asistoli ve PEA'da atropin önerilmez (2010'dan beri).",
+      "Torsades'te magnezyum 2 g IV.",
+      "Vazopressin artık algoritmada yok.",
+      "ROSC'u gösteren en güvenilir anlık bulgu EtCO2'de ani ve kalıcı artıştır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İlaç zamanını yüksek sesle kaydettir; 'adrenalin her 4 dakika' gibi tek bir aralık belirlemek ekipte karmaşayı azaltır.",
+      "Ritim kontrolünü şarjlı defibrilatörle yap (önceden şarj): duraklama 5 saniyenin altında kalır.",
+      "Arrest sırasında IV yol çok zor ise humerus IO, tibiaya göre daha yüksek akım ve santrale daha yakın erişim sağlar [T].",
+      "Kompresyon sırasında hastanın uyanması (göz açma, hareket) olursa ekibe söyle; düşük doz ketamin/midazolam düşün, kompresyonu bırakma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Acil serviste monitörde izlenen 64 yaşında erkekte ani VF. Ped takılı. İlk şoktan sonra 2 dk CPR, ritim kontrolünde VF sürüyor, ikinci şok veriliyor.",
+     "question": "Adrenalin ve antiaritmik ne zaman?",
+     "answer": "AHA'ya göre ilk defibrilasyon denemeleri başarısız olduğu için ikinci şoktan sonraki döngüde adrenalin 1 mg verilebilir; ERC 3. şoktan sonra önerir. 3. şoktan sonra amiodaron 300 mg, 5. şoktan sonra 150 mg. Üç şoka dirençli VF'de ped yönünü (anteroposterior) değiştirmeyi düşün."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "IV ve IO eşit seçenek; IO hızlı ve kolay olduğu için sık ilk tercih.",
+     "new": "Önce IV dene; başarısızsa IO (AHA ve ERC 2025).",
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Arrestte rutin ultrason tanı ve prognoz için kullanılıyordu.",
+     "new": "POCUS prognoz için önerilmiyor; tanıda değeri belirsiz ve duraklamayı uzatmamalı.",
+     "refs": [
+      "aha25als"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "aha25exec",
+   "title": "Executive Summary. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/executive-summary"
+  },
+  {
+   "id": "paramedic2",
+   "title": "A randomized trial of epinephrine in out-of-hospital cardiac arrest (PARAMEDIC2)",
+   "authors": "Perkins GD, et al.",
+   "journal": "N Engl J Med. 2018;379:711-721",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30021076/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Advanced cardiac life support (ACLS) in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=advanced%20cardiac%20life%20support%20adults"
+  }
+ ]
+}

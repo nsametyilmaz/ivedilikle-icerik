@@ -1,0 +1,253 @@
+{
+ "id": "hedefe-yonelik-sicaklik-yonetimi",
+ "title": "Hedefe yönelik sıcaklık yönetimi",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 11 + ERC/ESICM 2025",
+ "summary": [
+  "Adı artık 'terapötik hipotermi' değil, 'sıcaklık kontrolü'.",
+  "AHA 2025: komutlara uymayan tüm hastalarda 32-37,5 °C arasında bir hedef, en az 36 saat.",
+  "ERC/ESICM 2025: ateşi aktif önle (≤ 37,5 °C), 36-72 saat; 32-36 °C'de gelen hastayı ısıtma.",
+  "TTM2 (2021): 33 °C ile ateş önleme arasında fark yok. Ateşten kaçınmak, hedef sıcaklıktan daha önemli görünüyor.",
+  "Prehospital soğuk sıvı yok; ısınma hızı ≤ 0,5 °C/saat."
+ ],
+ "sections": [
+  {
+   "key": "uygulama",
+   "title": "Uygulama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Komutlara uymayan (GKS motor < 6) ROSC hastasını belirle.",
+      "Merkez sıcaklığı sürekli ölç (özofagus, mesane veya rektal).",
+      "Hedefi seç: kurumun protokolüne göre 33-36 °C ya da ≤ 37,5 °C (ateş önleme). Kanama, şok, aritmi varsa normotermi tarafı daha güvenli.",
+      "Yöntem: geri bildirimli yüzey (ped) veya intravasküler cihaz tercih edilir. Yoksa buz torbaları, soğuk sıvı (hastanede), fan.",
+      "Titremeyi önle: sedasyon ve analjezi, magnezyum, gerekirse kas gevşetici. Titreme sıcaklığı yükseltir ve oksijen tüketimini artırır.",
+      "Hipotermi uyguladıysan yavaş ısıt (≤ 0,5 °C/saat), ardından ateşi önlemeyi sürdür (en az 72 saate kadar, ERC)."
+     ],
+     "ordered": true,
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Kanıt kısaca",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "HACA ve Bernard (2002)",
+       "VF sonrası 32-34 °C, kontrolsüz sıcaklığa göre daha iyi nörolojik sonuç"
+      ],
+      [
+       "TTM1 (2013)",
+       "33 °C ile 36 °C arasında fark yok"
+      ],
+      [
+       "HYPERION (2019)",
+       "Şoklanamayan ritimde 33 °C, 37 °C'ye göre nörolojik sonuçta küçük yarar"
+      ],
+      [
+       "TTM2 (2021)",
+       "33 °C ile ≤ 37,7 °C ateş önleme arasında fark yok; hipotermide aritmi daha sık"
+      ]
+     ],
+     "refs": [
+      "ttm2"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bu yüzden iki kılavuz da tek bir sıcaklığı zorunlu kılmıyor; ortak nokta **ateşin kesinlikle önlenmesi**.",
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "komplikasyon",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Titreme, bradikardi (genellikle iyi tolere edilir, tedavi gerekmez), QT uzaması.",
+      "Hipokalemi soğuturken, hiperkalemi ısıtırken (potasyum hücre içine girip geri çıkar).",
+      "Koagülopati ve kanama eğilimi, enfeksiyon (pnömoni).",
+      "İlaç klirensi azalır: sedatiflerin etkisi uzar, bu da prognozu yanıltabilir."
+     ],
+     "refs": [
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "2002'deki iki çalışma ile başlayan 'herkese 33 °C' dönemi, 2013 ve 2021'deki iki büyük TTM çalışmasıyla yerini 'ateşi önle' yaklaşımına bıraktı. 20 yılda öneri 33 °C'den ≤ 37,5 °C'ye geldi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Isıtma sırasında potasyum hücre dışına çıktığı için, soğutma sırasında agresif potasyum replasmanı ısıtmada hiperkalemiye yol açabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "AHA: 32-37,5 °C, ≥ 36 saat. ERC: ≤ 37,5 °C, 36-72 saat.",
+      "Isıtma ≤ 0,5 °C/saat.",
+      "Titreme = sedasyon + magnezyum + gerekirse kas gevşetici.",
+      "Soğuturken hipokalemi, ısıtırken hiperkalemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TTM2'de 33 °C ile normotermi (ateş önleme) arasında sağkalım farkı yok.",
+      "Prehospital soğuk IV sıvı önerilmez (pulmoner ödem, yeniden arrest).",
+      "Hipotermide bradikardi beklenen bir bulgudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kurumunda cihaz yoksa ateş önleme hedefi pratiktir: parasetamol, sürekli ölçüm, gerekirse yüzey soğutma.",
+      "Sıcaklık probunu acilde tak; yoğun bakıma geçişte ilk 6-12 saatte görülen ateş zirvesini kaçırma.",
+      "Sedasyonun sıcaklık kontrolüyle uzaması prognoz muayenesini bozar; sedatif dozlarını ve saatlerini kayda geçir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "ROSC sonrası entübe hasta, GKS motor 2. Acilde ikinci saatte sıcaklık 38,3 °C.",
+     "question": "Ne yaparsın?",
+     "answer": "Ateş hipoksik beyin hasarını artırır. Parasetamol, yüzey soğutma, titreme kontrolü; hedef ≤ 37,5 °C (ya da kurum protokolüne göre 33-36 °C). En az 36-72 saat sürdür."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2021-2025",
+     "old": "Komadaki hastaya 32-36 °C arasında sabit sıcaklık, en az 24 saat.",
+     "new": "AHA 2025: 32-37,5 °C, en az 36 saat. ERC 2025: ateşi önle (≤ 37,5 °C), 36-72 saat.",
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25pcac",
+   "title": "Part 11: Post-Cardiac Arrest Care. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"
+  },
+  {
+   "id": "erc25prc",
+   "title": "ERC and ESICM Guidelines 2025: Post-resuscitation care",
+   "authors": "European Resuscitation Council, ESICM",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41123621/"
+  },
+  {
+   "id": "rcuk25prc",
+   "title": "Post-resuscitation care guidelines 2025",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/node/36441"
+  },
+  {
+   "id": "ttm2",
+   "title": "Hypothermia versus normothermia after out-of-hospital cardiac arrest (TTM2)",
+   "authors": "Dankiewicz J, et al.",
+   "journal": "N Engl J Med. 2021;384:2283-2294",
+   "year": 2021,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34133859/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Temperature management for adults after cardiac arrest",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=temperature%20management%20cardiac%20arrest"
+  }
+ ]
+}

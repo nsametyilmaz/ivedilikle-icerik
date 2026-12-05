@@ -2,10 +2,10 @@
  "id": "anafilaksi",
  "title": "Anafilaksi",
  "chapter": "alerji-ve-immunoloji",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
- "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "WAO Anafilaksi Rehberi 2020 + JTF Practice Parameter 2023 + GA2LEN 2024 tanımı",
  "summary": [
   "Anafilaksi hızlı ilerleyen, ölümcül olabilen sistemik alerjik reaksiyondur; tanı kliniktir.",

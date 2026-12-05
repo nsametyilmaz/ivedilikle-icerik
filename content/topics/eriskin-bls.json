@@ -1,0 +1,359 @@
+{
+ "id": "eriskin-bls",
+ "title": "Erişkin BLS",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 7 + ERC 2025",
+ "summary": [
+  "Yanıtsız ve normal solumayan (gasping dahil) erişkin arrest kabul edilir; nabız kontrolü en fazla 10 saniye.",
+  "Göğüs kompresyonu: 100-120/dk, 5-6 cm derinlik, tam geri dönüş, sternumun alt yarısı.",
+  "Danışıksız havayolu yokken 30:2; her nefes 1 saniye, göğsü kaldıracak kadar.",
+  "Defibrilatör gelene kadar CPR'ye devam; şoktan sonra ritim kontrolü yapmadan hemen kompresyon.",
+  "2025 yeniliği: erişkinde ciddi yabancı cisim tıkanmasında 5 sırta vuruş + 5 karın baskısı dönüşümlü."
+ ],
+ "sections": [
+  {
+   "key": "tanima",
+   "title": "Tanıma ve başlama",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Yanıtsız bir erişkinde solunum yoksa ya da yalnızca **agonal (gasping) solunum** varsa kardiyak arrest kabul edilir. Agonal solunum hastane dışı arrestlerin %40-60'ında görülür ve en sık atlanan bulgudur.",
+     "refs": [
+      "aha25bls"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Güvenliği sağla, hastayı uyar (omuzdan sars, seslen).",
+      "Yanıt yoksa yardım çağır, acil sistemi ve defibrilatörü iste. Tek başına ve telefonun varsa hoparlöre al, aynı anda başla.",
+      "Solunumu ve (sağlık çalışanıysan) nabzı **aynı anda, en fazla 10 saniye** değerlendir.",
+      "Kesin nabız yoksa kompresyonla başla. Sağlık çalışanı da tek başınaysa solukla değil kompresyonla başlar.",
+      "Nabız var ama solunum yoksa: 6 saniyede bir soluk (10/dk), 2 dakikada bir nabız kontrolü; opioid şüphesinde nalokson."
+     ],
+     "ordered": true,
+     "refs": [
+      "aha25bls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kompresyon",
+   "title": "Kaliteli CPR",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Parametre",
+      "Hedef"
+     ],
+     "rows": [
+      [
+       "Hız",
+       "100-120/dk"
+      ],
+      [
+       "Derinlik",
+       "En az 5 cm, 6 cm'yi geçme"
+      ],
+      [
+       "Geri dönüş",
+       "Her baskıdan sonra tam; arada göğse yaslanma"
+      ],
+      [
+       "El yeri",
+       "Sternumun alt yarısı, bir avuç içi diğerinin üstünde"
+      ],
+      [
+       "Oran (ileri havayolu yok)",
+       "30:2, her nefes yaklaşık 1 saniye"
+      ],
+      [
+       "İleri havayolu varsa",
+       "Kesintisiz kompresyon + 6 saniyede bir soluk (10/dk)"
+      ],
+      [
+       "Kompresyon fraksiyonu",
+       "En az %60 (hedef %80)"
+      ],
+      [
+       "Kompresyoncu değişimi",
+       "Yaklaşık 2 dakikada bir (5 döngü), ritim kontrolü sırasında"
+      ]
+     ],
+     "refs": [
+      "aha25bls"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Şok öncesi ve sonrası duraklamaları kısa tut. Şarj sırasında kompresyona devam et; şoktan sonra ritme bakmadan hemen kompresyona dön.",
+     "refs": [
+      "aha25bls",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hastanede yatakta CPR yapılıyorsa yatağın **CPR modu** veya sert tahta kullan. Hastanın gövdesi kurtarıcının diz hizasında olmalı; gerekirse basamak kullan.",
+     "refs": [
+      "aha25bls"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Hiperventilasyondan kaçın. Fazla ve hızlı soluk intratorasik basıncı artırır, venöz dönüşü ve koroner perfüzyonu düşürür."
+    }
+   ]
+  },
+  {
+   "key": "aed",
+   "title": "AED ve defibrilasyon",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Defibrilatör gelene kadar CPR'ye devam et. Pedler yerleşir yerleşmez ritim analizi.",
+      "Tanıklı ve monitörlü VF/nabızsız VT'de, ped zaten takılıysa hemen şok ver.",
+      "Ped yeri: anterolateral (sağ klavikula altı + sol orta aksiller hat, koltuk altının hemen altı) veya anteroposterior. Ped çapı > 8 cm.",
+      "Sutyeni çıkarmak yerine kaydırmak yeterli olabilir; göğüs kılı yoğunsa hızlıca tıraş et.",
+      "Pacemaker/ICD varsa pedi cihazdan en az 8 cm uzağa yerleştir."
+     ],
+     "refs": [
+      "aha25bls",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bir kayıt çalışmasında ilk şok başarısı 6 dakika içinde %93 iken 16 dakikadan sonra %75'e düşmüş; her dakikalık gecikme taburculukta sağkalımı yaklaşık %6 azaltmış.",
+     "refs": [
+      "aha25bls"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ycto",
+   "title": "Yabancı cisim tıkanması",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Erişkin yabancı cisim tıkanması (AHA 2025)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Boğulma belirtisi: konuşamıyor, öksüremiyor, elleri boğazında"
+      },
+      {
+       "kind": "decision",
+       "text": "Etkili öksürük var mı?",
+       "yes": "Hafif tıkanma: öksürmeye teşvik et, izle",
+       "no": "Ciddi tıkanma"
+      },
+      {
+       "kind": "step",
+       "text": "Acil sistemi çağır"
+      },
+      {
+       "kind": "step",
+       "text": "5 sırta vuruş (kürek kemikleri arasına) + 5 karın baskısı (Heimlich), dönüşümlü"
+      },
+      {
+       "kind": "step",
+       "text": "Gebe veya karnı kavranamayan obez hastada karın yerine göğüs baskısı"
+      },
+      {
+       "kind": "decision",
+       "text": "Bilinç kaybı oldu mu?",
+       "yes": "Yere yatır, CPR başlat (kompresyonla)",
+       "no": "Cisim çıkana kadar sürdür"
+      },
+      {
+       "kind": "end",
+       "text": "Soluk vermeden önce ağzı kontrol et, görünen cismi çıkar; körlemesine parmakla süpürme yapma"
+      }
+     ],
+     "refs": [
+      "aha25bls"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Karın baskısından sonra iç organ yaralanması olabileceği için kurtarılan hasta muayene edilmeli.",
+     "refs": [
+      "erc25exec"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AHA 2025 ile erişkin boğulmada ilk kez Avrupa'daki gibi **sırta vuruş + karın baskısı** dönüşümlü sıralaması benimsendi. Daha önce AHA erişkinde yalnız karın baskısı öneriyordu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kompresyon derinliği 6 cm'yi geçtiğinde kaburga ve sternum kırığı gibi yaralanmalar artıyor; bu yüzden derinlik için bir de **üst sınır** var."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kompresyon sırasında hastanın uyanması (CPR'ye bağlı bilinç) giderek daha sık bildiriliyor. ERC 2025 böyle durumlarda düşük doz sedatif/analjezik (fentanil, ketamin, midazolam) verilebileceğini söylüyor; tek başına kas gevşetici verilmemeli."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "**100-120 / 5-6 / 30:2 / 10 saniye:** hız, derinlik (cm), oran, nabız kontrolü süresi.",
+      "Gasping = arrest. Normal soluma sayma.",
+      "Şok → hemen kompresyon (ritme bakma).",
+      "2 dakikada bir kompresyoncu değiştir.",
+      "İleri havayolu varsa 10 soluk/dk, kompresyonlar kesintisiz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kompresyon hızı ve derinliği (100-120/dk, 5-6 cm) sık sorulur; '>6 cm' ve '<100/dk' çeldiricidir.",
+      "Tek kurtarıcı sağlık çalışanı da kompresyonla başlar (C-A-B), solukla değil.",
+      "Solunum arresti + nabız var: 6 saniyede 1 soluk (10/dk).",
+      "Kompresyon fraksiyonu en az %60 hedeflenir.",
+      "Yabancı cisimde körlemesine parmakla süpürme zararlıdır (Sınıf 3).",
+      "Kardiyak arrestte krikoid bası önerilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ekip liderini belirle ve **2 dakikalık sayacı yüksek sesle** yönet: 'Bir dakika kaldı, şarj et' dedirt; şok hazırken kompresyon sürsün.",
+      "Kompresyon kalitesini dalga formlu kapnografi ile izle: EtCO2 < 10 mmHg ise kompresyonu düzelt ya da kişiyi değiştir.",
+      "Sedyede CPR ve taşıma sırasında manuel kompresyon kalitesi düşer; mekanik cihaz bu durumda düşünülebilir.",
+      "Agonal solunumu 'nefes alıyor' diye yorumlayan telefon arayanları bekle: '10 saniyede normal soluyor mu?' sorusu en iyi ayırıcıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Bekleme salonunda 58 yaşında erkek yere yığılıyor. Gözleri açık, birkaç saniyede bir derin, horlamalı soluk alıyor. Nabzını 10 saniyede net alamıyorsun.",
+     "question": "Ne yaparsın?",
+     "answer": "Gasping solunumu olan yanıtsız erişkin arrest kabul edilir. Yardım ve defibrilatör iste, hemen kompresyona başla (100-120/dk, 5-6 cm). Nabız 'şüpheli' ise kompresyon geciktirilmez."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Erişkinde ciddi yabancı cisim tıkanmasında yalnızca karın baskısı (AHA 2020).",
+     "new": "5 sırta vuruş + 5 karın baskısı dönüşümlü (AHA 2025).",
+     "refs": [
+      "aha25bls"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25bls",
+   "title": "Part 7: Adult Basic Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  },
+  {
+   "id": "aha25exec",
+   "title": "Executive Summary. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/executive-summary"
+  },
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "erc25exec",
+   "title": "European Resuscitation Council Guidelines 2025: Executive Summary",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117573/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Adult basic life support (BLS) for health care providers",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=adult%20basic%20life%20support"
+  }
+ ]
+}

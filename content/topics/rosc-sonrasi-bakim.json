@@ -1,0 +1,358 @@
+{
+ "id": "rosc-sonrasi-bakim",
+ "title": "ROSC sonrası bakım",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 11 + ERC/ESICM 2025",
+ "summary": [
+  "Hedefler: OAB ≥ 65 mmHg, SpO2 %92-98 (AHA %90-98, ERC %94-98), PaCO2 35-45 mmHg, glukoz 70-180 mg/dL.",
+  "Komutlara uymayan her hastada sıcaklık kontrolü: 32-37,5 °C (AHA, en az 36 saat); ERC: ateşi ≤ 37,5 °C'de 36-72 saat önle.",
+  "Kalıcı ST yükselmesi varsa acil koroner anjiyografi; yoksa rutin acil anjiyografi gerekmez.",
+  "12 derivasyonlu EKG hemen; nedeni belirsizse baş-pelvis BT (BT pulmoner anjiyografi dahil) ve eko.",
+  "Rutin nöbet profilaksisi, rutin steroid ve rutin antibiyotik önerilmez."
+ ],
+ "sections": [
+  {
+   "key": "abcde",
+   "title": "İlk saat: ABCDE",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "ROSC sonrası ilk adımlar",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "ROSC"
+      },
+      {
+       "kind": "step",
+       "text": "Havayolu: gerekiyorsa entübasyon, dalga formlu kapnografi"
+      },
+      {
+       "kind": "step",
+       "text": "Önce %100 O2, ölçüm güvenilir olunca SpO2 %92-98'e titre et"
+      },
+      {
+       "kind": "step",
+       "text": "PaCO2 35-45 mmHg; tidal volüm 6-8 mL/kg ideal kilo"
+      },
+      {
+       "kind": "step",
+       "text": "Arteriyel kateter; OAB ≥ 65 mmHg (sıvı, noradrenalin)"
+      },
+      {
+       "kind": "step",
+       "text": "12 derivasyonlu EKG"
+      },
+      {
+       "kind": "decision",
+       "text": "ST yükselmesi veya yüksek koroner tıkanma şüphesi?",
+       "yes": "Acil koroner anjiyografi",
+       "no": "Nedeni ara: BT (baş-pelvis + BTPA), eko"
+      },
+      {
+       "kind": "step",
+       "text": "Komutlara uymuyorsa sıcaklık kontrolü, EEG"
+      },
+      {
+       "kind": "end",
+       "text": "Yoğun bakıma yatış; 72 saatten önce prognoz kararı verme"
+      }
+     ],
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hedefler",
+   "title": "Hedefler tablosu",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Parametre",
+      "AHA 2025",
+      "ERC/ESICM 2025"
+     ],
+     "rows": [
+      [
+       "SpO2",
+       "%90-98 (PaO2 60-105 mmHg)",
+       "%94-98 (PaO2 75-100 mmHg)"
+      ],
+      [
+       "PaCO2",
+       "35-45 mmHg",
+       "35-45 mmHg"
+      ],
+      [
+       "Kan basıncı",
+       "OAB ≥ 65 mmHg",
+       "OAB > 60-65 mmHg, sistolik > 100 mmHg"
+      ],
+      [
+       "Sıcaklık",
+       "32-37,5 °C, en az 36 saat",
+       "≤ 37,5 °C, ateşi 36-72 saat önle; 32-36 °C'deki hastayı aktif ısıtma"
+      ],
+      [
+       "Glukoz",
+       "70-180 mg/dL arası",
+       "Standart protokol"
+      ],
+      [
+       "Nöbet",
+       "EEG; klinik ve nonkonvülsif nöbeti tedavi et; profilaksi yok",
+       "EEG; levetirasetam veya valproat; profilaksi yok"
+      ]
+     ],
+     "refs": [
+      "aha25pcac",
+      "erc25prc",
+      "rcuk25prc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İki kılavuz ufak farklarla aynı yönde: hipoksi, hiperoksi, hipotansiyon, hiperkapni, hipokapni ve ateşten kaçın. AHA'nın SpO2 alt sınırını %90'a çekmesi, liberal ve konservatif oksijen çalışmalarında fark bulunmamasına dayanıyor.",
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "koroner",
+   "title": "Koroner anjiyografi ve tanı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kalıcı ST yükselmesi** (koma olsa da): acil anjiyografi (Sınıf 1).",
+      "ST yükselmesi yoksa ama hemodinamik veya elektriksel instabilite, devam eden iskemi şüphesi varsa: erken anjiyografi düşün.",
+      "ST yükselmesi olmayan stabil hastada rutin acil anjiyografi yerine gecikmeli değerlendirme (COACT, TOMAHAWK çalışmaları).",
+      "Anjiyografide lezyon yoksa ya da kardiyak neden düşünülmüyorsa: baş-pelvis BT ve BT pulmoner anjiyografi."
+     ],
+     "refs": [
+      "aha25pcac",
+      "erc25prc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hesap",
+   "title": "Hesaplayıcı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "rosc-ventilasyon",
+     "title": "İdeal kilo ve tidal volüm",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "boy",
+       "label": "Boy",
+       "unit": "cm",
+       "default": 170,
+       "min": 140,
+       "max": 210,
+       "step": 1
+      },
+      {
+       "id": "kadin",
+       "label": "Kadın ise 1, erkek ise 0",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İdeal kilo",
+       "expr": "(kadin==1 ? 45.5 : 50) + 0.91*(boy-152.4)",
+       "unit": "kg",
+       "decimals": 1
+      },
+      {
+       "label": "6 mL/kg",
+       "expr": "6*((kadin==1 ? 45.5 : 50) + 0.91*(boy-152.4))",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "8 mL/kg",
+       "expr": "8*((kadin==1 ? 45.5 : 50) + 0.91*(boy-152.4))",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "Devine formülü. Gerçek kiloya göre değil, ideal kiloya göre ayarla."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "175 cm erkek, ROSC sonrası entübe.",
+     "steps": [
+      "İdeal kilo = 50 + 0,91 × (175 - 152,4) = 50 + 20,6 = 70,6 kg",
+      "6 mL/kg = 424 mL; 8 mL/kg = 565 mL",
+      "Solunum sayısını PaCO2 35-45 mmHg olacak şekilde ayarla (genellikle 14-18/dk ile başla [T])"
+     ],
+     "result": "Tidal volüm yaklaşık 450-500 mL; ilk kan gazına göre ayarla."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ROSC sonrası en sık ölüm nedeni kalp değil, **hipoksik-iskemik beyin hasarı** ve buna bağlı yaşam desteğinin çekilmesidir. Bu yüzden erken ve aceleci prognoz kararı en önemli 'önlenebilir' hatadır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Koroner anjiyografinin zamanlaması için yapılan COACT (2019) ve TOMAHAWK (2021) çalışmaları, ST yükselmesi olmayan hastada acil anjiyografinin sağkalımı artırmadığını gösterdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "**65 - 94/98 - 35/45 - 37,5:** OAB, SpO2, PaCO2, sıcaklık üst sınırı.",
+      "Kalıcı ST yükselmesi = acil kateter lab.",
+      "Profilaktik antiepileptik yok; EEG ile nöbet ara.",
+      "72 saatten önce prognoz kararı yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ROSC sonrası hiperoksi ve hipokapni beyin hasarını artırır; hedef normoksi ve normokapni.",
+      "Sıcaklık kontrolü, komutlara uymayan tüm hastalar için önerilir (ritim ve arrest yeri fark etmeksizin).",
+      "Prehospital soğuk IV sıvı önerilmez.",
+      "Miyoklonusu EEG karşılığı yoksa tedavi etme (AHA Sınıf 3)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Transfer öncesi kontrol listesi: tüp yeri ve kapnografi, arteriyel hat, noradrenalin hazır, ilk gaz, EKG, glukoz, sıcaklık probu.",
+      "ROSC'tan hemen sonra SpO2 %100'de kalmasın: ilk gazdan sonra FiO2'yi düşürmeyi unutmak sık bir hatadır.",
+      "Ailenin ilk sorusu 'uyanacak mı?' olur; 'ilk 3 gün kesin bir şey söylemek mümkün değil, testleri birlikte değerlendireceğiz' demek doğru ve dürüst bir cevaptır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hastane dışı VF arrest, 3 şok sonrası ROSC. GKS 3, KB 85/50, SpO2 %100 (FiO2 %100). EKG'de V1-V4'te ST yükselmesi.",
+     "question": "İlk 30 dakikada önceliklerin ne?",
+     "answer": "Acil koroner anjiyografi (kalıcı ST yükselmesi, koma engel değil). Bu sırada noradrenalinle OAB ≥ 65 mmHg, FiO2'yi SpO2 %92-98'e indir, PaCO2 35-45, sıcaklık kontrolü başlat (ateşi önle), glukozu izle."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "SpO2 hedefi %92-98 (AHA 2020) ve sistolik KB > 90 mmHg.",
+     "new": "AHA 2025: SpO2 %90-98 ve yalnızca OAB ≥ 65 mmHg (sistolik hedef kaldırıldı).",
+     "refs": [
+      "aha25pcac"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25pcac",
+   "title": "Part 11: Post-Cardiac Arrest Care. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"
+  },
+  {
+   "id": "erc25prc",
+   "title": "ERC and ESICM Guidelines 2025: Post-resuscitation care",
+   "authors": "European Resuscitation Council, ESICM",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41123621/"
+  },
+  {
+   "id": "rcuk25prc",
+   "title": "Post-resuscitation care guidelines 2025",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/node/36441"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial assessment and management of the adult post-cardiac arrest patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=post%20cardiac%20arrest%20management%20adults"
+  }
+ ]
+}

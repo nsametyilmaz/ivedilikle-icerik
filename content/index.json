@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 1,
+ "contentVersion": 2,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -254,79 +254,144 @@
    "id": "eriskin-bls",
    "title": "Erişkin BLS",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Yanıtsız ve normal solumayan (gasping dahil) erişkin arrest kabul edilir; nabız kontrolü en fazla 10 saniye.",
+   "kind": "topic"
   },
   {
    "id": "eriskin-als",
    "title": "Erişkin ALS",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 20,
+   "summary": "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok.",
+   "kind": "topic"
   },
   {
    "id": "soklanabilir-ritimler",
    "title": "Şoklanabilir ritimler",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "VF ve nabızsız VT: tek şok, hemen 2 dakika CPR, sonra ritim kontrolü.",
+   "kind": "topic"
   },
   {
    "id": "pea-asistoli",
    "title": "PEA/asistoli",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Şoklanamayan ritimler: kaliteli CPR ve **en kısa sürede adrenalin 1 mg**, sonra 3-5 dakikada bir.",
+   "kind": "topic"
   },
   {
    "id": "geri-dondurulebilir-nedenler-4h-4t",
    "title": "Geri döndürülebilir nedenler (4H-4T)",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "4H: hipoksi, hipovolemi, hipo/hiperkalemi ve metabolik, hipo/hipertermi.",
+   "kind": "topic"
   },
   {
    "id": "rosc-sonrasi-bakim",
    "title": "ROSC sonrası bakım",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 18,
+   "summary": "Hedefler: OAB ≥ 65 mmHg, SpO2 %92-98 (AHA %90-98, ERC %94-98), PaCO2 35-45 mmHg, glukoz 70-180 mg/dL.",
+   "kind": "topic"
   },
   {
    "id": "hedefe-yonelik-sicaklik-yonetimi",
    "title": "Hedefe yönelik sıcaklık yönetimi",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Adı artık 'terapötik hipotermi' değil, 'sıcaklık kontrolü'.",
+   "kind": "topic"
   },
   {
    "id": "ecpr",
    "title": "ECPR",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "ECPR: standart CPR'ye yanıt vermeyen arrestte VA-ECMO ile dolaşımın sağlanması.",
+   "kind": "topic"
   },
   {
    "id": "gebelikte-arrest",
    "title": "Gebelikte arrest",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Fundus göbek hizasında veya üstündeyse (yaklaşık ≥ 20 hafta) uterusu elle sola it: aortokaval basıyı kaldırmak CPR'nin parçası.",
+   "kind": "topic"
   },
   {
    "id": "travmatik-arrest",
    "title": "Travmatik arrest",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
+   "kind": "topic"
   },
   {
    "id": "bogulmada-arrest",
    "title": "Boğulmada arrest",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Boğulmada arrestin nedeni hipoksidir; bu yüzden soluk, kompresyon kadar önemlidir.",
+   "kind": "topic"
   },
   {
    "id": "resusitasyonu-sonlandirma-ve-etik",
    "title": "Resüsitasyonu sonlandırma ve etik",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Tek bir ölçüt sonlandırma kararı için yeterli değildir; süre, ritim, EtCO2, öykü ve geri döndürülebilir nedenler birlikte değerlendirilir.",
+   "kind": "topic"
   },
   {
    "id": "prognostikasyon",
    "title": "Prognostikasyon",
    "chapter": "resusitasyon",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Prognoz kararı ROSC'tan en az 72 saat sonra, sedatifler ve hipotermi etkisi kalktıktan sonra verilir.",
+   "kind": "topic"
   },
   {
    "id": "sok-yaklasimi",
@@ -591,7 +656,7 @@
    "title": "Pulmoner emboli",
    "chapter": "pulmoner",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
    "minutes": 24,
    "summary": "Önce klinik olasılık (gestalt, Wells, Geneva), sonra D-dimer stratejisi, en son görüntüleme.",
@@ -1904,7 +1969,7 @@
    "title": "Anafilaksi",
    "chapter": "alerji-ve-immunoloji",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
    "minutes": 18,
    "summary": "Anafilaksi hızlı ilerleyen, ölümcül olabilen sistemik alerjik reaksiyondur; tanı kliniktir.",
@@ -2288,7 +2353,7 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
    "minutes": 13,
    "summary": "Alfa ve beta adrenerjik agonist: vazokonstriksiyon, inotropi, kronotropi, bronkodilatasyon, mast hücre stabilizasyonu."
@@ -2848,6 +2913,104 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-resusitasyonu-sonlandirma-ve-etik-v1",
+   "date": "2026-12-05",
+   "topicId": "resusitasyonu-sonlandirma-ve-etik",
+   "title": "Resüsitasyonu sonlandırma ve etik eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bogulmada-arrest-v1",
+   "date": "2026-12-05",
+   "topicId": "bogulmada-arrest",
+   "title": "Boğulmada arrest eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-travmatik-arrest-v1",
+   "date": "2026-12-05",
+   "topicId": "travmatik-arrest",
+   "title": "Travmatik arrest eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-gebelikte-arrest-v1",
+   "date": "2026-12-05",
+   "topicId": "gebelikte-arrest",
+   "title": "Gebelikte arrest eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-prognostikasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "prognostikasyon",
+   "title": "Prognostikasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ecpr-v1",
+   "date": "2026-12-05",
+   "topicId": "ecpr",
+   "title": "ECPR eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hedefe-yonelik-sicaklik-yonetimi-v1",
+   "date": "2026-12-05",
+   "topicId": "hedefe-yonelik-sicaklik-yonetimi",
+   "title": "Hedefe yönelik sıcaklık yönetimi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-rosc-sonrasi-bakim-v1",
+   "date": "2026-12-05",
+   "topicId": "rosc-sonrasi-bakim",
+   "title": "ROSC sonrası bakım eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-geri-dondurulebilir-nedenler-4h-4t-v1",
+   "date": "2026-12-05",
+   "topicId": "geri-dondurulebilir-nedenler-4h-4t",
+   "title": "Geri döndürülebilir nedenler (4H-4T) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-pea-asistoli-v1",
+   "date": "2026-12-05",
+   "topicId": "pea-asistoli",
+   "title": "PEA/asistoli eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-soklanabilir-ritimler-v1",
+   "date": "2026-12-05",
+   "topicId": "soklanabilir-ritimler",
+   "title": "Şoklanabilir ritimler eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-eriskin-als-v1",
+   "date": "2026-12-05",
+   "topicId": "eriskin-als",
+   "title": "Erişkin ALS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-eriskin-bls-v1",
+   "date": "2026-12-05",
+   "topicId": "eriskin-bls",
+   "title": "Erişkin BLS eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-inceleme-notu",
+   "date": "2026-12-05",
+   "topicId": "",
+   "title": "İnceleme notları",
+   "note": "Anafilaksi, Pulmoner emboli ve Adrenalin sayfalarında inceleme notu sadeleştirildi; içerik değişmedi."
+  },
   {
    "id": "2026-12-05-baglanti",
    "date": "2026-12-05",

@@ -1,0 +1,265 @@
+{
+ "id": "travmatik-arrest",
+ "title": "Travmatik arrest",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 Özel durumlar + EAST",
+ "summary": [
+  "Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
+  "Hipovolemi (kanama kontrolü, kan), Oksijenasyon (havayolu), Tansiyon pnömotoraks (iki taraflı dekompresyon), Tamponad (perikardiyosentez veya torakotomi).",
+  "Adrenalinin hipovolemik arrestte yeri sınırlı; önce hacim ve kanama kontrolü.",
+  "Penetran göğüs yaralanmasında, yaşam belirtisi yakın zamanda kaybolduysa resüsitatif torakotomi.",
+  "Tıbbi nedenli arrest (önce arrest, sonra kaza) olasılığını unutma: standart ALS."
+ ],
+ "sections": [
+  {
+   "key": "hott",
+   "title": "HOTT yaklaşımı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Travmatik arrest (ERC)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Travma + yaşam belirtisi yok"
+      },
+      {
+       "kind": "decision",
+       "text": "Tıbbi nedenli arrest olabilir mi?",
+       "yes": "Standart ALS",
+       "no": "Travmatik arrest algoritması"
+      },
+      {
+       "kind": "step",
+       "text": "Eş zamanlı: dış kanama kontrolü (bası, turnike, pelvik kuşak)"
+      },
+      {
+       "kind": "step",
+       "text": "Havayolu ve oksijenasyon"
+      },
+      {
+       "kind": "step",
+       "text": "İki taraflı göğüs dekompresyonu (parmak/iğne torakostomi)"
+      },
+      {
+       "kind": "step",
+       "text": "Kan ve kan ürünleri ile hacim (masif transfüzyon), TXA"
+      },
+      {
+       "kind": "step",
+       "text": "Tamponad: POCUS; perikardiyosentez veya resüsitatif torakotomi"
+      },
+      {
+       "kind": "decision",
+       "text": "ROSC var mı?",
+       "yes": "Hasar kontrol cerrahisi / anjiyoembolizasyon",
+       "no": "Sonlandırmayı düşün"
+      },
+      {
+       "kind": "end",
+       "text": "Kompresyon, HOTT'u geciktirmemeli"
+      }
+     ],
+     "refs": [
+      "erc25sc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hipovolemik arrestte boş kalbe kompresyon yapmak etkisizdir; bu yüzden ERC, travmatik arrestte geri döndürülebilir nedenlerin tedavisini kompresyondan önceye alır.",
+     "refs": [
+      "erc25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "torakotomi",
+   "title": "Resüsitatif torakotomi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Öneri (EAST 2015)"
+     ],
+     "rows": [
+      [
+       "Penetran göğüs yaralanması, yaşam belirtisi var",
+       "Güçlü öneri"
+      ],
+      [
+       "Penetran göğüs, yaşam belirtisi yok",
+       "Koşullu öneri"
+      ],
+      [
+       "Penetran göğüs dışı (karın, ekstremite), yaşam belirtisi var/yok",
+       "Koşullu öneri"
+      ],
+      [
+       "Künt travma, yaşam belirtisi var",
+       "Koşullu öneri"
+      ],
+      [
+       "Künt travma, yaşam belirtisi yok",
+       "Önerilmez"
+      ]
+     ],
+     "refs": [
+      "east2015"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Yaşam belirtisi: pupil reaksiyonu, spontan hareket, organize EKG aktivitesi, solunum çabası. Penetran yaralanmada CPR'nin ilk 15 dakikası, künt travmada ilk 10 dakikası içinde yapılması önerilir [T].",
+     "refs": [
+      "east2015"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bıçaklanmaya bağlı izole tamponadda resüsitatif torakotomi ile sağkalım %15-20'ye ulaşabilirken, künt travmada yaşam belirtisi yoksa sağkalım %1'in altındadır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ERC'nin 'kompresyon geciktirilmez' kuralının tek istisnası travmatik arresttir: önce HOTT."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "HOTT: Hipovolemi, Oksijenasyon, Tansiyon pnömotoraks, Tamponad.",
+      "Önce kanama kontrolü, sonra adrenalin.",
+      "Penetran + yaşam belirtisi = torakotomi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Travmatik arrestte en sık geri döndürülebilir neden hipovolemidir.",
+      "İğne dekompresyonu yerine parmak torakostomi (pozitif basınçlı ventile hastada) daha güvenilir.",
+      "Künt travmada yaşam belirtisi yoksa torakotomi önerilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İğne dekompresyonu için 14-16 G ve en az 8 cm kateter; göğüs duvarı kalın hastada 5 cm'lik kateter yetmeyebilir.",
+      "Pelvik kuşağı büyük trokanterler hizasına tak; iliak kanatlara takılırsa etkisizdir.",
+      "Travmatik arrestte REBOA rutin değil (ERC 2025); kurumunda protokol yoksa düşünme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Sol göğüsten bıçaklanan 25 yaşında erkek, acile girişte nabız kaybı. 2 dakika önce konuşuyormuş. POCUS'ta perikardiyal sıvı.",
+     "question": "Ne yaparsın?",
+     "answer": "Penetran göğüs yaralanması + yakın zamanda kaybedilen yaşam belirtisi + tamponad: resüsitatif torakotomi (sol anterolateral), perikardiyotomi, kalp yarasına bası/dikiş. Eş zamanlı kan transfüzyonu ve sağ göğse parmak torakostomi."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "REBOA travmatik arrestte bir seçenek olarak tartışılıyordu.",
+     "new": "ERC 2025: REBOA klinik çalışma dışında rutin önerilmez.",
+     "refs": [
+      "rcuk25als"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25sc",
+   "title": "ERC Guidelines 2025: Special Circumstances in Resuscitation",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.erc.edu/science-research/"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "east2015",
+   "title": "An evidence-based approach to patient selection for emergency department thoracotomy: EAST practice management guideline",
+   "authors": "Seamon MJ, et al.",
+   "journal": "J Trauma Acute Care Surg. 2015;79(1):159-173",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26091330/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial management of trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=traumatic%20cardiac%20arrest"
+  }
+ ]
+}

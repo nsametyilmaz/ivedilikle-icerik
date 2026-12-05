@@ -3,10 +3,10 @@
  "title": "Adrenalin (epinefrin)",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
- "reviewNote": "Taslak: Claude yazdı, Samet kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA/ERC 2025 resüsitasyon kılavuzları, WAO 2020 anafilaksi rehberi",
  "summary": [
   "Alfa ve beta adrenerjik agonist: vazokonstriksiyon, inotropi, kronotropi, bronkodilatasyon, mast hücre stabilizasyonu.",

@@ -1,0 +1,271 @@
+{
+ "id": "resusitasyonu-sonlandirma-ve-etik",
+ "title": "Resüsitasyonu sonlandırma ve etik",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 9 + ERC 2025",
+ "summary": [
+  "Tek bir ölçüt sonlandırma kararı için yeterli değildir; süre, ritim, EtCO2, öykü ve geri döndürülebilir nedenler birlikte değerlendirilir.",
+  "Hastane dışı için doğrulanmış kurallar: BLS ve ALS sonlandırma (TOR) kuralları.",
+  "Entübe hastada 20 dakika ALS sonrası EtCO2 < 10 mmHg, çok bileşenli kararın bir parçası olabilir; entübe olmayan hastada EtCO2 eşiği kullanılmaz.",
+  "Hipotermi, zehirlenme, gebelik, genç hasta ve tanıklı VF'de uzun resüsitasyon gerekebilir.",
+  "Aileyi resüsitasyonda bulundurmak çoğu aile için yararlıdır; bir ekip üyesi onlara eşlik eder."
+ ],
+ "sections": [
+  {
+   "key": "tor",
+   "title": "Sonlandırma kuralları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "bls-tor",
+     "title": "BLS sonlandırma kuralı (hastane dışı)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Arrest EMS ekibinin gözü önünde olmadı",
+       "points": 1
+      },
+      {
+       "label": "Hiç şok verilmedi (AED/defibrilatör)",
+       "points": 1
+      },
+      {
+       "label": "Transferden önce ROSC olmadı",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 2,
+       "label": "Kural karşılanmadı: transfer/resüsitasyona devam",
+       "level": "low"
+      },
+      {
+       "min": 3,
+       "label": "Üç ölçüt de var: sonlandırma düşünülebilir",
+       "level": "high",
+       "note": "Yerel protokol ve ekip kararı ile"
+      }
+     ],
+     "note": "ALS kuralı bunlara iki ölçüt ekler: tanıksız arrest (seyirci de görmedi) ve seyirci CPR'si yok (5 ölçüt)."
+    },
+    {
+     "type": "p",
+     "text": "AHA 2025: yalnızca BLS veren sistemlerde BLS kuralı (Sınıf 1), ALS ekiplerinde ALS kuralı (Sınıf 2a), kademeli sistemlerde evrensel kural (Sınıf 2a). ERC: hastane içinde bu kurallar tek başına kullanılmamalı.",
+     "refs": [
+      "aha25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Lehine:** uzamış asistoli (genellikle > 20 dakika ALS ile) ve geri döndürülebilir neden yok, entübe hastada EtCO2 20 dakikadan sonra < 10 mmHg, tanıksız arrest, uzun no-flow süresi, ciddi eşlik eden hastalık.",
+      "**Aleyhine:** hipotermi, zehirlenme, gebelik, tanıklı VF ve dirençli VF (ECPR adayı), genç hasta, devam eden geri döndürülebilir neden."
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "POCUS'ta kalp hareketsizliği ve düşük EtCO2 tek başına sonlandırma nedeni değildir.",
+     "refs": [
+      "aha25als",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etik",
+   "title": "Etik ve iletişim",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hastanın önceden belirttiği istek (yazılı vasiyet, DNR) varsa saygı göster; Türkiye'de DNR'nin yasal çerçevesi sınırlıdır, kurum politikasına ve ekip kararına göre hareket et [T].",
+      "Aile üyelerinin resüsitasyonda bulunmasına izin ver ve bir kişiyi yalnızca onlara açıklama yapmakla görevlendir.",
+      "Kötü haber verirken: sessiz bir oda, oturarak, 'öldü' kelimesini açıkça kullanarak, kısa ve net cümlelerle. SPIKES yöntemi yol gösterir.",
+      "Resüsitasyondan sonra ekip ile kısa bir değerlendirme (debriefing) yap.",
+      "Organ bağışı potansiyelini kurum koordinatörüne bildir."
+     ],
+     "refs": [
+      "erc25exec"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sonlandırma kararından sonra saati, son ritmi, toplam süreyi, verilen tedavileri ve kararın gerekçesini kaydet."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Resüsitasyonda bulunan aile üyelerinde travma sonrası stres belirtilerinin daha az olduğunu gösteren randomize bir çalışma var (Jabre, 2013); ekip performansı ise etkilenmedi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastane dışı arrestte BLS sonlandırma kuralı Kanada'da geliştirildi; kural karşılandığında sağkalım %1'in altında bulundu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "BLS TOR: EMS tanıklı değil + şok yok + ROSC yok.",
+      "ALS TOR: + seyirci tanıklı değil + seyirci CPR'si yok.",
+      "EtCO2 < 10 mmHg (20 dk, entübe) yalnız destekleyici.",
+      "Hipotermi, zehirlenme, gebelik: erken bırakma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Entübe olmayan hastada EtCO2 eşiğiyle sonlandırma kararı zararlı kabul edilir (AHA Sınıf 3).",
+      "TOR kuralları hastane içinde tek başına kullanılmaz (ERC).",
+      "Hipotermik hastada 'ısınmadan ölü sayılmaz'."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sonlandırmadan önce ekibe tek tek sor: 'Devam etmek için bir neden gören var mı?' Bu hem güvenli hem de ekibe saygılıdır.",
+      "Aileye verdiğin bilgiyi kısa tut ve tekrar etmeye hazır ol; şok anında ilk cümleler akılda kalmaz.",
+      "Yaşlı ve çok hastalıklı hasta için yatışta 'resüsitasyon tercihlerini' konuşmak, arrest anındaki belirsizliği azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "86 yaşında, ileri demans ve metastatik kanseri olan hasta, evde tanıksız arrest. Ambulans ekibi 15 dakika sonra ulaşıyor, asistoli, 20 dakika ALS, şok verilmemiş, ROSC yok.",
+     "question": "Ne yaparsın?",
+     "answer": "BLS ve ALS sonlandırma kurallarının tüm ölçütleri karşılanıyor, geri döndürülebilir neden görünmüyor ve ciddi eşlik eden hastalık var. Ekip kararıyla sonlandırma uygundur; aileye net ve şefkatli bilgi ver, kaydı eksiksiz tut."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Sonlandırma kuralları için tek bir sistem önerisi.",
+     "new": "AHA 2025: sisteme göre BLS, ALS veya evrensel TOR kuralı; EtCO2 yalnız entübe hastada ve çok bileşenli kararda.",
+     "refs": [
+      "aha25als"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "erc25exec",
+   "title": "European Resuscitation Council Guidelines 2025: Executive Summary",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117573/"
+  },
+  {
+   "id": "jabre",
+   "title": "Family presence during cardiopulmonary resuscitation",
+   "authors": "Jabre P, et al.",
+   "journal": "N Engl J Med. 2013;368:1008-1018",
+   "year": 2013,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23484827/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Termination of resuscitation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=termination%20of%20resuscitation"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "gebelikte-arrest",
+ "title": "Gebelikte arrest",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2025 Part 10 + ERC 2025 Özel durumlar",
+ "summary": [
+  "Fundus göbek hizasında veya üstündeyse (yaklaşık ≥ 20 hafta) uterusu elle sola it: aortokaval basıyı kaldırmak CPR'nin parçası.",
+  "Standart ALS ilaç ve enerjileri değişmez; damar yolu diyaframın üstünden.",
+  "ROSC yoksa perimortem sezaryen (resüsitatif histerotomi) hazırlığına hemen başla; hedef arrestten sonra 5 dakika içinde doğum.",
+  "Magnezyum toksisitesinde kalsiyum; nedenler için 'BEAU-CHOPS' anımsatıcısı.",
+  "Erken havayolu: aspirasyon riski ve hızlı desatürasyon."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Gebelikte kardiyak arrest",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Arrest, fundus ≥ göbek hizası"
+      },
+      {
+       "kind": "step",
+       "text": "Ekip çağrısı: obstetri, neonatoloji, anestezi; perimortem sezaryen setini iste"
+      },
+      {
+       "kind": "step",
+       "text": "Kaliteli CPR + elle sol uterus yer değiştirme (sırtüstü pozisyonda)"
+      },
+      {
+       "kind": "step",
+       "text": "Standart ALS: aynı şok enerjisi, aynı adrenalin dozu; damar yolu diyafram üstünde"
+      },
+      {
+       "kind": "step",
+       "text": "Fetal monitörleri çıkar; magnezyum infüzyonunu durdur"
+      },
+      {
+       "kind": "decision",
+       "text": "4. dakikada ROSC var mı?",
+       "yes": "ROSC sonrası bakım, obstetrik değerlendirme",
+       "no": "Perimortem sezaryen; hedef 5. dakikada doğum"
+      },
+      {
+       "kind": "end",
+       "text": "Nedeni tedavi et: kanama, emboli, preeklampsi, sepsis, anestezi komplikasyonu"
+      }
+     ],
+     "refs": [
+      "aha25sc",
+      "aha25exec",
+      "erc25sc"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kompresyon el yeri standart (sternumun alt yarısı); ileri gebelikte biraz daha yukarı konması önerilmiş, kanıt zayıf [T].",
+      "Sol lateral eğim yerine **elle uterus itme** tercih edilir; eğimli düzlemde kompresyon kalitesi düşer.",
+      "Supraglottik araç veya daha küçük tüple (6,0-7,0) entübasyon; deneyimli kişi, video laringoskop."
+     ],
+     "refs": [
+      "aha25sc",
+      "erc25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nedenler",
+   "title": "Nedenler: BEAU-CHOPS",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Harf",
+      "Neden"
+     ],
+     "rows": [
+      [
+       "B",
+       "Kanama (bleeding), DİK"
+      ],
+      [
+       "E",
+       "Emboli: amniyon sıvısı, PE, hava"
+      ],
+      [
+       "A",
+       "Anestezi komplikasyonu: yüksek spinal, LAST, zor havayolu"
+      ],
+      [
+       "U",
+       "Uterin atoni"
+      ],
+      [
+       "C",
+       "Kardiyak: kardiyomiyopati, MI, aort diseksiyonu"
+      ],
+      [
+       "H",
+       "Hipertansiyon: preeklampsi, eklampsi, HELLP"
+      ],
+      [
+       "O",
+       "Diğer (other): standart 4H-4T"
+      ],
+      [
+       "P",
+       "Plasenta dekolmanı, plasenta previa"
+      ],
+      [
+       "S",
+       "Sepsis"
+      ]
+     ],
+     "refs": [
+      "aha25sc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Magnezyum toksisitesi** (preeklampside infüzyon): %10 kalsiyum klorür 10 mL ya da %10 kalsiyum glukonat 30 mL IV.",
+     "refs": [
+      "aha25sc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**LAST** (epidural sonrası): lipid emülsiyon; amniyon sıvısı embolisinde ani kollaps, hipoksi, DİK."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Perimortem sezaryenin amacı öncelikle **anneyi** kurtarmaktır: uterus boşalınca aortokaval bası kalkar ve kompresyonla oluşan kalp debisi belirgin artar. Fetüs canlı olmasa bile yapılır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'4 dakika kuralı' 1986'da Katz ve arkadaşlarının olgu serisinden doğdu; 5. dakikada doğum hedefi bugün de bu gözleme dayanıyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Fundus ≥ göbek = uterusu sola it + sezaryen hazırlığı.",
+      "4. dakikada karar, 5. dakikada doğum.",
+      "İlaç ve enerji dozları değişmez.",
+      "Magnezyum toksisitesi = kalsiyum."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gebelikte arrestte defibrilasyon fetüse zarar vermez; aynı enerji kullanılır.",
+      "Perimortem sezaryen olay yerinde (acil serviste) yapılır, ameliyathaneye taşınmaz.",
+      "BEAU-CHOPS anımsatıcısı.",
+      "Damar yolu diyaframın üstünden açılır (femoral yol uterus basısıyla yetersiz)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acil serviste perimortem sezaryen seti hazır mı? Bisturi, büyük makas, ekartör, klemp ve bebek resüsitasyon seti tek kutuda olmalı.",
+      "Gebelik haftası bilinmiyorsa fundus yüksekliğine bak: göbek hizası yaklaşık 20 hafta.",
+      "Bir kişiyi yalnızca uterusu sola itmekle görevlendir; kompresyoncu değişse de bu görev değişmesin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "34 haftalık gebe, preeklampsi nedeniyle magnezyum infüzyonu alıyor. Bilinç bulanıklığı, solunum depresyonu ve ardından nabızsız. Derin tendon refleksleri arrestten önce alınamamış.",
+     "question": "Özel tedavi ne olmalı?",
+     "answer": "CPR, elle uterus yer değiştirme, infüzyonu durdur, %10 kalsiyum klorür 10 mL (ya da glukonat 30 mL) IV. 4. dakikada ROSC yoksa perimortem sezaryen; hedef 5. dakikada doğum."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Perimortem sezaryen 4. dakikada başlatılır.",
+     "new": "AHA 2025: hazırlığa hemen başla, doğum ideal olarak arrestin 5. dakikası içinde; en uygun zaman hâlâ bilgi boşluğu.",
+     "refs": [
+      "aha25exec"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aha25sc",
+   "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation. 2025 AHA Guidelines",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+  },
+  {
+   "id": "aha25exec",
+   "title": "Executive Summary. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/executive-summary"
+  },
+  {
+   "id": "erc25sc",
+   "title": "ERC Guidelines 2025: Special Circumstances in Resuscitation",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.erc.edu/science-research/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Sudden cardiac arrest in pregnancy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardiac%20arrest%20in%20pregnancy"
+  }
+ ]
+}
