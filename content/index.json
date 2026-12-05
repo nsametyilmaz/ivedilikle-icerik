@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 30,
+ "contentVersion": 31,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3081,49 +3081,89 @@
    "id": "kirmizi-goz",
    "title": "Kırmızı göz",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Görme keskinliği gözün vital bulgusudur; her göz hastasında ölç.",
+   "kind": "topic"
   },
   {
    "id": "akut-aci-kapanma-glokomu",
    "title": "Akut açı kapanma glokomu",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ani şiddetli göz ağrısı, baş ağrısı, bulantı-kusma, bulanık görme ve ışık çevresinde haleler.",
+   "kind": "topic"
   },
   {
    "id": "santral-retinal-arter-tikanikligi",
    "title": "Santral retinal arter tıkanıklığı",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ani, ağrısız, tek gözde ciddi görme kaybı; göz dibinde soluk retina ve 'kiraz kırmızısı nokta'.",
+   "kind": "topic"
   },
   {
    "id": "kimyasal-goz-yanigi",
    "title": "Kimyasal göz yanığı",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Gerçek göz acili: muayene ve görme ölçümünden önce hemen irigasyon başla.",
+   "kind": "topic"
   },
   {
    "id": "globus-rupturu",
-   "title": "Globus rüptürü",
+   "title": "Globus rüptürü (açık göz yaralanması)",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Şüphe: penetran veya künt göz travması, gözyaşı damlası şeklinde pupilla, ön kamara sığ, 360° subkonjonktival kanama, Seidel pozitif (floresein akışı).",
+   "kind": "topic"
   },
   {
    "id": "retrobulber-hematom-ve-lateral-kantotomi",
    "title": "Retrobülber hematom ve lateral kantotomi",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Orbita kompartman sendromu: yüz travması (veya cerrahi) sonrası orbita içi kanama optik siniri sıkıştırır; dakikalar-saatler içinde kalıcı körlük.",
+   "kind": "topic"
   },
   {
    "id": "korneal-abrazyon-ve-yabanci-cisim",
    "title": "Korneal abrazyon ve yabancı cisim",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 10,
+   "summary": "Floresein ile mavi ışıkta yeşil boyanan epitel defekti; dikey çizgiler kapak altında yabancı cisim gösterir (kapağı çevir).",
+   "kind": "topic"
   },
   {
    "id": "ani-gorme-kaybi",
    "title": "Ani görme kaybı",
    "chapter": "goz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Ağrılı mı ağrısız mı, tek mi iki göz mü, geçici mi kalıcı mı? Bu üç soru ayırıcı tanıyı daraltır.",
+   "kind": "topic"
   },
   {
    "id": "epistaksis",
@@ -4444,6 +4484,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-ani-gorme-kaybi-v1",
+   "date": "2026-12-05",
+   "topicId": "ani-gorme-kaybi",
+   "title": "Ani görme kaybı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-korneal-abrazyon-ve-yabanci-cisim-v1",
+   "date": "2026-12-05",
+   "topicId": "korneal-abrazyon-ve-yabanci-cisim",
+   "title": "Korneal abrazyon ve yabancı cisim eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-retrobulber-hematom-ve-lateral-kantotomi-v1",
+   "date": "2026-12-05",
+   "topicId": "retrobulber-hematom-ve-lateral-kantotomi",
+   "title": "Retrobülber hematom ve lateral kantotomi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-globus-rupturu-v1",
+   "date": "2026-12-05",
+   "topicId": "globus-rupturu",
+   "title": "Globus rüptürü (açık göz yaralanması) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kimyasal-goz-yanigi-v1",
+   "date": "2026-12-05",
+   "topicId": "kimyasal-goz-yanigi",
+   "title": "Kimyasal göz yanığı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-santral-retinal-arter-tikanikligi-v1",
+   "date": "2026-12-05",
+   "topicId": "santral-retinal-arter-tikanikligi",
+   "title": "Santral retinal arter tıkanıklığı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-aci-kapanma-glokomu-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-aci-kapanma-glokomu",
+   "title": "Akut açı kapanma glokomu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kirmizi-goz-v1",
+   "date": "2026-12-05",
+   "topicId": "kirmizi-goz",
+   "title": "Kırmızı göz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-pediatrik-ilac-dozlari-v1",
    "date": "2026-12-05",

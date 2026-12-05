@@ -1,0 +1,163 @@
+{
+ "id": "globus-rupturu",
+ "title": "Globus rüptürü (açık göz yaralanması)",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "StatPearls 2023 + derlemeler",
+ "summary": [
+  "Şüphe: penetran veya künt göz travması, gözyaşı damlası şeklinde pupilla, ön kamara sığ, 360° subkonjonktival kanama, Seidel pozitif (floresein akışı).",
+  "Göze bası yapma: tonometri, kapak açma zorlaması ve göz pedi yok; sert koruyucu kalkan (göz siperi) kullan.",
+  "Batmış cismi çıkarma; sabitle.",
+  "Antiemetik (Valsalva ve kusma içerik çıkışına yol açar), analjezi, tetanoz, IV antibiyotik (ör. florokinolon veya vankomisin + seftazidim).",
+  "Kontrastsız orbita BT (ince kesit); metal yabancı cisim şüphesinde MR yapılmaz. Acil göz cerrahisi."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yap",
+      "Yapma"
+     ],
+     "rows": [
+      [
+       "Sert göz siperi",
+       "Göz pedi veya bası"
+      ],
+      [
+       "Antiemetik, analjezi",
+       "Tonometre"
+      ],
+      [
+       "IV antibiyotik, tetanoz",
+       "Topikal damla"
+      ],
+      [
+       "Baş 30° yukarıda",
+       "Batmış cismi çıkarmak"
+      ],
+      [
+       "Orbita BT",
+       "MR (metal şüphesi)"
+      ]
+     ],
+     "refs": [
+      "globrev"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ketaminin GİB'i artırabileceği eski bilgisi tartışmalıdır; gerekiyorsa sedasyon kullanılabilir [T].",
+      "Süksinilkolin GİB'i hafif artırır; RSI'da roküronyum tercih edilebilir."
+     ],
+     "refs": [
+      "globrev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Açık göz yaralanmalarında travmatik endoftalmi riski yaklaşık %5-10'dur ve göz içi yabancı cisim varlığında daha yüksektir; bu yüzden erken sistemik antibiyotik önerilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bası yok.",
+      "Sert siper.",
+      "Antiemetik + antibiyotik.",
+      "BT, MR yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gözyaşı damlası pupilla, iris dokusunun rüptür yerine doğru prolapsusunu gösterir.",
+      "Seidel testi: floresein, yaradan akan humor aköz ile seyrelir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Siper yoksa plastik bir bardağın tabanını keserek kullanabilirsin.",
+      "Hastanın ağızdan bir şey almamasını sağla (cerrahi)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Çekiçle metal döverken gözüne bir şey sıçrayan işçi; görme azalmış, pupilla gözyaşı şeklinde.",
+     "question": "Yaklaşım?",
+     "answer": "Açık göz yaralanması + göz içi metal yabancı cisim şüphesi: sert siper, antiemetik, analjezi, tetanoz, IV antibiyotik, orbita BT (MR yok), acil göz cerrahisi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "globrev",
+   "title": "Open globe injuries: review of evaluation, management, and outcomes",
+   "authors": "Blair K, Alhadi SA, Czyz CN.",
+   "journal": "StatPearls 2023",
+   "year": 2023,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=open+globe+injury+StatPearls"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Open globe injuries: Emergency evaluation and initial management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=open%20globe%20injury"
+  }
+ ]
+}

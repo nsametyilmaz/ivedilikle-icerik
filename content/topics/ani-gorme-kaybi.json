@@ -1,0 +1,189 @@
+{
+ "id": "ani-gorme-kaybi",
+ "title": "Ani görme kaybı",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AFP derlemeleri + AHA 2021",
+ "summary": [
+  "Ağrılı mı ağrısız mı, tek mi iki göz mü, geçici mi kalıcı mı? Bu üç soru ayırıcı tanıyı daraltır.",
+  "Ağrısız tek taraflı: SRAT, retina ven tıkanıklığı, vitre kanaması, retina dekolmanı, iskemik optik nöropati (DHA).",
+  "Ağrılı: akut açı kapanma glokomu, optik nörit (göz hareketiyle ağrı), keratit, üveit, endoftalmi.",
+  "İki taraflı veya homonim alan defekti: oksipital inme, hipofiz apopleksisi, PRES, idiyopatik intrakranial hipertansiyon.",
+  "Geçici tek taraflı (amarozis fugaks): TİA gibi acil değerlendir."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tanı",
+      "İpucu",
+      "Acil adım"
+     ],
+     "rows": [
+      [
+       "SRAT",
+       "Ani, ağrısız, kiraz kırmızısı nokta",
+       "İnme kodu, DHA tetkiki"
+      ],
+      [
+       "Retina dekolmanı",
+       "Uçuşmalar, ışık çakması, perde",
+       "Aynı gün göz (makula tutulmadan)"
+      ],
+      [
+       "Vitre kanaması",
+       "Diyabet, ani 'is' veya bulanıklık",
+       "Göz"
+      ],
+      [
+       "Dev hücreli arterit (AAİON)",
+       "> 50 yaş, baş ağrısı, çene kladikasyonu, yüksek ESR/CRP",
+       "Hemen steroid"
+      ],
+      [
+       "Optik nörit",
+       "Genç kadın, göz hareketiyle ağrı, RAPD, renk görme kaybı",
+       "Nöroloji, MR"
+      ],
+      [
+       "Endoftalmi",
+       "Göz cerrahisi veya enjeksiyon sonrası ağrı, hipopiyon",
+       "Göz acil"
+      ],
+      [
+       "Oksipital inme",
+       "Homonim hemianopsi",
+       "İnme kodu"
+      ]
+     ],
+     "refs": [
+      "gormekaybi",
+      "ahacrao"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "POCUS ile retina dekolmanı ve vitre kanaması acilde görülebilir (göz kapalıyken lineer prob, bol jel)."
+     ],
+     "refs": [
+      "gormekaybi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Retina dekolmanında hastalar görme alanına inen bir 'perde' veya 'gölge' tarif eder; makula ayrılmadan yapılan cerrahi merkezi görmeyi korur, bu yüzden saatler önemlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrılı / ağrısız.",
+      "Tek / iki göz.",
+      "Geçici / kalıcı.",
+      "DHA'yı unutma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "RAPD (Marcus Gunn pupillası) optik sinir veya geniş retina hastalığını gösterir.",
+      "Amarozis fugaksın en sık nedeni karotis kaynaklı embolidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Görme keskinliğini her göz için ayrı ölç ve kaydet; parmak sayma, el hareketi, ışık hissi gibi tanımları kullan.",
+      "Göz POCUS'unu yaparken globus rüptürü şüphesi varsa bası yapma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "55 yaşında miyop erkek, 2 gündür sağ gözde ışık çakmaları ve uçuşmalar, bugün alt tarafta perde.",
+     "question": "Yaklaşım?",
+     "answer": "Retina dekolmanı şüphesi: POCUS (dalgalı membran), aynı gün göz hekimi; makula tutulmadan cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gormekaybi",
+   "title": "Acute vision loss (review)",
+   "authors": "Pokhrel PK, Loftus SA.",
+   "journal": "Am Fam Physician. 2007;76(6):829-836 / derlemeler",
+   "year": 2007,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pokhrel+Loftus+ocular+emergencies+Am+Fam+Physician+2007"
+  },
+  {
+   "id": "ahacrao",
+   "title": "Management of central retinal artery occlusion: a scientific statement from the American Heart Association",
+   "authors": "Mac Grory B, et al.",
+   "journal": "Stroke. 2021;52(6):e282-e294",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mac+Grory+management+central+retinal+artery+occlusion+AHA+scientific+statement+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with acute persistent visual loss",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sudden%20vision%20loss"
+  }
+ ]
+}

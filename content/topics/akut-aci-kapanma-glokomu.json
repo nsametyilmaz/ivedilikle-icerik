@@ -1,0 +1,174 @@
+{
+ "id": "akut-aci-kapanma-glokomu",
+ "title": "Akut açı kapanma glokomu",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAO 2020 açı kapanma",
+ "summary": [
+  "Ani şiddetli göz ağrısı, baş ağrısı, bulantı-kusma, bulanık görme ve ışık çevresinde haleler.",
+  "Muayene: kırmızı göz, buğulu kornea, orta dilate ve ışığa yanıtsız pupilla, taş gibi sert göz; GİB genellikle > 40-50 mmHg.",
+  "Tetikleyici: karanlık ortam, antikolinerjik veya sempatomimetik ilaçlar (ör. ipratropium, antihistaminik, topiramat).",
+  "Tedavi: topikal beta bloker (timolol), alfa agonist (apraklonidin/brimonidin), pilokarpin; sistemik asetazolamid 500 mg IV/oral; gerekirse mannitol.",
+  "Kesin tedavi lazer periferik iridotomi: göz hekimi acil."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Acil tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Timolol %0,5",
+       "1 damla",
+       "Astım, bradikardi, KOAH'ta dikkat"
+      ],
+      [
+       "Apraklonidin %1 veya brimonidin %0,2",
+       "1 damla",
+       "Küçük çocukta brimonidin yok"
+      ],
+      [
+       "Pilokarpin %1-2",
+       "1 damla, 15 dk arayla 2 kez (GİB düşmeye başlayınca)",
+       "Çok yüksek GİB'de iris iskemik, etkisiz olabilir"
+      ],
+      [
+       "Asetazolamid",
+       "500 mg IV veya oral",
+       "Sülfonamid alerjisi, böbrek yetmezliği, orak hücre"
+      ],
+      [
+       "Mannitol",
+       "1-2 g/kg IV 45 dakikada",
+       "Dirençli GİB; KY ve böbrek yetmezliğinde dikkat"
+      ],
+      [
+       "Topikal steroid (prednizolon asetat %1)",
+       "Göz hekimiyle",
+       "İnflamasyon"
+      ]
+     ],
+     "refs": [
+      "aaopacg"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hastayı sırtüstü yatır, analjezi ve antiemetik ver.",
+      "Karşı göz de risk altındadır; profilaktik iridotomi planlanır."
+     ],
+     "refs": [
+      "aaopacg"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Açı kapanma glokomu Asya kökenli insanlarda ve hipermetroplarda daha sıktır; göz küresi kısa olduğu için iris ile kornea arasındaki açı dardır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağrı + kusma + halo.",
+      "Orta dilate, yanıtsız pupilla.",
+      "Timolol + apraklonidin + pilokarpin + asetazolamid.",
+      "Göz hekimi acil."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Bulantı-kusma ve baş ağrısı nedeniyle migren veya GİS hastalığı sanılabilir.",
+      "Midriyatik damlalar (göz dibi için) dar açılı gözde atağı tetikleyebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tonometre yoksa göz kapağı üzerinden iki parmakla sertlik karşılaştırması kaba fikir verir.",
+      "Gece başlayan şiddetli göz ağrısında 'migren' tanısını koymadan pupillaya ve korneaya bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında kadın, sinemadan sonra başlayan sol göz ağrısı, kusma ve bulanık görme; sol pupilla 5 mm ve yanıtsız, kornea buğulu, GİB 58 mmHg.",
+     "question": "Tedavi?",
+     "answer": "Akut açı kapanma: timolol, apraklonidin, pilokarpin damlaları, asetazolamid 500 mg IV, antiemetik ve analjezi; yanıtsızsa mannitol; acil göz hekimi (lazer iridotomi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaopacg",
+   "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+   "authors": "American Academy of Ophthalmology",
+   "journal": "Ophthalmology. 2021;128(1):P30-P70",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Primary+Angle-Closure+Disease+Preferred+Practice+Pattern+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Angle-closure glaucoma",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20angle%20closure%20glaucoma"
+  }
+ ]
+}

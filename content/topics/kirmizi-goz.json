@@ -1,0 +1,190 @@
+{
+ "id": "kirmizi-goz",
+ "title": "Kırmızı göz",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAO 2023 konjonktivit + AFP derlemesi",
+ "summary": [
+  "Görme keskinliği gözün vital bulgusudur; her göz hastasında ölç.",
+  "Tehlike işaretleri: görme kaybı, şiddetli ağrı, fotofobi, silier kızarıklık (limbus çevresi), pupilla anormalliği, kornea opasitesi, kontakt lens kullanımı, travma.",
+  "Konjonktivit çoğunlukla viraldir; bakteriyelde topikal antibiyotik, alerjikte antihistaminik/mast hücre stabilizatörü.",
+  "Kontakt lens kullananda kırmızı göz: Pseudomonas keratiti dışlanana kadar; lensi çıkar, florokinolon damla, ertesi gün göz.",
+  "Topikal steroidi göz hekimi önermeden başlatma (herpes keratiti kötüleşir, glokom, katarakt)."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Viral konjonktivit",
+       "Sulu akıntı, preauriküler LAP, önce bir sonra iki göz",
+       "Soğuk kompres, yapay gözyaşı; çok bulaşıcı"
+      ],
+      [
+       "Bakteriyel konjonktivit",
+       "Pürülan akıntı, kirpikler yapışık",
+       "Topikal antibiyotik (ör. kloramfenikol, ofloksasin)"
+      ],
+      [
+       "Gonokokal konjonktivit",
+       "Hiperakut, çok yoğun pürülan akıntı",
+       "Sistemik seftriakson, göz acil"
+      ],
+      [
+       "Alerjik",
+       "Kaşıntı, iki taraflı, mevsimsel",
+       "Antihistaminik damla"
+      ],
+      [
+       "Subkonjonktival kanama",
+       "Ağrısız, keskin sınırlı kırmızılık",
+       "Güvence; tekrarlarsa KB ve antikoagülan gözden geçir"
+      ],
+      [
+       "Keratit",
+       "Ağrı, fotofobi, kornea lekesi (floresein)",
+       "Göz acil; lens kullanıcısında florokinolon"
+      ],
+      [
+       "Ön üveit (iritis)",
+       "Ağrı, fotofobi, silier kızarıklık, küçük pupilla",
+       "Göz acil (steroid göz hekimi kararıyla)"
+      ],
+      [
+       "Akut açı kapanma glokomu",
+       "Şiddetli ağrı, orta dilate pupilla, buğulu kornea, kusma",
+       "Acil tedavi (ayrı konu)"
+      ],
+      [
+       "Skleritis",
+       "Derin, kemiren ağrı, mor kızarıklık",
+       "Göz, romatoloji"
+      ]
+     ],
+     "refs": [
+      "aaokonj",
+      "kirmizigoz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yenidoğan konjonktiviti önlemek için doğumda göze damla uygulaması 1880'lerde Credé'nin gümüş nitrat yöntemiyle başladı; bu uygulama gonokokal körlüğü Avrupa'da büyük ölçüde ortadan kaldırdı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Görme keskinliği.",
+      "Tehlike işaretlerini ara.",
+      "Lens + kırmızı göz = keratit.",
+      "Steroid yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Fotofobi ve silier kızarıklık konjonktivitte beklenmez; keratit veya iritis düşün.",
+      "Herpes keratitinde floreseinle dendritik görünüm."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Floresein boyamayı ve mavi ışık incelemesini rutin yap; çoğu kornea sorununu acilde görebilirsin.",
+      "Viral konjonktivitte el yıkama ve havlu paylaşmama önerisi ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında, kontakt lensle uyuyan kadın; sağ gözde ağrı, fotofobi, bulanık görme; korneada 2 mm beyaz infiltrat.",
+     "question": "Yaklaşım?",
+     "answer": "Kontakt lens ilişkili bakteriyel keratit (Pseudomonas): lensi çıkar, sık florokinolon damla, ertesi gün (veya hemen) göz konsültasyonu; yama yapma."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aaokonj",
+   "title": "Conjunctivitis Preferred Practice Pattern",
+   "authors": "American Academy of Ophthalmology",
+   "journal": "Ophthalmology. 2024;131(4):P134-P204",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Conjunctivitis+Preferred+Practice+Pattern+American+Academy+of+Ophthalmology"
+  },
+  {
+   "id": "kirmizigoz",
+   "title": "Diagnosis and management of red eye in primary care",
+   "authors": "Cronau H, Kankanala RR, Mauger T.",
+   "journal": "Am Fam Physician. 2010;81(2):137-144",
+   "year": 2010,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cronau+red+eye+primary+care+Am+Fam+Physician+2010"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: The red eye: Evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=red%20eye"
+  }
+ ]
+}

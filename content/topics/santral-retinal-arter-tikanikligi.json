@@ -1,0 +1,169 @@
+{
+ "id": "santral-retinal-arter-tikanikligi",
+ "title": "Santral retinal arter tıkanıklığı",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2021 bilimsel bildirgesi",
+ "summary": [
+  "Ani, ağrısız, tek gözde ciddi görme kaybı; göz dibinde soluk retina ve 'kiraz kırmızısı nokta'.",
+  "SRAT bir göz inmesidir: inme gibi yönet; acil nöroloji / inme merkezi.",
+  "Klasik yöntemler (göz masajı, ön kamara parasentezi, karbojen) etkisizdir ve önerilmez.",
+  "İlk 4,5 saatte IV tromboliz bazı merkezlerde inme protokolüyle uygulanabilir; kanıt gelişmekte [T].",
+  "50 yaş üstünde dev hücreli arteriti (temporal arterit) düşün: ESR, CRP; şüphede hemen yüksek doz steroid."
+ ],
+ "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Zaman",
+       "Belirti başlangıcını kesinleştir"
+      ],
+      [
+       "Tetkik",
+       "ESR, CRP, trombosit (dev hücreli arterit); EKG, karotis görüntüleme, EKO"
+      ],
+      [
+       "Tedavi",
+       "İnme merkezi; uygunsa tromboliz; ikincil inme önleme"
+      ],
+      [
+       "DHA şüphesi",
+       "Metilprednizolon 1 g IV veya prednizolon 1 mg/kg; temporal arter biyopsisi veya USG"
+      ]
+     ],
+     "refs": [
+      "ahacrao",
+      "eulargca"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "SRAT sonrası ilk haftalarda inme riski yüksektir; tam inme değerlendirmesi yapılmalı."
+     ],
+     "refs": [
+      "ahacrao"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Retina beyin dokusunun bir uzantısıdır; insan retinasının iskemiye dayanma süresi yaklaşık 90-240 dakika olarak hesaplanır, bu da tedavi penceresinin inmeye benzer olduğunu gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ani ağrısız görme kaybı.",
+      "Kiraz kırmızısı nokta.",
+      "Göz inmesi: inme merkezi.",
+      "DHA'yı düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Amarozis fugaks geçici retinal iskemidir ve TİA gibi değerlendirilir.",
+      "Siliyoretinal arter varsa santral görme korunabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ani görme kaybı olan yaşlıda çene kladikasyonu, baş ağrısı ve saçlı deri hassasiyetini sor.",
+      "Göz hekimi ve nörolojiye aynı anda haber ver; zaman kaybetme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında erkek, 1 saat önce başlayan sağ gözde ani ağrısız görme kaybı; sadece el hareketi görüyor, relatif afferent pupilla defekti var.",
+     "question": "Yaklaşım?",
+     "answer": "SRAT şüphesi: inme kodu, acil nöroloji ve göz, ESR ve CRP (DHA), BT/BTA; uygunsa tromboliz değerlendirmesi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ahacrao",
+   "title": "Management of central retinal artery occlusion: a scientific statement from the American Heart Association",
+   "authors": "Mac Grory B, et al.",
+   "journal": "Stroke. 2021;52(6):e282-e294",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mac+Grory+management+central+retinal+artery+occlusion+AHA+scientific+statement+2021"
+  },
+  {
+   "id": "eulargca",
+   "title": "2018 update of the EULAR recommendations for the management of large vessel vasculitis",
+   "authors": "Hellmich B, et al.",
+   "journal": "Ann Rheum Dis. 2020;79(1):19-30",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hellmich+2018+update+EULAR+recommendations+large+vessel+vasculitis"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Central and branch retinal artery occlusion",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=central%20retinal%20artery%20occlusion"
+  }
+ ]
+}

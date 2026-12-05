@@ -1,0 +1,163 @@
+{
+ "id": "retrobulber-hematom-ve-lateral-kantotomi",
+ "title": "Retrobülber hematom ve lateral kantotomi",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Orbita kompartman sendromu: yüz travması (veya cerrahi) sonrası orbita içi kanama optik siniri sıkıştırır; dakikalar-saatler içinde kalıcı körlük.",
+  "Bulgular: proptozis, taş gibi sert göz, ağrı, görme kaybı, relatif afferent pupilla defekti, göz hareket kısıtlılığı; GİB > 40 mmHg.",
+  "Tanı kliniktir: BT'yi bekleme, hemen lateral kantotomi ve kantoliz.",
+  "Hedef 90-120 dakikadan önce dekompresyon.",
+  "Sonra: göz hekimi, GİB ölçümü, BT."
+ ],
+ "sections": [
+  {
+   "key": "islem",
+   "title": "Lateral kantotomi ve kantoliz",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "1. Anestezi",
+       "Lateral kantusa adrenalinli lidokain"
+      ],
+      [
+       "2. Ezme",
+       "Hemostat ile lateral kantusu 1-2 dakika sıkıştır (kanamayı azaltır)"
+      ],
+      [
+       "3. Kantotomi",
+       "Ezilen hat boyunca orbita kenarına doğru 1-2 cm yatay kesi"
+      ],
+      [
+       "4. Kantoliz",
+       "Alt kapağı aşağı çek, inferior lateral kantal tendonu hisset ve kes (makas uçları aşağı-arkaya)"
+      ],
+      [
+       "5. Kontrol",
+       "Alt kapak serbestçe hareket etmeli; GİB, görme ve proptozis tekrar değerlendir; gerekirse üst krus da kesilir"
+      ]
+     ],
+     "refs": [
+      "kantotomi"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Endikasyon (klinik): retrobülber hematom bulgusu + görme kaybı veya RAPD veya GİB > 40 mmHg.",
+      "Kontrendikasyon: globus rüptürü şüphesi."
+     ],
+     "refs": [
+      "kantotomi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Lateral kantotomi acil hekiminin görmeyi kurtarabileceği nadir girişimlerden biridir; birkaç dakikalık işlem kalıcı körlüğü önleyebilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Proptozis + sert göz + görme kaybı.",
+      "BT bekleme.",
+      "Kantotomi + kantoliz.",
+      "90-120 dk."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Orbita kompartman sendromunda BT tanı için gerekli değildir.",
+      "Kantoliz yapılmadan kantotomi tek başına yetersizdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yüz travmalı her hastada görme keskinliği ve pupilla muayenesini erken yap; entübe hastada proptozis ve göz sertliğine bak.",
+      "Kantotomi setini (hemostat, düz makas, lidokain) acilde hazır tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yumruk darbesi sonrası sol gözde proptozis, göz taş gibi sert, sadece ışık hissi var, RAPD pozitif.",
+     "question": "Yaklaşım?",
+     "answer": "Retrobülber hematom: hemen lateral kantotomi ve inferior kantoliz; ardından GİB ve görme kontrolü, göz hekimi ve BT."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kantotomi",
+   "title": "Lateral canthotomy and cantholysis in orbital compartment syndrome (review)",
+   "authors": "McCallum E, et al.",
+   "journal": "J Emerg Med / Emerg Med J",
+   "year": 2019,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lateral+canthotomy+cantholysis+orbital+compartment+syndrome+emergency"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Lateral canthotomy and cantholysis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=lateral%20canthotomy"
+  }
+ ]
+}

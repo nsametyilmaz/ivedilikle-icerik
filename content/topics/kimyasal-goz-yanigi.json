@@ -1,0 +1,149 @@
+{
+ "id": "kimyasal-goz-yanigi",
+ "title": "Kimyasal göz yanığı",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler",
+ "summary": [
+  "Gerçek göz acili: muayene ve görme ölçümünden önce hemen irigasyon başla.",
+  "Topikal anestezik damlat, göz kapağını açık tut, en az 1-2 litre SF veya Ringer laktat ile yıka; pH 7-7,5 olana kadar.",
+  "Alkali yanıklar (kireç, çamaşır suyu, lavabo açıcı, amonyak) asitlerden daha derin hasar yapar.",
+  "Kapak altındaki partikülleri kapağı çevirerek temizle (özellikle kireç).",
+  "Limbal iskemi (beyazlama) ve kornea opaklaşması ağır yanık: göz hekimi acil."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "İrigasyon",
+       "pH 7-7,5 olana dek; 5-10 dk sonra pH tekrar ölç (alkali yeniden yükselebilir)"
+      ],
+      [
+       "Ağrı",
+       "Topikal anestezik, sistemik analjezi, sikloplejik"
+      ],
+      [
+       "Enfeksiyon",
+       "Topikal antibiyotik"
+      ],
+      [
+       "Ağır yanık",
+       "Göz: topikal steroid, askorbat, doksisiklin, amniyotik membran"
+      ]
+     ],
+     "refs": [
+      "kimyasalgoz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Alkaliler hücre zarlarındaki yağları sabunlaştırarak dokunun derinine ilerler; asitler ise proteinleri pıhtılaştırarak kendi yollarına bir bariyer oluşturur. Hidroflorik asit bu kuralın istisnasıdır ve derin hasar yapar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce yıka.",
+      "pH 7-7,5.",
+      "Kapağı çevir.",
+      "Alkali daha kötü."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Limbal iskeminin derecesi prognozu belirler (Roper-Hall, Dua sınıflaması).",
+      "Hidroflorik asit sistemik hipokalsemi de yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İrigasyon için Morgan lensi yoksa SF setinin ucunu göz kenarından akıtacak şekilde tut; hastayı yan yatır.",
+      "Kimyasalın şişesini veya güvenlik bilgi formunu getirt."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "İnşaat işçisinin gözüne kireç sıçramış; ağrı, blefarospazm.",
+     "question": "Yaklaşım?",
+     "answer": "Topikal anestezik ve hemen bol irigasyon (en az 2 L), kapağı çevirip kireç partiküllerini temizle, pH 7-7,5 olana kadar devam; görme ve floresein, limbal iskemi varsa göz acil."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kimyasalgoz",
+   "title": "Ocular chemical injuries: review",
+   "authors": "Eslani M, et al. / Singh P, et al.",
+   "journal": "Indian J Ophthalmol. 2013 / Surv Ophthalmol",
+   "year": 2013,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ocular+chemical+burns+review+management+irrigation"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Topical chemical burns: Initial assessment and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ocular%20chemical%20burn"
+  }
+ ]
+}

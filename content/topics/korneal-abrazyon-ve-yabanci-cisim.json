@@ -1,0 +1,160 @@
+{
+ "id": "korneal-abrazyon-ve-yabanci-cisim",
+ "title": "Korneal abrazyon ve yabancı cisim",
+ "chapter": "goz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AFP 2013 + Waldman 2014",
+ "summary": [
+  "Floresein ile mavi ışıkta yeşil boyanan epitel defekti; dikey çizgiler kapak altında yabancı cisim gösterir (kapağı çevir).",
+  "Topikal antibiyotik (kontakt lens kullanıcısında psödomonasa etkili florokinolon); göz kapatma (pedi) önerilmez.",
+  "Analjezi: oral analjezik, topikal NSAİİ; kısa süreli (24-48 saat) seyreltik topikal anestezik güvenli bulunmuştur ama yaygın uygulama değildir [T].",
+  "Kornea yabancı cismi: topikal anestezi sonrası ıslak pamuklu çubuk veya 25-27G iğne ucu ile; metal pas halkası 24 saatte göz hekimiyle.",
+  "Yüksek hızlı mekanizma (taşlama, çekiç) göz içi yabancı cisim için BT gerektirir."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Basit abrazyon",
+       "Topikal antibiyotik (eritromisin pomad veya kloramfenikol), analjezi; çoğu 24-72 saatte iyileşir"
+      ],
+      [
+       "Kontakt lens",
+       "Florokinolon damla, lens kullanma; 24 saatte kontrol"
+      ],
+      [
+       "Yabancı cisim",
+       "Çıkar; pas halkası varsa göz kontrolü"
+      ],
+      [
+       "Büyük defekt, infiltrat, görme azalması",
+       "Göz hekimi"
+      ]
+     ],
+     "refs": [
+      "abrazyon",
+      "tetrakain"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kornea vücudun en yoğun sinir uçlarına sahip dokularından biridir; derinin yaklaşık 300-600 katı sinir ucu içerir. Bu yüzden minicik bir çizik bile şiddetli ağrı yapar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Floresein.",
+      "Kapağı çevir.",
+      "Pedi yok.",
+      "Lens: florokinolon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Göz pedi abrazyon iyileşmesini hızlandırmaz.",
+      "Siderozis: göz içinde kalan demir yabancı cisim retina toksisitesi yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Topikal anestezik damlası ağrıyı hemen geçirirse sorunun kornea yüzeyinde olduğu anlaşılır (tanısal ipucu).",
+      "Taburcu ederken 24-48 saatte iyileşmezse göz kontrolü öner."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Taşlama makinesiyle çalışan işçi, sol gözde batma hissi; korneada metal yabancı cisim ve çevresinde pas halkası.",
+     "question": "Yaklaşım?",
+     "answer": "Görme, topikal anestezi, iğne ucu ile çıkarma, antibiyotik; yüksek hızlı mekanizma nedeniyle göz içi yabancı cisim için BT düşün; pas halkası için 24 saatte göz hekimi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "abrazyon",
+   "title": "Evaluation and management of corneal abrasions",
+   "authors": "Wipperman JL, Dorsch JN.",
+   "journal": "Am Fam Physician. 2013;87(2):114-120",
+   "year": 2013,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wipperman+Dorsch+corneal+abrasions+Am+Fam+Physician+2013"
+  },
+  {
+   "id": "tetrakain",
+   "title": "Topical tetracaine used for 24 hours is safe and rated highly effective by patients for the treatment of pain caused by corneal abrasions: RCT",
+   "authors": "Waldman N, et al.",
+   "journal": "Acad Emerg Med. 2014;21(4):374-382",
+   "year": 2014,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Waldman+topical+tetracaine+24+hours+corneal+abrasions+randomized"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Corneal abrasions and corneal foreign bodies: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=corneal%20abrasion"
+  }
+ ]
+}
