@@ -1,0 +1,180 @@
+{
+ "id": "spinal-kord-basisi",
+ "title": "Spinal kord basısı",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE NG234 (2023) metastatik spinal kord basısı",
+ "summary": [
+  "Kanser hastasında yeni veya artan sırt ağrısı, özellikle torakal, gece veya öksürükle artan ağrı: metastatik spinal kord basısını düşün.",
+  "Nörolojik defisit varsa tüm omurga MR hemen (en geç 24 saat içinde); yalnız ağrı varsa 1 hafta içinde [NICE].",
+  "Deksametazon: nörolojik defisitli hastada 16 mg (oral veya IV), sonra günlük; ağrı tek başına ise rutin değil [T].",
+  "Kesin tedavi: cerrahi dekompresyon ve stabilizasyon veya radyoterapi; nörolojik sonuç tedavi öncesi yürüme durumuna bağlı.",
+  "Epidural apse (ateş, IV ilaç kullanımı, diyabet) ve epidural hematom (antikoagülan) diğer acil nedenlerdir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Önem"
+     ],
+     "rows": [
+      [
+       "Ağrı (radiküler, kuşak tarzı, gece, öksürükle artan)",
+       "En erken belirti; günler-haftalar önce"
+      ],
+      [
+       "Güçsüzlük, yürüme bozukluğu",
+       "Geç; acil tedavi"
+      ],
+      [
+       "Duyu seviyesi",
+       "Basının yaklaşık seviyesini gösterir"
+      ],
+      [
+       "Sfinkter bozukluğu",
+       "Geç bulgu; kötü prognoz"
+      ]
+     ],
+     "refs": [
+      "niceng234"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tüm omurga MR (çoklu seviye sık); MR yapılamıyorsa BT miyelografi veya BT.",
+      "En sık primerler: meme, prostat, akciğer, böbrek, miyelom, lenfoma.",
+      "Ateş + sırt ağrısı + IV madde kullanımı, diyabet veya yakın spinal girişim: epidural apse (MR gadolinyumlu, kan kültürü, antibiyotik, cerrahi)."
+     ],
+     "refs": [
+      "niceng234"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Deksametazon 16 mg PO/IV (nörolojik defisitte), mide koruması ve glukoz izlemi [T].",
+      "Omurga instabilitesi şüphesinde düz yatış ve hizalı çevirme.",
+      "Onkoloji ve omurga cerrahisiyle aynı gün görüş; radyoterapi tedavi kararından sonra 24 saat içinde.",
+      "Ağrı kontrolü, VTE profilaksisi, idrar retansiyonu için kateter."
+     ],
+     "refs": [
+      "niceng234"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Spinal kord basısı tanısı konduğunda yürüyebilen hastaların çoğu yürümeye devam eder; yürüyemeyen hastaların ise az bir kısmı yeniden yürür. Bu yüzden zaman ve erken tanı her şeydir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kanser + yeni sırt ağrısı = MR düşün.",
+      "Defisit varsa hemen tüm omurga MR.",
+      "Deksametazon 16 mg.",
+      "Yürüme durumu prognozu belirler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Spinal metastazlar en sık torakal omurgadadır.",
+      "Epidural apsenin en sık etkeni S. aureus.",
+      "Sfinkter bozukluğu geç ve kötü prognostik bulgudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kanser öyküsü olan hastanın sırt ağrısını mekanik ağrı diye taburcu etmeden önce gece ağrısı, torakal yerleşim ve nörolojik muayeneyi sorgula.",
+      "MR'ı yalnız ağrının olduğu seviyeyle sınırlama; tüm omurgayı iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında prostat kanseri, 3 haftadır torakal sırt ağrısı, 2 gündür bacaklarda güçsüzlük ve T10 duyu seviyesi.",
+     "question": "Yaklaşım?",
+     "answer": "Metastatik spinal kord basısı: deksametazon 16 mg IV, hemen tüm omurga MR, aynı gün onkoloji ve omurga cerrahisi (dekompresyon veya radyoterapi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "niceng234",
+   "title": "Spinal metastases and metastatic spinal cord compression (NG234)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/ng234"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical features and diagnosis of neoplastic epidural spinal cord compression",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=spinal%20cord%20compression%20malignancy"
+  }
+ ]
+}

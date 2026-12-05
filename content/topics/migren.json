@@ -1,0 +1,215 @@
+{
+ "id": "migren",
+ "title": "Migren",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHS 2016 acil servis parenteral tedavi değerlendirmesi",
+ "summary": [
+  "Migren: 4-72 saat süren, tek taraflı, zonklayıcı, eforla artan ağrı; bulantı veya fotofobi-fonofobi eşlik eder.",
+  "Acilde ilk seçenekler: metoklopramid 10 mg IV (veya proklorperazin), NSAİİ (ketorolak), sumatriptan 6 mg SC.",
+  "Deksametazon 10 mg IV taburculuk sonrası 72 saatlik tekrarı azaltır.",
+  "Opioidlerden ve tek başına IV sıvıdan kaçın.",
+  "Tipik olmayan özellikler (ilk kez aura, uzun aura, motor güçsüzlük, yaş > 50'de ilk atak) ileri araştırma gerektirir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı (ICHD-3, özet)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "En az 5 atak; 4-72 saat süre.",
+      "Şunlardan en az 2'si: tek taraflı, zonklayıcı, orta-şiddetli, günlük aktiviteyle artma.",
+      "Şunlardan en az 1'i: bulantı veya kusma; fotofobi ve fonofobi.",
+      "Aura: 5-60 dakika süren, tamamen geri dönen görsel, duyusal veya konuşma belirtileri; yavaş yayılım tipiktir (inmede ani başlangıç)."
+     ],
+     "refs": [
+      "ahsed16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acil tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not (AHS 2016)"
+     ],
+     "rows": [
+      [
+       "Metoklopramid",
+       "10 mg IV, 15 dakikada",
+       "Önerilmeli (must offer); akatizi için difenhidramin"
+      ],
+      [
+       "Proklorperazin",
+       "10 mg IV [T: Türkiye'de bulunabilirlik]",
+       "Önerilmeli"
+      ],
+      [
+       "Sumatriptan",
+       "6 mg SC",
+       "Önerilmeli; koroner hastalık, kontrolsüz HT, gebelikte kaçın"
+      ],
+      [
+       "Ketorolak",
+       "15-30 mg IV/IM",
+       "Düşünülebilir"
+      ],
+      [
+       "Deksametazon",
+       "10 mg IV (tekrar önleme)",
+       "Önerilmeli"
+      ],
+      [
+       "Valproat",
+       "500-1000 mg IV [T]",
+       "Düşünülebilir, kanıt zayıf"
+      ],
+      [
+       "Opioid (morfin, hidromorfon)",
+       "-",
+       "Kaçınılmalı"
+      ]
+     ],
+     "refs": [
+      "ahsed16"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Status migrenozus (> 72 saat): yukarıdakiler + deksametazon, büyük oksipital sinir bloğu, nöroloji.",
+      "Gebelikte: parasetamol, metoklopramid; NSAİİ 3. trimesterde kontrendike; triptanlar dikkatle.",
+      "Taburculukta: kurtarıcı tedavi (NSAİİ veya triptan + antiemetik), atak günlüğü, sık ataklarda koruyucu tedavi için nöroloji."
+     ],
+     "refs": [
+      "ahsed16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Metoklopramid migrende yalnız bulantıyı değil ağrının kendisini de azaltır; plasebo kontrollü çalışmalarda bulantısı olmayan hastalarda da etkilidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Migren auralı kadınlarda iskemik inme riski artmıştır; östrojen içeren kontraseptif ve sigara bu riski katlar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Metoklopramid 10 mg IV + NSAİİ.",
+      "Sumatriptan 6 mg SC.",
+      "Deksametazon 10 mg tekrarı önler.",
+      "Opioid yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Triptanlar 5-HT1B/1D agonistidir; koroner arter hastalığında kontrendikedir.",
+      "Auralı migren + östrojenli kontraseptif = inme riski.",
+      "Migren aurası yavaş yayılır; inme defisiti ani başlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Tekrar tekrar gelen migren hastasında ilaç aşırı kullanım baş ağrısını sorgula (ayda > 10-15 gün ağrı kesici).",
+      "Metoklopramidi yavaş infüzyonla vererek akatiziyi önle; hastayı huzursuzluk konusunda uyar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında kadın, bilinen migren, 10 saattir tipik ağrı, kusma. Nörolojik muayene normal.",
+     "question": "Tedavi?",
+     "answer": "Metoklopramid 10 mg IV 15 dakikada + ketorolak 30 mg IV; deksametazon 10 mg IV; düzelince kurtarıcı tedavi planıyla taburcu. Görüntüleme gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ahsed16",
+   "title": "Management of adults with acute migraine in the emergency department: the American Headache Society evidence assessment of parenteral pharmacotherapies",
+   "authors": "Orr SL, et al.",
+   "journal": "Headache. 2016;56(6):911-940",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Orr+management+adults+acute+migraine+emergency+department+American+Headache+Society+2016"
+  },
+  {
+   "id": "acepha19",
+   "title": "Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with acute headache",
+   "authors": "Godwin SA, et al.",
+   "journal": "Ann Emerg Med. 2019;74(4):e41-e74",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+acute+headache+Godwin+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute treatment of migraine in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20treatment%20migraine%20adults"
+  }
+ ]
+}

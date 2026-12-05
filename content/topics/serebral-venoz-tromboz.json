@@ -1,0 +1,165 @@
+{
+ "id": "serebral-venoz-tromboz",
+ "title": "Serebral venöz tromboz",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2024 bilimsel bildiri + ESO 2017",
+ "summary": [
+  "Genç hasta, özellikle kadın: baş ağrısı (en sık, giderek artan veya gök gürültüsü), papilödem, nöbet, fokal defisit, bilinç değişikliği.",
+  "Risk: oral kontraseptif, gebelik ve lohusalık, trombofili, enfeksiyon (otit, sinüzit), malignite, dehidratasyon.",
+  "Kontrastsız BT çoğu zaman normaldir; tanı BT venografi veya MR venografi ile.",
+  "D-dimer normal olsa da dışlanamaz (özellikle izole baş ağrısı ve uzun süreli belirtilerde).",
+  "Tedavi: kanamalı enfarkt olsa bile antikoagülasyon (önce DMAH veya UFH, sonra varfarin veya dabigatran)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Belirtiler: baş ağrısı (%90), nöbet (%40), fokal defisit, papilödem ve görme bulanıklığı, bilinç değişikliği.",
+      "Kontrastsız BT: hiperdens sinüs (kord işareti), venöz enfarkt (arteriyel dağılıma uymayan, sıklıkla kanamalı), parasagital veya bilateral lezyonlar.",
+      "BT venografi veya MR + MR venografi tanı koydurur; kontrastlı BT'de 'boş delta' işareti.",
+      "Trombofili ve neden araştırması tedavi başladıktan sonra."
+     ],
+     "refs": [
+      "cvt24",
+      "esocvt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "DMAH (UFH'ye tercih) veya UFH ile hemen antikoagülasyon; intrakraniyal kanama kontrendikasyon değildir.",
+      "Akut dönemden sonra 3-12 ay oral antikoagülan; dabigatran varfarine alternatif (RE-SPECT CVT).",
+      "Nöbet: tedavi et; nöbet olmayan hastada profilaksi rutin değil.",
+      "Kötüleşen hastada (antikoagülana rağmen) endovasküler tedavi; herniasyon riskinde dekompresif kraniektomi.",
+      "Steroid önerilmez (malignite veya inflamatuvar neden yoksa)."
+     ],
+     "refs": [
+      "cvt24",
+      "esocvt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Serebral venöz trombozda venöz enfarkt içindeki kanama antikoagülasyonla genellikle kötüleşmez; çünkü asıl sorun venöz çıkışın tıkanmasıdır ve antikoagülasyon pıhtının büyümesini durdurur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Genç kadın + baş ağrısı + nöbet veya papilödem.",
+      "BT çoğu zaman normal: venografi.",
+      "Kanama olsa da antikoagülasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık tutulan sinüsler: superior sagital ve transvers sinüs.",
+      "Boş delta işareti: kontrastlı BT'de superior sagital sinüste dolum defekti.",
+      "Gebelik ve lohusalık (özellikle 3. trimester ve doğum sonrası ilk haftalar) önemli risk dönemidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Lohusada yeni baş ağrısını 'epidural sonrası baş ağrısı' saymadan önce pozisyonel olup olmadığını ve nörolojik bulguları sor; SVT ve preeklampsiyi düşün.",
+      "Kontraseptif kullanan, giderek artan baş ağrılı ve papilödemli hastada BT venografi iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "29 yaşında kadın, oral kontraseptif kullanıyor, 5 gündür artan baş ağrısı, bugün jeneralize nöbet. BT'de sol parietal küçük kanamalı lezyon.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Venöz enfarkt şüphesi: BT veya MR venografi (sagital-transvers sinüs trombozu). Kanamaya rağmen DMAH, nöbet tedavisi, kontraseptifi kes, nöroloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cvt24",
+   "title": "Diagnosis and management of cerebral venous thrombosis: a scientific statement from the American Heart Association",
+   "authors": "Saposnik G, et al.",
+   "journal": "Stroke. 2024;55(3):e77-e90",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Saposnik+diagnosis+management+cerebral+venous+thrombosis+scientific+statement+2024"
+  },
+  {
+   "id": "esocvt",
+   "title": "European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis",
+   "authors": "Ferro JM, et al.",
+   "journal": "Eur J Neurol. 2017;24(10):1203-1213",
+   "year": 2017,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ferro+European+Stroke+Organization+guideline+cerebral+venous+thrombosis+2017"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Cerebral venous thrombosis: Treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cerebral%20venous%20thrombosis%20treatment"
+  }
+ ]
+}

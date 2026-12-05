@@ -1,0 +1,229 @@
+{
+ "id": "deliryum",
+ "title": "Deliryum",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "NICE CG103 + 4AT",
+ "summary": [
+  "Deliryum: akut başlayan, dalgalanan dikkat ve bilinç bozukluğu; bir hastalığın belirtisidir, tanı değil.",
+  "Acildeki yaşlı hastaların yaklaşık %10'unda vardır ve çoğu fark edilmez (özellikle hipoaktif tip).",
+  "4AT hızlı tarama testidir: ≥ 4 puan deliryum olasılığını gösterir.",
+  "Altta yatan nedeni ara: enfeksiyon, ilaç, metabolik bozukluk, idrar retansiyonu, kabızlık, ağrı, hipoksi, yoksunluk.",
+  "İlaç dışı önlemler esastır; antipsikotik yalnız hasta veya çevre için tehlike ya da ağır sıkıntı varsa, en düşük dozda ve kısa süre."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tarama: 4AT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "4at",
+     "title": "4AT",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Uyanıklık belirgin anormal (aşırı uykulu veya ajite)",
+       "points": 4
+      },
+      {
+       "label": "AMT4 (yaş, doğum tarihi, yer, yıl): 1 hata",
+       "points": 1
+      },
+      {
+       "label": "AMT4: ≥ 2 hata veya test yapılamıyor",
+       "points": 2
+      },
+      {
+       "label": "Dikkat (ayları sondan başa): < 7 ay doğru söylüyor",
+       "points": 1
+      },
+      {
+       "label": "Dikkat: başlayamıyor veya test yapılamıyor",
+       "points": 2
+      },
+      {
+       "label": "Akut değişiklik veya dalgalanan seyir",
+       "points": 4
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Deliryum veya ağır bilişsel bozukluk olasılığı düşük",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 3,
+       "label": "Bilişsel bozukluk olası; deliryum dışlanmadı",
+       "level": "mid"
+      },
+      {
+       "min": 4,
+       "max": 12,
+       "label": "Deliryum olası; nedenini araştır",
+       "level": "high"
+      }
+     ],
+     "note": "AMT4 ve dikkat maddelerinin her birinden yalnız birini seç. 4AT eğitimsiz uygulanabilir ve yaklaşık 2 dakika sürer."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Özellik"
+     ],
+     "rows": [
+      [
+       "Hiperaktif",
+       "Ajitasyon, huzursuzluk, halüsinasyon; kolay fark edilir"
+      ],
+      [
+       "Hipoaktif",
+       "Uykulu, sessiz, içe kapanık; en sık ve en sık atlanan, prognozu daha kötü"
+      ],
+      [
+       "Mikst",
+       "İkisi arasında dalgalanma"
+      ]
+     ],
+     "refs": [
+      "nicecg103"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Neden ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Enfeksiyon (idrar yolu, pnömoni), ilaçlar (antikolinerjik, benzodiazepin, opioid, steroid, polifarmasi), elektrolit (Na, Ca), glukoz, hipoksi, hiperkapni, idrar retansiyonu, fekalom, ağrı, alkol veya benzodiazepin yoksunluğu, inme, subdural hematom, MI.",
+      "Tetkik: glukoz, tam kan, elektrolit (Ca dahil), böbrek ve karaciğer fonksiyonu, idrar, kan gazı, EKG, mesane ultrasonu; seçilmiş hastada BT, LP.",
+      "İlaç dışı: aile ve tanıdık eşyalar, gözlük ve işitme cihazı, gün ışığı ve saat, uyku düzeni, hidrasyon, mobilizasyon, fiziksel kısıtlamadan kaçın.",
+      "İlaç (gerekirse): haloperidol 0,5-1 mg PO/IM, en çok 5 mg/gün [T]; Parkinson veya Lewy cisimcikli demansta haloperidol yerine düşük doz ketiapin.",
+      "Benzodiazepin yalnız alkol veya benzodiazepin yoksunluğunda."
+     ],
+     "refs": [
+      "nicecg103"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Deliryum geçiren yaşlı hastada sonraki yıllarda demans gelişme riski belirgin artar; deliryum beyin için bir 'stres testi' gibidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "4AT ≥ 4: deliryum.",
+      "Hipoaktif tip sık ve atlanır.",
+      "Nedeni bul.",
+      "Antipsikotik son çare, benzodiazepin yoksunluk dışında yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Deliryumun temel özelliği dikkat bozukluğudur; demansta dikkat erken dönemde korunur.",
+      "Demans yavaş, deliryum akut başlar ve dalgalanır.",
+      "Antikolinerjik yük deliryumun en önemli ilaç nedenidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yakınına 'her zamanki haline göre farklı mı?' diye sor; bu soru 4AT'nin en önemli maddesini yanıtlar.",
+      "Ajite yaşlıda önce mesaneyi ultrasonla kontrol et; retansiyon sık ve kolay tedavi edilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "84 yaşında kadın, 2 gündür uykulu ve az konuşuyor. Ateş yok. Ayları geriye sayamıyor, yılı bilemiyor. Yeni başlanan oksibutinin.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Hipoaktif deliryum (4AT: 2 + 2 + 4 = 8). Antikolinerjik ilacı kes, idrar ve elektrolitleri kontrol et, mesane ultrasonu, ilaç dışı önlemler."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nicecg103",
+   "title": "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103, 2023 güncellemesi)",
+   "authors": "NICE",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.nice.org.uk/guidance/cg103"
+  },
+  {
+   "id": "4at",
+   "title": "4AT: rapid clinical test for delirium",
+   "authors": "MacLullich A, et al.",
+   "journal": "the4at.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.the4at.com/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnosis of delirium and confusional states",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=delirium%20diagnosis%20older%20adults"
+  }
+ ]
+}

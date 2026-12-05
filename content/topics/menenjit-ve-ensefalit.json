@@ -1,0 +1,246 @@
+{
+ "id": "menenjit-ve-ensefalit",
+ "title": "Menenjit ve ensefalit",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESCMID 2016 bakteriyel menenjit + İngiliz ensefalit kılavuzu",
+ "summary": [
+  "Ateş, ense sertliği ve bilinç değişikliği üçlüsü hastaların azında birlikte görülür; baş ağrısı en sık belirtidir.",
+  "Antibiyotiği geciktirme: kan kültürü al, BT veya LP için bekleme gerekiyorsa önce antibiyotik ve deksametazon.",
+  "Ampirik: seftriakson 2 g IV 12 saatte bir ± vankomisin (dirençli pnömokok riski) + ampisilin 2 g IV 4 saatte bir (> 50 yaş, immünsüpresyon, gebelik, alkolizm: Listeria).",
+  "Deksametazon 10 mg IV 6 saatte bir, 4 gün; ilk antibiyotikten hemen önce veya birlikte.",
+  "Ensefalit (davranış değişikliği, nöbet, fokal bulgu) şüphesinde asiklovir 10 mg/kg IV 8 saatte bir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LP öncesi BT gerektirenler (ESCMID): fokal nörolojik bulgu (kraniyal sinir felçleri hariç), yeni nöbet, GKS < 10, ağır immünsüpresyon. Bunlar yoksa BT beklemeden LP.",
+      "Kan kültürü (2 set), laktat, CRP, prokalsitonin; döküntü varsa meningokoksemi.",
+      "Antibiyotik LP öncesi verilse bile BOS kültürü 2-4 saat, PCR ve hücre sayımı daha uzun süre bilgi verir."
+     ],
+     "refs": [
+      "escmidmen"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "BOS",
+      "Bakteriyel",
+      "Viral",
+      "Tüberküloz / mantar"
+     ],
+     "rows": [
+      [
+       "Açılış basıncı",
+       "Yüksek",
+       "Normal veya hafif yüksek",
+       "Yüksek"
+      ],
+      [
+       "Hücre",
+       "Yüzlerce-binlerce, nötrofil",
+       "< 500-1000, lenfosit",
+       "Yüzlerce, lenfosit"
+      ],
+      [
+       "Protein",
+       "Yüksek (> 1 g/L)",
+       "Normal veya hafif yüksek",
+       "Yüksek"
+      ],
+      [
+       "Glukoz (BOS/serum)",
+       "< 0,4",
+       "Normal (> 0,6)",
+       "Düşük"
+      ],
+      [
+       "Laktat",
+       "> 3,5 mmol/L",
+       "Normal",
+       "Yüksek olabilir"
+      ]
+     ],
+     "refs": [
+      "escmidmen"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Ampirik tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Ampirik tedavi"
+     ],
+     "rows": [
+      [
+       "Erişkin < 50 yaş, immünkompetan",
+       "Seftriakson 2 g 12 saatte bir (+ vankomisin 15-20 mg/kg, dirençli pnömokok bölgelerinde)"
+      ],
+      [
+       "> 50 yaş, immünsüpresyon, gebelik, alkolizm",
+       "Yukarıdakine ek ampisilin 2 g 4 saatte bir"
+      ],
+      [
+       "Nozokomiyal, şant, kafa travması/cerrahi sonrası",
+       "Vankomisin + meropenem 2 g 8 saatte bir (veya sefepim, seftazidim)"
+      ],
+      [
+       "Beta-laktam anafilaksisi",
+       "Vankomisin + moksifloksasin; Listeria için TMP-SMX [T]"
+      ],
+      [
+       "Ensefalit şüphesi",
+       "Ek olarak asiklovir 10 mg/kg 8 saatte bir"
+      ]
+     ],
+     "refs": [
+      "escmidmen",
+      "ensef12"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Deksametazon pnömokok menenjitinde mortaliteyi azaltır; Listeria kesinleşirse kesilebilir.",
+      "Meningokok temaslılarına profilaksi: siprofloksasin 500 mg PO tek doz (erişkin) veya seftriakson 250 mg IM (gebelik ve çocuk: 125 mg < 15 yaş) veya rifampisin; acilde damlacık izolasyonu ve halk sağlığına bildirim.",
+      "HSV ensefaliti: MR temporal lob, BOS HSV PCR (ilk 72 saatte negatif olabilir; şüphe sürerse tekrarla), EEG."
+     ],
+     "refs": [
+      "escmidmen",
+      "ensef12"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kernig ve Brudzinski bulgularının duyarlılığı çok düşüktür (%5-10); negatif olmaları menenjiti dışlamaz."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Jolt accentuation' (başı saniyede 2-3 kez yatay sallayınca ağrının artması) bir zamanlar çok duyarlı kabul edildi, sonraki çalışmalar bu duyarlılığı doğrulamadı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Antibiyotiği geciktirme.",
+      "Seftriakson 2 g x 2 + vankomisin ± ampisilin.",
+      "Deksametazon antibiyotikle birlikte.",
+      "Ensefalitte asiklovir.",
+      "Temaslılara profilaksi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Listeria sefalosporinlere doğal dirençlidir; ampisilin gerekir.",
+      "Pnömokok menenjitinde deksametazon işitme kaybını ve mortaliteyi azaltır.",
+      "HSV ensefaliti en sık temporal lobu tutar.",
+      "Waterhouse-Friderichsen: meningokoksemide adrenal kanama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Peteşiyal döküntülü ateşli hastada antibiyotiği triyajda başlat; dakikalar önemli.",
+      "BT için hasta götürülmeden önce kan kültürü al ve ilk dozları ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "72 yaşında, ateş, konfüzyon, ense sertliği; GKS 12, fokal bulgu yok.",
+     "question": "Ampirik tedavi?",
+     "answer": "Kan kültürü sonrası deksametazon 10 mg + seftriakson 2 g + vankomisin + ampisilin 2 g IV (yaş > 50: Listeria); fokal bulgu yok ve GKS ≥ 10: BT beklemeden LP."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "escmidmen",
+   "title": "ESCMID guideline: diagnosis and treatment of acute bacterial meningitis",
+   "authors": "van de Beek D, et al.",
+   "journal": "Clin Microbiol Infect. 2016;22 Suppl 3:S37-S62",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=van+de+Beek+ESCMID+guideline+acute+bacterial+meningitis+2016"
+  },
+  {
+   "id": "ensef12",
+   "title": "Management of suspected viral encephalitis in adults: Association of British Neurologists and British Infection Association national guidelines",
+   "authors": "Solomon T, et al.",
+   "journal": "J Infect. 2012;64(4):347-373",
+   "year": 2012,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Solomon+management+suspected+viral+encephalitis+adults+British+national+guidelines+2012"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial therapy and prognosis of community-acquired bacterial meningitis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=bacterial%20meningitis%20adults%20initial%20therapy"
+  }
+ ]
+}

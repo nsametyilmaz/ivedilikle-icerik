@@ -1,0 +1,190 @@
+{
+ "id": "ilk-nobet",
+ "title": "İlk nöbet",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP nöbet klinik politikası",
+ "summary": [
+  "Önce bunun gerçekten nöbet olup olmadığını belirle: senkop, psikojenik nöbet ve konvülzif senkop taklit eder.",
+  "Provoke (glukoz, sodyum, alkol yoksunluğu, ilaç, travma, enfeksiyon) ve provoke olmayan nöbeti ayır.",
+  "Tetkik: glukoz, sodyum, gebelik testi; nörolojik olarak tam düzelen erişkinde diğer laboratuvarlar seçici.",
+  "Nörolojik muayenesi normale dönen ilk provoke olmayan nöbette acilde antiepileptik başlamak gerekmez (nöroloji kararı).",
+  "Araç kullanma, yüzme, yüksekte çalışma konusunda uyar."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Nöbet mi, senkop mu?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Nöbet",
+      "Senkop",
+      "Psikojenik"
+     ],
+     "rows": [
+      [
+       "Tetikleyici",
+       "Genellikle yok",
+       "Ayakta durma, ağrı, sıcak",
+       "Duygusal stres"
+      ],
+      [
+       "Süre",
+       "1-2 dakika",
+       "Saniyeler",
+       "Uzun, dalgalı"
+      ],
+      [
+       "Gözler",
+       "Açık",
+       "Kapanabilir",
+       "Sıkıca kapalı"
+      ],
+      [
+       "Dil ısırığı",
+       "Yan tarafta",
+       "Nadir",
+       "Uçta"
+      ],
+      [
+       "Sonrası",
+       "Postiktal konfüzyon",
+       "Hızlı düzelme",
+       "Değişken"
+      ]
+     ],
+     "refs": [
+      "acepsz24"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Senkop sırasında kısa süreli kas seğirmeleri (konvülzif senkop) sıktır; tek başına nöbet göstergesi değildir."
+    }
+   ]
+  },
+  {
+   "key": "yonetim",
+   "title": "Değerlendirme ve taburculuk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Glukoz, sodyum ve doğurganlık çağındaki kadında gebelik testi.",
+      "Görüntüleme: ilk nöbette beyin BT (travma, antikoagülan, fokal bulgu, kalıcı bilinç değişikliği, bağışıklık baskılanması, > 40 yaş varsa acil); tam düzelen hastada MR ayaktan yapılabilir.",
+      "EKG: uzun QT, Brugada gibi nöbeti taklit eden aritmilere bak.",
+      "Ateş veya meningeal bulgu: LP.",
+      "Normale dönen hasta yatış gerektirmez; nöroloji polikliniği ve EEG ayarlanır.",
+      "Epilepsi hastasında tetikleyici: ilaç uyumsuzluğu, uykusuzluk, alkol, enfeksiyon, ilaç etkileşimi. Kesilmiş ilacı yeniden başlat; levetirasetam yükleme düşünülebilir."
+     ],
+     "refs": [
+      "acepsz24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk provoke olmayan nöbetten sonra 2 yıllık tekrar riski yaklaşık %30-40; tedavi bu riski azaltır ama uzun dönem remisyon oranını değiştirmez."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Glukoz, sodyum, gebelik testi.",
+      "Tam düzelen hastada acil AED şart değil.",
+      "Sürüş kısıtlaması anlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Yan dil ısırığı nöbet için oldukça özgüldür.",
+      "Alkol yoksunluk nöbetleri genellikle son içkiden 6-48 saat sonra.",
+      "Hiponatremi, hipoglisemi, hipokalsemi provoke nöbet nedenleridir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Nöbeti gören kişiyi bul ve videosu varsa izle; tanının en değerli parçası tanık öyküsüdür.",
+      "Taburcu ederken 'tek başına yüzme, banyoda küvet yerine duş, ateşle yemek yapma' gibi somut güvenlik önerileri ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında erkek, uykusuz bir gece sonrası jeneralize nöbet, 2 dakika. Acilde bilinci tam, muayene normal; glukoz ve sodyum normal, BT normal.",
+     "question": "Yaklaşım?",
+     "answer": "İlk provoke olmayan nöbet (uykusuzluk tetikleyici). Antiepileptik başlamadan nöroloji polikliniği, EEG ve MR; araç kullanmaması ve uyku düzeni konusunda bilgilendir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepsz24",
+   "title": "Clinical policy: critical issues in the management of adult patients presenting to the emergency department with seizures",
+   "authors": "ACEP Clinical Policies Subcommittee",
+   "journal": "Ann Emerg Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+seizures+adult+emergency+department+2024"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation and management of the first seizure in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=first%20seizure%20adults"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "bas-agrisi-yaklasimi",
+ "title": "Baş ağrısı yaklaşımı",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACEP 2019 akut baş ağrısı klinik politikası",
+ "summary": [
+  "Acildeki baş ağrılarının çoğu primer (migren, gerilim tipi); amaç tehlikeli sekonder nedenleri kaçırmamak.",
+  "Kırmızı bayraklar (SNOOP): sistemik belirti, nörolojik bulgu, ani başlangıç, 50 yaş üstünde yeni başlangıç, örüntü değişikliği, pozisyonel, gebelik, bağışıklık baskılanması.",
+  "Gök gürültüsü baş ağrısı: SAK, reversibl serebral vazokonstriksiyon sendromu (RCVS), diseksiyon, serebral venöz tromboz, hipofiz apopleksisi.",
+  "Ağrının tedaviye yanıt vermesi ciddi nedeni dışlamaz.",
+  "Opioidlerden kaçın: yeniden başvuruyu artırır, ilaç aşırı kullanım baş ağrısına yol açar."
+ ],
+ "sections": [
+  {
+   "key": "kirmizi",
+   "title": "Kırmızı bayraklar ve olası nedenler",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Düşün"
+     ],
+     "rows": [
+      [
+       "Ani başlangıç, saniyeler içinde zirve",
+       "SAK, RCVS, diseksiyon, hipofiz apopleksisi, SVT"
+      ],
+      [
+       "Ateş, ense sertliği, döküntü",
+       "Menenjit, ensefalit"
+      ],
+      [
+       "Fokal defisit, nöbet, bilinç değişikliği",
+       "Kanama, tümör, apse, SVT"
+      ],
+      [
+       "> 50 yaş, yeni başlangıç, çene kladikasyonu, temporal hassasiyet",
+       "Dev hücreli arterit (sedimentasyon, CRP; görme kaybını önlemek için steroid)"
+      ],
+      [
+       "Göz ağrısı, kırmızı göz, halolar, bulanık görme",
+       "Akut açı kapanması glokomu"
+      ],
+      [
+       "Gebelik veya lohusalık",
+       "Preeklampsi, SVT, PRES, RCVS, hipofiz apopleksisi"
+      ],
+      [
+       "Ev halkında aynı anda baş ağrısı, kışın, sobayla",
+       "Karbonmonoksit zehirlenmesi"
+      ],
+      [
+       "Pozisyonel (yatınca artan / ayakta artan)",
+       "İntrakraniyal basınç artışı / spontan intrakraniyal hipotansiyon"
+      ],
+      [
+       "Bağışıklık baskılanması, kanser",
+       "Fırsatçı enfeksiyon, metastaz"
+      ],
+      [
+       "Boyun ağrısı + Horner veya travma sonrası",
+       "Karotis veya vertebral diseksiyon"
+      ]
+     ],
+     "refs": [
+      "acepha19"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Görüntüleme gerekmeyenler: tipik primer baş ağrısı öyküsü ve normal nörolojik muayene.",
+      "Kontrastsız BT: ani başlangıç, nörolojik bulgu, bağışıklık baskılanması, antikoagülan kullanımı, > 50 yaşta yeni ağrı, travma.",
+      "Vasküler nedenden şüphede BT anjiyo veya BT venografi; papilödemde LP öncesi görüntüleme."
+     ],
+     "refs": [
+      "acepha19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acilde ağrı tedavisi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Metoklopramid",
+       "10 mg IV (15 dakikada)",
+       "Akatiziye dikkat"
+      ],
+      [
+       "Ketorolak veya deksketoprofen",
+       "Ketorolak 15-30 mg IV/IM",
+       "Böbrek ve GİS riski"
+      ],
+      [
+       "Parasetamol",
+       "1 g IV/PO",
+       "Gebelikte güvenli"
+      ],
+      [
+       "Deksametazon",
+       "10 mg IV",
+       "Migrende 72 saatlik tekrarı azaltır"
+      ],
+      [
+       "Büyük oksipital sinir bloğu",
+       "Bupivakain %0,5 2-3 mL",
+       "Migren ve küme baş ağrısında"
+      ],
+      [
+       "Küme baş ağrısı",
+       "%100 oksijen 12-15 L/dk rezervuarlı maske, 15 dakika; sumatriptan 6 mg SC",
+       ""
+      ]
+     ],
+     "refs": [
+      "ahsed16",
+      "acepha19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karbonmonoksit zehirlenmesi kışın 'grip' veya 'migren' tanısı alan hastalar arasında gizlenir; aynı evden birden fazla kişinin baş ağrısıyla gelmesi en önemli ipucudur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kırmızı bayrak yoksa görüntüleme yok.",
+      "Ani başlangıç: SAK yolağı.",
+      "Tedaviye yanıt ciddi nedeni dışlamaz.",
+      "Opioid yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "> 50 yaşta yeni baş ağrısı + yüksek sedimentasyon: dev hücreli arterit, steroidi biyopsiyi beklemeden başla.",
+      "İdiyopatik intrakraniyal hipertansiyon: genç obez kadın, papilödem, açılış basıncı > 25 cmH2O.",
+      "Post-LP baş ağrısı ayağa kalkınca artar; tedavide kafein, epidural kan yaması."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Her baş ağrılı hastada fundoskopi yapmaya çalış; papilödem görüntüleme ve LP kararını değiştirir.",
+      "Taburcu ederken hangi belirtilerde geri gelmesi gerektiğini (ateş, nörolojik bulgu, en şiddetli ağrı) yazılı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında kadın, 3 haftadır sağ şakak ağrısı, çiğnerken çene ağrısı, son gün sağ gözde bulanık görme. Sedimentasyon 92.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Dev hücreli arterit, görme tehdidi var: hemen yüksek doz steroid (görme kaybında IV metilprednizolon 500-1000 mg), göz ve romatoloji konsültasyonu, temporal arter biyopsisi veya ultrasonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acepha19",
+   "title": "Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with acute headache",
+   "authors": "Godwin SA, et al.",
+   "journal": "Ann Emerg Med. 2019;74(4):e41-e74",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+acute+headache+Godwin+2019"
+  },
+  {
+   "id": "ahsed16",
+   "title": "Management of adults with acute migraine in the emergency department: the American Headache Society evidence assessment of parenteral pharmacotherapies",
+   "authors": "Orr SL, et al.",
+   "journal": "Headache. 2016;56(6):911-940",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Orr+management+adults+acute+migraine+emergency+department+American+Headache+Society+2016"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of headache in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=headache%20evaluation%20adults%20emergency"
+  }
+ ]
+}

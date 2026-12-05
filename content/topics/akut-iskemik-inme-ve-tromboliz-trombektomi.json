@@ -1,0 +1,353 @@
+{
+ "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
+ "title": "Akut iskemik inme ve tromboliz/trombektomi",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA/ASA 2026 akut iskemik inme kılavuzu",
+ "summary": [
+  "Son görülme sağlıklı zamanı (SGS) belirle: tromboliz ve trombektomi kararları buna bağlıdır.",
+  "Kapıdan iğneye hedef ≤ 60 dakika (ideal ≤ 45): glukozu ölç, BT/BT anjiyo, koagülasyonu bekleme (antikoagülan öyküsü yoksa).",
+  "Engelleyici defisitte ilk 4,5 saatte tenekteplaz (0,25 mg/kg, en çok 25 mg, tek bolus) veya alteplaz (0,9 mg/kg, en çok 90 mg) verilir.",
+  "Büyük damar tıkanıklığında trombektomi standarttır: ön dolaşımda 24 saate kadar seçilmiş hastada, baziler tıkanıklıkta NIHSS ≥ 10 ise 24 saate kadar.",
+  "Engelleyici olmayan hafif inmede tromboliz yerine ikili antiagregan tedavi (aspirin + klopidogrel, 21 gün)."
+ ],
+ "sections": [
+  {
+   "key": "ilk",
+   "title": "İlk değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Kod inme",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Ani fokal nörolojik defisit (BE-FAST)"
+      },
+      {
+       "kind": "step",
+       "text": "ABC, glukoz (hipoglisemi taklitçidir), SGS saati, NIHSS"
+      },
+      {
+       "kind": "step",
+       "text": "Kontrastsız BT + BT anjiyo (baş-boyun); gerekiyorsa perfüzyon veya MR"
+      },
+      {
+       "kind": "decision",
+       "text": "Kanama var mı?",
+       "yes": "İntraserebral kanama veya SAK yolağı",
+       "no": "İskemik inme"
+      },
+      {
+       "kind": "decision",
+       "text": "SGS ≤ 4,5 saat ve engelleyici defisit?",
+       "yes": "Kontrendikasyon yoksa IV tromboliz",
+       "no": "Uzamış pencere: görüntülemeyle seçim (DWI-FLAIR veya perfüzyon uyumsuzluğu)"
+      },
+      {
+       "kind": "decision",
+       "text": "Büyük damar tıkanıklığı?",
+       "yes": "Trombektomi merkezine (tromboliz gecikmeden, eş zamanlı)",
+       "no": "İnme ünitesi"
+      },
+      {
+       "kind": "end",
+       "text": "Yutma testi yapılana kadar ağızdan bir şey verme"
+      }
+     ],
+     "refs": [
+      "ais26"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "BE-FAST: denge (Balance), göz (Eyes), yüz (Face), kol (Arm), konuşma (Speech), zaman (Time).",
+      "Taklitçiler: hipoglisemi, nöbet sonrası Todd paralizisi, migren aurası, konversiyon, ensefalopati, tümör, subdural hematom.",
+      "Antikoagülan kullanmayan hastada trombosit ve INR sonucunu beklemek tromboliz gecikmesine yol açmamalıdır."
+     ],
+     "refs": [
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tromboliz",
+   "title": "IV tromboliz",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ivt",
+     "title": "Tromboliz dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Tenekteplaz (0,25 mg/kg, en çok 25 mg), tek bolus",
+       "expr": "min(0.25*kg, 25)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Alteplaz toplam (0,9 mg/kg, en çok 90 mg)",
+       "expr": "min(0.9*kg, 90)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Alteplaz bolus (%10, 1 dakikada)",
+       "expr": "min(0.9*kg, 90)*0.1",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Alteplaz infüzyon (%90, 60 dakikada)",
+       "expr": "min(0.9*kg, 90)*0.9",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Tenekteplazın inme dozu (0,25 mg/kg) miyokard enfarktüsündeki dozdan farklıdır; karıştırma."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Başlıca kontrendikasyonlar (özet)",
+      ""
+     ],
+     "rows": [
+      [
+       "Görüntüleme",
+       "İntrakraniyal kanama; geniş, belirgin hipodansite"
+      ],
+      [
+       "Öykü",
+       "Son 3 ayda ağır kafa travması veya iskemik inme; geçirilmiş intrakraniyal kanama; intrakraniyal tümör (intraaksiyel); son 21 günde GİS kanaması"
+      ],
+      [
+       "Koagülasyon",
+       "Trombosit < 100.000, INR > 1,7, son 48 saatte DOAK (düzey bilinmiyorsa), terapötik dozda DMAH son 24 saat"
+      ],
+      [
+       "Tansiyon",
+       "Düşürülemeyen > 185/110 mmHg"
+      ],
+      [
+       "Diğer",
+       "Enfektif endokardit, aort diseksiyonu, glukoz < 50 mg/dL (düzeltildikten sonra yeniden değerlendir)"
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "esoivt21"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tansiyon tromboliz öncesi < 185/110, sonraki 24 saat < 180/105 mmHg (labetalol, nikardipin veya klevidipin).",
+      "Tromboliz sonrası 24 saat antitrombotik verme; 24. saatte kontrol BT.",
+      "Ani nörolojik kötüleşme, baş ağrısı, kusma: infüzyonu durdur, acil BT, fibrinojen ve kan grubu; kriyopresipitat ve traneksamik asit.",
+      "Orolingual anjiyoödem (özellikle ACE inhibitörü kullananlarda): infüzyonu durdur, antihistaminik ve steroid, gerekirse adrenalin, havayolu.",
+      "Uzamış pencere (uyanma inmesi veya 4,5-9 saat): MR'da DWI-FLAIR uyumsuzluğu veya perfüzyonda kurtarılabilir doku varsa tromboliz düşünülebilir."
+     ],
+     "refs": [
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "trombektomi",
+   "title": "Mekanik trombektomi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yaklaşım (AHA/ASA 2026)"
+     ],
+     "rows": [
+      [
+       "İç karotis veya M1 tıkanıklığı, ilk 6 saat",
+       "Trombektomi (standart)"
+      ],
+      [
+       "6-24 saat",
+       "Görüntülemeyle seçilmiş hastada trombektomi"
+      ],
+      [
+       "Geniş enfarkt çekirdeği (düşük ASPECTS)",
+       "Görüntülemeye göre seçilmiş hastalarda yarar gösterildi"
+      ],
+      [
+       "Baziler arter tıkanıklığı, NIHSS ≥ 10, ≤ 24 saat",
+       "Trombektomi (güçlü öneri)"
+      ]
+     ],
+     "refs": [
+      "ais26"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Trombektomi adayı hastada tromboliz trombektomiyi bekletmez; trombektomi yapılamayan merkezde tromboliz başlatılır ve hasta 'drip and ship' ile sevk edilir.",
+     "refs": [
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "genel",
+   "title": "Genel bakım",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tromboliz almayan hastada tansiyon ≤ 220/120 ise ilk 48-72 saatte düşürme (aort diseksiyonu, akut koroner sendrom veya kalp yetmezliği yoksa).",
+      "Reperfüzyon sonrası sistolik < 140 mmHg'ye yoğun düşürme önerilmez (zarar sinyali).",
+      "Glukoz 140-180 mg/dL; < 60 düzelt; yoğun glukoz kontrolü (80-130) önerilmez.",
+      "Ateşi düşür, normoksi (SpO2 > %94), yutma değerlendirmesi, erken mobilizasyon (ilk 24 saatte çok yoğun değil).",
+      "Tromboliz almayan hastada aspirin 160-325 mg ilk 24-48 saatte; hafif inme (NIHSS ≤ 3, engelleyici değil) veya yüksek riskli TİA'da aspirin + klopidogrel (yükleme 300-600 mg) 21 gün."
+     ],
+     "refs": [
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tenekteplaz tek bolus olduğu için infüzyon pompası, ikinci damar yolu ve 'bolus sonrası infüzyonun unutulması' sorunlarını ortadan kaldırır; trombektomi merkezine sevkte de pratiktir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Trombektomi çalışmalarında tedavi edilmesi gereken hasta sayısı yaklaşık 2,6 kişi; tıp tarihindeki en etkili tedavilerden biri."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "SGS saati her şeyi belirler.",
+      "Kapıdan iğneye ≤ 60 dk.",
+      "Tenekteplaz 0,25 mg/kg (en çok 25), alteplaz 0,9 mg/kg (en çok 90).",
+      "Tromboliz öncesi < 185/110, sonra < 180/105.",
+      "LVO = trombektomi; baziler 24 saate kadar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tromboliz öncesi zorunlu tek laboratuvar testi glukozdur (antikoagülan öyküsü yoksa).",
+      "Orolingual anjiyoödem ACE inhibitörü kullananlarda daha sık.",
+      "Engelleyici olmayan hafif inmede tromboliz yararsız; ikili antiagregan tercih edilir.",
+      "Tromboliz sonrası 24 saat antitrombotik verilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Engelleyici defisiti 'günlük yaşamı veya işini yapmasını engeller mi?' diye sor; NIHSS düşük olsa da afazi veya hemianopsi engelleyicidir.",
+      "Hastanın SGS saatini doğrulamak için tanıkla telefonla konuş ve son mesaj, arama saatini kontrol et.",
+      "Tromboliz kararını aileye zamanında, kısa ve net anlat; yazılı onam beklemek tedaviyi geciktirmemelidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında, 80 kg, 1 saat önce başlayan sağ hemiparezi ve afazi; NIHSS 14, KB 196/104, glukoz 132. BT'de kanama yok, BT anjiyoda sol M1 tıkanıklığı.",
+     "question": "Tedavi?",
+     "answer": "Labetalol ile KB < 185/110; tenekteplaz 20 mg tek bolus (veya alteplaz 72 mg: 7,2 mg bolus + 64,8 mg 60 dakikada); tromboliz trombektomiyi geciktirmeden trombektomi merkezine."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ais26",
+   "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA)",
+   "authors": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 26 Ocak 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000513"
+  },
+  {
+   "id": "esoivt21",
+   "title": "European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke",
+   "authors": "Berge E, et al.",
+   "journal": "Eur Stroke J. 2021;6(1):I-LXII",
+   "year": 2021,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berge+ESO+guidelines+intravenous+thrombolysis+acute+ischaemic+stroke+2021"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial assessment and management of acute stroke",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20ischemic%20stroke%20initial%20assessment"
+  }
+ ]
+}

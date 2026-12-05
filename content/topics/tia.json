@@ -1,0 +1,245 @@
+{
+ "id": "tia",
+ "title": "TİA",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA 2023 acilde TİA bildirisi + Kanada TİA skoru",
+ "summary": [
+  "TİA: kalıcı enfarkt olmadan geçici fokal iskemik nörolojik defisit (doku tabanlı tanım; MR'da enfarkt varsa inmedir).",
+  "İnme riski en çok ilk 48 saatte: hızlı değerlendirme ve tedavi riski yaklaşık %80 azaltır.",
+  "Görüntüleme: beyin MR (tercihen) ve baş-boyun damar görüntüleme (BT anjiyo) 24 saat içinde; EKG ve ritim izlemi.",
+  "Yüksek riskli TİA'da (ABCD2 ≥ 4) aspirin + klopidogrel 21 gün.",
+  "ABCD2 tek başına taburculuk kararını vermez; semptomatik karotis darlığı veya AF gibi yüksek risk bulgularına bak."
+ ],
+ "sections": [
+  {
+   "key": "risk",
+   "title": "Risk değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "abcd2",
+     "title": "ABCD2 skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş ≥ 60",
+       "points": 1
+      },
+      {
+       "label": "İlk ölçümde KB ≥ 140/90",
+       "points": 1
+      },
+      {
+       "label": "Tek taraflı güçsüzlük",
+       "points": 2
+      },
+      {
+       "label": "Güçsüzlük olmadan konuşma bozukluğu",
+       "points": 1
+      },
+      {
+       "label": "Süre ≥ 60 dakika",
+       "points": 2
+      },
+      {
+       "label": "Süre 10-59 dakika",
+       "points": 1
+      },
+      {
+       "label": "Diyabet",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 3,
+       "label": "Düşük risk (2 günde inme yaklaşık %1)",
+       "level": "low"
+      },
+      {
+       "min": 4,
+       "max": 5,
+       "label": "Orta risk (yaklaşık %4)",
+       "level": "mid"
+      },
+      {
+       "min": 6,
+       "max": 7,
+       "label": "Yüksek risk (yaklaşık %8)",
+       "level": "high"
+      }
+     ],
+     "note": "Klinik özellik (güçsüzlük veya konuşma) ve süre maddelerinden yalnız birer tane seç. Oranlar türetme çalışmalarından; güncel tedaviyle daha düşüktür."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kanada TİA skoru (13 madde) ABCD2'den daha iyi ayırt eder; görüntüleme ve EKG bulgularını da içerir.",
+      "Çok yüksek risk işaretleri: ipsilateral karotis darlığı ≥ %50, yeni AF, MR'da akut enfarkt, tekrarlayan ataklar (crescendo TİA)."
+     ],
+     "refs": [
+      "tiaed23",
+      "cantia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Acilde TİA",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Geçici fokal defisit, tamamen düzelmiş"
+      },
+      {
+       "kind": "step",
+       "text": "Glukoz, EKG, kan tetkikleri, BT + BT anjiyo (baş-boyun); MR mümkünse"
+      },
+      {
+       "kind": "decision",
+       "text": "Yüksek risk (karotis darlığı, AF, enfarkt, crescendo)?",
+       "yes": "Yatış veya hızlı yol; karotis darlığında 2 hafta içinde revaskülarizasyon; AF'de antikoagülan",
+       "no": "Antiagregan, risk faktörü tedavisi, hızlı TİA kliniği (24-48 saat)"
+      },
+      {
+       "kind": "end",
+       "text": "Taburcu edilen hastaya inme belirtilerini ve 112'yi anlat"
+      }
+     ],
+     "refs": [
+      "tiaed23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "ABCD2 ≥ 4 veya hafif inme: aspirin (yükleme 160-325 mg) + klopidogrel (300-600 mg yükleme, sonra 75 mg), 21 gün, sonra tek antiagregan.",
+      "AF'ye bağlı TİA'da DOAK başlanır (kanama dışlandıktan sonra, genellikle hemen veya 1-2 gün içinde)."
+     ],
+     "refs": [
+      "tiaed23",
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TİA tanımı 'semptomlar 24 saatten kısa sürer' şeklindeydi; MR çağında bu hastaların üçte birinde enfarkt görüldüğü için tanım zamandan dokuya kaydı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "MR'da enfarkt varsa inme.",
+      "İlk 48 saat en riskli.",
+      "ABCD2 ≥ 4: ikili antiagregan 21 gün.",
+      "Damar görüntüleme 24 saat içinde."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Amaurozis fugaks: ipsilateral karotis hastalığının TİA'sıdır.",
+      "Semptomatik karotis darlığı ≥ %70'te (%50-69 seçilmiş) 2 hafta içinde endarterektomi.",
+      "ABCD2: yaş, KB, klinik, süre, diyabet."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İzole baş dönmesi, senkop, konfüzyon veya bilateral görme kaybı genellikle TİA değildir; tanıyı aşırı koyma ama posterior dolaşım belirtilerini kaçırma.",
+      "Taburcu edeceğin hastanın damar görüntülemesinin yapıldığından ve antiagregan reçetesinin yazıldığından emin ol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "64 yaşında diyabetik, 40 dakika süren sağ kolda güçsüzlük, tamamen düzelmiş; KB 152/88. EKG sinüs ritmi.",
+     "question": "Risk ve yaklaşım?",
+     "answer": "ABCD2 = 1 + 1 + 2 + 1 + 1 = 6 (yüksek). BT anjiyo, MR, ritim izlemi; aspirin + klopidogrel yükleme; karotis darlığı varsa erken endarterektomi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tiaed23",
+   "title": "Diagnosis and management of transient ischemic attack in the emergency department: a scientific statement from the AHA",
+   "authors": "Amin HP, et al.",
+   "journal": "Stroke. 2023;54(3):e109-e121",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Amin+diagnosis+management+transient+ischemic+attack+emergency+department+scientific+statement+2023"
+  },
+  {
+   "id": "cantia",
+   "title": "Prospective validation of the Canadian TIA Score and comparison with ABCD2 and ABCD2i for subsequent stroke risk",
+   "authors": "Perry JJ, et al.",
+   "journal": "BMJ. 2021;372:n49",
+   "year": 2021,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perry+prospective+validation+Canadian+TIA+Score+BMJ+2021"
+  },
+  {
+   "id": "ais26",
+   "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA)",
+   "authors": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 26 Ocak 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000513"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "miyastenik-kriz",
+ "title": "Miyastenik kriz",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "MG uluslararası uzlaşı 2020",
+ "summary": [
+  "Miyastenik kriz: miyastenia gravisli hastada solunum kası veya bulber güçsüzlük nedeniyle mekanik ventilasyon gerektiren durum.",
+  "Tetikleyiciler: enfeksiyon, cerrahi, ilaçlar (aminoglikozid, florokinolon, makrolid, magnezyum, beta bloker, immün kontrol noktası inhibitörleri), steroid başlangıcı.",
+  "Solunumu VK ve MİP ile izle: VK < 20 mL/kg, MİP > -20 ile -30 cmH2O (daha zayıf) entübasyon düşündürür.",
+  "Tedavi: IVIG (2 g/kg, 2-5 günde) veya plazmaferez; ardından immünoterapi (steroid).",
+  "Entübasyonda süksinilkolin direnci, non-depolarizan gevşeticilere aşırı duyarlılık: rokuronyumu azaltılmış dozda ver, sugammadeks hazır olsun."
+ ],
+ "sections": [
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Solunum izlemi",
+       "VK, MİP, tek nefeste sayma; boyun fleksiyon güçsüzlüğü diyafram zayıflığıyla ilişkili"
+      ],
+      [
+       "NIV",
+       "Hiperkapni gelişmeden, bulber tutulum ağır değilse BiPAP entübasyonu önleyebilir"
+      ],
+      [
+       "Entübasyon",
+       "Rokuronyum 0,5-0,6 mg/kg [T]; süksinilkolin gerekiyorsa daha yüksek doz (dirençli)"
+      ],
+      [
+       "IVIG",
+       "2 g/kg, 2-5 günde (böbrek, tromboz riski)"
+      ],
+      [
+       "Plazmaferez",
+       "5 seans; daha hızlı etki, kateter gerekir"
+      ],
+      [
+       "Piridostigmin",
+       "Entübe hastada salgıyı artırdığı için genellikle geçici kesilir"
+      ],
+      [
+       "Steroid",
+       "Yüksek doz başlangıçta geçici kötüleşme yapabilir; IVIG/plazmaferezle birlikte başlanır"
+      ]
+     ],
+     "refs": [
+      "mg20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kolinerjik kriz (aşırı piridostigmin): salivasyon, terleme, ishal, miyozis, bradikardi, fasikülasyon; günümüzde nadir.",
+      "Kaçınılacak ilaçlar listesini hastanın dosyasına ekle: aminoglikozidler, florokinolonlar, makrolidler, IV magnezyum, beta blokerler, prokainamid, botulinum toksini."
+     ],
+     "refs": [
+      "mg20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Buz paketi testi: pitozlu göz kapağına 2 dakika buz uygulandığında asetilkolinesteraz aktivitesi azalır ve pitoz düzelir; yatak başı ucuz bir tanı ipucudur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "VK < 20 mL/kg.",
+      "IVIG veya plazmaferez.",
+      "Florokinolon, makrolid, aminoglikozid, magnezyum yok.",
+      "Rokuronyum düşük doz, sugammadeks hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "MG'de güçsüzlük gün içinde ve tekrarlayan kullanımla artar.",
+      "Timoma araştırması (toraks BT) yapılmalı.",
+      "Lambert-Eaton: proksimal güçsüzlük, tekrarla düzelen güç, küçük hücreli akciğer kanseri."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Enfeksiyon nedeniyle başvuran MG hastasına antibiyotik seçerken florokinolon ve makrolidden kaçın; beta-laktam tercih et.",
+      "Hastanın nefes darlığını SpO2 ile değil boyun fleksiyon gücü, konuşma ve tek nefeste sayma ile izle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "MG tanılı 50 yaşında kadın, pnömoni için siprofloksasin başlanmış; 2 gündür nefes darlığı, yutkunma güçlüğü, burundan konuşma. VK 15 mL/kg.",
+     "question": "Yaklaşım?",
+     "answer": "Miyastenik kriz (florokinolon tetikleyici). Entübasyon (rokuronyum azaltılmış doz, sugammadeks hazır), siprofloksasini kes, beta-laktam, IVIG veya plazmaferez, yoğun bakım."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "mg20",
+   "title": "International consensus guidance for management of myasthenia gravis: 2020 update",
+   "authors": "Narayanaswami P, et al.",
+   "journal": "Neurology. 2021;96(3):114-122",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Narayanaswami+international+consensus+guidance+myasthenia+gravis+2020+update"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Myasthenic crisis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=myasthenic%20crisis%20management"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 15,
+ "contentVersion": 16,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -914,109 +914,199 @@
    "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
    "title": "Akut iskemik inme ve tromboliz/trombektomi",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 20,
+   "summary": "Son görülme sağlıklı zamanı (SGS) belirle: tromboliz ve trombektomi kararları buna bağlıdır.",
+   "kind": "topic"
   },
   {
    "id": "tia",
-   "title": "TIA",
+   "title": "TİA",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "TİA: kalıcı enfarkt olmadan geçici fokal iskemik nörolojik defisit (doku tabanlı tanım; MR'da enfarkt varsa inmedir).",
+   "kind": "topic"
   },
   {
    "id": "intraserebral-kanama",
-   "title": "Intraserebral kanama",
+   "title": "İntraserebral kanama",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Hematom ilk saatlerde büyür: tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
+   "kind": "topic"
   },
   {
    "id": "subaraknoid-kanama",
    "title": "Subaraknoid kanama",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 17,
+   "summary": "Ani başlayan, saniyeler içinde en şiddetli hale gelen ('gök gürültüsü') baş ağrısı SAK aksi kanıtlanana kadar.",
+   "kind": "topic"
   },
   {
    "id": "bas-agrisi-yaklasimi",
    "title": "Baş ağrısı yaklaşımı",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Acildeki baş ağrılarının çoğu primer (migren, gerilim tipi); amaç tehlikeli sekonder nedenleri kaçırmamak.",
+   "kind": "topic"
   },
   {
    "id": "migren",
    "title": "Migren",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Migren: 4-72 saat süren, tek taraflı, zonklayıcı, eforla artan ağrı; bulantı veya fotofobi-fonofobi eşlik eder.",
+   "kind": "topic"
   },
   {
    "id": "status-epileptikus",
    "title": "Status epileptikus",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Konvülzif status: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler.",
+   "kind": "topic"
   },
   {
    "id": "ilk-nobet",
-   "title": "Ilk nöbet",
+   "title": "İlk nöbet",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Önce bunun gerçekten nöbet olup olmadığını belirle: senkop, psikojenik nöbet ve konvülzif senkop taklit eder.",
+   "kind": "topic"
   },
   {
    "id": "bilinc-bozuklugu-ve-koma",
    "title": "Bilinç bozukluğu ve koma",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Önce ABC; sonra hemen kapiller glukoz.",
+   "kind": "topic"
   },
   {
    "id": "deliryum",
    "title": "Deliryum",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Deliryum: akut başlayan, dalgalanan dikkat ve bilinç bozukluğu; bir hastalığın belirtisidir, tanı değil.",
+   "kind": "topic"
   },
   {
    "id": "vertigo-hints",
    "title": "Vertigo (HINTS)",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Baş dönmesini tanımlama biçimine (döner, sersemlik) değil zamanlama ve tetikleyiciye göre sınıfla.",
+   "kind": "topic"
   },
   {
    "id": "guillain-barr",
-   "title": "Guillain-Barré",
+   "title": "Guillain-Barré sendromu",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Simetrik, yükselen güçsüzlük ve azalmış veya kaybolmuş refleksler; çoğunlukla enfeksiyon sonrası (Campylobacter, viral).",
+   "kind": "topic"
   },
   {
    "id": "miyastenik-kriz",
    "title": "Miyastenik kriz",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Miyastenik kriz: miyastenia gravisli hastada solunum kası veya bulber güçsüzlük nedeniyle mekanik ventilasyon gerektiren durum.",
+   "kind": "topic"
   },
   {
    "id": "spinal-kord-basisi",
    "title": "Spinal kord basısı",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kanser hastasında yeni veya artan sırt ağrısı, özellikle torakal, gece veya öksürükle artan ağrı: metastatik spinal kord basısını düşün.",
+   "kind": "topic"
   },
   {
    "id": "kauda-ekina",
-   "title": "Kauda ekina",
+   "title": "Kauda ekina sendromu",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Lomber disk hernisi en sık neden; tümör, apse, hematom ve travma da yapabilir.",
+   "kind": "topic"
   },
   {
    "id": "serebral-venoz-tromboz",
    "title": "Serebral venöz tromboz",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Genç hasta, özellikle kadın: baş ağrısı (en sık, giderek artan veya gök gürültüsü), papilödem, nöbet, fokal defisit, bilinç değişikliği.",
+   "kind": "topic"
   },
   {
    "id": "menenjit-ve-ensefalit",
    "title": "Menenjit ve ensefalit",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Ateş, ense sertliği ve bilinç değişikliği üçlüsü hastaların azında birlikte görülür; baş ağrısı en sık belirtidir.",
+   "kind": "topic"
   },
   {
    "id": "bell-paralizisi",
    "title": "Bell paralizisi",
    "chapter": "noroloji",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Akut (72 saat içinde gelişen), tek taraflı, periferik tip yüz felci; alın kası da tutulur.",
+   "kind": "topic"
   },
   {
    "id": "karin-agrisi-yaklasimi",
@@ -3689,6 +3779,132 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-bell-paralizisi-v1",
+   "date": "2026-12-05",
+   "topicId": "bell-paralizisi",
+   "title": "Bell paralizisi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-menenjit-ve-ensefalit-v1",
+   "date": "2026-12-05",
+   "topicId": "menenjit-ve-ensefalit",
+   "title": "Menenjit ve ensefalit eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-serebral-venoz-tromboz-v1",
+   "date": "2026-12-05",
+   "topicId": "serebral-venoz-tromboz",
+   "title": "Serebral venöz tromboz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kauda-ekina-v1",
+   "date": "2026-12-05",
+   "topicId": "kauda-ekina",
+   "title": "Kauda ekina sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-spinal-kord-basisi-v1",
+   "date": "2026-12-05",
+   "topicId": "spinal-kord-basisi",
+   "title": "Spinal kord basısı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-miyastenik-kriz-v1",
+   "date": "2026-12-05",
+   "topicId": "miyastenik-kriz",
+   "title": "Miyastenik kriz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-guillain-barr-v1",
+   "date": "2026-12-05",
+   "topicId": "guillain-barr",
+   "title": "Guillain-Barré sendromu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-vertigo-hints-v1",
+   "date": "2026-12-05",
+   "topicId": "vertigo-hints",
+   "title": "Vertigo (HINTS) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-deliryum-v1",
+   "date": "2026-12-05",
+   "topicId": "deliryum",
+   "title": "Deliryum eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bilinc-bozuklugu-ve-koma-v1",
+   "date": "2026-12-05",
+   "topicId": "bilinc-bozuklugu-ve-koma",
+   "title": "Bilinç bozukluğu ve koma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-ilk-nobet-v1",
+   "date": "2026-12-05",
+   "topicId": "ilk-nobet",
+   "title": "İlk nöbet eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-status-epileptikus-v1",
+   "date": "2026-12-05",
+   "topicId": "status-epileptikus",
+   "title": "Status epileptikus eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-migren-v1",
+   "date": "2026-12-05",
+   "topicId": "migren",
+   "title": "Migren eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bas-agrisi-yaklasimi-v1",
+   "date": "2026-12-05",
+   "topicId": "bas-agrisi-yaklasimi",
+   "title": "Baş ağrısı yaklaşımı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-subaraknoid-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "subaraknoid-kanama",
+   "title": "Subaraknoid kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-intraserebral-kanama-v1",
+   "date": "2026-12-05",
+   "topicId": "intraserebral-kanama",
+   "title": "İntraserebral kanama eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-tia-v1",
+   "date": "2026-12-05",
+   "topicId": "tia",
+   "title": "TİA eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-akut-iskemik-inme-ve-tromboliz-trombektomi-v1",
+   "date": "2026-12-05",
+   "topicId": "akut-iskemik-inme-ve-tromboliz-trombektomi",
+   "title": "Akut iskemik inme ve tromboliz/trombektomi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-ilac-kalsiyum-glukonat-hiperkalemi-v1",
    "date": "2026-12-05",

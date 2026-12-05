@@ -1,0 +1,184 @@
+{
+ "id": "bell-paralizisi",
+ "title": "Bell paralizisi",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AAO-HNS 2013 Bell paralizisi kılavuzu",
+ "summary": [
+  "Akut (72 saat içinde gelişen), tek taraflı, periferik tip yüz felci; alın kası da tutulur.",
+  "Alnın korunması (kaşlarını kaldırabiliyor) santral (inme) yüz felcini düşündürür.",
+  "İlk 72 saatte oral steroid: prednizolon 50 mg/gün 10 gün veya 60 mg/gün 5 gün, sonra 5 günde azaltarak.",
+  "Antiviral tek başına verilmez; steroide eklenmesi seçenek olabilir (ağır felçte).",
+  "Göz koruması: suni gözyaşı, gece merhem ve göz kapatma (kornea hasarı)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Düşün"
+     ],
+     "rows": [
+      [
+       "Alın korunmuş, kol-bacak güçsüzlüğü veya konuşma bozukluğu",
+       "İnme"
+      ],
+      [
+       "Kulakta veziküller, şiddetli kulak ağrısı",
+       "Ramsay Hunt sendromu (VZV): antiviral + steroid"
+      ],
+      [
+       "Kene ısırığı, eritema migrans, iki taraflı tutulum",
+       "Lyme hastalığı"
+      ],
+      [
+       "Yavaş ilerleyen, tekrarlayan, diğer kraniyal sinir tutulumu",
+       "Tümör (parotis, serebellopontin köşe)"
+      ],
+      [
+       "İki taraflı",
+       "GBS, sarkoidoz, Lyme"
+      ],
+      [
+       "Otitis media, kolesteatom",
+       "Otojenik fasiyal paralizi"
+      ]
+     ],
+     "refs": [
+      "bell13"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bell paralizisinde rutin laboratuvar ve görüntüleme gerekmez. Üç ay içinde düzelme yoksa veya atipik özellikler varsa görüntüleme yapılır.",
+     "refs": [
+      "bell13"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Prednizolon 50 mg/gün 10 gün veya 60 mg/gün 5 gün + 5 günde azaltma (ilk 72 saatte başlanırsa yararlı).",
+      "Ağır veya tam felçte steroide ek valasiklovir 1 g 3x1 (7 gün) seçenek olarak eklenebilir.",
+      "Göz: gündüz suni gözyaşı, gece merhem ve bantla göz kapatma; göz ağrısı veya kızarıklıkta göz konsültasyonu.",
+      "Hastaların büyük çoğunluğu 3 ay içinde iyileşir; 3 ayda düzelmeyen hastayı yönlendir."
+     ],
+     "refs": [
+      "bell13"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bell paralizili hastaların yaklaşık %70'i tedavisiz de tamamen iyileşir; steroid bu oranı %80-85'e çıkarır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Alın tutulmuşsa periferik.",
+      "İlk 72 saatte prednizolon.",
+      "Antiviral tek başına yok.",
+      "Gözü koru."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Santral yüz felcinde alın korunur, çünkü alın kaslarının iki taraflı kortikal innervasyonu vardır.",
+      "Ramsay Hunt: VZV, kulak veziküller, işitme kaybı ve vertigo eşlik edebilir.",
+      "Gebelikte Bell paralizisi daha sıktır (özellikle 3. trimester)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastadan kaşını kaldırmasını, gözünü sıkıca kapatmasını ve dişlerini göstermesini iste; alın ve göz kapanmasını mutlaka belgele.",
+      "Diyabetik hastaya steroid verirken glukoz izlemi ve plan yap."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, sabah uyanınca sağ yüzünde düşüklük, alnını kırıştıramıyor, sağ gözü tam kapanmıyor. Başka bulgu yok.",
+     "question": "Tedavi?",
+     "answer": "Bell paralizisi: prednizolon 60 mg/gün 5 gün + azaltma (veya 50 mg 10 gün), suni gözyaşı ve gece göz kapatma; 3 ayda düzelmezse yönlendir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "bell13",
+   "title": "Clinical practice guideline: Bell's palsy (AAO-HNS)",
+   "authors": "Baugh RF, et al.",
+   "journal": "Otolaryngol Head Neck Surg. 2013;149(3 Suppl):S1-27",
+   "year": 2013,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Baugh+clinical+practice+guideline+Bell's+palsy+2013"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Bell's palsy: Treatment and prognosis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Bell%27s%20palsy%20treatment%20adults"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "intraserebral-kanama",
+ "title": "İntraserebral kanama",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA/ASA 2022 spontan intraserebral kanama kılavuzu",
+ "summary": [
+  "Hematom ilk saatlerde büyür: tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
+  "Sistolik KB 150-220 mmHg ise hedef 140 mmHg (130-150 aralığı); 130'un altına düşürme; ani dalgalanmalardan kaçın.",
+  "Varfarin: 4 faktörlü protrombin kompleks konsantresi (4F-PKK) + IV K vitamini 10 mg. Dabigatran: idarusizumab 5 g. Xa inhibitörü: andeksanet alfa veya 4F-PKK.",
+  "Antiagregan kullanan hastaya trombosit transfüzyonu (cerrahi yoksa) yarar yerine zarar verebilir.",
+  "Serebellar kanama > 3 cm veya beyin sapı basısı, hidrosefali: acil nöroşirürji."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve şiddet",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "abc2",
+     "title": "Hematom hacmi (ABC/2)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "a",
+       "label": "En büyük çap (A)",
+       "unit": "cm",
+       "default": 4,
+       "min": 0.5,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "b",
+       "label": "A'ya dik çap (B)",
+       "unit": "cm",
+       "default": 3,
+       "min": 0.5,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "c",
+       "label": "Kesit sayısı × kesit kalınlığı (C)",
+       "unit": "cm",
+       "default": 3,
+       "min": 0.5,
+       "max": 15,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Hacim",
+       "expr": "a*b*c/2",
+       "unit": "mL",
+       "decimals": 0
+      }
+     ],
+     "note": "C: hematomun göründüğü kesit sayısı × kesit kalınlığı (cm). Hematomun en az %75'inin görüldüğü kesit tam, %25-75 yarım sayılır."
+    },
+    {
+     "type": "calc",
+     "id": "ichs",
+     "title": "ICH skoru",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "GKS 3-4",
+       "points": 2
+      },
+      {
+       "label": "GKS 5-12",
+       "points": 1
+      },
+      {
+       "label": "Hematom ≥ 30 mL",
+       "points": 1
+      },
+      {
+       "label": "İntraventriküler yayılım",
+       "points": 1
+      },
+      {
+       "label": "İnfratentoryal köken",
+       "points": 1
+      },
+      {
+       "label": "Yaş ≥ 80",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "30 günlük mortalite yaklaşık %0",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 1,
+       "label": "Yaklaşık %13",
+       "level": "low"
+      },
+      {
+       "min": 2,
+       "max": 2,
+       "label": "Yaklaşık %26",
+       "level": "mid"
+      },
+      {
+       "min": 3,
+       "max": 3,
+       "label": "Yaklaşık %72",
+       "level": "high"
+      },
+      {
+       "min": 4,
+       "max": 6,
+       "label": "%97-100",
+       "level": "high"
+      }
+     ],
+     "note": "GKS maddelerinden yalnız birini seç. Skor erken 'tedavi kısıtlaması' kararı için kullanılmamalı; bu kendi kendini doğrulayan kehanete dönüşür."
+    },
+    {
+     "type": "list",
+     "items": [
+      "BT anjiyoda 'spot işareti' hematom büyümesini öngörür.",
+      "Genç hasta, lober kanama, hipertansiyon öyküsü yoksa vasküler malformasyon için damar görüntüleme."
+     ],
+     "refs": [
+      "ich22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hedef",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Tansiyon",
+       "Sistolik 150-220 mmHg: hedef 140 (130-150), ilk 2 saatte ulaş ve 7 gün sürdür; > 220: sürekli infüzyon ve yakın izlem. Labetalol, nikardipin, klevidipin."
+      ],
+      [
+       "Varfarin",
+       "INR ≥ 2: 4F-PKK (INR'ye göre 25-50 U/kg) + K vitamini 10 mg IV; TDP yalnız PKK yoksa"
+      ],
+      [
+       "Dabigatran",
+       "İdarusizumab 5 g IV"
+      ],
+      [
+       "Rivaroksaban, apiksaban, edoksaban",
+       "Andeksanet alfa (varsa) veya 4F-PKK 50 U/kg [T]; son 2 saatte alındıysa aktif kömür"
+      ],
+      [
+       "Heparin",
+       "Protamin (son 2-3 saatteki dozu nötralize et)"
+      ],
+      [
+       "Trombolitik sonrası",
+       "Kriyopresipitat (fibrinojen > 150-200), traneksamik asit"
+      ],
+      [
+       "Antiagregan",
+       "Trombosit transfüzyonu rutin değil; acil cerrahi gerekiyorsa düşünülebilir"
+      ]
+     ],
+     "refs": [
+      "ich22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Glukoz 140-180 mg/dL; ateşi tedavi et; nöbet profilaksisi verme (klinik nöbeti tedavi et).",
+      "VTE profilaksisi: aralıklı pnömatik kompresyon ilk günden; kanama stabilse 24-48 saat sonra DMAH veya UFH.",
+      "Hidrosefali: eksternal ventriküler drenaj. Serebellar kanama + kötüleşme, beyin sapı basısı veya hidrosefali: cerrahi boşaltma.",
+      "Supratentoryal lober kanamada minimal invaziv cerrahi seçilmiş hastalarda (ENRICH) yarar sağlayabilir."
+     ],
+     "refs": [
+      "ich22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "INTERACT3 çalışmasında tansiyon, glukoz, ateş ve antikoagülan geri döndürme hedeflerini birlikte uygulayan 'paket' yaklaşım fonksiyonel sonucu iyileştirdi: tek tek küçük adımlar birlikte fark yaratıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Andeksanet alfa ANNEXA-I'de hematom büyümesini daha iyi sınırladı ama trombotik olaylar arttı; seçim yarar-risk dengesine göre yapılır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sistolik hedef 140, 130'un altına inme.",
+      "Varfarin: PKK + K vitamini.",
+      "Dabigatran: idarusizumab.",
+      "Antiagregana trombosit verme.",
+      "Serebellar > 3 cm: cerrahi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hipertansif kanamanın tipik yerleri: putamen, talamus, pons, serebellum.",
+      "Yaşlıda tekrarlayan lober kanama: serebral amiloid anjiyopati.",
+      "ICH skoru: GKS, hacim, IVH, infratentoryal, yaş ≥ 80.",
+      "ABC/2 ile hacim hesabı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Antikoagülan öyküsünü hastadan alamıyorsan ilaç kutularına, eczane kayıtlarına ve e-reçeteye bak.",
+      "Hızlı ve sert tansiyon düşüşü yerine titrasyon edilebilir infüzyonu tercih et; büyük dalgalanmalar kötü sonuçla ilişkili.",
+      "Kötü prognozlu görünen hastada ilk 24 saat tam destek ver; erken 'yapılacak bir şey yok' kararından kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "74 yaşında, apiksaban kullanan, 2 saat önce sol hemipleji. KB 210/110, GKS 13. BT'de sağ putaminal 25 mL hematom.",
+     "question": "Tedavi?",
+     "answer": "Sistolik KB'yi nikardipin veya labetalolla 140'a (130'un altına düşürmeden); andeksanet alfa veya 4F-PKK 50 U/kg; kontrol BT; inme veya nöroşirürji yoğun bakımı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ich22",
+   "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (AHA/ASA)",
+   "authors": "Greenberg SM, et al.",
+   "journal": "Stroke. 2022;53(7):e282-e361",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Spontaneous intracerebral hemorrhage: Acute treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=intracerebral%20hemorrhage%20acute%20treatment"
+  }
+ ]
+}

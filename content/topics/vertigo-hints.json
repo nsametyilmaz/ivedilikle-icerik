@@ -1,0 +1,237 @@
+{
+ "id": "vertigo-hints",
+ "title": "Vertigo (HINTS)",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "GRACE-3 2023 (SAEM) akut baş dönmesi kılavuzu",
+ "summary": [
+  "Baş dönmesini tanımlama biçimine (döner, sersemlik) değil zamanlama ve tetikleyiciye göre sınıfla.",
+  "Akut vestibüler sendrom (sürekli, günlerce, nistagmus): HINTS + 'Plus' (yeni işitme kaybı) santral nedeni ayırır.",
+  "Tetiklenen kısa ataklar (baş pozisyonu): BPPV; Dix-Hallpike ve Epley manevrası.",
+  "BT posterior dolaşım inmesini dışlamaz; ilk 48 saatte MR bile küçük enfarktları kaçırabilir.",
+  "HINTS yalnız eğitimli uygulayıcıda ve sürekli vertigo + nistagmusu olan hastada güvenilir."
+ ],
+ "sections": [
+  {
+   "key": "sinif",
+   "title": "Zamanlama ve tetikleyici",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sendrom",
+      "Özellik",
+      "Benign neden",
+      "Tehlikeli neden"
+     ],
+     "rows": [
+      [
+       "Akut vestibüler sendrom",
+       "Sürekli, günler, bulantı, nistagmus, yürüme bozukluğu",
+       "Vestibüler nörit, labirentit",
+       "Serebellar veya beyin sapı inmesi"
+      ],
+      [
+       "Tetiklenen epizodik",
+       "Saniyeler-dakika, pozisyon değişikliğiyle",
+       "BPPV, ortostatik hipotansiyon",
+       "Santral pozisyonel nistagmus (tümör, inme)"
+      ],
+      [
+       "Spontan epizodik",
+       "Dakikalar-saatler, tetikleyicisiz",
+       "Vestibüler migren, Meniere",
+       "Vertebrobaziler TİA, aritmi"
+      ]
+     ],
+     "refs": [
+      "grace3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hints",
+   "title": "HINTS ve muayene",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "Periferik (benign)",
+      "Santral (tehlikeli)"
+     ],
+     "rows": [
+      [
+       "Head Impulse (baş itme testi)",
+       "Anormal: düzeltici sakkad",
+       "Normal (sürekli vertigoda normal test endişe vericidir)"
+      ],
+      [
+       "Nystagmus",
+       "Tek yönlü, horizontal, bakışla yön değiştirmez",
+       "Bakış yönüyle yön değiştiren, vertikal veya saf torsiyonel"
+      ],
+      [
+       "Test of Skew (örtme testi)",
+       "Yok",
+       "Vertikal düzeltme hareketi var"
+      ],
+      [
+       "Plus: işitme",
+       "-",
+       "Yeni tek taraflı işitme kaybı (AICA enfarktı)"
+      ]
+     ],
+     "refs": [
+      "hints09",
+      "grace3"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "HINTS'ten herhangi biri santral ise veya yürüyemiyorsa: MR (difüzyon), nöroloji.",
+      "Yürüme testi: destek almadan yürüyemeyen hasta santral açıdan yüksek risklidir.",
+      "Dix-Hallpike: arka kanal BPPV'de geç başlayan, kısa süren, torsiyonel-yukarı vuran ve yorulan nistagmus. Tedavi Epley manevrası.",
+      "Yatay kanal BPPV: supine roll testi; tedavi Lempert (barbekü) manevrası."
+     ],
+     "refs": [
+      "grace3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Vestibüler supresanlar (dimenhidrinat, meklizin, benzodiazepin) yalnız kısa süreli, birkaç gün; uzun kullanım kompansasyonu geciktirir.",
+      "BPPV'de ilaç yerine manevra; hastaya ev egzersizleri öğretilebilir.",
+      "Vestibüler nöritte steroid tartışmalı [T]; erken vestibüler rehabilitasyon."
+     ],
+     "refs": [
+      "grace3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "HINTS, eğitimli nöro-oftalmologlar tarafından yapıldığında inme için erken MR'dan daha duyarlı bulundu; ilk 48 saatte difüzyon MR posterior inmelerin yaklaşık %10-20'sini kaçırabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Zamanlama + tetikleyici.",
+      "HINTS yalnız sürekli vertigo + nistagmusta.",
+      "Normal baş itme testi endişe verici.",
+      "BT inmeyi dışlamaz.",
+      "BPPV: Dix-Hallpike + Epley."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "INFARCT: Impulse normal, Fast-phase alternating, Refixation on cover test = santral.",
+      "Meniere: epizodik vertigo, dalgalı işitme kaybı, tinnitus, kulakta dolgunluk.",
+      "Wallenberg (lateral medüller) sendrom: vertigo, ipsilateral yüz ve kontralateral gövde duyu kaybı, Horner, disfaji."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Baş itme testini nistagmusu olmayan hastada yapma; normal sonuç yanlış alarm verir.",
+      "Hastayı taburcu etmeden önce mutlaka yürüt.",
+      "Vasküler risk faktörlü, ilk kez sürekli vertigo yaşayan hastada eşiğini düşük tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "62 yaşında hipertansif erkek, 10 saattir sürekli baş dönmesi ve kusma. Sola bakışta sola, sağa bakışta sağa vuran nistagmus, baş itme testi normal, destekle yürüyor.",
+     "question": "Yorum?",
+     "answer": "Yön değiştiren nistagmus + normal baş itme testi: santral (posterior dolaşım inmesi). BT normal olsa da MR difüzyon ve BT anjiyo, nöroloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "grace3",
+   "title": "Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo",
+   "authors": "Edlow JA, et al.",
+   "journal": "Acad Emerg Med. 2023;30(5):442-486",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GRACE-3+acute+dizziness+vertigo+emergency+department+Edlow+2023"
+  },
+  {
+   "id": "hints09",
+   "title": "HINTS to diagnose stroke in the acute vestibular syndrome",
+   "authors": "Kattah JC, et al.",
+   "journal": "Stroke. 2009;40(11):3504-3510",
+   "year": 2009,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kattah+HINTS+to+diagnose+stroke+acute+vestibular+syndrome+2009"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Evaluation of the patient with vertigo",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=vertigo%20evaluation"
+  }
+ ]
+}

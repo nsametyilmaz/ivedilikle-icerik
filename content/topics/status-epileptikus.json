@@ -1,0 +1,281 @@
+{
+ "id": "status-epileptikus",
+ "title": "Status epileptikus",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AES 2016 + ESETT + ACEP",
+ "summary": [
+  "Konvülzif status: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler.",
+  "5. dakikada benzodiazepin: midazolam 10 mg IM (≥ 40 kg) veya lorazepam 0,1 mg/kg IV (en çok 4 mg) veya diazepam 0,15-0,2 mg/kg IV (en çok 10 mg).",
+  "Benzodiazepin dozunu düşük tutma; yetersiz doz en sık hatadır. Bir kez tekrarlanabilir.",
+  "20. dakikada ikinci basamak: levetirasetam 60 mg/kg (en çok 4500 mg), fosfenitoin 20 mg FE/kg veya valproat 40 mg/kg; üçü eşit etkili (ESETT).",
+  "40. dakikada dirençli status: entübasyon ve anestezik infüzyon (midazolam, propofol, ketamin), EEG."
+ ],
+ "sections": [
+  {
+   "key": "akis",
+   "title": "Zamana göre tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Konvülzif status",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "0-5 dk: ABC, oksijen, monitör, damar yolu, glukoz"
+      },
+      {
+       "kind": "step",
+       "text": "Glukoz < 60 mg/dL: dekstroz (alkolik veya malnütrisyonda önce tiamin 200-500 mg)"
+      },
+      {
+       "kind": "step",
+       "text": "5-20 dk: benzodiazepin (IV yoksa IM midazolam); 5 dakika sonra bir kez tekrar"
+      },
+      {
+       "kind": "step",
+       "text": "20-40 dk: levetirasetam 60 mg/kg veya valproat 40 mg/kg veya fosfenitoin 20 mg FE/kg (10 dakikada)"
+      },
+      {
+       "kind": "decision",
+       "text": "Nöbet sürüyor mu?",
+       "yes": "40 dk+: entübasyon, midazolam/propofol/ketamin infüzyonu, sürekli EEG, yoğun bakım",
+       "no": "Nedeni araştır ve tedavi et"
+      },
+      {
+       "kind": "end",
+       "text": "Bilinç açılmıyorsa nonkonvülzif status için EEG"
+      }
+     ],
+     "refs": [
+      "aes16",
+      "esett"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "status",
+     "title": "Status ilaç dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Midazolam IM (≥ 40 kg: 10 mg; 13-40 kg: 5 mg)",
+       "expr": "kg >= 40 ? 10 : (kg >= 13 ? 5 : 0.2*kg)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Lorazepam IV (0,1 mg/kg, en çok 4 mg)",
+       "expr": "min(0.1*kg, 4)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Diazepam IV (0,15 mg/kg, en çok 10 mg)",
+       "expr": "min(0.15*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Levetirasetam (60 mg/kg, en çok 4500 mg)",
+       "expr": "min(60*kg, 4500)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Valproat (40 mg/kg, en çok 3000 mg)",
+       "expr": "min(40*kg, 3000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Fosfenitoin (20 mg FE/kg, en çok 1500 mg FE)",
+       "expr": "min(20*kg, 1500)",
+       "unit": "mg FE",
+       "decimals": 0
+      }
+     ],
+     "note": "13 kg altında midazolam IM 0,2 mg/kg [T]. Valproat gebelikte, karaciğer hastalığında ve mitokondriyal hastalıkta kaçınılır. Fenitoin hipotansiyon ve aritmi yapabilir."
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Eklampsi (gebelik > 20 hafta veya lohusa)",
+       "Magnezyum sülfat 4-6 g IV 15-20 dakikada, sonra 1-2 g/saat"
+      ],
+      [
+       "İzoniazid zehirlenmesi",
+       "Piridoksin (alınan INH kadar gram veya 5 g IV)"
+      ],
+      [
+       "Hiponatremi (Na < 120)",
+       "%3 NaCl 100-150 mL bolus (tekrarlanabilir)"
+      ],
+      [
+       "Alkol yoksunluğu",
+       "Benzodiazepin; fenitoin etkisiz"
+      ],
+      [
+       "Hipoglisemi",
+       "Dekstroz"
+      ]
+     ],
+     "refs": [
+      "aes16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ESETT çalışmasında levetirasetam, fosfenitoin ve valproat benzodiazepine dirençli statusta yaklaşık %50 oranında nöbeti durdurdu; aralarında fark çıkmadı. Seçim yan etki profiline göre yapılır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RAMPART çalışmasında hastane öncesinde IM midazolam IV lorazepam kadar etkili, hatta daha hızlıydı; çünkü damar yolu açmak zaman alıyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "5 dakika = status.",
+      "Benzodiazepini yeterli dozda ver.",
+      "İkinci basamak 20. dakikada.",
+      "Glukozu ilk dakikada ölç.",
+      "Uyanmıyorsa EEG."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Statusta ilk ilaç benzodiazepin; IV yoksa IM midazolam.",
+      "İNH zehirlenmesinde nöbet piridoksinle durur.",
+      "Fenitoin glukozlu sıvıyla karıştırılmaz (çöker).",
+      "Nonkonvülzif status: nöbet sonrası beklenenden uzun süren bilinç bulanıklığı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Nöbet saatini birine yazdır; 'ne kadar sürdü' sorusu tedavi basamağını belirler.",
+      "Benzodiazepin sonrası solunum depresyonuna hazır ol ama nöbetin kendisinin de hipoksi yaptığını unutma.",
+      "Entübe ettiğin hastada kas gevşetici nöbeti gizler; uzun etkili gevşetici yerine kısa etkili kullan ve EEG iste."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "35 yaşında, 80 kg, epilepsi hastası, 12 dakikadır jeneralize nöbet. Ambulansta 10 mg IM midazolam yapılmış, nöbet sürüyor. Glukoz 110.",
+     "question": "Sonraki adım?",
+     "answer": "Diazepam 10 mg IV (veya lorazepam 4 mg) bir kez daha; ardından levetirasetam 4500 mg IV (60 mg/kg = 4800, en çok 4500) 10-15 dakikada; sürerse entübasyon ve infüzyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aes16",
+   "title": "Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society)",
+   "authors": "Glauser T, et al.",
+   "journal": "Epilepsy Curr. 2016;16(1):48-61",
+   "year": 2016,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Glauser+evidence-based+guideline+treatment+convulsive+status+epilepticus+American+Epilepsy+Society+2016"
+  },
+  {
+   "id": "esett",
+   "title": "Randomized trial of three anticonvulsant medications for status epilepticus (ESETT)",
+   "authors": "Kapur J, et al.",
+   "journal": "N Engl J Med. 2019;381(22):2103-2113",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kapur+randomized+trial+three+anticonvulsant+medications+status+epilepticus+ESETT"
+  },
+  {
+   "id": "acepsz24",
+   "title": "Clinical policy: critical issues in the management of adult patients presenting to the emergency department with seizures",
+   "authors": "ACEP Clinical Policies Subcommittee",
+   "journal": "Ann Emerg Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+seizures+adult+emergency+department+2024"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Convulsive status epilepticus in adults: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=status%20epilepticus%20management%20adults"
+  }
+ ]
+}

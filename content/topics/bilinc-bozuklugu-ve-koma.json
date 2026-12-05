@@ -1,0 +1,231 @@
+{
+ "id": "bilinc-bozuklugu-ve-koma",
+ "title": "Bilinç bozukluğu ve koma",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler + FOUR skoru",
+ "summary": [
+  "Önce ABC; sonra hemen kapiller glukoz.",
+  "Opioid şüphesinde nalokson (solunum depresyonu varsa); alkolik veya malnütrisyonlu hastada tiamin.",
+  "Yapısal (kanama, inme, tümör) ve metabolik-toksik nedenleri ayırmak için öykü, pupiller, lateralizan bulgu ve BT.",
+  "GKS ≤ 8 tek başına entübasyon endikasyonu değildir; havayolunu koruyup koruyamadığına bak.",
+  "Nedeni açıklanamayan komada nonkonvülzif status için EEG."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "Skorlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "gks",
+     "title": "Glasgow koma skalası",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "g",
+       "label": "Göz (1-4)",
+       "unit": "",
+       "default": 4,
+       "min": 1,
+       "max": 4,
+       "step": 1
+      },
+      {
+       "id": "s",
+       "label": "Sözel (1-5; entübe ise 1)",
+       "unit": "",
+       "default": 5,
+       "min": 1,
+       "max": 5,
+       "step": 1
+      },
+      {
+       "id": "m",
+       "label": "Motor (1-6)",
+       "unit": "",
+       "default": 6,
+       "min": 1,
+       "max": 6,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "GKS",
+       "expr": "g + s + m",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Göz: 4 spontan, 3 sese, 2 basıya, 1 yok. Sözel: 5 oryante, 4 konfüze, 3 uygunsuz kelimeler, 2 anlamsız sesler, 1 yok. Motor: 6 emre uyar, 5 lokalize eder, 4 normal fleksiyon (çekme), 3 anormal fleksiyon, 2 ekstansiyon, 1 yok."
+    },
+    {
+     "type": "p",
+     "text": "FOUR skoru (göz, motor, beyin sapı refleksleri, solunum; her biri 0-4) entübe hastada da kullanılabilir ve beyin sapı fonksiyonunu ayrıca değerlendirir.",
+     "refs": [
+      "four"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Nedenler ve yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Örnekler",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "Yapısal",
+       "Kanama, inme (baziler), tümör, apse, herniasyon",
+       "Lateralizan bulgu, asimetrik pupil"
+      ],
+      [
+       "Metabolik",
+       "Hipo-/hiperglisemi, hiponatremi, üremi, hepatik ensefalopati, hipotiroidi, hiperkapni",
+       "Pupil reaksiyonları korunur"
+      ],
+      [
+       "Toksik",
+       "Opioid, sedatif, alkol, CO, antikolinerjik, salisilat",
+       "Toksidrom, pupil boyutu"
+      ],
+      [
+       "Enfeksiyon",
+       "Menenjit, ensefalit, sepsis",
+       "Ateş, ense sertliği"
+      ],
+      [
+       "Nöbet",
+       "Postiktal durum, nonkonvülzif status",
+       "Göz deviasyonu, seğirmeler"
+      ],
+      [
+       "Diğer",
+       "Hipotermi, hipertermi, hipertansif ensefalopati",
+       "Vücut ısısı, KB"
+      ]
+     ],
+     "refs": [
+      "four"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "İnceleme: glukoz, kan gazı (CO-Hb dahil), elektrolitler, böbrek ve karaciğer fonksiyonu, amonyak, toksikoloji, EKG, BT; gerekirse BT anjiyo (baziler), LP, EEG.",
+      "Herniasyon belirtisi (tek taraflı fiks dilate pupil, Cushing triadı): başı 30 derece kaldır, hipertonik salin veya mannitol, nöroşirürji.",
+      "Psikojenik yanıtsızlık: göz kapağına dirençle kapatma, kol düşürme testinde yüze düşmeme; tanı ancak organik nedenler dışlanınca."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Baziler arter tıkanıklığı 'açıklanamayan koma' olarak gelebilir; erken BT anjiyo trombektomi şansını korur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Glukoz ilk dakikada.",
+      "Nalokson ve tiamin.",
+      "Pupil + lateralizasyon = yapısal mı?",
+      "Açıklanamayan koma: EEG ve BT anjiyo."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Toplu iğne başı pupil + koma: opioid veya pontin kanama.",
+      "Metabolik komada pupil ışık refleksi genellikle korunur.",
+      "Cushing triadı: hipertansiyon, bradikardi, düzensiz solunum."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Alkol kokan komadaki hastayı 'sarhoş' diye bırakma: travma, hipoglisemi ve kafa içi kanama sık eşlik eder; BT eşiğini düşük tut.",
+      "Ailenin ve ambulans ekibinin getirdiği ilaç kutularını ve boş blisterleri incele."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "60 yaşında, aniden yanıtsız bulunmuş. GKS 6, pupiller iğne ucu, solunum 8/dk. Glukoz 105.",
+     "question": "Ayırıcı tanı ve ilk adımlar?",
+     "answer": "Opioid zehirlenmesi ve pontin kanama. Havayolu ve ventilasyon desteği, nalokson 0,4 mg IV titre; yanıt yoksa acil BT (pons kanaması) ve BT anjiyo."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "four",
+   "title": "Validation of a new coma scale: the FOUR score",
+   "authors": "Wijdicks EF, et al.",
+   "journal": "Ann Neurol. 2005;58(4):585-593",
+   "year": 2005,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wijdicks+validation+new+coma+scale+FOUR+score+2005"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Stupor and coma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=stupor%20coma%20adults%20evaluation"
+  }
+ ]
+}

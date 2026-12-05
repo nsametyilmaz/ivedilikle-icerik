@@ -1,0 +1,304 @@
+{
+ "id": "subaraknoid-kanama",
+ "title": "Subaraknoid kanama",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AHA/ASA 2023 anevrizmal SAK kılavuzu + Ottawa SAK kuralı",
+ "summary": [
+  "Ani başlayan, saniyeler içinde en şiddetli hale gelen ('gök gürültüsü') baş ağrısı SAK aksi kanıtlanana kadar.",
+  "Başlangıçtan sonraki 6 saat içinde modern BT ile çekilen ve deneyimli radyoloğun yorumladığı kontrastsız BT normalse SAK büyük ölçüde dışlanır.",
+  "6 saatten sonra normal BT: lomber ponksiyon (ksantokromi, eritrosit) veya BT anjiyo.",
+  "Anevrizma güvenceye alınana kadar yeniden kanamayı önle: ağrı kontrolü, tansiyon kontrolü (sistolik < 160 yaygın hedef [T]), antikoagülan geri döndürme.",
+  "Nimodipin 60 mg PO 4 saatte bir, 21 gün (vazospazmda iyi sonuç)."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ottawa",
+     "title": "Ottawa SAK kuralı",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş ≥ 40",
+       "points": 1
+      },
+      {
+       "label": "Boyun ağrısı veya sertliği",
+       "points": 1
+      },
+      {
+       "label": "Tanıklı bilinç kaybı",
+       "points": 1
+      },
+      {
+       "label": "Efor sırasında başlangıç",
+       "points": 1
+      },
+      {
+       "label": "Anında başlayan, en şiddetli hale hemen ulaşan ağrı (gök gürültüsü)",
+       "points": 1
+      },
+      {
+       "label": "Muayenede boyun fleksiyonu kısıtlı",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Kural negatif: SAK olasılığı çok düşük",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 6,
+       "label": "Kural pozitif: ileri inceleme (BT ± LP veya BT anjiyo)",
+       "level": "high"
+      }
+     ],
+     "note": "Yalnız ≥ 15 yaş, bilinci açık, 1 saat içinde zirveye ulaşan yeni şiddetli travmatik olmayan baş ağrısında uygulanır. Yeni nörolojik defisit, önceki anevrizma veya SAK, beyin tümörü, tekrarlayan benzer ağrılarda kullanılmaz."
+    },
+    {
+     "type": "flow",
+     "title": "Gök gürültüsü baş ağrısı",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Ani, şiddetli baş ağrısı"
+      },
+      {
+       "kind": "step",
+       "text": "Kontrastsız beyin BT"
+      },
+      {
+       "kind": "decision",
+       "text": "BT'de SAK var mı?",
+       "yes": "BT anjiyo, nöroşirürji",
+       "no": "Başlangıçtan bu yana ≤ 6 saat mi?"
+      },
+      {
+       "kind": "decision",
+       "text": "≤ 6 saat ve kaliteli BT, deneyimli yorum?",
+       "yes": "SAK büyük ölçüde dışlandı; diğer nedenleri düşün (RCVS, diseksiyon, SVT, apopleksi)",
+       "no": "LP (ağrıdan ≥ 12 saat sonra ksantokromi) veya BT anjiyo"
+      },
+      {
+       "kind": "end",
+       "text": "Normal ise taburculuk ve uyarılar"
+      }
+     ],
+     "refs": [
+      "perry6h",
+      "ottawasah",
+      "sah23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "siddet",
+   "title": "Şiddet ölçekleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Hunt-Hess",
+      "WFNS (GKS ve motor defisit)"
+     ],
+     "rows": [
+      [
+       "1",
+       "Asemptomatik veya hafif baş ağrısı",
+       "GKS 15"
+      ],
+      [
+       "2",
+       "Orta-şiddetli baş ağrısı, ense sertliği, kraniyal sinir felci dışında defisit yok",
+       "GKS 13-14, defisit yok"
+      ],
+      [
+       "3",
+       "Uykuya meyil, konfüzyon, hafif fokal defisit",
+       "GKS 13-14, defisit var"
+      ],
+      [
+       "4",
+       "Stupor, orta-ağır hemiparezi",
+       "GKS 7-12"
+      ],
+      [
+       "5",
+       "Koma, deserebre postür",
+       "GKS 3-6"
+      ]
+     ],
+     "refs": [
+      "sah23"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Modifiye Fisher skoru BT'deki kan miktarına göre vazospazm riskini öngörür.",
+     "refs": [
+      "sah23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acil tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Havayolu: GKS ≤ 8 veya korunamayan havayolu; entübasyonda tansiyon artışını önle.",
+      "Tansiyon: anevrizma güvenceye alınana kadar yüksek KB'yi titrasyonla düşür (sistolik < 160 yaygın [T]); hipotansiyondan kaçın.",
+      "Nimodipin 60 mg PO/NG 4 saatte bir 21 gün; hipotansiyonda 30 mg 2 saatte bir.",
+      "Antikoagülan ve antiagregan geri döndür. Traneksamik asit rutin önerilmez (ULTRA çalışmasında sonuç değişmedi).",
+      "Nöbet profilaksisi rutin değil; nöbet olursa tedavi et. Akut hidrosefali: eksternal ventriküler drenaj.",
+      "Anevrizmanın erken (ideal 24 saat içinde) endovasküler veya cerrahi tedavisi."
+     ],
+     "refs": [
+      "sah23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gök gürültüsü baş ağrısıyla başvuranların yalnız yaklaşık %10'unda SAK çıkar; yine de kaçırılan SAK acil hekimliğinin en pahalı tanı hatalarındandır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Sentinel (uyarıcı) baş ağrısı': hastaların bir kısmı büyük kanamadan günler önce küçük bir sızıntıya bağlı ani ağrı yaşar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gök gürültüsü = SAK düşün.",
+      "6 saat içinde normal BT: SAK büyük ölçüde dışlanır.",
+      "Nimodipin 60 mg 4 saatte bir.",
+      "Yeniden kanamayı önle: ağrı, KB, antikoagülan."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En sık neden travmadır; spontan SAK'ın en sık nedeni anevrizma rüptürü.",
+      "Vazospazm en sık 3-14. günlerde.",
+      "SAK'ta hiponatremi: serebral tuz kaybı veya SIADH.",
+      "Ksantokromi kanamadan en az 12 saat sonra oluşur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "SAK'ta EKG'de derin T negatiflikleri, QT uzaması, troponin yüksekliği olabilir (nörojenik stunned miyokard); bunu ilk tanı AKS sanma.",
+      "LP'de giderek azalan eritrosit sayısı travmatik ponksiyonu düşündürür ama SAK'ı kesin dışlamaz.",
+      "Ağrısı opioid veya triptanla geçti diye SAK'ı dışlama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında kadın, spor yaparken ani 'hayatının en şiddetli' baş ağrısı, kusma. GKS 15, ense sertliği var. Başlangıçtan 3 saat sonra çekilen BT normal.",
+     "question": "Sonraki adım?",
+     "answer": "Ottawa kuralı pozitif. 6 saat içinde kaliteli BT ve deneyimli radyolog yorumu ile SAK büyük ölçüde dışlanır; ense sertliği ve klinik şüphe yüksekse BT anjiyo ile anevrizma ve diseksiyon araştırılabilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "sah23",
+   "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA)",
+   "authors": "Hoh BL, et al.",
+   "journal": "Stroke. 2023;54(7):e314-e370",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37212182/"
+  },
+  {
+   "id": "ottawasah",
+   "title": "Clinical decision rules to rule out subarachnoid hemorrhage for acute headache (Ottawa SAH Rule)",
+   "authors": "Perry JJ, et al.",
+   "journal": "JAMA. 2013;310(12):1248-1255",
+   "year": 2013,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perry+clinical+decision+rules+rule+out+subarachnoid+hemorrhage+acute+headache+JAMA+2013"
+  },
+  {
+   "id": "perry6h",
+   "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage",
+   "authors": "Perry JJ, et al.",
+   "journal": "BMJ. 2011;343:d4277",
+   "year": 2011,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perry+sensitivity+computed+tomography+six+hours+headache+subarachnoid+haemorrhage+BMJ+2011"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Aneurysmal subarachnoid hemorrhage: Clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=subarachnoid%20hemorrhage%20diagnosis"
+  }
+ ]
+}

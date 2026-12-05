@@ -1,0 +1,176 @@
+{
+ "id": "guillain-barr",
+ "title": "Guillain-Barré sendromu",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EAN/PNS 2023 GBS kılavuzu",
+ "summary": [
+  "Simetrik, yükselen güçsüzlük ve azalmış veya kaybolmuş refleksler; çoğunlukla enfeksiyon sonrası (Campylobacter, viral).",
+  "Solunum yetmezliği sinsi gelişir: SpO2 geç bozulur; vital kapasite ve maksimum inspiratuvar basınç izlenir.",
+  "20-30-40 kuralı: VK < 20 mL/kg, MİP > -30 cmH2O (daha zayıf), MEP < 40 cmH2O ise entübasyonu düşün.",
+  "Tedavi: IVIG 0,4 g/kg/gün 5 gün (toplam 2 g/kg) veya plazmaferez, yürüyemeyen hastada ilk 2 hafta içinde.",
+  "Steroid etkisiz. Otonom disfonksiyon (aritmi, labil KB) ölüm nedenidir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Klinik: her iki bacak ve kolda ilerleyici güçsüzlük, refleks azalması; zirve genellikle 2-4 hafta içinde.",
+      "Destekleyici: distal parestezi, sırt ağrısı, yüz felci, otonom bulgular.",
+      "LP: albüminositolojik disosiasyon (protein yüksek, hücre < 50/mm³); ilk haftada normal olabilir.",
+      "Elektrofizyoloji (EMG) tipi belirler (AIDP, AMAN).",
+      "Miller Fisher varyantı: oftalmopleji, ataksi, arefleksi (anti-GQ1b).",
+      "Ayırıcı tanı: spinal kord basısı (seviye, sfinkter), miyastenia, botulizm, kene paralizisi, hipokalemi, transvers miyelit."
+     ],
+     "refs": [
+      "gbs23"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Belirgin duyusal seviye, erken sfinkter bozukluğu, belirgin asimetri veya BOS'ta > 50 hücre GBS'ye uymaz; spinal MR ve başka nedenleri araştır.",
+     "refs": [
+      "gbs23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yonetim",
+   "title": "Yönetim",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Solunum: VK, MİP, MEP 2-6 saatte bir; tek nefeste 20'ye kadar sayamama kaba bir göstergedir.",
+      "Entübasyon için yaygın eşikler: VK < 20 mL/kg, MİP daha zayıf olarak > -30 cmH2O, MEP < 40 cmH2O, hızlı düşüş (%30), bulber tutulum ve aspirasyon.",
+      "Süksinilkolinden kaçın (hiperkalemi).",
+      "EGRIS skoru (güçsüzlük başlangıcından başvuruya geçen gün, yüz/bulber güçsüzlük, MRC toplam skoru) ilk haftada mekanik ventilasyon riskini öngörür.",
+      "IVIG 2 g/kg 5 günde veya plazmaferez (5 seans); ikisinin kombinasyonu ek yarar sağlamaz.",
+      "Monitör (otonom disfonksiyon), VTE profilaksisi, ağrı kontrolü (gabapentinoid), basınç yarası önleme."
+     ],
+     "refs": [
+      "gbs23",
+      "egris"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Zika virüsü salgınları sırasında GBS vakaları belirgin arttı; Campylobacter jejuni ise en iyi bilinen tetikleyicidir ve sinir gangliozitleriyle moleküler benzerlik gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yükselen simetrik güçsüzlük + arefleksi.",
+      "20-30-40 kuralı.",
+      "IVIG veya plazmaferez; steroid yok.",
+      "Süksinilkolin yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Albüminositolojik disosiasyon: protein yüksek, hücre normal.",
+      "Miller Fisher: oftalmopleji, ataksi, arefleksi.",
+      "GBS'de ölüm sebepleri: solunum yetmezliği ve otonom disfonksiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "SpO2 normal diye güvenme; ventilatuar kas yetmezliği geç dönemde desatürasyon yapar. Yatak başı VK ölç.",
+      "Hızla ilerleyen güçsüzlüğü olan hastayı yoğun bakım izlemi olan yere yatır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "34 yaşında, 2 hafta önce ishal; 4 gündür bacaklarda güçsüzlük, bugün kollarda da. Refleksler yok. VK 18 mL/kg, yutkunma güçlüğü başlıyor.",
+     "question": "Yaklaşım?",
+     "answer": "GBS; bulber tutulum ve VK < 20 mL/kg: elektif entübasyon (süksinilkolin yok), yoğun bakım, IVIG 0,4 g/kg/gün 5 gün, otonom izlem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "gbs23",
+   "title": "European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome",
+   "authors": "van Doorn PA, et al.",
+   "journal": "Eur J Neurol. 2023;30(12):3646-3674",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=van+Doorn+EAN+PNS+guideline+Guillain-Barre+syndrome+2023"
+  },
+  {
+   "id": "egris",
+   "title": "Prediction of respiratory insufficiency in Guillain-Barré syndrome (EGRIS)",
+   "authors": "Walgaard C, et al.",
+   "journal": "Ann Neurol. 2010;67(6):781-787",
+   "year": 2010,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Walgaard+prediction+respiratory+insufficiency+Guillain-Barre+syndrome+EGRIS"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Guillain-Barré syndrome in adults: Treatment and prognosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Guillain-Barre%20syndrome%20treatment"
+  }
+ ]
+}

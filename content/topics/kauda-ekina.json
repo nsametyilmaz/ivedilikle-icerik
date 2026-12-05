@@ -1,0 +1,160 @@
+{
+ "id": "kauda-ekina",
+ "title": "Kauda ekina sendromu",
+ "chapter": "noroloji",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler + NHS GIRFT yolu",
+ "summary": [
+  "Lomber disk hernisi en sık neden; tümör, apse, hematom ve travma da yapabilir.",
+  "Kırmızı bayraklar: iki taraflı siyatik, eyer anestezisi, idrar retansiyonu veya inkontinans, fekal inkontinans, cinsel işlev kaybı.",
+  "Klinik muayene güvenilmez; şüphede acil MR (lumbosakral).",
+  "Miksiyon sonrası rezidü idrar (mesane ultrasonu) > 200 mL retansiyonu destekler; düşük rezidü tanıyı dışlamaz.",
+  "Tamamlanmamış (CES-I) evrede acil dekompresyon fonksiyonu korur; retansiyon (CES-R) evresinde sonuç kötüleşir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Özellik",
+      "Önem"
+     ],
+     "rows": [
+      [
+       "Şüpheli (CES-S)",
+       "İki taraflı radiküler ağrı, sfinkter bulgusu yok",
+       "Acil MR"
+      ],
+      [
+       "Tamamlanmamış (CES-I)",
+       "İdrar algısı azalmış, zorlanma, eyer bölgesinde azalmış duyu",
+       "Acil dekompresyon; prognoz iyi"
+      ],
+      [
+       "Retansiyonlu (CES-R)",
+       "Ağrısız retansiyon, taşma inkontinansı, eyer anestezisi",
+       "Prognoz daha kötü"
+      ]
+     ],
+     "refs": [
+      "cesgirft"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Muayene: alt ekstremite nörolojik muayenesi, perianal duyu (iğne), anal tonus ve isteğe bağlı kasılma (gizlilik ve refakatçi ile).",
+      "Mesane ultrasonu: miksiyon sonrası rezidü.",
+      "MR yapılamıyorsa BT miyelografi; sevk gerektiren hastayı bekletme."
+     ],
+     "refs": [
+      "cesgirft"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kauda ekina şüphesiyle MR çekilen hastaların yalnız küçük bir kısmında sendrom doğrulanır; yine de kaçırılan vakalar en sık tıbbi hukuk davaları arasındadır, bu yüzden düşük eşik doğru stratejidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bilateral siyatik + sfinkter + eyer = kauda ekina.",
+      "Acil MR.",
+      "Rezidü idrar > 200 mL.",
+      "CES-I evresinde ameliyat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kauda ekina alt motor nöron bulguları verir (refleks kaybı); konus medullaris daha simetrik ve erken sfinkter bulgusuyla gelir.",
+      "En sık neden L4-L5 veya L5-S1 santral disk hernisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Bel ağrılı her hastaya idrar yapmada değişiklik ve tuvalet kâğıdını hissetme sorusunu sor; yazılı olarak kaydet.",
+      "Taburcu ettiğin bel ağrılı hastaya kauda ekina uyarı belirtilerini anlat ve yazılı ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "40 yaşında, 1 haftadır bel ağrısı, bugün iki bacağa yayılan ağrı, idrar yaparken zorlanma. Perianal duyu azalmış. Rezidü 350 mL.",
+     "question": "Yaklaşım?",
+     "answer": "Kauda ekina (CES-I/R sınırında): acil lumbosakral MR, beyin cerrahisi, sonda; acil dekompresyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cesgirft",
+   "title": "National suspected cauda equina syndrome pathway (GIRFT) ve kauda ekina derlemeleri",
+   "authors": "Getting It Right First Time (NHS England)",
+   "journal": "2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cauda+equina+syndrome+emergency+department+diagnosis+review"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute lumbosacral radiculopathy: cauda equina syndrome",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cauda%20equina%20syndrome"
+  }
+ ]
+}
