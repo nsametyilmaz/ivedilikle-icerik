@@ -11,6 +11,9 @@ AHA_CP = K("acc21cp", "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the E
 ESC_HF = K("esc21hf", "2021 ESC Guidelines for heart failure + 2023 focused update", "McDonagh TA, et al.",
            "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639", 2023, "guideline", "free-copyright",
            "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure")
+ESC_HF26 = K("esc26hf", "2026 ESC Guidelines for the management of heart failure", "Køber L, Adamo M, et al.",
+           "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)", 2026, "guideline", "free-copyright",
+           "https://doi.org/10.1093/eurheartj/ehag100")
 ESC_AF = K("esc24af", "2024 ESC Guidelines for the management of atrial fibrillation", "Van Gelder IC, et al.",
            "Eur Heart J. 2024;45(36):3314-3414", 2024, "guideline", "free-copyright",
            "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation")

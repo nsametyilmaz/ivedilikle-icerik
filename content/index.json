@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 43,
+ "contentVersion": 44,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -670,13 +670,13 @@
   },
   {
    "id": "akut-kalp-yetmezligi",
-   "title": "Akut kalp yetmezliği",
+   "title": "Akut (dekompanse) kalp yetmezliği",
    "chapter": "kardiyovaskuler",
    "status": "draft",
-   "version": 1,
+   "version": 2,
    "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "Dört klinik tablo: akut dekompanse KY, akut pulmoner ödem, izole sağ ventrikül yetmezliği, kardiyojenik şok.",
+   "minutes": 18,
+   "summary": "ESC 2026 'akut KY' yerine 'dekompanse KY' diyor; hastane içi bakım üç evrede: ilk müdahale, stabilizasyon, taburculuk öncesi ve erken dönem.",
    "kind": "topic"
   },
   {
@@ -4839,6 +4839,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-akut-kalp-yetmezligi-v2",
+   "date": "2026-12-05",
+   "topicId": "akut-kalp-yetmezligi",
+   "title": "Akut (dekompanse) kalp yetmezliği güncellendi",
+   "note": "ESC 2026 kalp yetmezliği kılavuzuna göre yenilendi: dekompanse KY terimi, üç evre, idrar Na ile diüretik ayarı, hastanede SGLT2i, şok ve mekanik destek önerileri, 'Ne değişti' bölümü."
+  },
   {
    "id": "2026-12-05-eriskin-als-v2",
    "date": "2026-12-05",

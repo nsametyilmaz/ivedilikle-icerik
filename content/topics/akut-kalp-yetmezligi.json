@@ -1,17 +1,19 @@
 {
  "id": "akut-kalp-yetmezligi",
- "title": "Akut kalp yetmezliği",
+ "title": "Akut (dekompanse) kalp yetmezliği",
  "chapter": "kardiyovaskuler",
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-05",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESC 2021 KY + 2023 güncellemesi",
+ "mainGuideline": "ESC 2026 KY kılavuzu",
  "summary": [
-  "Dört klinik tablo: akut dekompanse KY, akut pulmoner ödem, izole sağ ventrikül yetmezliği, kardiyojenik şok.",
-  "Konjesyon (ıslak/kuru) ve perfüzyon (sıcak/soğuk) değerlendirmesi tedaviyi yönlendirir.",
-  "IV furosemid: daha önce kullanmayana 20-40 mg; kullanana günlük oral dozun 1-2 katı. 2. saatte idrar Na < 50-70 mmol/L veya 6 saatte idrar < 100-150 mL/saat ise doz artır.",
-  "Pulmoner ödemde CPAP/NIV ve (SKB > 110 mmHg ise) nitrat erken.",
+  "ESC 2026 'akut KY' yerine 'dekompanse KY' diyor; hastane içi bakım üç evrede: ilk müdahale, stabilizasyon, taburculuk öncesi ve erken dönem.",
+  "Dört klinik tablo: sol taraflı konjesyon, sağ taraflı konjesyon, akut pulmoner ödem, kardiyojenik şok. Konjesyon (ıslak/kuru) ve perfüzyon (sıcak/soğuk) tedaviyi yönlendirir.",
+  "Sıvı yüklü her hastaya IV loop diüretik (I, A). Diüretik kullanmayana furosemid 20-40 mg IV; kullanana günlük oral dozun 1-2 katı.",
+  "Yetersiz yanıtta loop diüretik dozunu artır; kısa süreli IV asetazolamid ya da oral hidroklorotiyazid ekle (IIa). İdrar sodyumuna göre doz ayarı yeni (IIb).",
+  "Stabilizasyondan sonra hastanede SGLT2 inhibitörü başla (I, yeni). Taburcu öncesi ve ilk 6 haftada temel tedaviyi hızla başlat ve artır (I).",
+  "Pulmoner ödemde erken NIV (IIa); SKB > 110 mmHg ise vazodilatör düşünülebilir (IIb). Rutin opiat yok (III).",
   "Nedeni ara: CHAMPIT (AKS, hipertansif acil, aritmi, mekanik neden, PE, enfeksiyon, tamponad)."
  ],
  "sections": [
@@ -23,12 +25,15 @@
     {
      "type": "list",
      "items": [
-      "Dispne, ortopne, raller, JVD, ödem; POCUS'ta B çizgileri ve plevral sıvı, VCI geniş.",
-      "BNP < 100 pg/mL veya NT-proBNP < 300 pg/mL akut KY'yi büyük olasılıkla dışlar.",
-      "EKG, troponin, kreatinin, elektrolitler, laktat, akciğer grafisi, eko."
+      "**Sol taraflı konjesyon:** dispne, ortopne, raller, S3, yüksek natriüretik peptid.",
+      "**Sağ taraflı konjesyon:** periferik ödem, JVD, hepatomegali, kreatinin ve karaciğer enzimlerinde artış.",
+      "**Hipoperfüzyon:** soğuk ve terli ekstremite, oligüri, dar nabız basıncı, konfüzyon, laktat artışı.",
+      "POCUS: B çizgileri, plevral sıvı, geniş ve solunumla değişmeyen VCI; ekokardiyografi neden ve fenotip için.",
+      "BNP < 100 pg/mL veya NT-proBNP < 300 pg/mL dekompanse KY'yi büyük olasılıkla dışlar.",
+      "EKG, troponin, kreatinin, elektrolitler, laktat, akciğer grafisi."
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     },
     {
@@ -48,7 +53,7 @@
       ],
       [
        "Soğuk-kuru",
-       "Dikkatli sıvı, inotrop düşün"
+       "Dikkatli sıvı yüklemesi, yanıt yoksa inotrop düşün"
       ],
       [
        "Sıcak-kuru",
@@ -56,14 +61,56 @@
       ]
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Yeni fenotip tanımları (ESC 2026):** hafif azalmış EF (HFmrEF, %41-49) kalktı. EF < %50 ise HFrEF, ≥ %50 ise HFpEF (semptom + diyastolik disfonksiyon kanıtı). Evreleme A'dan (risk altında) D'ye (ileri KY) kadar.",
+     "refs": [
+      "esc26hf"
      ]
     },
     {
      "type": "p",
      "text": "**Neden (CHAMPIT):** akut koroner sendrom, hipertansif acil, aritmi, mekanik neden (papiller kas rüptürü, VSD, kapak), PE, enfeksiyon, tamponad.",
      "refs": [
-      "esc21hf"
+      "esc26hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "evreler",
+   "title": "Hastane içi üç evre",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Amaç",
+      "Yapılacaklar"
+     ],
+     "rows": [
+      [
+       "1. İlk müdahale (acil servis)",
+       "Hayatı tehdit eden durumu ve nedeni bul",
+       "Solunum yetmezliği, hipoperfüzyon, şok; CHAMPIT; O2/NIV, IV diüretik, gerekiyorsa vazoaktif ilaç."
+      ],
+      [
+       "2. Stabilizasyon",
+       "Dekonjesyon ve organ koruması",
+       "Diüretik yanıtını izle ve dozu artır; SGLT2 inhibitörü başla; temel tedaviyi sürdür ya da başla."
+      ],
+      [
+       "3. Taburcu öncesi ve erken dönem",
+       "Rezidüel konjesyonu sıfırla, tedaviyi optimize et",
+       "Kalıcı konjesyonu dışla (I, C); temel tedaviyi hızla başlat ve 6 hafta içinde sık vizitlerle artır (I, B2); kardiyak rehabilitasyon (IIa)."
+      ]
+     ],
+     "refs": [
+      "esc26hf"
      ]
     }
    ]
@@ -75,11 +122,11 @@
    "blocks": [
     {
      "type": "flow",
-     "title": "Akut KY'de diüretik tedavi (ESC 2021)",
+     "title": "Dekompanse KY'de diüretik tedavi",
      "steps": [
       {
        "kind": "start",
-       "text": "Konjesyonlu akut KY"
+       "text": "Sıvı yüklü hasta: IV loop diüretik (I, A)"
       },
       {
        "kind": "step",
@@ -87,62 +134,85 @@
       },
       {
        "kind": "decision",
-       "text": "2. saatte spot idrar Na > 50-70 mmol/L veya 6 saatte idrar > 100-150 mL/saat mi?",
+       "text": "2. saatte spot idrar Na > 50-70 mmol/L veya 6 saatte idrar > 100-150 mL/saat mi? [T]",
        "yes": "Yanıt yeterli: dozu sürdür (günde 2-3 kez)",
-       "no": "Doz iki katına (günlük en fazla 400-600 mg)"
+       "no": "Loop dozunu iki katına çıkar"
       },
       {
        "kind": "decision",
        "text": "Yanıt hâlâ yetersiz mi?",
-       "yes": "Kombinasyon: tiyazid veya asetazolamid ekle",
+       "yes": "Asetazolamid IV ya da hidroklorotiyazid ekle (IIa)",
        "no": "Sürdür, dekonjesyona kadar"
       },
       {
        "kind": "end",
-       "text": "Dirençli: renal replasman tedavisi, mekanik destek"
+       "text": "Dirençli: ultrafiltrasyon (IIb), son dönem böbrekte RRT (IIa); ileri KY'ye yönlendir"
       }
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Yukarıdaki idrar Na ve idrar miktarı eşikleri ESC 2021 ve HFA uzlaşısından geliyor; ESC 2026 idrar sodyumuyla yönlendirmeyi öneriyor (IIb, B1) ama eşikleri şekilde veriyor, metinden doğrulanamadı [T].",
+     "refs": [
+      "esc26hf"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "İlaç",
-      "Doz"
+      "Tedavi",
+      "ESC 2026 önerisi ve doz"
      ],
      "rows": [
       [
+       "Oksijen",
+       "SpO2 < %90 veya PaO2 < 60 mmHg ise (I, C)."
+      ],
+      [
+       "NIV (CPAP/BiPAP)",
+       "Solunum sıkıntısında (SS > 25/dk, SpO2 < %90) olabildiğince erken (IIa, B2). PEEP 5-10 cmH2O. Kötüleşirse entübasyon (I, C)."
+      ],
+      [
        "Nitrogliserin",
-       "SKB > 110 mmHg ise. Dil altı 0,4 mg; IV 10-20 mcg/dk başla, 3-5 dk'da bir 5-10 mcg/dk artır, en fazla 200 mcg/dk [T]."
+       "SKB > 110 mmHg ise ilk tedavi olarak düşünülebilir (IIb, C). Dil altı 0,4 mg; IV 10-20 mcg/dk başla, 3-5 dk'da bir 5-10 mcg/dk artır, en fazla 200 mcg/dk [T]."
       ],
       [
-       "CPAP/NIV",
-       "Pulmoner ödem + solunum sıkıntısı (SpO2 < %90, SS > 25/dk): erken başla, PEEP 5-10 cmH2O."
+       "Asetazolamid",
+       "Loop diüretiğe ek, kısa süreli: 500 mg IV günde bir (ADVOR) [T]. Alternatif oral hidroklorotiyazid (IIa, B1)."
       ],
       [
-       "Asetazolamid (ek)",
-       "500 mg IV günde bir, loop diüretiğe ek (ADVOR) [T]."
+       "SGLT2 inhibitörü",
+       "Stabilizasyondan sonra hastanede başla (I, B1): dapagliflozin ya da empagliflozin 10 mg günde bir."
       ],
       [
-       "Dobutamin",
-       "Hipoperfüzyonda 2-20 mcg/kg/dk."
+       "Dobutamin (inotrop)",
+       "SKB < 90 mmHg ve sıvıya yanıtsız hipoperfüzyonda düşünülebilir (IIb, C). 2-20 mcg/kg/dk."
       ],
       [
        "Noradrenalin",
-       "Kardiyojenik şokta hipotansiyon için 0,05-0,5 mcg/kg/dk [T]."
+       "Kardiyojenik şokta tercih edilen vazopresör (IIb, C). 0,05-0,5 mcg/kg/dk [T]."
+      ],
+      [
+       "Opiat",
+       "Rutin değil (III, C); yalnızca şiddetli ağrı veya anksiyetede."
+      ],
+      [
+       "Ultrafiltrasyon",
+       "Diüretik artırımına dirençli sıvı yükünde düşünülebilir (IIb, C)."
       ]
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     },
     {
      "type": "p",
-     "text": "Morfin rutin önerilmez (artmış mortalite ve entübasyon ilişkisi). O2 yalnızca SpO2 < %90 veya PaO2 < 60 mmHg ise.",
+     "text": "Tromboembolizm profilaksisi (örneğin DMAH) antikoagüle olmayan hastada önerilir. Evde kullanılan beta-blokeri şok ya da ağır hipoperfüzyon yoksa kesme; ileri KY'de hipoperfüzyon varsa azaltılabilir (IIa, C).",
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     },
     {
@@ -175,7 +245,27 @@
        "decimals": 0
       }
      ],
-     "note": "ESC 2021: diüretik kullanmayan hastada 20-40 mg IV; kullanana oral günlük dozun 1-2 katı. Bolus olarak, günde 2-3 kez."
+     "note": "Diüretik kullanmayan hastada 20-40 mg IV; kullanana oral günlük dozun 1-2 katı. Bolus olarak, günde 2-3 kez."
+    }
+   ]
+  },
+  {
+   "key": "sok",
+   "title": "Kardiyojenik şok ve mekanik destek",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SCAI evreleri: A risk altında, B şok öncesi, C klasik şok, D kötüleşen, E ekstremis.",
+      "Geçici mekanik destek (MCS) adayı hastada çok disiplinli **şok ekibi** (I, C, yeni).",
+      "STEMI'ye bağlı, sol ventrikül sistolik disfonksiyonlu ve hipoksik beyin hasarı riski olmayan seçilmiş hastada mikroaksiyel akım pompası (Impella) düşünülmeli (IIa, B1, yeni; DanGer Shock).",
+      "Seçilmemiş AMİ şokunda geçici MCS önerilmez, zarar riski var (III, B1). Seçilmemiş kardiyojenik şokta IABP önerilmez (III, B1).",
+      "MI'ın mekanik komplikasyonlarında kesin tedaviye köprü olarak geçici MCS (IIa, C)."
+     ],
+     "refs": [
+      "esc26hf"
+     ]
     }
    ]
   },
@@ -187,7 +277,17 @@
     {
      "type": "callout",
      "kind": "interesting",
+     "text": "ESC 2026 'akut' kelimesini bıraktı, çünkü hastaların çoğu birden değil günler içinde kötüleşiyor; yeni ad 'dekompanse KY'."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
      "text": "DOSE çalışmasında (2011) yüksek doz (oral dozun 2,5 katı) ile düşük doz IV furosemid arasında sağkalımda fark yoktu, ama yüksek doz daha hızlı dekonjesyon sağladı ve geçici kreatinin artışı kalıcı hasara yol açmadı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "STRONG-HF'de taburcu öncesi başlayıp 2 hafta içinde tam doza çıkarılan tedavi 180 günlük ölüm veya yeniden yatışı azalttı; 2026 bunu Sınıf I yaptı."
     },
     {
      "type": "callout",
@@ -207,8 +307,9 @@
      "items": [
       "Sıcak/soğuk, ıslak/kuru.",
       "Furosemid: yeni 20-40 mg IV; kronik oral dozun 1-2 katı.",
-      "2. saat idrar Na < 50-70 = doz artır.",
-      "SKB > 110 = nitrat; morfin rutin yok.",
+      "Yanıt yetersiz: loop'u artır, asetazolamid ya da HCTZ ekle.",
+      "Stabil olunca SGLT2i hastanede başla.",
+      "SKB > 110 = nitrat; opiat rutin yok.",
       "CHAMPIT."
      ]
     }
@@ -223,9 +324,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Kardiyojenik şokta ilk vazopresör noradrenalin, inotrop dobutamin.",
+      "ESC 2026'da HFmrEF yok: EF < %50 HFrEF, ≥ %50 HFpEF.",
+      "Kardiyojenik şokta tercih edilen vazopresör noradrenalin, inotrop dobutamin.",
+      "Seçilmemiş kardiyojenik şokta IABP önerilmez (III).",
       "BNP obezitede düşük, böbrek yetmezliğinde yüksek çıkar.",
-      "Akut KY'de beta-blokerin evde kullanılıyorsa kesilmesi gerekmez; şok veya ağır hipoperfüzyonda azalt/kes.",
       "Asetazolamid proksimal tübülde etkili; ADVOR'da dekonjesyonu hızlandırdı."
      ]
     }
@@ -242,6 +344,7 @@
      "items": [
       "Hipertansif pulmoner ödemde yüksek doz nitrogliserin bolusu (örneğin 400-800 mcg dil altı, tekrar) kullanılabilir [T]; IV infüzyon hazırlanırken dil altı başla.",
       "Mesane kateteri yerine idrar ölçümü ve spot idrar Na yeterli olabilir; enfeksiyon riskini düşün.",
+      "Yatış kararından sonra acilde beklerken SGLT2 inhibitörünü 'stabil olunca başla' notuyla order'a yaz; taburcu listesinde unutulmasın.",
       "Taburcu etmeden önce: kilo, potasyum, kreatinin, oral diüretik dozu ve 1-2 hafta içinde kontrol."
      ]
     }
@@ -257,7 +360,7 @@
      "title": "Kurgu vaka",
      "text": "72 yaşında kadın, gece başlayan nefes darlığı, KB 210/110, SpO2 %84, yaygın raller. EKG sinüs taşikardisi, iskemi yok.",
      "question": "İlk 15 dakikada ne yaparsın?",
-     "answer": "Hipertansif akut pulmoner ödem (SCAPE). Oturt, CPAP/NIV (PEEP 5-10), dil altı nitrogliserin ve hızla IV nitrogliserin infüzyonu titre ederek, furosemid 40 mg IV (diüretik kullanmıyorsa). Morfin verme; troponin ve eko ile nedeni ara."
+     "answer": "Hipertansif akut pulmoner ödem (SCAPE). Oturt, erken NIV (PEEP 5-10), dil altı nitrogliserin ve hızla IV nitrogliserin infüzyonu titre ederek, furosemid 40 mg IV (diüretik kullanmıyorsa). Opiat verme; troponin ve eko ile nedeni ara. Stabil olunca SGLT2 inhibitörü başla."
     }
    ]
   },
@@ -268,11 +371,65 @@
    "blocks": [
     {
      "type": "change",
-     "date": "2021",
-     "old": "Akut KY'de diüretik dozu sabit, yanıt değerlendirmesi yok.",
-     "new": "ESC 2021: 2. saat idrar Na ve 6. saat idrar miktarıyla yanıt değerlendirmesi ve doz titrasyonu.",
+     "date": "2026",
+     "old": "'Akut kalp yetmezliği' terimi.",
+     "new": "'Dekompanse kalp yetmezliği'; hastane içi bakım üç evrede (ilk müdahale, stabilizasyon, taburcu öncesi/erken dönem).",
      "refs": [
-      "esc21hf"
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Fenotipler: HFrEF (≤ %40), HFmrEF (%41-49), HFpEF (≥ %50).",
+     "new": "HFmrEF kaldırıldı: HFrEF < %50, HFpEF ≥ %50. Evre A-D benimsendi.",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Diüretik yanıtı idrar Na ve miktarıyla değerlendiriliyordu, ayrı öneri sınıfı yoktu.",
+     "new": "İlk günlerde idrar sodyumuna göre diüretik ayarı düşünülebilir (IIb, B1, yeni öneri).",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Asetazolamid için ayrı öneri yoktu; tiyazid yalnızca dirençli ödemde.",
+     "new": "Daha önce loop kullanan sıvı yüklü hastada kısa süreli IV asetazolamid ya da oral HCTZ (IIa, B1).",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "SGLT2 inhibitörü kronik tedavide; hastanede başlama önerisi yoktu.",
+     "new": "Stabilizasyondan sonra hastanede SGLT2 inhibitörü başla (I, B1).",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Taburcu sonrası titrasyon (STRONG-HF) 2023 güncellemesinde.",
+     "new": "Temel tedaviyi taburcu öncesi başlatıp ilk 6 haftada sık vizitle artır (I, B2); 1-2 haftada bir titrasyon (I, C).",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "IABP yalnızca MI sonrası şokta rutin önerilmiyordu.",
+     "new": "Seçilmemiş tüm kardiyojenik şokta IABP önerilmez (III, B1); STEMI şokunda seçilmiş hastaya mikroaksiyel pompa (IIa, B1); şok ekibi (I, C).",
+     "refs": [
+      "esc26hf"
      ]
     }
    ]
@@ -280,14 +437,14 @@
  ],
  "sources": [
   {
-   "id": "esc21hf",
-   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
-   "authors": "McDonagh TA, et al.",
-   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
-   "year": 2023,
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
    "type": "guideline",
    "license": "free-copyright",
-   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
   },
   {
    "id": "advor",
@@ -308,6 +465,16 @@
    "type": "rct",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/21366472/"
+  },
+  {
+   "id": "stronghf",
+   "title": "Safety and efficacy of an intensive treatment strategy following acute heart failure hospitalisation (STRONG-HF)",
+   "authors": "Mebazaa A, et al.",
+   "journal": "Lancet. 2022;400:1938-1952",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36356631/"
   },
   {
    "id": "utd",
