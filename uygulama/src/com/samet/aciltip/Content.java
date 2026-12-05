@@ -181,6 +181,11 @@ public class Content {
                     }
                 }
                 writeAtomic("index.json", remoteBytes);
+                try {
+                    byte[] tz = fetch(base + "/taptaze.json", true);
+                    new JSONObject(new String(tz, StandardCharsets.UTF_8)); // bozuksa kaydetme
+                    writeAtomic("taptaze.json", tz);
+                } catch (Exception ignored) { }
 
                 Set<String> known = new HashSet<>();
                 JSONArray lc = local.optJSONArray("changelog");

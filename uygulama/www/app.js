@@ -68,6 +68,7 @@ const S = {
 };
 
 function loadIndex() {
+  _calcCount = null;
   S.index = JSON.parse(A.read('index.json'));
   S.topics = {}; S.searchIdx = null;
   try { S.unread = new Set(JSON.parse(A.unread())); } catch (e) { S.unread = new Set(); }
@@ -157,15 +158,12 @@ function vHome() {
         '<button class="btn full" data-open="' + esc(lastId) + '">Devam et</button></div>';
     }
   }
-  const un = idx.changelog.filter((c) => S.unread.has(c.topicId));
-  if (un.length) {
-    h += '<div class="h2">Güncellenenler</div>';
-    un.slice(0, 3).forEach((c) => { h += '<div class="card tap" data-open="' + esc(c.topicId) + '"><span class="pill new">YENİ</span> <b>' + esc(c.title) + '</b><div class="small">' + esc(c.note) + '</div></div>'; });
-  }
-  for (const [kind, name] of [['topic', 'konular'], ['drug', 'ilaçlar']]) {
-    const all = idx.topics.filter((t) => (t.kind || 'topic') === kind), rd = all.filter(ready);
-    h += '<div class="h2">Hazır ' + name + ' <span class="muted small">(' + rd.length + '/' + all.length + ')</span></div><div style="padding:0 8px">' + rd.map(topicRow).join('') + '</div>';
-  }
+  const cnt = (k) => idx.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
+  h += '<div class="tiles">' +
+    '<button class="tile" data-tab="topics"><span class="ti">' + icon('book') + '</span><b>Konular</b><span>' + cnt('topic') + ' konu</span></button>' +
+    '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + ' ilaç</span></button>' +
+    '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + ' araç</span></button></div>';
+  h += taptazeCard(3);
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
 }
@@ -203,6 +201,30 @@ function vCalcs() {
     } else h += '<div class="card tap" data-calcopen="' + esc(x.key) + '"><div style="font-weight:600">🧮 ' + esc(x.b.title) + '</div><div class="small muted">' + esc(x.m.title) + '</div></div>';
   });
   return h;
+}
+
+let _calcCount = null;
+function calcCount() { if (_calcCount == null) _calcCount = allCalcs().length; return _calcCount; }
+const tzKey = (it) => { const today = new Date().toISOString().slice(0, 10); return it.date > today ? '0000' + it.date : it.date; };
+function tzSorted(t) { return (t.items || []).slice().sort((a, b) => (tzKey(a) < tzKey(b) ? 1 : -1)); }
+function taptaze() { try { return JSON.parse(A.read('taptaze.json') || '{"items":[]}'); } catch (e) { return { items: [] }; } }
+function tzItem(it) {
+  const tps = (it.topicIds || []).map(meta).filter(ready);
+  return '<div class="tz"><div class="small muted">' + esc(it.date) + ' · ' + esc(it.source || '') + (it.kind === 'textbook' ? ' · textbook' : '') + '</div>' +
+    '<div style="font-weight:600">' + esc(it.title) + '</div>' + (it.summary ? '<div class="small">' + rich(it.summary, '') + '</div>' : '') +
+    '<div class="tzl">' + (it.url ? '<button class="btn ghost" data-url="' + esc(it.url) + '">Kaynağı aç</button>' : '') +
+    tps.map((m) => '<button class="btn ghost" data-open="' + esc(m.id) + '">' + esc(m.title) + ' ›</button>').join('') + '</div></div>';
+}
+function taptazeCard(n) {
+  const t = taptaze(), items = tzSorted(t);
+  if (!items.length) return '';
+  return '<div class="card tzc"><div style="display:flex;align-items:center"><div style="flex:1"><div class="label">🌱 Taptaze</div><div class="small muted">Yeni kılavuz ve textbook baskıları · ' + esc(t.updatedAt || '') + '</div></div>' +
+    (items.length > n ? '<button class="btn ghost" data-act="taptaze">Tümü ›</button>' : '') + '</div>' + items.slice(0, n).map(tzItem).join('') + '</div>';
+}
+function vTaptaze() {
+  const t = taptaze(), items = tzSorted(t);
+  return bar('Taptaze') + '<div class="small muted" style="padding:0 20px 8px">Haftalık taranan yeni kılavuz ve textbook baskıları. Son tarama: ' + esc(t.updatedAt || '-') + '</div>' +
+    '<div class="card tzc">' + items.map(tzItem).join('') + '</div>';
 }
 
 function syncText() {
@@ -482,7 +504,7 @@ function render(fresh) {
   const c = cur();
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
-  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), reader: () => vReader(c) }[c.v]();
+  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -539,6 +561,7 @@ document.addEventListener('click', (ev) => {
   switch (d.act) {
     case 'search': return go({ v: 'search' });
     case 'settings': return go({ v: 'settings' });
+    case 'taptaze': return go({ v: 'taptaze' });
     case 'back': return back();
     case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
     case 'sync': return doSync();
