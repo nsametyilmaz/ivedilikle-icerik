@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 23,
+ "contentVersion": 24,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -2300,49 +2300,89 @@
    "id": "hipotermi",
    "title": "Hipotermi",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Kaza hipotermisi: çekirdek ısı < 35 °C. Ölçüm: özofageal (en doğru), epitimpanik veya rektal; normal termometre düşük değerleri ölçemez.",
+   "kind": "topic"
   },
   {
    "id": "sicak-carpmasi",
    "title": "Sıcak çarpması",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Sıcak çarpması: çekirdek ısı genellikle > 40 °C + santral sinir sistemi bozukluğu (konfüzyon, nöbet, koma). Terleme olabilir.",
+   "kind": "topic"
   },
   {
    "id": "donma",
-   "title": "Donma",
+   "title": "Donma (frostbite)",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Donma dokunun donmasıdır; el, ayak, kulak, burun en sık. Önce hipotermiyi ve travmayı tedavi et.",
+   "kind": "topic"
   },
   {
    "id": "bogulma",
    "title": "Boğulma",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Boğulmada temel sorun hipoksidir; tedavinin özü oksijenasyon ve ventilasyondur.",
+   "kind": "topic"
   },
   {
    "id": "elektrik-ve-yildirim-yaralanmasi",
    "title": "Elektrik ve yıldırım yaralanması",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Yüksek voltaj (> 1000 V) derin doku hasarı yapar; deri yanığı küçük görünse de kas nekrozu, rabdomiyoliz ve kompartman sendromu olabilir.",
+   "kind": "topic"
   },
   {
    "id": "dalgic-hastaligi",
-   "title": "Dalgıç hastalığı",
+   "title": "Dalgıç hastalığı (dekompresyon hastalığı)",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Dekompresyon hastalığı (DCS): hızlı çıkışta dokuda çözünen azotun kabarcık oluşturması. Belirtiler çoğunlukla dalıştan sonraki ilk 6 saatte.",
+   "kind": "topic"
   },
   {
    "id": "yuksek-irtifa-hastaligi",
    "title": "Yüksek irtifa hastalığı",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "2500 m üstüne hızlı çıkışta görülür; akut dağ hastalığı (AMS), yüksek irtifa beyin ödemi (HACE), yüksek irtifa akciğer ödemi (HAPE).",
+   "kind": "topic"
   },
   {
    "id": "hayvan-isiriklari",
    "title": "Hayvan ısırıkları",
    "chapter": "cevresel-aciller",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Önce bol su ve sabunla en az 15 dakika yıka; bu kuduz ve enfeksiyon riskini en çok azaltan adımdır.",
+   "kind": "topic"
   },
   {
    "id": "primer-ve-sekonder-baki",
@@ -4184,6 +4224,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-hayvan-isiriklari-v1",
+   "date": "2026-12-05",
+   "topicId": "hayvan-isiriklari",
+   "title": "Hayvan ısırıkları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-yuksek-irtifa-hastaligi-v1",
+   "date": "2026-12-05",
+   "topicId": "yuksek-irtifa-hastaligi",
+   "title": "Yüksek irtifa hastalığı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-dalgic-hastaligi-v1",
+   "date": "2026-12-05",
+   "topicId": "dalgic-hastaligi",
+   "title": "Dalgıç hastalığı (dekompresyon hastalığı) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-elektrik-ve-yildirim-yaralanmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "elektrik-ve-yildirim-yaralanmasi",
+   "title": "Elektrik ve yıldırım yaralanması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-bogulma-v1",
+   "date": "2026-12-05",
+   "topicId": "bogulma",
+   "title": "Boğulma eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-donma-v1",
+   "date": "2026-12-05",
+   "topicId": "donma",
+   "title": "Donma (frostbite) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-sicak-carpmasi-v1",
+   "date": "2026-12-05",
+   "topicId": "sicak-carpmasi",
+   "title": "Sıcak çarpması eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipotermi-v1",
+   "date": "2026-12-05",
+   "topicId": "hipotermi",
+   "title": "Hipotermi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-immunoterapi-yan-etkileri-v1",
    "date": "2026-12-05",

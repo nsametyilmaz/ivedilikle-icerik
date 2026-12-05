@@ -1,0 +1,176 @@
+{
+ "id": "elektrik-ve-yildirim-yaralanmasi",
+ "title": "Elektrik ve yıldırım yaralanması",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WMS 2023 yıldırım rehberi + derlemeler",
+ "summary": [
+  "Yüksek voltaj (> 1000 V) derin doku hasarı yapar; deri yanığı küçük görünse de kas nekrozu, rabdomiyoliz ve kompartman sendromu olabilir.",
+  "Düşük voltaj (ev elektriği): belirtisiz hastada EKG normalse ve bilinç kaybı yoksa taburculuk güvenlidir.",
+  "Alternatif akım tetani yapar ('yapışıp kalma'); doğru akım ve yıldırım genellikle hastayı fırlatır (travma).",
+  "Yıldırımda asistoli ve solunum arresti sık; 'ters triyaj': yanıtsız ve nefes almayanları önce canlandır.",
+  "Ağır yanıkta Parkland formülü elektrik yanığında sıvı ihtiyacını hafife alır; idrar çıkışına göre ayarla."
+ ],
+ "sections": [
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu veya durum",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Düşük voltaj, belirtisiz, EKG normal",
+       "Taburcu"
+      ],
+      [
+       "Bilinç kaybı, anormal EKG, yüksek voltaj, gebelik, ıslak deri ile temas, göğüsten geçen akım",
+       "Monitör, EKG; troponin ve CK; 24 saate kadar izlem [T]"
+      ],
+      [
+       "Koyu idrar, CK yüksek",
+       "Rabdomiyoliz: SF, idrar çıkışı 1-1,5 mL/kg/saat"
+      ],
+      [
+       "Gergin ekstremite, ağrı",
+       "Kompartman basıncı, fasiyotomi için cerrahi"
+      ],
+      [
+       "Yıldırım",
+       "Kulak zarı perforasyonu, keraunoparalizi (geçici paralizi), Lichtenberg figürleri"
+      ]
+     ],
+     "refs": [
+      "elekrev",
+      "wmslight23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Gebe kadında elektrik çarpması sonrası düşük voltajda da fetal izlem önerilir (obstetri).",
+      "Ağız köşesi yanığı (çocukta kablo ısırma): labiyal arter kanaması 1-2 hafta sonra olabilir.",
+      "Katarakt aylar sonra gelişebilir."
+     ],
+     "refs": [
+      "elekrev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yıldırım çarpmasının ölüm oranı yaklaşık %10'dur; çarpılan çoğu kişi yaşar. Lichtenberg figürleri ise bir yanık değil, deride eğreltiotu yaprağına benzeyen ve saatler içinde kaybolan geçici bir izdir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Küçük yanık, büyük hasar.",
+      "EKG her hastaya.",
+      "Rabdomiyoliz ve kompartman.",
+      "Yıldırım: ters triyaj."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Alternatif akım doğru akımdan daha tehlikelidir (tetani, VF).",
+      "Yıldırımda en sık ölüm nedeni kardiyak arresttir (asistoli).",
+      "Keraunoparalizi saatler içinde düzelir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Elektrik çarpan işçide giriş ve çıkış yanığını ara; aradaki hat derin hasarın yolunu gösterir.",
+      "Önce kaynağın kesildiğinden emin ol; kurtarıcı yaralanmasın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Trafo bakımında 10 kV'luk hatta temas eden işçi; sağ elde ve sol ayakta küçük yanıklar, EKG'de sinüs taşikardisi, idrar koyu.",
+     "question": "Yaklaşım?",
+     "answer": "Yüksek voltaj: monitör, CK ve miyoglobin, SF ile idrar çıkışı hedefi, kompartman takibi, yanık merkezi ve cerrahi konsültasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "elekrev",
+   "title": "Electrical injuries: a review for the emergency clinician",
+   "authors": "Gentges J, Schieche C.",
+   "journal": "Emerg Med Pract. 2018 / Emerg Med Clin North Am",
+   "year": 2018,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=electrical+injuries+review+emergency+clinician"
+  },
+  {
+   "id": "wmslight23",
+   "title": "Wilderness Medical Society clinical practice guidelines for the prevention and treatment of lightning injuries: 2023 update",
+   "authors": "Jensen JD, et al.",
+   "journal": "Wilderness Environ Med. 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lightning+injuries+Wilderness+Medical+Society+clinical+practice+guidelines"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Electrical injuries and lightning strikes: Evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=electrical%20injury"
+  }
+ ]
+}

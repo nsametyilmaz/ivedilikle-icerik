@@ -1,0 +1,210 @@
+{
+ "id": "sicak-carpmasi",
+ "title": "Sıcak çarpması",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WMS 2024 sıcak hastalıkları rehberi",
+ "summary": [
+  "Sıcak çarpması: çekirdek ısı genellikle > 40 °C + santral sinir sistemi bozukluğu (konfüzyon, nöbet, koma). Terleme olabilir.",
+  "Klasik (yaşlı, kronik hasta, sıcak hava dalgası) ve egzersize bağlı (genç, sporcu, asker) iki tipi vardır.",
+  "Tedavi hızlı soğutmadır: 'Önce soğut, sonra nakil'; en etkili yöntem soğuk suya daldırma.",
+  "Hedef 30 dakika içinde < 39 °C; 38,5-39 °C'de soğutmayı durdur (aşırı soğutmayı önle).",
+  "Antipiretikler etkisizdir; dantrolen önerilmez."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Sıcak hastalıkları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Isı",
+      "Bilinç",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Sıcak ödemi, kramp, senkop",
+       "Normal",
+       "Normal",
+       "Serin ortam, sıvı ve tuz"
+      ],
+      [
+       "Sıcak bitkinliği",
+       "< 40 °C",
+       "Normal",
+       "Serin ortam, oral/IV sıvı, gözlem"
+      ],
+      [
+       "Sıcak çarpması",
+       "Genellikle > 40 °C",
+       "Bozuk",
+       "Acil soğutma"
+      ]
+     ],
+     "refs": [
+      "wmsheat24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sogutma",
+   "title": "Soğutma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yöntem",
+      "Hız (yaklaşık)",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Soğuk/buzlu suya daldırma (boyuna kadar)",
+       "0,15-0,35 °C/dk",
+       "Altın standart, özellikle egzersize bağlı"
+      ],
+      [
+       "Örtü ıslatma (ıslak çarşaf, buz havlu döndürme)",
+       "Orta",
+       "Daldırma yoksa"
+      ],
+      [
+       "Buharlaştırma (ılık su spreyi + fan)",
+       "0,04-0,08 °C/dk",
+       "Klasik tipte pratik seçenek"
+      ],
+      [
+       "Buz paketi (boyun, koltuk altı, kasık)",
+       "Düşük",
+       "Tek başına yetersiz; yanaklar, avuç içi ve ayak tabanı daha etkili olabilir"
+      ],
+      [
+       "Soğuk IV SF",
+       "Yardımcı",
+       "Hacim durumuna göre"
+      ]
+     ],
+     "refs": [
+      "wmsheat24"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Rektal veya özofageal ısıyı sürekli veya 5 dakikada bir ölç.",
+      "Komplikasyonlar: rabdomiyoliz, AKI, DİK, karaciğer hasarı, hipoglisemi, hiperkalemi.",
+      "Titremeyi benzodiazepinle kontrol et."
+     ],
+     "refs": [
+      "wmsheat24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Soğuk suya daldırılan sporcularda ölüm neredeyse sıfırdır; ilk 30 dakikada soğutulan egzersiz ilişkili sıcak çarpması hemen her zaman sağkalımla sonuçlanır. Ölüme götüren asıl faktör hipertermide geçen süredir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "> 40 °C + bilinç bozukluğu.",
+      "Önce soğut, sonra taşı.",
+      "38,5-39 °C'de dur.",
+      "Antipiretik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sıcak çarpmasını sıcak bitkinliğinden ayıran santral sinir sistemi bozukluğudur.",
+      "Klasik sıcak çarpmasında terleme olmayabilir, egzersize bağlıda genellikle vardır.",
+      "Ayırıcı tanı: NMS, serotonin sendromu, malign hipertermi, tiroid fırtınası, sempatomimetik zehirlenme, sepsis."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acilde daldırma için ceset torbası veya brandaya buzlu su doldurmak ('taco yöntemi') hızlı ve etkilidir.",
+      "Sıcak hava dalgalarında yaşlı hastanın ilaçlarını gözden geçir (diüretik, antikolinerjik, beta bloker, antipsikotik)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yazın maraton koşan 24 yaşında erkek 35. km'de yere düşmüş; konfüze, rektal ısı 41,6 °C, nabız 140/dk, KB 95/55.",
+     "question": "Yaklaşım?",
+     "answer": "Egzersize bağlı sıcak çarpması: hemen buzlu suya daldır, ısıyı sürekli izle, 39 °C'de çıkar; ardından IV sıvı, glukoz, CK, elektrolit, karaciğer ve koagülasyon tetkikleri."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wmsheat24",
+   "title": "Wilderness Medical Society clinical practice guidelines for the prevention and treatment of heat illness: 2024 update",
+   "authors": "Lipman GS, et al.",
+   "journal": "Wilderness Environ Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lipman+heat+illness+Wilderness+Medical+Society+2024+update"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Severe nonexertional hyperthermia (classic heat stroke) in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heat%20stroke"
+  }
+ ]
+}

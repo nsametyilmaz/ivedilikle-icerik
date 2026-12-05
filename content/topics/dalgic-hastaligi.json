@@ -1,0 +1,188 @@
+{
+ "id": "dalgic-hastaligi",
+ "title": "Dalgıç hastalığı (dekompresyon hastalığı)",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Vann 2011 (Lancet) + UHMS",
+ "summary": [
+  "Dekompresyon hastalığı (DCS): hızlı çıkışta dokuda çözünen azotun kabarcık oluşturması. Belirtiler çoğunlukla dalıştan sonraki ilk 6 saatte.",
+  "Tip I: eklem ağrısı ('bends'), deri ve lenfatik bulgular. Tip II: nörolojik (spinal kord, beyin), solunum ('chokes'), iç kulak.",
+  "Arteriyel gaz embolisi (AGE): akciğer barotravması; çıkıştan dakikalar sonra ani nörolojik bulgu, inme benzeri.",
+  "Tedavi: %100 oksijen (rezervuarlı maske), sıvı, hiperbarik oksijen (HBO) merkezine hızlı sevk.",
+  "Uçakla nakil yapılacaksa düşük irtifa veya basınçlı kabin; Türkiye'de hiperbarik merkezlere danış."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Dalış yaralanmaları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Zaman",
+      "Bulgular",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "DCS tip I",
+       "Saatler",
+       "Eklem ağrısı, kaşıntı, cutis marmorata",
+       "O₂, HBO"
+      ],
+      [
+       "DCS tip II",
+       "Saatler",
+       "Parestezi, paraparezi, idrar retansiyonu, vertigo, dispne",
+       "O₂, sıvı, acil HBO"
+      ],
+      [
+       "AGE",
+       "Dakikalar (< 10 dk)",
+       "Bilinç kaybı, hemiparezi, nöbet",
+       "O₂, yatay pozisyon, acil HBO"
+      ],
+      [
+       "Pnömotoraks, mediastinal amfizem",
+       "Çıkışta",
+       "Göğüs ağrısı, krepitasyon",
+       "Göğüs tüpü (HBO öncesi pnömotoraks tedavisi şart)"
+      ],
+      [
+       "Orta kulak barotravması",
+       "İnişte",
+       "Kulak ağrısı, işitme kaybı",
+       "Dekonjestan, analjezi"
+      ]
+     ],
+     "refs": [
+      "dcslancet",
+      "uhms"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bulgular düzelse bile HBO önerilir (geç kötüleşme).",
+      "Trendelenburg pozisyonu artık önerilmez.",
+      "Dalıştan sonraki 24 saat içinde uçuş DCS riskini artırır."
+     ],
+     "refs": [
+      "dcslancet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dekompresyon hastalığı ilk kez 19. yüzyılda köprü temelleri için kullanılan basınçlı kesonlarda çalışan işçilerde tanımlandı; Brooklyn Köprüsü'nün yapımında 'keson hastalığı' yüzünden işçiler ve baş mühendis Washington Roebling etkilendi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "%100 oksijen.",
+      "HBO merkezine sevk.",
+      "AGE: dakikalar içinde.",
+      "Pnömotoraksı HBO öncesi tedavi et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "'Bends' eklem ağrısıdır; en sık omuz ve dirsek.",
+      "Patent foramen ovale AGE ve nörolojik DCS riskini artırır.",
+      "Boyle yasası barotravmayı, Henry yasası DCS'yi açıklar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Dalgıcın dalış bilgisayarındaki derinlik, süre ve çıkış hızını kaydet; HBO merkezi isteyecektir.",
+      "Belirsiz bel ağrısı ve idrar yapamayan dalgıçta spinal DCS'yi düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "30 m'den hızlı çıkış yapan dalgıç, 2 saat sonra bacaklarda uyuşma ve idrar yapamama.",
+     "question": "Yaklaşım?",
+     "answer": "Spinal (tip II) DCS: %100 O₂, IV sıvı, mesane kateteri, akciğer grafisi (pnömotoraks?), acil hiperbarik merkezine sevk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dcslancet",
+   "title": "Decompression illness",
+   "authors": "Vann RD, Butler FK, Mitchell SJ, Moon RE.",
+   "journal": "Lancet. 2011;377(9760):153-164",
+   "year": 2011,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Vann+Butler+Mitchell+Moon+decompression+illness+Lancet+2011"
+  },
+  {
+   "id": "uhms",
+   "title": "Hyperbaric oxygen therapy indications (UHMS)",
+   "authors": "Undersea and Hyperbaric Medical Society",
+   "journal": "uhms.org",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.uhms.org/resources/hbo-indications.html"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Complications of SCUBA diving",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=decompression%20sickness"
+  }
+ ]
+}

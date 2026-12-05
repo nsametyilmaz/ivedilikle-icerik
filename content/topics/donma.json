@@ -1,0 +1,173 @@
+{
+ "id": "donma",
+ "title": "Donma (frostbite)",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WMS 2024 donma rehberi",
+ "summary": [
+  "Donma dokunun donmasıdır; el, ayak, kulak, burun en sık. Önce hipotermiyi ve travmayı tedavi et.",
+  "Yeniden donma riski varsa sahada ısıtma; çözülen doku tekrar donarsa hasar artar.",
+  "Isıtma: 37-39 °C dolaşan suda 15-30 dakika (doku yumuşayıp kırmızı-mor olana kadar); kuru ısı ve ovma yok.",
+  "Ağır donmada (proksimal falankslara uzanan) 24 saat içinde trombolitik (tPA) veya 72 saat içinde iloprost düşün.",
+  "Amputasyon kararı haftalar sonra verilir: 'Ocakta donar, temmuzda kesilir.'"
+ ],
+ "sections": [
+  {
+   "key": "siniflama",
+   "title": "Sınıflama ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece (ısıtma sonrası)",
+      "Bulgu",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "1",
+       "Hiperemi, ödem, bül yok",
+       "Tam iyileşme"
+      ],
+      [
+       "2",
+       "Berrak bül",
+       "Genellikle iyileşir"
+      ],
+      [
+       "3",
+       "Hemorajik (kanlı) bül",
+       "Doku kaybı olabilir"
+      ],
+      [
+       "4",
+       "Kemik ve kasa uzanan, siyanoz, nekroz",
+       "Amputasyon riski yüksek"
+      ]
+     ],
+     "refs": [
+      "wmsfrost24"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "İbuprofen 12 mg/kg/gün iki doza bölünerek (en çok 2400 mg/gün) [T].",
+      "Berrak bülleri boşaltılabilir, hemorajik büllere dokunma; aloe vera jel, gevşek steril pansuman, ödem için ekstremiteyi yükselt.",
+      "Ağrı ısıtma sırasında şiddetlidir; opioid ver.",
+      "Tetanoz profilaksisi.",
+      "Teknesyum kemik sintigrafisi veya MR anjiyografi ağır donmada trombolitik kararına ve canlılığa yardımcı."
+     ],
+     "refs": [
+      "wmsfrost24"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Trombolitik ve iloprost kararı uzmanla; kanama kontrendikasyonlarını gözden geçir. tPA ağır donmada amputasyon oranını azaltabilir [T]."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Napolyon'un Rusya seferinde ordu cerrahı Baron Larrey, donmuş askerlerin kar ile ovulup ateş başında ısıtılmasının yararsız ve zararlı olduğunu gözlemledi; ateşe en yakın oturanların en çok doku kaybettiğini kaydetti."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yeniden donma riski varsa ısıtma.",
+      "37-39 °C su, 15-30 dk.",
+      "Ovma yok.",
+      "Ağırda tPA veya iloprost."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hızlı ısıtma, yavaş ısıtmadan daha iyi sonuç verir.",
+      "Siper ayağı (trench foot) donma olmadan soğuk ve ıslağa uzun süre maruziyettir.",
+      "Erken amputasyon gereksizdir; demarkasyon 1-3 ay sürebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Isıtma suyunu termometreyle ölç; 'elle sıcak' su yanığa yol açabilir.",
+      "Uyuşukluk geçtikten sonra şiddetli ağrı olur; analjeziyi önceden ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Dağcı, 12 saattir uyuşuk sol ayak parmakları; ısıtma sonrası 4 parmakta proksimal falankslara uzanan hemorajik bül ve siyanoz; olay 14 saat önce.",
+     "question": "Yaklaşım?",
+     "answer": "Derece 3-4 donma: analjezi, ibuprofen, tetanoz, yükseltme; kontrendikasyon yoksa 24 saat içinde tPA (veya 72 saate kadar iloprost) için uzmanla değerlendir; amputasyon kararı demarkasyondan sonra."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wmsfrost24",
+   "title": "Wilderness Medical Society clinical practice guidelines for the prevention and treatment of frostbite: 2024 update",
+   "authors": "McIntosh SE, et al.",
+   "journal": "Wilderness Environ Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McIntosh+frostbite+Wilderness+Medical+Society+update"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Frostbite: Emergency care and prevention",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=frostbite%20treatment"
+  }
+ ]
+}

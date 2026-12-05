@@ -1,0 +1,203 @@
+{
+ "id": "bogulma",
+ "title": "Boğulma",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 + WMS 2024",
+ "summary": [
+  "Boğulmada temel sorun hipoksidir; tedavinin özü oksijenasyon ve ventilasyondur.",
+  "Arrestte ERC: 5 kurtarıcı solukla başla, sonra 30:2; mümkün olan en erken zamanda oksijen.",
+  "Rutin servikal immobilizasyon gerekmez; yalnız dalış, kayma yaralanması, alkol veya travma bulgusu varsa.",
+  "Heimlich ile su boşaltmaya çalışma; aspirasyonu artırır.",
+  "Tatlı ve tuzlu su arasında klinik fark yoktur; tedavi aynıdır."
+ ],
+ "sections": [
+  {
+   "key": "siddet",
+   "title": "Szpilman sınıflaması",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Bulgu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Kurtarma",
+       "Öksürük yok, akciğer normal",
+       "Sahada değerlendir, taburcu"
+      ],
+      [
+       "1",
+       "Öksürük, akciğer normal",
+       "Dinlenme, ısıtma; genellikle taburcu"
+      ],
+      [
+       "2",
+       "Bazı alanlarda raller",
+       "Düşük akım oksijen, 6-8 saat gözlem"
+      ],
+      [
+       "3",
+       "Akciğer ödemi, hipotansiyon yok",
+       "Yüksek akım O₂ / CPAP veya entübasyon, yoğun bakım"
+      ],
+      [
+       "4",
+       "Akciğer ödemi + hipotansiyon",
+       "Entübasyon, sıvı, vazopresör"
+      ],
+      [
+       "5",
+       "Solunum arresti",
+       "Ventilasyon"
+      ],
+      [
+       "6",
+       "Kardiyak arrest",
+       "CPR (5 kurtarıcı solukla başla)"
+      ]
+     ],
+     "refs": [
+      "szpilman",
+      "wmsdrown24"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Belirtisiz veya hafif belirtili hasta 4-6 saat gözlem sonrası SpO₂ normal ve akciğer temizse taburcu edilebilir.",
+      "Profilaktik antibiyotik ve steroid önerilmez; ateş ve infiltrat sonraki günlerde gelişirse pnömoni tedavisi.",
+      "Hipotermiye eşlik edebilir; ısıyı ölç.",
+      "PEEP ile koruyucu ventilasyon; ARDS gelişebilir."
+     ],
+     "refs": [
+      "wmsdrown24",
+      "erc25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Soğuk suda boğulmalarda 'memeli dalış refleksi' ve hızlı hipotermi beyni koruyabilir; özellikle çocuklarda uzun süreli suda kalmaya rağmen iyi nörolojik sonuçlar bildirilmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hipoksi asıl sorun.",
+      "5 kurtarıcı soluk.",
+      "Rutin boyunluk yok.",
+      "Profilaktik antibiyotik yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Boğulmada arrest kardiyak değil asfiktik kökenlidir; bu yüzden ventilasyon önceliklidir.",
+      "Suda kalma süresi > 25 dakika kötü prognoz göstergesidir (soğuk su istisna olabilir)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Havuz veya denizden getirilen çocukta istismar ve dikkatsizlik değerlendirmesini unutma.",
+      "Sığ suya dalış öyküsünde boyun travmasını mutlaka düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Denizden çıkarılan 30 yaşında yüzücü, öksürüklü, iki tarafta bazal raller, SpO₂ %89, KB normal.",
+     "question": "Derece ve yaklaşım?",
+     "answer": "Szpilman 3'e yakın (raller, hipoksi): yüksek akım O₂ veya CPAP, akciğer grafisi, izlem; kötüleşirse entübasyon. Antibiyotik rutin verilmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25sc",
+   "title": "ERC Guidelines 2025: Special Circumstances in Resuscitation",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.erc.edu/science-research/"
+  },
+  {
+   "id": "wmsdrown24",
+   "title": "Wilderness Medical Society clinical practice guidelines for the treatment and prevention of drowning: 2024 update",
+   "authors": "Schmidt AC, et al.",
+   "journal": "Wilderness Environ Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schmidt+drowning+Wilderness+Medical+Society+update"
+  },
+  {
+   "id": "szpilman",
+   "title": "Drowning",
+   "authors": "Szpilman D, Bierens JJ, Handley AJ, Orlowski JP.",
+   "journal": "N Engl J Med. 2012;366(22):2102-2110",
+   "year": 2012,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Szpilman+drowning+N+Engl+J+Med+2012"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Drowning (submersion injuries)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=drowning"
+  }
+ ]
+}

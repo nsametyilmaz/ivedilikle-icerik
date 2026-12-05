@@ -1,0 +1,229 @@
+{
+ "id": "yuksek-irtifa-hastaligi",
+ "title": "Yüksek irtifa hastalığı",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "WMS 2024 irtifa rehberi + Lake Louise 2018",
+ "summary": [
+  "2500 m üstüne hızlı çıkışta görülür; akut dağ hastalığı (AMS), yüksek irtifa beyin ödemi (HACE), yüksek irtifa akciğer ödemi (HAPE).",
+  "Tüm tiplerde temel tedavi inmektir (300-1000 m); ek olarak oksijen.",
+  "AMS önleme: kademeli çıkış (3000 m üstünde günde en çok 500 m uyku yüksekliği artışı); yüksek risklide asetazolamid 125 mg günde 2 kez.",
+  "HACE: deksametazon 8 mg, sonra 4 mg 6 saatte bir + iniş. HAPE: iniş, oksijen; nifedipin uzatılmış salımlı 30 mg 12 saatte bir.",
+  "Taşınabilir hiperbarik torba (Gamow) inemiyorsa geçici çözümdür."
+ ],
+ "sections": [
+  {
+   "key": "skor",
+   "title": "Lake Louise AMS skoru",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "lls",
+     "title": "Lake Louise AMS skoru (2018)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "ba",
+       "label": "Baş ağrısı (0 yok, 1 hafif, 2 orta, 3 şiddetli)",
+       "unit": "",
+       "default": 2,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "gis",
+       "label": "Bulantı, kusma, iştahsızlık (0-3)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "yor",
+       "label": "Yorgunluk, halsizlik (0-3)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "bas",
+       "label": "Baş dönmesi (0-3)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      },
+      {
+       "id": "fon",
+       "label": "Klinik fonksiyon etkisi (0 yok, 1 belirti var ama etkilenmiyor, 2 aktiviteyi azaltıyor, 3 yatıyor)",
+       "unit": "",
+       "default": 1,
+       "min": 0,
+       "max": 3,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Semptom skoru (ilk 4)",
+       "expr": "ba + gis + yor + bas",
+       "unit": "puan",
+       "decimals": 0
+      },
+      {
+       "label": "AMS (1 = var, 0 = yok)",
+       "expr": "ba >= 1 ? (ba + gis + yor + bas >= 3 ? 1 : 0) : 0",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "Son 6 saatte çıkış + baş ağrısı + ilk dört maddenin toplamı ≥ 3: AMS. 3-5 hafif, 6-9 orta, 10-12 ağır. Klinik fonksiyon maddesi toplamda kullanılmaz, ayrı bildirilir."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Bulgular",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "AMS",
+       "Baş ağrısı, bulantı, yorgunluk, uykusuzluk",
+       "Dinlen, yükselme; parasetamol/ibuprofen; orta-ağırda asetazolamid 250 mg 2×1, iniş"
+      ],
+      [
+       "HACE",
+       "Ataksi, konfüzyon, bilinç bozukluğu",
+       "Acil iniş, O₂, deksametazon 8 mg + 4 mg 6 saatte bir"
+      ],
+      [
+       "HAPE",
+       "Eforla dispne, öksürük, siyanoz, raller; efor kapasitesi düşer",
+       "Acil iniş, O₂ (SpO₂ > %90), nifedipin; ısın ve dinlen"
+      ]
+     ],
+     "refs": [
+      "wmsalt24",
+      "lls18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "HAPE'de akciğer ödemi kalp yetmezliğine değil, düzensiz hipoksik pulmoner vazokonstriksiyona ve kapiller 'stres yetmezliğine' bağlıdır; bu yüzden diüretik değil iniş ve pulmoner vazodilatör işe yarar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İn, in, in.",
+      "Asetazolamid önleme.",
+      "HACE: deksametazon.",
+      "HAPE: nifedipin + O₂."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HACE'nin en erken bulgusu genellikle ataksidir (tandem yürüyüş).",
+      "HAPE en sık ikinci gece görülür.",
+      "Asetazolamid karbonik anhidraz inhibitörüdür; sülfonamid alerjisi çapraz reaksiyonu nadirdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Türkiye'de Ağrı Dağı, Erciyes ve Palandöken gibi yüksek irtifalarda dağcılık yapanlarda uygulanır; dağcıya hızlı çıkış programını sor.",
+      "Uçakla yüksek irtifaya varan turistte ilk 1-2 gün yavaş aktivite öner."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "4200 m'de 2. gece, dağcı eforla nefes darlığı ve köpüklü balgam; SpO₂ %68, bilinç açık, yürüyüş düzgün.",
+     "question": "Tanı ve tedavi?",
+     "answer": "HAPE: hemen iniş (en az 500-1000 m), O₂ ile SpO₂ > %90, inemiyorsa hiperbarik torba, nifedipin uzatılmış salımlı 30 mg 12 saatte bir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wmsalt24",
+   "title": "Wilderness Medical Society clinical practice guidelines for the prevention, diagnosis, and treatment of acute altitude illness: 2024 update",
+   "authors": "Luks AM, et al.",
+   "journal": "Wilderness Environ Med. 2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Luks+acute+altitude+illness+Wilderness+Medical+Society+2024"
+  },
+  {
+   "id": "lls18",
+   "title": "The 2018 Lake Louise Acute Mountain Sickness Score",
+   "authors": "Roach RC, et al.",
+   "journal": "High Alt Med Biol. 2018;19(1):1-4",
+   "year": 2018,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Roach+2018+Lake+Louise+acute+mountain+sickness+score"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: High altitude illness: Physiology, risk factors, and general prevention",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=high%20altitude%20illness"
+  }
+ ]
+}

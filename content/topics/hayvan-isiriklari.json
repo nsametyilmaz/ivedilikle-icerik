@@ -1,0 +1,203 @@
+{
+ "id": "hayvan-isiriklari",
+ "title": "Hayvan ısırıkları",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "IDSA 2014 + Sağlık Bakanlığı kuduz rehberi 2019",
+ "summary": [
+  "Önce bol su ve sabunla en az 15 dakika yıka; bu kuduz ve enfeksiyon riskini en çok azaltan adımdır.",
+  "Kuduz riskini her ısırıkta değerlendir (bkz. Enfeksiyon bölümündeki kuduz konusu); tetanoz profilaksisini kontrol et.",
+  "Profilaktik antibiyotik (amoksisilin-klavulanat 3-5 gün): kedi ısırığı, el-yüz-genital bölge, derin delici yara, ödem/ezilme, bağışıklığı baskılanmış veya asplenik hasta.",
+  "El ve yüz dışındaki yüksek riskli yaraları genellikle açık bırak; yüz yaraları kozmetik nedenle primer kapatılabilir.",
+  "İnsan ısırığı ve 'yumruk ısırığı' (dövüş ısırığı) eklem ve tendon enfeksiyonu açısından tehlikeli; el cerrahisi."
+ ],
+ "sections": [
+  {
+   "key": "antibiyotik",
+   "title": "Antibiyotik ve patojenler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hayvan",
+      "Önemli patojen",
+      "Enfeksiyon riski",
+      "Seçim"
+     ],
+     "rows": [
+      [
+       "Köpek",
+       "Pasteurella, Capnocytophaga (asplenide sepsis), S. aureus, anaeroblar",
+       "%5-25",
+       "Amoksisilin-klavulanat"
+      ],
+      [
+       "Kedi",
+       "Pasteurella multocida (saatler içinde hızlı selülit)",
+       "%30-50'ye kadar",
+       "Amoksisilin-klavulanat"
+      ],
+      [
+       "İnsan",
+       "Eikenella corrodens, streptokok, S. aureus, anaeroblar",
+       "Yüksek (özellikle el)",
+       "Amoksisilin-klavulanat"
+      ],
+      [
+       "Penisilin alerjisi",
+       "",
+       "",
+       "Doksisiklin veya TMP-SMX + metronidazol/klindamisin; moksifloksasin"
+      ]
+     ],
+     "refs": [
+      "idsassti14",
+      "isirikcoch"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Amoksisilin-klavulanat 875/125 mg günde 2 kez; profilakside 3-5 gün, tedavide 5-14 gün.",
+      "Ağır enfeksiyonda IV ampisilin-sulbaktam.",
+      "Yumruk ısırığında el yumrukken muayene et (tendon hasarı), grafide kırık ve yabancı cisim (diş).",
+      "Kemirgen (fare, sıçan) ısırığında kuduz riski çok düşüktür; sıçan ısırığı ateşi nadir."
+     ],
+     "refs": [
+      "idsassti14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kedi dişleri ince ve sivri olduğundan derin, küçük delikler açar; yüzey kapanır ve bakteriler kapalı derin bir boşlukta kalır. Bu yüzden kedi ısırıkları köpek ısırıklarından çok daha sık enfekte olur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bol su ve sabun.",
+      "Kuduz ve tetanoz.",
+      "Kedi, el, derin: antibiyotik.",
+      "Yumruk ısırığı: el cerrahisi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kedi ısırığından 24 saat içinde hızlı gelişen selülit: Pasteurella multocida.",
+      "Asplenik hastada köpek ısırığı sonrası sepsis: Capnocytophaga canimorsus.",
+      "İnsan ısırığında Eikenella corrodens."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Isıran köpeğin sahipli olup olmadığını ve 10 günlük gözlem imkânını kaydet; kuduz kararını etkiler.",
+      "Isırık yarasını kapatmadan önce derinliğini ve tendon hareketini kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ev kedisi tarafından el sırtından ısırılan 45 yaşında kadın; 1 cm derin iki delik, ödem yok, olay 2 saat önce.",
+     "question": "Yaklaşım?",
+     "answer": "Bol yıkama, yarayı kapatma; amoksisilin-klavulanat 3-5 gün profilaksi; tetanoz durumu; kuduz risk değerlendirmesi (sahipli, aşılı, gözlenebilir kedi)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "idsassti14",
+   "title": "Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by IDSA",
+   "authors": "Stevens DL, et al.",
+   "journal": "Clin Infect Dis. 2014;59(2):e10-e52",
+   "year": 2014,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stevens+skin+soft+tissue+infections+IDSA+2014"
+  },
+  {
+   "id": "isirikcoch",
+   "title": "Antibiotic prophylaxis for mammalian bites",
+   "authors": "Medeiros I, Saconato H.",
+   "journal": "Cochrane Database Syst Rev. 2001;(2):CD001738",
+   "year": 2001,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Medeiros+Saconato+antibiotic+prophylaxis+mammalian+bites+Cochrane"
+  },
+  {
+   "id": "tckuduz",
+   "title": "Kuduz Profilaksi Rehberi",
+   "authors": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+   "journal": "Ankara, 2019",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://hsgm.saglik.gov.tr/depo/Yayinlarimiz/Rehberler/Kuduz_Profilaksi_Rehberi.pdf"
+  },
+  {
+   "id": "cdctet",
+   "title": "Tetanus: clinical care and wound management (prophylaxis)",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "CDC",
+   "year": 2024,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://www.cdc.gov/tetanus/hcp/clinical-care/index.html"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Animal bites (dogs, cats, and other mammals): Evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=animal%20bites"
+  }
+ ]
+}

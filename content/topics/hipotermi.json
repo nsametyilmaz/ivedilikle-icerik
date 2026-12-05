@@ -1,0 +1,232 @@
+{
+ "id": "hipotermi",
+ "title": "Hipotermi",
+ "chapter": "cevresel-aciller",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 Özel Durumlar + WMS 2019",
+ "summary": [
+  "Kaza hipotermisi: çekirdek ısı < 35 °C. Ölçüm: özofageal (en doğru), epitimpanik veya rektal; normal termometre düşük değerleri ölçemez.",
+  "Evreleme bilinç ve titremeye göre yapılabilir (Swiss sistemi); sahada ısı ölçülemese de yol gösterir.",
+  "Hafif hipotermide pasif ve aktif dış ısıtma yeterli; orta-ağırda nazik taşıma (VF tetiklenir), ısıtılmış sıvı, aktif ısıtma.",
+  "Hipotermik kardiyak arrestte uzamış CPR ve ECLS (ECMO) ile ısıtma; nörolojik olarak iyi sağkalım mümkündür.",
+  "< 30 °C'de adrenalin verme ve şokları en fazla 3 ile sınırla; 30-35 °C'de adrenalin aralığını iki katına çıkar."
+ ],
+ "sections": [
+  {
+   "key": "evre",
+   "title": "Evreleme ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Bulgular",
+      "Tahmini ısı",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "Hafif (I)",
+       "Bilinç açık, titreme var",
+       "32-35 °C",
+       "Islak giysiyi çıkar, battaniye, sıcak içecek, aktif dış ısıtma"
+      ],
+      [
+       "Orta (II)",
+       "Bilinç bulanık, titreme yok olabilir",
+       "28-32 °C",
+       "Yatay ve nazik taşıma, monitör, aktif dış ve ısıtılmış IV sıvı (38-42 °C)"
+      ],
+      [
+       "Ağır (III)",
+       "Bilinç kapalı, vital bulgular var",
+       "24-28 °C",
+       "Yukarıdakiler + ECLS olanağı olan merkeze nakil"
+      ],
+      [
+       "Arrest (IV)",
+       "Vital bulgu yok",
+       "< 24 °C (arrest 30 °C altında da olabilir)",
+       "CPR, ECLS ile ısıtma"
+      ]
+     ],
+     "refs": [
+      "erc25sc",
+      "wmshipo19"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nabzı ve solunumu 1 dakikaya kadar kontrol et; çok yavaş ve zayıf olabilir.",
+      "Hipotermi ölümü kesinleştirmez: 'Isınmadan ölü sayılmaz' (açık ölüm bulguları, donmuş göğüs, ölümcül yaralanma veya çığda 60 dakikadan uzun gömülme + hava yolu tıkalı + K > 7 mmol/L gibi durumlar hariç) [T].",
+      "Entübasyon gerekiyorsa yap; VF tetikleme riski düşüktür."
+     ],
+     "refs": [
+      "erc25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Arrest ve laboratuvar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Adrenalin ve amiodaron",
+       "< 30 °C: verme; 30-35 °C: aralığı 2 katına çıkar (6-10 dk)"
+      ],
+      [
+       "Defibrilasyon",
+       "< 30 °C'de 3 şok; başarısızsa ısı > 30 °C olana kadar ertele"
+      ],
+      [
+       "Mekanik CPR",
+       "Uzun nakilde tercih edilir; aralıklı CPR (5 dk CPR, ≤ 5 dk ara) gerekirse"
+      ],
+      [
+       "EKG",
+       "Osborn (J) dalgası, bradikardi, AF, uzun QT"
+      ],
+      [
+       "Kan gazı",
+       "Isıya göre düzeltme yapılmaz (alfa-stat)"
+      ]
+     ],
+     "refs": [
+      "erc25sc",
+      "hiponejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1999'da Norveç'te buzlu su altında kalan genç bir doktor 13,7 °C çekirdek ısı ile ve 3 saatten uzun CPR sonrası ECMO ile ısıtılarak nörolojik sekel olmadan yaşadı; bu vaka hipotermik arrestte ECLS kullanımının simgesi oldu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "< 35 °C hipotermi.",
+      "Nazik taşı.",
+      "< 30 °C: adrenalin yok, en fazla 3 şok.",
+      "Arrestte ECLS."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Osborn J dalgası hipoterminin klasik EKG bulgusudur.",
+      "'Afterdrop': ısıtma başlayınca çekirdek ısının bir süre daha düşmesi.",
+      "Titreme yaklaşık 32 °C'nin altında kaybolur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yaşlı, alkollü veya hipotiroidik hastada 'normal' görünen düşük ısıyı düşük-ölçen termometreyle doğrula.",
+      "Hipotermik hastada hipoglisemi, sepsis, travma ve intoksikasyonu ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kışın parkta bulunan 60 yaşında erkek, GKS 9, titreme yok, rektal ısı 27,5 °C, nabız 38/dk ve düzenli.",
+     "question": "Yaklaşım?",
+     "answer": "Ağır (evre III) hipotermi: yatay ve nazik taşı, ıslak giysileri çıkar, aktif dış ısıtma ve ısıtılmış SF, glukoz kontrolü, ECLS olanağı olan merkezle iletişim; arrest gelişirse CPR + ECLS."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "erc25sc",
+   "title": "ERC Guidelines 2025: Special Circumstances in Resuscitation",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.erc.edu/science-research/"
+  },
+  {
+   "id": "wmshipo19",
+   "title": "Wilderness Medical Society clinical practice guidelines for the out-of-hospital evaluation and treatment of accidental hypothermia: 2019 update",
+   "authors": "Dow J, et al.",
+   "journal": "Wilderness Environ Med. 2019;30(4S):S47-S69",
+   "year": 2019,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Dow+accidental+hypothermia+Wilderness+Medical+Society+2019+update"
+  },
+  {
+   "id": "hiponejm",
+   "title": "Accidental hypothermia",
+   "authors": "Paal P, et al.",
+   "journal": "N Engl J Med. 2012;367(20):1930-1938 / Lancet 2022 derlemesi",
+   "year": 2012,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Brown+Brugger+Boyd+Paal+accidental+hypothermia"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Accidental hypothermia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=accidental%20hypothermia"
+  }
+ ]
+}
