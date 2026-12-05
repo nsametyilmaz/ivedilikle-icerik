@@ -1,0 +1,225 @@
+{
+ "id": "kalsiyum-ve-magnezyum-bozukluklari",
+ "title": "Kalsiyum ve magnezyum bozuklukları",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Endocrine Society 2023 malignite hiperkalsemisi + derlemeler",
+ "summary": [
+  "Total kalsiyumu albümine göre düzelt veya iyonize kalsiyumu ölç.",
+  "Hiperkalsemi (en sık hiperparatiroidi ve malignite): ağır (> 14 mg/dL) veya semptomatikse IV SF, kalsitonin, bisfosfonat (zoledronik asit 4 mg) veya denosumab.",
+  "Semptomatik hipokalsemi (tetani, nöbet, QT uzaması): %10 kalsiyum glukonat 10-20 mL 10 dakikada, sonra infüzyon; magnezyumu düzelt.",
+  "Hipomagnezemi: magnezyum sülfat 1-2 g IV (torsades'ta 2 g bolus); dirençli hipokalemi ve hipokalseminin nedenidir.",
+  "Hipermagnezemi (böbrek yetmezliği, preeklampsi tedavisi): refleks kaybı, hipotansiyon, solunum depresyonu; kalsiyum glukonat ve diyaliz."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Düzeltilmiş kalsiyum",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "ca",
+     "title": "Albümine göre düzeltilmiş kalsiyum",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "ca",
+       "label": "Total kalsiyum",
+       "unit": "mg/dL",
+       "default": 8.0,
+       "min": 3,
+       "max": 20,
+       "step": 0.1
+      },
+      {
+       "id": "alb",
+       "label": "Albümin",
+       "unit": "g/dL",
+       "default": 2.5,
+       "min": 1,
+       "max": 6,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Düzeltilmiş Ca",
+       "expr": "ca + 0.8*(4 - alb)",
+       "unit": "mg/dL",
+       "decimals": 1
+      }
+     ],
+     "note": "Formül kritik hastada güvenilir değildir; mümkünse iyonize kalsiyum (kan gazı) kullan."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Hiperkalsemi, ağır veya semptomatik",
+       "SF 200-300 mL/saat (idrar 100-150 mL/saat hedefi), kalsitonin 4 IU/kg IM/SC 12 saatte bir (48 saat), zoledronik asit 4 mg IV 15 dakikada (böbrek yetmezliğinde denosumab); loop diüretik yalnız sıvı yüklenmesinde"
+      ],
+      [
+       "Hiperkalsemi + böbrek yetmezliği veya kalp yetmezliği",
+       "Hemodiyaliz (düşük kalsiyumlu diyalizat)"
+      ],
+      [
+       "Granülomatöz hastalık, lenfoma (D vitamini aracılı)",
+       "Glukokortikoid"
+      ],
+      [
+       "Hipokalsemi, semptomatik",
+       "%10 kalsiyum glukonat 10-20 mL 10 dakikada, sonra 50-100 mL %10'u 1 L %5 dekstroz veya SF içinde 50 mL/saat [T]"
+      ],
+      [
+       "Hipomagnezemi",
+       "MgSO4 1-2 g IV 15-60 dakikada; ağırda 4-8 g/gün; oral alabilende oral"
+      ],
+      [
+       "Torsades de pointes",
+       "MgSO4 2 g IV 1-2 dakikada"
+      ],
+      [
+       "Hipermagnezemi, semptomatik",
+       "%10 kalsiyum glukonat 10-20 mL, diürez veya diyaliz"
+      ]
+     ],
+     "refs": [
+      "escahm23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hiperkalsemi belirtileri: 'taşlar, kemikler, karın ağrıları ve psişik inlemeler': böbrek taşı, kemik ağrısı, kabızlık, pankreatit, konfüzyon; EKG'de kısa QT.",
+      "Hipokalsemi belirtileri: perioral parestezi, karpopedal spazm, Chvostek ve Trousseau bulguları, nöbet, laringospazm, QT uzaması.",
+      "Tiroid veya paratiroid cerrahisi sonrası hipokalsemiye dikkat."
+     ],
+     "refs": [
+      "escahm23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Trousseau bulgusu (tansiyon manşonunu sistolik basıncın üstünde 3 dakika şişirince karpal spazm) hipokalsemide Chvostek bulgusundan daha duyarlı ve özgüldür."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Albümine göre düzelt.",
+      "Hiperkalsemi: önce SF.",
+      "Semptomatik hipokalsemi: Ca glukonat + Mg.",
+      "Torsades: Mg 2 g."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ayaktan hastada en sık hiperkalsemi nedeni primer hiperparatiroidi; yatanlarda malignite.",
+      "Hiperkalsemide EKG: kısa QT, Osborn benzeri J dalgası.",
+      "Hipomagnezemi PTH salınımını bozarak hipokalsemi yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Masif transfüzyon alan hastada iyonize kalsiyumu izle; sitrat kalsiyumu bağlar.",
+      "Kalsiyum glukonatı bikarbonatla aynı yoldan verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Meme kanseri olan kadın, konfüzyon ve kusma; Ca 15,2 mg/dL, albümin 3,2, kreatinin 1,4.",
+     "question": "Tedavi?",
+     "answer": "Düzeltilmiş Ca ≈ 15,8: SF 200-300 mL/saat, kalsitonin 4 IU/kg, zoledronik asit 4 mg (veya böbrek fonksiyonuna göre denosumab), onkoloji."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "escahm23",
+   "title": "Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline",
+   "authors": "El-Hajj Fuleihan G, et al.",
+   "journal": "J Clin Endocrinol Metab. 2023;108(3):507-528",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=El-Hajj+Fuleihan+treatment+hypercalcemia+malignancy+Endocrine+Society+2023"
+  },
+  {
+   "id": "litflab",
+   "title": "LITFL: Acid-base ve elektrolit bölümü",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/?s=acid+base"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment of hypercalcemia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypercalcemia%20treatment"
+  }
+ ]
+}

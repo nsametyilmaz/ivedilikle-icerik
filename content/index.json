@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 19,
+ "contentVersion": 20,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -1475,61 +1475,111 @@
    "id": "hiperkalemi",
    "title": "Hiperkalemi",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Şiddet: hafif 5,5-5,9, orta 6,0-6,4, ağır ≥ 6,5 mmol/L.",
+   "kind": "topic"
   },
   {
    "id": "hipokalemi",
    "title": "Hipokalemi",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hafif 3,0-3,4, orta 2,5-2,9, ağır < 2,5 mmol/L veya EKG/semptom varlığı.",
+   "kind": "topic"
   },
   {
    "id": "hiponatremi",
    "title": "Hiponatremi",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Ağır semptomlu hiponatremi (kusma, nöbet, bilinç bozukluğu, kardiyorespiratuvar distres): %3 NaCl 150 mL 20 dakikada, Na 5 mmol/L artana kadar 2-3 kez tekrar.",
+   "kind": "topic"
   },
   {
    "id": "hipernatremi",
    "title": "Hipernatremi",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hipernatremi neredeyse her zaman su kaybı ve suya erişimin olmamasıdır (yaşlı, bakıma muhtaç, entübe, bebek).",
+   "kind": "topic"
   },
   {
    "id": "kalsiyum-ve-magnezyum-bozukluklari",
    "title": "Kalsiyum ve magnezyum bozuklukları",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Total kalsiyumu albümine göre düzelt veya iyonize kalsiyumu ölç.",
+   "kind": "topic"
   },
   {
    "id": "fosfat",
-   "title": "Fosfat",
+   "title": "Fosfat bozuklukları",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Hipofosfatemi (< 2,5 mg/dL; ağır < 1,0): refeeding sendromu, alkolizm, DKA tedavisi, solunum alkalozu, malnütrisyon.",
+   "kind": "topic"
   },
   {
    "id": "kan-gazi-yorumu",
    "title": "Kan gazı yorumu",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Basamaklar: pH (asidemi/alkalemi), birincil bozukluk (HCO3 mü PCO2 mi), kompanzasyon beklenen düzeyde mi, anyon açığı, delta oranı, osmolar açık.",
+   "kind": "topic"
   },
   {
    "id": "metabolik-asidoz-ve-anyon-acigi",
    "title": "Metabolik asidoz ve anyon açığı",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Anyon açığı yüksek asidoz: laktik asidoz, ketoasidoz (diyabetik, alkolik, açlık), böbrek yetmezliği, toksik alkoller, salisilat, 5-oksoprolin (parasetamol).",
+   "kind": "topic"
   },
   {
    "id": "metabolik-alkaloz",
    "title": "Metabolik alkaloz",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "En sık nedenler: kusma veya nazogastrik aspirasyon, diüretikler, hipovolemi (kontraksiyon).",
+   "kind": "topic"
   },
   {
    "id": "osmolar-acik",
    "title": "Osmolar açık",
    "chapter": "sivi-elektrolit-asit-baz",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Osmolar açık = ölçülen osmolalite - hesaplanan osmolalite; normal < 10 mOsm/kg.",
+   "kind": "topic"
   },
   {
    "id": "diyabetik-ketoasidoz",
@@ -3974,6 +4024,76 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-osmolar-acik-v1",
+   "date": "2026-12-05",
+   "topicId": "osmolar-acik",
+   "title": "Osmolar açık eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-metabolik-alkaloz-v1",
+   "date": "2026-12-05",
+   "topicId": "metabolik-alkaloz",
+   "title": "Metabolik alkaloz eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-metabolik-asidoz-ve-anyon-acigi-v1",
+   "date": "2026-12-05",
+   "topicId": "metabolik-asidoz-ve-anyon-acigi",
+   "title": "Metabolik asidoz ve anyon açığı eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kan-gazi-yorumu-v1",
+   "date": "2026-12-05",
+   "topicId": "kan-gazi-yorumu",
+   "title": "Kan gazı yorumu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-fosfat-v1",
+   "date": "2026-12-05",
+   "topicId": "fosfat",
+   "title": "Fosfat bozuklukları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-kalsiyum-ve-magnezyum-bozukluklari-v1",
+   "date": "2026-12-05",
+   "topicId": "kalsiyum-ve-magnezyum-bozukluklari",
+   "title": "Kalsiyum ve magnezyum bozuklukları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipernatremi-v1",
+   "date": "2026-12-05",
+   "topicId": "hipernatremi",
+   "title": "Hipernatremi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hiponatremi-v1",
+   "date": "2026-12-05",
+   "topicId": "hiponatremi",
+   "title": "Hiponatremi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hipokalemi-v1",
+   "date": "2026-12-05",
+   "topicId": "hipokalemi",
+   "title": "Hipokalemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hiperkalemi-v1",
+   "date": "2026-12-05",
+   "topicId": "hiperkalemi",
+   "title": "Hiperkalemi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-rabdomiyoliz-v1",
    "date": "2026-12-05",

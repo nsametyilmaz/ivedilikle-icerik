@@ -1,0 +1,154 @@
+{
+ "id": "hipokalemi",
+ "title": "Hipokalemi",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Derlemeler + prospektüs",
+ "summary": [
+  "Hafif 3,0-3,4, orta 2,5-2,9, ağır < 2,5 mmol/L veya EKG/semptom varlığı.",
+  "En sık nedenler: diüretikler, kusma-ishal, hücre içine kayma (insülin, beta agonist, alkaloz), hipomagnezemi.",
+  "Önce magnezyumu düzelt; hipomagnezemi varsa potasyum yükselmez.",
+  "Oral replasman güvenli ve tercih edilen yol; IV periferden ≤ 10 mmol/saat (monitörle santralden 20 mmol/saat).",
+  "Ağır hipokalemi: aritmi (özellikle digoksin kullananlarda), kas güçsüzlüğü, paralizi, rabdomiyoliz."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Değerlendirme ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İdrar K (spot)",
+      "Yorum"
+     ],
+     "rows": [
+      [
+       "< 20 mmol/L",
+       "Böbrek dışı kayıp (ishal) veya alım azlığı, kayma"
+      ],
+      [
+       "> 20-30 mmol/L",
+       "Böbrekten kayıp: diüretik, kusma (metabolik alkalozla), hiperaldosteronizm, RTA, hipomagnezemi"
+      ]
+     ],
+     "refs": [
+      "litflab"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "EKG: T düzleşmesi, U dalgası, ST çökmesi, QT(U) uzaması, ventriküler ektopi.",
+      "Oral KCl 20-40 mmol 2-4 kez/gün; IV KCl serum fizyolojik içinde (dekstrozlu sıvı potasyumu hücre içine kaydırır).",
+      "Tirotoksik veya ailesel periyodik paralizi: toplam potasyum normal, kayma var; düşük doz potasyum ve propranolol; rebound hiperkalemiye dikkat.",
+      "Ayrıntılı doz tablosu: İlaçlar sekmesinde 'Potasyum replasmanı'."
+     ],
+     "refs": [
+      "litflab"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Serum potasyumundaki 1 mmol/L düşüş, kabaca 200-400 mmol toplam vücut açığına karşılık gelir; çünkü potasyumun %98'i hücre içindedir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce magnezyum.",
+      "Oral tercih.",
+      "IV periferden ≤ 10 mmol/saat.",
+      "Dekstrozlu sıvıya ekleme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hipokalemide U dalgası.",
+      "Gitelman: hipokalemi, hipomagnezemi, hipokalsiüri. Bartter: hiperkalsiüri.",
+      "Tirotoksik periyodik paralizi: Asyalı genç erkek, karbonhidratlı yemek sonrası paralizi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ani güçsüzlük ve hipokalemiyle gelen genç erkekte tiroid fonksiyonlarını kontrol et.",
+      "Digoksin kullanan hastada K'yı ≥ 4 tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Tiazid kullanan 70 yaşında kadın, halsizlik; K 2,7, Mg 1,3 mg/dL, EKG'de U dalgası.",
+     "question": "Tedavi?",
+     "answer": "Magnezyum sülfat 2 g IV, KCl 10 mmol/saat IV (monitör) ve oral KCl; tiazidi gözden geçir, 4-6 saatte kontrol."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "litflab",
+   "title": "LITFL: Acid-base ve elektrolit bölümü",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/?s=acid+base"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Clinical manifestations and treatment of hypokalemia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypokalemia%20treatment%20adults"
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "hiponatremi",
+ "title": "Hiponatremi",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESE/ESICM/ERBP 2014 + SALSA",
+ "summary": [
+  "Ağır semptomlu hiponatremi (kusma, nöbet, bilinç bozukluğu, kardiyorespiratuvar distres): %3 NaCl 150 mL 20 dakikada, Na 5 mmol/L artana kadar 2-3 kez tekrar.",
+  "Düzeltme sınırı: ilk 24 saatte ≤ 10 mmol/L (ozmotik demiyelinizasyon riski yüksekse ≤ 8), sonraki her 24 saatte ≤ 8.",
+  "Yüksek risk: alkolizm, malnütrisyon, hipokalemi, siroz, Na ≤ 105, tiazid kullanımı.",
+  "Kronik ve hafif semptomlu hastada nedeni bul: hacim durumu, idrar osmolalitesi ve idrar Na.",
+  "Aşırı düzeltmede: %5 dekstroz (10 mL/kg) ± desmopressin 2 µg IV ile düzeltmeyi geri al."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanısal yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hiponatremi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Na < 135 mmol/L"
+      },
+      {
+       "kind": "step",
+       "text": "Serum osmolalitesi: normal veya yüksekse psödohiponatremi veya hiperglisemi (düzeltilmiş Na)"
+      },
+      {
+       "kind": "decision",
+       "text": "İdrar osmolalitesi ≤ 100 mOsm/kg?",
+       "yes": "Primer polidipsi, düşük solüt alımı (bira içicisi, çay-tost)",
+       "no": "İdrar Na'ya bak"
+      },
+      {
+       "kind": "decision",
+       "text": "İdrar Na ≤ 30 mmol/L?",
+       "yes": "Etkin dolaşım hacmi azalmış: hipovolemi (kusma, ishal), kalp yetmezliği, siroz",
+       "no": "Diüretik, böbrek, SIADH, adrenal yetmezlik, hipotiroidi"
+      },
+      {
+       "kind": "end",
+       "text": "SIADH tanısı için diüretik kullanımı, adrenal ve tiroid yetmezliği dışlanmalı"
+      }
+     ],
+     "refs": [
+      "esena14"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "na",
+     "title": "Sodyum hesapları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "na",
+       "label": "Serum Na",
+       "unit": "mmol/L",
+       "default": 118,
+       "min": 90,
+       "max": 160,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 60,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "f",
+       "label": "TBW katsayısı (erkek 0,6; kadın veya yaşlı erkek 0,5; yaşlı kadın 0,45)",
+       "unit": "",
+       "default": 0.5,
+       "min": 0.4,
+       "max": 0.6,
+       "step": 0.05
+      },
+      {
+       "id": "inf",
+       "label": "İnfüzyon Na (SF 154, %3 NaCl 513)",
+       "unit": "mmol/L",
+       "default": 513,
+       "min": 0,
+       "max": 1000,
+       "step": 1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL",
+       "default": 100,
+       "min": 50,
+       "max": 2000,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "1 L infüzyonla beklenen Na değişimi (Adrogué-Madias)",
+       "expr": "(inf - na)/(kg*f + 1)",
+       "unit": "mmol/L",
+       "decimals": 1
+      },
+      {
+       "label": "150 mL %3 NaCl ile beklenen değişim",
+       "expr": "(513 - na)/(kg*f + 1)*0.15",
+       "unit": "mmol/L",
+       "decimals": 1
+      },
+      {
+       "label": "Glukoza göre düzeltilmiş Na (×1,6)",
+       "expr": "na + 1.6*(glu - 100)/100",
+       "unit": "mmol/L",
+       "decimals": 0
+      }
+     ],
+     "note": "Formül tahminidir; idrar çıkışı ve su diürezi (özellikle hipovolemi düzelince) hızlı yükselişe yol açar. Na'yı ilk saatlerde 2-4 saatte bir ölç."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "Ağır semptom",
+       "%3 NaCl 150 mL (veya 2 mL/kg) 20 dakikada, 2-3 kez; hedef +5 mmol/L"
+      ],
+      [
+       "Orta semptom (bulantı, konfüzyon, baş ağrısı)",
+       "Tek doz %3 NaCl 150 mL; nedene yönelik tedavi"
+      ],
+      [
+       "Hipovolemik, hafif semptom",
+       "Serum fizyolojik veya dengeli kristaloid 0,5-1 mL/kg/saat; su diürezine dikkat"
+      ],
+      [
+       "SIADH",
+       "Sıvı kısıtlaması (< 800-1000 mL/gün); ikinci basamak üre veya tolvaptan"
+      ],
+      [
+       "Hipervolemik (KY, siroz)",
+       "Sıvı kısıtlaması, altta yatan hastalık; loop diüretik"
+      ]
+     ],
+     "refs": [
+      "esena14",
+      "salsa"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "SALSA çalışmasında %3 NaCl'nin aralıklı bolus olarak verilmesi sürekli infüzyon kadar güvenliydi, hedefe daha hızlı ulaştı ve aşırı düzeltmeyi artırmadı.",
+     "refs": [
+      "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Maraton koşucularında egzersizle ilişkili hiponatremi aşırı su içmekten kaynaklanır; nöbetle gelen koşucuda tedavi sıvı değil hipertonik salindir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağır semptom: %3 NaCl 150 mL bolus.",
+      "24 saatte ≤ 10 (riskli ≤ 8).",
+      "Aşırı düzeltmede D5W + desmopressin.",
+      "Nedeni bul."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ozmotik demiyelinizasyon 2-6 gün sonra: dizartri, disfaji, kuadriparezi.",
+      "SIADH: hipotonik hiponatremi, idrar osm > 100, idrar Na > 30, övolemi.",
+      "Hiperglisemide her 100 mg/dL artış Na'yı yaklaşık 1,6-2,4 mmol/L düşürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hipovolemik hiponatremiyi SF ile düzeltirken saatlik idrar çıkışını izle; > 100 mL/saat açık idrar su diürezini ve hızlı yükselişi gösterir.",
+      "Kronik hiponatremili yaşlı hastayı 'düzeltelim' diye hızlı tedavi etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "65 yaşında kadın, tiazid kullanıyor, Na 112, kusma ve konfüzyon, 55 kg.",
+     "question": "Tedavi?",
+     "answer": "Ağır semptomlu hiponatremi: %3 NaCl 150 mL 20 dakikada, Na +5 olana kadar tekrar; tiazidi kes; ODS riski yüksek (tiazid, Na < 120): 24 saatte ≤ 8 mmol/L; 2-4 saatte bir Na."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esena14",
+   "title": "Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERBP)",
+   "authors": "Spasovski G, et al.",
+   "journal": "Eur J Endocrinol. 2014;170(3):G1-G47",
+   "year": 2014,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Spasovski+clinical+practice+guideline+diagnosis+treatment+hyponatraemia+2014"
+  },
+  {
+   "id": "salsa",
+   "title": "Comparison of rapid intermittent bolus and slow continuous infusion of hypertonic saline in symptomatic hyponatremia (SALSA)",
+   "authors": "Baek SH, et al.",
+   "journal": "JAMA Intern Med. 2021;181(1):81-92",
+   "year": 2021,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Baek+rapid+intermittent+bolus+slow+continuous+infusion+hypertonic+saline+SALSA"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of the treatment of hyponatremia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hyponatremia%20treatment%20adults"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "hiperkalemi",
+ "title": "Hiperkalemi",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "UK Kidney Association 2023",
+ "summary": [
+  "Şiddet: hafif 5,5-5,9, orta 6,0-6,4, ağır ≥ 6,5 mmol/L.",
+  "Üç adım: miyokardı koru (kalsiyum), potasyumu hücre içine kaydır (insülin-glukoz, salbutamol), vücuttan at (bağlayıcılar, diyaliz).",
+  "EKG değişikliği veya K ≥ 6,5: %10 kalsiyum glukonat 30 mL IV.",
+  "İnsülin 10 U + glukoz 25 g; sonrasında 6 saat glukoz izlemi (hipoglisemi sık).",
+  "Psödohiperkalemi (hemoliz, trombositoz, lökositoz, yumruk sıkma) şüphesinde kan gazında tekrar ölç."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hiperkalemi (UKKA)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "K ≥ 5,5: EKG, kan gazı ile hızlı K, monitör"
+      },
+      {
+       "kind": "decision",
+       "text": "EKG değişikliği var mı veya K ≥ 6,5?",
+       "yes": "%10 kalsiyum glukonat 30 mL IV 10 dakikada (EKG düzelmezse tekrar)",
+       "no": "Kalsiyum gerekmez"
+      },
+      {
+       "kind": "step",
+       "text": "K ≥ 6,0: insülin 10 U + glukoz 25 g IV 15 dakikada; başlangıç glukozu < 126 mg/dL ise %10 dekstroz 50 mL/saat 5 saat"
+      },
+      {
+       "kind": "step",
+       "text": "K ≥ 6,5: ek olarak salbutamol 10-20 mg nebül"
+      },
+      {
+       "kind": "step",
+       "text": "Atım: sodyum zirkonyum siklosilikat 10 g 3x1 veya patiromer; idrar yapıyorsa ve hipervolemikse loop diüretik"
+      },
+      {
+       "kind": "end",
+       "text": "Dirençli veya ağır böbrek yetmezliği: acil diyaliz"
+      }
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "EKG sırası (tipik)",
+      ""
+     ],
+     "rows": [
+      [
+       "Erken",
+       "Sivri, dar tabanlı T dalgası"
+      ],
+      [
+       "Orta",
+       "PR uzaması, P dalgası düzleşmesi veya kaybı"
+      ],
+      [
+       "İleri",
+       "QRS genişlemesi, bradikardi, sinüs dalgası"
+      ],
+      [
+       "Terminal",
+       "VF, asistoli, nabızsız elektriksel aktivite"
+      ]
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sodyum bikarbonat yalnız eşlik eden ağır metabolik asidozda; tek başına etkisi zayıf.",
+      "Nedenler: böbrek yetmezliği, ilaçlar (ACEİ/ARB, spironolakton, trimetoprim, NSAİİ, heparin, digoksin), rabdomiyoliz, tümör lizisi, DKA, adrenal yetmezlik."
+     ],
+     "refs": [
+      "ukka23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "EKG hiperkalemi için duyarsızdır: K > 7 olan hastaların bir kısmında EKG neredeyse normal olabilir, buna karşılık kronik böbrek hastaları yüksek düzeyleri daha iyi tolere eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Koru, kaydır, at.",
+      "Kalsiyum glukonat 30 mL.",
+      "10 U insülin + 25 g glukoz.",
+      "Glukozu 6 saat izle.",
+      "Diyaliz kesin tedavi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kalsiyum potasyumu düşürmez; etkisi 30-60 dakika sürer.",
+      "Salbutamol ve insülin etkileri toplanır.",
+      "Hiperkalemide süksinilkolin kontrendikedir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hemolizli örnekte K yüksek çıkarsa kan gazından hızlı K ölçerek tedavi kararını geciktirme.",
+      "İnsülin-glukoz sonrası glukozu saatlik ölçme talimatını yaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Spironolakton ve ramipril kullanan kalp yetmezliği hastası, halsizlik; K 7,1, EKG'de geniş QRS.",
+     "question": "Tedavi?",
+     "answer": "Kalsiyum glukonat 30 mL, insülin 10 U + glukoz 25 g, salbutamol 10-20 mg nebül, ilaçları kes, potasyum bağlayıcı; dirençliyse diyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ukka23",
+   "title": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults",
+   "authors": "UK Kidney Association",
+   "journal": "UKKA, 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://ukkidney.org/health-professionals/guidelines/treatment-acute-hyperkalaemia-adults"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Treatment and prevention of hyperkalemia in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hyperkalemia%20treatment%20adults"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "kan-gazi-yorumu",
+ "title": "Kan gazı yorumu",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Berend 2014 (NEJM) fizyolojik yaklaşım",
+ "summary": [
+  "Basamaklar: pH (asidemi/alkalemi), birincil bozukluk (HCO3 mü PCO2 mi), kompanzasyon beklenen düzeyde mi, anyon açığı, delta oranı, osmolar açık.",
+  "Metabolik asidozda beklenen PCO2 (Winter): 1,5 × HCO3 + 8 (± 2).",
+  "Metabolik alkalozda beklenen PCO2: 0,7 × HCO3 + 21 (± 2).",
+  "Venöz kan gazı pH ve HCO3 için arteriyele yakın; venöz PCO2 normalse arteriyel hiperkapni büyük ölçüde dışlanır.",
+  "Anyon açığını albümine göre düzelt: her 1 g/dL albümin düşüşü açığı yaklaşık 2,5 azaltır."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Hesaplayıcı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "abg",
+     "title": "Kan gazı analizi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "ph",
+       "label": "pH",
+       "unit": "",
+       "default": 7.25,
+       "min": 6.5,
+       "max": 7.8,
+       "step": 0.01
+      },
+      {
+       "id": "pco2",
+       "label": "PCO2",
+       "unit": "mmHg",
+       "default": 30,
+       "min": 5,
+       "max": 150,
+       "step": 1
+      },
+      {
+       "id": "hco3",
+       "label": "HCO3",
+       "unit": "mmol/L",
+       "default": 12,
+       "min": 2,
+       "max": 60,
+       "step": 1
+      },
+      {
+       "id": "na",
+       "label": "Na",
+       "unit": "mmol/L",
+       "default": 138,
+       "min": 100,
+       "max": 180,
+       "step": 1
+      },
+      {
+       "id": "cl",
+       "label": "Cl",
+       "unit": "mmol/L",
+       "default": 104,
+       "min": 60,
+       "max": 140,
+       "step": 1
+      },
+      {
+       "id": "alb",
+       "label": "Albümin",
+       "unit": "g/dL",
+       "default": 4,
+       "min": 1,
+       "max": 6,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Anyon açığı",
+       "expr": "na - cl - hco3",
+       "unit": "mmol/L",
+       "decimals": 0
+      },
+      {
+       "label": "Albümine göre düzeltilmiş AA",
+       "expr": "na - cl - hco3 + 2.5*(4 - alb)",
+       "unit": "mmol/L",
+       "decimals": 0
+      },
+      {
+       "label": "Metabolik asidozda beklenen PCO2 (Winter)",
+       "expr": "1.5*hco3 + 8",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "Metabolik alkalozda beklenen PCO2",
+       "expr": "0.7*hco3 + 21",
+       "unit": "mmHg",
+       "decimals": 0
+      },
+      {
+       "label": "Delta oranı (ΔAA / ΔHCO3)",
+       "expr": "(na - cl - hco3 + 2.5*(4 - alb) - 12)/(24 - hco3)",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "Delta oranı < 0,4: hiperkloremik (normal AA) asidoz; 0,4-0,8: karma; 1-2: saf AA artmış asidoz; > 2: eşlik eden metabolik alkaloz veya önceden yüksek HCO3. Normal AA kurumun laboratuvarına göre 8-12."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Birincil bozukluk",
+      "Beklenen kompanzasyon"
+     ],
+     "rows": [
+      [
+       "Metabolik asidoz",
+       "PCO2 = 1,5 × HCO3 + 8 ± 2"
+      ],
+      [
+       "Metabolik alkaloz",
+       "PCO2 = 0,7 × HCO3 + 21 ± 2 (en çok yaklaşık 55)"
+      ],
+      [
+       "Akut solunumsal asidoz",
+       "PCO2'deki her 10 mmHg artışta HCO3 +1"
+      ],
+      [
+       "Kronik solunumsal asidoz",
+       "Her 10 mmHg artışta HCO3 +3,5-4"
+      ],
+      [
+       "Akut solunumsal alkaloz",
+       "Her 10 mmHg düşüşte HCO3 -2"
+      ],
+      [
+       "Kronik solunumsal alkaloz",
+       "Her 10 mmHg düşüşte HCO3 -4-5"
+      ]
+     ],
+     "refs": [
+      "berend14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Salisilat zehirlenmesinin klasik kan gazı tablosu karma solunumsal alkaloz ve anyon açığı yüksek metabolik asidozdur; pH normal görünebilir, bu yüzden kompanzasyon hesabı yapmadan 'normal' deme."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "pH, birincil bozukluk, kompanzasyon, AA, delta.",
+      "Winter: 1,5 × HCO3 + 8.",
+      "AA'yı albüminle düzelt.",
+      "Venöz gaz çoğu zaman yeterli."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kompanzasyon hiçbir zaman pH'ı normalin ötesine taşımaz.",
+      "Beklenenden yüksek PCO2 eşlik eden solunumsal asidozu gösterir.",
+      "Hipoalbüminemi anyon açığını gizler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kan gazında laktat, glukoz, K, Na ve iyonize Ca'yı da hızlıca oku; çoğu karar biyokimyayı beklemeden verilir.",
+      "Şokta veya ağır hipoperfüzyonda venöz ve arteriyel değerler arasındaki fark artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "DKA'lı hasta: pH 7,10, PCO2 32, HCO3 10, Na 136, Cl 100, albümin 4.",
+     "question": "Yorum?",
+     "answer": "AA = 26 (yüksek). Beklenen PCO2 = 1,5 × 10 + 8 = 23 ± 2; ölçülen 32: eşlik eden solunumsal asidoz (yorgunluk, solunum yetmezliği riski). Delta oranı = 14/14 = 1: saf AA artmış asidoz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "berend14",
+   "title": "Physiological approach to assessment of acid-base disturbances",
+   "authors": "Berend K, de Vries APJ, Gans ROB.",
+   "journal": "N Engl J Med. 2014;371(15):1434-1445",
+   "year": 2014,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berend+physiological+approach+assessment+acid-base+disturbances+NEJM+2014"
+  },
+  {
+   "id": "litflab",
+   "title": "LITFL: Acid-base ve elektrolit bölümü",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/?s=acid+base"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Simple and mixed acid-base disorders",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acid%20base%20disorders%20interpretation"
+  }
+ ]
+}

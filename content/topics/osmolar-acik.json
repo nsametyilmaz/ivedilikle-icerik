@@ -1,0 +1,259 @@
+{
+ "id": "osmolar-acik",
+ "title": "Osmolar açık",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EXTRIP metanol ve etilen glikol + LITFL",
+ "summary": [
+  "Osmolar açık = ölçülen osmolalite - hesaplanan osmolalite; normal < 10 mOsm/kg.",
+  "Hesaplanan osmolalite = 2 × Na + glukoz/18 + BUN/2,8 (Türkiye'de üre ölçülür: BUN = üre/2,14) + etanol/3,7.",
+  "Yüksek osmolar açık + yüksek anyon açığı: metanol veya etilen glikol düşün.",
+  "Zehirlenmenin erken döneminde osmolar açık yüksek, anyon açığı normal; geç dönemde tersine döner. Normal osmolar açık toksik alkolü dışlamaz.",
+  "Diğer nedenler: etanol, izopropanol (asidoz yapmaz, keton yapar), mannitol, propilen glikol, DKA, laktik asidoz, böbrek yetmezliği."
+ ],
+ "sections": [
+  {
+   "key": "hesap",
+   "title": "Hesaplayıcı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "osm",
+     "title": "Osmolar açık",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "olc",
+       "label": "Ölçülen osmolalite",
+       "unit": "mOsm/kg",
+       "default": 320,
+       "min": 200,
+       "max": 500,
+       "step": 1
+      },
+      {
+       "id": "na",
+       "label": "Na",
+       "unit": "mmol/L",
+       "default": 140,
+       "min": 100,
+       "max": 180,
+       "step": 1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL",
+       "default": 100,
+       "min": 20,
+       "max": 2000,
+       "step": 1
+      },
+      {
+       "id": "ure",
+       "label": "Üre",
+       "unit": "mg/dL",
+       "default": 30,
+       "min": 5,
+       "max": 500,
+       "step": 1
+      },
+      {
+       "id": "et",
+       "label": "Etanol",
+       "unit": "mg/dL",
+       "default": 0,
+       "min": 0,
+       "max": 600,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Hesaplanan osmolalite",
+       "expr": "2*na + glu/18 + ure/2.14/2.8 + et/3.7",
+       "unit": "mOsm/kg",
+       "decimals": 0
+      },
+      {
+       "label": "Osmolar açık",
+       "expr": "olc - (2*na + glu/18 + ure/2.14/2.8 + et/3.7)",
+       "unit": "mOsm/kg",
+       "decimals": 0
+      }
+     ],
+     "note": "Ölçülen osmolalite donma noktası yöntemiyle ölçülmelidir. Açık > 10 şüpheli, > 25 toksik alkol için anlamlı kabul edilir [T]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Toksik alkol",
+      "Toksik metabolit",
+      "Bulgular"
+     ],
+     "rows": [
+      [
+       "Metanol",
+       "Formik asit",
+       "Görme bulanıklığı, 'kar fırtınası' görme, optik disk ödemi, bazal ganglion hasarı"
+      ],
+      [
+       "Etilen glikol",
+       "Glikolik ve oksalik asit",
+       "Böbrek yetmezliği, idrarda kalsiyum oksalat kristali, hipokalsemi"
+      ],
+      [
+       "İzopropanol",
+       "Aseton",
+       "Ketozis, asidoz yok, hemorajik gastrit"
+      ]
+     ],
+     "refs": [
+      "extripmet",
+      "extripeg"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tedavi: fomepizol (veya etanol), folat/tiamin-piridoksin, bikarbonat, hemodiyaliz endikasyonları için EXTRIP (ayrıntı: Toksikoloji bölümü)."
+     ],
+     "refs": [
+      "extripmet",
+      "extripeg"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Türkiye'de kaçak veya sahte alkollü içkilere bağlı metanol zehirlenmesi salgınları tekrar tekrar görülmüştür; aynı içki kaynağından birden çok hasta gelmesi önemli bir ipucudur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Normal < 10.",
+      "BUN = üre/2,14.",
+      "Erken OA yüksek, geç AA yüksek.",
+      "Normal OA dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İzopropanol asidoz olmadan ketozis ve osmolar açık yapar.",
+      "Etilen glikolde idrarda zarf şeklinde kalsiyum oksalat kristalleri.",
+      "Fomepizol alkol dehidrogenazı inhibe eder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ölçülen osmolalite her laboratuvarda acil çalışılmayabilir; kurumundaki saatleri öğren ve toksik alkol şüphesinde fomepizolü bekletme.",
+      "Etanol düzeyini mutlaka hesaba kat; aksi halde osmolar açık yanlışlıkla yüksek çıkar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ölçülen osmolalite 330, Na 138, glukoz 108, üre 32, etanol 0; pH 7,12, AA 28.",
+     "question": "Yorum?",
+     "answer": "Hesaplanan ≈ 276 + 6 + 5,3 = 287; osmolar açık ≈ 43 + AA yüksek: toksik alkol (metanol veya etilen glikol). Fomepizol, bikarbonat, folat/tiamin-piridoksin, acil hemodiyaliz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "extripmet",
+   "title": "Recommendations for the role of extracorporeal treatments in the management of acute methanol poisoning (EXTRIP)",
+   "authors": "Roberts DM, et al.",
+   "journal": "Crit Care Med. 2015;43(2):461-472",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25493973/"
+  },
+  {
+   "id": "extripeg",
+   "title": "Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup",
+   "authors": "Ghannoum M, et al.",
+   "journal": "Crit Care. 2023;27(1):56",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36765419/"
+  },
+  {
+   "id": "litfltox",
+   "title": "LITFL Toxicology Library",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "litflab",
+   "title": "LITFL: Acid-base ve elektrolit bölümü",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/?s=acid+base"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Serum anion gap and osmolal gap in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=osmolal%20gap"
+  }
+ ]
+}

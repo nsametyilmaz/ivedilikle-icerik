@@ -1,0 +1,158 @@
+{
+ "id": "fosfat",
+ "title": "Fosfat bozuklukları",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ASPEN 2020 refeeding uzlaşısı + derlemeler",
+ "summary": [
+  "Hipofosfatemi (< 2,5 mg/dL; ağır < 1,0): refeeding sendromu, alkolizm, DKA tedavisi, solunum alkalozu, malnütrisyon.",
+  "Ağır hipofosfatemi: solunum kası güçsüzlüğü, kalp yetmezliği, rabdomiyoliz, hemoliz, konfüzyon.",
+  "Refeeding riski olan hastada beslenmeyi yavaş başlat, tiamin ver, fosfat, potasyum ve magnezyumu izle.",
+  "Hiperfosfatemi: böbrek yetmezliği, tümör lizis sendromu, rabdomiyoliz; hipokalsemiye yol açar.",
+  "DKA'da fosfat yalnız < 1 mg/dL veya kalp-solunum yetmezliğinde verilir."
+ ],
+ "sections": [
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tedavi [T]"
+     ],
+     "rows": [
+      [
+       "Hafif-orta hipofosfatemi (1,0-2,5 mg/dL), oral alabilen",
+       "Oral fosfat 1-2 g/gün (fosfor) bölünmüş"
+      ],
+      [
+       "Ağır (< 1,0) veya semptomatik",
+       "IV sodyum veya potasyum fosfat 0,08-0,16 mmol/kg, 6 saatte (en çok 0,5 mmol/kg); böbrek yetmezliğinde dikkat"
+      ],
+      [
+       "Hiperfosfatemi, akut",
+       "Fosfat alımını kes, hidrasyon; ağır ve semptomatikse diyaliz"
+      ],
+      [
+       "Tümör lizis sendromu",
+       "Agresif hidrasyon, rasburikaz (ürik asit), hiperkalemi tedavisi, diyaliz"
+      ]
+     ],
+     "refs": [
+      "aspenrefeed"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Refeeding risk faktörleri: BMI < 16-18,5, son 10 günde çok az besin alımı, belirgin kilo kaybı, başlangıçta düşük K/P/Mg, alkol veya kemoterapi.",
+      "Refeeding'de ilk 24 saatte günlük enerji 10-20 kcal/kg ile başla, tiamin 100-300 mg/gün ver."
+     ],
+     "refs": [
+      "aspenrefeed"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Refeeding sendromu ilk kez II. Dünya Savaşı'ndan sonra uzun açlıktan kurtarılan esirlerde, beslendikten sonra ortaya çıkan ani kalp yetmezliği ve ölümlerle tanımlandı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Refeeding: yavaş besle, tiamin, P-K-Mg izle.",
+      "Ağır hipofosfatemi: IV fosfat.",
+      "Hiperfosfatemi: tümör lizisi, böbrek yetmezliği."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Refeeding sendromunun biyokimyasal işareti hipofosfatemidir.",
+      "Tümör lizis: hiperkalemi, hiperfosfatemi, hiperürisemi, hipokalsemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Uzun süre yerde kalmış, alkolik veya yeme bozukluğu olan hastada beslenmeye başlamadan önce fosfatı ölç ve tiamin ver.",
+      "IV fosfatı kalsiyum içeren sıvıyla aynı yoldan verme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Anoreksiya nervoza, BMI 14, nazogastrik beslenme başlanmış; 2. gün halsizlik ve nefes darlığı, fosfat 0,8 mg/dL.",
+     "question": "Tanı ve tedavi?",
+     "answer": "Refeeding sendromu: beslenme hızını azalt, IV fosfat (ör. 0,16 mmol/kg 6 saatte), potasyum ve magnezyum replasmanı, tiamin, kardiyak monitör."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "aspenrefeed",
+   "title": "ASPEN consensus recommendations for refeeding syndrome",
+   "authors": "da Silva JSV, et al.",
+   "journal": "Nutr Clin Pract. 2020;35(2):178-195",
+   "year": 2020,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=da+Silva+ASPEN+consensus+recommendations+refeeding+syndrome+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Hypophosphatemia: Evaluation and treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hypophosphatemia%20treatment"
+  }
+ ]
+}

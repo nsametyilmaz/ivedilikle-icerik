@@ -1,0 +1,171 @@
+{
+ "id": "metabolik-alkaloz",
+ "title": "Metabolik alkaloz",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "AJKD 2022 metabolik alkaloz derlemesi",
+ "summary": [
+  "En sık nedenler: kusma veya nazogastrik aspirasyon, diüretikler, hipovolemi (kontraksiyon).",
+  "İdrar klorürü ayırıcı tanıda yol gösterir: < 20 mmol/L klora yanıtlı (kusma, eski diüretik kullanımı), > 20 mmol/L klora dirençli (mineralokortikoid fazlalığı, aktif diüretik, ağır hipokalemi).",
+  "Klora yanıtlı alkalozda serum fizyolojik ve KCl.",
+  "Kompanzasyon: PCO2 = 0,7 × HCO3 + 21; hipoventilasyon hipoksemi yapabilir.",
+  "Ağır alkaloz (pH > 7,55) aritmi, nöbet ve tetani yapabilir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Ayırıcı tanı ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İdrar Cl",
+      "Örnek",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "< 20 mmol/L (klora yanıtlı)",
+       "Kusma, NG aspirasyon, geçmiş diüretik, posthiperkapni",
+       "SF + KCl; NG aspirasyonda PPİ"
+      ],
+      [
+       "> 20 mmol/L, hipertansif",
+       "Primer hiperaldosteronizm, Cushing, meyankökü, renal arter darlığı",
+       "Nedene yönelik; spironolakton"
+      ],
+      [
+       "> 20 mmol/L, normotansif",
+       "Aktif diüretik, Bartter, Gitelman, ağır hipokalemi",
+       "Potasyum ve magnezyum, diüretiği gözden geçir"
+      ]
+     ],
+     "refs": [
+      "alkaloz",
+      "berend14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kalp yetmezliği veya ödemli hastada asetazolamid 250-500 mg (bikarbonatüri).",
+      "Ağır ve dirençli alkalozda nadiren seyreltik HCl infüzyonu veya düşük bikarbonatlı diyaliz.",
+      "Süt-alkali sendromu: kalsiyum ve alkali alımı, hiperkalsemi, AKI."
+     ],
+     "refs": [
+      "alkaloz"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Meyankökü (glisirizin) 11-beta-hidroksisteroid dehidrogenazı inhibe ederek kortizolün mineralokortikoid reseptörlere bağlanmasına izin verir; sonuç hipertansiyon, hipokalemi ve metabolik alkalozdur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İdrar Cl < 20: SF ile düzelir.",
+      "KCl ver.",
+      "Ödemli hastada asetazolamid."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kusmada hipokloremik, hipokalemik metabolik alkaloz.",
+      "Pilor stenozu (bebek): hipokloremik hipokalemik metabolik alkaloz, fışkırır tarzda kusma.",
+      "Kusmada idrar Na yüksek olabilir (bikarbonatüri), bu yüzden idrar Cl daha güvenilirdir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Uzun süre NG aspirasyonu yapılan cerrahi hastada elektrolitleri günlük izle; PPİ asit kaybını azaltır.",
+      "Diüretik kullanan hastada alkaloz varsa diüretik dozunu ve potasyumu gözden geçir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "6 haftalık bebek, fışkırır tarzda safrasız kusma; Cl 88, K 3,0, HCO3 34, pH 7,52.",
+     "question": "Tanı ve tedavi?",
+     "answer": "İnfantil hipertrofik pilor stenozu: SF bolus ve %5 dekstrozlu idame + KCl ile elektrolitleri düzelt, ultrason, ardından piloromiyotomi (alkaloz düzelmeden anestezi verilmez)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "alkaloz",
+   "title": "Metabolic alkalosis pathogenesis, diagnosis, and treatment: core curriculum 2022",
+   "authors": "Do C, Vasquez PC, Soleimani M.",
+   "journal": "Am J Kidney Dis. 2022;80(4):536-551",
+   "year": 2022,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=metabolic+alkalosis+core+curriculum+2022+Am+J+Kidney+Dis"
+  },
+  {
+   "id": "berend14",
+   "title": "Physiological approach to assessment of acid-base disturbances",
+   "authors": "Berend K, de Vries APJ, Gans ROB.",
+   "journal": "N Engl J Med. 2014;371(15):1434-1445",
+   "year": 2014,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berend+physiological+approach+assessment+acid-base+disturbances+NEJM+2014"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Causes of metabolic alkalosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=metabolic%20alkalosis%20causes"
+  }
+ ]
+}

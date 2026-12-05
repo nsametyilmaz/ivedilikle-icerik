@@ -1,0 +1,216 @@
+{
+ "id": "metabolik-asidoz-ve-anyon-acigi",
+ "title": "Metabolik asidoz ve anyon açığı",
+ "chapter": "sivi-elektrolit-asit-baz",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Berend 2014 + BICAR-ICU",
+ "summary": [
+  "Anyon açığı yüksek asidoz: laktik asidoz, ketoasidoz (diyabetik, alkolik, açlık), böbrek yetmezliği, toksik alkoller, salisilat, 5-oksoprolin (parasetamol).",
+  "Anyon açığı normal (hiperkloremik) asidoz: ishal, renal tübüler asidoz, büyük hacimli SF, üreterosigmoidostomi, asetazolamid.",
+  "Laktat yüksekliği her zaman hipoperfüzyon değildir: metformin, beta agonist (salbutamol), adrenalin, karaciğer yetmezliği, nöbet, tiamin eksikliği.",
+  "Tedavi altta yatan nedene yöneliktir.",
+  "Sodyum bikarbonat: pH ≤ 7,2 ve orta-ağır AKI'de (BICAR-ICU) diyaliz ihtiyacını azaltıp sağkalımı artırabilir; diğer durumlarda rutin değil."
+ ],
+ "sections": [
+  {
+   "key": "ayirici",
+   "title": "Ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Anyon açığı yüksek (GOLD MARK)",
+      ""
+     ],
+     "rows": [
+      [
+       "G",
+       "Glikoller (etilen, propilen glikol)"
+      ],
+      [
+       "O",
+       "5-Oksoprolin (kronik parasetamol)"
+      ],
+      [
+       "L",
+       "L-laktat"
+      ],
+      [
+       "D",
+       "D-laktat (kısa bağırsak)"
+      ],
+      [
+       "M",
+       "Metanol"
+      ],
+      [
+       "A",
+       "Aspirin (salisilat)"
+      ],
+      [
+       "R",
+       "Renal yetmezlik"
+      ],
+      [
+       "K",
+       "Ketoasidoz"
+      ]
+     ],
+     "refs": [
+      "berend14"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Normal AA asidozda idrar anyon açığı (Na + K - Cl): negatifse GİS kaybı (ishal), pozitifse RTA.",
+      "Osmolar açık yüksek + AA yüksek: toksik alkol düşün (bkz. 'Osmolar açık').",
+      "Öglisemik DKA: SGLT2 inhibitörü kullanan hastada glukoz < 250 mg/dL olabilir; keton ölç."
+     ],
+     "refs": [
+      "berend14"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Nedene yönelik: perfüzyonu düzelt, DKA'da insülin ve sıvı, toksik alkolde fomepizol ve diyaliz, salisilatta alkalinizasyon ve diyaliz.",
+      "Bikarbonat düşün: pH ≤ 7,2 + KDIGO evre 2-3 AKI; hiperkalemi; trisiklik veya sodyum kanal bloker zehirlenmesi; normal AA asidozda bikarbonat kaybı.",
+      "Bikarbonat yan etkileri: hipernatremi, sıvı yüklenmesi, hipokalsemi, hücre içi asidoz (ventilasyon artırılmazsa).",
+      "Entübe ediyorsan dakika ventilasyonunu hastanın önceki düzeyine yakın tut."
+     ],
+     "refs": [
+      "bicaricu"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Normal salin yaklaşık 154 mmol/L klor içerir; plazmanın 100 mmol/L civarındaki klorundan çok fazladır. Büyük hacim SF bu yüzden hiperkloremik asidoz yapar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "AA yüksek: GOLD MARK.",
+      "AA normal: ishal, RTA, SF.",
+      "Laktat her zaman şok değildir.",
+      "Bikarbonat seçilmiş hastaya."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tip 1 RTA (distal): idrar pH > 5,5, hipokalemi, taş. Tip 4 RTA: hiperkalemi (hipoaldosteronizm).",
+      "Alkolik ketoasidozda beta-hidroksibütirat baskındır; idrar dipstik ketonu düşük çıkabilir.",
+      "D-laktat standart laktat testinde ölçülmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Astımlı hastada yüksek laktatı salbutamol etkisi olarak düşün ama hipoperfüzyonu da dışla.",
+      "Metformin kullanan AKI'li hastada laktat > 5 ve pH < 7,2 ise diyalizi tartış."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kronik alkolik, kusma, pH 7,22, HCO3 11, AA 26, glukoz 92, laktat 2,5, osmolar açık 8.",
+     "question": "Tanı?",
+     "answer": "Alkolik ketoasidoz (glukoz normal, beta-hidroksibütirat yüksek). Tedavi: tiamin, dekstrozlu sıvı, elektrolit (K, Mg, P) replasmanı; insülin gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "berend14",
+   "title": "Physiological approach to assessment of acid-base disturbances",
+   "authors": "Berend K, de Vries APJ, Gans ROB.",
+   "journal": "N Engl J Med. 2014;371(15):1434-1445",
+   "year": 2014,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berend+physiological+approach+assessment+acid-base+disturbances+NEJM+2014"
+  },
+  {
+   "id": "bicaricu",
+   "title": "Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU)",
+   "authors": "Jaber S, et al.",
+   "journal": "Lancet. 2018;392(10141):31-40",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jaber+sodium+bicarbonate+severe+metabolic+acidaemia+intensive+care+BICAR-ICU"
+  },
+  {
+   "id": "litflab",
+   "title": "LITFL: Acid-base ve elektrolit bölümü",
+   "authors": "Life in the Fast Lane",
+   "journal": "litfl.com",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://litfl.com/?s=acid+base"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the adult with metabolic acidosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=metabolic%20acidosis%20approach%20adults"
+  }
+ ]
+}
