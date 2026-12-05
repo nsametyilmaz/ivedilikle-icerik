@@ -1,0 +1,252 @@
+{
+ "id": "kirik-usg",
+ "title": "Kırık USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Douma-den Hamer 2016 meta-analizi",
+ "summary": [
+  "Çocukta distal ön kol kırığında USG'nin duyarlılığı ≈ %97, özgüllüğü ≈ %95; radyasyonsuz ve ağrısız tarama.",
+  "Kırık: parlak korteks çizgisinde kesinti, basamak veya açılanma; üstünde hipoekoik hematom.",
+  "Torus kırığı: kortekste kabarma, kesinti yok.",
+  "Fizis (büyüme plağı) düzgün kenarlı anekoik boşluktur; kırık sanma, karşı tarafla kıyasla.",
+  "Kaburga ve sternum kırığında röntgenden duyarlı; aynı pencerede pnömotoraks ve hemotoraksa bak."
+ ],
+ "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kirik-prob.svg",
+     "title": "Prob: kemik boyunca",
+     "caption": "Lineer prob hassas noktanın üstünde, kemiğin uzun ekseni boyunca; sonra kısa eksen. Distal ön kolda dorsal, volar, radial ve ulnar 4 yüzü tara; karşı tarafla kıyasla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kirik-normal.svg",
+     "title": "Normal korteks",
+     "caption": "Düz, kesintisiz, parlak korteks çizgisi ve arkasında tam akustik gölge. Çocukta fizis (büyüme plağı) düzgün kenarlı anekoik bir boşluktur; kırık sanma.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kirik-kirik.svg",
+     "title": "Kırık: korteks kesintisi",
+     "caption": "Korteks çizgisinde kesinti ve basamak, üstünde hipoekoik hematom. Redüksiyondan sonra basamağın düzeldiğini USG ile anında kontrol et.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kirik-torus.svg",
+     "title": "Torus (buckle) kırığı",
+     "caption": "Çocukta distal radius metafizinde korteksin kabarması; kesinti yok. Atel ile tedavi edilir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/kirik-kaburga.svg",
+     "title": "Kaburga kırığı",
+     "caption": "Ağrılı noktanın tam üstünde, kaburga boyunca korteks kesintisi veya basamak. Aynı pencerede plevrayı da kontrol et: pnömotoraks, hemotoraks. Röntgenden daha duyarlıdır.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Prob",
+       "Lineer, yüksek frekans; bol jel, ağrılı bölgede bası yok"
+      ],
+      [
+       "Tarama",
+       "Önce kemiğin uzun ekseni, sonra kısa eksen; distal ön kolda dorsal, volar, radial, ulnar 4 yüz"
+      ],
+      [
+       "Kıyas",
+       "Karşı taraf aynı bölge; özellikle fizis ve kemik çıkıntıları"
+      ],
+      [
+       "Redüksiyon",
+       "Hematom bloğu ve redüksiyon sonrası basamak kontrolü USG ile"
+      ],
+      [
+       "Kaburga",
+       "Ağrılı noktanın tam üstünde, kaburga boyunca; sonra plevra"
+      ]
+     ],
+     "refs": [
+      "kirikus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kullanim",
+   "title": "Nerede işe yarar?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Çocuk distal ön kol",
+       "En iyi kanıt; ayaktan ön tarama ve redüksiyon kontrolü"
+      ],
+      [
+       "Kaburga, sternum",
+       "Röntgenden duyarlı; ağrı kontrolü ve blok planı"
+      ],
+      [
+       "Klavikula (çocuk)",
+       "Kolay ve güvenilir"
+      ],
+      [
+       "Kafa (bebek)",
+       "Kafatası kırığı (yalnız deneyimli elde)"
+      ],
+      [
+       "Uzun kemik (kaynaksız ortam)",
+       "Femur, tibia; sinir bloğu öncesi"
+      ],
+      [
+       "Sınırlı",
+       "Eklem içi, karmaşık, kalça ve omurga kırıkları: röntgen / BT"
+      ]
+     ],
+     "refs": [
+      "kirikus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Femur kırığında USG eşliğinde femoral sinir veya fasya iliaka bloğu aynı probla yapılabilir: aynı cihaz önce tanıya, sonra analjeziye hizmet eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Korteks kesintisi = kırık.",
+      "Torus: kabarma, kesinti yok.",
+      "Fizisi kırık sanma.",
+      "Kaburgada plevraya da bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Çocukta distal radius torus kırığı stabil kırıktır; atel yeterlidir.",
+      "Lipohemartroz (eklemde yağ-sıvı seviyesi) eklem içi kırığı düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Redüksiyondan hemen sonra USG ile basamağı kontrol et; kötü redüksiyonu atel sarılmadan düzeltebilirsin.",
+      "USG ile kırık saptadıysan da ameliyat planı ve eklem tutulumu için röntgen genellikle gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "7 yaşında çocuk, açık elin üstüne düşmüş; distal radiusta hassasiyet, deformite yok. POCUS: dorsal korteksinde kabarma, kesinti ve basamak yok; fizis karşı tarafla aynı.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Distal radius torus kırığı: hazır atel veya kısa kol ateli, analjezi; ortopedi takibi genellikle gerekmez (yerel protokole göre)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kirikus",
+   "title": "Ultrasound assessment of suspected paediatric distal forearm fractures: systematic review and meta-analysis",
+   "authors": "Douma-den Hamer D, et al.",
+   "journal": "PLoS One. 2016;11(5):e0155659",
+   "year": 2016,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Douma-den+Hamer+ultrasound+paediatric+distal+forearm+fractures+meta-analysis"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Distal radius fractures in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pediatric%20forearm%20fracture%20ultrasound"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": "bobrek-mesane-usg",
+ "title": "Böbrek ve mesane USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Smith-Bindman 2014, Wong 2018 meta-analizi",
+ "summary": [
+  "Renal kolikte POCUS ile başlamak, ilk BT stratejisine göre radyasyonu azaltır; ciddi tanı kaçırma ve komplikasyon farkı yok (Smith-Bindman 2014).",
+  "Hidronefroz taş için tek başına orta duyarlılıktadır (≈ %70); yokluğu taşı dışlamaz, orta-ağır hidronefroz büyük taşı düşündürür.",
+  "Derece: hafif (pelvis ayrışması), orta (ayı pençesi kaliksler), ağır (balon, ince korteks).",
+  "Mesane hacmi ≈ uzunluk × genişlik × derinlik × 0,52; işeme sonrası > 100-150 mL anlamlı rezidü.",
+  "Yaşlı hastada 'renal kolik' öncesi aortaya bak: AAA en tehlikeli taklitçi."
+ ],
+ "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-prob.svg",
+     "title": "Prob: böbrekler ve mesane",
+     "caption": "Sağ böbrek orta-arka aksiller hatta karaciğer penceresinden; sol böbrek daha arkada ve yukarıda. Uzun ve kısa eksen, iki tarafı karşılaştır. Mesane suprapubik.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-normal.svg",
+     "title": "Normal böbrek",
+     "caption": "Hipoekoik korteks ve piramitler, ortada parlak (yağlı) renal sinüs. Sinüs ortasında ayrışma yok. Erişkinde uzunluk yaklaşık 10-12 cm.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-hidronefroz-hafif.svg",
+     "title": "Hidronefroz: hafif",
+     "caption": "Sinüs ortasında ince anekoik ayrışma (genişlemiş pelvis). Dolu mesane, gebelik ve ekstrarenal pelvis de benzer görünüm verebilir: mesane boşaldıktan sonra tekrar bak.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-hidronefroz-orta.svg",
+     "title": "Hidronefroz: orta",
+     "caption": "Pelvis ve kaliksler genişlemiş, 'ayı pençesi' görünümü; korteks kalınlığı korunmuş.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-hidronefroz-agir.svg",
+     "title": "Hidronefroz: ağır",
+     "caption": "Balon gibi genişlemiş toplayıcı sistem, incelmiş korteks. Renal kolikte orta-ağır hidronefroz daha büyük taşı ve girişim gereksinimini düşündürür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/bobrek-mesane-hacmi.svg",
+     "title": "Mesane hacmi",
+     "caption": "Transvers kesitte genişlik ve derinlik, sagital kesitte uzunluk; çarpım × 0,52. İşeme sonrası > 100-150 mL anlamlı rezidü; akut retansiyonda çoğunlukla > 400 mL.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Sağ böbrek",
+       "Orta-arka aksiller hat, karaciğer penceresi; prob kaburgalar arasında hafif oblik"
+      ],
+      [
+       "Sol böbrek",
+       "Daha arka ve yukarı (arka aksiller hat); dalak penceresi, parmak eklemleri yatağa değsin"
+      ],
+      [
+       "Kesitler",
+       "Uzun ve kısa eksen; iki böbreği aynı ayarla kıyasla"
+      ],
+      [
+       "Mesane",
+       "Suprapubik transvers ve sagital; hacim, taş, kitle, kateter balonu"
+      ],
+      [
+       "Üreter jeti",
+       "Renkli Doppler ile mesanede; tek tarafta yokluğu obstrüksiyonu destekler"
+      ]
+     ],
+     "refs": [
+      "bobrekma"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bulgular",
+   "title": "Bulgular ve tuzaklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Hafif hidronefroz",
+       "Dolu mesane, gebelik, aşırı sıvı, ekstrarenal pelvis taklit eder; işeme sonrası tekrar bak"
+      ],
+      [
+       "Parapelvik kist",
+       "Birbiriyle bağlantısız, yuvarlak anekoik alanlar; hidronefrozdan ayır"
+      ],
+      [
+       "Böbrek taşı",
+       "Sinüste parlak odak + gölge; renkli Doppler'de 'parıltı' (twinkling) artefaktı"
+      ],
+      [
+       "Ateş + obstrüksiyon",
+       "Enfekte obstrüktif üropati: acil dekompresyon (üroloji / girişimsel)"
+      ],
+      [
+       "Tek böbrek / transplant",
+       "Herhangi bir hidronefroz acil üroloji"
+      ],
+      [
+       "Retansiyon",
+       "Hacim çoğunlukla > 400 mL; kateter sonrası hacmi tekrar ölç"
+      ]
+     ],
+     "refs": [
+      "stonenejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Renkli Doppler'de taşın arkasında beliren renkli, titrek 'parıltı' (twinkling) artefaktı, gölgesi zayıf küçük taşları göstermede B moddan daha duyarlı olabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Hidronefroz yok ≠ taş yok.",
+      "İki böbreği kıyasla.",
+      "Hacim: U × G × D × 0,52.",
+      "Önce aortaya bak (> 50 yaş)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ateşli hastada obstrüktif taş acil drenaj gerektirir; antibiyotik tek başına yetmez.",
+      "Gebelikte sağda fizyolojik hidronefroz sıktır.",
+      "Renal kolikte görüntüleme tercihi: genç, stabil, tipik hastada önce USG."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Taş öyküsü olan tipik genç hastada POCUS'ta hafif hidronefroz + normal aort varsa BT çoğu zaman gerekmez; ateş, böbrek yetmezliği, tek böbrek ve dirençli ağrı istisnadır.",
+      "Kateter takmadan önce mesane hacmini ölç: boş mesaneye kateter girişimi gereksizdir.",
+      "Sol böbreği bulamazsan probu daha arkaya ve yukarı al; hastayı sağ yana çevir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "32 yaşında erkek, sol yan ağrısı ve hematüri; ateş yok, kreatinin normal. POCUS: solda hafif hidronefroz, sağ böbrek normal, aort 1,8 cm.",
+     "question": "Yaklaşım?",
+     "answer": "Tipik renal kolik + hafif hidronefroz: analjezi (NSAİİ), alfa bloker tartışılabilir, ayaktan izlem. Ateş, böbrek yetmezliği, tek böbrek veya dirençli ağrı yoksa BT gerekmez."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "stonenejm",
+   "title": "Ultrasonography versus computed tomography for suspected nephrolithiasis",
+   "authors": "Smith-Bindman R, et al.",
+   "journal": "N Engl J Med. 2014;371(12):1100-1110",
+   "year": 2014,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Smith-Bindman+ultrasonography+versus+computed+tomography+suspected+nephrolithiasis"
+  },
+  {
+   "id": "bobrekma",
+   "title": "Diagnostic accuracy of point-of-care ultrasound for hydronephrosis in nephrolithiasis: systematic review and meta-analysis",
+   "authors": "Wong C, et al.",
+   "journal": "Acad Emerg Med. 2018;25(6):684-698",
+   "year": 2018,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wong+point-of-care+ultrasound+hydronephrosis+nephrolithiasis+meta-analysis+2018"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Diagnosis and acute management of suspected nephrolithiasis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=renal%20colic%20point%20of%20care%20ultrasound%20hydronephrosis"
+  }
+ ]
+}

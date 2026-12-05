@@ -1,0 +1,272 @@
+{
+ "id": "erken-gebelik-usg",
+ "title": "Erken gebelik USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Stein 2010 meta-analizi, ACOG 2018",
+ "summary": [
+  "Acil POCUS'un erken gebelikteki amacı: rahim içi gebeliği (RİG) göstermek ve ektopik bulgularını aramak.",
+  "Kesin RİG: uterus içindeki kesede yolk kesesi veya embriyo; yalnız kese yetmez (psödokese olabilir).",
+  "Acil hekiminin RİG göstermesi ektopiği büyük ölçüde dışlar (Stein 2010: RİG yoksa ektopik duyarlılık ≈ %99).",
+  "β-hCG pozitif + boş uterus + serbest sıvı = aksi kanıtlanana dek ektopik; Morison'da sıvı ağır kanamadır.",
+  "Heterotopik gebelik (yardımcı üreme tedavisinde artmış) RİG görülse de ektopiği dışlamaz."
+ ],
+ "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/gebelik-prob.svg",
+     "title": "Prob: transabdominal",
+     "caption": "Konveks prob suprapubik, mesane dolu: sagital (işaret başa) ve transvers (işaret hastanın sağına). Ardından Morison poşuna bak. Transvajinal inceleme daha erken ve daha duyarlıdır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/gebelik-rig.svg",
+     "title": "Rahim içi gebelik",
+     "caption": "Uterus içinde, ekojenik desidua halkasıyla çevrili gebelik kesesi. Kese içinde yolk kesesi veya embriyo görmek kesin RİG demektir; yalnız kese (psödokese olabilir) yetmez.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/gebelik-embriyo-mmod.svg",
+     "title": "Embriyo ve kalp hızı",
+     "caption": "Fetal kutup içinde kalp atımı; kalp hızını M mod ile ölç. Erken gebelikte pulsed Doppler kullanma (ALARA).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/gebelik-bos-uterus.svg",
+     "title": "Boş uterus + serbest sıvı",
+     "caption": "β-hCG pozitif, uterus boş ve Douglas'ta (özellikle ekojenik) sıvı: aksi kanıtlanana dek ektopik. Morison'da sıvı varsa kanama büyüktür: kadın doğum ve ameliyathane.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/gebelik-interstisyel.svg",
+     "title": "Uterus kenarında kese",
+     "caption": "Kese fundusun kenarında ve çevresindeki miyometriyum < 5 mm ise interstisyel (kornual) ektopik düşün; endometrium çizgisi keseye ulaşmaz. Bu hastalar geç ve ağır kanar.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Transabdominal",
+       "Konveks prob, dolu mesane; sagital (işaret başa) ve transvers. RİG genellikle 6. haftadan sonra görülür"
+      ],
+      [
+       "Transvajinal",
+       "Daha erken (5. hafta) ve daha duyarlı; eğitim ve onam gerekir"
+      ],
+      [
+       "Uterusu tanı",
+       "Mesane arkasında, vajina çizgisiyle devam eden yapı; endometrium çizgisini bul"
+      ],
+      [
+       "Kese yeri",
+       "Endometrium içinde ve her yönde ≥ 5-8 mm miyometriyumla çevrili olmalı"
+      ],
+      [
+       "Kalp hızı",
+       "M mod ile ölç; erken gebelikte pulsed Doppler kullanma (ALARA)"
+      ],
+      [
+       "Her zaman",
+       "Douglas ve Morison poşuna bak (sıvı)"
+      ]
+     ],
+     "refs": [
+      "ektopikus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bulgular",
+   "title": "Bulgular ve yorum",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Yorum"
+     ],
+     "rows": [
+      [
+       "Kese + yolk kesesi / embriyo",
+       "Kesin RİG (heterotopik risk düşükse ektopik büyük ölçüde dışlanır)"
+      ],
+      [
+       "Kese, içi boş",
+       "Belirsiz: erken RİG veya psödokese; kadın doğum takibi, β-hCG"
+      ],
+      [
+       "Boş uterus, sıvı yok",
+       "Lokalizasyonu bilinmeyen gebelik; stabilse β-hCG takibi, kadın doğum"
+      ],
+      [
+       "Boş uterus + sıvı",
+       "Ektopik varsay; ekojenik sıvı (pıhtı) veya Morison'da sıvı = acil cerrahi"
+      ],
+      [
+       "Adneksiyel kitle / halka",
+       "Ektopik ('tubal halka'); içinde yolk/embriyo görülebilir"
+      ],
+      [
+       "Fundus kenarında kese",
+       "Miyometriyum < 5 mm: interstisyel ektopik"
+      ],
+      [
+       "Kese + kalp atımı yok",
+       "Erken gebelik kaybı ölçütleri kadın doğuma ait; acilde kesin söyleme"
+      ]
+     ],
+     "refs": [
+      "acog193"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Çift desidual halka' işareti (kesenin çevresinde iki ekojenik halka) yolk kesesinden önce RİG'i düşündürebilir; ancak acilde güvenilir ölçüt yolk kesesi veya embriyodur, çünkü psödokese tek halka ile kanla dolu ve ortada yerleşir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yolk kesesi veya embriyo = RİG.",
+      "Boş uterus + sıvı = ektopik.",
+      "Morison'a bak.",
+      "Doppler yok, M mod."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ayırt edici β-hCG düzeyi (transvajinalde ≈ 1500-3500 mIU/mL) üstünde RİG görülmemesi ektopik olasılığını artırır; altında ektopik dışlanmaz.",
+      "Psödokese ortada, desidua ile çevrili tek halka; gerçek kese eksantrik, endometrium içine gömülü.",
+      "Yardımcı üreme tekniklerinde heterotopik gebelik sıklığı belirgin artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Doğurganlık çağındaki her senkop, karın ağrısı ve vajinal kanamada önce gebelik testi, sonra POCUS.",
+      "İnstabil gebe + Morison'da sıvı: görüntülemeye zaman kaybetmeden kadın doğum ve ameliyathane.",
+      "Kesin RİG göremiyorsan raporuna 'RİG gösterilemedi' yaz; 'normal' yazma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "28 yaşında, son adet 7 hafta önce, kasık ağrısı ve baş dönmesi; KB 90/60, β-hCG pozitif. Transabdominal POCUS: uterus boş, Douglas'ta ekojenik sıvı, Morison poşunda ince sıvı şeridi.",
+     "question": "Yaklaşım?",
+     "answer": "Rüptüre ektopik gebelik: iki geniş damar yolu, kan grubu ve çapraz eşleşme, kan ürünü, acil kadın doğum ve ameliyathane. BT veya ek görüntüleme bekleme."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ektopikus",
+   "title": "Emergency physician ultrasonography for evaluating patients at risk for ectopic pregnancy: a meta-analysis",
+   "authors": "Stein JC, et al.",
+   "journal": "Ann Emerg Med. 2010;56(6):674-683",
+   "year": 2010,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stein+emergency+physician+ultrasonography+ectopic+pregnancy+meta-analysis+2010"
+  },
+  {
+   "id": "acog193",
+   "title": "ACOG Practice Bulletin No. 193: Tubal ectopic pregnancy",
+   "authors": "American College of Obstetricians and Gynecologists",
+   "journal": "Obstet Gynecol. 2018;131(3):e91-e103",
+   "year": 2018,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACOG+practice+bulletin+193+tubal+ectopic+pregnancy"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Ectopic pregnancy: clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ectopic%20pregnancy%20emergency%20ultrasound"
+  }
+ ]
+}

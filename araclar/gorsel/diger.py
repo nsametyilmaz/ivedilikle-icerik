@@ -311,12 +311,13 @@ def goz_onsd():
 
 
 # ================================================================ DAMAR YOLU
-def arm(sv):
+def arm(sv, turnike=True):
     g = '<path d="M30 230 Q200 200 330 220 Q380 230 410 260 L420 310 Q380 330 330 320 Q200 318 30 330 Z" fill="%s" stroke="%s" stroke-width="3" stroke-linejoin="round"/>' % (BODY, BODYL)
-    g += '<rect x="70" y="214" width="26" height="124" rx="6" fill="#6B4E8C" opacity=".85"/>'  # turnike
-    g += text(83, 362, 'Turnike', 16, MUTED, 'middle')
+    if turnike:
+        g += '<rect x="70" y="214" width="26" height="124" rx="6" fill="#6B4E8C" opacity=".85"/>'  # turnike
+        g += text(83, 362, 'Turnike', 16, MUTED, 'middle')
     g += '<path d="M120 296 Q240 300 380 290" fill="none" stroke="#4E7FA6" stroke-width="5" opacity=".7"/>'  # bazilik ven
-    g += text(30, 420, 'Sol kol, iç yüz (avuç yukarı)', 17, MUTED)
+    g += text(30, 420, 'Sol kol, iç yüz (avuç yukarı)' if turnike else 'Sol üst kol, iç yüz', 17, MUTED)
     g += text(400, 360, 'Dirsek', 16, MUTED, 'middle')
     sv.add(g)
 
@@ -455,3 +456,13 @@ def build(out):
     goz_prob(); goz_normal(); goz_rd(); goz_vitre(); goz_onsd()
     damar_prob(); damar_kisa(); damar_uzun()
     blue_noktalar(); akciger_b(); akciger_kons(); akciger_sivi()
+
+
+def forearm(sv):
+    """Sağ ön kol ve el (dorsal), dirsek solda."""
+    g = '<path d="M20 230 Q160 214 300 236 L330 240 Q360 226 400 226 L420 236 Q434 250 420 262 L400 300 Q360 312 330 300 L300 304 Q160 330 20 322 Z" fill="%s" stroke="%s" stroke-width="3" stroke-linejoin="round"/>' % (BODY, BODYL)
+    for k, y in enumerate((232, 248, 264, 280)):
+        g += '<path d="M410 %d Q440 %d 456 %d" stroke="%s" stroke-width="12" stroke-linecap="round" fill="none"/>' % (y, y - 2, y + 2, BODYL)
+    g += '<path d="M380 300 Q400 324 420 330" stroke="%s" stroke-width="12" stroke-linecap="round" fill="none"/>' % BODYL
+    g += text(40, 380, 'Sağ ön kol (dorsal)', 17, MUTED) + text(30, 214, 'Dirsek', 16, MUTED) + text(380, 210, 'El', 16, MUTED)
+    sv.add(g)

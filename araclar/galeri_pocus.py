@@ -136,3 +136,53 @@ DAMAR_G = B("galeri", "Görsel galeri", 3,
 GALERI = {"efast": EFAST, "rush": RUSH_G, "akciger-usg-blue": BLUE_G, "kardiyak-pocus": KARD_G, "dvt-usg": DVT_G,
           "aort-usg": AORT_G, "goz-usg": GOZ_G, "usg-esliginde-damar-yolu": DAMAR_G}
 NOT = "Görsel galeri eklendi: prob yerleşimi, normal ve patolojik görüntü şemaları."
+
+# ---------------------------------------------------------------- safra kesesi
+SAFRA_G = B("galeri", "Görsel galeri", 3,
+            p(GIRIS),
+            g("safra-prob", "Prob: sağ subkostal", "Konveks prob sağ kosta kenarının altında, orta klavikular hatta; işaret başa (uzun eksen), sonra 90° çevir. Kese görünmezse interkostal pencere veya sol yan yatış ve derin nefes."),
+            g("safra-normal", "Normal safra kesesi", "Anekoik, armut biçimli kese; ön duvar < 3 mm. Ana lob fissürü kese boynunu portal vene bağlar ('ünlem işareti'): keseyi bulmak için rehber."),
+            g("safra-tas", "Safra taşı", "Parlak ekojenik odak ve arkasında temiz akustik gölge; hasta yan çevrilince yer değiştirir. Boyuna oturmuş taş hareket etmez ve kolay kaçar."),
+            g("safra-kolesistit", "Akut kolesistit", "Taş + ultrasonografik Murphy en güçlü ikili. Ön duvar > 3 mm ve perikolesistik sıvı destekler; duvar kalınlaşması asit, KKY, hipoalbüminemi ve toklukta da görülür."),
+            g("safra-koledok", "Koledok çapı", "Porta hepatiste 'Mickey Mouse': portal ven baş, koledok ve hepatik arter kulaklar. İç duvardan iç duvara < 6 mm; 60 yaş üstünde her 10 yıl için +1 mm, kolesistektomi sonrası 10 mm'ye kadar normal olabilir. Ayırmak için renkli Doppler."))
+
+# ---------------------------------------------------------------- böbrek ve mesane
+BOBREK_G = B("galeri", "Görsel galeri", 3,
+             p(GIRIS),
+             g("bobrek-prob", "Prob: böbrekler ve mesane", "Sağ böbrek orta-arka aksiller hatta karaciğer penceresinden; sol böbrek daha arkada ve yukarıda. Uzun ve kısa eksen, iki tarafı karşılaştır. Mesane suprapubik."),
+             g("bobrek-normal", "Normal böbrek", "Hipoekoik korteks ve piramitler, ortada parlak (yağlı) renal sinüs. Sinüs ortasında ayrışma yok. Erişkinde uzunluk yaklaşık 10-12 cm."),
+             g("bobrek-hidronefroz-hafif", "Hidronefroz: hafif", "Sinüs ortasında ince anekoik ayrışma (genişlemiş pelvis). Dolu mesane, gebelik ve ekstrarenal pelvis de benzer görünüm verebilir: mesane boşaldıktan sonra tekrar bak."),
+             g("bobrek-hidronefroz-orta", "Hidronefroz: orta", "Pelvis ve kaliksler genişlemiş, 'ayı pençesi' görünümü; korteks kalınlığı korunmuş."),
+             g("bobrek-hidronefroz-agir", "Hidronefroz: ağır", "Balon gibi genişlemiş toplayıcı sistem, incelmiş korteks. Renal kolikte orta-ağır hidronefroz daha büyük taşı ve girişim gereksinimini düşündürür."),
+             g("bobrek-mesane-hacmi", "Mesane hacmi", "Transvers kesitte genişlik ve derinlik, sagital kesitte uzunluk; çarpım × 0,52. İşeme sonrası > 100-150 mL anlamlı rezidü; akut retansiyonda çoğunlukla > 400 mL."))
+
+# ---------------------------------------------------------------- erken gebelik
+GEBELIK_G = B("galeri", "Görsel galeri", 3,
+              p(GIRIS),
+              g("gebelik-prob", "Prob: transabdominal", "Konveks prob suprapubik, mesane dolu: sagital (işaret başa) ve transvers (işaret hastanın sağına). Ardından Morison poşuna bak. Transvajinal inceleme daha erken ve daha duyarlıdır."),
+              g("gebelik-rig", "Rahim içi gebelik", "Uterus içinde, ekojenik desidua halkasıyla çevrili gebelik kesesi. Kese içinde yolk kesesi veya embriyo görmek kesin RİG demektir; yalnız kese (psödokese olabilir) yetmez."),
+              g("gebelik-embriyo-mmod", "Embriyo ve kalp hızı", "Fetal kutup içinde kalp atımı; kalp hızını M mod ile ölç. Erken gebelikte pulsed Doppler kullanma (ALARA)."),
+              g("gebelik-bos-uterus", "Boş uterus + serbest sıvı", "β-hCG pozitif, uterus boş ve Douglas'ta (özellikle ekojenik) sıvı: aksi kanıtlanana dek ektopik. Morison'da sıvı varsa kanama büyüktür: kadın doğum ve ameliyathane."),
+              g("gebelik-interstisyel", "Uterus kenarında kese", "Kese fundusun kenarında ve çevresindeki miyometriyum < 5 mm ise interstisyel (kornual) ektopik düşün; endometrium çizgisi keseye ulaşmaz. Bu hastalar geç ve ağır kanar."))
+
+# ---------------------------------------------------------------- yumuşak doku
+YUMUSAK_G = B("galeri", "Görsel galeri", 3,
+              p(GIRIS),
+              g("yumusak-prob", "Prob: lineer, iki düzlem", "Lineer prob lezyonun üstünde ve çevresinde; bol jel, hafif bası. Enine ve boyuna tara, sınırları çiz; karşı tarafla kıyasla. Doppler koleksiyonu damardan ayırır."),
+              g("yumusak-normal", "Normal katmanlar", "Parlak deri, lobüllü cilt altı yağ, parlak fasya çizgisi ve altında çizgili kas."),
+              g("yumusak-selulit", "Selülit: kaldırım taşı", "Yağ lobülleri arasında ödem, 'kaldırım taşı' görünümü. Sıvı koleksiyonu yok: drenaj gerekmez. Kaldırım taşı görünümü ödemde de olur, kliniği birlikte yorumla."),
+              g("yumusak-apse", "Apse", "Hipo-anekoik, içinde döküntü olan, düzensiz sınırlı koleksiyon; arkasında akustik güçlenme. Basıyla içerik dalgalanır (squish), merkezde Doppler akımı yok. Derinliği ve büyüklüğü ölç, insizyon yerini işaretle."),
+              g("yumusak-nekrotizan", "Nekrotizan enfeksiyon şüphesi", "STAFF: cilt altı kalınlaşma, hava (kirli gölge) ve fasya boyunca sıvı (> 2-4 mm). Normal USG dışlamaz; şüphe varsa görüntüleme cerrahiyi geciktirmemeli."),
+              g("yumusak-yabanci", "Yabancı cisim", "Hiperekoik cisim, çevresinde hipoekoik halka. Tahta ve taş gölge, metal ve cam kuyruklu yıldız (yankılanma) yapar. Tahta röntgende görünmez, USG'de görünür."))
+
+# ---------------------------------------------------------------- kırık
+KIRIK_G = B("galeri", "Görsel galeri", 3,
+            p(GIRIS),
+            g("kirik-prob", "Prob: kemik boyunca", "Lineer prob hassas noktanın üstünde, kemiğin uzun ekseni boyunca; sonra kısa eksen. Distal ön kolda dorsal, volar, radial ve ulnar 4 yüzü tara; karşı tarafla kıyasla."),
+            g("kirik-normal", "Normal korteks", "Düz, kesintisiz, parlak korteks çizgisi ve arkasında tam akustik gölge. Çocukta fizis (büyüme plağı) düzgün kenarlı anekoik bir boşluktur; kırık sanma."),
+            g("kirik-kirik", "Kırık: korteks kesintisi", "Korteks çizgisinde kesinti ve basamak, üstünde hipoekoik hematom. Redüksiyondan sonra basamağın düzeldiğini USG ile anında kontrol et."),
+            g("kirik-torus", "Torus (buckle) kırığı", "Çocukta distal radius metafizinde korteksin kabarması; kesinti yok. Atel ile tedavi edilir."),
+            g("kirik-kaburga", "Kaburga kırığı", "Ağrılı noktanın tam üstünde, kaburga boyunca korteks kesintisi veya basamak. Aynı pencerede plevrayı da kontrol et: pnömotoraks, hemotoraks. Röntgenden daha duyarlıdır."))
+
+GALERI.update({"safra-kesesi-usg": SAFRA_G, "bobrek-mesane-usg": BOBREK_G, "erken-gebelik-usg": GEBELIK_G,
+               "yumusak-doku-usg": YUMUSAK_G, "kirik-usg": KIRIK_G})

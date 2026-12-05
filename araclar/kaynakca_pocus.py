@@ -34,3 +34,21 @@ CKDEPI = ARA("ckdepi21", "New creatinine- and cystatin C-based equations to esti
 
 LUS_VERI = K("lusveri", "Accelerating detection of lung pathologies with explainable ultrasound image analysis (açık COVID-19 akciğer USG veri seti; Northumbria görüntüleri CC BY-NC 4.0)",
              "Born J, et al.", "Appl Sci. 2021;11(2):672", 2021, "dataset", "open-nc", "https://github.com/jannisborn/covid19_ultrasound/tree/master/data")
+
+# ---------------------------------------------------------------- ek POCUS uygulamaları (Aralık 2026)
+SAFRA_US = ARA("safraus", "Diagnostic accuracy of emergency physician-performed bedside ultrasound for cholelithiasis: systematic review and meta-analysis", "Ross M, et al.", "Acad Emerg Med. 2011;18(3):227-235", 2011,
+               "meta-analysis", "paid", "Ross emergency physician bedside ultrasound cholelithiasis meta-analysis 2011")
+TOKYO18 = ARA("tokyo18", "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis", "Yokoe M, et al.", "J Hepatobiliary Pancreat Sci. 2018;25(1):41-54", 2018,
+              "guideline", "paid", "Tokyo Guidelines 2018 diagnostic criteria severity grading acute cholecystitis Yokoe")
+BOBREK_MA = ARA("bobrekma", "Diagnostic accuracy of point-of-care ultrasound for hydronephrosis in nephrolithiasis: systematic review and meta-analysis", "Wong C, et al.", "Acad Emerg Med. 2018;25(6):684-698", 2018,
+                "meta-analysis", "paid", "Wong point-of-care ultrasound hydronephrosis nephrolithiasis meta-analysis 2018")
+STONE_NEJM = ARA("stonenejm", "Ultrasonography versus computed tomography for suspected nephrolithiasis", "Smith-Bindman R, et al.", "N Engl J Med. 2014;371(12):1100-1110", 2014,
+                 "study", "paid", "Smith-Bindman ultrasonography versus computed tomography suspected nephrolithiasis")
+EKTOPIK_US = ARA("ektopikus", "Emergency physician ultrasonography for evaluating patients at risk for ectopic pregnancy: a meta-analysis", "Stein JC, et al.", "Ann Emerg Med. 2010;56(6):674-683", 2010,
+                 "meta-analysis", "paid", "Stein emergency physician ultrasonography ectopic pregnancy meta-analysis 2010")
+ACOG_EKT = ARA("acog193", "ACOG Practice Bulletin No. 193: Tubal ectopic pregnancy", "American College of Obstetricians and Gynecologists", "Obstet Gynecol. 2018;131(3):e91-e103", 2018,
+               "guideline", "free-copyright", "ACOG practice bulletin 193 tubal ectopic pregnancy")
+APSE_MA = ARA("apsema", "Ultrasound for the diagnosis of skin and soft tissue abscess: systematic review and meta-analysis", "Subramaniam S, et al.", "Acad Emerg Med. 2016;23(11):1298-1306", 2016,
+              "meta-analysis", "paid", "Subramaniam point-of-care ultrasound skin soft tissue abscess meta-analysis 2016")
+KIRIK_US = ARA("kirikus", "Ultrasound assessment of suspected paediatric distal forearm fractures: systematic review and meta-analysis", "Douma-den Hamer D, et al.", "PLoS One. 2016;11(5):e0155659", 2016,
+               "meta-analysis", "open-commercial", "Douma-den Hamer ultrasound paediatric distal forearm fractures meta-analysis")

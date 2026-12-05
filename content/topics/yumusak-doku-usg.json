@@ -1,0 +1,265 @@
+{
+ "id": "yumusak-doku-usg",
+ "title": "Yumuşak doku USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Subramaniam 2016 meta-analizi",
+ "summary": [
+  "USG apse tanısında fizik muayeneden üstün (duyarlılık ≈ %97, özgüllük ≈ %83) ve yönetimi değiştirir.",
+  "Selülit: 'kaldırım taşı' görünümü, koleksiyon yok; apse: hipo-anekoik, basıyla dalgalanan, merkezde akım olmayan koleksiyon.",
+  "Drenaj öncesi Doppler ile damar ve anevrizmayı (psödoanevrizma) dışla; koleksiyon derinliğini ve boyutunu ölç.",
+  "Nekrotizan fasiit (STAFF): cilt altı kalınlaşma, hava, fasyal sıvı > 2-4 mm; normal USG dışlamaz.",
+  "Yabancı cisim: tahta röntgende görünmez, USG'de hiperekoik + gölge; metal ve cam kuyruklu yıldız."
+ ],
+ "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-prob.svg",
+     "title": "Prob: lineer, iki düzlem",
+     "caption": "Lineer prob lezyonun üstünde ve çevresinde; bol jel, hafif bası. Enine ve boyuna tara, sınırları çiz; karşı tarafla kıyasla. Doppler koleksiyonu damardan ayırır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-normal.svg",
+     "title": "Normal katmanlar",
+     "caption": "Parlak deri, lobüllü cilt altı yağ, parlak fasya çizgisi ve altında çizgili kas.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-selulit.svg",
+     "title": "Selülit: kaldırım taşı",
+     "caption": "Yağ lobülleri arasında ödem, 'kaldırım taşı' görünümü. Sıvı koleksiyonu yok: drenaj gerekmez. Kaldırım taşı görünümü ödemde de olur, kliniği birlikte yorumla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-apse.svg",
+     "title": "Apse",
+     "caption": "Hipo-anekoik, içinde döküntü olan, düzensiz sınırlı koleksiyon; arkasında akustik güçlenme. Basıyla içerik dalgalanır (squish), merkezde Doppler akımı yok. Derinliği ve büyüklüğü ölç, insizyon yerini işaretle.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-nekrotizan.svg",
+     "title": "Nekrotizan enfeksiyon şüphesi",
+     "caption": "STAFF: cilt altı kalınlaşma, hava (kirli gölge) ve fasya boyunca sıvı (> 2-4 mm). Normal USG dışlamaz; şüphe varsa görüntüleme cerrahiyi geciktirmemeli.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/yumusak-yabanci.svg",
+     "title": "Yabancı cisim",
+     "caption": "Hiperekoik cisim, çevresinde hipoekoik halka. Tahta ve taş gölge, metal ve cam kuyruklu yıldız (yankılanma) yapar. Tahta röntgende görünmez, USG'de görünür.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Prob",
+       "Lineer, yüksek frekans; derin lezyonda (kalça, uyluk) konveks"
+      ],
+      [
+       "Jel",
+       "Bol jel, hafif bası; ağrılı alanda jel yastığı gibi kullan"
+      ],
+      [
+       "Tarama",
+       "Lezyonun ötesine kadar iki düzlemde; sınırları cilde kalemle çiz"
+      ],
+      [
+       "Karşılaştır",
+       "Karşı tarafın aynı bölgesi"
+      ],
+      [
+       "Doppler",
+       "Koleksiyon merkezinde akım yok; damar, lenf nodu ve psödoanevrizmayı ayırır"
+      ],
+      [
+       "Bası testi",
+       "Probla bası: apse içeriği dalgalanır (squish)"
+      ]
+     ],
+     "refs": [
+      "apsema"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bulgular",
+   "title": "Bulgular",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Bulgu"
+     ],
+     "rows": [
+      [
+       "Selülit",
+       "Kalınlaşmış, ekojen cilt altı; yağ lobülleri arasında anekoik ödem (kaldırım taşı)"
+      ],
+      [
+       "Apse",
+       "Yuvarlak-düzensiz, hipo-anekoik koleksiyon, döküntü, arkada akustik güçlenme"
+      ],
+      [
+       "Lenf nodu",
+       "Oval, hipoekoik korteks + ekojen hilus, hilustan Doppler akımı"
+      ],
+      [
+       "Nekrotizan enfeksiyon",
+       "Hava (kirli gölge), fasyal sıvı, kalınlaşma: acil cerrahi"
+      ],
+      [
+       "Yabancı cisim",
+       "Hiperekoik cisim ± hipoekoik halka; gölge veya yankılanma"
+      ],
+      [
+       "Peritonsiller apse",
+       "İntraoral lineer/endokaviter prob; karotisle mesafeyi ölç"
+      ]
+     ],
+     "refs": [
+      "apsema"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Selülit sanılıp USG yapılan çocuk ve erişkinlerin yaklaşık yarısında yönetim değişir: kimi zaman beklenmedik bir apse bulunur, kimi zaman gereksiz bir insizyon önlenir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Kaldırım taşı = ödem, apse değil.",
+      "Apse merkezinde akım yok.",
+      "Drenajdan önce Doppler.",
+      "Normal USG nekrotizanı dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kasık bölgesinde 'apse' drenajından önce femoral psödoanevrizmayı Doppler ile dışla (özellikle damar içi madde kullanımı, kateter girişimi).",
+      "Nekrotizan fasiitte cilt altı hava: kirli akustik gölge ve yankılanma.",
+      "Apse boşluğu < 1 cm ise drenaj yerine antibiyotik ve takip düşünülebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnsizyon yerini en yüzeyel ve en büyük noktaya göre işaretle; derinliği ölç.",
+      "Yabancı cisim çıkarırken iğneyi USG altında cismin iki yanına yerleştirip rehber olarak kullan.",
+      "Selülitte koleksiyon yoksa 48 saat sonra kontrol USG planla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "38 yaşında, uyluğunda 3 gündür artan kızarık, ağrılı şişlik; ateş yok. Lineer probla 2,5 × 1,5 cm, döküntülü, hipoekoik, basıyla dalgalanan, merkezinde akım olmayan koleksiyon; derinlik 8 mm.",
+     "question": "Yaklaşım?",
+     "answer": "Apse: insizyon ve drenaj (USG ile işaretlenen yerden). Çevre selülit yoksa ve bağışıklık normalse antibiyotik çoğu zaman gerekmez; yerel direnç durumuna göre karar ver."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "apsema",
+   "title": "Ultrasound for the diagnosis of skin and soft tissue abscess: systematic review and meta-analysis",
+   "authors": "Subramaniam S, et al.",
+   "journal": "Acad Emerg Med. 2016;23(11):1298-1306",
+   "year": 2016,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Subramaniam+point-of-care+ultrasound+skin+soft+tissue+abscess+meta-analysis+2016"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Techniques for skin abscess drainage",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=skin%20abscess%20ultrasound%20emergency"
+  }
+ ]
+}

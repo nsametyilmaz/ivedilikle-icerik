@@ -1,0 +1,272 @@
+{
+ "id": "safra-kesesi-usg",
+ "title": "Safra kesesi USG",
+ "chapter": "pocus-ve-goruntuleme",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Ross 2011 meta-analizi, Tokyo 2018",
+ "summary": [
+  "Acil hekiminin safra kesesi USG'si taş için duyarlılık ≈ %90, özgüllük ≈ %88; radyoloji USG'sine yakın.",
+  "Taş: parlak ekojenik odak + temiz akustik gölge + pozisyonla yer değiştirme.",
+  "Akut kolesistit: taş + ultrasonografik Murphy en güçlü ikili; duvar > 3 mm ve perikolesistik sıvı destekler.",
+  "Duvar kalınlaşması tek başına özgül değil: asit, kalp/böbrek/karaciğer yetmezliği, hipoalbüminemi, tokluk.",
+  "Koledok iç-iç < 6 mm (60 yaş üstü her 10 yıl +1 mm); genişse koledok taşı ve kolanjiti düşün."
+ ],
+ "sections": [
+  {
+   "key": "galeri",
+   "title": "Görsel galeri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir."
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/safra-prob.svg",
+     "title": "Prob: sağ subkostal",
+     "caption": "Konveks prob sağ kosta kenarının altında, orta klavikular hatta; işaret başa (uzun eksen), sonra 90° çevir. Kese görünmezse interkostal pencere veya sol yan yatış ve derin nefes.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/safra-normal.svg",
+     "title": "Normal safra kesesi",
+     "caption": "Anekoik, armut biçimli kese; ön duvar < 3 mm. Ana lob fissürü kese boynunu portal vene bağlar ('ünlem işareti'): keseyi bulmak için rehber.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/safra-tas.svg",
+     "title": "Safra taşı",
+     "caption": "Parlak ekojenik odak ve arkasında temiz akustik gölge; hasta yan çevrilince yer değiştirir. Boyuna oturmuş taş hareket etmez ve kolay kaçar.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/safra-kolesistit.svg",
+     "title": "Akut kolesistit",
+     "caption": "Taş + ultrasonografik Murphy en güçlü ikili. Ön duvar > 3 mm ve perikolesistik sıvı destekler; duvar kalınlaşması asit, KKY, hipoalbüminemi ve toklukta da görülür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/safra-koledok.svg",
+     "title": "Koledok çapı",
+     "caption": "Porta hepatiste 'Mickey Mouse': portal ven baş, koledok ve hepatik arter kulaklar. İç duvardan iç duvara < 6 mm; 60 yaş üstünde her 10 yıl için +1 mm, kolesistektomi sonrası 10 mm'ye kadar normal olabilir. Ayırmak için renkli Doppler.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Teknik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Hazırlık",
+       "Mümkünse 4-6 saat açlık; tok kese büzülür ve duvarı kalın görünür"
+      ],
+      [
+       "Pencere",
+       "Sağ subkostal, orta klavikular hat; olmazsa interkostal (8-10. aralık) veya sol yan yatış + derin nefes"
+      ],
+      [
+       "Kesitler",
+       "Uzun eksende boyundan fundusa, sonra kısa eksende baştan sona tara; boyun taşını kaçırma"
+      ],
+      [
+       "Rehber",
+       "Ana lob fissürü kese boynunu portal vene bağlar ('ünlem işareti')"
+      ],
+      [
+       "Ölçüm",
+       "Duvarı ön duvardan, kesiye dik ölç (arka duvar akustik güçlenmeyle kalın görünür)"
+      ],
+      [
+       "Murphy",
+       "Probla en hassas nokta kesenin tam üstündeyse pozitif; opioid sonrası maskelenebilir"
+      ]
+     ],
+     "refs": [
+      "safraus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bulgular",
+   "title": "Bulgular ve ayırıcı tanı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "Taş + gölge, hareketli",
+       "Kolelitiazis"
+      ],
+      [
+       "Boyunda sabit taş",
+       "Obstrüksiyon; kolesistit riski yüksek"
+      ],
+      [
+       "Duvar-eko-gölge (WES)",
+       "Taşla dolu, büzülmüş kese: iki parlak çizgi arasında ince karanlık bant ve gölge"
+      ],
+      [
+       "Çamur (sludge)",
+       "Gölgesiz, katmanlaşan, yavaş hareket eden eko; açlık, TPN, kritik hasta"
+      ],
+      [
+       "Polip",
+       "Duvara yapışık, gölgesiz, hareketsiz; > 10 mm cerrahi değerlendirme"
+      ],
+      [
+       "Duvarda hava, membran",
+       "Amfizematöz veya gangrenöz kolesistit: acil cerrahi"
+      ],
+      [
+       "Koledok > 6 mm",
+       "Koledok taşı, kolanjit, pankreas başı kitlesi"
+      ]
+     ],
+     "refs": [
+      "tokyo18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Duvar-eko-gölge' (WES) işaretinde kese hiç sıvı içermez; ön duvar, hemen arkasında taşların parlak yüzeyi ve dev bir gölge görülür. Keseyi bulamadım sanılan hastaların bir kısmı aslında taşla dolu kesedir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Taş = parlak + gölge + hareket.",
+      "Taş + Murphy = kolesistit.",
+      "Duvarı ön duvardan ölç.",
+      "Koledok < 6 mm."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ultrasonografik Murphy + taşın pozitif kestirim değeri kolesistit için > %90'dır.",
+      "Tokyo 2018: lokal inflamasyon (Murphy, sağ üst kadran kitle/ağrı) + sistemik inflamasyon (ateş, CRP, lökosit) + görüntüleme bulgusu = kesin tanı.",
+      "Taşsız (akalküloz) kolesistit kritik hastada görülür; duvar kalınlaşması ve perikolesistik sıvıya bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kese görünmüyorsa hastayı sol yana çevir ve derin nefes aldır; karaciğer keseyi aşağı iter.",
+      "Duodenum gazı taş taklidi yapar: gölgesi 'kirli'dir ve peristaltizmle değişir.",
+      "Kolesistit görünümü + sarılık veya koledok genişliği: kolanjit açısından ateşe ve karaciğer testlerine bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "45 yaşında kadın, yağlı yemek sonrası 6 saattir sağ üst kadran ağrısı, ateş 38,4 °C. POCUS: kese boynunda sabit 15 mm taş, ön duvar 5 mm, probla en hassas nokta kesenin üstünde.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Akut taşlı kolesistit (taş + ultrasonografik Murphy + duvar kalınlaşması). Analjezi, antibiyotik, genel cerrahi konsültasyonu; koledok çapını ve karaciğer testlerini kolanjit açısından kontrol et."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "safraus",
+   "title": "Diagnostic accuracy of emergency physician-performed bedside ultrasound for cholelithiasis: systematic review and meta-analysis",
+   "authors": "Ross M, et al.",
+   "journal": "Acad Emerg Med. 2011;18(3):227-235",
+   "year": 2011,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ross+emergency+physician+bedside+ultrasound+cholelithiasis+meta-analysis+2011"
+  },
+  {
+   "id": "tokyo18",
+   "title": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis",
+   "authors": "Yokoe M, et al.",
+   "journal": "J Hepatobiliary Pancreat Sci. 2018;25(1):41-54",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tokyo+Guidelines+2018+diagnostic+criteria+severity+grading+acute+cholecystitis+Yokoe"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Acute calculous cholecystitis: clinical features and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20cholecystitis%20ultrasound%20diagnosis"
+  }
+ ]
+}

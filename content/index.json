@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 45,
+ "contentVersion": 46,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -3826,6 +3826,61 @@
    "kind": "topic"
   },
   {
+   "id": "safra-kesesi-usg",
+   "title": "Safra kesesi USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Acil hekiminin safra kesesi USG'si taş için duyarlılık ≈ %90, özgüllük ≈ %88; radyoloji USG'sine yakın.",
+   "kind": "topic"
+  },
+  {
+   "id": "bobrek-mesane-usg",
+   "title": "Böbrek ve mesane USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Renal kolikte POCUS ile başlamak, ilk BT stratejisine göre radyasyonu azaltır; ciddi tanı kaçırma ve komplikasyon farkı yok (Smith-Bindman 2014).",
+   "kind": "topic"
+  },
+  {
+   "id": "erken-gebelik-usg",
+   "title": "Erken gebelik USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "Acil POCUS'un erken gebelikteki amacı: rahim içi gebeliği (RİG) göstermek ve ektopik bulgularını aramak.",
+   "kind": "topic"
+  },
+  {
+   "id": "yumusak-doku-usg",
+   "title": "Yumuşak doku USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 16,
+   "summary": "USG apse tanısında fizik muayeneden üstün (duyarlılık ≈ %97, özgüllük ≈ %83) ve yönetimi değiştirir.",
+   "kind": "topic"
+  },
+  {
+   "id": "kirik-usg",
+   "title": "Kırık USG",
+   "chapter": "pocus-ve-goruntuleme",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 15,
+   "summary": "Çocukta distal ön kol kırığında USG'nin duyarlılığı ≈ %97, özgüllüğü ≈ %95; radyasyonsuz ve ağrısız tarama.",
+   "kind": "topic"
+  },
+  {
    "id": "ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa",
    "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)",
    "chapter": "pocus-ve-goruntuleme",
@@ -4839,6 +4894,41 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-kirik-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "kirik-usg",
+   "title": "Kırık USG eklendi",
+   "note": "Yeni POCUS konusu: görsel galeri (prob yeri, normal ve patolojik görüntü şemaları) ile."
+  },
+  {
+   "id": "2026-12-05-yumusak-doku-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "yumusak-doku-usg",
+   "title": "Yumuşak doku USG eklendi",
+   "note": "Yeni POCUS konusu: görsel galeri (prob yeri, normal ve patolojik görüntü şemaları) ile."
+  },
+  {
+   "id": "2026-12-05-erken-gebelik-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "erken-gebelik-usg",
+   "title": "Erken gebelik USG eklendi",
+   "note": "Yeni POCUS konusu: görsel galeri (prob yeri, normal ve patolojik görüntü şemaları) ile."
+  },
+  {
+   "id": "2026-12-05-bobrek-mesane-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "bobrek-mesane-usg",
+   "title": "Böbrek ve mesane USG eklendi",
+   "note": "Yeni POCUS konusu: görsel galeri (prob yeri, normal ve patolojik görüntü şemaları) ile."
+  },
+  {
+   "id": "2026-12-05-safra-kesesi-usg-v1",
+   "date": "2026-12-05",
+   "topicId": "safra-kesesi-usg",
+   "title": "Safra kesesi USG eklendi",
+   "note": "Yeni POCUS konusu: görsel galeri (prob yeri, normal ve patolojik görüntü şemaları) ile."
+  },
   {
    "id": "2026-12-05-usg-esliginde-damar-yolu-v2",
    "date": "2026-12-05",
