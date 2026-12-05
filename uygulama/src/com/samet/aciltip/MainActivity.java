@@ -175,7 +175,7 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void installUpdate() {
             runOnUiThread(() -> {
                 if (!Updater.ensurePermission(MainActivity.this)) {
-                    js("window.App && App.onUpdateProgress('permission', 0, " + JSONObject.quote("İzin ekranında İVEDİLİKLE için \"Bu kaynaktan izin ver\" seçeneğini aç, sonra geri dönüp Güncelle'ye tekrar bas.") + ")");
+                    js("window.App && App.onUpdateProgress('permission', 0, " + JSONObject.quote("İzin ekranında İvedilikle için \"Bu kaynaktan izin ver\" seçeneğini aç, sonra geri dönüp Güncelle'ye tekrar bas.") + ")");
                     return;
                 }
                 String url;

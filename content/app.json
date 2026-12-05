@@ -1,6 +1,6 @@
 {
- "versionCode": 4,
- "versionName": "1.1.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.1.0.apk",
- "notes": "Uygulama içinden güncelleme ve durum çubuğu düzeltmesi."
+ "versionCode": 8,
+ "versionName": "1.3.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.3.0.apk",
+ "notes": "Yeni ana sayfa: Konular, İlaçlar ve Hesapla için büyük kutular ve yeni kılavuzları gösteren Taptaze."
 }

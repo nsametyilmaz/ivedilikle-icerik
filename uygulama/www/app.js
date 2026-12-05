@@ -1,4 +1,4 @@
-/* İVEDİLİKLE arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
+/* İvedilikle arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
 (function () {
 'use strict';
 
@@ -68,6 +68,7 @@ const S = {
 };
 
 function loadIndex() {
+  _calcCount = null;
   S.index = JSON.parse(A.read('index.json'));
   S.topics = {}; S.searchIdx = null;
   try { S.unread = new Set(JSON.parse(A.unread())); } catch (e) { S.unread = new Set(); }
@@ -94,7 +95,7 @@ function applyTheme() {
 // ---------- gezinme ----------
 const cur = () => S.stack[S.stack.length - 1];
 function go(view) { saveScroll(); S.stack.push(view); render(true); }
-function tab(v) { saveScroll(); S.stack = [{ v }]; render(true); }
+function tab(v) { saveScroll(); if (v !== 'updates') S.seenNew = null; S.stack = [{ v }]; render(true); }
 function back() { if (S.stack.length <= 1) return false; saveScroll(); S.stack.pop(); render(false); return true; }
 function openTopic(id, page, block, q) {
   clearUnread(id);
@@ -113,7 +114,7 @@ function updateBanner() {
   const st = S.upd || {};
   const busy = st.state === 'downloading' || st.state === 'installing';
   return '<div class="card" id="updbanner" style="border-color:var(--primary)"><div class="label">Yeni sürüm</div>' +
-    '<div style="font-weight:600;margin-top:2px">İVEDİLİKLE ' + esc(u.versionName) + ' hazır</div>' +
+    '<div style="font-weight:600;margin-top:2px">İvedilikle ' + esc(u.versionName) + ' hazır</div>' +
     (u.notes ? '<div class="small">' + esc(u.notes) + '</div>' : '') +
     (st.state === 'downloading' ? '<div class="progress"><div style="width:' + Math.max(3, st.pct) + '%"></div></div>' : '') +
     (st.msg ? '<div class="small ' + (st.state === 'error' ? '' : 'muted') + '" style="margin:6px 0' + (st.state === 'error' ? ';color:var(--high)' : '') + '">' + esc(st.msg) + (st.state === 'downloading' && st.pct >= 0 ? ' %' + st.pct : '') + '</div>' : '') +
@@ -142,7 +143,7 @@ function topicRow(m) {
 
 function vHome() {
   const idx = S.index;
-  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İVEDİLİKLE</span>', 'İçerik: ' + idx.updatedAt);
+  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İvedilikle</span>', 'İçerik: ' + idx.updatedAt);
   h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Tüm konularda ve ilaçlarda ara</span></div>';
   h += updateBanner();
   const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
@@ -157,15 +158,12 @@ function vHome() {
         '<button class="btn full" data-open="' + esc(lastId) + '">Devam et</button></div>';
     }
   }
-  const un = idx.changelog.filter((c) => S.unread.has(c.topicId));
-  if (un.length) {
-    h += '<div class="h2">Güncellenenler</div>';
-    un.slice(0, 3).forEach((c) => { h += '<div class="card tap" data-open="' + esc(c.topicId) + '"><span class="pill new">YENİ</span> <b>' + esc(c.title) + '</b><div class="small">' + esc(c.note) + '</div></div>'; });
-  }
-  for (const [kind, name] of [['topic', 'konular'], ['drug', 'ilaçlar']]) {
-    const all = idx.topics.filter((t) => (t.kind || 'topic') === kind), rd = all.filter(ready);
-    h += '<div class="h2">Hazır ' + name + ' <span class="muted small">(' + rd.length + '/' + all.length + ')</span></div><div style="padding:0 8px">' + rd.map(topicRow).join('') + '</div>';
-  }
+  const cnt = (k) => idx.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
+  h += '<div class="tiles">' +
+    '<button class="tile" data-tab="topics"><span class="ti">' + icon('book') + '</span><b>Konular</b><span>' + cnt('topic') + ' konu</span></button>' +
+    '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + ' ilaç</span></button>' +
+    '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + ' araç</span></button></div>';
+  h += taptazeCard(3);
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
 }
@@ -190,7 +188,7 @@ function allCalcs() {
   const out = [];
   S.index.topics.filter(ready).forEach((m) => {
     const t = topic(m.id); if (!t) return;
-    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + si + ':' + bi, page: si + 1, block: bi }); }));
+    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + (si + 1) + ':' + bi, page: si + 1, block: bi }); }));
   });
   return out;
 }
@@ -205,18 +203,45 @@ function vCalcs() {
   return h;
 }
 
+let _calcCount = null;
+function calcCount() { if (_calcCount == null) _calcCount = allCalcs().length; return _calcCount; }
+const tzKey = (it) => { const today = new Date().toISOString().slice(0, 10); return it.date > today ? '0000' + it.date : it.date; };
+function tzSorted(t) { return (t.items || []).slice().sort((a, b) => (tzKey(a) < tzKey(b) ? 1 : -1)); }
+function taptaze() { try { return JSON.parse(A.read('taptaze.json') || '{"items":[]}'); } catch (e) { return { items: [] }; } }
+function tzItem(it) {
+  const tps = (it.topicIds || []).map(meta).filter(ready);
+  return '<div class="tz"><div class="small muted">' + esc(it.date) + ' · ' + esc(it.source || '') + (it.kind === 'textbook' ? ' · textbook' : '') + '</div>' +
+    '<div style="font-weight:600">' + esc(it.title) + '</div>' + (it.summary ? '<div class="small">' + rich(it.summary, '') + '</div>' : '') +
+    '<div class="tzl">' + (it.url ? '<button class="btn ghost" data-url="' + esc(it.url) + '">Kaynağı aç</button>' : '') +
+    tps.map((m) => '<button class="btn ghost" data-open="' + esc(m.id) + '">' + esc(m.title) + ' ›</button>').join('') + '</div></div>';
+}
+function taptazeCard(n) {
+  const t = taptaze(), items = tzSorted(t);
+  if (!items.length) return '';
+  return '<div class="card tzc"><div style="display:flex;align-items:center"><div style="flex:1"><div class="label">🌱 Taptaze</div><div class="small muted">Yeni kılavuz ve textbook baskıları · ' + esc(t.updatedAt || '') + '</div></div>' +
+    (items.length > n ? '<button class="btn ghost" data-act="taptaze">Tümü ›</button>' : '') + '</div>' + items.slice(0, n).map(tzItem).join('') + '</div>';
+}
+function vTaptaze() {
+  const t = taptaze(), items = tzSorted(t);
+  return bar('Taptaze') + '<div class="small muted" style="padding:0 20px 8px">Haftalık taranan yeni kılavuz ve textbook baskıları. Son tarama: ' + esc(t.updatedAt || '-') + '</div>' +
+    '<div class="card tzc">' + items.map(tzItem).join('') + '</div>';
+}
+
 function syncText() {
   const t = A.lastSync(), e = A.lastSyncError();
   let s = t ? 'Son kontrol: ' + new Date(t).toLocaleString('tr-TR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : 'Henüz sunucuyla eşitlenmedi';
   return e ? s + ' · ' + e : s;
 }
 function vUpdates() {
+  // Sekmeye girmek tüm yenilikleri okundu sayar; bu ziyarette "YENİ" etiketleri yine görünür.
+  if (S.unread.size) { S.seenNew = new Set(S.unread); S.unread = new Set(); A.setUnread('[]'); }
+  const fresh = S.seenNew || new Set();
   let h = header('Güncellenenler', syncText()) + updateBanner();
   h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
   const list = S.index.changelog.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
   if (!list.length) h += '<div class="empty">Henüz güncelleme yok.</div>';
   list.forEach((c) => {
-    h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (S.unread.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
+    h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (fresh.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
       '<span class="small muted">' + esc(c.date) + '</span><div style="font-weight:600">' + esc(c.title) + '</div><div class="small">' + esc(c.note) + '</div></div>';
   });
   return h;
@@ -232,7 +257,7 @@ function vSettings() {
   h += '<div class="card"><div style="font-weight:600">İçerik sunucusu</div><div class="small muted">' + (def ? 'Varsayılan: ' + esc(def) : 'Varsayılan adres henüz yok.') + ' Boş bırakılırsa varsayılan kullanılır.</div>' +
     '<input class="field" data-url placeholder="https://…/content" value="' + esc(A.baseUrlOverride()) + '"><button class="btn" data-act="saveurl">Kaydet ve kontrol et</button>' +
     '<div class="small muted" style="margin-top:8px">' + esc(syncText()) + (S.syncMsg ? '<br>' + esc(S.syncMsg) : '') + '</div></div>';
-  h += '<div class="card"><div style="font-weight:600">Hakkında</div><div class="small">İVEDİLİKLE ' + esc(A.version()) + ' · içerik ' + esc(S.index.updatedAt) + ' (v' + S.index.contentVersion + ')</div>' +
+  h += '<div class="card"><div style="font-weight:600">Hakkında</div><div class="small">İvedilikle ' + esc(A.version()) + ' · içerik ' + esc(S.index.updatedAt) + ' (v' + S.index.contentVersion + ')</div>' +
     '<p class="small muted">Özetler kılavuz, textbook ve meta-analizlerden kendi cümlelerimizle hazırlanmıştır. Ücretli kaynaklar (UpToDate vb.) yalnızca bağlantı olarak yer alır ve kendi hesabınla açılır. Uygulama şifre saklamaz.</p></div>';
   return h;
 }
@@ -248,7 +273,7 @@ const BLOCK_LABEL = { case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesa
 const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat' };
 function buildSearch() {
   const E = [];
-  const add = (m, page, pageTitle, block, label, text, isTitle) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle });
+  const add = (m, page, pageTitle, block, label, text, isTitle, calc) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle, calc });
   S.index.topics.forEach((m) => {
     add(m, 0, '', -1, (chapter(m.chapter) || {}).title || '', m.title, true);
     if (!ready(m)) return;
@@ -256,7 +281,7 @@ function buildSearch() {
     (t.summary || []).forEach((s) => add(m, 0, 'Özet', -1, '', s));
     t.sections.forEach((sec, si) => {
       add(m, si + 1, sec.title, -1, '', sec.title);
-      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx); });
+      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx, false, b.type === 'calc' ? { key: m.id + ':' + (si + 1) + ':' + bi, title: b.title || 'Hesaplayıcı' } : null); });
     });
     (t.sources || []).forEach((s, i) => add(m, t.sections.length + 1, 'Kaynaklar', i, 'Kaynak', [s.title, s.authors, s.journal].join(' ')));
   });
@@ -273,7 +298,7 @@ function search(q) {
     const en = Math.min(e.text.length, at + n.length + 90);
     hits.push({ e, score, snip: (st > 0 ? '…' : '') + e.text.slice(st, en) + (en < e.text.length ? '…' : '') });
   }
-  return hits.sort((a, b) => b.score - a.score).slice(0, 200);
+  return hits.sort((a, b) => b.score - a.score).slice(0, 600);
 }
 function vSearch() {
   let h = bar('Ara');
@@ -281,20 +306,46 @@ function vSearch() {
     '<button class="icon" data-act="clearq" style="width:36px;height:36px' + (S.query ? '' : ';display:none') + '">' + icon('close') + '</button></div><div id="results"></div>';
   return h;
 }
+function hitHtml({ e, snip }, n) {
+  const r = ready(e.m);
+  if (e.calc) {
+    return '<div class="hit" data-calcview="' + esc(e.calc.key) + '"><div class="ht">🧮 <span style="flex:1">' + rich(e.calc.title, n) + '</span></div>' +
+      '<div class="where">' + esc(e.m.title) + ' › ' + esc(e.pageTitle) + '</div><div class="snip">' + rich(snip, n) + '</div></div>';
+  }
+  const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
+  return '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
+    '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
+    (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
+}
 function renderResults() {
   const box = $('#results'); if (!box) return;
   const q = S.query, n = fold(q.trim()), hits = search(q);
-  const pages = new Set(hits.map((x) => x.e.m.id)).size;
-  let h = '<div class="small muted" style="padding:6px 24px">' + (n.length < 2 ? 'En az 2 harf yaz. Türkçe karakter fark etmez (ı/i, ş/s, ç/c…).' : hits.length ? hits.length + ' yerde geçiyor · ' + pages + ' sayfa' : 'Sonuç yok') + '</div>';
-  hits.forEach(({ e, snip }) => {
-    const r = ready(e.m);
-    const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
-    h += '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
-      '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
-      (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
+  S.collapsed = S.collapsed || {};
+  const groups = [
+    ['topic', '📖 Konular', hits.filter((x) => !x.e.calc && (x.e.m.kind || 'topic') === 'topic')],
+    ['drug', '💊 İlaçlar', hits.filter((x) => !x.e.calc && x.e.m.kind === 'drug')],
+    ['calc', '🧮 Hesaplayıcılar', hits.filter((x) => x.e.calc)],
+  ];
+  let h = '<div class="small muted" style="padding:6px 24px">' + (n.length < 2 ? 'En az 2 harf yaz. Türkçe karakter fark etmez (ı/i, ş/s, ç/c…).' : hits.length ? hits.length + ' yerde geçiyor' : 'Sonuç yok') + '</div>';
+  if (n.length >= 2 && hits.length) h += '<div class="chips" style="position:static;padding-top:0">' + groups.map(([k, label, list]) =>
+    '<button class="chip" data-jump="' + k + '"' + (list.length ? '' : ' disabled style="opacity:.5"') + '>' + label + ' ' + list.length + '</button>').join('') + '</div>';
+  if (n.length >= 2 && hits.length) groups.forEach(([k, label, list]) => {
+    const pages = new Set(list.map((x) => x.e.m.id)).size;
+    const closed = !!S.collapsed[k] || !list.length;
+    h += '<div class="grp" data-grp="' + k + '"><span style="flex:1">' + label + '</span><span class="cnt">' + list.length +
+      (k !== 'calc' && list.length ? ' · ' + pages + ' sayfa' : '') + '</span><span class="chev" style="transform:rotate(' + (closed ? 90 : 270) + 'deg)">' + icon('chev') + '</span></div>';
+    if (!closed) h += list.map((x) => hitHtml(x, n)).join('');
   });
   box.innerHTML = h;
   const cb = $('[data-act=clearq]'); if (cb) cb.style.display = q ? '' : 'none';
+}
+
+function vCalcOne(c) {
+  const b = findCalc(c.key), m = meta(c.key.split(':')[0]);
+  if (!b) return bar('Hesaplayıcı') + '<div class="empty">Bulunamadı.</div>';
+  const [id, page, bi] = c.key.split(':');
+  return bar(b.title || 'Hesaplayıcı') + '<div style="margin:8px 16px">' + blockHtml(b, topic(id), c.key) + '</div>' +
+    '<div style="margin:0 8px"><button class="btn ghost" data-goto="' + esc(id) + '" data-page="' + page + '" data-block="' + bi + '">' + esc(m ? m.title : '') + ' sayfasına git ›</button></div>';
 }
 
 // ---------- okuyucu ----------
@@ -453,7 +504,7 @@ function render(fresh) {
   const c = cur();
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
-  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, reader: () => vReader(c) }[c.v]();
+  const html = { home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -483,10 +534,13 @@ function renderTabs() {
 
 // ---------- olaylar ----------
 document.addEventListener('click', (ev) => {
-  const el = ev.target.closest('[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
+  const el = ev.target.closest('[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
   if (!el) return;
   const d = el.dataset, c = cur();
   if (d.tab) return tab(d.tab);
+  if (d.grp) { S.collapsed = S.collapsed || {}; S.collapsed[d.grp] = !S.collapsed[d.grp]; return renderResults(); }
+  if (d.calcview) return go({ v: 'calc', key: d.calcview });
+  if (d.jump) { S.collapsed[d.jump] = false; renderResults(); const g = document.querySelector('[data-grp="' + d.jump + '"]'); if (g) window.scrollTo(0, g.getBoundingClientRect().top + window.scrollY - 70); return; }
   if (d.url) { ev.stopPropagation(); return A.openUrl(d.url); }
   if (d.open) return openTopic(d.open);
   if (d.goto) return openTopic(d.goto, +d.page, +d.block, d.q || '');
@@ -507,6 +561,7 @@ document.addEventListener('click', (ev) => {
   switch (d.act) {
     case 'search': return go({ v: 'search' });
     case 'settings': return go({ v: 'settings' });
+    case 'taptaze': return go({ v: 'taptaze' });
     case 'back': return back();
     case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
     case 'sync': return doSync();

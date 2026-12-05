@@ -181,6 +181,11 @@ public class Content {
                     }
                 }
                 writeAtomic("index.json", remoteBytes);
+                try {
+                    byte[] tz = fetch(base + "/taptaze.json", true);
+                    new JSONObject(new String(tz, StandardCharsets.UTF_8)); // bozuksa kaydetme
+                    writeAtomic("taptaze.json", tz);
+                } catch (Exception ignored) { }
 
                 Set<String> known = new HashSet<>();
                 JSONArray lc = local.optJSONArray("changelog");
@@ -243,7 +248,7 @@ public class Content {
             PendingIntent pi = PendingIntent.getActivity(ctx, 2, it, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             Notification n = new Notification.Builder(ctx, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notif)
-                .setContentTitle("İVEDİLİKLE " + a.optString("versionName") + " hazır")
+                .setContentTitle("İvedilikle " + a.optString("versionName") + " hazır")
                 .setContentText(a.optString("notes", "Güncellemek için dokun"))
                 .setStyle(new Notification.BigTextStyle().bigText(a.optString("notes", "Güncellemek için dokun")))
                 .setContentIntent(pi)
