@@ -94,7 +94,7 @@ function applyTheme() {
 // ---------- gezinme ----------
 const cur = () => S.stack[S.stack.length - 1];
 function go(view) { saveScroll(); S.stack.push(view); render(true); }
-function tab(v) { saveScroll(); S.stack = [{ v }]; render(true); }
+function tab(v) { saveScroll(); if (v !== 'updates') S.seenNew = null; S.stack = [{ v }]; render(true); }
 function back() { if (S.stack.length <= 1) return false; saveScroll(); S.stack.pop(); render(false); return true; }
 function openTopic(id, page, block, q) {
   clearUnread(id);
@@ -190,7 +190,7 @@ function allCalcs() {
   const out = [];
   S.index.topics.filter(ready).forEach((m) => {
     const t = topic(m.id); if (!t) return;
-    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + si + ':' + bi, page: si + 1, block: bi }); }));
+    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + (si + 1) + ':' + bi, page: si + 1, block: bi }); }));
   });
   return out;
 }
@@ -211,12 +211,15 @@ function syncText() {
   return e ? s + ' · ' + e : s;
 }
 function vUpdates() {
+  // Sekmeye girmek tüm yenilikleri okundu sayar; bu ziyarette "YENİ" etiketleri yine görünür.
+  if (S.unread.size) { S.seenNew = new Set(S.unread); S.unread = new Set(); A.setUnread('[]'); }
+  const fresh = S.seenNew || new Set();
   let h = header('Güncellenenler', syncText()) + updateBanner();
   h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
   const list = S.index.changelog.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
   if (!list.length) h += '<div class="empty">Henüz güncelleme yok.</div>';
   list.forEach((c) => {
-    h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (S.unread.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
+    h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (fresh.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
       '<span class="small muted">' + esc(c.date) + '</span><div style="font-weight:600">' + esc(c.title) + '</div><div class="small">' + esc(c.note) + '</div></div>';
   });
   return h;

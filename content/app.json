@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.1.1",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.1.1.apk",
- "notes": "Uygulama adı artık \"İvedilikle\" olarak yazılıyor."
+ "versionCode": 6,
+ "versionName": "1.1.2",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.1.2.apk",
+ "notes": "Hesapla sekmesindeki hesaplayıcılar artık sonucu anında gösteriyor. Güncel sekmesine girince bildirim sayısı sıfırlanıyor."
 }
