@@ -1,0 +1,232 @@
+{
+ "id": "zor-havayolu-tahmini",
+ "title": "Zor havayolu tahmini",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2015 + ASA 2022",
+ "summary": [
+  "Her entübasyondan önce dört zorluğu ayrı ayrı değerlendir: laringoskopi, maske ventilasyonu, supraglottik cihaz ve cerrahi havayolu.",
+  "LEMON zor laringoskopiyi, MOANS zor maske ventilasyonunu, RODS zor supraglottik cihazı, SMART zor krikotirotomiyi düşündürür.",
+  "Acil hastada Mallampati ve 3-3-2 çoğu zaman yapılamaz; HEAVEN ölçütleri acile özgüdür.",
+  "Hiçbir ölçüt zor havayolunu kesin dışlamaz: her entübasyonda B, C ve D planı hazır olmalı.",
+  "Anatomik zorluk kadar fizyolojik zorluk (hipoksi, hipotansiyon, asidoz) da önemlidir."
+ ],
+ "sections": [
+  {
+   "key": "olcutler",
+   "title": "Ölçütler",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kısaltma",
+      "Ne öngörür",
+      "Maddeler"
+     ],
+     "rows": [
+      [
+       "LEMON",
+       "Zor laringoskopi",
+       "Look (dış görünüm), Evaluate 3-3-2 (ağız açıklığı 3, hyoid-mentum 3, tiroid-ağız tabanı 2 parmak), Mallampati, Obstruction/Obesity, Neck mobility"
+      ],
+      [
+       "MOANS",
+       "Zor maske ventilasyonu",
+       "Mask seal (sakal, yüz travması), Obesity/Obstruction, Age > 55, No teeth, Stiff lungs (astım, ARDS)"
+      ],
+      [
+       "RODS",
+       "Zor supraglottik cihaz",
+       "Restricted mouth opening, Obstruction, Distorted anatomy, Stiff lungs"
+      ],
+      [
+       "SMART",
+       "Zor krikotirotomi",
+       "Surgery (boyun cerrahisi), Mass, Access/Anatomy (obez, kısa boyun), Radiation, Tumor"
+      ],
+      [
+       "HEAVEN",
+       "Acilde zor laringoskopi",
+       "Hypoxemia, Extremes of size, Anatomic challenge, Vomit/blood, Exsanguination, Neck mobility"
+      ]
+     ],
+     "refs": [
+      "das15",
+      "asa22",
+      "heaven"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağız açıklığı < 3 parmak, kısa tiromental mesafe, geri çene, boyun hareket kısıtlılığı (servikal immobilizasyon) en sık anatomik sorunlardır.",
+      "Boyun cildi üzerinden krikotiroid membranı yatak başında işaretle; obez hastada ultrasonla bul."
+     ],
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Plan A-B-C-D (DAS)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Plan",
+      "Amaç",
+      "Yöntem"
+     ],
+     "rows": [
+      [
+       "A",
+       "Trakeal entübasyon",
+       "En iyi koşullar, en çok 3 (+1) deneme, video laringoskop, buji"
+      ],
+      [
+       "B",
+       "Oksijenasyonu sürdür",
+       "Supraglottik cihaz (ikinci nesil), en çok 3 deneme"
+      ],
+      [
+       "C",
+       "Son yüz maskesi denemesi",
+       "İki kişiyle maske, oral-nazal havayolu; nöromüsküler blokajı tamamla"
+      ],
+      [
+       "D",
+       "Entübe edilemiyor, oksijenlenemiyor (CICO)",
+       "Skalpel-buji-tüp krikotirotomi"
+      ]
+     ],
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Acil entübasyonlarda zor havayolu olayları çoğunlukla öngörülen anatomik zorluktan değil, kan, kusmuk ve hipoksi gibi durumsal etkenlerden kaynaklanır; bu yüzden HEAVEN gibi acile özgü ölçütler geliştirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dört zorluğu ayrı değerlendir.",
+      "LEMON, MOANS, RODS, SMART.",
+      "Krikotiroid membranı önceden işaretle.",
+      "A-B-C-D planını ekiple paylaş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Mallampati III-IV zor laringoskopiyle ilişkilidir.",
+      "3-3-2 kuralı: ağız açıklığı, hyomental ve tiroid-ağız tabanı mesafeleri.",
+      "CICO durumunda DAS önerisi: skalpel-buji-tüp krikotirotomi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyondan önce ekibe yüksek sesle plan söyle: 'İki denemeden sonra i-gel, sonra krikotirotomi'.",
+      "Zor havayolu arabasının yerini ve içeriğini nöbet başında kontrol et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "BMI 42, kısa boyunlu, sakallı, OSAS'lı 60 yaşında hasta, pnömoni ve solunum yetmezliği nedeniyle entübasyon gerekiyor.",
+     "question": "Zorluk analizi?",
+     "answer": "Zor laringoskopi (obezite, kısa boyun), zor maske (sakal, obezite, yaş, OSAS), zor krikotirotomi (obez boyun). Baş yukarı pozisyon, NIV ile preoksijenasyon, video laringoskop, ikinci nesil SGA hazır, krikotiroid membranı ultrasonla işaretle; uyanık entübasyonu düşün."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "asa22",
+   "title": "2022 American Society of Anesthesiologists practice guidelines for management of the difficult airway",
+   "authors": "Apfelbaum JL, et al.",
+   "journal": "Anesthesiology. 2022;136(1):31-81",
+   "year": 2022,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Apfelbaum+2022+American+Society+of+Anesthesiologists+practice+guidelines+difficult+airway"
+  },
+  {
+   "id": "heaven",
+   "title": "The HEAVEN criteria predict laryngoscopic difficulty in emergency airway management",
+   "authors": "Nausheen F, et al.",
+   "journal": "West J Emerg Med. 2019",
+   "year": 2019,
+   "type": "cohort",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=HEAVEN+criteria+laryngoscopic+difficulty+emergency+airway+management"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to the anatomically difficult airway in adults outside the operating room",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=difficult%20airway%20adults%20emergency"
+  }
+ ]
+}

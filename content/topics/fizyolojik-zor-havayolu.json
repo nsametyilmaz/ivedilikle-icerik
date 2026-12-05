@@ -1,0 +1,180 @@
+{
+ "id": "fizyolojik-zor-havayolu",
+ "title": "Fizyolojik zor havayolu",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "Mosier 2015 + DAS 2018",
+ "summary": [
+  "Anatomik zorluk olmasa da entübasyon sırasında kardiyak arrest riski taşıyan hasta: hipoksemi, hipotansiyon, ağır metabolik asidoz, sağ ventrikül yetmezliği.",
+  "Önce resüsite et, sonra entübe et: oksijenasyon, sıvı veya vazopressör, asidozda ventilasyon planı.",
+  "Şok indeksi > 0,9 veya hipotansiyonda entübasyon öncesi vazopressör (norepinefrin infüzyonu, puşe adrenalin) hazır.",
+  "Ağır metabolik asidozda apne süresini kısa tut ve hastanın kendi dakika ventilasyonunu ventilatörde eşleştir.",
+  "Sağ ventrikül yetmezliğinde (masif PE, pulmoner hipertansiyon) entübasyon ve pozitif basınç kollapsa yol açabilir; mümkünse kaçın."
+ ],
+ "sections": [
+  {
+   "key": "tablo",
+   "title": "Fizyolojik zorluklar ve önlemler",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sorun",
+      "Risk",
+      "Önlem"
+     ],
+     "rows": [
+      [
+       "Hipoksemi",
+       "Hızlı desatürasyon, bradikardi, arrest",
+       "NIV ile preoksijenasyon, apneik oksijenasyon, PEEP, baş yukarı, ambu-maske ventilasyonu"
+      ],
+      [
+       "Hipotansiyon/şok",
+       "İndüksiyon ve pozitif basınçla kollaps",
+       "Sıvı, vazopressör, ketamin/etomidat düşük doz, kas gevşetici tam doz"
+      ],
+      [
+       "Ağır metabolik asidoz",
+       "Apne sırasında pH hızla düşer, arrest",
+       "Kısa apne, entübasyondan hemen sonra yüksek dakika ventilasyonu (SS 25-30), ETCO2'yi entübasyon öncesine yakın tut; mümkünse NIV veya entübasyondan kaçın"
+      ],
+      [
+       "Sağ ventrikül yetmezliği",
+       "Pozitif basınç ve hipotansiyonla RV kollapsı",
+       "Norepinefrin (± vazopressin), düşük doz indüksiyon, düşük PEEP ve tidal volüm, hiperkapni ve hipoksiden kaçın"
+      ],
+      [
+       "Nörolojik (KİBAS)",
+       "Hipotansiyon ve hipoksi ikincil hasarı artırır",
+       "MAP koru, normokapni (PaCO2 35-40), ETCO2 izle"
+      ]
+     ],
+     "refs": [
+      "mosier15",
+      "dasicu18"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Puşe adrenalin: 10 µg/mL çözelti, 0,5-2 mL (5-20 µg) IV [T].",
+      "Entübasyon kontrol listesi kullanmak hazırlık eksiklerini ve komplikasyonları azaltır."
+     ],
+     "refs": [
+      "dasicu18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kritik hastada acil entübasyonların yaklaşık %45'inde ağır hipotansiyon, hipoksemi veya arrest gibi büyük bir peri-entübasyon olayı yaşandığı çok merkezli INTUBE çalışmasında gösterildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce resüsite et.",
+      "Vazopressör hazır.",
+      "Asidozda apneyi kısalt, ventilasyonu yüksek tut.",
+      "RV yetmezliğinde entübasyondan kaçın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "HOp killers: Hipotansiyon, Oksijenasyon, pH.",
+      "Salisilat zehirlenmesinde entübasyon sonrası hipoventilasyon ani kötüleşme ve ölüm yapabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyon öncesi ekipten birini yalnızca hemodinamiyi izlemek ve vazopressör vermekle görevlendir.",
+      "DKA veya salisilat zehirlenmesinde entübasyon gerekiyorsa ventilatörü önceden yüksek dakika ventilasyonuna ayarla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ağır DKA (pH 6,95, PCO2 14), bilinç bulanık, kusuyor; havayolu koruması tartışılıyor.",
+     "question": "Risk ve plan?",
+     "answer": "Ağır metabolik asidoz: entübasyon sonrası arrest riski yüksek. Mümkünse havayolunu koruyarak (yan pozisyon, NG) tedaviye devam et; entübasyon şartsa kısa apne, ketamin + rokuronyum, hemen SS 28-30 ve yüksek tidal volümle (8 mL/kg) ETCO2'yi düşük tut, kan gazıyla izle."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "mosier15",
+   "title": "The physiologically difficult airway",
+   "authors": "Mosier JM, et al.",
+   "journal": "West J Emerg Med. 2015;16(7):1109-1117",
+   "year": 2015,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mosier+physiologically+difficult+airway+West+J+Emerg+Med+2015"
+  },
+  {
+   "id": "dasicu18",
+   "title": "Guidelines for the management of tracheal intubation in critically ill adults (DAS/ICS/FICM/RCoA)",
+   "authors": "Higgs A, et al.",
+   "journal": "Br J Anaesth. 2018;120(2):323-352",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Higgs+guidelines+management+tracheal+intubation+critically+ill+adults+2018"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Induction agents for rapid sequence intubation in adults for emergency medicine and critical care",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=physiologically%20difficult%20airway"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "krikotirotomi",
+ "title": "Krikotirotomi",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2015 (Plan D)",
+ "summary": [
+  "Entübe edilemiyor, oksijenlenemiyor (CICO) durumu ilan edildiğinde hemen cerrahi havayolu.",
+  "DAS önerisi: skalpel-buji-tüp tekniği (no. 10 bisturi, buji, 6,0 kaflı tüp).",
+  "Krikotiroid membranı palpe edilemiyorsa 8-10 cm dikey cilt kesisi ve parmakla diseksiyon.",
+  "Tam nöromüsküler blokaj ve baş ekstansiyonu işlemi kolaylaştırır.",
+  "8-10 yaş altı çocukta iğne krikotirotomi (kanül) tercih edilir."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "Skalpel-buji-tüp tekniği",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "CICO: cerrahi krikotirotomi",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "'Entübe edemiyorum, oksijenleyemiyorum' ilan et; yüksek akım oksijen üst havayolundan sürsün"
+      },
+      {
+       "kind": "step",
+       "text": "Baş ekstansiyonda, nöromüsküler blokaj tam"
+      },
+      {
+       "kind": "step",
+       "text": "Laringeal el sıkışma: tiroid kıkırdağı sabitle, krikotiroid membranı bul"
+      },
+      {
+       "kind": "decision",
+       "text": "Membran palpe ediliyor mu?",
+       "yes": "Transvers bıçak kesisi (bıçak keskin kenarı hastanın ayaklarına), 90 derece çevir",
+       "no": "8-10 cm dikey cilt kesisi, parmakla diseksiyon, sonra transvers kesi"
+      },
+      {
+       "kind": "step",
+       "text": "Bıçağı çevirip lateral çek; bujiyi bıçak boyunca trakeaya ilerlet"
+      },
+      {
+       "kind": "step",
+       "text": "6,0 kaflı tüpü buji üzerinden ilerlet, kafı şişir"
+      },
+      {
+       "kind": "end",
+       "text": "Kapnografiyle doğrula ve tespit et"
+      }
+     ],
+     "refs": [
+      "das15"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kanama genellikle tüp yerleştirildikten sonra baskıyla kontrol edilir.",
+      "İğne krikotirotomi ve jet ventilasyon erişkinde yüksek başarısızlık ve barotravma riski taşır.",
+      "Ultrasonla krikotiroid membranın önceden işaretlenmesi zor boyunlu hastada başarıyı artırır."
+     ],
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Cerrahi havayoluna giden en büyük engel teknik değil karar gecikmesidir; DAS bu yüzden 'CICO'yu sesli ilan etmeyi önerir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "CICO ilan et.",
+      "Skalpel-buji-tüp.",
+      "Palpe edilemiyorsa dikey kesi.",
+      "6,0 kaflı tüp.",
+      "Küçük çocukta iğne krikotirotomi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Krikotiroid membran tiroid ve krikoid kıkırdakları arasındadır.",
+      "Krikotirotomi 10-12 yaş altında genellikle önerilmez (dar membran, subglottik darlık riski).",
+      "Trakeostomi acil durumda krikotirotomiden daha yavaş ve zordur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Simülasyon maketinde yılda birkaç kez bu tekniği eller-kafa koordinasyonuyla çalış.",
+      "Kitini (bisturi no. 10, buji, 6,0 kaflı tüp) önceden birlikte paketlenmiş halde zor havayolu arabasında tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yüz travması, entübasyon ve i-gel başarısız, maskeyle ventilasyon yapılamıyor, SpO2 %70 ve düşüyor.",
+     "question": "Ne yaparsın?",
+     "answer": "CICO ilan et; nöromüsküler blokajı tamamla; skalpel-buji-tüp krikotirotomi (membran palpe edilemezse dikey kesi); 6,0 kaflı tüp, kapnografi ile doğrula."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Emergency cricothyrotomy (cricothyroidotomy)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=emergency%20cricothyrotomy"
+  }
+ ]
+}

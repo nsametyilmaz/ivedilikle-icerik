@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 17,
+ "contentVersion": 18,
  "updatedAt": "2026-12-05",
  "chapters": [
   {
@@ -507,67 +507,122 @@
    "id": "zor-havayolu-tahmini",
    "title": "Zor havayolu tahmini",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 14,
+   "summary": "Her entübasyondan önce dört zorluğu ayrı ayrı değerlendir: laringoskopi, maske ventilasyonu, supraglottik cihaz ve cerrahi havayolu.",
+   "kind": "topic"
   },
   {
    "id": "rsi-ilaclari",
    "title": "RSI ilaçları",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 13,
+   "summary": "Hızlı seri entübasyon (RSI): preoksijenasyon sonrası indüksiyon ajanı ve nöromüsküler blokerin ardışık verilmesi.",
+   "kind": "topic"
   },
   {
    "id": "preoksijenasyon-ve-apneik-oksijenasyon",
    "title": "Preoksijenasyon ve apneik oksijenasyon",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Amaç akciğerdeki nitrojeni oksijenle yıkamak (denitrojenasyon) ve güvenli apne süresini uzatmak.",
+   "kind": "topic"
   },
   {
    "id": "video-direkt-laringoskopi",
    "title": "Video/direkt laringoskopi",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Kritik erişkinde video laringoskop ilk geçiş başarısını direkt laringoskopa göre artırır (DEVICE: yaklaşık %85'e karşı %71).",
+   "kind": "topic"
   },
   {
    "id": "supraglottik-cihazlar",
    "title": "Supraglottik cihazlar",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Entübasyon başarısız olduğunda oksijenasyonu sürdürmek için kurtarıcı cihaz (Plan B); kardiyak arrestte de kullanılabilir.",
+   "kind": "topic"
   },
   {
    "id": "krikotirotomi",
    "title": "Krikotirotomi",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Entübe edilemiyor, oksijenlenemiyor (CICO) durumu ilan edildiğinde hemen cerrahi havayolu.",
+   "kind": "topic"
   },
   {
    "id": "niv-cpap-bipap",
    "title": "NIV (CPAP/BiPAP)",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "CPAP tek basınç (PEEP) uygular: oksijenasyonu ve kardiyojenik pulmoner ödemde ön-art yükü iyileştirir.",
+   "kind": "topic"
   },
   {
    "id": "hfnc",
-   "title": "HFNC",
+   "title": "HFNC (yüksek akışlı nazal oksijen)",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Isıtılmış ve nemlendirilmiş oksijen 30-60 L/dk akışla, FiO2 0,21-1,0.",
+   "kind": "topic"
   },
   {
    "id": "uyanik-entubasyon",
    "title": "Uyanık entübasyon",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Öngörülen zor havayolunda (özellikle zor maske ve zor cerrahi havayolu birlikteyse) spontan solunumu koruyarak entübasyon.",
+   "kind": "topic"
   },
   {
    "id": "fizyolojik-zor-havayolu",
    "title": "Fizyolojik zor havayolu",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 12,
+   "summary": "Anatomik zorluk olmasa da entübasyon sırasında kardiyak arrest riski taşıyan hasta: hipoksemi, hipotansiyon, ağır metabolik asidoz, sağ ventrikül yetmezliği.",
+   "kind": "topic"
   },
   {
    "id": "yabanci-cisim-aspirasyonu",
    "title": "Yabancı cisim aspirasyonu",
    "chapter": "havayolu",
-   "status": "planned"
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-05",
+   "minutes": 11,
+   "summary": "Bilinci açık, öksürebilen hastayı öksürmeye teşvik et; müdahale etme.",
+   "kind": "topic"
   },
   {
    "id": "gogus-agrisi-yaklasimi",
@@ -3864,6 +3919,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-05-yabanci-cisim-aspirasyonu-v1",
+   "date": "2026-12-05",
+   "topicId": "yabanci-cisim-aspirasyonu",
+   "title": "Yabancı cisim aspirasyonu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-fizyolojik-zor-havayolu-v1",
+   "date": "2026-12-05",
+   "topicId": "fizyolojik-zor-havayolu",
+   "title": "Fizyolojik zor havayolu eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-uyanik-entubasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "uyanik-entubasyon",
+   "title": "Uyanık entübasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-hfnc-v1",
+   "date": "2026-12-05",
+   "topicId": "hfnc",
+   "title": "HFNC (yüksek akışlı nazal oksijen) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-niv-cpap-bipap-v1",
+   "date": "2026-12-05",
+   "topicId": "niv-cpap-bipap",
+   "title": "NIV (CPAP/BiPAP) eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-krikotirotomi-v1",
+   "date": "2026-12-05",
+   "topicId": "krikotirotomi",
+   "title": "Krikotirotomi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-supraglottik-cihazlar-v1",
+   "date": "2026-12-05",
+   "topicId": "supraglottik-cihazlar",
+   "title": "Supraglottik cihazlar eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-video-direkt-laringoskopi-v1",
+   "date": "2026-12-05",
+   "topicId": "video-direkt-laringoskopi",
+   "title": "Video/direkt laringoskopi eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-preoksijenasyon-ve-apneik-oksijenasyon-v1",
+   "date": "2026-12-05",
+   "topicId": "preoksijenasyon-ve-apneik-oksijenasyon",
+   "title": "Preoksijenasyon ve apneik oksijenasyon eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-rsi-ilaclari-v1",
+   "date": "2026-12-05",
+   "topicId": "rsi-ilaclari",
+   "title": "RSI ilaçları eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-05-zor-havayolu-tahmini-v1",
+   "date": "2026-12-05",
+   "topicId": "zor-havayolu-tahmini",
+   "title": "Zor havayolu tahmini eklendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-05-anorektal-aciller-v1",
    "date": "2026-12-05",

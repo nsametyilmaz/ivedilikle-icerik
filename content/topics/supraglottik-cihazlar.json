@@ -1,0 +1,174 @@
+{
+ "id": "supraglottik-cihazlar",
+ "title": "Supraglottik cihazlar",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2015 (Plan B)",
+ "summary": [
+  "Entübasyon başarısız olduğunda oksijenasyonu sürdürmek için kurtarıcı cihaz (Plan B); kardiyak arrestte de kullanılabilir.",
+  "İkinci nesil cihazları (i-gel, LMA Supreme, ProSeal) tercih et: gastrik drenaj kanalı ve daha iyi sızdırmazlık.",
+  "Boyut çoğunlukla ağırlığa göre (i-gel) veya cinsiyete göre (erişkin kadın 3-4, erkek 4-5).",
+  "Supraglottik cihaz aspirasyona karşı tam koruma sağlamaz.",
+  "Yerleştirdikten sonra yeterli ventilasyon varsa dur ve düşün: uyandır, cihazdan entübe et veya cerrahi havayolu."
+ ],
+ "sections": [
+  {
+   "key": "boyut",
+   "title": "Boyut ve yerleştirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "i-gel boyutu",
+      "Ağırlık"
+     ],
+     "rows": [
+      [
+       "1",
+       "2-5 kg"
+      ],
+      [
+       "1,5",
+       "5-12 kg"
+      ],
+      [
+       "2",
+       "10-25 kg"
+      ],
+      [
+       "2,5",
+       "25-35 kg"
+      ],
+      [
+       "3",
+       "30-60 kg"
+      ],
+      [
+       "4",
+       "50-90 kg"
+      ],
+      [
+       "5",
+       "> 90 kg"
+      ]
+     ],
+     "refs": [
+      "das15"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kafayı koklama pozisyonuna getir, cihazı damak boyunca kaydırarak dirençle karşılaşana kadar ilerlet.",
+      "Kaflı cihazlarda kaf basıncı < 60 cmH2O.",
+      "Doğru yer: kapnografide dalga formu, göğüs hareketi, sızıntının az olması; gastrik kanaldan sonda geçebilmesi.",
+      "En çok 3 deneme; boyut değiştir veya cihaz tipini değiştir.",
+      "Cihaz üzerinden fiberoptik rehberli entübasyon (Aintree kateteri) yapılabilir."
+     ],
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastane dışı kardiyak arrestte supraglottik cihaz (i-gel) ile entübasyonun karşılaştırıldığı AIRWAYS-2 çalışmasında fonksiyonel sonuç açısından fark bulunmadı; arrestte iyi uygulanan basit havayolu çoğu zaman yeterlidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Plan B = SGA.",
+      "İkinci nesil tercih.",
+      "En çok 3 deneme.",
+      "Oksijenlenince dur ve düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Supraglottik cihaz kesin havayolu değildir.",
+      "Ağız açıklığı < 2 cm supraglottik cihaz yerleştirmeyi zorlaştırır (RODS)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Her entübasyonda uygun boyutta i-gel'i açılmış ve kayganlaştırılmış halde hazır tut.",
+      "Ventilasyon sırasında yüksek basınç gerekiyorsa sızıntı ve mide distansiyonuna dikkat et; gastrik kanaldan sonda yerleştir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "İki başarısız entübasyon denemesi, SpO2 %85'e düşüyor. 75 kg kadın.",
+     "question": "Sonraki adım?",
+     "answer": "Plan B: i-gel boyut 4 yerleştir, kapnografiyle doğrula, oksijenle. Oksijenasyon sağlanınca dur ve düşün: hastayı uyandırma, cihaz üzerinden fiberoptik entübasyon veya elektif cerrahi havayolu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Extraglottic devices for emergency airway management in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=supraglottic%20airway%20devices"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "preoksijenasyon-ve-apneik-oksijenasyon",
+ "title": "Preoksijenasyon ve apneik oksijenasyon",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2018 + PREOXI + PreVent",
+ "summary": [
+  "Amaç akciğerdeki nitrojeni oksijenle yıkamak (denitrojenasyon) ve güvenli apne süresini uzatmak.",
+  "Rezervuarlı maskeyle 3 dakika normal soluma, akışı en yüksek ('flush') açarak; veya 8 derin nefes.",
+  "Hipoksemik hastada NIV ile preoksijenasyon peri-entübasyon hipoksemisini azaltır (PREOXI).",
+  "Baş yukarı (20-30 derece) veya ters Trendelenburg pozisyonu, özellikle obezde.",
+  "Apneik oksijenasyon: nazal kanül 15 L/dk (veya YANO) entübasyon sırasında yerinde bırakılır."
+ ],
+ "sections": [
+  {
+   "key": "yontem",
+   "title": "Yöntemler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yöntem",
+      "Kimde",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Rezervuarlı maske + nazal kanül 15 L/dk",
+       "Oksijenlenmesi iyi hasta",
+       "Maskeyi sıkı oturt; flush akış FiO2'yi artırır"
+      ],
+      [
+       "Ambu-maske + PEEP valfi (5-10 cmH2O), spontan solunumla",
+       "Hipoksemik hasta",
+       "Sıkı maske oturması şart"
+      ],
+      [
+       "NIV (BiPAP)",
+       "Hipoksemik hasta (PREOXI)",
+       "En etkili; kusma riskinde dikkat"
+      ],
+      [
+       "YANO 60 L/dk",
+       "Hipoksemi, apneik dönem",
+       "Preoksijenasyonda NIV'den az etkili ama apne sırasında sürdürülebilir"
+      ],
+      [
+       "Gecikmeli seri entübasyon (DSI)",
+       "Ajite, maskeyi tolere etmeyen hasta",
+       "Ketamin 1 mg/kg ile sakinleştir, sonra preoksijenasyon"
+      ]
+     ],
+     "refs": [
+      "dasicu18",
+      "preoxi"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hedef: SpO2 ≥ %93-95 ve mümkünse ekspirasyon sonu O2 ≥ %85-90.",
+      "İndüksiyon ile laringoskopi arasında ambu-maske ventilasyonu (PreVent) ağır hipoksemiyi azalttı, aspirasyonu artırmadı.",
+      "SpO2 düşmeye başladığında (%93 altı) denemeyi bırak ve yeniden oksijenle; 'bir deneme daha' tuzağına düşme."
+     ],
+     "refs": [
+      "prevent",
+      "dasicu18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Oda havasında soluyan sağlıklı erişkinde apne sonrası SpO2 yaklaşık 1 dakikada düşmeye başlar; iyi preoksijenasyonla bu süre 8 dakikaya kadar uzayabilir. Kritik hastada ise birkaç dakikaya iner."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "3 dakika veya 8 derin nefes.",
+      "Hipoksemide NIV ile.",
+      "Baş yukarı.",
+      "Nazal kanül 15 L/dk yerinde kalsın.",
+      "Gerekirse ambu-maske ventilasyonu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Şant fizyolojisinde (ARDS, pnömoni) preoksijenasyon PEEP olmadan yetersiz kalır.",
+      "Obezde fonksiyonel rezidüel kapasite azaldığı için desatürasyon çok hızlıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Rezervuarlı maskede rezervuarın dolu ve maske ile yüz arasında boşluk olmadığından emin ol.",
+      "Desatürasyon başladığında monitör sesini artır; ekip herkesin duyacağı şekilde SpO2'yi takip etsin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Pnömonili hasta, rezervuarlı maskeyle SpO2 %86, ajite.",
+     "question": "Preoksijenasyon stratejisi?",
+     "answer": "Ketamin 1 mg/kg ile gecikmeli seri entübasyon; NIV (PEEP 5-10, FiO2 1,0) ile 3-5 dakika preoksijenasyon; nazal kanül 15 L/dk; indüksiyon sonrası gerekirse ambu-maske ventilasyonu."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dasicu18",
+   "title": "Guidelines for the management of tracheal intubation in critically ill adults (DAS/ICS/FICM/RCoA)",
+   "authors": "Higgs A, et al.",
+   "journal": "Br J Anaesth. 2018;120(2):323-352",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Higgs+guidelines+management+tracheal+intubation+critically+ill+adults+2018"
+  },
+  {
+   "id": "preoxi",
+   "title": "Noninvasive ventilation for preoxygenation during emergency intubation (PREOXI)",
+   "authors": "Gibbs KW, et al.",
+   "journal": "N Engl J Med. 2024;390(23):2165-2177",
+   "year": 2024,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gibbs+noninvasive+ventilation+preoxygenation+emergency+intubation+PREOXI"
+  },
+  {
+   "id": "prevent",
+   "title": "Bag-mask ventilation during tracheal intubation of critically ill adults (PreVent)",
+   "authors": "Casey JD, et al.",
+   "journal": "N Engl J Med. 2019;380(9):811-821",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Casey+bag-mask+ventilation+during+tracheal+intubation+critically+ill+adults+PreVent"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Preoxygenation and apneic oxygenation for airway management for anesthesia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=preoxygenation%20apneic%20oxygenation"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "niv-cpap-bipap",
+ "title": "NIV (CPAP/BiPAP)",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERS/ATS 2017 NIV kılavuzu",
+ "summary": [
+  "CPAP tek basınç (PEEP) uygular: oksijenasyonu ve kardiyojenik pulmoner ödemde ön-art yükü iyileştirir.",
+  "BiPAP iki basınç (IPAP/EPAP): fark (basınç desteği) ventilasyonu artırır; hiperkapnide tercih.",
+  "En güçlü endikasyonlar: hiperkapnik asidotik KOAH alevlenmesi ve kardiyojenik pulmoner ödem.",
+  "1-2 saatte pH, PaCO2, solunum sayısı ve bilinçte düzelme yoksa entübasyonu geciktirme.",
+  "Ayrıntılı endikasyon tablosu ve ROX indeksi: Solunum bölümünde 'Akut solunum yetmezliği' konusunda."
+ ],
+ "sections": [
+  {
+   "key": "ayar",
+   "title": "Başlangıç ve titrasyon",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Mod",
+      "Başlangıç [T]",
+      "Titrasyon"
+     ],
+     "rows": [
+      [
+       "KOAH alevlenmesi (hiperkapni)",
+       "BiPAP",
+       "IPAP 10-12 / EPAP 4-5",
+       "IPAP'ı 2-3 cmH2O artırarak 15-25; hedef pH ve PCO2 düzelmesi"
+      ],
+      [
+       "Kardiyojenik pulmoner ödem",
+       "CPAP veya BiPAP",
+       "CPAP 8-10 veya IPAP 10-12 / EPAP 5-8",
+       "Nitrat ve diüretikle birlikte"
+      ],
+      [
+       "Obezite hipoventilasyonu",
+       "BiPAP",
+       "IPAP 14-16 / EPAP 8-10",
+       "EPAP üst havayolu tıkanıklığını açar"
+      ],
+      [
+       "Hipoksemik yetmezlik (immünsüprese)",
+       "BiPAP veya CPAP",
+       "Düşük tidal volüm hedefle",
+       "Başarısızlık belirtilerini yakından izle"
+      ]
+     ],
+     "refs": [
+      "ersniv",
+      "btso2"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağız-burun (oronazal) maske acilde ilk tercihtir; doğru boyut ve sıkı ama aşırı olmayan bağlama.",
+      "Asidoz düzelmeden önce oksijeni SpO2 %88-92 hedefine göre ayarla (hiperkapni riski).",
+      "Sedasyon gerekirse düşük doz deksmedetomidin veya morfin; derin sedasyon yok.",
+      "Başarısızlık belirtileri: kötüleşen pH, bilinç bulanıklığı, kusma, hemodinamik bozulma, sekresyonları atamama."
+     ],
+     "refs": [
+      "ersniv"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "KOAH alevlenmesinde NIV entübasyon ihtiyacını ve mortaliteyi belirgin azaltan az sayıdaki tedaviden biridir; tedavi edilmesi gereken hasta sayısı yaklaşık 10'dur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "CPAP = oksijenasyon; BiPAP = ventilasyon.",
+      "KOAH ve pulmoner ödem en güçlü endikasyon.",
+      "1-2 saatte kan gazı.",
+      "Kötüleşirse entübe et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Basınç desteği = IPAP - EPAP.",
+      "NIV kontrendikasyonları: arrest, havayolunu koruyamama, kusma, yüz travması, drene edilmemiş pnömotoraks, şok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Maskeyi önce hastanın yüzüne elle tut, sonra bağla; ilk dakikalarda yanında kal.",
+      "Tidal volüm ve sızıntı değerlerini cihaz ekranından takip et; büyük sızıntı etkinliği azaltır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "KOAH'lı hasta, pH 7,26, PaCO2 72, solunum sayısı 30, bilinci açık.",
+     "question": "Ayar?",
+     "answer": "BiPAP IPAP 12 / EPAP 5, SpO2 %88-92; 15-30 dakikada bir uyumu ve IPAP'ı titre et; 1-2 saat sonra kan gazı; düzelme yoksa entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ersniv",
+   "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
+   "authors": "Rochwerg B, et al.",
+   "journal": "Eur Respir J. 2017;50(2):1602426",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28860265/"
+  },
+  {
+   "id": "btso2",
+   "title": "BTS guideline for oxygen use in adults in healthcare and emergency settings",
+   "authors": "O'Driscoll BR, et al.",
+   "journal": "Thorax. 2017;72(Suppl 1):ii1-ii90",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28507176/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Noninvasive ventilation in adults with acute respiratory failure: Practical aspects of initiation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=noninvasive%20ventilation%20initiation%20adults"
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "rsi-ilaclari",
+ "title": "RSI ilaçları",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2018 kritik hasta entübasyonu + RSI çalışması",
+ "summary": [
+  "Hızlı seri entübasyon (RSI): preoksijenasyon sonrası indüksiyon ajanı ve nöromüsküler blokerin ardışık verilmesi.",
+  "İndüksiyon: ketamin 1-2 mg/kg veya etomidat 0,3 mg/kg; şokta dozu yarıya indir (0,5-1 mg/kg ketamin).",
+  "Kas gevşetici: rokuronyum 1,2 mg/kg veya süksinilkolin 1,5 mg/kg (gerçek ağırlıkla).",
+  "Ketamin ve etomidat arasında 28 günlük mortalite farkı gösterilmedi; ketaminde peri-entübasyon hipotansiyonu biraz daha sık [T].",
+  "Entübasyondan sonra analjezi ve sedasyonu hemen başlat (paralize ama uyanık hasta riski)."
+ ],
+ "sections": [
+  {
+   "key": "doz",
+   "title": "Dozlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "rsi",
+     "title": "RSI dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 80,
+       "min": 3,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "sok",
+       "label": "Şok indeksi > 1 veya hipotansiyon (1 evet, 0 hayır)",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Ketamin (1-2 mg/kg; şokta 0,5-1)",
+       "expr": "sok == 1 ? 0.75*kg : 1.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Etomidat (0,3 mg/kg; şokta 0,15-0,2)",
+       "expr": "sok == 1 ? 0.15*kg : 0.3*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Propofol (1-2 mg/kg; şokta kaçın)",
+       "expr": "sok == 1 ? 0 : 1.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Rokuronyum (1,2 mg/kg)",
+       "expr": "1.2*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Süksinilkolin (1,5 mg/kg)",
+       "expr": "1.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Sugammadeks acil geri döndürme (16 mg/kg)",
+       "expr": "16*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "İndüksiyon ajanı dozunu ideal veya yağsız ağırlığa göre, kas gevşeticiyi gerçek ağırlığa göre hesapla [T]. Şokta indüksiyon dozunu azalt ama kas gevşeticiyi azaltma (dolaşım yavaş, etki gecikir)."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Avantaj",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Ketamin",
+       "Hemodinamiyi görece korur, bronkodilatör",
+       "Katekolamin deposu tükenmiş hastada hipotansiyon; hipertansiyon, taşikardi"
+      ],
+      [
+       "Etomidat",
+       "Hemodinamik nötr",
+       "Adrenal baskılanma (klinik önemi tartışmalı), miyoklonus"
+      ],
+      [
+       "Propofol",
+       "Bronkodilatör, antikonvülzan",
+       "Belirgin hipotansiyon"
+      ],
+      [
+       "Midazolam",
+       "Yaygın, ucuz",
+       "Yavaş başlangıç, hipotansiyon; RSI için ideal değil"
+      ],
+      [
+       "Rokuronyum",
+       "Kontrendikasyonu az, sugammadeksle geri döner",
+       "Uzun etki (45-70 dk)"
+      ],
+      [
+       "Süksinilkolin",
+       "Hızlı ve kısa etki",
+       "Hiperkalemi (yanık > 24 saat, ezilme, denervasyon, nöromüsküler hastalık, uzun immobilizasyon), malign hipertermi, bradikardi (çocuk)"
+      ]
+     ],
+     "refs": [
+      "dasicu18",
+      "rsitrial"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sonra",
+   "title": "Entübasyon sonrası",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Fentanil 1-2 µg/kg bolus + infüzyon; propofol veya midazolam infüzyonu (hemodinamiye göre); ketamin infüzyonu alternatif.",
+      "ETCO2 dalga formuyla tüp yerini doğrula; akciğer grafisi tüp derinliği için.",
+      "Ventilatör: 6-8 mL/kg ideal ağırlık, PEEP 5, plato < 30 cmH2O; metabolik asidozda dakika ventilasyonunu yüksek tut."
+     ],
+     "refs": [
+      "dasicu18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Süksinilkolin aslında iki asetilkolin molekülünün birleşmesinden oluşur; bu yüzden reseptörü uyarıp fasikülasyon yaptıktan sonra depolarizasyon bloğu oluşturur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ketamin 1-2, şokta 0,5-1 mg/kg.",
+      "Etomidat 0,3 mg/kg.",
+      "Rokuronyum 1,2, süksinilkolin 1,5 mg/kg.",
+      "Sugammadeks 16 mg/kg.",
+      "Hemen sedasyon başlat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Süksinilkolin potasyumu yaklaşık 0,5 mmol/L artırır; denervasyonda ölümcül hiperkalemi yapabilir.",
+      "Malign hipertermi tedavisi dantrolen.",
+      "Çocukta tekrarlayan süksinilkolin dozunda bradikardi: atropin hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İlaçları dozlarıyla birlikte etiketli enjektörlere çek ve ekipte sesli tekrar et.",
+      "Şoktaki hastada entübasyondan önce sıvı veya vazopressör başla; bolus adrenalin veya fenilefrin hazır olsun."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 kg septik hasta, KB 82/50, nabız 125, entübasyon gerekiyor.",
+     "question": "İlaçlar?",
+     "answer": "Önce resüsitasyon (norepinefrin başla). Ketamin 60 mg (0,75 mg/kg) veya etomidat 12-16 mg + rokuronyum 100 mg (1,2 mg/kg gerçek ağırlık). Entübasyon sonrası fentanil ve düşük doz sedasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dasicu18",
+   "title": "Guidelines for the management of tracheal intubation in critically ill adults (DAS/ICS/FICM/RCoA)",
+   "authors": "Higgs A, et al.",
+   "journal": "Br J Anaesth. 2018;120(2):323-352",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Higgs+guidelines+management+tracheal+intubation+critically+ill+adults+2018"
+  },
+  {
+   "id": "rsitrial",
+   "title": "Ketamine or etomidate for tracheal intubation of critically ill adults (RSI trial)",
+   "authors": "Casey JD, et al.",
+   "journal": "N Engl J Med. 2025",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Casey+ketamine+or+etomidate+tracheal+intubation+critically+ill+adults+NEJM+2025"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Rapid sequence intubation in adults for emergency medicine and critical care",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=rapid%20sequence%20intubation%20adults"
+  }
+ ]
+}

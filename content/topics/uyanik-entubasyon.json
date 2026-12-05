@@ -1,0 +1,160 @@
+{
+ "id": "uyanik-entubasyon",
+ "title": "Uyanık entübasyon",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DAS 2020 uyanık trakeal entübasyon kılavuzu",
+ "summary": [
+  "Öngörülen zor havayolunda (özellikle zor maske ve zor cerrahi havayolu birlikteyse) spontan solunumu koruyarak entübasyon.",
+  "DAS 'sTOP' yaklaşımı: sedasyon (isteğe bağlı, hafif), topikalizasyon, oksijenasyon, işlem (performance).",
+  "Topikal lidokain en çok 9 mg/kg (yağsız ağırlık).",
+  "Fleksibl bronkoskop veya video laringoskopla yapılabilir.",
+  "Acilde kullanım sınırlı: işbirliği yapamayan, hızla kötüleşen veya kanayan havayolunda uygun olmayabilir."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "sTOP",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Uygulama"
+     ],
+     "rows": [
+      [
+       "Sedasyon (isteğe bağlı)",
+       "Düşük doz remifentanil veya deksmedetomidin; ketamin 0,25-0,5 mg/kg [T]; hasta uyanık ve konuşabilir kalmalı"
+      ],
+      [
+       "Topikalizasyon",
+       "Lidokain %4 nebül veya atomizer ile dil kökü, farenks, larinks; nazal yolda vazokonstriktör; toplam ≤ 9 mg/kg"
+      ],
+      [
+       "Oksijenasyon",
+       "YANO 30-70 L/dk veya nazal kanül"
+      ],
+      [
+       "İşlem",
+       "Fleksibl bronkoskop veya video laringoskop; tüp kayarak ilerletilir, kapnografiyle doğrulanır, sonra indüksiyon"
+      ]
+     ],
+     "refs": [
+      "dasati20"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Antisialog (glikopirolat 0,2 mg IV) sekresyonu azaltıp topikal anestezinin etkisini artırır.",
+      "Topikalizasyon yeterliliğini dil kökü ve orofarinkse ilerletilen aspiratör veya laringoskop bıçağına tolerans ile test et.",
+      "En çok 3 deneme; başarısızlıkta planı değiştir (cerrahi havayolu dahil)."
+     ],
+     "refs": [
+      "dasati20"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Uyanık entübasyonun başarı oranı DAS verilerinde %98'in üzerindedir; asıl risk aşırı sedasyonla hastanın spontan solunumunu ve havayolu tonusunu kaybetmesidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "sTOP.",
+      "Lidokain ≤ 9 mg/kg.",
+      "Hafif sedasyon, hasta konuşabilsin.",
+      "Tüp yerinde doğrulandıktan sonra indüksiyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Lidokain toksisitesi: perioral uyuşukluk, kulak çınlaması, nöbet, aritmi; tedavi lipid emülsiyonu.",
+      "Anjiyoödem, boyun kitlesi, yanık havayolu uyanık entübasyon düşündürür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Hastaya her adımı anlat; işbirliği başarıyı belirler.",
+      "Cerrahi havayolu kitini ve krikotiroid membran işaretini uyanık entübasyon sırasında da hazır tut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Boyunda büyük apse, trismus, stridor yok, SpO2 %95, hasta işbirliği yapabiliyor.",
+     "question": "Havayolu stratejisi?",
+     "answer": "Ameliyathane veya hazırlıklı ortamda uyanık fleksibl bronkoskopik entübasyon (topikal lidokain, hafif sedasyon, YANO); KBB ekibi cerrahi havayolu için hazır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dasati20",
+   "title": "Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults",
+   "authors": "Ahmad I, et al.",
+   "journal": "Anaesthesia. 2020;75(4):509-528",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ahmad+Difficult+Airway+Society+guidelines+awake+tracheal+intubation+adults+2020"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Flexible scope intubation for anesthesia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=awake%20tracheal%20intubation"
+  }
+ ]
+}

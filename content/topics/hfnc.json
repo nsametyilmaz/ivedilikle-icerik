@@ -1,0 +1,187 @@
+{
+ "id": "hfnc",
+ "title": "HFNC (yüksek akışlı nazal oksijen)",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERS 2022 YANO kılavuzu",
+ "summary": [
+  "Isıtılmış ve nemlendirilmiş oksijen 30-60 L/dk akışla, FiO2 0,21-1,0.",
+  "Etkiler: sabit FiO2, ölü boşluk yıkanması (CO2 azalır), hafif PEEP etkisi, solunum işinin azalması, konfor.",
+  "Hipoksemik akut solunum yetmezliğinde standart oksijene (entübasyon azalır) ve NIV'e tercih edilebilir.",
+  "ROX indeksi ((SpO2/FiO2)/solunum sayısı) 2, 6 ve 12. saatlerde başarıyı öngörür; ≥ 4,88 iyi.",
+  "Entübasyon sırasında apneik oksijenasyon ve ekstübasyon sonrası destek için de kullanılır."
+ ],
+ "sections": [
+  {
+   "key": "ayar",
+   "title": "Başlangıç ve izlem",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Başlangıç: akış 40-60 L/dk (tolere ettikçe), FiO2 hedef SpO2'ye göre (%92-96; hiperkapni riskinde %88-92), ısı 34-37 °C.",
+      "Ağız kapalı solumak PEEP etkisini artırır.",
+      "Kanül, burun deliklerinin yaklaşık yarısını doldurmalı.",
+      "Önce FiO2'yi, sonra akışı azaltarak kes (FiO2 < 0,4 ve akış < 20-30 L/dk ise standart oksijene geç)."
+     ],
+     "refs": [
+      "ershfnc"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "rox2",
+     "title": "ROX indeksi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "spo2",
+       "label": "SpO2",
+       "unit": "%",
+       "default": 94,
+       "min": 50,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "fio2",
+       "label": "FiO2",
+       "unit": "%",
+       "default": 60,
+       "min": 21,
+       "max": 100,
+       "step": 1
+      },
+      {
+       "id": "ss",
+       "label": "Solunum sayısı",
+       "unit": "/dk",
+       "default": 28,
+       "min": 5,
+       "max": 70,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "ROX",
+       "expr": "spo2/(fio2/100)/ss",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "≥ 4,88 (2, 6 veya 12. saat): başarı olası. 2. saatte < 2,85, 6. saatte < 3,47, 12. saatte < 3,85: başarısızlık riski yüksek."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "FLORALI çalışmasında hipoksemik solunum yetmezliğinde YANO, standart oksijen ve NIV'e göre 90 günlük mortaliteyi azalttı; bu çalışma YANO'nun yaygınlaşmasını hızlandırdı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "40-60 L/dk.",
+      "Hipoksemide ilk tercih olabilir.",
+      "ROX ≥ 4,88 iyi.",
+      "Önce FiO2'yi düşür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Her 10 L/dk akış ağız kapalıyken yaklaşık 1 cmH2O PEEP etkisi yapar.",
+      "YANO hiperkapnik KOAH'ta NIV'in yerine ilk tercih değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "YANO'daki hastada FiO2 ihtiyacı artıyorsa ve ROX düşükse entübasyon kararını geciktirme.",
+      "Konuşabilmesi ve yiyebilmesi YANO'yu NIV'e göre daha iyi tolere edilir kılar; palyatif hastada da düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "COVID-19 olmayan viral pnömoni, SpO2 %90, FiO2 %70 YANO, solunum sayısı 32 (6. saat).",
+     "question": "ROX ve yorum?",
+     "answer": "ROX = (90/0,7)/32 = 4,0. 6. saat için > 3,47 ama < 4,88: belirsiz bölge; yakın izlem, 12. saatte tekrar hesapla, kötüleşmede entübasyon."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ershfnc",
+   "title": "ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure",
+   "authors": "Oczkowski S, et al.",
+   "journal": "Eur Respir J. 2022;59(4):2101574",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/"
+  },
+  {
+   "id": "rox",
+   "title": "An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy (ROX)",
+   "authors": "Roca O, et al.",
+   "journal": "Am J Respir Crit Care Med. 2019;199(11):1368-1376",
+   "year": 2019,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Roca+ROX+index+nasal+high-flow+Am+J+Respir+Crit+Care+Med+2019"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Heated and humidified high-flow nasal oxygen in adults: Practical considerations and potential applications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=high%20flow%20nasal%20cannula%20adults"
+  }
+ ]
+}

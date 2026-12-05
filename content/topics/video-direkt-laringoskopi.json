@@ -1,0 +1,185 @@
+{
+ "id": "video-direkt-laringoskopi",
+ "title": "Video/direkt laringoskopi",
+ "chapter": "havayolu",
+ "version": 1,
+ "updatedAt": "2026-12-05",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "DEVICE çalışması + DAS 2018",
+ "summary": [
+  "Kritik erişkinde video laringoskop ilk geçiş başarısını direkt laringoskopa göre artırır (DEVICE: yaklaşık %85'e karşı %71).",
+  "Macintosh tipi video bıçak hem direkt hem video görüş sağlar; hiperangüle bıçakta önceden şekillendirilmiş stile gerekir.",
+  "Buji ilk girişimde kullanıldığında ilk geçiş başarısını artırabilir.",
+  "Hiperangüle bıçakta 'gördüm ama tüpü geçiremiyorum' sorunu sıktır.",
+  "Kan, kusmuk ve sekresyonda video kamerası kirlenir: aspiratör hazır, direkt görüş becerisini koru."
+ ],
+ "sections": [
+  {
+   "key": "teknik",
+   "title": "Teknik ipuçları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Pozisyon",
+       "Kulak tragusu sternum hizasında (koklama pozisyonu); obezde rampa"
+      ],
+      [
+       "Direkt laringoskopi",
+       "Bıçağı valekulaya yerleştir, kaldır (bilekten çevirme yok); görüşü bimanüel laringeal manipülasyonla iyileştir"
+      ],
+      [
+       "Hiperangüle video",
+       "Bıçağı orta hattan gir, epiglottu fazla kaldırma (glottisi ekranın üst yarısında tut); tüpü 60-90 derece stileyle ver"
+      ],
+      [
+       "Buji",
+       "Trakeal halkaların 'tıkırtısı' ve 'durma' hissi doğru yeri gösterir; tüpü 90 derece saat yönünün tersine çevirerek ilerlet"
+      ],
+      [
+       "Doğrulama",
+       "Sürekli dalga formlu ETCO2 (altın standart); görüş, dinleme ve ultrason destekleyici"
+      ]
+     ],
+     "refs": [
+      "device",
+      "dasicu18"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Cormack-Lehane derece 3-4 görüşte buji, harici manipülasyon veya bıçak değişimi.",
+      "Her deneme bir değişiklik içermeli (pozisyon, bıçak, uygulayıcı, buji); aynı şeyi tekrarlamak sonucu değiştirmez.",
+      "Üç denemeden sonra (deneyimli uygulayıcıyla dördüncü) plan B'ye geç."
+     ],
+     "refs": [
+      "das15"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Dalga formlu kapnografi olmadan yapılan entübasyonlarda özofageal entübasyonun fark edilmemesi önlenebilir ölümlerin başlıca nedenlerinden biridir: 'Dalga formu yoksa tüp yanlış yerdedir' (No trace = wrong place)."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Video laringoskop ilk tercih.",
+      "Hiperangüle bıçakta stile.",
+      "Her deneme bir değişiklik.",
+      "ETCO2 dalga formu şart."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Cormack-Lehane: 1 tam glottis, 2 arka kısım, 3 yalnız epiglot, 4 epiglot da görülmüyor.",
+      "Arrest sırasında ETCO2 düşük olabilir ama dalga formu yine de görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyondan önce aspiratörü çalıştırıp yastığın altına koy; kanlı havayolunda büyük çaplı aspirasyon ucu kullan.",
+      "Video ekranını ekip de görebilsin; asistan harici manipülasyonu ekrana bakarak yapar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Hiperangüle video laringoskopla glottis görülüyor ama tüp aritenoidlere takılıyor.",
+     "question": "Ne yaparsın?",
+     "answer": "Bıçağı biraz geri çekip glottisi ekranın üst-orta kısmına al, stileyi biraz geri çekerek tüpü ilerlet veya tüpü saat yönünde çevir; olmazsa buji ile dene."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "device",
+   "title": "Video versus direct laryngoscopy for tracheal intubation of critically ill adults (DEVICE)",
+   "authors": "Prekker ME, et al.",
+   "journal": "N Engl J Med. 2023;389(5):418-429",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Prekker+video+versus+direct+laryngoscopy+tracheal+intubation+critically+ill+adults+DEVICE"
+  },
+  {
+   "id": "dasicu18",
+   "title": "Guidelines for the management of tracheal intubation in critically ill adults (DAS/ICS/FICM/RCoA)",
+   "authors": "Higgs A, et al.",
+   "journal": "Br J Anaesth. 2018;120(2):323-352",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Higgs+guidelines+management+tracheal+intubation+critically+ill+adults+2018"
+  },
+  {
+   "id": "das15",
+   "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+   "authors": "Frerk C, et al.",
+   "journal": "Br J Anaesth. 2015;115(6):827-848",
+   "year": 2015,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Direct laryngoscopy and endotracheal intubation in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=laryngoscopy%20intubation%20adults"
+  }
+ ]
+}
