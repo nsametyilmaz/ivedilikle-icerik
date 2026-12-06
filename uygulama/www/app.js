@@ -58,6 +58,7 @@ const IC = {
   minus: '<text x="12" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">A−</text>',
   plus: '<text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">A+</text>',
 };
+IC.image = '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9.5" r="1.7" fill="currentColor"/><path d="M4 17l5-4.5 4 3.5 3-2.5 4 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>';
 const icon = (n) => '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>';
 
 // ---------- durum ----------
@@ -70,7 +71,7 @@ const S = {
 function loadIndex() {
   _calcCount = null;
   S.index = JSON.parse(A.read('index.json'));
-  S.topics = {}; S.searchIdx = null;
+  S.topics = {}; S.searchIdx = null; S.allImgs = null;
   try { S.unread = new Set(JSON.parse(A.unread())); } catch (e) { S.unread = new Set(); }
 }
 function meta(id) { return S.index.topics.find((t) => t.id === id); }
@@ -94,10 +95,9 @@ function blockAt(t, page, id) {
 }
 // Bir sayfadaki bütün bloklar (alt başlık içleri dahil): fn(b, id, sec)
 function eachBlock(t, fn) {
-  t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => {
-    const id = topId(t, si, bi); fn(b, id, sec, si);
-    if (b.type === 'fold') (b.blocks || []).forEach((c, j) => fn(c, subId(id, j), sec, si, b));
-  }));
+  // İç içe alt başlıklar (alt başlık içinde alt başlık) dahil her derinlik
+  const walk = (b, id, sec, si, par) => { fn(b, id, sec, si, par); if (b.type === 'fold') (b.blocks || []).forEach((c, j) => walk(c, subId(id, j), sec, si, b)); };
+  t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => walk(b, topId(t, si, bi), sec, si, null)));
 }
 function readSet(id) { return new Set(pref('read_' + id, [])); }
 function markRead(id, key) { const s = readSet(id); s.add(key); setPref('read_' + id, [...s]); }
@@ -159,29 +159,79 @@ function topicRow(m) {
     (r ? '<span class="chev">' + icon('chev') + '</span>' : '<span class="small muted">yakında</span>') + '</div>';
 }
 
+function homeHeader() {
+  return '<div class="top mast"><h1 class="brand"><img src="logo.svg" alt=""><span class="wordmark">İvedilikle</span></h1>' +
+    '<button class="icon" data-act="search" aria-label="Ara">' + icon('search') + '</button>' +
+    '<button class="icon" data-act="settings" aria-label="Ayarlar">' + icon('gear') + '</button></div>';
+}
+// Günün seçkisi: tarih + "başka" sayacıyla konu ve kutu seçer (her gün değişir, aynı gün sabit kalır)
+const dayNo = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
+function dailyPick(kind) {
+  const off = pref('off_' + kind, 0), ms = S.index.topics.filter((m) => (m.kind || 'topic') === 'topic' && ready(m));
+  if (!ms.length) return null;
+  let seed = (dayNo() * 7919 + off * 104729 + (kind === 'exam' ? 0 : 31337)) >>> 0;
+  for (let k = 0; k < 25; k++) {
+    const m = ms[(seed + k * 7741) % ms.length], t = topic(m.id); if (!t) continue;
+    const items = [];
+    eachBlock(t, (b, id, sec, si) => {
+      if (b.type === 'callout' && b.kind === kind) (b.items && b.items.length ? b.items : [b.text]).forEach((x) => { if (x) items.push({ x, page: pageOf(t, si), bi: id }); });
+    });
+    if (items.length) { const it = items[(seed >>> 3) % items.length]; return { m, text: it.x, page: it.page, bi: it.bi }; }
+  }
+  return null;
+}
+function examCard() {
+  const p = dailyPick('exam'); if (!p) return '';
+  const plain = p.text.replace(/\*\*/g, ''), ci = plain.indexOf(': ');
+  const cloze = ci > 2 && ci < 70;
+  const q = cloze ? plain.slice(0, ci) + ' nedir?' : 'Bu konuda sınavda en çok sorulan nokta ne? Önce düşün, sonra aç.';
+  const a = cloze ? plain.slice(ci + 2) : plain;
+  return '<div class="sech"><span>Sınavda çıkar</span><i></i><button class="btn ghost" data-act="more" data-k="exam">Başka ↻</button></div>' +
+    '<div class="card hq"><div class="small muted">Günün sorusu · ' + esc(p.m.title) + '</div><div class="qq">' + rich(q, '') + '</div>' +
+    '<button class="btn tonal full" data-reveal>Cevabı göster</button><div class="qa" style="display:none"><div>' + rich(cloze ? a : p.text, '') + '</div>' +
+    '<button class="btn ghost" data-goto="' + esc(p.m.id) + '" data-page="' + p.page + '" data-block="' + p.bi + '">Konuda aç ›</button></div></div>';
+}
+function interestingCard() {
+  const p = dailyPick('interesting'); if (!p) return '';
+  return '<div class="sech"><span>Bu bilgi enteresan</span><i></i><button class="btn ghost" data-act="more" data-k="interesting">Başka ↻</button></div>' +
+    '<div class="card hi tap" data-goto="' + esc(p.m.id) + '" data-page="' + p.page + '" data-block="' + p.bi + '"><div class="hiq">' + rich(p.text, '') + '</div>' +
+    '<div class="small" style="color:var(--primary);margin-top:8px;font-weight:600">' + esc(p.m.title) + ' ›</div></div>';
+}
+function taptazeStrip() {
+  const t = taptaze(), items = tzSorted(t).slice(0, 8);
+  if (!items.length) return '';
+  const today = new Date().toISOString().slice(0, 10);
+  return '<div class="sech"><span>Taptaze</span><i></i><button class="btn ghost" data-act="taptaze">Tümü ›</button></div><div class="strip">' +
+    items.map((it, k) => '<div class="scard" data-act="taptaze">' +
+      '<div class="small muted">' + (it.date > today ? '<b class="soon">YAKINDA</b> ' : k < 3 ? '<b class="fresh">YENİ</b> ' : '') + esc(it.date) + ' · ' + esc(it.source || '') + '</div>' +
+      '<div class="st">' + esc(it.title) + '</div>' + (it.summary ? '<div class="small ss">' + rich(it.summary, '') + '</div>' : '') + '</div>').join('') + '</div>';
+}
 function vHome() {
   const idx = S.index;
-  let h = header('<span class="logo-row"><img src="logo.svg" alt="">İvedilikle</span>', 'İçerik: ' + idx.updatedAt);
-  h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Tüm konularda ve ilaçlarda ara</span></div>';
+  let h = homeHeader();
+  h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Konu, ilaç, bulgu, görsel ara</span></div>';
   h += updateBanner();
+  const cnt = (k) => idx.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
+  h += '<div class="tiles">' +
+    '<button class="tile" data-tab="topics"><span class="ti">' + icon('book') + '</span><b>Konular</b><span>' + cnt('topic') + '</span></button>' +
+    '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + '</span></button>' +
+    '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + '</span></button>' +
+    '<button class="tile" data-act="galeri"><span class="ti">' + icon('image') + '</span><b>Galeri</b><span id="imgcnt">' + (S.allImgs ? S.allImgs.length : 'görseller') + '</span></button></div>';
   const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
   if (ready(lm)) {
     const t = topic(lastId);
     if (t) {
       const pages = pagesOf(t), p = Math.min(pref('sec_' + lastId, 0), pages.length - 1), rd = readSet(lastId).size;
-      h += '<div class="card tap" data-open="' + esc(lastId) + '"><div class="label">Kaldığın yer</div>' +
-        '<div style="font-size:1.2rem;font-weight:600;margin-top:4px">' + esc(lm.title) + '</div>' +
-        '<div class="muted small">Bölüm ' + (p + 1) + '/' + pages.length + ': ' + esc(pages[p].title) + '</div>' +
-        '<div class="progress"><div style="width:' + Math.round(100 * Math.min(1, rd / pages.length)) + '%"></div></div>' +
-        '<button class="btn full" data-open="' + esc(lastId) + '">Devam et</button></div>';
+      h += '<div class="card tap cont" data-open="' + esc(lastId) + '"><div class="grow"><div class="label">Kaldığın yerden devam et</div>' +
+        '<div class="ct">' + esc(lm.title) + '</div>' +
+        '<div class="small muted">Bölüm ' + (p + 1) + '/' + pages.length + ': ' + esc(pages[p].title) + '</div>' +
+        '<div class="progress"><div style="width:' + Math.round(100 * Math.min(1, rd / pages.length)) + '%"></div></div></div>' +
+        '<span class="go">' + icon('chev') + '</span></div>';
     }
   }
-  const cnt = (k) => idx.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
-  h += '<div class="tiles">' +
-    '<button class="tile" data-tab="topics"><span class="ti">' + icon('book') + '</span><b>Konular</b><span>' + cnt('topic') + ' konu</span></button>' +
-    '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + ' ilaç</span></button>' +
-    '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + ' araç</span></button></div>';
-  h += taptazeCard(3);
+  h += taptazeStrip();
+  h += examCard();
+  h += interestingCard();
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
 }
@@ -513,7 +563,40 @@ function chapterImages(chId) {
   });
   return out;
 }
+function allImages() {
+  if (S.allImgs) return S.allImgs;
+  const out = [];
+  S.index.chapters.slice().sort((a, b) => ((a.kind === 'drug') - (b.kind === 'drug')) || a.no - b.no).forEach((ch) => {
+    chapterImages(ch.id).forEach((x) => { x.ch = ch.title; x.f = fold([x.b.title, x.b.caption, x.m.title, ch.title].join(' ').replace(/\*\*/g, '')); out.push(x); });
+  });
+  return (S.allImgs = out);
+}
+function vGalleryAll() {
+  return bar('Galeri') + '<div class="searchbox">' + icon('search') + '<input id="gq" type="text" enterkeyhint="search" autocomplete="off" placeholder="Görsellerde ara: EF, B çizgisi, FAST…" value="' + esc(S.gq || '') + '">' +
+    '<button class="icon" data-act="cleargq" style="width:36px;height:36px' + (S.gq ? '' : ';display:none') + '">' + icon('close') + '</button></div><div id="gres"></div>';
+}
+function renderGallery() {
+  const q = (S.gq || '').trim(), terms = fold(q).split(/\s+/).filter(Boolean);
+  // Kısa terimler (EF, KY, B) önce tam kelime aranır; sonuç yoksa kelime başı eşleşmesine düşülür.
+  const rx = (whole) => terms.map((w) => new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + (whole && w.length <= 3 ? '([^a-z0-9]|$)' : '')));
+  const pick = (res) => allImages().filter((x) => res.every((r) => r.test(x.f)));
+  let list = pick(rx(true)); if (!list.length && terms.length) list = pick(rx(false));
+  const cb = $('[data-act=cleargq]'); if (cb) cb.style.display = q ? '' : 'none';
+  G = [];
+  let h = '<div class="small muted" style="margin:2px 20px 6px">' + (q ? list.length + ' görsel bulundu' : list.length + ' görsel · dokun, büyüt, kaydır, konuya geç') + '</div>';
+  let last = null;
+  list.forEach((x) => {
+    const grp = q ? '' : x.ch;
+    if (last === null || grp !== last) { if (last !== null) h += '</div>'; h += (grp ? '<div class="h2">' + esc(grp) + '</div>' : '') + '<div class="ggrid">'; last = grp; }
+    const n = G.length; G.push({ b: x.b, go: { id: x.m.id, page: x.page, block: x.bi }, topic: x.m.title });
+    h += '<div class="gcell" data-zoom="' + n + '"><img loading="lazy" src="' + esc(imgSrc(x.b)) + '" alt=""><div>' + rich(x.b.title || x.b.caption || '', terms[0] || '') + '<span class="gtp">' + esc(x.m.title) + '</span></div></div>';
+  });
+  if (last !== null) h += '</div>';
+  if (!list.length) h += '<div class="empty">' + (q ? '"' + esc(q) + '" ile eşleşen görsel yok.' : 'Henüz görsel yok.') + '</div>';
+  $('#gres').innerHTML = h;
+}
 function vGallery(c) {
+  if (!c.ch) return vGalleryAll();
   const ch = chapter(c.ch), list = chapterImages(c.ch);
   let h = bar((ch ? ch.title : '') + ': görseller');
   G = [];
@@ -671,6 +754,12 @@ function render(fresh) {
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
+  if (c.v === 'gallery' && !c.ch) {
+    renderGallery();
+    const q = $('#gq');
+    q.addEventListener('input', () => { S.gq = q.value; renderGallery(); });
+  }
+  if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; }, 400);
   if (c.v === 'search') {
     renderResults();
     const q = $('#q'); if (fresh) setTimeout(() => q.focus(), 50);
@@ -735,6 +824,9 @@ document.addEventListener('click', (ev) => {
     case 'search': return go({ v: 'search' });
     case 'settings': return go({ v: 'settings' });
     case 'taptaze': return go({ v: 'taptaze' });
+    case 'galeri': return go({ v: 'gallery' });
+    case 'more': setPref('off_' + d.k, pref('off_' + d.k, 0) + 1); return render(false);
+    case 'cleargq': S.gq = ''; $('#gq').value = ''; return renderGallery();
     case 'back': return back();
     case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
     case 'sync': return doSync();

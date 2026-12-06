@@ -1,6 +1,6 @@
 {
- "versionCode": 10,
- "versionName": "1.5.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.5.0.apk",
- "notes": "Açılır alt başlıklar: Kardiyak POCUS'ta 11 numaralı alt başlık aynı sayfada dokununca açılır. Yeni Yanıltır / Yanıtlar kutuları."
+ "versionCode": 11,
+ "versionName": "1.6.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.6.0.apk",
+ "notes": "Yeni ana sayfa: Taptaze şeridi, günün Sınavda çıkar sorusu, Bu bilgi enteresan. Galeri: tüm görseller aranabilir. Yeni İvedilikle yazısı."
 }
