@@ -2,17 +2,20 @@
  "id": "subaraknoid-kanama",
  "title": "Subaraknoid kanama",
  "chapter": "noroloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AHA/ASA 2023 anevrizmal SAK kılavuzu + Ottawa SAK kuralı",
+ "mainGuideline": "AHA/ASA 2023 aSAK + NCS 2023 + NCS 2020 serebral ödem",
  "summary": [
   "Ani başlayan, saniyeler içinde en şiddetli hale gelen ('gök gürültüsü') baş ağrısı SAK aksi kanıtlanana kadar.",
-  "Başlangıçtan sonraki 6 saat içinde modern BT ile çekilen ve deneyimli radyoloğun yorumladığı kontrastsız BT normalse SAK büyük ölçüde dışlanır.",
-  "6 saatten sonra normal BT: lomber ponksiyon (ksantokromi, eritrosit) veya BT anjiyo.",
-  "Anevrizma güvenceye alınana kadar yeniden kanamayı önle: ağrı kontrolü, tansiyon kontrolü (sistolik < 160 yaygın hedef [T]), antikoagülan geri döndürme.",
-  "Nimodipin 60 mg PO 4 saatte bir, 21 gün (vazospazmda iyi sonuç)."
+  "İlk 6 saatte kaliteli BT ve deneyimli yorum normalse SAK büyük ölçüde dışlanır; sonrasında LP ya da BT anjiyo.",
+  "Hunt-Hess ve WFNS klinik ağırlığı ve prognozu, (modifiye) Fisher BT'deki kan miktarına göre vazospazm riskini gösterir.",
+  "BT'de SAK varsa aynı seansta BT anjiyo; BT anjiyo negatif ama şüphe sürüyorsa DSA (Sınıf 1). Anevrizma ideal olarak 24 saat içinde kapatılır.",
+  "Nimodipin 60 mg PO/NG 4 saatte bir, 21 gün: anevrizmal SAK'ı olan her hastaya, derece ve Fisher'dan bağımsız.",
+  "Kan basıncı: kısa etkili titre edilebilir ilaçla (nikardipin, labetalol, klevidipin) aşırı yükseklik ve düşüklükten kaçın; nitrat ve nitroprusid kullanma.",
+  "Rutin antiödem, steroid, nöbet profilaksisi ve traneksamik asit yok. Nöbet olursa levetirasetam; fenitoin değil.",
+  "Aşağıdaki alt başlıklara dokun: aynı sayfada açılır."
  ],
  "sections": [
   {
@@ -65,7 +68,7 @@
        "level": "high"
       }
      ],
-     "note": "Yalnız ≥ 15 yaş, bilinci açık, 1 saat içinde zirveye ulaşan yeni şiddetli travmatik olmayan baş ağrısında uygulanır. Yeni nörolojik defisit, önceki anevrizma veya SAK, beyin tümörü, tekrarlayan benzer ağrılarda kullanılmaz."
+     "note": "Yalnız ≥ 15 yaş, bilinci açık, 1 saat içinde zirveye ulaşan yeni şiddetli travmatik olmayan baş ağrısında uygulanır. Yeni nörolojik defisit, önceki anevrizma veya SAK, beyin tümörü, tekrarlayan benzer ağrılarda kullanılmaz. AHA 2023: kullanımı makul olabilir (2b)."
     },
     {
      "type": "flow",
@@ -82,14 +85,14 @@
       {
        "kind": "decision",
        "text": "BT'de SAK var mı?",
-       "yes": "BT anjiyo, nöroşirürji",
+       "yes": "Aynı seansta BT anjiyo, nöroşirürji / girişimsel nöroradyoloji",
        "no": "Başlangıçtan bu yana ≤ 6 saat mi?"
       },
       {
        "kind": "decision",
-       "text": "≤ 6 saat ve kaliteli BT, deneyimli yorum?",
-       "yes": "SAK büyük ölçüde dışlandı; diğer nedenleri düşün (RCVS, diseksiyon, SVT, apopleksi)",
-       "no": "LP (ağrıdan ≥ 12 saat sonra ksantokromi) veya BT anjiyo"
+       "text": "≤ 6 saat, kaliteli BT, deneyimli yorum, yeni defisit yok?",
+       "yes": "SAK büyük ölçüde dışlandı (2a); diğer nedenleri düşün (RCVS, diseksiyon, SVT, apopleksi)",
+       "no": "LP (ağrıdan ≥ 12 saat sonra ksantokromi) veya BT anjiyo (Sınıf 1: BT negatifse LP)"
       },
       {
        "kind": "end",
@@ -105,77 +108,831 @@
    ]
   },
   {
-   "key": "siddet",
-   "title": "Şiddet ölçekleri",
-   "minutes": 2,
+   "key": "alt",
+   "title": "Alt başlıklar",
+   "minutes": 25,
    "blocks": [
     {
-     "type": "table",
-     "headers": [
-      "Derece",
-      "Hunt-Hess",
-      "WFNS (GKS ve motor defisit)"
+     "type": "fold",
+     "title": "Hunt-Hess ve WFNS ölçekleri",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "**Ne için kullanılır?** Hunt ve Hess 1968'de bu ölçeği **ameliyat riskini ve ameliyat zamanını** belirlemek için yayımladı: düşük derecedeki hastalar erken ameliyattan yarar görüyor, yüksek derecedekilerde risk çok artıyordu. Bugün başvurudaki **klinik ağırlığı ve prognozu** tahmin etmek, ekipler arası ortak dil oluşturmak ve hastanın ailesiyle konuşmak için kullanılır. AHA 2023: başlangıç ağırlığını belirlemek ve sonucu öngörmek için Hunt-Hess veya WFNS kullan (Sınıf 1, B-NR).",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Derece",
+        "Hunt-Hess klinik tablo",
+        "Orijinal seride ölüm (1968) [T]"
+       ],
+       "rows": [
+        [
+         "I",
+         "Asemptomatik ya da hafif baş ağrısı, hafif ense sertliği",
+         "yaklaşık %11"
+        ],
+        [
+         "II",
+         "Orta-şiddetli baş ağrısı, ense sertliği; kraniyal sinir felci (örneğin 3. sinir) dışında defisit yok",
+         "yaklaşık %26"
+        ],
+        [
+         "III",
+         "Uykuya meyil, konfüzyon ya da hafif fokal defisit",
+         "yaklaşık %37"
+        ],
+        [
+         "IV",
+         "Stupor, orta-ağır hemiparezi, erken deserebrasyon, vejetatif bozukluk",
+         "yaklaşık %71"
+        ],
+        [
+         "V",
+         "Derin koma, deserebre postür, ölmekte olan görünüm",
+         "yaklaşık %100"
+        ]
+       ],
+       "refs": [
+        "hunthess"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Ek kural:** ağır sistemik hastalık (hipertansiyon, diyabet, ağır ateroskleroz, KOAH) ya da anjiyografide ağır vazospazm varsa bir derece yukarı alınır. Bugünkü tedaviyle ölüm oranları orijinal seriden çok daha düşük; yüzdeleri tarihsel bilgi olarak oku.",
+       "refs": [
+        "hunthess"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "WFNS",
+        "GKS",
+        "Motor defisit"
+       ],
+       "rows": [
+        [
+         "I",
+         "15",
+         "Yok"
+        ],
+        [
+         "II",
+         "13-14",
+         "Yok"
+        ],
+        [
+         "III",
+         "13-14",
+         "Var"
+        ],
+        [
+         "IV",
+         "7-12",
+         "Var ya da yok"
+        ],
+        [
+         "V",
+         "3-6",
+         "Var ya da yok"
+        ]
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Hangisi?** WFNS GKS'ye dayandığı için gözlemciler arası uyumu daha yüksek; Hunt-Hess 'uykuya meyil', 'stupor' gibi öznel ifadeler içerir. Pratikte ikisi birlikte yazılır. **I-III iyi derece, IV-V kötü derece** sayılır.",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Dereceyi resüsitasyondan önce ya da nöbet sonrası, sedasyonda veya akut hidrosefali varken verip karar kilitlemek: EVD sonrası birçok kötü derece hasta belirgin düzelir.",
+        "Hunt-Hess'i yalnız GKS'ye bakarak vermek: ölçek GKS ile tanımlanmamıştır.",
+        "Kötü derece = tedavi yok sanmak: IV-V hastaların önemli bölümü EVD ve erken anevrizma tedavisiyle bağımsız yaşama döner."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Başvuruda, resüsitasyon ve gerekirse EVD sonrası dereceyi ayrı ayrı yaz; prognoz için resüsitasyon sonrası daha değerlidir.",
+        "Hunt-Hess klinik ağırlığı ve sonucu, Fisher ise BT'deki kanla vazospazm riskini anlatır: biri hastaya, diğeri filme bakar."
+       ]
+      }
      ],
-     "rows": [
-      [
-       "1",
-       "Asemptomatik veya hafif baş ağrısı",
-       "GKS 15"
-      ],
-      [
-       "2",
-       "Orta-şiddetli baş ağrısı, ense sertliği, kraniyal sinir felci dışında defisit yok",
-       "GKS 13-14, defisit yok"
-      ],
-      [
-       "3",
-       "Uykuya meyil, konfüzyon, hafif fokal defisit",
-       "GKS 13-14, defisit var"
-      ],
-      [
-       "4",
-       "Stupor, orta-ağır hemiparezi",
-       "GKS 7-12"
-      ],
-      [
-       "5",
-       "Koma, deserebre postür",
-       "GKS 3-6"
-      ]
-     ],
-     "refs": [
-      "sah23"
-     ]
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Klinik ağırlık ve prognoz"
     },
     {
-     "type": "p",
-     "text": "Modifiye Fisher skoru BT'deki kan miktarına göre vazospazm riskini öngörür.",
-     "refs": [
-      "sah23"
-     ]
-    }
-   ]
-  },
-  {
-   "key": "tedavi",
-   "title": "Acil tedavi",
-   "minutes": 3,
-   "blocks": [
-    {
-     "type": "list",
-     "items": [
-      "Havayolu: GKS ≤ 8 veya korunamayan havayolu; entübasyonda tansiyon artışını önle.",
-      "Tansiyon: anevrizma güvenceye alınana kadar yüksek KB'yi titrasyonla düşür (sistolik < 160 yaygın [T]); hipotansiyondan kaçın.",
-      "Nimodipin 60 mg PO/NG 4 saatte bir 21 gün; hipotansiyonda 30 mg 2 saatte bir.",
-      "Antikoagülan ve antiagregan geri döndür. Traneksamik asit rutin önerilmez (ULTRA çalışmasında sonuç değişmedi).",
-      "Nöbet profilaksisi rutin değil; nöbet olursa tedavi et. Akut hidrosefali: eksternal ventriküler drenaj.",
-      "Anevrizmanın erken (ideal 24 saat içinde) endovasküler veya cerrahi tedavisi."
+     "type": "fold",
+     "title": "Fisher ve modifiye Fisher ölçekleri",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/noro/sak-bt-anatomi.svg",
+       "title": "BT'de SAK: nereye bakılır",
+       "caption": "Suprasellar sisterna düzeyinde aksiyel BT şeması: kan, sisternaları ve fissürleri doldurdukça vazospazm riski artar.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/sak-fisher.svg",
+       "title": "Fisher ölçeği",
+       "caption": "Fisher 1-4. En yüksek vazospazm riski derece 3'te (kalın pıhtı); derece 4'te (ICH/IVH, ince ya da hiç SAK) risk daha düşüktür.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/sak-modifiye-fisher.svg",
+       "title": "Modifiye Fisher ölçeği",
+       "caption": "Modifiye Fisher 0-4: kalınlık ve ventrikül içi kan birlikte değerlendirilir; derece arttıkça semptomatik vazospazm riski artar.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "**Ne için kullanılır?** Fisher ölçeği (1980) ilk BT'deki kanın miktarı ve dağılımına göre **anjiyografik ve semptomatik vazospazm** (bugünkü adıyla gecikmiş serebral iskemi, DCI) riskini öngörmek için geliştirildi. Klinik ağırlığı göstermez. Yüksek riskli hastada daha sık nörolojik muayene, transkraniyal Doppler ya da BT anjiyo/perfüzyon ile yakın izlem planlanır.",
+       "refs": [
+        "fisher80"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Fisher",
+        "BT bulgusu",
+        "Vazospazm riski"
+       ],
+       "rows": [
+        [
+         "1",
+         "Kan görülmüyor",
+         "Düşük"
+        ],
+        [
+         "2",
+         "Yaygın ince tabaka (dikey kalınlık < 1 mm)",
+         "Düşük"
+        ],
+        [
+         "3",
+         "Lokal pıhtı ve/veya kalın tabaka (≥ 1 mm)",
+         "En yüksek (orijinal seride ağır spazm büyük çoğunlukta)"
+        ],
+        [
+         "4",
+         "Parankim içi (ICH) ya da ventrikül içi (IVH) kan; SAK yok ya da ince",
+         "Düşük-orta"
+        ]
+       ],
+       "refs": [
+        "fisher80"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Orijinal ölçeğin sorunları:** 1 mm eşiği 1970'lerin tarayıcılarına göreydi; derece 4'te riskin düşük görünmesi sezgiye aykırıdır ve IVH tek başına bağımsız risk etkenidir. Bu yüzden **modifiye Fisher** (Frontera 2006) kalınlık ile IVH'yi ayrı değerlendirir.",
+       "refs": [
+        "mfisher"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Modifiye Fisher",
+        "BT bulgusu",
+        "Semptomatik vazospazm"
+       ],
+       "rows": [
+        [
+         "0",
+         "SAK ve IVH yok",
+         "yaklaşık %0"
+        ],
+        [
+         "1",
+         "İnce SAK, IVH yok",
+         "yaklaşık %24"
+        ],
+        [
+         "2",
+         "İnce SAK, IVH var",
+         "yaklaşık %33"
+        ],
+        [
+         "3",
+         "Kalın SAK, IVH yok",
+         "yaklaşık %33"
+        ],
+        [
+         "4",
+         "Kalın SAK, IVH var",
+         "yaklaşık %40"
+        ]
+       ],
+       "refs": [
+        "mfisher"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "'Kalın' = en az bir sisterna ya da fissürü **tamamen dolduran** kan. Riskin artışı doğrusaldır; bu yüzden güncel uygulamada modifiye Fisher tercih edilir. Vazospazm en sık 3-14. günler arasındadır, zirvesi 7. gün civarı.",
+       "refs": [
+        "mfisher"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Fisher 4'ü 'en ağır' sanmak: orijinal ölçekte en yüksek vazospazm riski derece 3'tedir.",
+        "Geç çekilmiş BT ile derecelendirmek: kan günler içinde yıkanır ve derece düşük çıkar. İlk BT'yi kullan.",
+        "Perimezensefalik ince kanı (anevrizma dışı) yüksek riskli SAK gibi yönetmek: bu desende vazospazm ve yeniden kanama nadirdir."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Raporda sor ya da kendin bak: suprasellar sisterna, Sylvian fissürler, interhemisferik fissür, ambiyens sisterna dolu mu? Oksipital boynuzlarda kan seviyesi var mı?",
+        "Modifiye Fisher 3-4 hastada nimodipin dozunun aksamaması ve yakın nörolojik izlem en kritik iştir."
+       ]
+      }
      ],
-     "refs": [
-      "sah23"
-     ]
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Vazospazm riski; görselli"
+    },
+    {
+     "type": "fold",
+     "title": "Görüntüleme: BT, BT anjiyo ve DSA",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Soru",
+        "Yanıt"
+       ],
+       "rows": [
+        [
+         "BT'de SAK varsa BT anjiyo her hastaya çekilmeli mi?",
+         "Evet. Kaynağı (anevrizma, AVM, diseksiyon) gösterir, tedavi yöntemini (koil mi klips mi) planlatır, aynı seansta birkaç dakikada çekilir. Kötü derece hastada bile ilk damar görüntülemesidir."
+        ],
+        [
+         "Ne zaman?",
+         "Kontrastsız BT SAK gösterir göstermez, hasta masadan kalkmadan. Böbrek işlevi için beklemeye gerek yoktur."
+        ],
+        [
+         "BT normal, gök gürültüsü baş ağrısı: BT anjiyo gerekli mi?",
+         "İlk 6 saatte kaliteli ve normal BT'de rutin değil. 6 saatten sonra BT normalse LP ya da BT anjiyo. BT anjiyo diseksiyon ve RCVS gibi başka nedenleri de gösterir; ama toplumda %2-3 oranında rastlantısal anevrizma vardır ve gereksiz DSA ve girişime yol açabilir."
+        ],
+        [
+         "DSA ne zaman?",
+         "BT anjiyo negatif ya da şüpheli ama klinik şüphe yüksekse (Sınıf 1, B-NR). Anevrizma gösterildiyse tedavi seçimine yardım için (2a). Genellikle endovasküler tedaviyle aynı seansta, anevrizmayı 24 saat içinde kapatacak şekilde."
+        ],
+        [
+         "İlk DSA da negatifse?",
+         "Yaygın (perimezensefalik olmayan) desende 1-2 hafta sonra DSA tekrarlanır [T]; ilk görüntülemede spazm, pıhtı ya da küçük boyut anevrizmayı gizlemiş olabilir. Tipik perimezensefalik desende kaliteli BT anjiyo ya da tek DSA çoğu zaman yeterlidir."
+        ]
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**BT anjiyoda görülmeyip DSA'da görülen anevrizma olur mu? Evet.** BT anjiyonun duyarlılığı 3 mm'den büyük anevrizmada çok yüksektir, ama şu durumlarda kaçabilir: **< 3 mm küçük anevrizma**, kafa tabanı kemiğine komşu anevrizma (oftalmik, paraklinoid, kavernöz ICA), iç karotis dorsal duvarındaki **blister anevrizma**, **tromboze anevrizma**, vazospazmla daralmış damar, ayrıca küçük AVM ve dural AV fistül. 3 boyutlu rotasyonel DSA altın standarttır.",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "BT anjiyo 'temiz' diye anevrizma yok demek: yaygın desende SAK + negatif BT anjiyo = DSA.",
+        "Perimezensefalik deseni anevrizmasız sanıp damar görüntülemesi yapmamak: baziler tepe ve posterior dolaşım anevrizması aynı deseni verebilir.",
+        "Kontrast nefropatisi kaygısıyla BT anjiyoyu geciktirmek."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "BT anjiyo istemini kontrastsız BT'yle birlikte 'SAK varsa devam' notuyla ver; hasta masadan inmeden çekilsin.",
+        "Anevrizma görüldüyse görüntüleri merkezle hemen paylaş; transfer kararını DSA'yı beklemeden ver."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hangi hastaya, ne zaman; BT anjiyo-negatif anevrizma"
+    },
+    {
+     "type": "fold",
+     "title": "Kan basıncı kontrolü",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "**Amaç:** anevrizma kapatılana kadar yeniden kanamayı (ilk 24 saatte en yüksek, çoğu ilk 6 saatte) azaltmak, ama beyin perfüzyonunu korumak. **AHA 2023 belirli bir hedef vermiyor:** sık ölçüm ve kısa etkili, titre edilebilir ilaçla ağır hipertansiyon, hipotansiyon ve dalgalanmadan kaçın (Sınıf 1, C-EO). Destek metninde KB yaklaşık 180-200 mmHg'yi aşıyorsa kademeli düşürme ve OAB < 65 mmHg'den kaçınma önerilir. NCS 2023 de kanıt yetersiz diyerek hedef önermez.",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Dönem",
+        "Yaygın hedef"
+       ],
+       "rows": [
+        [
+         "Anevrizma kapatılmadan önce",
+         "SKB < 160 mmHg (AHA 2012'nin önerisiydi; yaygın kurum uygulaması) [T]. OAB ≥ 65 mmHg. Ani düşüşten kaçın."
+        ],
+        [
+         "Anevrizma kapatıldıktan sonra",
+         "Daha serbest (çoğu merkez SKB < 180-220 mmHg) [T]; hipotansiyondan kesin kaçın."
+        ],
+        [
+         "Semptomatik vazospazm/DCI",
+         "Kontrollü KB yükseltme (indüklenmiş hipertansiyon), öglisemi ve övolemi; profilaktik hipertansiyon ve hipervolemi yok (zararlı)."
+        ]
+       ],
+       "refs": [
+        "sah23",
+        "ncssah23"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "İlaç",
+        "Doz",
+        "Not"
+       ],
+       "rows": [
+        [
+         "Nikardipin IV",
+         "5 mg/saat; 5-15 dk'da bir 2,5 mg/saat artır, en çok 15 mg/saat",
+         "Titrasyonu kolay; Türkiye'de bulunabilirliği sınırlı [T]. (NCS 2023'ün 'önerilmez' dediği, vazospazmı önlemek için profilaktik IV nikardipindir, KB kontrolü değil.)"
+        ],
+        [
+         "Labetalol IV",
+         "10-20 mg 1-2 dk'da; 10 dk'da bir tekrar (toplam en çok 300 mg) ya da 0,5-2 mg/dk infüzyon",
+         "Bradikardi, astım, akut kalp yetmezliğinde dikkat."
+        ],
+        [
+         "Klevidipin IV",
+         "1-2 mg/saat; 90 sn'de bir iki katına, en çok 32 mg/saat",
+         "Çok kısa etkili; ülkede bulunmayabilir."
+        ],
+        [
+         "Esmolol IV",
+         "500 mcg/kg yükleme, 50-300 mcg/kg/dk",
+         "Taşikardik hastada seçenek."
+        ],
+        [
+         "Urapidil IV [T]",
+         "10-25 mg bolus, sonra 5-40 mg/saat",
+         "Türkiye'de sık kullanılan seçenek; serebral damarları belirgin genişletmez."
+        ]
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "warning",
+       "text": "**Nitrogliserin ve nitroprusid kullanılmaz:** serebral venöz ve arteriyel vazodilatasyonla serebral kan hacmini ve kafa içi basıncını artırır, KB'yi öngörülemez biçimde düşürür; nitroprusidde ayrıca siyanür riski var. Kılavuzlarda mutlak kontrendikasyon olarak yazılmaz ama nöroloji pratiğinde kaçınılır. **Hidralazin** de etkisi öngörülemediği için önerilmez. Bazı hastalarda ağrı ve bulantıyı tedavi etmek KB'yi tek başına düşürür.",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "SKB'yi hızla 120'lere indirmek: kötü derece hastada perfüzyon basıncı düşer, iskemi artar.",
+        "Yüksek KB'yi ağrı ve ajitasyona bakmadan ilaçla kovalamak.",
+        "Nimodipinin KB düşürücü etkisini hesaba katmadan ek ilaç başlamak."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Arteriyel kateter tak; dalgalanmayı en iyi o gösterir.",
+        "Önce analjezi (parasetamol, titre fentanil) ve antiemetik; sonra kısa etkili antihipertansif."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hedefler, ajanlar, nitrat neden yok"
+    },
+    {
+     "type": "fold",
+     "title": "Nimodipin",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "**Mekanizma:** nimodipin lipofilik bir dihidropiridin L tipi kalsiyum kanal blokeridir; kan-beyin bariyerini kolay geçer ve serebral damarlarda görece seçicidir. İlginç olarak **anjiyografik vazospazmı belirgin azaltmaz**; yararı nöronlara kalsiyum girişini azaltan nöroprotektif etki, mikrodolaşımın ve kollateral akımın iyileşmesi ve yayılan kortikal depolarizasyonların baskılanmasıyla açıklanır. İngiliz Anevrizma Nimodipin Çalışmasında (BANT, 1989) serebral enfarktüs %33'ten %22'ye, kötü sonuç %33'ten %20'ye indi.",
+       "refs": [
+        "bant"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Konu",
+        "Öneri"
+       ],
+       "rows": [
+        [
+         "Kime?",
+         "**Anevrizmal SAK tanısı alan her hasta**: Hunt-Hess, WFNS ve Fisher derecesinden bağımsız (AHA 2023: erken enteral nimodipin DCI'yi önler ve sonucu iyileştirir; NCS 2023: güçlü öneri). Özellikle modifiye Fisher 3-4 hastada dozun aksamaması kritik."
+        ],
+        [
+         "Ne zaman başla?",
+         "Tanı konur konmaz, en geç 96 saat içinde (çalışmalarda başlangıç penceresi)."
+        ],
+        [
+         "Doz",
+         "60 mg PO ya da NG ile 4 saatte bir, 21 gün."
+        ],
+        [
+         "Hipotansiyon olursa",
+         "30 mg 2 saatte bir (aynı günlük doz, daha küçük dilim). KB düşüşü sürüyorsa doz azaltılır, ama nimodipini kesmek yerine KB'yi desteklemek tercih edilir."
+        ],
+        [
+         "IV nimodipin",
+         "Avrupa ve Türkiye'de var [T]: ilk 2 saat 1 mg/saat (yaklaşık 15 mcg/kg/saat), KB iyi ise 2 mg/saat; < 70 kg ya da dengesiz KB'de 0,5 mg/saat ile başla. Santral yoldan, ışıktan korunarak. Enteral yoldan yararı en iyi kanıtlanmıştır."
+        ],
+        [
+         "Anevrizmasız SAK",
+         "Perimezensefalik ve anjiyografisi negatif hastada yararı gösterilmemiş; çoğu merkez anjiyografi normal çıkınca keser [T]."
+        ]
+       ],
+       "refs": [
+        "sah23",
+        "ncssah23",
+        "bant"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "warning",
+       "text": "Kapsül içindeki sıvıyı **asla IV verme** (ölümcül hipotansiyon ve arrest bildirildi). Enzim indükleyici antiepileptikler (fenitoin, karbamazepin, fenobarbital) nimodipin düzeyini çok düşürür; birlikte kullanılmamalı. Makrolid, azol antifungal ve proteaz inhibitörleri düzeyi artırır, hipotansiyon riski artar.",
+       "refs": [
+        "bant"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Hasta yutamıyor diye nimodipini atlamak: tablet ezilip NG'den verilebilir.",
+        "Nimodipinin vazospazmı 'açtığını' sanmak: yararı anjiyografik spazmı çözmekten değil, iskemiye karşı korumadan gelir.",
+        "Nikardipin ya da başka kalsiyum kanal blokerini nimodipinin yerine koymak: kanıt yok (NCS 2023 IV nikardipine karşı)."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Nimodipin dozlarını acil serviste ilk saatte başlat; ilk doz yatış sürecinde en sık geciken ilaçtır.",
+        "Dozu 30 mg 2 saatte bire bölmek, KB'yi koruyarak tam günlük dozu vermenin en pratik yoludur."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Mekanizma, kime mutlaka, doz"
+    },
+    {
+     "type": "fold",
+     "title": "Antiödem tedavi: ne zaman, hangisi?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "**Rutin antiödem tedavi yok.** SAK'ta kafa içi basınç artışının en sık ve en önemli nedeni **akut hidrosefalidir**; tedavisi osmoterapi değil **EVD**'dir. Erken global beyin ödemi daha çok kötü derece hastada görülür. Kortikosteroid (deksametazon) SAK'taki ödemde yarar göstermedi, hiperglisemi ve enfeksiyonu artırır: verilmez.",
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Ne zaman ver?** Herniasyon bulgusu (yeni pupil asimetrisi, GKS'de ≥ 2 puan düşüş, Cushing yanıtı, postür) ya da monitörde sürekli KİB > 20-22 mmHg. Amaç EVD ya da cerrahiye **köprü** olmaktır.",
+        "**Eşlik eden basamaklar:** baş 30°, boyun düz, ağrı ve sedasyon, normotermi, normokapni (PaCO2 35-40 mmHg; kısa hiperventilasyon yalnız herniasyonda köprü), Na düşüklüğünü önle.",
+        "**NCS 2020:** SAK'ta KİB ya da ödem için hipertonik salini serum Na hedefine göre sürekli infüzyon yerine **semptoma göre bolus** olarak ver (koşullu öneri, çok düşük kanıt). Ne hipertonik salin ne mannitol SAK'ta nörolojik sonucu iyileştirdi.",
+        "AHA 2023: ameliyat sırasında beyin gevşemesi ve ödem için mannitol ya da hipertonik salin etkilidir (2a, B-R)."
+       ],
+       "refs": [
+        "ncsodem20",
+        "sah23"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "",
+        "Mannitol %20",
+        "Hipertonik salin (%3 / %7,5 / %23,4)"
+       ],
+       "rows": [
+        [
+         "Doz",
+         "0,5-1 g/kg IV 15-20 dk'da (= 2,5-5 mL/kg)",
+         "%3: 2,5-5 mL/kg (ya da 250 mL) 10-20 dk'da; %23,4: 30 mL santral yoldan 10-15 dk'da [T]"
+        ],
+        [
+         "Etki",
+         "Ozmotik gradyan + reolojik etki; 15-30 dk'da başlar",
+         "Ozmotik gradyan; KİB düşüşü genellikle daha belirgin ve uzun"
+        ],
+        [
+         "Hacim",
+         "Ozmotik diürez: hipovolemi ve hipotansiyon riski",
+         "Hacim genişletir, OAB ve serebral perfüzyonu destekler"
+        ],
+        [
+         "SAK'a özgü artı/eksi",
+         "Diürez övolemi hedefine ters düşer; DCI riskini artırabilir",
+         "Övolemiyi korur; serebral tuz kaybına bağlı hiponatremiyi de düzeltir"
+        ],
+        [
+         "Böbrek",
+         "AKI %6-12; ozmolar açık ≥ 55 mOsm/kg riskli (NCS)",
+         "Na > 155-160 ve Cl > 110-115 mmol/L'de AKI riski artar"
+        ],
+        [
+         "Diğer riskler",
+         "Rebound ödem (bariyer bozuksa), böbrek yetmezliğinde birikim, kristalleşme (filtreli set)",
+         "Hipernatremi, hiperkloremik asidoz, akciğer ödemi (stunned miyokard), flebit; > %3 için santral yol"
+        ],
+        [
+         "Ne zaman tercih?",
+         "Hipernatremi ya da hacim yükü varsa; santral yol yoksa hızlı köprü",
+         "SAK'ta çoğu nöro-YB'nin ilk tercihi; hipovolemi, hipotansiyon, hiponatremi varsa"
+        ]
+       ],
+       "refs": [
+        "ncsodem20",
+        "kamel11"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Literatür:** Kamel ve ark. (2011) 5 RCT'lik meta-analizinde (karışık beyin hasarı) eşozmolar dozlarda hipertonik salin KİB'yi düşürmede mannitolden daha etkili bulundu, ama örneklem küçüktü ve SAK'a özgü değildi. SAK'ta küçük çalışmalar (Tseng 2003, Bentsen 2006, Al-Rawi 2010) hipertonik salinin KİB'yi düşürdüğünü ve serebral kan akımı ile oksijenlenmeyi artırdığını gösterdi; sonuç iyileşmesi gösterilemedi. Pratik sonuç: SAK'ta ikisi de geçerli köprüdür; övolemiyi korumak önemli olduğu için hipertonik salin genellikle öne çıkar.",
+       "refs": [
+        "kamel11"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "ozmoterapi",
+       "title": "Ozmoterapi dozu (kiloya göre)",
+       "mode": "formula",
+       "inputs": [
+        {
+         "id": "kg",
+         "label": "Kilo",
+         "unit": "kg",
+         "default": 70,
+         "min": 30,
+         "max": 200,
+         "step": 1
+        }
+       ],
+       "outputs": [
+        {
+         "label": "Mannitol %20, 0,5 g/kg",
+         "expr": "kg*0.5*5",
+         "unit": "mL",
+         "decimals": 0
+        },
+        {
+         "label": "Mannitol %20, 1 g/kg",
+         "expr": "kg*1*5",
+         "unit": "mL",
+         "decimals": 0
+        },
+        {
+         "label": "%3 NaCl, 2,5 mL/kg",
+         "expr": "kg*2.5",
+         "unit": "mL",
+         "decimals": 0
+        },
+        {
+         "label": "%3 NaCl, 5 mL/kg",
+         "expr": "kg*5",
+         "unit": "mL",
+         "decimals": 0
+        }
+       ],
+       "note": "Mannitol %20 = 0,2 g/mL. Hipertonik salin ve mannitol dozları kurum protokolüne göre değişir [T]. Na ve ozmolarite 4-6 saatte bir izlenir."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Bilinci kötüleşen SAK hastasında BT'ye bakmadan mannitol başlamak: neden çoğu zaman hidrosefali (EVD) ya da yeniden kanamadır.",
+        "Mannitolü 'profilaktik' saatlik vermek: yararı yok, hipovolemi ve AKI yapar.",
+        "SAK'taki hiponatremiyi sıvı kısıtlayarak düzeltmek: serebral tuz kaybında hacim azalır ve DCI riski artar."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Herniasyon bulgusunda ilk 15 dakika: baş 30°, %3 NaCl 250 mL (ya da mannitol 1 g/kg), kısa süreli PaCO2 30-35, acil BT ve nöroşirürji (EVD).",
+        "Hipertonik salin verirken Na'yı 6 saatte bir izle; üst sınır 155-160 mmol/L."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Rutin mi? Mannitol mü hipertonik salin mi?"
+    },
+    {
+     "type": "fold",
+     "title": "Nöbet ve antiepileptik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Profilaksi rutin değil.** AHA 2023: yeni nöbet geçirene antiepileptik **7 gün** verilir; yüksek riskli hastada (kötü derece, kalın SAK, ICH, MCA anevrizması, hidrosefali, kortikal enfarkt) kısa süreli profilaksi düşünülebilir. **Fenitoinden kaçın**: profilaktik fenitoin daha kötü bilişsel ve fonksiyonel sonuçla ilişkili (Sınıf 3: zarar).",
+        "Bilinci açıklanamayan biçimde kötü olan ya da kötü derece hastada **sürekli EEG** konvülzif olmayan nöbeti yakalar.",
+        "Başvurudaki 'ilk anda' kasılmanın bir kısmı gerçek nöbet değil, ani KİB artışına bağlı postür olabilir."
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "İlaç ve doz"
+       ],
+       "rows": [
+        [
+         "Devam eden nöbet / status (1. basamak)",
+         "Lorazepam 0,1 mg/kg IV (en çok 4 mg, 5 dk sonra tekrar) ya da diazepam 0,15-0,2 mg/kg IV (en çok 10 mg) ya da IV yol yoksa midazolam 10 mg IM (> 40 kg)."
+        ],
+        [
+         "2. basamak (5-20 dk sürerse)",
+         "**Levetirasetam 60 mg/kg IV** (en çok 4500 mg) 10-15 dk'da; ya da valproat 40 mg/kg (en çok 3000 mg); lakozamid 200-400 mg IV alternatif [T]. Fenitoin/fosfenitoin SAK'ta son tercih."
+        ],
+        [
+         "Tek nöbet sonrası (7 gün)",
+         "Levetirasetam 20 mg/kg (yaklaşık 1000-1500 mg) IV yükleme, sonra 500-1000 mg günde iki kez [T]."
+        ],
+        [
+         "Dirençli status",
+         "Entübasyon, midazolam ya da propofol infüzyonu, sürekli EEG."
+        ]
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Fenitoin yüklemek: hem kötü sonuçla ilişkili hem de nimodipin düzeyini düşürür.",
+        "Nöbet sonrası düşük GKS'yi kötü derece SAK sanmak: postiktal dönem geçince yeniden derecelendir."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Levetirasetamın ilaç etkileşimi yok, böbrekten atılır: SAK'ta ilk tercih. Böbrek yetmezliğinde idame dozu azalt.",
+        "Nöbet SAK'ın ilk bulgusu olabilir; açıklanamayan ilk nöbette baş ağrısını mutlaka sor."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kime, hangi ilaç, hangi doz"
+    },
+    {
+     "type": "fold",
+     "title": "Diğer acil medikal tedavi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Analjezi ve antiemetik:** parasetamol, titre fentanil ya da morfin; ondansetron. Ağrı kontrolü KB'yi de düşürür.",
+        "**Antikoagülan geri çevirme (Sınıf 1):** varfarin → 4 faktörlü PCC 25-50 IU/kg + K vitamini 10 mg IV; dabigatran → idarusizumab 5 g; faktör Xa inhibitörü → andeksanet ya da 4F-PCC 50 IU/kg [T]; heparin → protamin.",
+        "**Antiagregan:** rutin trombosit transfüzyonu önerilmez (intraserebral kanamada PATCH zarar gösterdi); acil cerrahi/EVD gerekiyorsa düşünülür [T].",
+        "**Traneksamik asit:** rutin kullanım fonksiyonel sonucu iyileştirmez (Sınıf 3: yarar yok; ULTRA çalışması).",
+        "**Sıvı ve sodyum:** övolemi hedefle (2a); hipervolemi zararlı (3). Hipotonik sıvı verme; hiponatremide sıvı kısıtlama yok, izotonik/hipertonik salin; mineralokortikoid (fludrokortizon) makul (2a).",
+        "**Glukoz ve ateş:** hiper- ve hipoglisemiden kaçın (2a); ateşi düşür.",
+        "**VTE:** hemen mekanik (aralıklı pnömatik kompresyon); farmakolojik profilaksi anevrizma kapatıldıktan sonra (Sınıf 1).",
+        "**Rutin olmayanlar:** statin, IV magnezyum, endotelin antagonisti, profilaktik hemodinamik artırma.",
+        "**Kardiyak:** stunned miyokard (Takotsubo benzeri), derin T negatifliği, QT uzaması ve troponin artışı sık; ekoya bak, hipotansiyonda inotrop gerekebilir."
+       ],
+       "refs": [
+        "sah23",
+        "ncssah23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Ağrı, geri çevirme, sıvı, sodyum, VTE"
+    },
+    {
+     "type": "fold",
+     "title": "Cerrahi ve girişim endikasyonları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Ne yapılır"
+       ],
+       "rows": [
+        [
+         "Rüptüre anevrizma (kurtarılabilir hasta)",
+         "Olabildiğince erken, tercihen **24 saat içinde** kapat ve tamamen oblitere et (Sınıf 1). Merkez yoksa hızla transfer."
+        ],
+        [
+         "Koil mi klips mi?",
+         "İkisine de uygun, iyi dereceli ön dolaşım anevrizmasında koil (1 yıllık sonuç; Sınıf 1, A; ISAT). Arka dolaşımda koil (Sınıf 1). < 40 yaşta klips düşünülebilir (2b); > 70 yaşta üstünlük belirsiz."
+        ],
+        [
+         "Kitle etkili büyük parankim hematomu",
+         "Acil hematom boşaltma (genellikle aynı seansta klips) (Sınıf 1, B-R). Tipik: MCA anevrizması + temporal hematom."
+        ],
+        [
+         "Akut semptomatik hidrosefali",
+         "Acil eksternal ventriküler dren (EVD). Bilinç bozukluğu ve ventrikül genişlemesi varsa gecikmeden."
+        ],
+        [
+         "Dirençli KİB, büyük enfarkt ya da ödem",
+         "Dekompresif kraniyektomi düşünülür."
+        ],
+        [
+         "Geniş boyunlu, füziform ya da blister anevrizma",
+         "Stent destekli koil ya da akım çevirici (2a). Basit sakküler anevrizmada stent/akım çevirici zararlı (3)."
+        ],
+        [
+         "Semptomatik vazospazm, medikal tedaviye dirençli",
+         "İntraarteriyel vazodilatör ya da balon anjiyoplasti (merkeze göre)."
+        ]
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Kötü derece hastayı 'cerrahi aday değil' diye beklemeye almak: EVD ve resüsitasyon sonrası yeniden değerlendir.",
+        "EVD sonrası aşırı BOS boşaltmak: yeniden kanama riskini artırabilir; basınç hedefiyle drene et."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Transferde hastayı nimodipin, KB kontrolü ve geri çevrilmiş antikoagülanla gönder.",
+        "Nöroşirürjiyene Hunt-Hess/WFNS, modifiye Fisher, hidrosefali var/yok ve antikoagülan bilgisini tek cümlede ver."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Anevrizma kapatma, EVD, hematom"
     }
-   ]
+   ],
+   "ozet": true
   },
   {
    "key": "enteresan",
@@ -185,7 +942,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Gök gürültüsü baş ağrısıyla başvuranların yalnız yaklaşık %10'unda SAK çıkar; yine de kaçırılan SAK acil hekimliğinin en pahalı tanı hatalarındandır."
+     "text": "Nimodipin vazospazmı çözdüğü için değil, beyni iskemiye karşı koruduğu için işe yarıyor: BANT'ta anjiyografik spazm değişmedi ama enfarkt ve kötü sonuç azaldı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hunt ve Hess ölçeği aslında bir 'ne zaman ameliyat edelim?' ölçeğiydi; 1960'larda iyi derecede erken, kötü derecede geç ameliyat öneriyordu. Bugün tersine, her derecede erken anevrizma tedavisi hedefleniyor."
     },
     {
      "type": "callout",
@@ -203,10 +965,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Gök gürültüsü = SAK düşün.",
-      "6 saat içinde normal BT: SAK büyük ölçüde dışlanır.",
-      "Nimodipin 60 mg 4 saatte bir.",
-      "Yeniden kanamayı önle: ağrı, KB, antikoagülan."
+      "Gök gürültüsü = SAK düşün; 6 saat içinde normal kaliteli BT büyük ölçüde dışlar.",
+      "SAK varsa aynı seansta BT anjiyo; negatif + şüphe = DSA.",
+      "Hunt-Hess/WFNS = klinik ağırlık; Fisher = vazospazm riski.",
+      "Nimodipin 60 mg 4 saatte bir, 21 gün, herkese.",
+      "Nitrat yok, fenitoin yok, steroid yok, TXA yok.",
+      "Anevrizmayı 24 saat içinde kapat."
      ]
     }
    ]
@@ -220,9 +984,11 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "En sık neden travmadır; spontan SAK'ın en sık nedeni anevrizma rüptürü.",
-      "Vazospazm en sık 3-14. günlerde.",
-      "SAK'ta hiponatremi: serebral tuz kaybı veya SIADH.",
+      "Spontan SAK'ın en sık nedeni anevrizma rüptürü; SAK'ın genel en sık nedeni travma.",
+      "Orijinal Fisher'da en yüksek vazospazm riski derece 3'tedir.",
+      "Vazospazm en sık 3-14. günlerde, zirve yaklaşık 7. gün.",
+      "Nimodipin anjiyografik vazospazmı azaltmaz, sonucu iyileştirir.",
+      "SAK'ta hiponatremi: serebral tuz kaybı (hipovolemik) ya da SIADH; sıvı kısıtlama yapılmaz.",
       "Ksantokromi kanamadan en az 12 saat sonra oluşur."
      ]
     }
@@ -239,7 +1005,8 @@
      "items": [
       "SAK'ta EKG'de derin T negatiflikleri, QT uzaması, troponin yüksekliği olabilir (nörojenik stunned miyokard); bunu ilk tanı AKS sanma.",
       "LP'de giderek azalan eritrosit sayısı travmatik ponksiyonu düşündürür ama SAK'ı kesin dışlamaz.",
-      "Ağrısı opioid veya triptanla geçti diye SAK'ı dışlama."
+      "Ağrısı opioid veya triptanla geçti diye SAK'ı dışlama.",
+      "Acil serviste sıralama: havayolu, KB, analjezi, antikoagülan geri çevirme, nimodipin, BT anjiyo, nöroşirürji. Hepsi ilk 1 saatte."
      ]
     }
    ]
@@ -255,6 +1022,57 @@
      "text": "45 yaşında kadın, spor yaparken ani 'hayatının en şiddetli' baş ağrısı, kusma. GKS 15, ense sertliği var. Başlangıçtan 3 saat sonra çekilen BT normal.",
      "question": "Sonraki adım?",
      "answer": "Ottawa kuralı pozitif. 6 saat içinde kaliteli BT ve deneyimli radyolog yorumu ile SAK büyük ölçüde dışlanır; ense sertliği ve klinik şüphe yüksekse BT anjiyo ile anevrizma ve diseksiyon araştırılabilir."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında erkek, ani baş ağrısı sonrası uykuya meyilli, konfüze; sağ kolda hafif güçsüzlük. GKS 13, KB 196/104. BT'de bazal sisternaları ve sol Sylvian fissürü dolduran kalın kan, temporal boynuzlar genişlemiş, oksipital boynuzlarda kan seviyesi var. Varfarin kullanıyor, INR 2,8.",
+     "question": "Derecelendir ve ilk saatte ne yaparsın?",
+     "answer": "Hunt-Hess III, WFNS III (GKS 13 + defisit), modifiye Fisher 4 (kalın SAK + IVH): vazospazm riski yüksek. Aynı seansta BT anjiyo. 4F-PCC + K vitamini 10 mg IV. Analjezi ve antiemetik, sonra kısa etkili antihipertansif (labetalol ya da nikardipin) ile SKB'yi kademeli olarak yaklaşık 160'ın altına; nitrat verme. Nimodipin 60 mg NG ile başla. Hidrosefali için acil nöroşirürji (EVD). Nöbet profilaksisi rutin değil; olursa levetirasetam. Anevrizmanın 24 saat içinde kapatılması için transfer/girişim planı."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "AHA 2012: anevrizma kapatılana kadar SKB < 160 mmHg makul.",
+     "new": "AHA 2023: belirli hedef yok; sık izlem ve kısa etkili ilaçla ağır hipertansiyon, hipotansiyon ve dalgalanmadan kaçın (1, C-EO).",
+     "refs": [
+      "sah23"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "Kısa süreli antifibrinolitik düşünülebilirdi.",
+     "new": "Rutin traneksamik asit yararsız (3: yarar yok; ULTRA 2021).",
+     "refs": [
+      "sah23"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "Nöbet profilaksisi sık; fenitoin yaygın.",
+     "new": "Rutin profilaksi yok; nöbet geçirene 7 gün; fenitoin zararlı (3).",
+     "refs": [
+      "sah23"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "Hipervolemi-hipertansiyon-hemodilüsyon (triple H) profilaktik.",
+     "new": "Övolemi; profilaktik hipervolemi zararlı (3). Statin ve IV magnezyum rutin değil.",
+     "refs": [
+      "sah23",
+      "ncssah23"
+     ]
     }
    ]
   }
@@ -269,6 +1087,76 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://pubmed.ncbi.nlm.nih.gov/37212182/"
+  },
+  {
+   "id": "ncssah23",
+   "title": "Guidelines for the Neurocritical Care Management of Aneurysmal Subarachnoid Hemorrhage",
+   "authors": "Treggiari MM, et al.",
+   "journal": "Neurocrit Care. 2023",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37202712/"
+  },
+  {
+   "id": "ncsodem20",
+   "title": "Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients",
+   "authors": "Cook AM, et al.",
+   "journal": "Neurocrit Care. 2020;32(3):647-666",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/"
+  },
+  {
+   "id": "hunthess",
+   "title": "Surgical risk as related to time of intervention in the repair of intracranial aneurysms",
+   "authors": "Hunt WE, Hess RM.",
+   "journal": "J Neurosurg. 1968;28(1):14-20",
+   "year": 1968,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/5635959/"
+  },
+  {
+   "id": "fisher80",
+   "title": "Relation of cerebral vasospasm to subarachnoid hemorrhage visualized by computerized tomographic scanning",
+   "authors": "Fisher CM, Kistler JP, Davis JM.",
+   "journal": "Neurosurgery. 1980;6(1):1-9",
+   "year": 1980,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7354892/"
+  },
+  {
+   "id": "mfisher",
+   "title": "Prediction of symptomatic vasospasm after subarachnoid hemorrhage: the modified Fisher scale",
+   "authors": "Frontera JA, et al.",
+   "journal": "Neurosurgery. 2006;59(1):21-27",
+   "year": 2006,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16823296/"
+  },
+  {
+   "id": "bant",
+   "title": "Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial",
+   "authors": "Pickard JD, et al.",
+   "journal": "BMJ. 1989;298(6674):636-642",
+   "year": 1989,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1835889/"
+  },
+  {
+   "id": "kamel11",
+   "title": "Hypertonic saline versus mannitol for the treatment of elevated intracranial pressure: a meta-analysis of randomized clinical trials",
+   "authors": "Kamel H, et al.",
+   "journal": "Crit Care Med. 2011;39(3):554-559",
+   "year": 2011,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21242790/"
   },
   {
    "id": "ottawasah",
@@ -292,13 +1180,13 @@
   },
   {
    "id": "utd",
-   "title": "UpToDate: Aneurysmal subarachnoid hemorrhage: Clinical manifestations and diagnosis",
+   "title": "UpToDate: Aneurysmal subarachnoid hemorrhage: Treatment and prognosis",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=subarachnoid%20hemorrhage%20diagnosis"
+   "url": "https://www.uptodate.com/contents/search?search=aneurysmal%20subarachnoid%20hemorrhage%20treatment"
   }
  ]
 }

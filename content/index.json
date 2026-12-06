@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 47,
+ "contentVersion": 48,
  "updatedAt": "2026-12-06",
  "chapters": [
   {
@@ -1003,9 +1003,9 @@
    "title": "Subaraknoid kanama",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 17,
+   "version": 2,
+   "updatedAt": "2026-12-06",
+   "minutes": 38,
    "summary": "Ani başlayan, saniyeler içinde en şiddetli hale gelen ('gök gürültüsü') baş ağrısı SAK aksi kanıtlanana kadar.",
    "kind": "topic"
   },
@@ -4894,6 +4894,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-06-subaraknoid-kanama-v2",
+   "date": "2026-12-06",
+   "topicId": "subaraknoid-kanama",
+   "title": "Subaraknoid kanama güncellendi",
+   "note": "Genişletildi: Hunt-Hess/WFNS ve Fisher/modifiye Fisher ayrıntılı (3 özgün BT şeması), görüntüleme (BT anjiyo, DSA, BT anjiyo-negatif anevrizma), KB hedef ve ajanlar, nimodipin, antiödem (mannitol-hipertonik salin karşılaştırması), nöbet, cerrahi endikasyonlar; açılır alt başlıklar."
+  },
   {
    "id": "2026-12-06-kardiyak-pocus-v3",
    "date": "2026-12-06",

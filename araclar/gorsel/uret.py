@@ -8,3 +8,8 @@ os.makedirs(out, exist_ok=True)
 for m in (efast, kalp, diger, gercek, ek, kalp2):
     m.build(out)
 print(len([f for f in os.listdir(out) if f.endswith('.svg')]), 'görsel ->', os.path.normpath(out))
+# Nöroloji şemaları -> content/images/noro
+import sak
+noro = os.path.join(HERE, '..', '..', 'content', 'images', 'noro')
+os.makedirs(noro, exist_ok=True)
+sak.build(noro)

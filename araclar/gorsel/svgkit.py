@@ -64,7 +64,7 @@ def lines(x, y, rows, size=22, fill=INK, anchor='start', lh=1.3, weight=400):
 def badge(sv, kind, title, sub=None):
     """Sol üstte tür rozeti + başlık. kind: prob | normal | patoloji | olcum | gercek"""
     col, lab = {'prob': (TEAL, 'PROB'), 'normal': (GREEN, 'NORMAL'), 'patoloji': (RED, 'PATOLOJİ'),
-                'olcum': (YEL, 'ÖLÇÜM'), 'teknik': (TEAL, 'TEKNİK'), 'genel': (TEAL, 'GENEL BAKIŞ'), 'gercek': (YEL, 'GERÇEK GÖRÜNTÜ')}[kind]
+                'olcum': (YEL, 'ÖLÇÜM'), 'teknik': (TEAL, 'TEKNİK'), 'genel': (TEAL, 'GENEL BAKIŞ'), 'gercek': (YEL, 'GERÇEK GÖRÜNTÜ'), 'sema': (TEAL, 'ŞEMA')}[kind]
     wlab = 13.5 * len(lab) + 22
     sv.add('<rect x="18" y="16" width="%.0f" height="30" rx="15" fill="%s"/>' % (wlab, col))
     sv.add(text(18 + wlab / 2, 37, lab, 17, '#10241F' if kind != 'patoloji' else '#3A0D08', 'middle', 700, halo=False))

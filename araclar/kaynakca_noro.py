@@ -56,3 +56,19 @@ NICE_DEL = K("nicecg103", "Delirium: prevention, diagnosis and management in hos
 AT4 = K("4at", "4AT: rapid clinical test for delirium", "MacLullich A, et al.", "the4at.com", 2025, "reference", "free-copyright", "https://www.the4at.com/")
 FOUR = ARA("four", "Validation of a new coma scale: the FOUR score", "Wijdicks EF, et al.", "Ann Neurol. 2005;58(4):585-593", 2005, "cohort", "paid",
            "Wijdicks validation new coma scale FOUR score 2005")
+
+# Subaraknoid kanama genişletmesi (6 Ara 2026)
+NCS_SAH23 = K("ncssah23", "Guidelines for the Neurocritical Care Management of Aneurysmal Subarachnoid Hemorrhage", "Treggiari MM, et al.",
+              "Neurocrit Care. 2023", 2023, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/37202712/")
+NCS_ODEM = K("ncsodem20", "Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients", "Cook AM, et al.",
+             "Neurocrit Care. 2020;32(3):647-666", 2020, "guideline", "open-nc", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/")
+HUNTHESS = K("hunthess", "Surgical risk as related to time of intervention in the repair of intracranial aneurysms", "Hunt WE, Hess RM.",
+             "J Neurosurg. 1968;28(1):14-20", 1968, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/5635959/")
+FISHER80 = K("fisher80", "Relation of cerebral vasospasm to subarachnoid hemorrhage visualized by computerized tomographic scanning", "Fisher CM, Kistler JP, Davis JM.",
+             "Neurosurgery. 1980;6(1):1-9", 1980, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/7354892/")
+MFISHER = K("mfisher", "Prediction of symptomatic vasospasm after subarachnoid hemorrhage: the modified Fisher scale", "Frontera JA, et al.",
+            "Neurosurgery. 2006;59(1):21-27", 2006, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/16823296/")
+BANT = K("bant", "Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial", "Pickard JD, et al.",
+         "BMJ. 1989;298(6674):636-642", 1989, "rct", "free-copyright", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1835889/")
+KAMEL = K("kamel11", "Hypertonic saline versus mannitol for the treatment of elevated intracranial pressure: a meta-analysis of randomized clinical trials", "Kamel H, et al.",
+          "Crit Care Med. 2011;39(3):554-559", 2011, "meta-analysis", "paid", "https://pubmed.ncbi.nlm.nih.gov/21242790/")
