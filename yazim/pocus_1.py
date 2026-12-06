@@ -118,45 +118,6 @@ konu("akciger-usg-blue", "Akciğer USG (BLUE)", CH, "Lichtenstein 2008 + uluslar
  ],
  [BLUE, LUS_KONS, LUS_VERI, UTD("Bedside pleural and lung ultrasonography in adults", "lung ultrasound BLUE protocol")], notu=NOT)
 
-# ---------------------------------------------------------------- Kardiyak POCUS
-konu("kardiyak-pocus", "Kardiyak POCUS", CH, "Uluslararası öneriler 2014",
- ["Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül fonksiyonu, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
-  "Pencereler: parasternal uzun ve kısa eksen, apikal dört boşluk, subksifoid.",
-  "Sol ventrikül fonksiyonu göz kararı (iyi, orta, kötü) ve E noktası septal ayrılma (EPSS > 7 mm düşük EF).",
-  "Sağ ventrikül/sol ventrikül oranı > 1 ve D şekilli septum: sağ ventrikül yüklenmesi (PE, pulmoner hipertansiyon).",
-  "Arrestte kontrol sırasında 10 saniyeyi aşma; kayıt yapıp sonra izle."],
- [
-  GALERI["kardiyak-pocus"],
-  B("tablo", "Bulgular", 3,
-    tb(["Soru", "Bulgu", "Anlam"],
-       ["Perikard sıvısı", "Kalp çevresinde anekoik alan; sağ kalp diyastolik kollapsı", "Tamponad"],
-       ["Sol ventrikül", "Hiperdinamik / normal / azalmış", "Şok tipini ayırma"],
-       ["Sağ ventrikül", "Dilate, McConnell, septum D", "PE, sağ ventrikül yetmezliği"],
-       ["VCİ", "< 2 cm ve > %50 kollaps / > 2 cm ve < %50", "Düşük / yüksek sağ atriyum basıncı"],
-       ["Arrest", "Kalp hareketi var/yok", "Prognoz, PEA'da yalancı PEA"],
-       refs=["focus"]),
-    li("Perikard yağı sadece önde görülür ve ekojeniktir; sıvı ise arkada (inen aortun önünde) birikir.",
-       refs=["focus"])),
-  enteresan(
-    "Yalancı PEA'da monitörde ritim var, nabız alınamıyor, ama POCUS'ta kalp kasılıyor; bu hastalar gerçek PEA'dan çok daha iyi prognozludur ve vazopresöre yanıt verebilir."),
-  hatirlatma(
-    "5 soru.",
-    "4 pencere.",
-    "Arrestte 10 saniye.",
-    "Sıvı arkada, yağ önde."),
-  sinav(
-    "Plevral sıvı inen aortun arkasında, perikard sıvısı önünde görülür (parasternal uzun eksen).",
-    "EPSS > 7 mm düşük ejeksiyon fraksiyonunu düşündürür."),
-  pratik(
-    "Subksifoid pencerede hastanın dizlerini bükmek karın kaslarını gevşetir.",
-    "Bulguları kayıt altına al ve tıbbi kayda yaz."),
-  vakalar(
-    vaka("Kurgu vaka", "Arrest, monitörde dar kompleksli ritim 50/dk, nabız yok; POCUS'ta zayıf ama koordine kalp kasılması.",
-         "Anlamı?",
-         "Yalancı PEA (çok düşük debi): CPR'ye devam, adrenalin; geri döndürülebilir nedenleri ara; bazı merkezler vazopresör infüzyonu ile bası olmadan desteklemeyi tartışır [T].")),
- ],
- [FOCUS, UTD("Emergency ultrasound in adults with undifferentiated hypotension", "focused cardiac ultrasound")], notu=NOT)
-
 # ---------------------------------------------------------------- DVT USG
 konu("dvt-usg", "DVT USG", CH, "Meta-analiz 2019",
  ["Acil hekiminin yaptığı iki bölge (veya genişletilmiş) kompresyon USG'nin DVT için duyarlılığı ve özgüllüğü yüksektir (≈ %95).",

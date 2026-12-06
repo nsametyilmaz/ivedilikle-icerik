@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 46,
- "updatedAt": "2026-12-05",
+ "contentVersion": 47,
+ "updatedAt": "2026-12-06",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -3775,10 +3775,10 @@
    "title": "Kardiyak POCUS",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 2,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül fonksiyonu, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
+   "version": 3,
+   "updatedAt": "2026-12-06",
+   "minutes": 20,
+   "summary": "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül işlevi, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
    "kind": "topic"
   },
   {
@@ -4894,6 +4894,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-06-kardiyak-pocus-v3",
+   "date": "2026-12-06",
+   "topicId": "kardiyak-pocus",
+   "title": "Kardiyak POCUS güncellendi",
+   "note": "Genişletildi: 12 açılır alt başlık (pencereler, kısa eksen düzeyleri, apikal 5 boşluk, TAPSE, MAPSE, 60/60, LVOT VTI, acil serviste EF ölçümü), 14 yeni görsel ve her pencere ile ölçüm için Yanıltır / Yanıtlar."
+  },
   {
    "id": "2026-12-05-kirik-usg-v1",
    "date": "2026-12-05",

@@ -52,3 +52,21 @@ APSE_MA = ARA("apsema", "Ultrasound for the diagnosis of skin and soft tissue ab
               "meta-analysis", "paid", "Subramaniam point-of-care ultrasound skin soft tissue abscess meta-analysis 2016")
 KIRIK_US = ARA("kirikus", "Ultrasound assessment of suspected paediatric distal forearm fractures: systematic review and meta-analysis", "Douma-den Hamer D, et al.", "PLoS One. 2016;11(5):e0155659", 2016,
                "meta-analysis", "open-commercial", "Douma-den Hamer ultrasound paediatric distal forearm fractures meta-analysis")
+
+# ---------------------------------------------------------------- kardiyak POCUS genişletmesi (Aralık 2026)
+ASE_2015 = ARA("ase2015", "Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the ASE and EACVI", "Lang RM, et al.", "J Am Soc Echocardiogr. 2015;28(1):1-39.e14", 2015,
+               "guideline", "free-copyright", "Lang recommendations cardiac chamber quantification echocardiography adults update ASE EACVI 2015")
+ASE_SV = ARA("ase_sv", "Guidelines for the echocardiographic assessment of the right heart in adults", "Rudski LG, et al.", "J Am Soc Echocardiogr. 2010;23(7):685-713", 2010,
+             "guideline", "free-copyright", "Rudski guidelines echocardiographic assessment right heart adults 2010")
+KURZYNA = ARA("6060", "Disturbed right ventricular ejection pattern as a new Doppler echocardiographic sign of acute pulmonary embolism (60/60 sign)", "Kurzyna M, et al.", "Am J Cardiol. 2002;90(5):507-511", 2002,
+              "study", "paid", "Kurzyna disturbed right ventricular ejection pattern Doppler echocardiographic sign acute pulmonary embolism")
+ESC_PE19 = ARA("escpe19", "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism", "Konstantinides SV, et al.", "Eur Heart J. 2020;41(4):543-603", 2019,
+               "guideline", "free-copyright", "2019 ESC guidelines diagnosis management acute pulmonary embolism Konstantinides")
+EPSS_ED = ARA("epss", "E-point septal separation: a bedside tool for emergency physician assessment of left ventricular ejection fraction", "McKaigney CJ, et al.", "Am J Emerg Med. 2014;32(6):493-497", 2014,
+              "study", "paid", "McKaigney E-point septal separation emergency physician left ventricular ejection fraction")
+MAPSE_SOK = ARA("mapse", "Mitral annular plane systolic excursion (MAPSE) in shock: a valuable echocardiographic parameter in intensive care patients", "Bergenzaun L, et al.", "Cardiovasc Ultrasound. 2013;11:16", 2013,
+                "study", "open-commercial", "Bergenzaun mitral annular plane systolic excursion MAPSE shock intensive care")
+VTI_BLANCO = ARA("vti", "Rationale for using the velocity-time integral and the minute distance for assessing the stroke volume and cardiac output in point-of-care settings", "Blanco P.", "Ultrasound J. 2020;12(1):21", 2020,
+                 "review", "open-commercial", "Blanco rationale velocity-time integral minute distance stroke volume cardiac output point-of-care")
+EF_GOZ = ARA("efgoz", "Accuracy of emergency physician assessment of left ventricular ejection fraction and central venous pressure using echocardiography", "Randazzo MR, et al.", "Acad Emerg Med. 2003;10(9):973-977", 2003,
+             "study", "paid", "Randazzo accuracy emergency physician assessment left ventricular ejection fraction echocardiography")

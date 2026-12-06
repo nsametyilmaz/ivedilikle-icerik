@@ -64,7 +64,7 @@ const icon = (n) => '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>';
 const S = {
   index: null, topics: {}, stack: [{ v: 'home' }], unread: new Set(), highlight: '',
   query: '', searchIdx: null, syncing: false, syncMsg: '',
-  theme: pref('theme', 'sepya'), scale: pref('scale', 1),
+  theme: pref('theme', 'sepya'), scale: pref('scale', 1), openFolds: new Set(),
 };
 
 function loadIndex() {
@@ -80,7 +80,25 @@ function topic(id) {
   if (!(id in S.topics)) { try { S.topics[id] = JSON.parse(A.read('topics/' + id + '.json')); } catch (e) { S.topics[id] = null; } }
   return S.topics[id];
 }
-function pagesOf(t) { return [{ key: 'ozet', title: 'Özet' }].concat(t.sections.map((s) => ({ key: s.key, title: s.title, minutes: s.minutes }))).concat([{ key: 'kaynaklar', title: 'Kaynaklar' }]); }
+function pagesOf(t) { return [{ key: 'ozet', title: 'Özet' }].concat(t.sections.map((s, si) => ({ key: s.key, title: s.title, minutes: s.minutes, si, oz: s.ozet })).filter((x) => !x.oz)).concat([{ key: 'kaynaklar', title: 'Kaynaklar' }]); }
+// Özet sayfasında gösterilen bölümler (section.ozet) ve açılır alt başlıklar (fold) için blok numaraları:
+// normal sayfa: bi · özet bölümü: 1000*(si+1)+bi · alt başlık içi: 1e6 + üst*100 + j
+function pageOf(t, si) { if (t.sections[si] && t.sections[si].ozet) return 0; const p = pagesOf(t).findIndex((x) => x.si === si); return p < 0 ? 0 : p; }
+function topId(t, si, bi) { return t.sections[si] && t.sections[si].ozet ? 1000 * (si + 1) + bi : bi; }
+const subId = (parent, j) => 1e6 + parent * 100 + j;
+function blockAt(t, page, id) {
+  id = +id; if (!t || isNaN(id) || id < 0) return null;
+  if (id >= 1e6) { const par = blockAt(t, page, Math.floor((id - 1e6) / 100)); return par && par.blocks ? par.blocks[(id - 1e6) % 100] : null; }
+  if (id >= 1000) { const s = t.sections[Math.floor(id / 1000) - 1]; return s ? s.blocks[id % 1000] : null; }
+  const pg = pagesOf(t)[+page]; const s = pg && t.sections[pg.si]; return s ? s.blocks[id] : null;
+}
+// Bir sayfadaki bütün bloklar (alt başlık içleri dahil): fn(b, id, sec)
+function eachBlock(t, fn) {
+  t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => {
+    const id = topId(t, si, bi); fn(b, id, sec, si);
+    if (b.type === 'fold') (b.blocks || []).forEach((c, j) => fn(c, subId(id, j), sec, si, b));
+  }));
+}
 function readSet(id) { return new Set(pref('read_' + id, [])); }
 function markRead(id, key) { const s = readSet(id); s.add(key); setPref('read_' + id, [...s]); }
 function clearUnread(id) { if (S.unread.delete(id)) A.setUnread(JSON.stringify([...S.unread])); }
@@ -188,7 +206,7 @@ function allCalcs() {
   const out = [];
   S.index.topics.filter(ready).forEach((m) => {
     const t = topic(m.id); if (!t) return;
-    t.sections.forEach((s, si) => s.blocks.forEach((b, bi) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + (si + 1) + ':' + bi, page: si + 1, block: bi }); }));
+    eachBlock(t, (b, id, s, si) => { if (b.type === 'calc') out.push({ m, b, key: m.id + ':' + pageOf(t, si) + ':' + id, page: pageOf(t, si), block: id }); });
   });
   return out;
 }
@@ -274,7 +292,7 @@ function flat(o) {
   return typeof o === 'string' ? o.replace(/\*\*/g, '') : '';
 }
 const BLOCK_LABEL = { image: 'Görsel', case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesaplama', flow: 'Akış şeması', table: 'Tablo', change: 'Ne değişti' };
-const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat' };
+const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat', pitfall: 'Yanıltır', pearl: 'Yanıtlar' };
 function buildSearch() {
   const E = [];
   const add = (m, page, pageTitle, block, label, text, isTitle, calc) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle, calc });
@@ -283,11 +301,13 @@ function buildSearch() {
     if (!ready(m)) return;
     const t = topic(m.id); if (!t) return;
     (t.summary || []).forEach((s) => add(m, 0, 'Özet', -1, '', s));
-    t.sections.forEach((sec, si) => {
-      add(m, si + 1, sec.title, -1, '', sec.title);
-      sec.blocks.forEach((b, bi) => { const tx = flat(b).trim(); if (tx) add(m, si + 1, sec.title, bi, b.type === 'callout' ? BOX_LABEL[b.kind] || '' : BLOCK_LABEL[b.type] || '', tx, false, b.type === 'calc' ? { key: m.id + ':' + (si + 1) + ':' + bi, title: b.title || 'Hesaplayıcı' } : null); });
+    t.sections.forEach((sec, si) => { if (!sec.ozet) add(m, pageOf(t, si), sec.title, -1, '', sec.title); });
+    eachBlock(t, (b, id, sec, si, par) => {
+      const pg = pageOf(t, si), where = par ? par.title : sec.title;
+      if (b.type === 'fold') return add(m, pg, sec.title, id, 'Alt başlık', b.title || '');
+      const tx = flat(b).trim(); if (tx) add(m, pg, where, id, b.type === 'callout' ? BOX_LABEL[b.kind] || b.title || '' : BLOCK_LABEL[b.type] || '', tx, false, b.type === 'calc' ? { key: m.id + ':' + pg + ':' + id, title: b.title || 'Hesaplayıcı' } : null);
     });
-    (t.sources || []).forEach((s, i) => add(m, t.sections.length + 1, 'Kaynaklar', i, 'Kaynak', [s.title, s.authors, s.journal].join(' ')));
+    (t.sources || []).forEach((s, i) => add(m, pagesOf(t).length - 1, 'Kaynaklar', i, 'Kaynak', [s.title, s.authors, s.journal].join(' ')));
   });
   S.searchIdx = E;
 }
@@ -369,23 +389,39 @@ function vReader(c) {
     if (t.status === 'draft' && t.reviewNote) h += '<div class="draft">✎ ' + esc(t.reviewNote) + '</div>';
     h += '<div class="small muted">Son güncelleme: ' + esc(t.updatedAt) + ' · sürüm ' + t.version + (t.mainGuideline ? '<br>Dayanak: ' + esc(t.mainGuideline) : '') + '</div>';
     h += '<ul class="b">' + t.summary.map((s) => '<li>' + rich(s) + '</li>').join('') + '</ul>';
-    h += '<div class="toc"><div style="font-weight:600">Bu sayfada</div>' + t.sections.map((s, i) => '<div class="row" data-page="' + (i + 1) + '"><div class="grow">' + (rd.has(s.key) ? '✓ ' : '') + esc(s.title) + '</div><span class="small muted">' + s.minutes + ' dk</span></div>').join('') + '</div>';
+    t.sections.forEach((s, si) => { if (s.ozet) h += '<h3 class="ozh">' + esc(s.title) + '</h3>' + blocksHtml(s.blocks, t, c, 0, (i) => 1000 * (si + 1) + i); });
+    h += '<div class="toc"><div style="font-weight:600">Bu sayfada</div>' + pages.slice(1, -1).map((s, i) => '<div class="row" data-page="' + (i + 1) + '"><div class="grow">' + (rd.has(s.key) ? '✓ ' : '') + esc(s.title) + '</div><span class="small muted">' + s.minutes + ' dk</span></div>').join('') + '</div>';
   } else if (pg.key === 'kaynaklar') {
     t.sources.forEach((s, i) => { h += '<div data-b="' + i + '">' + sourceHtml(s) + '</div>'; });
     h += '<p class="small muted">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   } else {
-    const bl = t.sections[p - 1].blocks;
-    for (let i = 0; i < bl.length; i++) {
-      if (bl[i].type === 'image') {
-        let j = i; while (j < bl.length && bl[j].type === 'image') j++;
-        h += galleryHtml(bl.slice(i, j).map((b, k) => ({ b, bi: i + k })));
-        i = j - 1; continue;
-      }
-      h += '<div data-b="' + i + '">' + blockHtml(bl[i], t, c.id + ':' + p + ':' + i) + '</div>';
-    }
+    h += blocksHtml(t.sections[pg.si].blocks, t, c, p, (i) => i);
   }
   h += '</div>';
   h += '<div class="navbar"><button class="btn tonal" data-act="prev" ' + (p === 0 ? 'disabled' : '') + '>‹ Önceki</button><span class="count">' + (p + 1) + '/' + pages.length + '</span><button class="btn" data-act="next">' + (p < pages.length - 1 ? 'Sonraki ›' : 'Bitir ✓') + '</button></div>';
+  return h;
+}
+// Blok listesi: ardışık görseller galeri, ardışık alt başlıklar numaralı açılır liste olur.
+function blocksHtml(bl, t, c, p, idOf) {
+  let h = '', no = 0;
+  for (let i = 0; i < bl.length; i++) {
+    const b = bl[i], id = idOf(i);
+    if (b.type === 'image') {
+      let j = i; while (j < bl.length && bl[j].type === 'image') j++;
+      h += galleryHtml(bl.slice(i, j).map((x, k) => ({ b: x, bi: idOf(i + k) })));
+      i = j - 1; no = 0; continue;
+    }
+    if (b.type === 'fold') {
+      no++;
+      const fk = c.id + ':' + id, open = S.openFolds.has(fk);
+      h += '<details class="fold" data-b="' + id + '" data-fold="' + esc(fk) + '"' + (open ? ' open' : '') + '><summary><span class="fno">' + no + '</span><span class="fti">' + rich(b.title) +
+        (b.sub ? '<span class="fsub">' + rich(b.sub) + '</span>' : '') + '</span><span class="fch">' + icon('chev') + '</span></summary><div class="fbody">' +
+        blocksHtml(b.blocks || [], t, c, p, (j) => subId(id, j)) + '</div></details>';
+      continue;
+    }
+    no = 0;
+    h += '<div data-b="' + id + '">' + blockHtml(b, t, c.id + ':' + p + ':' + id) + '</div>';
+  }
   return h;
 }
 function setPage(n) {
@@ -415,7 +451,7 @@ function blockHtml(b, t, key) {
       return h + '</div>' + refs(b, t);
     }
     case 'callout': {
-      const lab = { interesting: '💡 Bu bilgi enteresan', reminder: '📌 Hatırlatma', exam: '🎯 Sınavda çıkar', practice: '🩺 Pratikte işine yarar', warning: '⚠️ Dikkat' }[b.kind] || '';
+      const lab = { interesting: '💡 Bu bilgi enteresan', reminder: '📌 Hatırlatma', exam: '🎯 Sınavda çıkar', practice: '🩺 Pratikte işine yarar', warning: '⚠️ Dikkat', pitfall: '⚠️ Yanıltır', pearl: '✅ Yanıtlar' }[b.kind] || '';
       return '<div class="box ' + esc(b.kind || 'warning') + '"><div class="bt">' + esc(b.title || lab) + '</div>' + (b.text ? '<div>' + rich(b.text) + '</div>' : '') + (b.items ? list(b.items) : '') + '</div>' + refs(b, t);
     }
     case 'flow': {
@@ -473,7 +509,7 @@ function chapterImages(chId) {
   const out = [];
   S.index.topics.filter((m) => m.chapter === chId && ready(m)).forEach((m) => {
     const t = topic(m.id); if (!t) return;
-    t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => { if (b.type === 'image') out.push({ b, m, page: si + 1, bi }); }));
+    eachBlock(t, (b, id, sec, si) => { if (b.type === 'image') out.push({ b, m, page: pageOf(t, si), bi: id }); });
   });
   return out;
 }
@@ -609,8 +645,7 @@ function calcHtml(b, key) {
   return h + '</div>';
 }
 function findCalc(key) {
-  const [id, p, bi] = key.split(':'); const t = topic(id);
-  return t && t.sections[+p - 1] && t.sections[+p - 1].blocks[+bi];
+  const [id, p, bi] = key.split(':'); return blockAt(topic(id), +p, +bi);
 }
 function updateCalc(el) {
   const key = el.dataset.calc, b = findCalc(key); if (!b) return;
@@ -646,6 +681,7 @@ function render(fresh) {
     if (c.jump !== null && c.block >= 0 && c.page === c.curPage) {
       const el = document.querySelector('[data-b="' + c.block + '"]');
       c.jump = null;
+      if (el) { let d = el.closest('details.fold'); while (d) { d.open = true; S.openFolds.add(d.dataset.fold); d = d.parentElement.closest('details.fold'); } }
       if (el && el.classList.contains('gslide')) { const tr = el.parentElement; tr.scrollLeft = el.offsetLeft - tr.offsetLeft; }
       if (el) { requestAnimationFrame(() => { window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 120); }); return; }
     }
@@ -715,6 +751,10 @@ document.addEventListener('click', (ev) => {
     }
   }
 });
+document.addEventListener('toggle', (ev) => {
+  const d = ev.target; if (!d.dataset || !d.dataset.fold) return;
+  if (d.open) S.openFolds.add(d.dataset.fold); else S.openFolds.delete(d.dataset.fold);
+}, true);
 document.addEventListener('change', (ev) => {
   const el = ev.target;
   if (el.dataset.item !== undefined) {

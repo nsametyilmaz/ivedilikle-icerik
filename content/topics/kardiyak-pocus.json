@@ -2,176 +2,935 @@
  "id": "kardiyak-pocus",
  "title": "Kardiyak POCUS",
  "chapter": "pocus-ve-goruntuleme",
- "version": 2,
- "updatedAt": "2026-12-05",
+ "version": 3,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Uluslararası öneriler 2014",
+ "mainGuideline": "Uluslararası öneriler 2014, ASE/EACVI 2015",
  "summary": [
-  "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül fonksiyonu, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
-  "Pencereler: parasternal uzun ve kısa eksen, apikal dört boşluk, subksifoid.",
-  "Sol ventrikül fonksiyonu göz kararı (iyi, orta, kötü) ve E noktası septal ayrılma (EPSS > 7 mm düşük EF).",
-  "Sağ ventrikül/sol ventrikül oranı > 1 ve D şekilli septum: sağ ventrikül yüklenmesi (PE, pulmoner hipertansiyon).",
-  "Arrestte kontrol sırasında 10 saniyeyi aşma; kayıt yapıp sonra izle."
+  "Odaklı kardiyak USG 5 soruya cevap arar: perikard sıvısı, sol ventrikül işlevi, sağ ventrikül genişlemesi, VCİ, kardiyak aktivite (arrestte).",
+  "Pencereler: parasternal uzun eksen, kısa eksen (pulmoner arterden apekse 5 düzey), apikal 4 ve 5 boşluk, subksifoid.",
+  "Ölçümler: TAPSE (≥ 17 mm), MAPSE (≥ 10 mm), 60/60 işareti (akut PE), LVOT VTI ile atım hacmi (normal 18-22 cm).",
+  "EF acilde kategori olarak değerlendirilir: göz kararı, EPSS (> 7 mm düşük), MAPSE, FS, Simpson.",
+  "Aşağıdaki alt başlıklara dokun: aynı sayfada açılır. Her birinde görseller ve Yanıltır / Yanıtlar kutuları var."
  ],
  "sections": [
   {
-   "key": "galeri",
-   "title": "Görsel galeri",
-   "minutes": 4,
+   "key": "alt",
+   "title": "Alt başlıklar",
+   "minutes": 12,
    "blocks": [
     {
-     "type": "p",
-     "text": "Her pencere için önce probun yeri ve yönü, sonra normal ve patolojik görüntü. Görsele dokun: tam ekran açılır, iki parmakla büyütülür, sağa-sola kaydırılır. Turuncu nokta prob işaretini ve ekrandaki karşılığını gösterir. Kalp görüntüleri kardiyoloji ön ayarındadır (ekran işareti sağda)."
+     "type": "fold",
+     "title": "Pencereler ve prob",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pencereler.svg",
+       "title": "Dört temel pencere",
+       "caption": "Parasternal uzun ve kısa eksen, apikal dört boşluk ve subksifoid; fazlı dizi prob. Kardiyoloji ön ayarında ekran işareti sağdadır.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Fazlı dizi (sektör) prob, kardiyak ön ayar. Kardiyoloji düzeninde ekran işareti sağdadır; abdominal ön ayarla bakıyorsan bütün görüntü ayna gibi ters döner, etiketleri buna göre oku."
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Soru",
+        "Bulgu",
+        "Anlam"
+       ],
+       "rows": [
+        [
+         "Perikard sıvısı",
+         "Kalp çevresinde anekoik alan; sağ kalp diyastolik kollapsı",
+         "Tamponad"
+        ],
+        [
+         "Sol ventrikül",
+         "Hiperdinamik / normal / azalmış",
+         "Şok tipini ayırma"
+        ],
+        [
+         "Sağ ventrikül",
+         "Dilate, McConnell, D işareti, TAPSE düşük",
+         "PE, sağ ventrikül yetmezliği"
+        ],
+        [
+         "VCİ",
+         "< 2 cm ve > %50 kollaps / > 2 cm ve < %50",
+         "Düşük / yüksek sağ atriyum basıncı"
+        ],
+        [
+         "Arrest",
+         "Kalp hareketi var/yok",
+         "Prognoz, yalancı PEA"
+        ]
+       ],
+       "refs": [
+        "focus"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Ön ayarı kontrol etmeden yorum yapmak: abdominal ön ayarda sağ ve sol yer değiştirir.",
+        "Tek pencereye güvenmek: her bulguyu en az iki pencerede doğrula."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Hastayı sol yana çevirmek ve sol kolu başın üstüne almak parasternal ve apikal pencereleri belirgin iyileştirir.",
+        "Görüntüyü kaydet (klip) ve yavaş oynat; kısa bakışta kaçan hareket bozukluğu kayıtta görülür."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Prob, ön ayar ve 5 temel soru"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-pencereler.svg",
-     "title": "Dört pencere",
-     "caption": "Parasternal uzun ve kısa eksen, apikal dört boşluk ve subksifoid; fazlı dizi prob.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Parasternal uzun eksen",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-psla-normal.svg",
+       "title": "Parasternal uzun eksen: normal",
+       "caption": "Sternumun solunda 3-4. aralık, işaret sağ omza. Önde sağ ventrikül, ortada sol ventrikül ve mitral kapak, sağda aort kökü ve sol atriyum, arkada inen aorta.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-psla-perikard-plevra.svg",
+       "title": "Perikard mı, plevra mı?",
+       "caption": "Perikard sıvısı inen aortanın önünde ve AV oluğunda incelir; plevral sıvı inen aortanın arkasına uzanır.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-tamponad.svg",
+       "title": "Tamponad",
+       "caption": "Çevresel sıvı ve sağ ventrikül serbest duvarının diyastolde içe çökmesi; VCİ dolgun.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Sternumun solunda 3-4. aralık, prob işareti sağ omza. Sol ventrikül ekranda yatay uzanmalı; apeks ekranın solunda, aort kökü sağında. Sol ventrikül işlevi, perikard sıvısı, aort kökü ve mitral hareket bu pencerede en kolay görülür."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Perikard yağı: önde, ekojen ve kalple birlikte hareket eder; sıvı sanılır. Gerçek sıvı arkada birikir.",
+        "Plevral sıvı: inen aortanın arkasına uzanır; perikard sıvısı önünde kalır.",
+        "Eğik kesit sol ventrikülü kısaltır; EPSS ve fraksiyonel kısalma yanlış çıkar."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Aort kökü, sol atriyum ve sağ ventrikül çıkış yolu aşağı yukarı eşit çaptadır (1:1:1); biri belirgin büyükse dikkat.",
+        "Aort kökü > 4 cm veya kökte flep: diseksiyon ve anevrizma açısından ileri görüntüleme.",
+        "Tamponadda en erken bulgu çoğunlukla sağ atriyumun sistolik, sonra sağ ventrikülün diyastolik çökmesidir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İlk bakılacak pencere"
     },
     {
-     "type": "p",
-     "text": "**Parasternal uzun eksen**"
+     "type": "fold",
+     "title": "Parasternal kısa eksen: tabandan apekse",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-duzeyler.svg",
+       "title": "Kısa eksen: 5 düzey",
+       "caption": "Uzun eksenden probu 90° saat yönünde çevir (işaret sol omza). Prob yerinde kalır; ışını sağ omuzdan sol kalçaya doğru yelpazeleyerek pulmoner arterden apekse in.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-pulmoner.svg",
+       "title": "1. Pulmoner arter düzeyi",
+       "caption": "Aort düzeyinden ışını biraz daha tabana yönelt: ana pulmoner arter ve sağ-sol dallanması. 60/60 için PW kapısı RVOT'ta, pulmoner kapağın hemen proksimaline konur.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-aort.svg",
+       "title": "2. Aort kapağı düzeyi",
+       "caption": "Ortada üç yaprakçıklı aort kapağı ('Mercedes'), çevresinde saat yönünde sağ atriyum, triküspit, RVOT, pulmoner kapak; arkada sol atriyum.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-mitral.svg",
+       "title": "3. Mitral düzeyi",
+       "caption": "Diyastolde açılan, sistolde kapanan 'balık ağzı'. Mitral darlık ve yaprakçık hareketi; bazal segmentler.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-normal.svg",
+       "title": "4. Papiller kas düzeyi",
+       "caption": "Sol ventrikül yuvarlak (O), iki papiller kas görünür, sağ ventrikül yanında hilal. Üç koroner arterin beslediği segmentler aynı kesitte: duvar hareketi için en değerli düzey.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-apeks.svg",
+       "title": "5. Apeks düzeyi",
+       "caption": "Küçük kavite, papiller kas yok. Apikal segmentler (LAD alanı), apikal trombüs ve anevrizma.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-pssa-d-isareti.svg",
+       "title": "D işareti",
+       "caption": "Sağ ventrikül basınç/hacim yükünde septum düzleşir, sol ventrikül D şeklini alır.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Düzey",
+        "Ne görülür",
+        "Ne için"
+       ],
+       "rows": [
+        [
+         "Pulmoner arter",
+         "Ana PA ve dallanma",
+         "RVOT Doppler (60/60), PA'da trombüs nadiren"
+        ],
+        [
+         "Aort kapağı",
+         "Mercedes, RVOT, sol atriyum",
+         "Aort kapağı, triküspit, RVOT çapı"
+        ],
+        [
+         "Mitral",
+         "Balık ağzı",
+         "Mitral darlık, bazal duvar"
+        ],
+        [
+         "Papiller kas",
+         "Yuvarlak sol ventrikül, iki papiller kas",
+         "EF göz kararı, duvar hareketi, D işareti"
+        ],
+        [
+         "Apeks",
+         "Küçük kavite",
+         "Apikal duvar, trombüs"
+        ]
+       ],
+       "refs": [
+        "ase2015"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Oval sol ventrikül eğik kesittir; D işareti sanılır. Önce yuvarlak kesiti bul.",
+        "Papiller kaslar kitle veya trombüs sanılabilir; iki taneler ve duvara bağlıdırlar.",
+        "D işareti tek başına PE demek değildir: kronik pulmoner hipertansiyon ve sağ ventrikül infarktında da olur."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Septum yalnız diyastolde düzleşiyorsa hacim yükü, sistolde de düzleşiyorsa basınç yükü düşün.",
+        "Papiller düzeyde sol ventrikülü saat kadranı gibi düşün: üç koroner alanını tek kesitte karşılaştırırsın."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Pulmoner arter, aort kapağı, mitral, papiller kas, apeks"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-psla-normal.svg",
-     "title": "Parasternal uzun eksen: normal",
-     "caption": "Sternumun solunda 3-4. aralık, işaret sağ omza. Önde sağ ventrikül, ortada sol ventrikül ve mitral kapak, sağda aort kökü ve sol atriyum, arkada inen aorta.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Apikal dört boşluk",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-a4c-normal.svg",
+       "title": "Apikal dört boşluk: normal",
+       "caption": "Apeks vurusu (5. aralık), işaret hastanın soluna. Sağ ventrikül/sol ventrikül oranı normalde < 1 (≈ 0,6); apeksi sol ventrikül oluşturur.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-a4c-sag-ventrikul.svg",
+       "title": "Sağ ventrikül genişlemesi",
+       "caption": "Sağ ventrikül ≥ sol ventrikül ve apeksi paylaşıyor. McConnell işareti: serbest duvar hareketsiz, apeks kasılıyor (akut PE).",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Apeks vurusunun olduğu yerde (çoğunlukla 5. aralık, ön-orta aksiller hat), işaret hastanın soluna, ışın sağ omza. Septum ekranın ortasında dikey durmalı. Sağ-sol ventrikül oranı, TAPSE, MAPSE, triküspit yetersizliği hızı ve Simpson EF bu pencereden ölçülür."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Apeksi kısaltma (foreshortening): prob apeksin bir aralık yukarısındaysa sol ventrikül kısa ve yuvarlak görünür, hacim ve EF yanlış çıkar.",
+        "Prob fazla mediale kayarsa sağ ventrikül küçük, laterale kayarsa büyük görünür; sağ-sol oranını yanlış hesaplatır.",
+        "Sağ ventrikül genişlemesi kronik akciğer hastalığında ve kronik pulmoner hipertansiyonda da vardır; serbest duvar kalınlığı > 5 mm kroniği düşündürür."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Hastayı sol yana çevir, apeks vurusunu elle bul ve probu oraya koy.",
+        "Septum dikey ve ekran ortasında, apeks ekranın tepesinde sivri: doğru kesit.",
+        "McConnell + akut tablo: PE olasılığı yüksek; ama McConnell sağ ventrikül infarktında da görülebilir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sağ-sol karşılaştırma, TAPSE, MAPSE, Simpson"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-psla-perikard-plevra.svg",
-     "title": "Perikard mı, plevra mı?",
-     "caption": "Perikard sıvısı inen aortanın önünde ve AV oluğunda incelir; plevral sıvı inen aortanın arkasına uzanır.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Apikal beş boşluk",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-a5c.svg",
+       "title": "Apikal beş boşluk",
+       "caption": "Dört boşluktan ışını hafif öne eğ (probun kuyruğunu indir): LVOT ve aort kapağı ortaya çıkar. PW kapısı LVOT'ta, kapağın yaklaşık 0,5 cm proksimalinde.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Dört boşluk görüntüsü alındıktan sonra prob yerinden oynatılmadan ışın hafifçe öne yöneltilir; ekranın ortasında, iki atriyum arasında aort kökü ('beşinci boşluk') belirir. Kullanım: LVOT VTI (atım hacmi, sıvı yanıtı), aort darlığında CW Doppler, LVOT obstrüksiyonu."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Doppler açısı > 20° hızları ve VTI'yi olduğundan düşük ölçer.",
+        "Kapı aort kapağının içine veya ötesine konursa hız yükselir, darlık sanılır; çok proksimale konursa mitral giriş akımı karışır.",
+        "Hipertrofik kardiyomiyopati ve hipovolemide LVOT'ta dinamik daralma olabilir (geç tepe yapan 'hançer' biçimli zarf)."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Doğru kapı yerinde zarfın sonunda kapak kapanma tıkı (klik) görülür, açılma tıkı görülmez.",
+        "Akım LVOT'tan uzaklaştığı için zarf taban çizgisinin altındadır; ekranda ölçeği ve taban çizgisini buna göre ayarla."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "LVOT ve aort kapağı"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-tamponad.svg",
-     "title": "Tamponad",
-     "caption": "Çevresel sıvı ve sağ ventrikül serbest duvarının diyastolde içe çökmesi; VCİ dolgun.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Subksifoid ve VCİ",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/efast-subksifoid-prob.svg",
+       "title": "Subksifoid: prob",
+       "caption": "Ksifoidin altına neredeyse yatık tutulan prob; ışın sol omza, işaret hastanın sağına. Karaciğeri akustik pencere olarak kullan.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/efast-subksifoid-normal.svg",
+       "title": "Subksifoid: normal",
+       "caption": "Üstte karaciğer, sonra sağ ventrikül; apeks ekranın sağında. Perikard kalbi saran tek parlak çizgidir.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/efast-subksifoid-sivi.svg",
+       "title": "Subksifoid: perikard sıvısı",
+       "caption": "Karaciğer ile sağ ventrikül arasında ve kalbin arkasında anekoik şerit. Hipotansiyon + sağ ventrikülün diyastolik çökmesi = tamponad.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/rush-vci-prob.svg",
+       "title": "VCİ: prob",
+       "caption": "Subksifoid, orta hattın 1-2 cm sağında sagital kesit; işaret başa. VCİ'nin sağ atriyuma girdiğini ve hepatik venin katıldığını gör.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/rush-vci-kucuk.svg",
+       "title": "VCİ: küçük ve kollabe",
+       "caption": "Çapı < 1,5 cm ve solunumla tamamen çöküyor: hipovolemi veya distributif şok. Sıvı yanıtını tek başına öngörmez.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/rush-vci-dolgun.svg",
+       "title": "VCİ: dolgun (pletorik)",
+       "caption": "Çapı > 2,1 cm, solunumla < %50 değişiyor: yüksek sağ atriyum basıncı. Şokta obstrüktif (tamponad, PE, tansiyon pnömotoraks) veya kardiyojenik nedeni düşündür.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Ksifoidin altında prob neredeyse yatık, ışın sol omza, işaret hastanın sağına. Karaciğer akustik pencere olur. Arrestte ve ventile hastada en sık kullanılan pencere; göğüs basısını kesmeden bakılabilir."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "VCİ ile aortu karıştırmak: aort sol tarafta, kalın duvarlı ve pulsatildir; VCİ sağ atriyuma girer.",
+        "Mekanik ventilasyonda VCİ inspiryumda genişler; spontan solunumdaki kollaps kuralları geçerli değildir.",
+        "Karın içi basınç artışı ve sağ kalp yetmezliği VCİ'yi dolgun gösterir; tek başına sıvı yanıtını öngörmez."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Dizleri bükmek karın kaslarını gevşetir, görüntü belirgin iyileşir.",
+        "Subksifoid alınamıyorsa arrestte parasternal uzun eksene geç; göğüs basısı sırasında değil, nabız kontrolünde bak (< 10 sn)."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Perikard sıvısı, arrest, VCİ"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-epss.svg",
-     "title": "EPSS ölçümü",
-     "caption": "M mod çizgisi mitral ön yaprakçığın ucundan geçer. E noktası ile septum arası > 7 mm ise sol ventrikül EF'si düşüktür.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "TAPSE ve MAPSE",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-tapse.svg",
+       "title": "TAPSE",
+       "caption": "Apikal dört boşlukta M mod imleci lateral triküspit anulusundan geçer. Diyastol sonundan sistol tepesine anulusun apekse doğru hareketi. Normal ≥ 17 mm.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-mapse.svg",
+       "title": "MAPSE",
+       "caption": "Aynı yöntem lateral mitral anulusta. ≥ 10 mm EF'nin büyük olasılıkla normal, < 8 mm düşük (< %50) olduğunu düşündürür [T].",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Ölçüm",
+        "Normal",
+        "Anlam"
+       ],
+       "rows": [
+        [
+         "TAPSE",
+         "≥ 17 mm",
+         "< 17 mm sağ ventrikül sistolik işlevi bozuk; PE'de < 16 mm sağ ventrikül disfonksiyonu (ESC 2019)"
+        ],
+        [
+         "MAPSE (lateral)",
+         "≥ 10 mm",
+         "< 8 mm sol ventrikül EF düşüklüğünü düşündürür; şokta kötü prognozla ilişkili"
+        ]
+       ],
+       "refs": [
+        "ase_sv",
+        "mapse"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "M mod imleci anulus hareket yönüne paralel değilse ölçüm olduğundan küçük çıkar.",
+        "TAPSE yalnız uzun eksen kısalmasını ölçer: kalp cerrahisi sonrası düşük, ağır triküspit yetersizliğinde normal görünebilir.",
+        "MAPSE bölgesel hareket bozukluğunda (lateral ile septal farklı) tek başına yanıltır."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Endokard sınırı kötü görülen hastada bile anulus parlak ve kolay izlenir: düşük görüntü kalitesinde en güvenilir sayılardan biri.",
+        "TAPSE düşüklüğü + sağ ventrikül genişlemesi + McConnell, PE'de riski yükseltir; hemodinamik bozulmayı yakın izle."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Anulus hareketi: sağ ve sol ventrikül"
     },
     {
-     "type": "p",
-     "text": "**Parasternal kısa eksen**"
+     "type": "fold",
+     "title": "60/60 işareti",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-6060.svg",
+       "title": "60/60 işareti",
+       "caption": "RVOT'ta PW Doppler ile akselerasyon zamanı < 60 ms VE triküspit yetersizliği gradyanı < 60 mmHg (ama yüksek): akut PE lehine.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "Akselerasyon zamanı (AT): pulmoner akımın başlangıcından tepe hıza kadar geçen süre; kısa parasternal eksende, RVOT'ta pulmoner kapağın hemen proksimalinde PW Doppler ile ölçülür. TR gradyanı: dört boşlukta CW Doppler ile tepe hız (v), gradyan = 4v²."
+      },
+      {
+       "type": "p",
+       "text": "Mantık: sağ ventrikül ani yüke uğradığında yüksek basınç üretemez; pulmoner basınç yükselir (AT kısalır) ama gradyan 60 mmHg'yi geçmez. Kronik pulmoner hipertansiyonda güçlenmiş sağ ventrikül daha yüksek gradyan üretir.",
+       "refs": [
+        "6060"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Duyarlılığı düşüktür (yaklaşık üçte bir hastada): yokluğu PE'yi dışlamaz.",
+        "Triküspit yetersizliği jeti yoksa veya açısı kötüyse gradyan ölçülemez ya da düşük çıkar.",
+        "Önceden pulmoner hipertansiyonu olan hastada akut PE'de gradyan > 60 olabilir."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "60/60 veya McConnell bulgusu varsa PE için özgüllük yüksektir (≈ %94-100).",
+        "RVOT zarfında orta sistolik çentik pulmoner basınç yüksekliğini destekler."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "RVOT akselerasyon zamanı + TR gradyanı"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-pssa-normal.svg",
-     "title": "Kısa eksen: normal",
-     "caption": "Aynı yerde probu 90° saat yönünde çevir (işaret sol omza). Papiller kas düzeyinde sol ventrikül yuvarlak (O), sağ ventrikül yanında hilal.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Atım hacmi: LVOT VTI",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-lvot-cap.svg",
+       "title": "LVOT çapı",
+       "caption": "Parasternal uzun eksende, büyütülmüş görüntüde, mezosistolde, aort kapağı tutunma yerinde içten içe. Normal ≈ 1,8-2,2 cm.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/pocus/kardiyak-lvot-vti.svg",
+       "title": "LVOT VTI",
+       "caption": "Apikal 5 boşlukta PW Doppler; zarfın altındaki alan (VTI) cm cinsinden: kanın bir atımda aldığı yol. Normal ≈ 18-22 cm.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Değer",
+        "Formül / eşik"
+       ],
+       "rows": [
+        [
+         "Atım hacmi (mL)",
+         "LVOT alanı (cm²) × VTI (cm)"
+        ],
+        [
+         "LVOT alanı",
+         "0,785 × çap² (π × r²)"
+        ],
+        [
+         "Kalp debisi",
+         "Atım hacmi × nabız"
+        ],
+        [
+         "Düşük debi",
+         "VTI < 15 cm (kardiyojenik şokta < 10 cm ağır)"
+        ],
+        [
+         "Sıvı yanıtı",
+         "Pasif bacak kaldırma veya küçük sıvı yüklemesiyle VTI artışı ≥ %10-15"
+        ]
+       ],
+       "refs": [
+        "vti"
+       ]
+      },
+      {
+       "type": "example",
+       "title": "Örnek hesaplama",
+       "text": "LVOT çapı 2,0 cm, VTI 20 cm, nabız 80/dk.",
+       "steps": [
+        "LVOT alanı = 0,785 × 2,0² = 3,14 cm²",
+        "Atım hacmi = 3,14 × 20 ≈ 63 mL",
+        "Kalp debisi = 63 × 80 ≈ 5,0 L/dk"
+       ],
+       "result": "Normal debi. Aynı hastada izlemde çap değişmez: VTI'yi izlemek yeterlidir."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Çap hatası karesiyle büyür: 2 mm hata atım hacminde %20'ye varan hata yapar.",
+        "Doppler açısı > 20° VTI'yi düşük ölçer.",
+        "Atriyal fibrilasyonda tek atım yanıltır: 5-10 atımın ortalamasını al. Aort darlığında ve LVOT obstrüksiyonunda formül geçersiz."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Mutlak sayı yerine değişim: aynı yerden, aynı açıyla ölçülen VTI'nin sıvı veya inotrop sonrası değişimi en değerli bilgidir.",
+        "VTI tek başına güçlü bir prognoz göstergesidir; çap ölçmeden de kullanılır."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kalp debisi ve sıvı yanıtı"
     },
     {
-     "type": "image",
-     "src": "images/pocus/kardiyak-pssa-d-isareti.svg",
-     "title": "D işareti",
-     "caption": "Sağ ventrikül basınç/hacim yükünde septum düzleşir, sol ventrikül D şeklini alır.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Acil serviste EF ölçümü",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Acilde amaç kesin sayı değil, kategori: hiperdinamik, normal, düşük, ağır düşük. Bir yöntemle başla, sınırda kalırsan ikinci bir yöntemle destekle."
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Yöntem",
+        "Pencere",
+        "Eşik",
+        "Hız"
+       ],
+       "rows": [
+        [
+         "Göz kararı",
+         "Uzun + kısa eksen, 4 boşluk",
+         "Kategori",
+         "Saniyeler"
+        ],
+        [
+         "EPSS",
+         "Uzun eksen, M mod",
+         "> 7 mm düşük",
+         "< 1 dk"
+        ],
+        [
+         "MAPSE",
+         "4 boşluk, M mod",
+         "< 8 mm düşük, ≥ 10 mm normal",
+         "< 1 dk"
+        ],
+        [
+         "FS / Teichholz",
+         "Uzun eksen, M mod",
+         "FS < %25 düşük",
+         "1-2 dk"
+        ],
+        [
+         "Simpson",
+         "4 (+2) boşluk",
+         "EF < %52-54 düşük",
+         "Birkaç dk"
+        ],
+        [
+         "LVOT VTI",
+         "5 boşluk, PW",
+         "VTI < 15 cm düşük debi",
+         "1-2 dk"
+        ]
+       ],
+       "refs": [
+        "ase2015",
+        "epss",
+        "mapse"
+       ]
+      },
+      {
+       "type": "fold",
+       "title": "Göz kararı (visual EF)",
+       "blocks": [
+        {
+         "type": "image",
+         "src": "images/pocus/ef-goz-karari.svg",
+         "title": "EF göz kararı",
+         "caption": "Kısa eksende diyastol ve sistol: endokard içe hareketi ve duvar kalınlaşması. Hiperdinamik > %70, normal %50-70, orta düşük %30-50, ağır düşük < %30.",
+         "credit": "Özgün şema: İvedilikle"
+        },
+        {
+         "type": "p",
+         "text": "Acilde en hızlı ve en sık kullanılan yöntem. Deneyimli acil hekiminin kategorik tahmini kardiyoloğun ölçümüne yakındır.",
+         "refs": [
+          "efgoz"
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pitfall",
+         "title": "⚠️ Yanıltır",
+         "items": [
+          "Taşikardi ve hipovolemi hiperdinamik görüntü verir; altta yatan düşük EF'yi gizleyebilir.",
+          "Tek pencere ve eğik kesit, düşük görüntü kalitesi."
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pearl",
+         "title": "✅ Yanıtlar",
+         "items": [
+          "En az iki pencereden bak; klip kaydedip yavaş oynat.",
+          "Sınırda kalınca EPSS veya MAPSE ile destekle."
+         ]
+        }
+       ],
+       "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+       "sub": "Hızlı, kategorik"
+      },
+      {
+       "type": "fold",
+       "title": "EPSS (E noktası septal ayrılma)",
+       "blocks": [
+        {
+         "type": "image",
+         "src": "images/pocus/kardiyak-epss.svg",
+         "title": "EPSS ölçümü",
+         "caption": "Parasternal uzun eksende M mod çizgisi mitral ön yaprakçığın ucundan geçer. E noktası ile septum arası > 7 mm ise sol ventrikül EF'si düşüktür.",
+         "credit": "Özgün şema: İvedilikle"
+        },
+        {
+         "type": "p",
+         "text": "Normalde erken diyastolde (E dalgası) mitral ön yaprakçık septuma neredeyse değer. EF düştükçe sol ventrikül genişler ve akım azalır, yaprakçık septumdan uzak kalır. > 7 mm düşük EF'yi düşündürür; 0-7 mm normal.",
+         "refs": [
+          "epss"
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pitfall",
+         "title": "⚠️ Yanıltır",
+         "items": [
+          "Mitral darlık ve mitral protez/onarım: yaprakçık iyi açılmaz, EPSS yüksek çıkar.",
+          "Aort yetersizliği jeti ön yaprakçığı iter; asimetrik septal hipertrofi mesafeyi değiştirir.",
+          "Apikal hareket bozukluğu olan hastada EPSS normal olabilir."
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pearl",
+         "title": "✅ Yanıtlar",
+         "items": [
+          "Tek ölçüm, yarım dakika; görüntü kalitesi kötüyse bile çoğunlukla alınır.",
+          "M mod yoksa donmuş görüntüde yaprakçık ile septum arasındaki en kısa mesafeyi ölç."
+         ]
+        }
+       ],
+       "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+       "sub": "M mod, uzun eksen"
+      },
+      {
+       "type": "fold",
+       "title": "MAPSE",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Lateral mitral anulusun apekse doğru hareketi; görseli 'TAPSE ve MAPSE' alt başlığında. ≥ 10 mm EF'nin büyük olasılıkla normal, < 8 mm düşük olduğunu düşündürür [T].",
+         "refs": [
+          "mapse"
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pitfall",
+         "title": "⚠️ Yanıltır",
+         "items": [
+          "Bölgesel hareket bozukluğu ve mitral anulus kalsifikasyonu.",
+          "İmleç ile hareket yönü arasındaki açı ölçümü küçültür."
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pearl",
+         "title": "✅ Yanıtlar",
+         "items": [
+          "Endokard sınırı görülmeyen hastada EF için en güvenilir hızlı yöntemlerden biri.",
+          "Mümkünse lateral ve septal anulusun ortalamasını al."
+         ]
+        }
+       ],
+       "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+       "sub": "M mod, dört boşluk"
+      },
+      {
+       "type": "fold",
+       "title": "Fraksiyonel kısalma (FS)",
+       "blocks": [
+        {
+         "type": "image",
+         "src": "images/pocus/ef-fs-mmod.svg",
+         "title": "Fraksiyonel kısalma",
+         "caption": "Uzun eksende mitral uçları düzeyinde M mod: diyastol sonu (DSÇ) ve sistol sonu (SSÇ) iç çap. FS = (DSÇ − SSÇ) / DSÇ; normal ≈ %25-45.",
+         "credit": "Özgün şema: İvedilikle"
+        },
+        {
+         "type": "p",
+         "text": "Teichholz formülü çaplardan hacim ve EF hesaplar; cihazlar bunu otomatik yapar. Ancak yalnız bazal bir kesiti ölçtüğünden bölgesel bozuklukta güvenilmez.",
+         "refs": [
+          "ase2015"
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pitfall",
+         "title": "⚠️ Yanıltır",
+         "items": [
+          "Eğik kesit (imleç sol ventrikül uzun eksenine dik değil) çapları büyütür.",
+          "Septumun paradoks hareketi (sol dal bloğu, pacemaker, sağ ventrikül yükü) FS'yi bozar."
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pearl",
+         "title": "✅ Yanıtlar",
+         "items": [
+          "İmleci mitral uçlarının hemen altına, uzun eksene dik koy.",
+          "FS < %25 düşük işlev lehine."
+         ]
+        }
+       ],
+       "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+       "sub": "M mod, çaplar"
+      },
+      {
+       "type": "fold",
+       "title": "Simpson (disk toplama)",
+       "blocks": [
+        {
+         "type": "image",
+         "src": "images/pocus/ef-simpson.svg",
+         "title": "Simpson yöntemi",
+         "caption": "Dört (ve iki) boşlukta diyastol sonu ve sistol sonu endokard sınırı çizilir; cihaz diskleri toplayarak hacmi ve EF'yi hesaplar.",
+         "credit": "Özgün şema: İvedilikle"
+        },
+        {
+         "type": "p",
+         "text": "Kılavuzların önerdiği yöntemdir (iki düzlem). Normal EF erkekte ≥ %52, kadında ≥ %54; %41-51 hafif, %30-40 orta, < %30 ağır düşük.",
+         "refs": [
+          "ase2015"
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pitfall",
+         "title": "⚠️ Yanıltır",
+         "items": [
+          "Apeksi kısaltma hacmi küçültür ve EF'yi yanlış verir.",
+          "Endokard sınırı iyi görülmüyorsa sonuç güvenilmez; zaman alır, şoktaki hastada ilk tercih değildir."
+         ]
+        },
+        {
+         "type": "callout",
+         "kind": "pearl",
+         "title": "✅ Yanıtlar",
+         "items": [
+          "Acilde tek düzlem (dört boşluk) kaba bir sayı verir; izlem için aynı yöntemi kullan.",
+          "Yeni cihazlardaki otomatik (yapay zekâ destekli) EF ölçümleri hızlıdır ama görüntü kalitesine bağlıdır; göz kararıyla karşılaştır."
+         ]
+        }
+       ],
+       "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+       "sub": "Hacimden EF, referans yöntem"
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Göz kararı, EPSS, MAPSE, FS, Simpson"
     },
     {
-     "type": "p",
-     "text": "**Apikal dört boşluk**"
-    },
-    {
-     "type": "image",
-     "src": "images/pocus/kardiyak-a4c-normal.svg",
-     "title": "Apikal dört boşluk: normal",
-     "caption": "Apeks vurusu (5. aralık), işaret hastanın soluna. Sağ ventrikül/sol ventrikül oranı normalde < 1 (≈ 0,6); apeksi sol ventrikül oluşturur.",
-     "credit": "Özgün şema: İvedilikle"
-    },
-    {
-     "type": "image",
-     "src": "images/pocus/kardiyak-a4c-sag-ventrikul.svg",
-     "title": "Sağ ventrikül genişlemesi",
-     "caption": "Sağ ventrikül ≥ sol ventrikül ve apeksi paylaşıyor. McConnell işareti: serbest duvar hareketsiz, apeks kasılıyor (akut PE).",
-     "credit": "Özgün şema: İvedilikle"
-    },
-    {
-     "type": "p",
-     "text": "**Subksifoid**"
-    },
-    {
-     "type": "image",
-     "src": "images/pocus/efast-subksifoid-normal.svg",
-     "title": "Subksifoid: normal",
-     "caption": "Üstte karaciğer, sonra sağ ventrikül; apeks ekranın sağında. Perikard kalbi saran tek parlak çizgidir.",
-     "credit": "Özgün şema: İvedilikle"
-    },
-    {
-     "type": "image",
-     "src": "images/pocus/efast-subksifoid-sivi.svg",
-     "title": "Subksifoid: perikard sıvısı",
-     "caption": "Karaciğer ile sağ ventrikül arasında ve kalbin arkasında anekoik şerit. Hipotansiyon + sağ ventrikülün diyastolik çökmesi = tamponad.",
-     "credit": "Özgün şema: İvedilikle"
+     "type": "fold",
+     "title": "Arrestte kardiyak POCUS",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nabız kontrolü sırasında, 10 saniyeyi aşmadan; tercihen subksifoid veya parasternal uzun eksen. Kaydı başlat, bası yeniden başlasın, kaydı sonra izle."
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Bulgu",
+        "Anlam"
+       ],
+       "rows": [
+        [
+         "Koordine kasılma, nabız yok",
+         "Yalancı PEA: çok düşük debi; prognozu gerçek PEA'dan iyi"
+        ],
+        [
+         "Hareket yok (standstill)",
+         "Kötü prognoz; tek başına sonlandırma ölçütü değil"
+        ],
+        [
+         "Fibrilasyon dalgalanması",
+         "Monitörde asistoli görünse de ince VF olabilir"
+        ],
+        [
+         "Tamponad, dilate sağ ventrikül",
+         "Perikardiyosentez, trombolitik düşün"
+        ]
+       ],
+       "refs": [
+        "focus"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Kapak hareketini veya bası sonrası kanın çalkalanmasını kasılma sanmak.",
+        "Bakarken nabız kontrolünü uzatmak: bası kesintisi sağkalımı düşürür."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Bir kişi bakar, bir kişi süreyi sayar; görüntüyü kaydet.",
+        "Transözofageal eko kullanılabilen merkezlerde bası kalitesi de izlenir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "10 saniye kuralı"
     }
-   ]
-  },
-  {
-   "key": "tablo",
-   "title": "Bulgular",
-   "minutes": 3,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "Soru",
-      "Bulgu",
-      "Anlam"
-     ],
-     "rows": [
-      [
-       "Perikard sıvısı",
-       "Kalp çevresinde anekoik alan; sağ kalp diyastolik kollapsı",
-       "Tamponad"
-      ],
-      [
-       "Sol ventrikül",
-       "Hiperdinamik / normal / azalmış",
-       "Şok tipini ayırma"
-      ],
-      [
-       "Sağ ventrikül",
-       "Dilate, McConnell, septum D",
-       "PE, sağ ventrikül yetmezliği"
-      ],
-      [
-       "VCİ",
-       "< 2 cm ve > %50 kollaps / > 2 cm ve < %50",
-       "Düşük / yüksek sağ atriyum basıncı"
-      ],
-      [
-       "Arrest",
-       "Kalp hareketi var/yok",
-       "Prognoz, PEA'da yalancı PEA"
-      ]
-     ],
-     "refs": [
-      "focus"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Perikard yağı sadece önde görülür ve ekojeniktir; sıvı ise arkada (inen aortun önünde) birikir."
-     ],
-     "refs": [
-      "focus"
-     ]
-    }
-   ]
+   ],
+   "ozet": true
   },
   {
    "key": "enteresan",
@@ -182,6 +941,11 @@
      "type": "callout",
      "kind": "interesting",
      "text": "Yalancı PEA'da monitörde ritim var, nabız alınamıyor, ama POCUS'ta kalp kasılıyor; bu hastalar gerçek PEA'dan çok daha iyi prognozludur ve vazopresöre yanıt verebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "60/60 işareti 2002'de Polonya'dan tanımlandı: sağ ventrikülün 'zayıflığını' gösteren bir bulgunun, yüksek basıncı göstermeyen bir gradyanla birlikte anlamlı olması, akut ile kronik pulmoner hipertansiyonu ayırmanın zarif bir yoludur."
     }
    ]
   },
@@ -194,10 +958,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "5 soru.",
-      "4 pencere.",
-      "Arrestte 10 saniye.",
-      "Sıvı arkada, yağ önde."
+      "Sıvı arkada, yağ önde.",
+      "Kısa eksen: PA, aort, mitral, papiller, apeks.",
+      "TAPSE ≥ 17, MAPSE ≥ 10, EPSS ≤ 7 mm.",
+      "60/60: AT < 60 ms + gradyan < 60 mmHg.",
+      "VTI 18-22 cm; < 15 düşük debi.",
+      "Arrestte 10 saniye."
      ]
     }
    ]
@@ -212,7 +978,9 @@
      "kind": "exam",
      "items": [
       "Plevral sıvı inen aortun arkasında, perikard sıvısı önünde görülür (parasternal uzun eksen).",
-      "EPSS > 7 mm düşük ejeksiyon fraksiyonunu düşündürür."
+      "EPSS > 7 mm düşük ejeksiyon fraksiyonunu düşündürür; mitral darlık ve aort yetersizliğinde yanıltır.",
+      "ESC 2019 PE kılavuzunda TAPSE < 16 mm sağ ventrikül disfonksiyonu bulgusudur.",
+      "Atım hacmi = 0,785 × LVOT çapı² × VTI."
      ]
     }
    ]
@@ -227,6 +995,7 @@
      "kind": "practice",
      "items": [
       "Subksifoid pencerede hastanın dizlerini bükmek karın kaslarını gevşetir.",
+      "Sıvı vermeden önce ve sonra VTI ölç; artış ≥ %10-15 sıvı yanıtı demektir.",
       "Bulguları kayıt altına al ve tıbbi kayda yaz."
      ]
     }
@@ -243,6 +1012,13 @@
      "text": "Arrest, monitörde dar kompleksli ritim 50/dk, nabız yok; POCUS'ta zayıf ama koordine kalp kasılması.",
      "question": "Anlamı?",
      "answer": "Yalancı PEA (çok düşük debi): CPR'ye devam, adrenalin; geri döndürülebilir nedenleri ara; bazı merkezler vazopresör infüzyonu ile bası olmadan desteklemeyi tartışır [T]."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "58 yaşında, ani dispne ve senkop; KB 95/60. POCUS: sağ ventrikül sol ventrikülden büyük, D işareti, TAPSE 13 mm, RVOT AT 52 ms, TR gradyanı 42 mmHg.",
+     "question": "Yorum?",
+     "answer": "Akut sağ ventrikül yüklenmesi ve 60/60 işareti: akut PE olasılığı yüksek. Orta-yüksek / yüksek risk açısından değerlendir; hemodinami bozulursa reperfüzyon (trombolitik) düşün."
     }
    ]
   }
@@ -257,6 +1033,96 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Via+international+evidence-based+recommendations+focused+cardiac+ultrasound+2014"
+  },
+  {
+   "id": "ase2015",
+   "title": "Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the ASE and EACVI",
+   "authors": "Lang RM, et al.",
+   "journal": "J Am Soc Echocardiogr. 2015;28(1):1-39.e14",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lang+recommendations+cardiac+chamber+quantification+echocardiography+adults+update+ASE+EACVI+2015"
+  },
+  {
+   "id": "ase_sv",
+   "title": "Guidelines for the echocardiographic assessment of the right heart in adults",
+   "authors": "Rudski LG, et al.",
+   "journal": "J Am Soc Echocardiogr. 2010;23(7):685-713",
+   "year": 2010,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rudski+guidelines+echocardiographic+assessment+right+heart+adults+2010"
+  },
+  {
+   "id": "6060",
+   "title": "Disturbed right ventricular ejection pattern as a new Doppler echocardiographic sign of acute pulmonary embolism (60/60 sign)",
+   "authors": "Kurzyna M, et al.",
+   "journal": "Am J Cardiol. 2002;90(5):507-511",
+   "year": 2002,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kurzyna+disturbed+right+ventricular+ejection+pattern+Doppler+echocardiographic+sign+acute+pulmonary+embolism"
+  },
+  {
+   "id": "escpe19",
+   "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+   "authors": "Konstantinides SV, et al.",
+   "journal": "Eur Heart J. 2020;41(4):543-603",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=2019+ESC+guidelines+diagnosis+management+acute+pulmonary+embolism+Konstantinides"
+  },
+  {
+   "id": "epss",
+   "title": "E-point septal separation: a bedside tool for emergency physician assessment of left ventricular ejection fraction",
+   "authors": "McKaigney CJ, et al.",
+   "journal": "Am J Emerg Med. 2014;32(6):493-497",
+   "year": 2014,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McKaigney+E-point+septal+separation+emergency+physician+left+ventricular+ejection+fraction"
+  },
+  {
+   "id": "mapse",
+   "title": "Mitral annular plane systolic excursion (MAPSE) in shock: a valuable echocardiographic parameter in intensive care patients",
+   "authors": "Bergenzaun L, et al.",
+   "journal": "Cardiovasc Ultrasound. 2013;11:16",
+   "year": 2013,
+   "type": "study",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bergenzaun+mitral+annular+plane+systolic+excursion+MAPSE+shock+intensive+care"
+  },
+  {
+   "id": "vti",
+   "title": "Rationale for using the velocity-time integral and the minute distance for assessing the stroke volume and cardiac output in point-of-care settings",
+   "authors": "Blanco P.",
+   "journal": "Ultrasound J. 2020;12(1):21",
+   "year": 2020,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Blanco+rationale+velocity-time+integral+minute+distance+stroke+volume+cardiac+output+point-of-care"
+  },
+  {
+   "id": "efgoz",
+   "title": "Accuracy of emergency physician assessment of left ventricular ejection fraction and central venous pressure using echocardiography",
+   "authors": "Randazzo MR, et al.",
+   "journal": "Acad Emerg Med. 2003;10(9):973-977",
+   "year": 2003,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Randazzo+accuracy+emergency+physician+assessment+left+ventricular+ejection+fraction+echocardiography"
+  },
+  {
+   "id": "acepus23",
+   "title": "Ultrasound guidelines: emergency, point-of-care, and clinical ultrasound guidelines in medicine (ACEP policy)",
+   "authors": "American College of Emergency Physicians",
+   "journal": "Ann Emerg Med. 2023;82(3):e115-e155",
+   "year": 2023,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+ultrasound+guidelines+emergency+point-of-care+clinical+ultrasound+2023"
   },
   {
    "id": "utd",

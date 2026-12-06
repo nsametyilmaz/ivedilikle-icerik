@@ -1,6 +1,6 @@
 {
- "versionCode": 9,
- "versionName": "1.4.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.4.0.apk",
- "notes": "POCUS görsel galerisi: görsele dokununca tam ekran, iki parmakla büyütme, kaydırarak gezme; Konular > POCUS'ta bölüm galerisi."
+ "versionCode": 10,
+ "versionName": "1.5.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.5.0.apk",
+ "notes": "Açılır alt başlıklar: Kardiyak POCUS'ta 11 numaralı alt başlık aynı sayfada dokununca açılır. Yeni Yanıltır / Yanıtlar kutuları."
 }

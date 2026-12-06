@@ -245,3 +245,23 @@ body.lbon { overflow: hidden; }
 .lbbar .lbn { font-size: .75rem; color: #9AA3AB; margin-bottom: 2px; }
 .lbbar .gc { color: #E9E6DF; }
 .lbbar .gcr { color: #9AA3AB; }
+
+/* açılır alt başlıklar (1.5.0) */
+.ozh { margin: 18px 0 2px; font-size: 1.05rem; }
+.fold { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; margin-top: 8px; overflow: hidden; }
+.fold > summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 14px 14px; cursor: pointer; min-height: 52px; -webkit-tap-highlight-color: transparent; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold .fno { flex: 0 0 28px; height: 28px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .85rem; background: var(--primary); color: var(--onprimary); }
+.fold .fti { flex: 1; font-weight: 600; line-height: 1.3; }
+.fold .fsub { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.fold .fch { transition: transform .15s; transform: rotate(90deg); color: var(--muted); display: flex; }
+.fold[open] > summary .fch { transform: rotate(270deg); }
+.fold[open] > summary { border-bottom: 1px solid var(--line); }
+.fold .fbody { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 14px; }
+.fold .fbody .gal { margin: 4px -14px 0; }
+.page .fold + .fold { margin-top: 8px; }
+.fold .fbody > * + * { margin-top: 0; }
+.fold .fold { background: var(--bg); }
+.box.pitfall { background: var(--warn-bg); border-color: var(--warn); } .box.pitfall .bt, .box.pitfall li::marker { color: var(--warn); }
+.box.pearl { background: var(--prac-bg); border-color: var(--prac); } .box.pearl .bt, .box.pearl li::marker { color: var(--prac); }
+.fold .fold > summary { padding: 12px 12px; } .fold .fold .fbody { padding: 10px 10px 14px; } .fold .fold .fbody .gal { margin: 4px -10px 0; }

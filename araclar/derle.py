@@ -22,7 +22,11 @@ for e in yazim.TOPICS:
     assert t['chapter'] in chapters, (t['id'], t['chapter'])
     srcids = {s['id'] for s in t['sources']}
     for s in t['sections']:
-        for b in s['blocks']:
+        def bloklar(bl):
+            for b in bl:
+                yield b
+                yield from bloklar(b.get('blocks', []))
+        for b in bloklar(s['blocks']):
             for r in b.get('refs', []):
                 assert r in srcids, (t['id'], r)
     for k in ('enteresan', 'hatirlatma', 'sinav', 'pratik'):

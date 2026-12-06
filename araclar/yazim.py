@@ -183,3 +183,27 @@ def ilac(id, title, chapter, ana, ozet, kaynaklar, dozlar, refs=(), hesap=(), fk
     if vk:
         bol.append(vakalar(vaka(*vk)))
     return konu(id, title, chapter, ana, ozet, bol, kaynaklar, notu=notu, kind="drug", reviewNote=NOT_ILAC)
+
+
+# ---------------------------------------------------------------- açılır alt başlıklar (uygulama 1.5.0+)
+def alt(title, *blocks, sub=None):
+    """Aynı sayfada dokununca açılan numaralı alt başlık."""
+    b = {"type": "fold", "title": title, "blocks": [x for x in blocks if x],
+         "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."}
+    if sub:
+        b["sub"] = sub
+    return b
+
+
+def yaniltir(*items):
+    return kutu("pitfall", items=items, title="⚠️ Yanıltır")
+
+
+def yanitlar(*items):
+    return kutu("pearl", items=items, title="✅ Yanıtlar")
+
+
+def ozet_bolumu(sec):
+    """Bölümü ayrı sayfa yerine Özet sayfasında göster."""
+    sec["ozet"] = True
+    return sec
