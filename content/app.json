@@ -1,6 +1,6 @@
 {
- "versionCode": 11,
- "versionName": "1.6.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.6.0.apk",
- "notes": "Yeni ana sayfa: Taptaze şeridi, günün Sınavda çıkar sorusu, Bu bilgi enteresan. Galeri: tüm görseller aranabilir. Yeni İvedilikle yazısı."
+ "versionCode": 12,
+ "versionName": "1.7.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.7.0.apk",
+ "notes": "Yeni İvedilikle başlığı (fütüristik yazı, acil kırmızısı, NSY). İlaçlar A-Z sözlük listesi. Güncel'de Bildirimleri temizle. Konular'da galeri satırı kaldırıldı. Seçmeli hesaplayıcılar (NIHSS, NEWS2, MEWS, SOFA, SOFA-2) ve renkli tanım kutuları."
 }

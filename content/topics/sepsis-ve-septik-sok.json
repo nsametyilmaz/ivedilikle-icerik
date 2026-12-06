@@ -2,129 +2,1349 @@
  "id": "sepsis-ve-septik-sok",
  "title": "Sepsis ve septik şok",
  "chapter": "enfeksiyon",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Surviving Sepsis Campaign 2026 + Sepsis-3",
+ "mainGuideline": "Sepsis-3 (2016) + Surviving Sepsis Campaign 2026",
  "summary": [
-  "Sepsis: enfeksiyona düzensiz konak yanıtı sonucu yaşamı tehdit eden organ disfonksiyonu (SOFA'da ≥ 2 artış). Septik şok: sıvıya rağmen OAB ≥ 65 için vazopresör + laktat > 2.",
-  "Tarama için qSOFA tek başına kullanılmaz; NEWS/NEWS2, MEWS veya SIRS (SSC 2026).",
-  "Antibiyotik: septik şokta hemen (ideal 1 saat); kesin/olası sepsiste 1 saat; olası (belirsiz) sepsiste hızlı değerlendirme ve 3 saat içinde.",
-  "Hipoperfüzyonda ilk 3 saatte ≥ 30 mL/kg dengeli kristaloid; noradrenalin periferik yoldan erken; OAB 65 (≥ 65 yaşta 60-65).",
-  "Kaynak kontrolü ideal 6 saat içinde; beta-laktamları uzatılmış infüzyonla ver, kültüre göre daralt."
+  "**Sepsis = enfeksiyon + düzensiz konak yanıtı + yaşamı tehdit eden organ disfonksiyonu** (SOFA'da bazale göre ≥ 2 puan artış). Mortalite ≈ %10.",
+  "**Septik şok = sepsis + yeterli sıvıya rağmen OAB ≥ 65 için vazopresör + laktat > 2 mmol/L.** Mortalite > %40.",
+  "Tarama: NEWS2, MEWS ya da SIRS; **qSOFA tek başına tarama aracı değil** (SSC 2026, güçlü). qSOFA kötü sonucu öngörür.",
+  "SSC 2026 olasılık dili: kesin ve muhtemel sepsiste (ve her şokta) antibiyotik **1 saat**; olası sepsiste hızlı değerlendirme ve **3 saat**; düşük olasılıkta ertele ve izle.",
+  "Hedefler: **OAB 65** (≥ 65 yaşta 60-65), laktat 2 saatte ≥ %10 düşüş, kapiller dolum ≤ 3 sn; ≥ 30 mL/kg dengeli kristaloid ilk 3 saatte; noradrenalin periferikten erken; kaynak kontrolü ≤ 6 saat.",
+  "Hesaplayıcılar: qSOFA, NEWS2, MEWS, SOFA ve yeni SOFA-2 bu sayfada."
  ],
  "sections": [
   {
-   "key": "tani",
-   "title": "Tanım ve tarama",
-   "minutes": 2,
+   "key": "nedir",
+   "title": "Sepsis nedir?",
+   "minutes": 3,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "SOFA'nın 6 bileşeni: solunum (PaO2/FiO2), koagülasyon (trombosit), karaciğer (bilirubin), kardiyovasküler (OAB/vazopresör), SSS (GKS), böbrek (kreatinin/idrar).",
-      "qSOFA (SS ≥ 22, bilinç değişikliği, sistolik ≤ 100) kötü sonucu öngörür ama tarama için duyarlılığı düşük; SSC 2026 tek başına kullanımına karşı (güçlü).",
-      "Tek bir biyobelirteçle (prokalsitonin dahil) sepsis tanısı konmaz veya dışlanmaz; antibiyotik başlama kararına prokalsitonin eklenmesi önerilmiyor.",
-      "Kan kültürlerini antibiyotikten önce al (en az 2 set), ama antibiyotiği geciktirme."
+     "type": "image",
+     "src": "images/sepsis/sepsis-tanim.svg",
+     "title": "Sepsis ve septik şok tanımı",
+     "caption": "Sepsis-3 denklemi: enfeksiyon + düzensiz konak yanıtı + organ disfonksiyonu = sepsis. Sepsis + vazopresör ihtiyacı + laktat > 2 = septik şok.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Sepsis (Sepsis-3, 2016)",
+     "text": "Enfeksiyona karşı **düzensiz konak yanıtı** sonucu gelişen, **yaşamı tehdit eden organ disfonksiyonu**. Klinikte: enfeksiyon şüphesi + SOFA skorunda bazale göre **≥ 2 puan akut artış**.",
+     "refs": [
+      "sepsis3"
+     ],
+     "tone": "turuncu",
+     "tag": "Hastane mortalitesi ≈ %10"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Septik şok",
+     "text": "Dolaşım, hücresel ve metabolik bozukluğun mortaliteyi belirgin artırdığı sepsis alt grubu. Klinikte: **yeterli sıvıya rağmen OAB ≥ 65 mmHg için vazopresör gerekmesi + serum laktat > 2 mmol/L**.",
+     "refs": [
+      "sepsis3",
+      "shankar16"
+     ],
+     "tone": "kirmizi",
+     "tag": "Mortalite > %40"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Organ disfonksiyonu",
+     "text": "SOFA'nın 6 sisteminden (beyin, akciğer, kalp-damar, karaciğer, böbrek, pıhtılaşma) toplamda **≥ 2 puan akut artış**. Bilinen bir organ hastalığı yoksa bazal SOFA 0 kabul edilir. Tek başına laktat yüksekliği organ disfonksiyonu sayılmaz ama hipoperfüzyonu gösterir.",
+     "refs": [
+      "sepsis3",
+      "sofa1"
+     ],
+     "tone": "mor"
+    },
+    {
+     "type": "p",
+     "text": "**Neden 'düzensiz yanıt'?** Sepsiste sorun yalnızca mikrop değil, konağın verdiği yanıttır: aynı anda aşırı inflamasyon (sitokin fırtınası, endotel hasarı, kapiller kaçak, mikrotromboz) ve immün baskılanma (lenfosit apoptozu, ikincil enfeksiyonlara yatkınlık) gelişir. Sonuçta doku oksijen kullanımı bozulur, mikrodolaşım çöker ve organlar yetersizleşir.",
+     "refs": [
+      "sepsis3"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Eski (Sepsis-1/2)",
+      "Bugün (Sepsis-3)"
+     ],
+     "rows": [
+      [
+       "SIRS + enfeksiyon = sepsis",
+       "SIRS tanım ölçütü değil; organ disfonksiyonu şart"
+      ],
+      [
+       "Ağır sepsis = sepsis + organ disfonksiyonu",
+       "'Ağır sepsis' terimi kaldırıldı; her sepsis zaten organ disfonksiyonudur"
+      ],
+      [
+       "Septik şok = sıvıya dirençli hipotansiyon",
+       "Vazopresör ihtiyacı + laktat > 2 mmol/L"
+      ]
      ],
      "refs": [
-      "ssc26",
       "sepsis3"
      ]
     }
    ]
   },
   {
-   "key": "ilk-saat",
-   "title": "İlk saat",
+   "key": "tani",
+   "title": "Tanı: enfeksiyon odağı + organ disfonksiyonu",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/sepsis/sepsis-tani-yolu.svg",
+     "title": "Sepsis tanısının 3 basamağı",
+     "caption": "Üç basamak: NEWS2/MEWS/SIRS ile tara, sepsis olasılığını sınıfla (kesin, muhtemel, olası, düşük), SOFA ve laktatla organ disfonksiyonunu ölç. Alt panel: en sık enfeksiyon odakları.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/sepsis/sepsis-organlar.svg",
+     "title": "Organ disfonksiyonu haritası",
+     "caption": "SOFA'nın 6 sistemi, ilk puan eşikleri ve yatak başı ipuçları.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "fold",
+     "title": "1. Basamak: tara",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hastane içinde ve acil serviste **NEWS2, MEWS ya da SIRS** kullan; qSOFA'yı tek başına tarama aracı olarak kullanma (SSC 2026, güçlü öneri, orta kesinlik).",
+        "qSOFA'nın duyarlılığı düşük; pozitifse kötü sonuç riski yüksek, negatifse sepsisi dışlamaz.",
+        "Hastane öncesinde standart bir tarama aracı kullan (koşullu).",
+        "Sepsis tek bir biyobelirteç ya da testle konulmaz veya dışlanmaz (iyi uygulama). Prokalsitonin antibiyotik başlama kararına eklenmez (koşullu)."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "NEWS2, MEWS, SIRS"
+    },
+    {
+     "type": "fold",
+     "title": "2. Basamak: enfeksiyon odağını bul",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Öykü:** öksürük-balgam, dizüri-yan ağrısı, karın ağrısı, yeni cilt lezyonu, yakın cerrahi, kateter, immünsupresyon, seyahat.",
+        "**Muayene:** akciğer sesleri, kostovertebral hassasiyet, peritoneal bulgu, cilt ve yumuşak doku (krepitasyon, orantısız ağrı), kateter giriş yeri, ense sertliği, eklem.",
+        "**Kültür:** antibiyotikten önce **en az 2 set kan kültürü** (güçlü), odak kültürleri (idrar, balgam, BOS, apse). Kültür alınması antibiyotiği geciktirmemeli.",
+        "**Görüntüleme:** akciğer grafisi, POCUS (hidronefroz, safra kesesi, plevral ve batın içi sıvı, apse), gerekirse BT.",
+        "**Kaynak kontrolü gereken odakları** hemen ara (iyi uygulama): apse, tıkalı üreter ya da safra yolu, nekrotizan enfeksiyon, perforasyon, enfekte cihaz."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Öykü, muayene, kültür, görüntüleme"
+    },
+    {
+     "type": "fold",
+     "title": "3. Basamak: organ disfonksiyonunu ölç",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Laboratuvar:** kan gazı ve **laktat** (koşullu öneri), tam kan sayımı, kreatinin, bilirubin, INR, glukoz.",
+        "**SOFA:** 6 sistem; bazale göre ≥ 2 puan artış = sepsis. Acil serviste PaO2 yoksa SpO2/FiO2 ve klinik tahmin kullanılabilir (SOFA-2 bunu resmen kabul ediyor).",
+        "**Hipoperfüzyon bulguları:** laktat ≥ 2 (≥ 4 ağır), kapiller dolum > 3 sn, alacalı cilt, oligüri, bilinç değişikliği.",
+        "Laktatı **2 saatte bir tekrarla**; hedef ≥ %10 düşüş (koşullu)."
+       ],
+       "refs": [
+        "ssc26",
+        "sepsis3",
+        "sofa2"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "SOFA, laktat, perfüzyon"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Ateşsiz sepsis sık: yaşlı, immünsüprese, siroz ve böbrek yetmezliği olan hastada ateş yerine hipotermi, konfüzyon ya da düşme olabilir.",
+      "Normal laktat sepsisi dışlamaz; laktat > 2 olmadan da organ disfonksiyonu olabilir.",
+      "Beta-bloker kullanan hastada taşikardi olmayabilir; NEWS2 düşük kalabilir.",
+      "Metformin, adrenalin, salbutamol ve karaciğer yetmezliği laktatı enfeksiyondan bağımsız yükseltir."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "NEWS2 ≥ 5 ya da tek parametrede 3 puan: hekim hemen değerlendirsin; ≥ 7: acil ekip.",
+      "Enfeksiyon şüphesi + yeni organ bulgusu (konfüzyon, oligüri, hipoksi) = sepsis gibi davran.",
+      "POCUS ile 5 dakikada: kalp (EF, perikard), VCİ, akciğer (B çizgileri, konsolidasyon), böbrek (hidronefroz), safra kesesi, serbest sıvı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "olasilik",
+   "title": "Kesin, muhtemel, olası sepsis (SSC 2026)",
    "minutes": 3,
    "blocks": [
     {
-     "type": "flow",
-     "title": "Sepsis: ilk saat (SSC 2026)",
-     "steps": [
+     "type": "p",
+     "text": "SSC 2026, antibiyotik zamanlamasını **sepsis olasılığına** göre basamaklandırıyor. Bu sınıflama klinik yargıya dayanır: öykü, muayene ve ilk testlerle sepsisin ne kadar olası olduğunu sor.",
+     "refs": [
+      "ssc26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Kesin sepsis",
+     "text": "Öykü, muayene ve tanısal testlerle sepsis doğrulanmış; başka tanı çok düşük olasılık.",
+     "refs": [
+      "ssc26"
+     ],
+     "tone": "kirmizi",
+     "tag": "Antibiyotik ≤ 1 saat"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Muhtemel sepsis",
+     "text": "Yüksek şüphe: en olası tanı sepsis; başka tanı daha az olası.",
+     "refs": [
+      "ssc26"
+     ],
+     "tone": "turuncu",
+     "tag": "Antibiyotik ≤ 1 saat"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Olası sepsis",
+     "text": "Orta şüphe: sepsis olası bir tanı, ama başka bir tanı da aynı ölçüde olası (örneğin KOAH alevlenmesi mi pnömoni mi, dehidratasyon mu ürosepsis mi).",
+     "items": [
+      "Zaman sınırlı hızlı araştırma yap: enfeksiyöz mü, değil mi (iyi uygulama).",
+      "Şüphe sürüyorsa antibiyotiği sepsisin ilk düşünüldüğü andan itibaren **3 saat içinde** başla (koşullu)."
+     ],
+     "refs": [
+      "ssc26"
+     ],
+     "tone": "sari",
+     "tag": "Hızlı değerlendirme, ≤ 3 saat"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Sepsis olası değil (düşük olasılık)",
+     "text": "Klinik tablo sepsisle uyumlu değil ya da başka bir tanı daha olası.",
+     "items": [
+      "Şok yoksa antibiyotiği ertele, yakın izlem ve yeniden değerlendirme (koşullu)."
+     ],
+     "refs": [
+      "ssc26"
+     ],
+     "tone": "yesil",
+     "tag": "Ertele, yakından izle"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Septik şok, olasılık ne olursa olsun",
+     "text": "Şok varsa (olası, muhtemel ya da kesin) beklemeden geniş spektrumlu antibiyotik.",
+     "refs": [
+      "ssc26"
+     ],
+     "tone": "kirmizi",
+     "tag": "Hemen, ideal ≤ 1 saat"
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Bu sınıflar statik değil: olası sepsis 1 saat içinde muhtemel ya da kesin sepsise dönebilir. Her yeni bulguda yeniden sınıfla."
+    }
+   ]
+  },
+  {
+   "key": "skorlar",
+   "title": "Skorlar: qSOFA, NEWS2, MEWS, SOFA",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Skor",
+      "Ne için?",
+      "Parametreler",
+      "Eşik",
+      "SSC 2026"
+     ],
+     "rows": [
+      [
+       "**qSOFA**",
+       "Kötü sonuç riski (hastane dışı, YBÜ dışı)",
+       "SS ≥ 22, bilinç değişikliği, SKB ≤ 100 (3 madde)",
+       "≥ 2",
+       "Tek başına tarama için **önerilmiyor** (güçlü)"
+      ],
+      [
+       "**NEWS2**",
+       "Klinik kötüleşme, erken uyarı",
+       "SS, SpO2, O2 desteği, SKB, nabız, bilinç, ateş (7)",
+       "≥ 5 acil değerlendirme, ≥ 7 acil ekip",
+       "Tarama için **önerilen** araçlardan"
+      ],
+      [
+       "**MEWS**",
+       "Erken uyarı (servis hastası)",
+       "SKB, nabız, SS, ateş, AVPU (5)",
+       "≥ 5 yüksek risk",
+       "Tarama için **önerilen** araçlardan"
+      ],
+      [
+       "**SIRS**",
+       "İnflamasyon (duyarlı, özgül değil)",
+       "Ateş, nabız, SS/PaCO2, lökosit (4)",
+       "≥ 2",
+       "Tarama için kullanılabilir; tanım için değil"
+      ],
+      [
+       "**SOFA**",
+       "Organ disfonksiyonu, **tanı ölçütü**",
+       "PaO2/FiO2, trombosit, bilirubin, OAB/vazopresör, GKS, kreatinin/idrar (6 sistem)",
+       "Bazale göre ≥ 2 artış",
+       "Sepsis-3 tanımının ölçütü"
+      ],
+      [
+       "**SOFA-2** (2025)",
+       "Güncellenmiş organ disfonksiyonu skoru",
+       "Beyin, solunum, kalp-damar, karaciğer, böbrek, hemostaz",
+       "0-24",
+       "Sepsis-3 tanımı henüz SOFA-2'ye göre yeniden yazılmadı"
+      ]
+     ],
+     "refs": [
+      "ssc26",
+      "seymour16",
+      "news2",
+      "mews",
+      "sofa1",
+      "sofa2"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Akılda tut:** qSOFA ve SOFA **sonuç** (ölüm riski, organ hasarı) içindir; NEWS2 ve MEWS **kötüleşmeyi erken yakalamak** içindir. Tarama için duyarlı araç (NEWS2/MEWS/SIRS), tanı için SOFA kullanılır.",
+     "refs": [
+      "ssc26",
+      "seymour16"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "qSOFA hesaplayıcı",
+     "blocks": [
       {
-       "kind": "start",
-       "text": "Sepsis veya septik şok şüphesi"
-      },
-      {
-       "kind": "step",
-       "text": "Laktat, 2 set kan kültürü, odak kültürleri"
-      },
-      {
-       "kind": "decision",
-       "text": "Şok var mı?",
-       "yes": "Hemen (≤ 1 saat) geniş spektrumlu antibiyotik",
-       "no": "Olasılığa göre: kesin/olası sepsis 1 saat; belirsizse hızlı değerlendirme, 3 saat içinde"
-      },
-      {
-       "kind": "step",
-       "text": "Hipoperfüzyonda ≥ 30 mL/kg dengeli kristaloid (ilk 3 saat), dinamik ölçümle değerlendir"
-      },
-      {
-       "kind": "step",
-       "text": "OAB < 65: noradrenalin, periferik yoldan başla"
-      },
-      {
-       "kind": "step",
-       "text": "Noradrenalin dozu artıyorsa vazopressin; septik şokta IV kortikosteroid"
-      },
-      {
-       "kind": "end",
-       "text": "Kaynak kontrolü (≤ 6 saat), seri laktat ve kapiller dolum, antibiyotiği daralt"
+       "type": "calc",
+       "id": "qsofa",
+       "title": "qSOFA",
+       "mode": "sum",
+       "items": [
+        {
+         "label": "Solunum sayısı ≥ 22/dk",
+         "points": 1
+        },
+        {
+         "label": "Bilinç değişikliği (GKS < 15)",
+         "points": 1
+        },
+        {
+         "label": "Sistolik KB ≤ 100 mmHg",
+         "points": 1
+        }
+       ],
+       "bands": [
+        {
+         "min": 0,
+         "max": 1,
+         "label": "0-1: düşük risk (sepsisi dışlamaz)",
+         "level": "low",
+         "note": "Klinik şüphe sürüyorsa NEWS2 ve SOFA ile değerlendir."
+        },
+        {
+         "min": 2,
+         "max": 3,
+         "label": "≥ 2: kötü sonuç riski yüksek",
+         "level": "high",
+         "note": "Organ disfonksiyonunu ara (SOFA, laktat), yakın izlem; yoğun bakım ihtiyacını değerlendir."
+        }
+       ],
+       "note": "qSOFA ≥ 2, enfeksiyon şüphesi olan hastada hastane mortalitesini 3-14 kat artırır (Seymour 2016). Tarama için duyarlılığı düşük."
       }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "3 madde, hızlı risk"
+    },
+    {
+     "type": "fold",
+     "title": "NEWS2 hesaplayıcı",
+     "blocks": [
+      {
+       "type": "calc",
+       "id": "news2",
+       "title": "NEWS2",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 4,
+         "label": "0-4: düşük risk",
+         "level": "low",
+         "note": "Herhangi bir parametre tek başına 3 puan ise (kırmızı skor): hekim acil değerlendirsin."
+        },
+        {
+         "min": 5,
+         "max": 6,
+         "label": "5-6: orta risk, acil yanıt",
+         "level": "high",
+         "note": "Hekim hemen değerlendirsin; sepsis için tara; izlem en az saatlik."
+        },
+        {
+         "min": 7,
+         "max": 20,
+         "label": "≥ 7: yüksek risk, acil ekip",
+         "level": "high",
+         "note": "Kritik bakım yetkinliğindeki ekip hemen; sürekli monitörizasyon."
+        }
+       ],
+       "note": "Hiperkapnik solunum yetmezliği (hedef SpO2 %88-92) olan hastada SpO2 için Ölçek 2 kullanılır: 88-92 = 0 puan; oksijen alırken 93-94 = 1, 95-96 = 2, ≥ 97 = 3.",
+       "groups": [
+        {
+         "label": "Solunum sayısı (/dk)",
+         "options": [
+          {
+           "label": "≤ 8",
+           "points": 3
+          },
+          {
+           "label": "9-11",
+           "points": 1
+          },
+          {
+           "label": "12-20",
+           "points": 0
+          },
+          {
+           "label": "21-24",
+           "points": 2
+          },
+          {
+           "label": "≥ 25",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "SpO2 (Ölçek 1)",
+         "options": [
+          {
+           "label": "≤ 91",
+           "points": 3
+          },
+          {
+           "label": "92-93",
+           "points": 2
+          },
+          {
+           "label": "94-95",
+           "points": 1
+          },
+          {
+           "label": "≥ 96",
+           "points": 0
+          }
+         ]
+        },
+        {
+         "label": "Oksijen desteği",
+         "options": [
+          {
+           "label": "Oda havası",
+           "points": 0
+          },
+          {
+           "label": "Oksijen alıyor",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Sistolik KB (mmHg)",
+         "options": [
+          {
+           "label": "≤ 90",
+           "points": 3
+          },
+          {
+           "label": "91-100",
+           "points": 2
+          },
+          {
+           "label": "101-110",
+           "points": 1
+          },
+          {
+           "label": "111-219",
+           "points": 0
+          },
+          {
+           "label": "≥ 220",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "Nabız (/dk)",
+         "options": [
+          {
+           "label": "≤ 40",
+           "points": 3
+          },
+          {
+           "label": "41-50",
+           "points": 1
+          },
+          {
+           "label": "51-90",
+           "points": 0
+          },
+          {
+           "label": "91-110",
+           "points": 1
+          },
+          {
+           "label": "111-130",
+           "points": 2
+          },
+          {
+           "label": "≥ 131",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "Bilinç (ACVPU)",
+         "options": [
+          {
+           "label": "Uyanık (A)",
+           "points": 0
+          },
+          {
+           "label": "Yeni konfüzyon, sese, ağrıya yanıt ya da yanıtsız (C, V, P, U)",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "Vücut sıcaklığı (°C)",
+         "options": [
+          {
+           "label": "≤ 35,0",
+           "points": 3
+          },
+          {
+           "label": "35,1-36,0",
+           "points": 1
+          },
+          {
+           "label": "36,1-38,0",
+           "points": 0
+          },
+          {
+           "label": "38,1-39,0",
+           "points": 1
+          },
+          {
+           "label": "≥ 39,1",
+           "points": 2
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "7 parametre, 0-20"
+    },
+    {
+     "type": "fold",
+     "title": "MEWS hesaplayıcı",
+     "blocks": [
+      {
+       "type": "calc",
+       "id": "mews",
+       "title": "MEWS (modifiye erken uyarı skoru)",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 2,
+         "label": "0-2: düşük risk",
+         "level": "low"
+        },
+        {
+         "min": 3,
+         "max": 4,
+         "label": "3-4: artmış risk",
+         "level": "high",
+         "note": "Daha sık izlem, hekim değerlendirmesi."
+        },
+        {
+         "min": 5,
+         "max": 14,
+         "label": "≥ 5: yüksek risk",
+         "level": "high",
+         "note": "Ölüm ve yoğun bakım yatışı riski belirgin artar (Subbe 2001); acil değerlendirme."
+        }
+       ],
+       "note": "MEWS kurumdan kuruma küçük farklarla kullanılır; burada Subbe 2001 sürümü.",
+       "groups": [
+        {
+         "label": "Sistolik KB (mmHg)",
+         "options": [
+          {
+           "label": "≤ 70",
+           "points": 3
+          },
+          {
+           "label": "71-80",
+           "points": 2
+          },
+          {
+           "label": "81-100",
+           "points": 1
+          },
+          {
+           "label": "101-199",
+           "points": 0
+          },
+          {
+           "label": "≥ 200",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Nabız (/dk)",
+         "options": [
+          {
+           "label": "< 40",
+           "points": 2
+          },
+          {
+           "label": "41-50",
+           "points": 1
+          },
+          {
+           "label": "51-100",
+           "points": 0
+          },
+          {
+           "label": "101-110",
+           "points": 1
+          },
+          {
+           "label": "111-129",
+           "points": 2
+          },
+          {
+           "label": "≥ 130",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "Solunum sayısı (/dk)",
+         "options": [
+          {
+           "label": "< 9",
+           "points": 2
+          },
+          {
+           "label": "9-14",
+           "points": 0
+          },
+          {
+           "label": "15-20",
+           "points": 1
+          },
+          {
+           "label": "21-29",
+           "points": 2
+          },
+          {
+           "label": "≥ 30",
+           "points": 3
+          }
+         ]
+        },
+        {
+         "label": "Vücut sıcaklığı (°C)",
+         "options": [
+          {
+           "label": "< 35",
+           "points": 2
+          },
+          {
+           "label": "35-38,4",
+           "points": 0
+          },
+          {
+           "label": "≥ 38,5",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Bilinç (AVPU)",
+         "options": [
+          {
+           "label": "Uyanık (A)",
+           "points": 0
+          },
+          {
+           "label": "Sese yanıt (V)",
+           "points": 1
+          },
+          {
+           "label": "Ağrıya yanıt (P)",
+           "points": 2
+          },
+          {
+           "label": "Yanıtsız (U)",
+           "points": 3
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "5 parametre, 0-14"
+    },
+    {
+     "type": "fold",
+     "title": "SOFA hesaplayıcı (Sepsis-3 ölçütü)",
+     "blocks": [
+      {
+       "type": "calc",
+       "id": "sofa",
+       "title": "SOFA",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 1,
+         "label": "0-1: belirgin organ disfonksiyonu yok",
+         "level": "low",
+         "note": "Bazal SOFA biliniyorsa artışa bak; bilinmiyorsa 0 kabul edilir."
+        },
+        {
+         "min": 2,
+         "max": 24,
+         "label": "≥ 2 (akut artış): sepsis ölçütü karşılanıyor",
+         "level": "high",
+         "note": "Enfeksiyon şüphesiyle birlikte = sepsis. Toplam arttıkça mortalite artar."
+        }
+       ],
+       "note": "Sepsis-3 tanımı bazale göre ≥ 2 puan artışa dayanır; burada mutlak toplam hesaplanır. Sedasyonlu hastada GKS sedasyon öncesi değerle puanlanır.",
+       "groups": [
+        {
+         "label": "Solunum: PaO2/FiO2 (mmHg)",
+         "options": [
+          {
+           "label": "≥ 400",
+           "points": 0
+          },
+          {
+           "label": "< 400",
+           "points": 1
+          },
+          {
+           "label": "< 300",
+           "points": 2
+          },
+          {
+           "label": "< 200 ve solunum desteği",
+           "points": 3
+          },
+          {
+           "label": "< 100 ve solunum desteği",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Pıhtılaşma: trombosit (×10³/µL)",
+         "options": [
+          {
+           "label": "≥ 150",
+           "points": 0
+          },
+          {
+           "label": "< 150",
+           "points": 1
+          },
+          {
+           "label": "< 100",
+           "points": 2
+          },
+          {
+           "label": "< 50",
+           "points": 3
+          },
+          {
+           "label": "< 20",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Karaciğer: bilirubin (mg/dL)",
+         "options": [
+          {
+           "label": "< 1,2",
+           "points": 0
+          },
+          {
+           "label": "1,2-1,9",
+           "points": 1
+          },
+          {
+           "label": "2,0-5,9",
+           "points": 2
+          },
+          {
+           "label": "6,0-11,9",
+           "points": 3
+          },
+          {
+           "label": "≥ 12,0",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Kalp-damar (vazopresör: mcg/kg/dk, ≥ 1 saat)",
+         "options": [
+          {
+           "label": "OAB ≥ 70",
+           "points": 0
+          },
+          {
+           "label": "OAB < 70",
+           "points": 1
+          },
+          {
+           "label": "Dopamin ≤ 5 ya da dobutamin (herhangi doz)",
+           "points": 2
+          },
+          {
+           "label": "Dopamin > 5 ya da adrenalin ≤ 0,1 ya da noradrenalin ≤ 0,1",
+           "points": 3
+          },
+          {
+           "label": "Dopamin > 15 ya da adrenalin > 0,1 ya da noradrenalin > 0,1",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Santral sinir sistemi: GKS",
+         "options": [
+          {
+           "label": "15",
+           "points": 0
+          },
+          {
+           "label": "13-14",
+           "points": 1
+          },
+          {
+           "label": "10-12",
+           "points": 2
+          },
+          {
+           "label": "6-9",
+           "points": 3
+          },
+          {
+           "label": "< 6",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Böbrek: kreatinin (mg/dL) ya da idrar",
+         "options": [
+          {
+           "label": "< 1,2",
+           "points": 0
+          },
+          {
+           "label": "1,2-1,9",
+           "points": 1
+          },
+          {
+           "label": "2,0-3,4",
+           "points": 2
+          },
+          {
+           "label": "3,5-4,9 ya da idrar < 500 mL/gün",
+           "points": 3
+          },
+          {
+           "label": "≥ 5,0 ya da idrar < 200 mL/gün",
+           "points": 4
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "6 sistem, 0-24"
+    },
+    {
+     "type": "fold",
+     "title": "SOFA-2 (2025) ve hesaplayıcı",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "2025'te JAMA'da yayımlanan **SOFA-2**, 30 yıllık SOFA'yı güncelledi: modern tedavileri (yüksek akım oksijen, NIV, ECMO, renal replasman, mekanik dolaşım desteği) içeriyor, PaO2 yoksa SpO2/FiO2 kullanımına izin veriyor, deliryum tedavisini beyin puanına ekliyor ve noradrenalin + adrenalin dozlarını topluyor. Sepsis-3 tanımı henüz SOFA-2'ye göre yeniden yazılmadı; tanı için klasik SOFA geçerli.",
+       "refs": [
+        "sofa2",
+        "sofa2r"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "sofa2",
+       "title": "SOFA-2",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 1,
+         "label": "0-1",
+         "level": "low"
+        },
+        {
+         "min": 2,
+         "max": 24,
+         "label": "≥ 2: organ disfonksiyonu",
+         "level": "high",
+         "note": "Puan arttıkça yoğun bakım mortalitesi artar."
+        }
+       ],
+       "note": "Her sistemde son 24 saatteki en kötü değer puanlanır. PaO2 yoksa SpO2/FiO2 eşikleri kullanılır (SOFA-2 dipnotları).",
+       "groups": [
+        {
+         "label": "Beyin: GKS",
+         "options": [
+          {
+           "label": "15 (deliryum ilacı yok)",
+           "points": 0
+          },
+          {
+           "label": "13-14 ya da deliryum için ilaç alıyor",
+           "points": 1
+          },
+          {
+           "label": "9-12",
+           "points": 2
+          },
+          {
+           "label": "6-8",
+           "points": 3
+          },
+          {
+           "label": "3-5",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Solunum: PaO2/FiO2 (mmHg)",
+         "options": [
+          {
+           "label": "> 300",
+           "points": 0
+          },
+          {
+           "label": "≤ 300",
+           "points": 1
+          },
+          {
+           "label": "≤ 225",
+           "points": 2
+          },
+          {
+           "label": "≤ 150 ve ileri solunum desteği",
+           "points": 3
+          },
+          {
+           "label": "≤ 75 ve ileri solunum desteği ya da ECMO",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Kalp-damar (noradrenalin + adrenalin toplamı, mcg/kg/dk)",
+         "options": [
+          {
+           "label": "OAB ≥ 70, vazoaktif yok",
+           "points": 0
+          },
+          {
+           "label": "OAB < 70, vazoaktif yok",
+           "points": 1
+          },
+          {
+           "label": "Düşük doz (≤ 0,2) ya da başka herhangi bir vazopresör/inotrop",
+           "points": 2
+          },
+          {
+           "label": "Orta doz (> 0,2-0,4) ya da düşük doz + başka ajan",
+           "points": 3
+          },
+          {
+           "label": "Yüksek doz (> 0,4) ya da orta doz + başka ajan ya da mekanik dolaşım desteği",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Karaciğer: bilirubin (mg/dL)",
+         "options": [
+          {
+           "label": "≤ 1,2",
+           "points": 0
+          },
+          {
+           "label": "≤ 3,0",
+           "points": 1
+          },
+          {
+           "label": "≤ 6,0",
+           "points": 2
+          },
+          {
+           "label": "≤ 12,0",
+           "points": 3
+          },
+          {
+           "label": "> 12,0",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Böbrek: kreatinin (mg/dL) ya da idrar",
+         "options": [
+          {
+           "label": "≤ 1,2",
+           "points": 0
+          },
+          {
+           "label": "≤ 2,0 ya da idrar < 0,5 mL/kg/sa 6-12 saat",
+           "points": 1
+          },
+          {
+           "label": "≤ 3,5 ya da idrar < 0,5 mL/kg/sa ≥ 12 saat",
+           "points": 2
+          },
+          {
+           "label": "> 3,5 ya da idrar < 0,3 mL/kg/sa ≥ 24 saat ya da ≥ 12 saat anüri",
+           "points": 3
+          },
+          {
+           "label": "Renal replasman alıyor ya da ölçütlerini karşılıyor",
+           "points": 4
+          }
+         ]
+        },
+        {
+         "label": "Hemostaz: trombosit (×10³/µL)",
+         "options": [
+          {
+           "label": "> 150",
+           "points": 0
+          },
+          {
+           "label": "≤ 150",
+           "points": 1
+          },
+          {
+           "label": "≤ 100",
+           "points": 2
+          },
+          {
+           "label": "≤ 80",
+           "points": 3
+          },
+          {
+           "label": "≤ 50",
+           "points": 4
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "2025 güncellemesi"
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "Pnömonili 72 yaşında hasta: SS 26, SpO2 %91 (2 L/dk O2 ile), KB 94/56, nabız 118, yeni konfüzyon, ateş 38,6 °C.",
+     "steps": [
+      "NEWS2: SS 26 = 3, SpO2 91 = 3, O2 = 2, SKB 94 = 2, nabız 118 = 2, konfüzyon = 3, ateş 38,6 = 1.",
+      "Toplam NEWS2 = 16 (≥ 7, yüksek risk).",
+      "qSOFA: SS ≥ 22 (1) + konfüzyon (1) + SKB ≤ 100 (1) = 3."
+     ],
+     "result": "NEWS2 16 ve qSOFA 3: acil ekip, muhtemel sepsis; antibiyotik 1 saat içinde, laktat ve kültür, SOFA ile organ disfonksiyonu belgelensin."
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tedavi hedefleri",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Antibiyotik:** şok, kesin ve muhtemel sepsiste ≤ 1 saat; olası sepsiste ≤ 3 saat.",
+      "**Sıvı:** hipoperfüzyonda ≥ 30 mL/kg **dengeli kristaloid**, ilk 3 saatte.",
+      "**Basınç:** OAB **65** (≥ 65 yaş: 60-65); noradrenalin **periferikten**, beklemeden.",
+      "**Perfüzyon:** laktat 2 saatte ≥ %10 düşsün, kapiller dolum ≤ 3 sn.",
+      "**Kaynak kontrolü:** ≤ 6 saat."
      ],
      "refs": [
       "ssc26"
      ]
     },
     {
-     "type": "table",
-     "headers": [
-      "Kalem",
-      "SSC 2026 önerisi"
+     "type": "image",
+     "src": "images/sepsis/sepsis-saatler.svg",
+     "title": "Sepsiste saatler",
+     "caption": "Tanıma anından 6. saate kadar yapılacaklar ve resüsitasyon hedefleri (SSC 2026).",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "fold",
+     "title": "Antimikrobiyal tedavi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Öneri",
+        "Güç"
+       ],
+       "rows": [
+        [
+         "Septik şokta (olası, muhtemel, kesin) hemen, ideal ≤ 1 saat",
+         "Güçlü"
+        ],
+        [
+         "Şoksuz kesin/muhtemel sepsiste ≤ 1 saat",
+         "Güçlü"
+        ],
+        [
+         "Şoksuz olası sepsiste hızlı değerlendirme; şüphe sürerse ≤ 3 saat",
+         "Koşullu"
+        ],
+        [
+         "Düşük olasılık, şok yok: ertele ve izle",
+         "Koşullu"
+        ],
+        [
+         "Kan kültürü antibiyotikten önce (geciktirmeden)",
+         "Güçlü"
+        ],
+        [
+         "Belirli ÇİD patojeni (MRSA vb.) riski yüksekse ampirik kapsa; düşükse kapsama",
+         "Koşullu"
+        ],
+        [
+         "Risk faktörü yoksa rutin anaerop kapsamı ve ampirik antifungal yok",
+         "Koşullu"
+        ],
+        [
+         "Beta-laktamlarda yükleme dozundan sonra **uzatılmış infüzyon**",
+         "Güçlü (2026'da yükseldi)"
+        ],
+        [
+         "Kültür ve duyarlılık belliyse **daralt** (de-eskalasyon)",
+         "Güçlü (2026'da yükseldi)"
+        ],
+        [
+         "Kaynak kontrolü yeterliyse kısa süre; süre belirsizse prokalsitonin + klinik ile kes",
+         "Koşullu"
+        ]
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
      ],
-     "rows": [
-      [
-       "Sıvı tipi",
-       "Dengeli kristaloid (TBH'de SF); albümin ekleme, nişasta ve jelatin önerilmez"
-      ],
-      [
-       "Vazopresör",
-       "Noradrenalin ilk; vazopressin ek; sonra adrenalin. Kardiyak disfonksiyonda dobutamin eklenebilir"
-      ],
-      [
-       "OAB",
-       "65 mmHg; ≥ 65 yaşta başlangıçta 60-65"
-      ],
-      [
-       "Kortikosteroid",
-       "Septik şokta IV kortikosteroid (koşullu). Pratikte hidrokortizon 200 mg/gün (50 mg 6 saatte bir) [T]"
-      ],
-      [
-       "Antibiyotik",
-       "Uzatılmış beta-laktam infüzyonu (güçlü), kültüre göre daraltma (güçlü), kaynak kontrolü sonrası kısa süre"
-      ],
-      [
-       "Anaerop ve antifungal",
-       "Düşük riskli hastada (çoğu TKP ve İYE) rutin anaerop kapsamı ve ampirik antifungal önerilmez"
-      ],
-      [
-       "Önerilmeyenler",
-       "IV C vitamini, IVIG, kan arındırma, ateş düşürücü ile sonuç iyileştirme, levosimendan, beta-bloker, terlipressin"
-      ],
-      [
-       "Bikarbonat",
-       "Laktik asidozda hemodinami için değil; pH ≤ 7,2 + AKI evre 2-3 ise düşünülür"
-      ],
-      [
-       "Glukoz",
-       "≥ 180 mg/dL'de insülin"
-      ]
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Zamanlama, spektrum, süre"
+    },
+    {
+     "type": "fold",
+     "title": "Sıvı resüsitasyonu",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hipoperfüzyon ya da şokta **ilk 3 saatte en az 30 mL/kg** IV kristaloid (koşullu, düşük kesinlik).",
+        "İlk sıvı **kristaloid** (güçlü); **dengeli kristaloid** serum fizyolojiğe tercih (koşullu, 2026'da yükseldi). Travmatik beyin hasarı varsa SF.",
+        "Albümin ekleme (koşullu), **nişasta yok** (güçlü), jelatin yok (koşullu).",
+        "30 mL/kg'dan sonra sıvı kararını **dinamik ölçümlerle** ver (pasif bacak kaldırma + VTI/nabız basıncı değişimi; koşullu, 2026'da yükseldi). Liberal ya da kısıtlayıcı strateji hastaya göre seçilir.",
+        "Resüsitasyondan sonra sıvı yüklenmesine karşı aktif sıvı uzaklaştırma düşün."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
      ],
-     "refs": [
-      "ssc26"
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "30 mL/kg, dengeli, dinamik"
+    },
+    {
+     "type": "fold",
+     "title": "Vazopresörler ve inotroplar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**OAB hedefi 65 mmHg** (güçlü); ≥ 65 yaşta başlangıçta **60-65** (koşullu).",
+        "**Noradrenalin ilk seçenek** (dopamin, adrenalin ve selepressine karşı güçlü; vazopressin ve anjiyotensin II'ye karşı koşullu).",
+        "Sıvıyı beklemeden ya da santral kateter beklemeden **periferik yoldan başla** (koşullu): büyük, proksimal ven, sık kontrol.",
+        "Noradrenalin dozu artıyorsa **vazopressin ekle** (koşullu; panelin pratiğinde medyan noradrenalin 0,3 mcg/kg/dk, vazopressin sabit 0,03 Ü/dk).",
+        "Noradrenalin + vazopressine rağmen OAB yetersizse **adrenalin ekle** (koşullu).",
+        "Kalp disfonksiyonu + süren hipoperfüzyonda inotrop: noradrenaline **dobutamin** ekle ya da tek başına adrenalin (koşullu). Levosimendan önerilmez.",
+        "Yüksek ya da artan vazopresör dozunda **invaziv arter basıncı** izlemi."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "OAB 65, noradrenalin, vazopressin"
+    },
+    {
+     "type": "fold",
+     "title": "Kortikosteroid ve destek tedavisi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Septik şokta **IV kortikosteroid** (koşullu, 2026'da zayıfladı). Panelin pratiği: **hidrokortizon 200 mg/gün** (50 mg 6 saatte bir), genellikle noradrenalin ≥ 0,2 mcg/kg/dk iken; ± fludrokortizon.",
+        "**Glukoz:** ≥ 180 mg/dL'de insülin başla (güçlü).",
+        "**Transfüzyon:** kısıtlayıcı strateji (güçlü).",
+        "**VTE profilaksisi:** farmakolojik (güçlü), DMAH tercih (güçlü).",
+        "**Bikarbonat:** laktik asidozda hemodinami için verilmez; pH ≤ 7,2 + AKİ evre 2-3 ise düşün (koşullu).",
+        "**Beslenme:** 72 saat içinde enteral (koşullu). **Stres ülseri:** kanama riski varsa PPI.",
+        "Yoğun bakım gerekiyorsa **6 saat içinde** yatış (koşullu)."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hidrokortizon, glukoz, transfüzyon"
+    },
+    {
+     "type": "fold",
+     "title": "Kaynak kontrolü",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kaynak kontrolü gereken odağı hızla belirle (iyi uygulama) ve **erken**, ideal **≤ 6 saat** içinde kontrol et (koşullu).",
+        "En az invaziv etkili yöntem: perkütan drenaj, nefrostomi/JJ stent, ERCP, kateter çekme; gerekirse cerrahi.",
+        "Damar içi cihaz olası odaksa, başka damar yolu açıldıktan sonra çıkar."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "≤ 6 saat"
+    },
+    {
+     "type": "fold",
+     "title": "Önerilmeyenler",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "IV C vitamini (koşullu karşı), kan arındırma ve polimiksin B hemoperfüzyonu (koşullu karşı).",
+        "Terlipressin, levosimendan, sepsis tedavisi olarak beta-bloker (koşullu karşı).",
+        "Nişasta (güçlü karşı), jelatin (koşullu karşı).",
+        "Belirgin endikasyon yokken renal replasman (koşullu karşı)."
+       ],
+       "refs": [
+        "ssc26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bunları yapma"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "'Önce 30 mL/kg bitsin, sonra vazopresör' yaklaşımı yanlış: hipotansiyon derinse noradrenalini sıvıyla birlikte, periferik yoldan başlat.",
+      "Kültür için antibiyotiği bekletme: kan kültürü alınamıyorsa antibiyotik yine 1 saatte gider.",
+      "İlk dozu böbrek fonksiyonuna göre azaltma; yükleme dozu tam verilir, idame doz ayarlanır."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Septik şokta 'ilk saat paketi': laktat, 2 set kültür, antibiyotik, 30 mL/kg dengeli kristaloid, OAB < 65 ise noradrenalin.",
+      "Vazopressin eklemek noradrenalin dozunu azaltır ve AF riskini düşürebilir.",
+      "Kapiller dolum zamanı laktattan hızlı değişir; her 30 dakikada bak."
      ]
     }
    ]
@@ -163,7 +1383,7 @@
       ],
       [
        "Odak bilinmiyor, şok",
-       "Piperasilin-tazobaktam veya meropenem ± vankomisin; yerel direnç verine göre"
+       "Piperasilin-tazobaktam veya meropenem ± vankomisin; yerel direnç verisine göre"
       ]
      ],
      "refs": [
@@ -179,7 +1399,7 @@
   },
   {
    "key": "hesap",
-   "title": "Hesaplayıcı",
+   "title": "İlk saat hesapları",
    "minutes": 1,
    "blocks": [
     {
@@ -224,17 +1444,22 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "SSC 2026 ilk kez yaşlı hastalar için daha düşük başlangıç OAB hedefini (60-65 mmHg) önerdi; 65 çalışmasında permisif hipotansiyon güvenli bulunmuştu."
+     "text": "Sepsis-3 ölçütleri 1,3 milyon hastanın elektronik kaydından türetildi: enfeksiyon şüphesi olan hastada SOFA'da ≥ 2 artış hastane mortalitesini yaklaşık %10'a çıkarıyordu (Seymour 2016)."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kumar ve arkadaşlarının 2006'daki çalışmasında septik şokta antibiyotiğin her saatlik gecikmesi sağkalımı yaklaşık %7,6 azaltıyordu; bu çalışma 'altın saat' kavramının temelidir."
+     "text": "Kumar ve arkadaşlarının 2006'daki çalışmasında septik şokta etkili antibiyotiğin her saatlik gecikmesi sağkalımı yaklaşık %7,6 azaltıyordu; 'altın saat' kavramı buradan doğdu."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "SSC 2026'da 129 öneri var ve bunların 46'sı yeni ya da önemli ölçüde değişti."
+     "text": "SSC 2026'da 129 öneri var, 46'sı yeni ya da önemli ölçüde değişti. İlk kez yaşlılar için daha düşük OAB hedefi (60-65) ve 'olası/muhtemel/kesin sepsis' dili geldi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SOFA 1996'da yazıldığında yüksek akım oksijen, NIV ve ECMO yaygın değildi; SOFA-2 (2025) bu yüzden geliştirildi."
     }
    ]
   },
@@ -247,11 +1472,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Şok = antibiyotik hemen; kesin/olası sepsis 1 saat; belirsiz 3 saat.",
-      "30 mL/kg, dengeli kristaloid.",
-      "Noradrenalin periferikten, OAB 65 (≥ 65 yaş: 60-65).",
-      "Kaynak kontrolü ≤ 6 saat.",
-      "qSOFA tek başına tarama aracı değil."
+      "Sepsis = enfeksiyon + SOFA ≥ 2 artış. Septik şok = vazopresör (OAB ≥ 65) + laktat > 2.",
+      "Tarama NEWS2/MEWS/SIRS; qSOFA tek başına değil.",
+      "Kesin/muhtemel sepsis ve şok: antibiyotik 1 saat. Olası sepsis: 3 saat.",
+      "30 mL/kg dengeli kristaloid, ilk 3 saat.",
+      "OAB 65 (≥ 65 yaş: 60-65). Noradrenalin periferikten.",
+      "Laktat 2 saatte bir, hedef ≥ %10 düşüş. Kaynak kontrolü ≤ 6 saat."
      ]
     }
    ]
@@ -265,10 +1491,13 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Sepsis-3: SOFA'da ≥ 2 artış; SIRS tanım için artık kullanılmıyor.",
-      "Septik şokta mortalite > %40.",
-      "Prokalsitonin antibiyotik başlama kararında değil, kesme kararında yardımcı olabilir.",
-      "Sepsiste ilk vazopresör noradrenalin (güçlü öneri)."
+      "Sepsis-3: SIRS tanım ölçütü değil; 'ağır sepsis' terimi kaldırıldı.",
+      "Septik şok tanımı: sıvıya rağmen OAB ≥ 65 için vazopresör **ve** laktat > 2 mmol/L. Mortalite > %40.",
+      "qSOFA: SS ≥ 22, bilinç değişikliği, SKB ≤ 100 (her biri 1 puan, ≥ 2 pozitif).",
+      "SSC 2026: tarama için qSOFA yerine NEWS/NEWS2/MEWS/SIRS (güçlü öneri).",
+      "Sepsiste ilk vazopresör noradrenalin; ikinci vazopressin; üçüncü adrenalin.",
+      "Prokalsitonin antibiyotik başlatmada değil, kesmede yardımcı.",
+      "SOFA bileşenleri: PaO2/FiO2, trombosit, bilirubin, OAB/vazopresör, GKS, kreatinin/idrar."
      ]
     }
    ]
@@ -282,9 +1511,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Kültür almak için antibiyotiği 45 dakikadan fazla geciktirme.",
+      "Triajda NEWS2 ≥ 5 olan her hastada 'enfeksiyon olabilir mi?' diye sor ve laktat iste.",
       "İlk antibiyotik dozunu tam yükleme dozu olarak ver (böbrek yetmezliğinde bile ilk doz azaltılmaz).",
       "Kaynak kontrolünü 'antibiyotik başladı' diye erteleme: apse, tıkalı üreter, nekrotik doku, enfekte kateter.",
+      "Olası sepsiste saat başlat: 3 saat dolmadan ya antibiyotik başla ya da başka tanıyı belgele.",
       "Yaşlı ve immünsüprese hastada ateş olmayabilir; hipotermi kötü prognoz göstergesi."
      ]
     }
@@ -299,8 +1529,15 @@
      "type": "case",
      "title": "Kurgu vaka",
      "text": "74 yaşında, 60 kg kadın; ateş, yan ağrısı, konfüzyon. KB 84/48, laktat 4,1. US'de sol hidronefroz ve taş.",
-     "question": "İlk saatte ne yaparsın?",
-     "answer": "Ürosepsis + septik şok. Kan ve idrar kültürü, hemen antibiyotik (ESBL riskine göre seftriakson veya karbapenem), 1800 mL (30 mL/kg) dengeli kristaloid, periferik noradrenalin ile OAB 60-65, üroloji ile 6 saat içinde dekompresyon (nefrostomi veya JJ stent)."
+     "question": "Tanı, sınıf ve ilk saatte ne yaparsın?",
+     "answer": "Kesin sepsis (ürosepsis) ve 30 mL/kg sonrası vazopresör gerekirse septik şok. Kan ve idrar kültürü, hemen antibiyotik (ESBL riskine göre seftriakson ya da karbapenem), 1800 mL (30 mL/kg) dengeli kristaloid, periferik noradrenalin ile OAB 60-65 (yaş ≥ 65), laktatı 2 saatte tekrarla, üroloji ile 6 saat içinde dekompresyon (nefrostomi ya da JJ stent)."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "68 yaşında KOAH'lı erkek: artmış nefes darlığı, balgam rengi değişmemiş, ateş 37,6 °C, NEWS2 6, laktat 1,6, akciğer grafisinde net infiltrat yok, KB normal.",
+     "question": "Sepsis olasılığı ve antibiyotik zamanlaması?",
+     "answer": "Olası sepsis: KOAH alevlenmesi en az pnömoni kadar olası, şok yok. Zaman sınırlı hızlı değerlendirme (POCUS, tekrar muayene, CRP, gerekirse BT). Enfeksiyon şüphesi sürerse antibiyotik sepsisin ilk düşünüldüğü andan itibaren 3 saat içinde."
     }
    ]
   },
@@ -312,10 +1549,19 @@
     {
      "type": "change",
      "date": "2026",
-     "old": "SSC 2021: OAB 65; qSOFA tek başına önerilmez (güçlü); sıvı 30 mL/kg (zayıf).",
-     "new": "SSC 2026: OAB 65 aralık olarak, ≥ 65 yaşta 60-65; tarama NEWS/MEWS/SIRS; uzatılmış beta-laktam infüzyonu ve daraltma güçlü öneri; düşük riskte rutin anaerop/antifungal yok.",
+     "old": "SSC 2021: qSOFA tek başına önerilmez; sıvıda dengeli kristaloid zayıf öneri; şokta ve olası şokta antibiyotik 1 saat, şoksuz olası sepsiste 3 saat.",
+     "new": "SSC 2026: tarama NEWS/NEWS2/MEWS/SIRS (güçlü); 'kesin, muhtemel, olası, olası değil' sınıfları; ≥ 65 yaşta OAB 60-65; uzatılmış beta-laktam infüzyonu ve de-eskalasyon güçlü; noradrenalin ilk seçenek önerisi vazopressin/anjiyotensin II'ye karşı koşulluya indi; kortikosteroid koşullu.",
      "refs": [
       "ssc26"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "SOFA (1996).",
+     "new": "SOFA-2: yeni eşikler, ileri solunum desteği, ECMO, renal replasman, mekanik dolaşım desteği ve deliryum tedavisi skora girdi.",
+     "refs": [
+      "sofa2"
      ]
     }
    ]
@@ -341,6 +1587,76 @@
    "type": "consensus",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/"
+  },
+  {
+   "id": "seymour16",
+   "title": "Assessment of Clinical Criteria for Sepsis: For the Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+   "authors": "Seymour CW, Liu VX, Iwashyna TJ, et al.",
+   "journal": "JAMA. 2016;315(8):762-774",
+   "year": 2016,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26903335/"
+  },
+  {
+   "id": "shankar16",
+   "title": "Developing a New Definition and Assessing New Clinical Criteria for Septic Shock (Sepsis-3)",
+   "authors": "Shankar-Hari M, Phillips GS, Levy ML, et al.",
+   "journal": "JAMA. 2016;315(8):775-787",
+   "year": 2016,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26903336/"
+  },
+  {
+   "id": "news2",
+   "title": "National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS",
+   "authors": "Royal College of Physicians",
+   "journal": "RCP London. 2017",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/"
+  },
+  {
+   "id": "mews",
+   "title": "Validation of a modified Early Warning Score in medical admissions",
+   "authors": "Subbe CP, Kruger M, Rutherford P, Gemmel L",
+   "journal": "QJM. 2001;94(10):521-526",
+   "year": 2001,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11588210/"
+  },
+  {
+   "id": "sofa1",
+   "title": "The SOFA (Sepsis-related Organ Failure Assessment) score to describe organ dysfunction/failure",
+   "authors": "Vincent JL, Moreno R, Takala J, et al.",
+   "journal": "Intensive Care Med. 1996;22(7):707-710",
+   "year": 1996,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8844239/"
+  },
+  {
+   "id": "sofa2",
+   "title": "Development and Validation of the Sequential Organ Failure Assessment (SOFA)-2 Score",
+   "authors": "Ranzani OT, Singer M, Salluh JIF, et al.",
+   "journal": "JAMA. 2025",
+   "year": 2025,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41159833/"
+  },
+  {
+   "id": "sofa2r",
+   "title": "Rationale and Methodological Approach Underlying the Development of the SOFA-2 Score: A Consensus Statement",
+   "authors": "Moreno R, Rhodes A, Ranzani OT, et al.",
+   "journal": "JAMA Netw Open. 2025;8(10):e2545040",
+   "year": 2025,
+   "type": "consensus",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2025.45040"
   },
   {
    "id": "kumar2006",

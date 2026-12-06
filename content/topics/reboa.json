@@ -1,0 +1,616 @@
+{
+ "id": "reboa",
+ "title": "REBOA",
+ "chapter": "resusitasyon",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "UK-REBOA RKÇ + EAST 2025 + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "**REBOA:** femoral arterden ilerletilen balonla aortun geçici olarak tıkanması. Amaç: diyafram altı kanamayı yavaşlatıp kalp ve beyin perfüzyonunu artırarak **cerrahi ya da girişimsel kanama kontrolüne zaman kazanmak**. Tedavi değil, köprü.",
+  "Bölgeler: **Zone I** (sol subklavyen distali-çölyak; karın içi kanama, arrest), **Zone II** (kullanılmaz), **Zone III** (renal altı; pelvik kanama).",
+  "**Tek RKÇ (UK-REBOA, 2023):** REBOA grubunda 90. gün mortalitesi %54, standart bakımda %42; zarar olasılığı %87, çalışma zarar kuralıyla erken durduruldu. Kanama kontrolüne kadar geçen süre uzadı.",
+  "Kayıt çalışmaları çelişkili: ABD ve Japonya kayıtlarında REBOA ile mortalite daha yüksek; travmatik arrestte resüsitatif torakotomiye göre daha iyi sağkalım (seçim yanlılığı büyük).",
+  "Kılavuzlar: rutin kullanım önerilmiyor. EAST 2025 diyafram altı kanama ve pelvik kırıkta **karşı**, travmatik arrestte torakotomi yerine **lehine** (koşullu, çok düşük kesinlik); Avrupa travma kılavuzu yalnızca 'aşırı durumlarda zaman kazanmak için'."
+ ],
+ "sections": [
+  {
+   "key": "nedir",
+   "title": "REBOA nedir, nasıl çalışır?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/resus/reboa-zonlar.svg",
+     "title": "REBOA: aort bölgeleri",
+     "caption": "Aortun REBOA bölgeleri. Zone I: sol subklavyen arter distalinden çölyak trunkusa; Zone II: çölyak-renal arterler (balon şişirilmez); Zone III: renal arterlerin altından aort bifurkasyonuna.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Fizyoloji:** balon aortu tıkayınca afterload ve proksimal basınç yükselir; koroner ve serebral perfüzyon artar, balonun distalindeki kanama yavaşlar. Bedeli: **distal iskemi** (bağırsak, böbrek, karaciğer, bacaklar), balon indirilince **reperfüzyon hasarı** (asidoz, hiperkalemi, kardiyovasküler kollaps) ve kanama kontrolünün gecikmesi.",
+     "refs": [
+      "east25",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Anatomi",
+      "Ne için?",
+      "Güvenli süre [T]"
+     ],
+     "rows": [
+      [
+       "Zone I",
+       "Sol subklavyen distali → çölyak",
+       "Karın içi kanama, travmatik arrest",
+       "≈ 30 dk (visseral iskemi)"
+      ],
+      [
+       "Zone II",
+       "Çölyak → renal arterler",
+       "Kullanılmaz",
+       "-"
+      ],
+      [
+       "Zone III",
+       "Renal altı → bifurkasyon",
+       "Pelvik ve bileşke bölge kanaması",
+       "≈ 60 dk"
+      ]
+     ],
+     "refs": [
+      "east25"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Tam (total) REBOA:** aort tamamen tıkanır; en fazla iskemi.",
+      "**Parsiyel REBOA (pREBOA):** balon kısmen şişirilerek distal akıma izin verilir; iskemi süresini uzatmak için geliştirildi, insan verisi sınırlı.",
+      "**Aralıklı REBOA:** belirli aralıklarla indirip şişirme; yine sınırlı veri.",
+      "**Uygulama:** ultrason eşliğinde ana femoral arter (çoğu zaman 7 Fr kılıf), uzunluğu dış işaretlerle tahmin et (Zone I ksifoid, Zone III göbek hizası), şişir, grafi ya da skopi ile yer doğrula, şişirme saatini kaydet."
+     ],
+     "refs": [
+      "east25",
+      "ukreboa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kimde",
+   "title": "Kimde düşünülür?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Diyafram altı, basıyla durdurulamayan gövde kanaması** ve sıvı/kan ürünlerine yanıtsız ya da geçici yanıtlı şok (Zone I).",
+      "**Hemodinamisi bozuk pelvik kırık** (Zone III).",
+      "**Travmatik arrest ya da arrest öncesi** (Zone I): resüsitatif torakotomiye alternatif olarak.",
+      "Travma dışı: plasenta akreta spektrumunda sezaryen öncesi **profilaktik** REBOA (planlı, kontrollü ortam), rüptüre AAA'da köprü (veri tek merkezli), travma dışı kardiyak arrest (araştırma)."
+     ],
+     "refs": [
+      "east25"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Göğüs, boyun ve aksiller kanamada REBOA yarar sağlamaz ve proksimal kanamayı artırabilir; diyafram üstü kanama şüphesi kontrendikasyondur."
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Literatür: REBOA uygulanan hastalara ne oldu?",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Aşağıda REBOA'nın klinik sonuçlarını ölçen başlıca çalışmalar var. Değerlendirirken iki şeyi akılda tut: (1) RKÇ tek ve küçük; (2) kayıt çalışmalarında REBOA'yı kimin ve neden aldığı (endikasyon yanlılığı) ile 'REBOA'ya kadar yaşayan' hastaların seçilmesi (sağkalım yanlılığı) sonuçları her iki yöne de çarpıtabilir.",
+     "refs": [
+      "east25"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/resus/reboa-kanit.svg",
+     "title": "REBOA: çalışmaların mortalite özeti",
+     "caption": "Başlıca çalışmalarda REBOA ve karşılaştırma grubunda mortalite. UK-REBOA ve ACS-TQIP'te REBOA aleyhine, AORTA kaydında (torakotomiye karşı) REBOA lehine fark; REBOARREST'te fark yok.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "fold",
+     "title": "Randomize kontrollü çalışmalar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Çalışma",
+        "Hasta ve tasarım",
+        "Sonuç"
+       ],
+       "rows": [
+        [
+         "**UK-REBOA** (Jansen, JAMA 2023)",
+         "16 İngiliz majör travma merkezi; diyafram altı ölümcül kanama; acil serviste REBOA + standart bakım (46) vs standart bakım (44); Bayesyen RKÇ",
+         "90. gün mortalite **%54 vs %42** (OR 1,58; %95 KrA 0,72-3,52); **zarar olasılığı %86,9**. Kanamadan ölüm %32 vs %17, çoğu ilk 24 saatte. Kesin kanama kontrolüne süre medyan 83 vs 64 dk. Zarar kuralı karşılandığı için 90 hastada durduruldu (hedef 120)."
+        ],
+        [
+         "**REBOARREST** (Brede, Crit Care 2026)",
+         "Norveç, Danimarka, İtalya; 12 merkez; travma dışı hastane dışı arrest; İKYD + hastane öncesi REBOA (88) vs İKYD (91)",
+         "Kalıcı ROSC %28 vs %26 (fark %1,8; %95 GA -11 ile 15; p = 0,78); 30. gün sağkalım %7 vs %7; iyi nörolojik sonuç %6 vs %3 (anlamsız). Balon yalnızca 51/88 hastada şişirilebildi, arrestten tıkamaya medyan 47 dk."
+        ]
+       ],
+       "refs": [
+        "ukreboa",
+        "reboarrest"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Kayıt çalışmaları (REBOA aleyhine)",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Çalışma",
+        "Hasta ve tasarım",
+        "Sonuç"
+       ],
+       "rows": [
+        [
+         "**ACS-TQIP** (Joseph, JAMA Surg 2019)",
+         "ABD ulusal travma kaydı 2015-2016; 140 REBOA hastası, 1:2 eşleştirilmiş 280 kontrol",
+         "Mortalite **%35,7 vs %18,9**; 24 saatlik mortalite %26,4 vs %11,8; AKİ %10,7 vs %3,2; bacak amputasyonu %3,6 vs %0,7."
+        ],
+        [
+         "**Japonya Travma Veri Bankası** (Norii, 2015)",
+         "Ağır künt travma; propensity skoruyla ayarlanmış karşılaştırma",
+         "REBOA uygulanan hastalarda ayarlama sonrası mortalite daha yüksek bulundu."
+        ],
+        [
+         "**Japonya Travma Veri Bankası** (Inoue, 2016)",
+         "Ağır gövde travması; propensity skoru analizi",
+         "Başlık sonucu özetliyor: 'REBOA ağır gövde travmasında tehlikeli olabilir'; REBOA ile hastane mortalitesi daha yüksek."
+        ]
+       ],
+       "refs": [
+        "joseph19",
+        "norii15",
+        "inoue16"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Kayıt ve kohortlar (torakotomiye karşı, REBOA lehine)",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Çalışma",
+        "Hasta ve tasarım",
+        "Sonuç"
+       ],
+       "rows": [
+        [
+         "**AORTA kaydı** (Cralley, JAMA Surg 2023)",
+         "AAST, 28 merkez, 2013-2021; 306 Zone I REBOA vs 685 resüsitatif torakotomi; 56 eşleştirilmiş çift",
+         "Eşleştirilmiş grupta mortalite **%78,6 vs %92,9** (p = 0,03); torakotomide ayarlanmış ölüm riski 1,25 kat."
+        ],
+        [
+         "**AORTA kaydı, ilk sonuçlar** (Brenner, 2018)",
+         "Seçilmiş hemorajik şok hastaları; REBOA vs torakotomi",
+         "REBOA grubunda sağkalım daha yüksek; gruplar başlangıçta farklı (torakotomi hastaları daha ağır, daha çok arrestte)."
+        ],
+        [
+         "**Hibrit ameliyathane kohortu** (Balch, WJES 2023)",
+         "Tek merkez, 13 REBOA vs 13 torakotomi",
+         "Taburculuk %54 vs %8; ama torakotomi grubu daha şoktaydı ve daha çok hastane öncesi arrestti; yazarlar üstünlük sonucu çıkarılamayacağını belirtiyor."
+        ]
+       ],
+       "refs": [
+        "cralley23",
+        "brenner18",
+        "balch23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Meta-analiz ve kılavuz (EAST 2025)",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Soru",
+        "Havuzlanmış sonuç",
+        "Öneri (kesinlik çok düşük)"
+       ],
+       "rows": [
+        [
+         "Diyafram altı kanama: REBOA vs REBOA yok",
+         "Mortalite OR 0,86 (0,37-2,04), 5 çalışma; transfüzyon ve girişime süre farkı yok",
+         "**Koşullu karşı**"
+        ],
+        [
+         "Hemodinamisi bozuk pelvik kırık",
+         "Mortalite OR 2,15 (1,35-3,42), 4 çalışma; ≈ 1000'de 150 fazla ölüm; daha çok transfüzyon",
+         "**Koşullu karşı**"
+        ],
+        [
+         "Travmatik arrest ya da arrest öncesi: REBOA vs torakotomi",
+         "Mortalite OR 0,27 (0,15-0,49), 3 çalışma; aort tıkamaya süre 2,6 dk daha uzun",
+         "Lehine ya da aleyhine öneri yok"
+        ],
+        [
+         "Yalnız travmatik arrest: REBOA vs torakotomi",
+         "Mortalite OR 0,32 (0,15-0,69), 4 çalışma",
+         "**Koşullu lehine** (torakotomi yerine)"
+        ],
+        [
+         "Travma dışı kanama (rüptüre AAA vb.)",
+         "Tek retrospektif çalışma",
+         "Öneri yok"
+        ],
+        [
+         "Plasenta akreta, sezaryen öncesi profilaktik",
+         "Transfüzyon -2,4 ünite, kan kaybı -1,1 L (11 çalışma)",
+         "**Koşullu lehine**"
+        ]
+       ],
+       "refs": [
+        "east25"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Avrupa travma kılavuzu (6. baskı, 2023):** REBOA yalnızca aşırı durumlarda ve kesin kanama kontrolüne kadar zaman kazanmak için düşünülmeli.",
+       "refs": [
+        "eutrauma23"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**ERC 2025:** kardiyak arrest sırasında rutin REBOA önerilmez.",
+       "refs": [
+        "erc25als"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Komplikasyonlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Distal bacak iskemisi, kompartman sendromu ve **amputasyon** (ACS-TQIP'te %3,6 vs %0,7).",
+        "Akut böbrek hasarı (%10,7 vs %3,2), bağırsak ve karaciğer iskemisi, omurilik iskemisi (uzun Zone I).",
+        "Balon indirilince reperfüzyon: ani hipotansiyon, hiperkalemi, asidoz.",
+        "Giriş yeri komplikasyonları: psödoanevrizma, disseksiyon, tromboz, kanama; aort yaralanması ya da rüptürü.",
+        "Yanlış bölgede şişirme (Zone II), balon kayması, yerleştirme başarısızlığı (REBOARREST'te %22)."
+       ],
+       "refs": [
+        "joseph19",
+        "east25",
+        "reboarrest"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "yorum",
+   "title": "Tarafsız değerlendirme: veri ne diyor?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Elimizdeki **tek RKÇ zarar yönünde** sinyal verdi ve erken durduruldu.",
+      "Diyafram altı kanama ve pelvik kırıkta kayıtlar **yarar göstermiyor**, bazıları **zarar** gösteriyor.",
+      "**Travmatik arrestte torakotomiye göre** daha iyi sağkalım bildiriliyor; ama veri gözlemsel ve hastalar karşılaştırılabilir değil.",
+      "Bugün REBOA, **rutin değil**; seçilmiş, deneyimli ve hızlı kanama kontrolü yapabilen sistemlerde, araştırma ya da protokol içinde bir köprü seçeneği."
+     ],
+     "refs": [
+      "ukreboa",
+      "east25"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "REBOA lehine argümanlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Fizyolojik olarak mantıklı: koroner ve serebral perfüzyonu artırır, kanamayı yavaşlatır.",
+        "Torakotomiden daha az invaziv; travmatik arrestte kayıtlar torakotomiden daha iyi sağkalım bildiriyor.",
+        "Uzak ya da kırsal sistemlerde, kesin cerrahiye ulaşmanın uzun sürdüğü yerlerde zaman kazandırabilir; askeri deneyim bu yüzden ortaya çıktı.",
+        "UK-REBOA'nın kendine özgü kısıtları var: küçük örneklem, düşük hacimli uygulayıcılar, acil serviste yerleştirme ve kanama kontrolüne geçişte gecikme."
+       ],
+       "refs": [
+        "cralley23",
+        "east25",
+        "ukreboa"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Savunanlar ne diyor?"
+    },
+    {
+     "type": "fold",
+     "title": "REBOA aleyhine argümanlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yapılabiliyor olmak, yapılmasının yararlı olduğunu göstermez: en iyi kanıt (RKÇ) zarar yönünde.",
+        "Balon yerleştirmek **kesin kanama kontrolünü geciktirebilir** (UK-REBOA'da medyan 19 dk daha geç).",
+        "İskemi-reperfüzyon, AKİ ve amputasyon gerçek bedeller.",
+        "Torakotomi lehine çıkan 'REBOA daha iyi' sonuçları, daha az ağır hastaların REBOA'ya seçilmesiyle açıklanabilir.",
+        "Travma dışı arrestte (REBOARREST) yarar gösterilemedi."
+       ],
+       "refs": [
+        "ukreboa",
+        "joseph19",
+        "reboarrest"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Şüpheciler ne diyor?"
+    },
+    {
+     "type": "fold",
+     "title": "Bekleyen sorular",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Daha erken (hastane öncesi) ve deneyimli ekiplerle sonuç değişir mi?",
+        "Parsiyel REBOA iskemiyi azaltıp yararı artırır mı?",
+        "Hangi hasta alt grubu (örneğin peri-arrest pelvik kanama) gerçekten yarar görür?"
+       ],
+       "refs": [
+        "east25"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Araştırma gündemi"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk aort balonu Kore Savaşı'nda (1954) kullanıldı; yöntem 2010'larda askeri tıp ve Japonya'daki deneyimle yeniden popüler oldu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "UK-REBOA Bayesyen tasarımla yürütüldü: 'REBOA zararlıdır' olasılığı önceden belirlenen %90 eşiğini aşınca çalışma durdu. Sonuç 'kesin zarar' değil, 'zarar olasılığı yüksek' demektir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "EAST 2025 aynı balona üç farklı yanıt verdi: diyafram altı kanamada ve pelvik kırıkta karşı, travmatik arrestte torakotomiye göre lehine, plasenta akretada lehine."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Zone I: sol subklavyen-çölyak (karın içi kanama, arrest). Zone II: kullanılmaz. Zone III: renal altı (pelvis).",
+      "UK-REBOA: mortalite %54 vs %42, zarar olasılığı %87.",
+      "REBOA bir köprüdür; kesin kanama kontrolünün yerine geçmez.",
+      "Diyafram üstü kanama = kontrendikasyon."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "REBOA bölgeleri: I (torasik aort), II (visseral segment, kullanılmaz), III (infrarenal).",
+      "UK-REBOA (JAMA 2023) REBOA'nın mortaliteyi azaltmadığını, zarar olasılığının yüksek olduğunu gösterdi.",
+      "REBOA'nın en sık ciddi komplikasyonları: bacak iskemisi/amputasyon, AKİ, reperfüzyon hasarı.",
+      "EAST 2025: travmatik arrestte REBOA, torakotomiye tercih edilebilir (koşullu, çok düşük kesinlik)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kurumunda REBOA yoksa, aynı amaç için elindekiler: pelvik kuşak, turnike, kavşak turnikesi, erken kan ve TXA, hızlı ameliyathane ya da girişimsel radyoloji.",
+      "Kanayan hastada femoral arter yolu (ultrason eşliğinde) erken açılırsa hem invaziv basınç hem gerekirse REBOA için hazır olur.",
+      "REBOA şişirildiyse saati yüksek sesle söyle ve kaydet; Zone I süresi 30 dakikaya yaklaşırken cerrahiye geçişi zorla."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazası, 34 yaşında erkek. KB 70/40, nabız 140, FAST'ta sağ üst kadranda serbest sıvı, pelvis stabil. 2 ünite kan sonrası KB 76/44. Ameliyathane 20 dakika sonra hazır olacak.",
+     "question": "REBOA yapar mısın?",
+     "answer": "Bu hasta UK-REBOA'nın hedef popülasyonuna uyuyor ve RKÇ'de REBOA mortaliteyi artırma eğilimi gösterdi; EAST 2025 bu durumda koşullu olarak karşı. Önceliğin kesin kanama kontrolü: masif transfüzyon protokolü (1:1:1), TXA, kalsiyum, kalıcı hipotansiyon hedefi ve en hızlı yoldan ameliyathane. Deneyimli bir sistemde ve protokol içinde, peri-arrest gelişirse REBOA bir köprü olarak tartışılabilir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ukreboa",
+   "title": "Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial",
+   "authors": "Jansen JO, Hudson J, Cochran C, et al.",
+   "journal": "JAMA. 2023;330(19):1862-1871",
+   "year": 2023,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37824132/"
+  },
+  {
+   "id": "reboarrest",
+   "title": "Prehospital REBOA in non-traumatic out-of-hospital cardiac arrest (REBOARREST): international, multicentre, randomised controlled trial",
+   "authors": "Brede JR, Farbu BH, Gamberini L, et al.",
+   "journal": "Crit Care. 2026",
+   "year": 2026,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://link.springer.com/article/10.1186/s13054-026-06057-y"
+  },
+  {
+   "id": "joseph19",
+   "title": "Nationwide Analysis of Resuscitative Endovascular Balloon Occlusion of the Aorta in Civilian Trauma",
+   "authors": "Joseph B, Zeeshan M, Sakran JV, et al.",
+   "journal": "JAMA Surg. 2019;154(6):500-508",
+   "year": 2019,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30892574/"
+  },
+  {
+   "id": "norii15",
+   "title": "Survival of severe blunt trauma patients treated with resuscitative endovascular balloon occlusion of the aorta compared with propensity score-adjusted untreated patients",
+   "authors": "Norii T, Crandall C, Terasaka Y",
+   "journal": "J Trauma Acute Care Surg. 2015;78(4):721-728",
+   "year": 2015,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1097/TA.0000000000000578"
+  },
+  {
+   "id": "inoue16",
+   "title": "Resuscitative endovascular balloon occlusion of the aorta might be dangerous in patients with severe torso trauma: a propensity score analysis",
+   "authors": "Inoue J, Shiraishi A, Yoshiyuki A, et al.",
+   "journal": "J Trauma Acute Care Surg. 2016;80(4):559-566",
+   "year": 2016,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1097/TA.0000000000000968"
+  },
+  {
+   "id": "cralley23",
+   "title": "Zone 1 Endovascular Balloon Occlusion of the Aorta vs Resuscitative Thoracotomy for Patient Resuscitation After Severe Hemorrhagic Shock",
+   "authors": "Cralley AL, Vigneshwar N, Moore EE, et al. (AAST AORTA Study Group)",
+   "journal": "JAMA Surg. 2023;158(2):140-150",
+   "year": 2023,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36542395/"
+  },
+  {
+   "id": "brenner18",
+   "title": "Resuscitative endovascular balloon occlusion of the aorta and resuscitative thoracotomy in select patients with hemorrhagic shock: early results from the AAST AORTA Registry",
+   "authors": "Brenner M, Inaba K, Aiolfi A, et al.",
+   "journal": "J Am Coll Surg. 2018;226(5):730-740",
+   "year": 2018,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jamcollsurg.2018.01.044"
+  },
+  {
+   "id": "balch23",
+   "title": "Survival and neurologic outcomes following aortic occlusion for trauma and hemorrhagic shock in a hybrid operating room",
+   "authors": "Balch JA, Loftus TJ, Efron PA, et al.",
+   "journal": "World J Emerg Surg. 2023;18:21",
+   "year": 2023,
+   "type": "cohort",
+   "license": "open-commercial",
+   "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-023-00484-w"
+  },
+  {
+   "id": "east25",
+   "title": "REBOA in surgical and trauma patients: a systematic review, meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma",
+   "authors": "Harfouche MN, Bugaev N, Como JJ, et al.",
+   "journal": "Trauma Surg Acute Care Open. 2025;10(1):e001730",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11956280/"
+  },
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "erc25als",
+   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
+   "authors": "European Resuscitation Council",
+   "journal": "Resuscitation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Endovascular methods for aortic control in trauma",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=REBOA%20resuscitative%20endovascular%20balloon%20occlusion%20aorta"
+  }
+ ]
+}

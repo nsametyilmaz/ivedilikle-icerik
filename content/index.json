@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 49,
+ "contentVersion": 50,
  "updatedAt": "2026-12-06",
  "chapters": [
   {
@@ -259,57 +259,46 @@
  "topics": [
   {
    "id": "eriskin-bls",
-   "title": "Erişkin BLS",
+   "title": "Erişkin TYD",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-06",
    "minutes": 18,
    "summary": "Yanıtsız ve normal solumayan (gasping dahil) erişkin arrest kabul edilir; nabız kontrolü en fazla 10 saniye.",
    "kind": "topic"
   },
   {
    "id": "eriskin-als",
-   "title": "Erişkin ALS",
+   "title": "Erişkin İKYD",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 2,
-   "updatedAt": "2026-12-05",
-   "minutes": 33,
-   "summary": "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok, duraklama 5 saniyenin altında.",
+   "version": 3,
+   "updatedAt": "2026-12-06",
+   "minutes": 49,
+   "summary": "**İKYD (ileri kardiyak yaşam desteği) = kaliteli CPR + 2 dakikada bir ritim kontrolü + şoklanabilir ritimde hızlı tek şok + adrenalin + 5H 5T.** Her duraklama < 5 saniye.",
    "kind": "topic"
   },
   {
-   "id": "soklanabilir-ritimler",
-   "title": "Şoklanabilir ritimler",
+   "id": "defibrilasyon",
+   "title": "Defibrilasyon",
    "chapter": "resusitasyon",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 16,
+   "updatedAt": "2026-12-06",
+   "minutes": 23,
    "summary": "VF ve nabızsız VT: tek şok, hemen 2 dakika CPR, sonra ritim kontrolü.",
    "kind": "topic"
   },
   {
-   "id": "pea-asistoli",
-   "title": "PEA/asistoli",
-   "chapter": "resusitasyon",
-   "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 16,
-   "summary": "Şoklanamayan ritimler: kaliteli CPR ve **en kısa sürede adrenalin 1 mg**, sonra 3-5 dakikada bir.",
-   "kind": "topic"
-  },
-  {
    "id": "geri-dondurulebilir-nedenler-4h-4t",
-   "title": "Geri döndürülebilir nedenler (4H-4T)",
+   "title": "Geri döndürülebilir nedenler (5H 5T)",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "4H: hipoksi, hipovolemi, hipo/hiperkalemi ve metabolik, hipo/hipertermi.",
+   "version": 2,
+   "updatedAt": "2026-12-06",
+   "minutes": 18,
+   "summary": "5H: Hipoksi, Hipovolemi, Hidrojen iyonu (asidoz), Hipo/Hiperkalemi (ve diğer metabolik: hipoglisemi, hipomagnezemi), Hipotermi (ve hipertermi).",
    "kind": "topic"
   },
   {
@@ -350,8 +339,8 @@
    "title": "Gebelikte arrest",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-06",
    "minutes": 14,
    "summary": "Fundus göbek hizasında veya üstündeyse (yaklaşık ≥ 20 hafta) uterusu elle sola it: aortokaval basıyı kaldırmak CPR'nin parçası.",
    "kind": "topic"
@@ -365,6 +354,17 @@
    "updatedAt": "2026-12-05",
    "minutes": 14,
    "summary": "Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
+   "kind": "topic"
+  },
+  {
+   "id": "reboa",
+   "title": "REBOA",
+   "chapter": "resusitasyon",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 22,
+   "summary": "**REBOA:** femoral arterden ilerletilen balonla aortun geçici olarak tıkanması. Amaç: diyafram altı kanamayı yavaşlatıp kalp ve beyin perfüzyonunu artırarak **cerrahi ya da girişimsel kanama kontrolüne zaman kazanmak**. Tedavi değil, köprü.",
    "kind": "topic"
   },
   {
@@ -977,9 +977,9 @@
    "title": "Akut iskemik inme ve tromboliz/trombektomi",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 20,
+   "version": 2,
+   "updatedAt": "2026-12-06",
+   "minutes": 24,
    "summary": "Son görülme sağlıklı zamanı (SGS) belirle: tromboliz ve trombektomi kararları buna bağlıdır.",
    "kind": "topic"
   },
@@ -1681,10 +1681,10 @@
    "title": "Sepsis ve septik şok",
    "chapter": "enfeksiyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 17,
-   "summary": "Sepsis: enfeksiyona düzensiz konak yanıtı sonucu yaşamı tehdit eden organ disfonksiyonu (SOFA'da ≥ 2 artış). Septik şok: sıvıya rağmen OAB ≥ 65 için vazopresör + laktat > 2.",
+   "version": 2,
+   "updatedAt": "2026-12-06",
+   "minutes": 32,
+   "summary": "**Sepsis = enfeksiyon + düzensiz konak yanıtı + yaşamı tehdit eden organ disfonksiyonu** (SOFA'da bazale göre ≥ 2 puan artış). Mortalite ≈ %10.",
    "kind": "topic"
   },
   {
@@ -2877,11 +2877,11 @@
   },
   {
    "id": "pediatrik-bls-als",
-   "title": "Pediatrik BLS/ALS",
+   "title": "Çocuk TYD ve İKYD",
    "chapter": "pediatri",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-06",
    "minutes": 13,
    "summary": "Çocukta arrest çoğunlukla hipoksik veya dolaşım yetmezliği kökenlidir; solunum ve dolaşımı erken tanı ve destek en önemli adımdır.",
    "kind": "topic"
@@ -3078,8 +3078,8 @@
    "title": "Pediatrik ilaç dozları",
    "chapter": "pediatri",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-06",
    "minutes": 14,
    "summary": "Gerçek kilo bilinmiyorsa uzunluğa dayalı bant veya yaş formülü kullan; formül tahminleri bant kadar doğru değildir.",
    "kind": "topic"
@@ -4967,6 +4967,76 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-06-pediatrik-ilac-dozlari-v2",
+   "date": "2026-12-06",
+   "topicId": "pediatrik-ilac-dozlari",
+   "title": "Pediatrik ilaç dozları güncellendi",
+   "note": "Çocuk TYD ve İKYD konusuna yapılan atıf yeni adla güncellendi."
+  },
+  {
+   "id": "2026-12-06-pediatrik-bls-als-v2",
+   "date": "2026-12-06",
+   "topicId": "pediatrik-bls-als",
+   "title": "Pediatrik BLS/ALS artık Çocuk TYD ve İKYD",
+   "note": "Başlık Çocuk TYD ve İKYD oldu; geri döndürülebilir nedenler 5H 5T."
+  },
+  {
+   "id": "2026-12-06-akut-iskemik-inme-ve-tromboliz-trombektomi-v2",
+   "date": "2026-12-06",
+   "topicId": "akut-iskemik-inme-ve-tromboliz-trombektomi",
+   "title": "Akut iskemik inme: NIHSS hesaplayıcısı eklendi",
+   "note": "NIHSS hesaplayıcısı eklendi (11 madde, seçmeli)."
+  },
+  {
+   "id": "2026-12-06-sepsis-ve-septik-sok-v2",
+   "date": "2026-12-06",
+   "topicId": "sepsis-ve-septik-sok",
+   "title": "Sepsis ve septik şok baştan yazıldı (Sepsis-3, SSC 2026, 5 hesaplayıcı)",
+   "note": "Sepsis-3 ve SSC 2026'ya göre baştan yazıldı: 4 şema, renkli tanım kutuları (kesin/muhtemel/olası sepsis), skor karşılaştırma tablosu, qSOFA, NEWS2, MEWS, SOFA ve SOFA-2 hesaplayıcıları, vurgulu ana mesaj ve ayrıntılı tedavi hedefleri."
+  },
+  {
+   "id": "2026-12-06-gebelikte-arrest-v2",
+   "date": "2026-12-06",
+   "topicId": "gebelikte-arrest",
+   "title": "Gebelikte arrest güncellendi",
+   "note": "Geri döndürülebilir nedenler 5H 5T adıyla anılıyor."
+  },
+  {
+   "id": "2026-12-06-reboa-v1",
+   "date": "2026-12-06",
+   "topicId": "reboa",
+   "title": "Yeni konu: REBOA (kanıt ne diyor?)",
+   "note": "Yeni konu: REBOA. Tanım, bölgeler, endikasyonlar ve REBOA uygulanan hastaların sonuçlarını gösteren tüm başlıca kanıt (UK-REBOA RKÇ, REBOARREST, ACS-TQIP, Japonya ve AORTA kayıtları, EAST 2025 meta-analizi); tarafsız değerlendirme."
+  },
+  {
+   "id": "2026-12-06-eriskin-als-v3",
+   "date": "2026-12-06",
+   "topicId": "eriskin-als",
+   "title": "Erişkin İKYD baştan yazıldı (AHA 2025 + ERC 2025, her öneri kanıt sınıfıyla)",
+   "note": "Kılavuz düzeyinde yeniden yazıldı: tek bakışta İKYD, döngü döngü tablo, her AHA önerisi sınıf ve kanıt düzeyiyle, ERC 2025 ayrıntıları, periarrest, sonlandırma, ekip; başlık Erişkin İKYD."
+  },
+  {
+   "id": "2026-12-06-defibrilasyon-v1",
+   "date": "2026-12-06",
+   "topicId": "defibrilasyon",
+   "title": "Yeni başlık: Defibrilasyon (şoklanabilir + şoklanamaz ritimler)",
+   "note": "Şoklanabilir ritimler ve PEA/asistoli (şoklanamaz ritimler) tek başlıkta birleşti; içerik aynı."
+  },
+  {
+   "id": "2026-12-06-geri-dondurulebilir-nedenler-4h-4t-v2",
+   "date": "2026-12-06",
+   "topicId": "geri-dondurulebilir-nedenler-4h-4t",
+   "title": "Geri döndürülebilir nedenler artık 5H 5T",
+   "note": "Başlık ve düzen 5H 5T'ye çevrildi: hidrojen iyonu (asidoz) ayrı H, pulmoner ve koroner tromboz ayrı T."
+  },
+  {
+   "id": "2026-12-06-eriskin-bls-v2",
+   "date": "2026-12-06",
+   "topicId": "eriskin-bls",
+   "title": "Erişkin BLS artık Erişkin TYD",
+   "note": "Başlık Türkçe adıyla Erişkin TYD (temel yaşam desteği) oldu."
+  },
   {
    "id": "2026-12-06-aort-mezenterik-bt-anjiyo-v1",
    "date": "2026-12-06",
@@ -8001,14 +8071,14 @@
   {
    "id": "2026-12-05-pea-asistoli-v1",
    "date": "2026-12-05",
-   "topicId": "pea-asistoli",
+   "topicId": "defibrilasyon",
    "title": "PEA/asistoli eklendi",
    "note": "İlk sürüm (taslak)."
   },
   {
    "id": "2026-12-05-soklanabilir-ritimler-v1",
    "date": "2026-12-05",
-   "topicId": "soklanabilir-ritimler",
+   "topicId": "defibrilasyon",
    "title": "Şoklanabilir ritimler eklendi",
    "note": "İlk sürüm (taslak)."
   },

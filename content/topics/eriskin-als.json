@@ -1,39 +1,66 @@
 {
  "id": "eriskin-als",
- "title": "Erişkin ALS",
+ "title": "Erişkin İKYD",
  "chapter": "resusitasyon",
- "version": 2,
- "updatedAt": "2026-12-05",
+ "version": 3,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AHA 2025 Part 9 + ERC 2025 ALS",
+ "mainGuideline": "AHA 2025 Part 9 + ERC 2025 ALS (ILCOR CoSTR 2025)",
  "summary": [
-  "Algoritmanın iskeleti: kaliteli CPR, 2 dakikada bir ritim kontrolü, şoklanabilir ritimde hızlı şok, duraklama 5 saniyenin altında.",
-  "Adrenalin 1 mg IV/IO, 3-5 dakikada bir. Şoklanamayan ritimde olabildiğince erken; şoklanabilir ritimde ilk şoklar başarısızsa (ERC: 3. şoktan sonra).",
-  "Amiodaron 300 mg (3. şoktan sonra), sonra 150 mg (5. şoktan sonra); alternatif lidokain.",
-  "Damar yolu: önce IV, olmazsa IO (2025: iki kılavuz da IV öncelikli).",
-  "3 şoka dirençli VF'de ped yönünü değiştir (anteroposterior); çift ardışık defibrilasyon rutin değil.",
-  "Rutin kalsiyum, bikarbonat, magnezyum, steroid ve vazopressin önerilmez.",
-  "AHA ile ERC'nin ayrıştığı noktalar 'Meraklısına' bölümünde tablo olarak."
+  "**İKYD (ileri kardiyak yaşam desteği) = kaliteli CPR + 2 dakikada bir ritim kontrolü + şoklanabilir ritimde hızlı tek şok + adrenalin + 5H 5T.** Her duraklama < 5 saniye.",
+  "**Adrenalin 1 mg IV/IO, 3-5 dakikada bir** (AHA Sınıf 1/2a). Şoklanamayan ritimde **olabildiğince erken**; şoklanabilir ritimde ilk şoklar başarısızsa (AHA: 2. şoktan sonra, ERC: 3. şoktan sonra).",
+  "**Amiodaron 300 mg** (3. şoktan sonra), **150 mg** (5. şoktan sonra); alternatif **lidokain** (AHA 2b).",
+  "**Damar yolu: önce IV** (AHA Sınıf 1, LOE A), olmazsa IO (2a); ERC: iki başarısız IV denemesinden sonra IO.",
+  "**3 şoka dirençli VF:** ped yerini kontrol et, ERC'ye göre anteroposteriore geç; AHA vektör değişikliği ve çift ardışık defibrilasyonu 'düşünülebilir' sayıyor (2b).",
+  "**Rutin olmayanlar:** kalsiyum, bikarbonat, magnezyum, vazopressin, yüksek doz adrenalin, steroid, pacing, baş yukarı CPR.",
+  "İleri havayolu kompresyonu kesecekse **ertele** (AHA Sınıf 1); tüp yerini **dalga formlu kapnografi** ile doğrula (Sınıf 1)."
  ],
  "sections": [
   {
+   "key": "tekbakis",
+   "title": "İKYD tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "İKYD: 7 cümlede algoritma",
+     "items": [
+      "**Kompresyon:** 100-120/dk, 5-6 cm, tam geri dönüş; duraklama < 5 sn; 2 dakikada bir kompresyon yapan değişir.",
+      "**Şok:** VF/nVT'de tek şok, ritme bakmadan hemen CPR. Şarj sırasında kompresyon sürer.",
+      "**Adrenalin:** 1 mg, 3-5 dk'da bir. Şoklanamayan: hemen. Şoklanabilir: 2. (AHA) ya da 3. (ERC) şoktan sonra.",
+      "**Antiaritmik:** amiodaron 300 → 150 mg (3. ve 5. şok) ya da lidokain.",
+      "**Damar yolu:** önce IV, olmazsa IO.",
+      "**Havayolu:** basamaklı; tüp doğrulaması kapnografi; ileri havayolu varken 10 soluk/dk.",
+      "**Her ritim kontrolünde:** 5H 5T, POCUS (deneyimliyse, duraklamayı uzatmadan), ECPR uygunluğu."
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
    "key": "algoritma",
-   "title": "Algoritma",
-   "minutes": 3,
+   "title": "Algoritma ve döngü döngü İKYD",
+   "minutes": 4,
    "blocks": [
     {
      "type": "flow",
-     "title": "Erişkin kardiyak arrest",
+     "title": "Erişkin kardiyak arrest (İKYD)",
      "steps": [
       {
        "kind": "start",
-       "text": "Yanıtsız, normal solunum yok: CPR başlat, O2 ver, monitör/defibrilatör tak"
+       "text": "Yanıtsız, normal solunum yok: yardım çağır, CPR başlat, O2 ver, monitör/defibrilatör tak"
       },
       {
        "kind": "decision",
        "text": "Ritim şoklanabilir mi? (VF / nabızsız VT)",
-       "yes": "Şok ver, hemen 2 dk CPR",
+       "yes": "1 şok, hemen 2 dk CPR",
        "no": "Hemen 2 dk CPR + en kısa sürede adrenalin 1 mg"
       },
       {
@@ -42,77 +69,148 @@
       },
       {
        "kind": "step",
-       "text": "2 dakikada bir ritim kontrolü; şoklanabilirse yeniden şok (önceden şarj et)"
+       "text": "2 dakikada bir ritim kontrolü (önceden şarj); şoklanabilirse yeniden şok"
       },
       {
        "kind": "step",
-       "text": "Şoklanabilir ritimde ilk şoklar başarısızsa adrenalin, 3. şoktan sonra amiodaron 300 mg"
+       "text": "Şoklanabilir ritimde ilk şoklar başarısızsa adrenalin; 3. şoktan sonra amiodaron 300 mg, 5. şoktan sonra 150 mg"
       },
       {
        "kind": "step",
-       "text": "Adrenalini 3-5 dakikada bir tekrarla (yaklaşık her iki döngüde bir)"
+       "text": "Adrenalini 3-5 dakikada bir tekrarla (yaklaşık iki döngüde bir)"
       },
       {
        "kind": "step",
-       "text": "Geri döndürülebilir nedenleri ara ve tedavi et (4H-4T)"
+       "text": "5H 5T'yi ara ve tedavi et; POCUS yalnız duraklamayı uzatmadan"
       },
       {
        "kind": "decision",
-       "text": "ROSC var mı?",
-       "yes": "ROSC sonrası bakım",
-       "no": "CPR'ye devam; ECPR uygunluğunu düşün"
+       "text": "ROSC var mı? (organize ritim + nabız, EtCO2'de ani ve kalıcı artış)",
+       "yes": "ROSC sonrası bakım (ABCDE, 12 derivasyon EKG, hedefe yönelik sıcaklık)",
+       "no": "CPR'ye devam; ECPR ve nakil seçeneklerini değerlendir"
       },
       {
        "kind": "end",
-       "text": "Uzamış resüsitasyonda ekip ile sonlandırma kararı"
+       "text": "Uzamış resüsitasyonda ekip ile, kanıta dayalı sonlandırma kararı"
       }
      ],
      "refs": [
       "aha25als",
-      "erc25als"
+      "erc25als",
+      "rcuk25als"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "Geri döndürülebilir neden",
-      "Arrest sırasında ne yapılır"
+      "Döngü (her biri 2 dk)",
+      "Şoklanabilir ritim (VF/nVT)",
+      "Şoklanamayan ritim (PEA/asistoli)"
      ],
      "rows": [
       [
-       "Hipoksi",
-       "En yüksek oksijen, etkin ventilasyon, tüp yerini kapnografi ile doğrula."
+       "Başlangıç",
+       "**1. şok** → hemen CPR. IV/IO aç.",
+       "CPR. IV/IO aç, **adrenalin 1 mg hemen**."
       ],
       [
-       "Hipovolemi",
-       "Kanama kontrolü, kan/kristaloid; sıvı yalnızca hipovolemi düşünülüyorsa."
+       "1. ritim kontrolü",
+       "**2. şok** → CPR. AHA: adrenalin 1 mg bu döngüde verilebilir.",
+       "Ritme bak; CPR. Havayolu, kapnografi."
       ],
       [
-       "Hipo/hiperkalemi, metabolik",
-       "Kan gazı ile K+ bak. Hiperkalemide kalsiyum + bikarbonat + insülin/dekstroz."
+       "2. ritim kontrolü",
+       "**3. şok** → CPR. **Adrenalin 1 mg** (ERC) + **amiodaron 300 mg**. Dirençli VF: ped yönünü değiştir.",
+       "**Adrenalin 1 mg** (3-5 dk aralık)."
       ],
       [
-       "Hipotermi",
-       "Sıcaklık ölç, ısıt; derin hipotermide ECPR merkezi."
+       "3. ritim kontrolü",
+       "**4. şok** → CPR.",
+       "CPR; 5H 5T."
       ],
       [
-       "Tansiyon pnömotoraks",
-       "İğne ya da parmak torakostomi."
+       "4. ritim kontrolü",
+       "**5. şok** → CPR. **Adrenalin 1 mg** + **amiodaron 150 mg**.",
+       "**Adrenalin 1 mg**."
       ],
       [
-       "Tamponad",
-       "POCUS ile gör, perikardiyosentez (travmada torakotomi)."
-      ],
-      [
-       "Toksinler",
-       "Antidot (TCA'da bikarbonat, KKB'de kalsiyum, lokal anestezikte lipid); uzun CPR düşün."
-      ],
-      [
-       "Tromboz (PE / koroner)",
-       "PE: tromboliz ve 60-90 dk CPR. Koroner: ROSC sonrası anjiyografi, seçilmiş hastada ECPR + anjiyo."
+       "Sonrası",
+       "Şok her kontrolde; adrenalin iki döngüde bir. ECPR ve koroner tıkanma için erken karar.",
+       "Adrenalin iki döngüde bir; nedeni bul."
       ]
      ],
      "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**İlaç zamanını kronometreye bağla:** ekip lideri adrenalini '4. dakika, 8. dakika' gibi sabit aralıkla söyletir. 3-5 dakikalık aralığın tam ortası olan 4 dakika, iki döngüde bir doza denk gelir.",
+     "refs": [
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kalite",
+   "title": "İKYD içinde kaliteli CPR",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hedef",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Hız",
+       "100-120/dk"
+      ],
+      [
+       "Derinlik",
+       "5-6 cm (erişkin)"
+      ],
+      [
+       "Geri dönüş",
+       "Her basıdan sonra tam; göğse yaslanma yok"
+      ],
+      [
+       "Duraklama",
+       "Ritim kontrolü ve şok için < 5 sn; toplam kompresyon fraksiyonu olabildiğince yüksek"
+      ],
+      [
+       "Kompresyon yapan",
+       "2 dakikada bir (ritim kontrolünde) değişir"
+      ],
+      [
+       "Ventilasyon",
+       "İleri havayolu yokken 30:2; varken sürekli kompresyon + 10/dk soluk"
+      ],
+      [
+       "Kalite izlemi",
+       "EtCO2 (en az 10, tercihen ≥ 20 mmHg); arteriyel kateter varsa diyastolik basınç (ERC: ≥ 30 mmHg)"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Şarj sırasında kompresyona devam et**, şok anında herkes çekilir; şoktan sonra ritme ya da nabza bakmadan hemen basıya dön.",
+      "AHA: arteriyel basınç ya da EtCO2 ile CPR kalitesini izlemek **düşünülebilir** (2b, C-LD).",
+      "**CPR'ye bağlı bilinç** (kompresyon sırasında göz açma, hareket): kompresyonu bırakma; ERC sedasyon ve analjezi (küçük doz ketamin, midazolam, opioid) önerir.",
+      "Mekanik kompresyon cihazı rutin değil; manuel CPR'nin güvensiz ya da zor olduğu durumlarda (nakil, anjiyografi, uzun CPR, ECPR'ye köprü) makul."
+     ],
+     "refs": [
+      "aha25als",
       "erc25als",
       "rcuk25als"
      ]
@@ -121,67 +219,210 @@
   },
   {
    "key": "defibrilasyon",
-   "title": "Defibrilasyon ayrıntıları",
-   "minutes": 3,
+   "title": "Defibrilasyon: her ayrıntı",
+   "minutes": 4,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "**Tek şok, sonra hemen kompresyon.** Ritim kontrolü ve şok için duraklama 5 saniyenin altında olmalı; şarj sırasında kompresyona devam et.",
-      "**Enerji:** bifazikte üreticinin önerdiği enerji. ERC: ilk şok en az 150 J (darbeli bifazikte 120-150 J); sonraki şoklarda mümkünse artır. Cihazı bilmiyorsan en yüksek enerjiyi ver (iki kılavuz da).",
-      "**Ped yeri (ERC 2025 vurgusu):** sternal ped sağ köprücük kemiğinin altına, apikal ped sol orta aksiller hatta, meme dokusunun altından ve koltuk altına yakın yerleştirilir. Ped çok önde kalırsa akım kalbi ıskalar.",
-      "**Dirençli VF:** 3 şoka rağmen süren VF. Ped vektörünü anteroposteriore çevir (ERC). AHA 2025 vektör değişikliği ve çift ardışık defibrilasyonun (DSD) yararını 'belirsiz, düşünülebilir' sayıyor (Sınıf 2b).",
-      "**Üç ardışık şok:** yalnızca tanıklı, monitörlü arrestte (kateter lab, kalp cerrahisi sonrası) ped zaten takılıysa. Bu 3 şok, adrenalin ve amiodaron zamanlamasında '1. şok' sayılır (ERC).",
-      "**ICD/pacemaker:** ped cihazdan en az 8 cm uzak. **Pron pozisyon:** bi-aksiller ped yerleşimi (ERC).",
-      "Kardiyak arrestte rutin transkutan pacing önerilmez (AHA Sınıf 3)."
+     "type": "fold",
+     "title": "Kanıt sınıflarıyla AHA önerileri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Öneri",
+        "AHA 2025"
+       ],
+       "rows": [
+        [
+         "Şoklanabilir ritimde defibrilasyon",
+         "Sınıf 1, B-NR"
+        ],
+        [
+         "Bifazik dalga formu monofazike tercih",
+         "2a, B-R"
+        ],
+        [
+         "Ardışık şoklar yerine tek şok",
+         "2a, B-NR"
+        ],
+        [
+         "Sabit ya da artan enerji: üreticinin talimatına göre",
+         "2a, C-LD"
+        ],
+        [
+         "İlk şok başarısızsa sonraki şoklarda daha yüksek enerji",
+         "2b, B-R"
+        ],
+        [
+         "İlk şok: üreticinin önerdiği enerji, bilinmiyorsa en yüksek",
+         "2b, C-LD"
+        ],
+        [
+         "≥ 3 şoktan sonra süren VF/nVT'de vektör değişikliği",
+         "2b, B-R (yararı belirsiz)"
+        ],
+        [
+         "≥ 3 şoktan sonra çift ardışık defibrilasyon (DSD)",
+         "2b, B-R (yararı belirsiz)"
+        ],
+        [
+         "Sürekli polimorfik VT'de hemen senkronize olmayan şok",
+         "Sınıf 1, B-NR"
+        ]
+       ],
+       "refs": [
+        "aha25als"
+       ]
+      }
      ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "COR ve LOE"
+    },
+    {
+     "type": "fold",
+     "title": "ERC 2025 önerileri",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Enerji:** ilk şok en az **150 J** bifazik (darbeli bifazikte 120-150 J); sonraki şoklarda mümkünse artır. Cihazı bilmiyorsan en yüksek enerji.",
+        "**Ped yeri (2025 vurgusu):** sternal ped sağ köprücük kemiğinin altına; apikal ped **sol orta aksiller hatta**, meme dokusunun altından ve koltuk altına yakın. Ped çok önde kalırsa akım kalbi ıskalar.",
+        "**Dirençli VF (≥ 3 şok):** ped yerini kontrol et, **anteroposterior** konuma geç (ön ped sternumun solunda, arka ped sol skapulanın medialinde). DSD rutin önerilmez.",
+        "**Üç ardışık şok:** yalnızca tanıklı, monitörlü ve ped zaten takılı arrestte (kateter laboratuvarı, kalp cerrahisi sonrası, monitörlü yatak). Bu üç şok, ilaç zamanlamasında **'1. şok'** sayılır.",
+        "**ICD/pacemaker:** ped cihazdan en az 8 cm uzak. **Pron pozisyon:** bi-aksiller ped.",
+        "Hastane içinde şoklanabilir ritimde hedef **3 dakika içinde şok**."
+       ],
+       "refs": [
+        "erc25als",
+        "rcuk25als"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Enerji, ped yeri, ardışık şok"
+    },
+    {
+     "type": "fold",
+     "title": "Pratik akış",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Ritim kontrolünden 15 saniye önce şarj et (kompresyon sürer).",
+        "Kompresyonu durdur, ritme bak (≤ 5 sn).",
+        "VF/nVT: 'Herkes çekilsin, oksijen uzak' → şok. Başka ritim: şarjı güvenli boşalt.",
+        "Hemen kompresyona dön; 2 dk sonra yeniden."
+       ],
+       "ordered": true,
+       "refs": [
+        "rcuk25als"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Önceden şarj tekniği"
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Kardiyak arrestte rutin transkutan pacing önerilmez. P dalgası olan asistoli (ventriküler duraklama) dışında pacing yeri yok.",
      "refs": [
-      "aha25als",
-      "erc25als",
-      "rcuk25als"
+      "aha25als"
      ]
     }
    ]
   },
   {
    "key": "ilaclar",
-   "title": "İlaçlar ve dozlar",
-   "minutes": 3,
+   "title": "İlaçlar: doz, zaman ve kanıt düzeyi",
+   "minutes": 4,
    "blocks": [
     {
      "type": "table",
      "headers": [
       "İlaç",
-      "Doz ve zamanlama"
+      "Doz ve zamanlama",
+      "AHA 2025",
+      "ERC 2025"
      ],
      "rows": [
       [
-       "Adrenalin",
-       "1 mg IV/IO, 3-5 dk'da bir. Şoklanamayan: hemen. Şoklanabilir: AHA 'ilk defibrilasyon denemeleri başarısızsa' (algoritmada 2. şoktan sonra), ERC 3. şoktan sonra."
+       "**Adrenalin**",
+       "1 mg IV/IO, 3-5 dk'da bir",
+       "Önerilir (1, B-R); 3-5 dk makul (2a, B-R)",
+       "1 mg, 3-5 dk"
       ],
       [
-       "Amiodaron",
-       "300 mg IV bolus (3. şoktan sonra), gerekirse 150 mg (5. şoktan sonra)."
+       "Adrenalin, şoklanamayan",
+       "Olabildiğince erken",
+       "2a, B-NR",
+       "Olabildiğince erken"
       ],
       [
-       "Lidokain (alternatif)",
-       "AHA: 1-1,5 mg/kg, sonra 0,5-0,75 mg/kg (toplam en fazla 3 mg/kg). ERC: 100 mg, 5. şoktan sonra 50 mg."
+       "Adrenalin, şoklanabilir",
+       "İlk şoklar başarısızsa",
+       "2a, B-NR (algoritmada 2. şoktan sonra)",
+       "3. şoktan sonra"
+      ],
+      [
+       "**Amiodaron**",
+       "300 mg bolus, sonra 150 mg",
+       "Amiodaron ya da lidokain düşünülebilir (2b, B-R)",
+       "3. şoktan sonra 300 mg, 5. şoktan sonra 150 mg"
+      ],
+      [
+       "**Lidokain**",
+       "AHA: 1-1,5 mg/kg, sonra 0,5-0,75 mg/kg (en çok 3 mg/kg). ERC: 100 mg, sonra 50 mg",
+       "2b, B-R",
+       "Amiodaron yoksa"
       ],
       [
        "Magnezyum",
-       "Yalnızca uzun QT'ye bağlı torsades: 2 g IV. Rutin değil."
+       "2 g IV",
+       "Rutin yararsız (3, B-R); uzun QT'li tekrarlayan torsades'te düşünülebilir (2b)",
+       "Yalnızca torsades"
       ],
       [
        "Kalsiyum",
-       "Rutin değil. Hiperkalemi, hipokalsemi, kalsiyum kanal blokeri zehirlenmesinde: %10 kalsiyum klorür 10 mL IV."
+       "%10 CaCl 10 mL",
+       "Rutin yararsız (3, B-R)",
+       "Hiperkalemi, hipokalsemi, KKB zehirlenmesi"
       ],
       [
        "Sodyum bikarbonat",
-       "Rutin değil. Hiperkalemi ve TCA zehirlenmesinde: 50 mmol (1 mEq/kg) IV."
+       "50 mmol (1 mEq/kg)",
+       "Rutin yararsız (3, B-R)",
+       "Hiperkalemi, TCA zehirlenmesi"
+      ],
+      [
+       "Vazopressin",
+       "-",
+       "Tek başına ya da adrenalinle yarar yok (3, B-R)",
+       "Önerilmez"
+      ],
+      [
+       "Yüksek doz adrenalin",
+       "-",
+       "Rutin önerilmez (3, B-R)",
+       "Önerilmez"
+      ],
+      [
+       "Steroid",
+       "-",
+       "Yararı belirsiz (2b, C-LD)",
+       "Rutin değil"
+      ],
+      [
+       "Beta-bloker, bretilyum, prokainamid, sotalol",
+       "-",
+       "Yararı belirsiz (2b, C-LD)",
+       "Rutin değil"
       ],
       [
        "Trombolitik",
-       "PE şüphesinde: alteplaz 50 mg IV bolus [T]; verdikten sonra CPR'ye 60-90 dk devam et."
+       "PE şüphesinde alteplaz 50 mg IV bolus [T]; sonra 60-90 dk CPR",
+       "PE'de düşünülür",
+       "Kesin ya da güçlü PE şüphesinde"
       ]
      ],
      "refs": [
@@ -192,7 +433,7 @@
     },
     {
      "type": "p",
-     "text": "**Arteriyel kateteri olan hastada** (yoğun bakım, anjiyo laboratuvarı) ERC 2025: adrenalini 50-100 mikrogramlık IV dozlarla başlat; toplam 1 mg'a yanıt yoksa ekstravazasyonu kontrol et, sonra 3-5 dakikada bir 1 mg.",
+     "text": "**Arteriyel kateteri olan hasta** (yoğun bakım, anjiyo laboratuvarı) ERC 2025: adrenalini **50-100 mikrogramlık** IV dozlarla titre et; toplam 1 mg'a yanıt yoksa ekstravazasyonu kontrol et, sonra 3-5 dakikada bir 1 mg.",
      "refs": [
       "erc25als"
      ]
@@ -200,8 +441,44 @@
     {
      "type": "list",
      "items": [
-      "Her ilaçtan sonra 20 mL serum fizyolojik flaş ve kolu kaldır (periferik IV).",
-      "Beta bloker (esmolol) ve steroid kullanımı için kanıt yetersiz; AHA 2b 'belirsiz', ERC rutin önermiyor."
+      "Periferik yoldan her ilaçtan sonra 20 mL serum fizyolojik flaş ve kolu kaldır.",
+      "**PARAMEDIC2 (2018):** adrenalin 30 günlük sağkalımı artırdı (%3,2 vs %2,4), iyi nörolojik sonuçla sağkalımda anlamlı fark yok. Bu yüzden adrenalin 'ROSC ilacı'dır; erken verildiğinde yararı en fazla."
+     ],
+     "refs": [
+      "aha25als",
+      "paramedic2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "damar",
+   "title": "Damar yolu",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Öneri",
+      "AHA 2025",
+      "ERC 2025"
+     ],
+     "rows": [
+      [
+       "İlk deneme IV",
+       "**Sınıf 1, LOE A**",
+       "Önce IV"
+      ],
+      [
+       "IV başarısız ya da uygun değilse IO",
+       "2a, LOE A",
+       "İki başarısız IV denemesinden sonra IO"
+      ],
+      [
+       "IV ve IO başarısızsa santral venöz yol",
+       "2b, C-LD",
+       "-"
+      ]
      ],
      "refs": [
       "aha25als",
@@ -209,9 +486,8 @@
      ]
     },
     {
-     "type": "callout",
-     "kind": "warning",
-     "text": "Vazopressin (tek başına ya da adrenalinle), yüksek doz adrenalin, rutin kalsiyum/bikarbonat/magnezyum, rutin pacing ve baş yukarı CPR önerilmiyor (AHA Sınıf 3).",
+     "type": "p",
+     "text": "Bu değişiklik iki büyük RKÇ'ye dayanıyor (IVIO ve PARAMEDIC-3, 2024-2025): IO yolu IV'ye göre ROSC ve sağkalımda üstün çıkmadı; bazı analizlerde ROSC IV'de daha yüksekti. IO hâlâ çok değerli bir yedek yoldur, özellikle humerus.",
      "refs": [
       "aha25als"
      ]
@@ -219,20 +495,154 @@
    ]
   },
   {
-   "key": "damar-havayolu",
-   "title": "Damar yolu, havayolu, ventilasyon",
+   "key": "havayolu",
+   "title": "Havayolu, oksijen ve ventilasyon",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Öneri",
+      "AHA 2025"
+     ],
+     "rows": [
+      [
+       "Kompresyonu kesecekse ileri havayolunu CPR ve defibrilasyon başarısız olana ya da ROSC'a kadar ertele",
+       "**Sınıf 1, C-LD**"
+      ],
+      [
+       "Tüp yerini doğrulamak ve izlemek için dalga formlu kapnografi",
+       "**Sınıf 1, C-LD**"
+      ],
+      [
+       "Entübasyon yapanlar için sık deneyim ya da yeniden eğitim",
+       "Sınıf 1, B-NR"
+      ],
+      [
+       "Hastane öncesi entübasyon için kalite iyileştirme programı",
+       "Sınıf 1, C-EO"
+      ],
+      [
+       "Entübasyon başarısı düşük ortamda supraglottik araç",
+       "2a, B-R"
+      ],
+      [
+       "Başarı yüksekse SGA ya da tüp",
+       "2a, B-R"
+      ],
+      [
+       "Hastane içinde deneyimli uygulayıcı: SGA ya da tüp",
+       "2a, B-NR"
+      ],
+      [
+       "Maske-balon ya da ileri havayolu (duruma göre)",
+       "2b, B-R"
+      ],
+      [
+       "İleri havayoluyla 6 saniyede 1 soluk (10/dk)",
+       "2b, C-LD"
+      ]
+     ],
+     "refs": [
+      "aha25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**ERC:** basamaklı yaklaşım (maske-balon → SGA → tüp); entübasyonu yalnızca **iki denemede > %95 başarılı** uygulayıcı yapsın, kompresyon arası < 5 sn, **video laringoskop** tercih.",
+      "**Oksijen:** CPR sırasında ulaşılabilen en yüksek FiO2. ERC 2025'in ana vurgularından biri etkin oksijenizasyon ve ventilasyon.",
+      "**Ventilasyon:** her soluk ≈ 1 sn, göğüs kalkacak kadar; hiperventilasyondan kaçın (intratorasik basınç ↑, venöz dönüş ↓).",
+      "**Ventilatör kullanılacaksa (ERC/RCUK):** volüm kontrol, 6-8 mL/kg ideal kilo, 10/dk, PEEP 0-5 cmH2O, tepe basınç alarmı 60-70 cmH2O, akım tetikleme kapalı.",
+      "Krikotiroidotomi yalnızca 'entübe edilemiyor, oksijenlenemiyor' durumunda."
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlem",
+   "title": "Kapnografi, arter basıncı ve POCUS",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Araç",
+      "Ne söyler?",
+      "Kanıt"
+     ],
+     "rows": [
+      [
+       "Dalga formlu kapnografi",
+       "Tüp yerinin doğrulanması ve izlemi",
+       "AHA Sınıf 1"
+      ],
+      [
+       "EtCO2'de ani ve kalıcı artış",
+       "ROSC olabilir; ritim kontrolünde doğrula",
+       "AHA 2b, B-NR. ERC: tek başına kompresyonu kesme nedeni değil"
+      ],
+      [
+       "EtCO2 ve arteriyel basınç",
+       "CPR kalitesi",
+       "AHA 2b, C-LD (sayısal hedef yok). ERC: DBP ≥ 30, EtCO2 ≥ 25 mmHg hedeflenebilir"
+      ],
+      [
+       "Arteriyel kateter",
+       "ROSC'u yakalamak",
+       "AHA 2b, C-EO"
+      ],
+      [
+       "POCUS: geri döndürülebilir neden",
+       "Tamponad, tansiyon pnömotoraks, hipovolemi",
+       "AHA 2b, C-LD (yararı belirsiz)"
+      ],
+      [
+       "POCUS: prognoz",
+       "Kalp hareketsizliği",
+       "AHA 2b, C-LD; tek başına sonlandırma ölçütü değil"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "POCUS yalnızca deneyimli kişi tarafından, kompresyonu uzatmadan (kaydet, kompresyon sürerken izle).",
+      "Arrestte izole **sağ ventrikül dilatasyonu PE tanısı koydurmaz**; arrestin kendisi de RV'yi genişletir (ERC).",
+      "Kalp hareketi var ama nabız yok (psödo-PEA): çok düşük debi; adrenalin, neden arama ve CPR sürer."
+     ],
+     "refs": [
+      "erc25als",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "ECPR, nakil ve nedene özel tedavi",
    "minutes": 3,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "**Damar yolu:** önce IV dene; iki denemede olmazsa IO. IV ile IO karşılaştıran çalışmalarda IO üstün çıkmadı. İkisi de olmazsa AHA santral venöz yolu düşünülebilir sayıyor (2b).",
-      "**Havayolu:** maske-balon, supraglottik araç (SGA) veya entübasyon; ekibin başarısına göre basamaklı ilerle. Entübasyon başarısı düşük ortamda SGA tercih edilir.",
-      "**Entübasyon:** yalnızca yüksek başarılı uygulayıcı (ERC: iki denemede > %95), kompresyon arası < 5 saniye, video laringoskop tercih. İleri havayolu için kompresyonu durdurma.",
-      "**Oksijen:** CPR sırasında ulaşılabilen en yüksek FiO2. Oksijenizasyon ve ventilasyon ERC 2025'in ana vurgularından.",
-      "**Ventilasyon hızı:** ileri havayolu varken AHA 6 saniyede bir (10/dk), ERC 10/dk; her soluk yaklaşık 1 saniye, göğüs kalkacak kadar. İleri havayolu yoksa 30:2.",
-      "**Kapnografi:** tüp yerini doğrula (iki kılavuz da güçlü öneri). EtCO2'nin aniden ve kalıcı yükselmesi ROSC'u düşündürür; ama ERC'ye göre tek başına kompresyonu kesme nedeni değil, ritim kontrolünde değerlendir.",
-      "Cerrahi havayolu (krikotiroidotomi) yalnızca 'entübe edilemiyor, oksijenlenemiyor' durumunda ve eğitimli kişi tarafından."
+      "**ECPR (VA-ECMO ile CPR):** konvansiyonel CPR başarısızsa seçilmiş hastada (genç, tanıklı, hemen CPR, şoklanabilir ritim, geri döndürülebilir neden) deneyimli merkezde. Karar **erken** (ilk 10-15 dakikada) verilmeli; hedef arrestten akıma < 60 dk.",
+      "**Koroner tromboz:** dirençli VF'nin en sık nedeni. ROSC yoksa mekanik CPR ile kateter laboratuvarı ve ECPR seçilmiş durumlarda.",
+      "**Pulmoner tromboz (PE):** kesin ya da güçlü şüphede trombolitik; sonra 60-90 dk CPR. Cerrahi/perkütan embolektomi seçenek.",
+      "**Hiperkalemi:** kalsiyum klorür, insülin-dekstroz, bikarbonat; dirençli olguda ECPR ve diyaliz.",
+      "**Zehirlenme:** antidot, uzamış CPR, ECPR (genç ve önceden sağlıklı hastada sonlandırmada acele etme).",
+      "Arrest içi soğutma, rutin REBOA ve rutin sıvı yüklemesi önerilmez (ERC).",
+      "**Baş yukarı CPR:** klinik çalışma dışında önerilmez (AHA 3: yarar yok)."
      ],
      "refs": [
       "aha25als",
@@ -242,48 +652,53 @@
     },
     {
      "type": "p",
-     "text": "Arrest sırasında mekanik ventilatör kullanılacaksa ERC önerisi: volüm kontrol, 6-8 mL/kg ideal kilo, 10/dk, PEEP 0-5 cmH2O, tepe basınç alarmı 60-70 cmH2O, akım tetikleme kapalı.",
-     "refs": [
-      "rcuk25als"
-     ]
+     "text": "Ayrıntılar: '5H 5T', 'ECPR', 'Defibrilasyon' ve 'REBOA' konuları."
     }
    ]
   },
   {
-   "key": "pocus",
-   "title": "Ultrason ve fizyolojiye dayalı CPR",
+   "key": "periarrest",
+   "title": "Periarrest: bradikardi ve taşikardi",
    "minutes": 2,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "POCUS yalnızca deneyimli kişi tarafından ve kompresyonu uzatmadan kullanılmalı (kaydedip duraklama sonrası izle); tamponad ve tansiyon pnömotoraksı göstermede değerli.",
-      "Tek başına sağ ventrikül dilatasyonu PE tanısı koydurmaz; arrestin kendisi de RV'yi genişletir.",
-      "Kalp hareketsizliği (POCUS) tek başına CPR'yi durdurma nedeni değil; AHA 2025 prognostik kullanımının yararını belirsiz sayıyor (2b).",
-      "Arteriyel kateter varsa diyastolik kan basıncı ≥ 30 mmHg ve EtCO2 ≥ 25 mmHg (ERC) kaliteli CPR hedefidir. AHA EtCO2 ve arteriyel basınçla izlemeyi makul sayıyor ama hedef değer vermiyor (2b).",
-      "Kompresyon kalitesi için EtCO2'nin en az 10, tercihen 20 mmHg ve üstü olması amaçlanır."
+     "type": "table",
+     "headers": [
+      "Öneri (AHA 2025, bradikardi)",
+      "Kanıt"
+     ],
+     "rows": [
+      [
+       "Semptomatik bradikardide geri döndürülebilir nedeni ara ve tedavi et",
+       "Sınıf 1, C-EO"
+      ],
+      [
+       "Hemodinamik bozulma ile bradikardide atropin",
+       "2a, B-NR"
+      ],
+      [
+       "Atropin başarısızsa IV adrenalin ya da dopamin ya da transkutan pacing",
+       "2b, C-LD"
+      ],
+      [
+       "Medikal tedaviye dirençli, hemodinamisi bozuk bradikardide geçici transvenöz pacing",
+       "2a, C-LD"
+      ],
+      [
+       "IV/IO yokken, yüksek dereceli AV blokta hemen pacing düşünülebilir",
+       "2b, C-EO"
+      ]
      ],
      "refs": [
-      "aha25als",
-      "erc25als",
-      "rcuk25als"
+      "aha25als"
      ]
-    }
-   ]
-  },
-  {
-   "key": "ileri-girisim",
-   "title": "ECPR, mekanik CPR ve özel durumlar",
-   "minutes": 2,
-   "blocks": [
+    },
     {
      "type": "list",
      "items": [
-      "**ECPR (VA-ECMO ile CPR):** konvansiyonel CPR başarısızsa seçilmiş hastada (genç, tanıklı, hemen CPR, şoklanabilir ritim, geri döndürülebilir neden düşünülen) ve deneyimli merkezde düşün. Karar erken verilmeli; hedef arrestten kanülasyona 60 dakikanın altında.",
-      "**Mekanik kompresyon cihazı:** rutin değil. Manuel kompresyonun güvensiz ya da zor olduğu durumlarda (nakil, anjiyo lab, uzun CPR, ECPR'ye köprü) makul.",
-      "**PE:** kesin ya da güçlü şüphede tromboliz; sonrasında 60-90 dk CPR. Cerrahi ya da perkütan embolektomi seçenek.",
-      "**Koroner tromboz:** ROSC olmayan ve sürekli kompresyon gerektiren hastada, ECPR ile birlikte kateter lab'a taşıma seçilmiş durumlarda düşünülür.",
-      "Arrest içi soğutma, rutin REBOA ve rutin sıvı yüklemesi önerilmez (ERC)."
+      "**Atropin:** 1 mg IV, 3-5 dk'da bir, en çok 3 mg [T] (ERC: 500 mcg, en çok 3 mg).",
+      "**Kararsız taşikardi:** senkronize kardiyoversiyon; polimorfik VT'de senkronize olmayan şok (Sınıf 1).",
+      "Normal QT'li polimorfik VT'de rutin magnezyum yararsız (3); lidokain, amiodaron ya da iskemi tedavisi düşünülebilir (2b)."
      ],
      "refs": [
       "aha25als",
@@ -299,16 +714,67 @@
    "minutes": 2,
    "blocks": [
     {
+     "type": "table",
+     "headers": [
+      "Öneri",
+      "AHA 2025"
+     ],
+     "rows": [
+      [
+       "ALS ulaşamıyorsa ya da gecikiyorsa BLS sonlandırma (TOR) kuralı",
+       "Sınıf 1, B-NR"
+      ],
+      [
+       "ALS ekipleri ALS TOR kuralını kullanabilir",
+       "2a, B-NR"
+      ],
+      [
+       "Kademeli sistemlerde Universal TOR kuralı",
+       "2a, B-NR"
+      ],
+      [
+       "Entübe hastada 20 dk İKYD sonrası EtCO2 ≤ 10 mmHg, kararın bir bileşeni olabilir",
+       "2b, C-LD"
+      ],
+      [
+       "Entübe olmayan hastada EtCO2 eşiğiyle sonlandırma",
+       "**Sınıf 3: Zarar**, C-EO"
+      ]
+     ],
+     "refs": [
+      "aha25als"
+     ]
+    },
+    {
      "type": "list",
      "items": [
-      "Hastane dışında AHA, BLS sonlandırma kuralını (Sınıf 1) ve ALS sonlandırma kuralını (2a) öneriyor. Kural: arrest EMS tanıklı değil, şok verilmedi, sahada ROSC yok gibi kriterlerin tümü.",
-      "ERC sonlandırma kurallarını hastanede tek strateji olarak kullanmayı önermez; karar klinik bütünlük ile ekipçe verilir.",
-      "Entübe hastada 20 dk ALS sonrası EtCO2 < 10 mmHg, çok bileşenli kararın bir parçası olabilir (AHA 2b). Entübe olmayan hastada EtCO2 eşiği kullanmak zararlı (AHA Sınıf 3). ERC: düşük EtCO2 tek başına sonlandırma nedeni değil.",
-      "Tek başına POCUS'ta kalp hareketsizliği, yaş ya da arrest süresi karar için yeterli değil."
+      "**ERC:** TOR kuralları hastanede tek strateji olarak kullanılmaz; karar hasta değerleri, geri döndürülebilir neden yokluğu ve uzamış başarısız çaba ile ekipçe verilir.",
+      "Tek başına yaş, arrest süresi, POCUS'ta kalp hareketsizliği ya da düşük EtCO2 sonlandırma için yeterli değildir."
+     ],
+     "refs": [
+      "erc25als",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekip",
+   "title": "Ekip, sistem ve arrest öncesi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Ekip lideri** kompresyon yapmaz; zaman, ilaç ve ritim kontrolünü yönetir, 5H 5T'yi sesli okutur.",
+      "**Kapalı döngü iletişim:** 'Adrenalin 1 mg verildi, saat 4' gibi geri bildirimli komut.",
+      "**Veriye dayalı debrifing:** defibrilatör kaydından kompresyon fraksiyonu, duraklama süreleri ve EtCO2 ile arrest sonrası değerlendirme (ERC 2025 teşvik ediyor).",
+      "**Arrest öncesi:** hastanede erken uyarı skorları (NEWS2), hızlı yanıt ekipleri ve tırmandırma sistemleri; hastane dışında uyarı belirtileri (göğüs ağrısı, senkop), özellikle gençlerde."
      ],
      "refs": [
       "aha25als",
-      "erc25als"
+      "erc25als",
+      "rcuk25als"
      ]
     }
    ]
@@ -320,9 +786,49 @@
    "blocks": [
     {
      "type": "p",
-     "text": "İki kılavuz aynı ILCOR kanıt incelemesine (CoSTR) dayanıyor; bu yüzden çekirdek algoritma aynı. Farklar çoğunlukla zamanlama, doz ifadesi, ayrıntı düzeyi ve öneri dilinde. AHA her öneriye sınıf (COR: 1 güçlü, 2a orta, 2b zayıf, 3 yararsız/zararlı) ve kanıt düzeyi (LOE) veriyor; ERC öneriyi düz cümle ile ve 'öneririz / öneriyoruz / düşünülebilir' diliyle kuruyor.",
+     "text": "İki kılavuz aynı ILCOR kanıt incelemesine (CoSTR) dayanır; çekirdek algoritma aynı. Farklar çoğunlukla zamanlama, doz ifadesi, ayrıntı düzeyi ve öneri dilinde. **AHA** her öneriye **sınıf** (COR) ve **kanıt düzeyi** (LOE) verir; **ERC** öneriyi düz cümleyle kurar.",
      "refs": [
       "aha25als"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kısaltma",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "Sınıf 1",
+       "Güçlü: yapılmalı (yarar >>> risk)"
+      ],
+      [
+       "Sınıf 2a",
+       "Orta: yapılması makul (yarar >> risk)"
+      ],
+      [
+       "Sınıf 2b",
+       "Zayıf: düşünülebilir, yararı belirsiz (yarar ≥ risk)"
+      ],
+      [
+       "Sınıf 3: Yarar yok",
+       "Önerilmez"
+      ],
+      [
+       "Sınıf 3: Zarar",
+       "Yapılmamalı (risk > yarar)"
+      ],
+      [
+       "LOE A / B-R / B-NR",
+       "Çok RKÇ ya da meta-analiz / tek RKÇ / randomize olmayan çalışmalar"
+      ],
+      [
+       "LOE C-LD / C-EO",
+       "Sınırlı veri / uzman görüşü"
+      ]
+     ],
+     "refs": [
+      "aha25exec"
      ]
     },
     {
@@ -334,134 +840,79 @@
      ],
      "rows": [
       [
-       "Algoritma yapısı",
-       "Tek sayfa ACLS algoritması; şoklanabilir ve şoklanamayan kollar ayrı kutular.",
-       "Tek sayfa ALS algoritması; 2 dk döngüler, ortada 4H-4T ve 'arrest sırasında' listesi."
+       "Algoritma",
+       "Tek sayfa; şoklanabilir ve şoklanamayan kollar ayrı.",
+       "Tek sayfa; 2 dk döngüler, ortada 4H-4T ve 'arrest sırasında' listesi."
       ],
       [
        "Şok sayısı",
-       "Tek şok makul (2a).",
+       "Tek şok (2a).",
        "Tek şok; tanıklı monitörlü arrestte en fazla 3 ardışık şok."
       ],
       [
        "İlk şok enerjisi",
-       "Üretici önerisi; bilinmiyorsa en yüksek. Artırma düşünülebilir (2b).",
-       "En az 150 J bifazik (darbeli 120-150 J); mümkünse artır; bilinmiyorsa en yüksek."
+       "Üretici önerisi; bilinmiyorsa en yüksek (2b). Artırma düşünülebilir (2b).",
+       "En az 150 J bifazik; mümkünse artır."
       ],
       [
        "Ped yerleşimi",
-       "Anterolateral ya da anteroposterior; özel tarif yok.",
-       "Anterolateral, lateral ped orta aksiller hatta ve koltuk altına yakın (2025 yeni vurgu)."
+       "Destek metninde; ayrı öneri yok.",
+       "Lateral ped orta aksiller hatta, koltuk altına yakın."
       ],
       [
        "Dirençli VF",
-       "Vektör değişikliği ve DSD: yararı belirsiz, düşünülebilir (2b, B-R).",
-       "3 şoktan sonra anteroposteriore geç; DSD rutin önerilmiyor."
-      ],
-      [
-       "Adrenalin, şoklanamayan",
-       "Olabildiğince erken (2a).",
-       "Olabildiğince erken."
+       "Vektör değişikliği ve DSD: yararı belirsiz (2b, B-R).",
+       "3 şoktan sonra anteroposterior; DSD rutin değil."
       ],
       [
        "Adrenalin, şoklanabilir",
-       "İlk defibrilasyon denemeleri başarısız olduktan sonra (2a); algoritmada 2. şoktan sonra.",
+       "İlk defibrilasyonlar başarısız olunca (2a); algoritmada 2. şoktan sonra.",
        "3. şoktan sonra."
-      ],
-      [
-       "Adrenalin aralığı",
-       "3-5 dk (2a).",
-       "3-5 dk."
       ],
       [
        "Arteriyel kateterli hasta",
        "Ayrı öneri yok.",
-       "50-100 µg titre bolus; 1 mg'a yanıtsızsa standart doz."
+       "50-100 µg titre bolus."
       ],
       [
        "Antiaritmik",
-       "Amiodaron ya da lidokain düşünülebilir (2b).",
-       "3. şoktan sonra amiodaron 300 mg, 5. şoktan sonra 150 mg; yoksa lidokain 100 + 50 mg."
-      ],
-      [
-       "Lidokain dozu",
-       "1-1,5 mg/kg, sonra 0,5-0,75 mg/kg.",
-       "100 mg, sonra 50 mg."
-      ],
-      [
-       "Vazopressin / yüksek doz adrenalin",
-       "Yarar yok (3).",
-       "Önerilmez."
-      ],
-      [
-       "Steroid",
-       "Belirsiz (2b).",
-       "Rutin değil."
-      ],
-      [
-       "Kalsiyum, bikarbonat, Mg",
-       "Rutin kullanım yararsız (3); torsades'te Mg düşünülebilir (2b).",
-       "Rutin değil; özel nedenlerde."
+       "Amiodaron ya da lidokain (2b).",
+       "Amiodaron 300 + 150 mg; yoksa lidokain 100 + 50 mg."
       ],
       [
        "Damar yolu",
-       "Önce IV (1, LOE A); olmazsa IO (2a); ikisi de olmazsa santral (2b).",
-       "Önce IV; iki başarısız denemeden sonra IO."
+       "IV (1, A) → IO (2a, A) → santral (2b).",
+       "IV; iki başarısız denemeden sonra IO."
       ],
       [
-       "Havayolu seçimi",
-       "Maske-balon ya da ileri havayolu (2b); başarı düşükse SGA (2a).",
-       "Basamaklı yaklaşım; entübasyon yalnızca > %95 başarılı ve kapnografi ile; video laringoskop."
+       "Havayolu",
+       "Başarıya göre SGA ya da tüp (2a).",
+       "Basamaklı; entübasyon > %95 başarılıysa, video laringoskop."
       ],
       [
-       "Ventilasyon hızı",
-       "İleri havayoluyla 6 sn'de 1 soluk (2b).",
-       "10/dk, 1 sn'lik soluk; ventilatörde volüm kontrol 6-8 mL/kg."
-      ],
-      [
-       "Oksijen",
-       "Ulaşılabilen en yüksek FiO2 (2b).",
-       "En yüksek FiO2; 2025'te oksijenizasyon ve ventilasyon vurgusu arttı."
-      ],
-      [
-       "Kapnografi",
-       "Tüp doğrulaması (1); ROSC için ani artış (2b); kalite izlemi (2b).",
-       "Tüp doğrulaması; ani artış ROSC'u düşündürür ama tek başına kompresyonu kesme nedeni değil."
+       "Ventilasyon",
+       "6 sn'de 1 (2b).",
+       "10/dk; ventilatörde 6-8 mL/kg."
       ],
       [
        "Fizyolojik hedef",
-       "İzlem makul, sayısal hedef yok (2b).",
-       "DBP ≥ 30 mmHg, EtCO2 ≥ 25 mmHg."
+       "İzlem makul, sayı yok (2b).",
+       "DBP ≥ 30, EtCO2 ≥ 25 mmHg."
       ],
       [
        "POCUS",
-       "Tanı ve prognoz için yararı belirsiz (2b).",
-       "Yalnızca deneyimli ve duraklamayı uzatmadan; RV dilatasyonu ve kontraktilite yokluğu tek başına karar ölçütü değil."
-      ],
-      [
-       "Mekanik CPR",
-       "Rutin değil; özel ortamlarda.",
-       "Manuel CPR uygulanamazsa ya da güvensizse."
-      ],
-      [
-       "ECPR",
-       "Seçilmiş hastada, deneyimli sistemde makul.",
-       "Seçilmiş hastane içi ve dışı arrestte düşünülebilir."
+       "Tanı ve prognozda yararı belirsiz (2b).",
+       "Yalnızca deneyimli, duraklamasız; RV dilatasyonu tek başına PE değil."
       ],
       [
        "Sonlandırma",
-       "BLS (1) ve ALS (2a) TOR kuralları; entübede EtCO2 < 10 mmHg (20. dk) çok bileşenli kararın parçası (2b), entübe olmayanda eşik zararlı (3).",
-       "TOR kuralları hastanede tek strateji değil; düşük EtCO2 ya da POCUS tek başına yeterli değil."
+       "BLS (1), ALS (2a), Universal (2a) TOR; entübede EtCO2 ≤ 10 (2b); entübe olmayanda eşik zararlı (3).",
+       "TOR kuralları hastanede tek strateji değil."
       ],
       [
        "Baş yukarı CPR",
-       "Önerilmez (3).",
+       "Yarar yok (3).",
        "Araştırma dışında önerilmez."
-      ],
-      [
-       "Arrest öncesi",
-       "Hastane içi erken uyarı ve hızlı yanıt sistemleri (ayrı bölümde).",
-       "Öncül belirtiler (göğüs ağrısı, senkop) ve erken uyarı skorları 2025'te öne çıktı."
       ]
      ],
      "refs": [
@@ -473,16 +924,15 @@
     {
      "type": "list",
      "items": [
-      "**Genel sonuç:** Başucunda iki kılavuz arasında klinik olarak anlamlı fark azdır. En sık karşılaşacağın farklar: şoklanabilir ritimde adrenalinin zamanı (AHA biraz daha erken), lidokain dozu (kg'a göre ya da sabit), ped yerleşiminin tarifi ve fizyolojik hedeflerin sayısal olarak verilmesi.",
-      "**2025'te ikisinde de değişen:** IV öncelikli damar yolu, vazopressin ve rutin kalsiyumun dışarıda kalması, dirençli VF'de vektör değişikliğine kanıtın (DOSE-VF) daha temkinli yorumlanması.",
-      "**ERC 2025'te 2021'e göre büyük değişiklik yok**; ana vurgular oksijenizasyon-ventilasyon, lateral ped yeri, adrenalin zamanlamasının netleşmesi ve arrest öncesi uyarı bulguları.",
-      "**DOSE-VF (2022):** dirençli VF'de vektör değişikliği ve DSD, standart şoka göre hastaneden taburcu olmada üstün çıktı. Tek ve görece küçük bir çalışma olduğu için AHA 2b'de bıraktı; ERC vektör değişikliğini önerdi ama DSD'yi rutine almadı.",
-      "Kılavuz farkı olan yerde kendi kurumunun protokolüne uy; ekipte herkesin aynı zamanlamayı kullanması, hangi kılavuzu seçtiğinden daha önemli."
+      "**Başucunda fark azdır.** En sık karşılaşacağın farklar: şoklanabilir ritimde adrenalinin zamanı (AHA biraz erken), lidokain dozu (kg'a göre ya da sabit), ped yerleşiminin tarifi, sayısal fizyolojik hedefler.",
+      "**2025'te ikisinde de değişen:** IV öncelikli damar yolu, vazopressin ve rutin kalsiyumun dışarıda kalması, dirençli VF'de DOSE-VF'nin temkinli yorumlanması.",
+      "**DOSE-VF (2022):** dirençli VF'de vektör değişikliği ve DSD, standart şoka göre hastaneden taburculukta üstün. Tek ve görece küçük RKÇ olduğu için AHA 2b'de bıraktı; ERC vektör değişikliğini önerdi, DSD'yi rutine almadı.",
+      "Kılavuz farkı olan yerde kurumunun protokolüne uy; ekipte herkesin aynı zamanlamayı kullanması hangi kılavuzu seçtiğinden daha önemli."
      ],
      "refs": [
       "aha25als",
       "erc25als",
-      "doseVF"
+      "dosevf"
      ]
     }
    ]
@@ -495,12 +945,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "PARAMEDIC2 çalışmasında (2018) adrenalin 30 günlük sağkalımı artırdı (%3,2'ye karşı %2,4), ama iyi nörolojik sonuçla sağkalımda anlamlı fark çıkmadı. Bu yüzden adrenalin hâlâ öneriliyor ama tartışmalı bir ilaç."
+     "text": "PARAMEDIC2 (2018): adrenalin 30 günlük sağkalımı artırdı (%3,2 vs %2,4) ama iyi nörolojik sonuçla sağkalımda anlamlı fark çıkmadı. Adrenalin hâlâ öneriliyor ama tartışmalı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "IV ile IO karşılaştıran büyük çalışmalar (IVIO ve PARAMEDIC-3, 2024-2025) IO'nun üstün olmadığını gösterdi. 2025 kılavuzları bu yüzden 'önce IV' dedi."
+     "text": "IV ile IO'yu karşılaştıran iki büyük RKÇ (IVIO ve PARAMEDIC-3) IO'nun üstün olmadığını gösterdi; 2025 kılavuzları bu yüzden 'önce IV' dedi ve AHA buna en yüksek kanıt düzeyini (LOE A) verdi."
     },
     {
      "type": "callout",
@@ -510,7 +960,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "AHA ve ERC aynı ILCOR kanıtını okuyup bazen farklı sonuç çıkarıyor: örneğin aynı DOSE-VF çalışmasından AHA 'belirsiz', ERC 'vektör değiştir' sonucuna vardı."
+     "text": "AHA ve ERC aynı DOSE-VF çalışmasını okuyup farklı sonuç çıkardı: AHA 'belirsiz', ERC 'vektör değiştir'."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AHA'nın tüm İKYD önerileri içinde 'Sınıf 3: Zarar' alan tek öneri: entübe olmayan hastada EtCO2 eşiğine bakıp resüsitasyonu sonlandırmak."
     }
    ]
   },
@@ -526,8 +981,9 @@
       "Adrenalin 1 mg, 3-5 dk (her 2 döngüde bir).",
       "Amiodaron 300 → 150 mg (3. ve 5. şok).",
       "Lidokain 100 → 50 mg (ERC) ya da 1-1,5 → 0,5-0,75 mg/kg (AHA).",
-      "Önce IV, olmazsa IO.",
-      "Dirençli VF (3 şok): ped yönünü değiştir.",
+      "Önce IV (AHA 1, A), olmazsa IO (2a).",
+      "Dirençli VF (3 şok): ped yerini kontrol et, yönünü değiştir.",
+      "İleri havayolu kompresyonu kesecekse ertele (Sınıf 1).",
       "EtCO2 ani yükseliş = ROSC olabilir."
      ]
     }
@@ -542,12 +998,13 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Şoklanabilir ritimde ilk ilaç şok başarısız olduktan sonra adrenalindir; ilk şoktan önce ilaç verilmez.",
+      "Şoklanabilir ritimde ilk şoktan önce ilaç verilmez; adrenalin şok başarısız olduktan sonra.",
       "Asistoli ve PEA'da atropin önerilmez (2010'dan beri).",
-      "Torsades'te magnezyum 2 g IV.",
-      "Vazopressin artık algoritmada yok.",
-      "ROSC'u gösteren en güvenilir anlık bulgu EtCO2'de ani ve kalıcı artıştır.",
-      "Tanıklı monitörlü arrestte 3 ardışık şok, ilaç zamanlamasında tek şok sayılır."
+      "Torsades'te magnezyum 2 g IV; rutin magnezyum yararsız (Sınıf 3).",
+      "Vazopressin algoritmada yok (Sınıf 3: yarar yok).",
+      "IV yol için AHA 2025: Sınıf 1, LOE A.",
+      "Tanıklı monitörlü arrestte 3 ardışık şok, ilaç zamanlamasında tek şok sayılır (ERC).",
+      "Entübe olmayan hastada EtCO2 eşiğiyle sonlandırma: Sınıf 3, zarar."
      ]
     }
    ]
@@ -561,11 +1018,12 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "İlaç zamanını yüksek sesle kaydettir; 'adrenalin her 4 dakika' gibi tek bir aralık belirlemek ekipte karmaşayı azaltır.",
-      "Ritim kontrolünü şarjlı defibrilatörle yap (önceden şarj): duraklama 5 saniyenin altında kalır.",
-      "Arrest sırasında IV yol çok zor ise humerus IO, tibiaya göre daha yüksek akım ve santrale daha yakın erişim sağlar [T].",
-      "Dirençli VF için ikinci ped setini arrestin başında hazır et; değiştirme kararı geldiğinde zaman kaybetme.",
-      "Kompresyon sırasında hastanın uyanması (göz açma, hareket) olursa ekibe söyle; düşük doz ketamin/midazolam düşün, kompresyonu bırakma."
+      "İlaç zamanını yüksek sesle kaydettir; 'adrenalin her 4 dakika' gibi tek bir aralık ekipte karmaşayı azaltır.",
+      "Ritim kontrolünü şarjlı defibrilatörle yap: duraklama 5 saniyenin altında kalır.",
+      "Dirençli VF için ikinci ped setini arrestin başında hazır et.",
+      "İlk 2 dakikada venöz kan gazı al: K+, pH, glukoz, Hb, laktat; 5H 5T'nin yarısı buradan çıkar.",
+      "Kompresyon sırasında hastanın uyanması (göz açma, hareket) olursa kompresyonu bırakma; düşük doz ketamin ya da midazolam düşün.",
+      "ECPR kararı 'son çare' değil, erken (ilk 10-15 dk) verilen bir karardır."
      ]
     }
    ]
@@ -580,14 +1038,21 @@
      "title": "Kurgu vaka",
      "text": "Acil serviste monitörde izlenen 64 yaşında erkekte ani VF. Ped takılı. İlk şoktan sonra 2 dk CPR, ritim kontrolünde VF sürüyor, ikinci şok veriliyor.",
      "question": "Adrenalin ve antiaritmik ne zaman?",
-     "answer": "AHA'ya göre ilk defibrilasyon denemeleri başarısız olduğu için ikinci şoktan sonraki döngüde adrenalin 1 mg verilebilir; ERC 3. şoktan sonra önerir. 3. şoktan sonra amiodaron 300 mg, 5. şoktan sonra 150 mg. Üç şoka dirençli VF'de ped yönünü (anteroposterior) değiştirmeyi düşün."
+     "answer": "AHA'ya göre ilk defibrilasyon denemeleri başarısız olduğu için ikinci şoktan sonraki döngüde adrenalin 1 mg verilebilir; ERC 3. şoktan sonra önerir. 3. şoktan sonra amiodaron 300 mg, 5. şoktan sonra 150 mg. Üç şoka dirençli VF'de ped yerini kontrol et ve anteroposteriore geç; koroner tıkanma için mekanik CPR, kateter laboratuvarı ve ECPR'yi erken düşün."
     },
     {
      "type": "case",
      "title": "Kurgu vaka",
      "text": "Yoğun bakımda arteriyel kateteri olan 58 yaşında kadında PEA arresti. Kompresyon sırasında diyastolik basınç 18 mmHg, EtCO2 14 mmHg.",
      "question": "Ne değiştirirsin?",
-     "answer": "Hedef (ERC) DBP ≥ 30 mmHg ve EtCO2 ≥ 25 mmHg. Kompresyon derinlik ve hızını düzelt, kompresyonu yapan kişiyi değiştir, el pozisyonunu kontrol et. Arteriyel kateter olduğu için ERC'ye göre adrenalin 50-100 µg bolus dozlarla titre edilebilir. Aynı anda 4H-4T'yi ara."
+     "answer": "Hedef (ERC) DBP ≥ 30 mmHg ve EtCO2 ≥ 25 mmHg. Kompresyon derinlik ve hızını düzelt, kompresyon yapanı değiştir, el yerini kontrol et. Arteriyel kateter olduğu için adrenalin 50-100 µg bolus dozlarla titre edilebilir. Aynı anda 5H 5T: kan gazı, POCUS (tamponad, pnömotoraks)."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ambulansla getirilen, entübe olmayan 70 yaşında hasta; 25 dakikadır asistoli, SGA ile ventile ediliyor, EtCO2 8 mmHg.",
+     "question": "EtCO2 düşük diye sonlandırır mısın?",
+     "answer": "Hayır, yalnızca EtCO2'ye dayanarak değil. Entübe olmayan (SGA dahil) hastada EtCO2 eşiğiyle sonlandırma AHA'ya göre Sınıf 3: zarar. Karar; tanık, ilk ritim, geri döndürülebilir neden, hasta değerleri ve toplam süreyle ekipçe verilir; TOR kuralları hastane dışında yol gösterir."
     }
    ]
   },
@@ -600,7 +1065,7 @@
      "type": "change",
      "date": "2025",
      "old": "IV ve IO eşit seçenek; IO hızlı ve kolay olduğu için sık ilk tercih.",
-     "new": "Önce IV dene; başarısızsa IO (AHA ve ERC 2025).",
+     "new": "Önce IV (AHA Sınıf 1, LOE A); başarısızsa IO (2a).",
      "refs": [
       "aha25als",
       "erc25als"
@@ -610,7 +1075,7 @@
      "type": "change",
      "date": "2025",
      "old": "Arrestte rutin ultrason tanı ve prognoz için kullanılıyordu.",
-     "new": "POCUS prognoz için önerilmiyor; tanıda değeri belirsiz ve duraklamayı uzatmamalı.",
+     "new": "POCUS tanı ve prognozda yararı belirsiz (2b); duraklamayı uzatmamalı.",
      "refs": [
       "aha25als"
      ]
@@ -623,6 +1088,12 @@
      "refs": [
       "erc25als"
      ]
+    },
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Başlık: Erişkin ALS.",
+     "new": "Başlık: Erişkin İKYD (ileri kardiyak yaşam desteği); geri döndürülebilir nedenler 5H 5T düzeninde."
     }
    ]
   }
@@ -679,7 +1150,7 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/30021076/"
   },
   {
-   "id": "doseVF",
+   "id": "dosevf",
    "title": "Defibrillation strategies for refractory ventricular fibrillation (DOSE VF)",
    "authors": "Cheskes S, et al.",
    "journal": "N Engl J Med. 2022;387:1947-1956",

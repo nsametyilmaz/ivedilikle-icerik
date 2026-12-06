@@ -134,7 +134,7 @@ konu("pediatrik-ilac-dozlari", "Pediatrik ilaç dozları", CH, "ERC 2025 + APLS 
  ["Gerçek kilo bilinmiyorsa uzunluğa dayalı bant veya yaş formülü kullan; formül tahminleri bant kadar doğru değildir.",
   "Her dozu iki kez kontrol et; çocuk dozları erişkin üst sınırını geçmemelidir.",
   "Dozları mL olarak yaz ve sözel siparişte tekrar ettir (kapalı döngü iletişim).",
-  "Resüsitasyon dozları için Pediatrik BLS/ALS konusundaki hesaplayıcıyı da kullan.",
+  "Resüsitasyon dozları için Çocuk TYD ve İKYD konusundaki hesaplayıcıyı da kullan.",
   "İlaçlar sekmesinde her ilacın ayrıntılı kartı (doz, kontrendikasyon, etkileşim) vardır."],
  [
   B("kilo", "Kilo ve ekipman", 3,

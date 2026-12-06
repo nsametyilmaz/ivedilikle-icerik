@@ -207,3 +207,28 @@ def ozet_bolumu(sec):
     """Bölümü ayrı sayfa yerine Özet sayfasında göster."""
     sec["ozet"] = True
     return sec
+
+
+# ---------------------------------------------------------------- uygulama 1.7.0+
+def tanim(title, text=None, items=None, tone="mavi", tag=None, refs=()):
+    """Renkli tanım kutusu. tone: kirmizi | turuncu | sari | yesil | mavi | mor"""
+    b = kutu("def", text, items, title, refs)
+    b["tone"] = tone
+    if tag:
+        b["tag"] = tag
+    return b
+
+
+def anamesaj(text=None, items=None, title="Ana mesaj", refs=()):
+    """Vurgulu, büyük yazılı ana mesaj kutusu."""
+    return kutu("key", text, items, title, refs)
+
+
+def secmeli(id, title, groups, bands, note=None):
+    """Her maddede tek seçenek seçilen skor (NIHSS, SOFA, NEWS2...).
+    groups: [(madde, [(seçenek, puan), ...])], bands: skor() ile aynı."""
+    b = skor(id, title, [], bands, note)
+    del b["items"]
+    b["mode"] = "pick"
+    b["groups"] = [{"label": g, "options": [{"label": o, "points": pt} for o, pt in opts]} for g, opts in groups]
+    return b

@@ -1,9 +1,9 @@
 {
  "id": "pediatrik-bls-als",
- "title": "Pediatrik BLS/ALS",
+ "title": "Çocuk TYD ve İKYD",
  "chapter": "pediatri",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "ERC 2025 Pediatrik Yaşam Desteği",
@@ -12,7 +12,7 @@
   "BLS: 5 kurtarıcı solukla başla, sonra 15:2 (tek kurtarıcı sağlık çalışanı da 15:2 kullanabilir); bası derinliği göğsün 1/3'ü (bebekte ≈ 4 cm, çocukta ≈ 5 cm), hız 100-120/dk.",
   "Adrenalin 10 µg/kg IV/IO (en çok 1 mg), 3-5 dakikada bir; şok edilemeyen ritimde en kısa sürede.",
   "Şok edilebilen ritim: 4 J/kg; 3. ve 5. şoktan sonra amiodaron 5 mg/kg (en çok 300 mg).",
-  "Geri döndürülebilir nedenler (4H-4T); çocukta hipoksi ve hipovolemi en sık."
+  "Geri döndürülebilir nedenler (5H 5T); çocukta hipoksi ve hipovolemi en sık."
  ],
  "sections": [
   {

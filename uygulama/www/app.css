@@ -271,13 +271,13 @@ body.lbon { overflow: hidden; }
   unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
 @font-face { font-family: "Fraunces"; font-weight: 600; font-display: swap; src: url(fonts/fraunces-latin-600-normal.woff2) format("woff2");
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-:root { --brand: #C2362B; --serif: "Fraunces", Georgia, serif; }
-body.gece { --brand: #E0574B; }
+:root { --brand: #E8112D; --serif: "Fraunces", Georgia, serif; --tech: "Oxanium", "Roboto", sans-serif; }
+body.gece { --brand: #FF2D45; }
 .mast { padding-top: 16px; padding-bottom: 10px; }
 .mast .brand { display: flex; align-items: center; gap: 11px; }
 .mast .brand img { width: 38px; height: 38px; border-radius: 10px; flex: none; }
-.wordmark { font-family: var(--serif); font-weight: 600; font-size: 1.85rem; line-height: 1; letter-spacing: -.015em; color: var(--text);
-  font-variation-settings: "SOFT" 50, "WONK" 0; position: relative; padding-bottom: 5px; }
+.wordmark { font-family: var(--tech); font-weight: 700; font-size: 1.78rem; line-height: 1; letter-spacing: .02em; color: var(--text);
+  position: relative; padding-bottom: 6px; }
 .wordmark::after { content: ""; position: absolute; left: 2px; bottom: 0; width: 34%; height: 3px; border-radius: 2px;
   background: linear-gradient(90deg, var(--brand) 0 62%, transparent 62% 70%, var(--brand) 70% 82%, transparent 82% 88%, var(--brand) 88%); }
 .sech { display: flex; align-items: center; gap: 10px; margin: 22px 8px 2px 20px; }
@@ -304,3 +304,25 @@ body.gece { --brand: #E0574B; }
 .cont .progress { margin: 8px 0 0; }
 .gcell .gtp { display: block; color: var(--muted); font-size: .72rem; margin-top: 2px; }
 .cont .grow { flex: 1; min-width: 0; }
+
+/* ---------- 1.7.0: fütüristik başlık, NSY, sözlük ilaç listesi, seçmeli hesaplayıcı ---------- */
+@font-face { font-family: "Oxanium"; font-weight: 700; font-display: swap; src: url(fonts/oxanium-latin-ext-700-normal.woff2) format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Oxanium"; font-weight: 700; font-display: swap; src: url(fonts/oxanium-latin-700-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+.mast { position: relative; }
+.nsy { position: absolute; left: 21px; top: 4px; font-family: var(--tech); font-weight: 700; font-size: .56rem; letter-spacing: .32em; color: var(--muted); opacity: .55; pointer-events: none; }
+.dict { padding: 4px 8px; }
+.dict .letter { font-family: var(--tech); font-weight: 700; color: var(--brand); font-size: .95rem; letter-spacing: .08em; padding: 12px 12px 2px; border-bottom: 1px solid var(--line); margin-bottom: 2px; }
+.calc .pgrp { padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
+.calc .pgrp .gl { font-weight: 600; font-size: .92rem; margin-bottom: 6px; }
+.calc .opt { display: flex; width: 100%; align-items: center; gap: 10px; text-align: left; padding: 9px 10px; margin: 3px 0; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-size: .9rem; cursor: pointer; }
+.calc .opt.on { background: var(--primary-soft); border-color: var(--primary); font-weight: 600; }
+.calc .opt .pt { margin-left: auto; color: var(--muted); font-size: .8rem; flex: none; }
+/* 1.7.0: tanım kutuları (renk tonu) ve ana mesaj kutusu */
+.box.def { --tone: var(--primary); background: color-mix(in srgb, var(--tone) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--tone) 35%, transparent); border-left: 6px solid var(--tone); }
+.box.def .bt { color: var(--tone); font-size: 1rem; letter-spacing: .01em; } .box.def li::marker { color: var(--tone); }
+.box .tag { float: right; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--tone, var(--primary)); border-radius: 6px; padding: 2px 7px; margin: 0 0 4px 8px; }
+.box.key { --tone: var(--brand); background: color-mix(in srgb, var(--tone) 10%, var(--surface)); border: 2px solid var(--tone); border-left-width: 8px; }
+.box.key .bt { color: var(--tone); font-family: var(--tech); font-weight: 700; font-size: .95rem; letter-spacing: .06em; text-transform: uppercase; }
+.box.key > div:not(.bt):not(.tag), .box.key li { font-size: 1.06rem; font-weight: 600; line-height: 1.5; }

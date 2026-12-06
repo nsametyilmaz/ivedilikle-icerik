@@ -1,9 +1,9 @@
 {
- "id": "soklanabilir-ritimler",
- "title": "Şoklanabilir ritimler",
+ "id": "defibrilasyon",
+ "title": "Defibrilasyon",
  "chapter": "resusitasyon",
  "version": 1,
- "updatedAt": "2026-12-05",
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "AHA 2025 Part 9 + ERC 2025 ALS",
@@ -12,12 +12,16 @@
   "Bifazik enerji: üretici önerisi; bilinmiyorsa en yüksek enerji. Sonraki şoklarda enerji artırılabilir.",
   "Tanıklı monitörlü arrestte (kateter lab, KVC sonrası) ped takılıysa en fazla 3 ardışık şok.",
   "Üç şoka dirençli VF'de ped yönünü değiştir (anteroposterior); çift ardışık defibrilasyonun yeri henüz net değil.",
-  "Polimorfik VT'de senkronize olmayan şok; torsades'te magnezyum."
+  "Polimorfik VT'de senkronize olmayan şok; torsades'te magnezyum.",
+  "Şoklanamayan ritimler: kaliteli CPR ve **en kısa sürede adrenalin 1 mg**, sonra 3-5 dakikada bir.",
+  "PEA'da asıl iş nedeni bulmak: hipovolemi, tansiyon pnömotoraks, tamponad, PE, hiperkalemi, toksinler.",
+  "Dar QRS'li PEA çoğunlukla mekanik nedenlidir (tamponad, tansiyon pnömotoraks, PE, hipovolemi); geniş QRS'li PEA metabolik nedenlidir (hiperkalemi, Na kanal blokerleri).",
+  "Asistolide atropin ve pacing önerilmez."
  ],
  "sections": [
   {
-   "key": "tanim",
-   "title": "Tanım ve şok",
+   "key": "s-tanim",
+   "title": "Şoklanabilir ritimler: Tanım ve şok",
    "minutes": 2,
    "blocks": [
     {
@@ -75,8 +79,8 @@
    ]
   },
   {
-   "key": "refrakter",
-   "title": "Dirençli (refrakter) VF",
+   "key": "s-refrakter",
+   "title": "Şoklanabilir ritimler: Dirençli (refrakter) VF",
    "minutes": 3,
    "blocks": [
     {
@@ -119,8 +123,8 @@
    ]
   },
   {
-   "key": "ozel",
-   "title": "Özel durumlar",
+   "key": "s-ozel",
+   "title": "Şoklanabilir ritimler: Özel durumlar",
    "minutes": 2,
    "blocks": [
     {
@@ -140,6 +144,113 @@
    ]
   },
   {
+   "key": "n-yaklasim",
+   "title": "Şoklanamaz ritimler: Yaklaşım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Şoklanamayan ritim",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "PEA veya asistoli"
+      },
+      {
+       "kind": "step",
+       "text": "CPR 2 dk; IV/IO aç ve adrenalin 1 mg'ı hemen ver"
+      },
+      {
+       "kind": "step",
+       "text": "Havayolu, kapnografi; geri döndürülebilir nedenleri sesli say"
+      },
+      {
+       "kind": "decision",
+       "text": "Ritim kontrolü: şoklanabilir mi?",
+       "yes": "Şoklanabilir ritim algoritması",
+       "no": "CPR'ye devam, adrenalin 3-5 dk'da bir"
+      },
+      {
+       "kind": "decision",
+       "text": "Organize ritim var mı?",
+       "yes": "Nabız kontrolü (≤ 10 s); nabız varsa ROSC bakımı",
+       "no": "CPR"
+      },
+      {
+       "kind": "end",
+       "text": "Nedene yönelik tedavi: sıvı, iğne dekompresyonu, perikardiyosentez, trombolitik, kalsiyum/bikarbonat"
+      }
+     ],
+     "refs": [
+      "aha25als",
+      "erc25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Asistoli kabul etmeden önce derivasyon bağlantılarını ve kazancı kontrol et; P dalgası olan asistoli (ventriküler duraklama) pacing ile tedavi edilebilir ve nadir istisnadır.",
+     "refs": [
+      "erc25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n-qrs",
+   "title": "Şoklanamaz ritimler: QRS genişliğine göre düşün",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "PEA tipi",
+      "Olası nedenler ve ilk tedavi"
+     ],
+     "rows": [
+      [
+       "Dar QRS, hızlı",
+       "Mekanik: tamponad (perikardiyosentez), tansiyon pnömotoraks (dekompresyon), masif PE (trombolitik), hipovolemi (sıvı/kan)"
+      ],
+      [
+       "Geniş QRS, yavaş",
+       "Metabolik/toksik: hiperkalemi (kalsiyum klorür + bikarbonat), Na kanal blokeri/TCA (bikarbonat), iskemi"
+      ]
+     ],
+     "refs": [
+      "littmann"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bu basit ayrım (Littmann ve arkadaşları, 2014) kanıt düzeyi düşük bir uzman önerisidir, ama nöbette hangi tedaviyi önce deneyeceğini hızla seçtirir.",
+     "refs": [
+      "littmann"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n-pocus",
+   "title": "Şoklanamaz ritimler: Ultrasonla PEA",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kalp hareketi var ama nabız yok ('psödo-PEA'): çok düşük debi. Neden ara, adrenalin, CPR'ye devam.",
+      "Perikardiyal sıvı + sağ ventrikül diyastolik kollapsı: tamponad.",
+      "Kayan akciğer yok, tek taraflı: tansiyon pnömotoraks şüphesi (klinik bulguyla birlikte).",
+      "Boş, hiperdinamik ventrikül: hipovolemi.",
+      "Görüntüyü ritim kontrolündeki 10 saniyeye sığdır; kaydet ve kompresyon sürerken yorumla."
+     ],
+     "refs": [
+      "erc25als",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
    "key": "enteresan",
    "title": "Bu bilgi enteresan",
    "minutes": 1,
@@ -153,6 +264,16 @@
      "type": "callout",
      "kind": "interesting",
      "text": "Ped yerleşimi sanıldığından önemli: lateral pedin fazla önde (göğüs ön yüzüne yakın) konması akımın kalbin büyük kısmını ıskalamasına yol açabiliyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Arrest sırasında ultrasonda 'kalp hareketi var' görülen PEA hastalarında sağkalım, hareket görülmeyenlere göre belirgin daha yüksek. Ama hareket yokluğu tek başına sonlandırma nedeni değil; çünkü gözlemciler arası uyum düşük."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastane içi arrestlerin yarıdan fazlası şoklanamayan ritimle başlar ve sağkalım şoklanabilir ritme göre birkaç kat düşüktür."
     }
    ]
   },
@@ -169,7 +290,11 @@
       "3. şok başarısız → vektör değiştir, amiodaron 300 mg.",
       "5. şok → amiodaron 150 mg.",
       "Polimorfik VT = senkronize olmayan şok.",
-      "Torsades = magnezyum 2 g."
+      "Torsades = magnezyum 2 g.",
+      "Şoklanamayan ritim = adrenalin hemen.",
+      "Dar QRS → mekanik neden; geniş QRS → metabolik/toksik.",
+      "Asistoliyi iki derivasyonda doğrula.",
+      "Atropin yok, pacing yok."
      ]
     }
    ]
@@ -186,7 +311,11 @@
       "Nabızsız VT'de senkronize kardiyoversiyon değil, defibrilasyon yapılır.",
       "Senkronize kardiyoversiyonda R dalgası tanınmazsa (polimorfik VT) şok gecikir; bu yüzden senkronize olmayan şok seçilir.",
       "Dirençli VF tanımı: 3 ardışık şoka rağmen süren VF.",
-      "DOSE-VF: DSED ve vektör değişikliği standarda göre daha iyi sağkalım (tek RKÇ)."
+      "DOSE-VF: DSED ve vektör değişikliği standarda göre daha iyi sağkalım (tek RKÇ).",
+      "PEA tanımı: organize elektriksel aktivite + nabız yok.",
+      "Asistolide atropin 2010'dan beri algoritmada yok.",
+      "Arrestte transkutan pacing rutin önerilmez (Sınıf 3).",
+      "Psödo-PEA: kalp hareketi var, nabız alınamıyor."
      ]
     }
    ]
@@ -202,7 +331,10 @@
      "items": [
       "İnce VF'de 'asistoli' demeden önce kazancı artır ve iki derivasyona bak; şüphede CPR'ye devam etmek şok vermekten daha az zararlıdır.",
       "Arka pedi CPR'ye başlamadan önce koymak zor; hasta ilk kez yan çevrildiğinde (örneğin sırt tahtası konurken) arka pedi yerleştirmek zamanı kısaltır.",
-      "Dirençli VF'de akut koroner tıkanma en olası nedendir: mekanik CPR ile kateter laboratuvarı ya da ECPR merkeziyle erken iletişim kur."
+      "Dirençli VF'de akut koroner tıkanma en olası nedendir: mekanik CPR ile kateter laboratuvarı ya da ECPR merkeziyle erken iletişim kur.",
+      "Her ritim kontrolünde birinin 5H 5T listesini yüksek sesle okumasını iste; neden aramak PEA'da ilacı vermekten daha önemlidir.",
+      "Diyaliz hastası, kalıcı kateter veya fistülü olan geniş QRS'li PEA'da beklemeden kalsiyum klorür ver.",
+      "Travma veya santral kateter sonrası dar QRS'li PEA'da önce iki taraflı göğüs dekompresyonu."
      ]
     }
    ]
@@ -218,6 +350,13 @@
      "text": "48 yaşında erkek, göğüs ağrısıyla gelirken triyajda VF. Üç şok, 2 mg adrenalin, 300 mg amiodaron sonrası VF sürüyor. Pedler anterolateral.",
      "question": "Bir sonraki adım ne olmalı?",
      "answer": "Dirençli VF. Bir sonraki ritim kontrolü için yeni pedlerle anteroposterior konuma geç (vektör değişikliği), 5. şoktan sonra amiodaron 150 mg. Muhtemel koroner tıkanma: mekanik CPR, ECPR ve acil anjiyografi seçeneğini erken başlat."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Haftada üç kez diyalize giren 70 yaşında kadın, son seansını kaçırmış. Arrest sırasında monitörde 30/dk, çok geniş QRS'li ritim; nabız yok.",
+     "question": "İlk tedavin ne?",
+     "answer": "Geniş QRS'li, yavaş PEA + kaçırılmış diyaliz: hiperkalemi. CPR ve adrenalinle birlikte %10 kalsiyum klorür 10 mL IV, sodyum bikarbonat 50 mmol, insülin 10 Ü + glukoz 25 g. ROSC sonrası acil diyaliz; dirençli vakada ECPR düşün."
     }
    ]
   },
@@ -234,6 +373,15 @@
      "refs": [
       "erc25als",
       "rcuk25als"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025",
+     "old": "Şoklanamayan ritimde adrenalin zamanlaması için zayıf öneri.",
+     "new": "AHA 2025 algoritması şoklanamayan ritimde adrenalinin olabildiğince erken verilmesini vurguluyor.",
+     "refs": [
+      "aha25exec"
      ]
     }
    ]
@@ -299,6 +447,26 @@
    "type": "reference",
    "license": "paid",
    "url": "https://www.uptodate.com/contents/search?search=refractory%20ventricular%20fibrillation"
+  },
+  {
+   "id": "aha25exec",
+   "title": "Executive Summary. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/executive-summary"
+  },
+  {
+   "id": "littmann",
+   "title": "Simplified and structured teaching tool for the evaluation and management of pulseless electrical activity",
+   "authors": "Littmann L, Bustin DJ, Haley MW",
+   "journal": "Med Princ Pract. 2014;23(1):1-6",
+   "year": 2014,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23949188/"
   }
  ]
 }

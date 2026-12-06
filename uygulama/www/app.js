@@ -160,7 +160,7 @@ function topicRow(m) {
 }
 
 function homeHeader() {
-  return '<div class="top mast"><h1 class="brand"><img src="logo.svg" alt=""><span class="wordmark">İvedilikle</span></h1>' +
+  return '<div class="top mast"><h1 class="brand"><img src="logo.svg" alt=""><span class="wordmark">İvedilikle</span></h1><span class="nsy" aria-hidden="true">NSY</span>' +
     '<button class="icon" data-act="search" aria-label="Ara">' + icon('search') + '</button>' +
     '<button class="icon" data-act="settings" aria-label="Ayarlar">' + icon('gear') + '</button></div>';
 }
@@ -247,9 +247,21 @@ function vChapters(kind) {
       '<div style="font-weight:600">' + (kind === 'topic' ? ch.no + '. ' : '') + esc(ch.title) + '</div>' +
       '<div class="small muted" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + r + '/' + ts.length + ' hazır' + (ch.mainSources ? ' · ' + esc(ch.mainSources) : '') + '</div></div>' +
       '<span class="chev" style="transform:rotate(' + (open ? 270 : 90) + 'deg)">' + icon('chev') + '</span></div>' +
-      (open ? '<div style="margin:8px -8px 0;border-top:1px solid var(--line);padding-top:4px">' + galleryRow(ch.id) + ts.sort((a, b) => ready(b) - ready(a)).map(topicRow).join('') + '</div>' : '') + '</div>';
+      (open ? '<div style="margin:8px -8px 0;border-top:1px solid var(--line);padding-top:4px">' + ts.sort((a, b) => ready(b) - ready(a)).map(topicRow).join('') + '</div>' : '') + '</div>';
   });
   return h;
+}
+
+function vDrugs() {
+  const all = S.index.topics.filter((t) => t.kind === 'drug').slice().sort((a, b) => a.title.localeCompare(b.title, 'tr', { sensitivity: 'base' }));
+  let h = header('İlaçlar', all.length + ' ilaç · A-Z'), last = '';
+  h += '<div class="card dict">';
+  all.forEach((m) => {
+    const L = m.title.charAt(0).toLocaleUpperCase('tr');
+    if (L !== last) { h += '<div class="letter">' + esc(L) + '</div>'; last = L; }
+    h += topicRow(m);
+  });
+  return h + '</div>';
 }
 
 function allCalcs() {
@@ -306,8 +318,10 @@ function vUpdates() {
   const fresh = S.seenNew || new Set();
   let h = header('Güncellenenler', syncText()) + updateBanner();
   h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
-  const list = S.index.changelog.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
-  if (!list.length) h += '<div class="empty">Henüz güncelleme yok.</div>';
+  const cleared = new Set(pref('clearedLog', []));
+  const list = S.index.changelog.filter((c) => !cleared.has(c.id)).sort((a, b) => (a.date < b.date ? 1 : -1));
+  if (list.length) h += '<div style="margin:0 16px 8px"><button class="btn ghost" data-act="clearlog">🧹 Bildirimleri temizle (' + list.length + ')</button></div>';
+  if (!list.length) h += '<div class="empty">' + (cleared.size ? 'Bildirimler temizlendi. Yeni güncellemeler burada görünecek.' : 'Henüz güncelleme yok.') + '</div>';
   list.forEach((c) => {
     h += '<div class="card ' + (ready(meta(c.topicId)) ? 'tap" data-open="' + esc(c.topicId) : '') + '">' + (fresh.has(c.topicId) ? '<span class="pill new">YENİ</span> ' : '') +
       '<span class="small muted">' + esc(c.date) + '</span><div style="font-weight:600">' + esc(c.title) + '</div><div class="small">' + esc(c.note) + '</div></div>';
@@ -342,7 +356,7 @@ function flat(o) {
   return typeof o === 'string' ? o.replace(/\*\*/g, '') : '';
 }
 const BLOCK_LABEL = { image: 'Görsel', case: 'Vaka', calc: 'Hesaplayıcı', example: 'Örnek hesaplama', flow: 'Akış şeması', table: 'Tablo', change: 'Ne değişti' };
-const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat', pitfall: 'Yanıltır', pearl: 'Yanıtlar' };
+const BOX_LABEL = { interesting: 'Bu bilgi enteresan', reminder: 'Hatırlatma', exam: 'Sınavda çıkar', practice: 'Pratikte işine yarar', warning: 'Dikkat', pitfall: 'Yanıltır', pearl: 'Yanıtlar', def: 'Tanım', key: 'Ana mesaj' };
 function buildSearch() {
   const E = [];
   const add = (m, page, pageTitle, block, label, text, isTitle, calc) => E.push({ m, page, pageTitle, block, label, text, f: fold(text), isTitle, calc });
@@ -502,7 +516,8 @@ function blockHtml(b, t, key) {
     }
     case 'callout': {
       const lab = { interesting: '💡 Bu bilgi enteresan', reminder: '📌 Hatırlatma', exam: '🎯 Sınavda çıkar', practice: '🩺 Pratikte işine yarar', warning: '⚠️ Dikkat', pitfall: '⚠️ Yanıltır', pearl: '✅ Yanıtlar' }[b.kind] || '';
-      return '<div class="box ' + esc(b.kind || 'warning') + '"><div class="bt">' + esc(b.title || lab) + '</div>' + (b.text ? '<div>' + rich(b.text) + '</div>' : '') + (b.items ? list(b.items) : '') + '</div>' + refs(b, t);
+      const tone = { kirmizi: '#E8112D', turuncu: '#E8772E', sari: '#C9A227', yesil: '#3E9B5F', mavi: '#2F7FB8', mor: '#7A5BB5' }[b.tone] || '';
+      return '<div class="box ' + esc(b.kind || 'warning') + '"' + (tone ? ' style="--tone:' + tone + '"' : '') + '>' + (b.tag ? '<div class="tag">' + esc(b.tag) + '</div>' : '') + '<div class="bt">' + esc(b.title || lab) + '</div>' + (b.text ? '<div>' + rich(b.text) + '</div>' : '') + (b.items ? list(b.items) : '') + '</div>' + refs(b, t);
     }
     case 'flow': {
       let h = '<div class="flow"><div class="ft">🧭 ' + esc(b.title || 'Akış') + '</div>';
@@ -717,6 +732,13 @@ function calcHtml(b, key) {
         '<input inputmode="decimal" data-in="' + esc(x.id) + '" value="' + esc(st[x.id]) + '"><button data-step="1" data-in="' + esc(x.id) + '">+</button></div>';
     });
     h += '<div class="res" data-out></div>';
+  } else if (b.mode === 'pick') {
+    const st = calcState[key] || (calcState[key] = {});
+    (b.groups || []).forEach((g, gi) => {
+      h += '<div class="pgrp"><div class="gl">' + rich(g.label) + '</div>' + (g.options || []).map((o, oi) =>
+        '<button class="opt ' + (st[gi] === oi ? 'on' : '') + '" data-pick="' + gi + ':' + oi + '"><span>' + rich(o.label) + '</span><span class="pt">' + num(o.points, o.points % 1 ? 1 : 0) + '</span></button>').join('') + '</div>';
+    });
+    h += '<div class="res" data-out></div>';
   } else {
     const st = calcState[key] || (calcState[key] = {});
     (b.items || []).forEach((x, i) => {
@@ -736,6 +758,13 @@ function updateCalc(el) {
   if (b.mode === 'formula') {
     const vars = {}; (b.inputs || []).forEach((x) => { vars[x.id] = parseNum(st[x.id]); });
     out.innerHTML = (b.outputs || []).map((o) => { let v; try { v = evalExpr(o.expr, vars); } catch (e) { v = NaN; } return '<div class="out"><span class="nm">' + esc(o.label) + '</span><span class="v">' + num(v, o.decimals ?? 1) + '</span><span>' + esc(o.unit || '') + '</span></div>'; }).join('');
+  } else if (b.mode === 'pick') {
+    const gs = b.groups || []; let tot = 0, n = 0;
+    gs.forEach((g, gi) => { if (st[gi] !== undefined) { tot += g.options[st[gi]].points; n++; } });
+    const band = n ? (b.bands || []).find((x) => tot >= (x.min ?? -Infinity) && tot <= (x.max ?? Infinity)) : null;
+    out.innerHTML = '<div style="display:flex;align-items:center"><span class="big" style="flex:1">Toplam: ' + num(tot, tot % 1 ? 1 : 0) + '</span><button class="btn ghost" data-reset>Sıfırla</button></div>' +
+      '<div class="small muted">' + n + '/' + gs.length + ' madde seçildi' + (n < gs.length ? ' · seçilmeyen 0 sayılır' : '') + '</div>' +
+      (band ? '<div class="lv-' + esc(band.level || '') + '">' + esc(band.label) + '</div>' + (band.note ? '<div class="small">' + esc(band.note) + '</div>' : '') : '');
   } else {
     const items = b.items || []; let tot = 0; items.forEach((x, i) => { if (st[i]) tot += x.points ?? 1; });
     const band = (b.bands || []).find((x) => tot >= (x.min ?? -Infinity) && tot <= (x.max ?? Infinity));
@@ -750,7 +779,7 @@ function render(fresh) {
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
   G = [];
-  const html = { gallery: () => vGallery(c), home: vHome, topics: () => vChapters('topic'), drugs: () => vChapters('drug'), calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
+  const html = { gallery: () => vGallery(c), home: vHome, topics: () => vChapters('topic'), drugs: vDrugs, calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -796,10 +825,16 @@ document.addEventListener('click', (ev) => {
     return lbOpen(+z.dataset.zoom);
   }
   if (LB.open) return;
-  const el = ev.target.closest('[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
+  const el = ev.target.closest('[data-pick],[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
   if (!el) return;
   const d = el.dataset, c = cur();
   if (d.tab) return tab(d.tab);
+  if (d.pick) {
+    const calc = el.closest('[data-calc]'), st = calcState[calc.dataset.calc], [gi, oi] = d.pick.split(':').map(Number);
+    if (st[gi] === oi) delete st[gi]; else st[gi] = oi;
+    el.parentElement.querySelectorAll('.opt').forEach((x, i) => x.classList.toggle('on', st[gi] === i));
+    return updateCalc(calc);
+  }
   if (d.grp) { S.collapsed = S.collapsed || {}; S.collapsed[d.grp] = !S.collapsed[d.grp]; return renderResults(); }
   if (d.calcview) return go({ v: 'calc', key: d.calcview });
   if (d.jump) { S.collapsed[d.jump] = false; renderResults(); const g = document.querySelector('[data-grp="' + d.jump + '"]'); if (g) window.scrollTo(0, g.getBoundingClientRect().top + window.scrollY - 70); return; }
@@ -815,7 +850,7 @@ document.addEventListener('click', (ev) => {
     st[d.in] = String(v).replace('.', ','); $('input[data-in="' + d.in + '"]', calc).value = st[d.in];
     return updateCalc(calc);
   }
-  if ('reset' in d) { const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc] = {}; calc.querySelectorAll('input[type=checkbox]').forEach((x) => { x.checked = false; x.parentElement.classList.remove('on'); }); return updateCalc(calc); }
+  if ('reset' in d) { const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc] = {}; calc.querySelectorAll('input[type=checkbox]').forEach((x) => { x.checked = false; x.parentElement.classList.remove('on'); }); calc.querySelectorAll('.opt.on').forEach((x) => x.classList.remove('on')); return updateCalc(calc); }
   if ('calcopen' in d) { c.open = d.calcopen; return render(false); }
   if (d.chapter) { c.scroll = window.scrollY; c.open = c.open === d.chapter ? '' : d.chapter; return render(false); }
   if (d.theme) { S.theme = d.theme; setPref('theme', S.theme); applyTheme(); return render(false); }
@@ -830,6 +865,7 @@ document.addEventListener('click', (ev) => {
     case 'back': return back();
     case 'clearq': S.query = ''; $('#q').value = ''; $('#q').focus(); return renderResults();
     case 'sync': return doSync();
+    case 'clearlog': setPref('clearedLog', S.index.changelog.map((x) => x.id)); S.unread = new Set(); S.seenNew = null; A.setUnread('[]'); if (A.clearNotifications) A.clearNotifications(); return render(true);
     case 'update': S.upd = { state: 'downloading', pct: 0, msg: 'İndirme başlıyor' }; refreshBanner(); return A.installUpdate();
     case 'saveurl': A.setBaseUrl($('[data-url]') ? $('input[data-url]').value : ''); return doSync();
     case 'smaller': S.scale = Math.max(0.85, +(S.scale - 0.1).toFixed(2)); setPref('scale', S.scale); return applyTheme();

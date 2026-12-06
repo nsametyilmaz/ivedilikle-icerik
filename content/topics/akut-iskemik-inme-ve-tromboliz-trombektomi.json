@@ -2,8 +2,8 @@
  "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
  "title": "Akut iskemik inme ve tromboliz/trombektomi",
  "chapter": "noroloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "AHA/ASA 2026 akut iskemik inme kılavuzu",
@@ -72,6 +72,380 @@
      ],
      "refs": [
       "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nihss",
+   "title": "NIHSS skoru",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**NIH İnme Skalası (NIHSS)** 11 maddeden oluşur, 0-42 puan. Maddeleri sırayla uygula ve hastanın **ilk denemede yaptığını** puanla; 'ne yapabilirdi' diye düzeltme. Puanlanamayan madde (ampütasyon, eklem füzyonu) toplam için 0 sayılır.",
+     "refs": [
+      "nihss"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "nihss",
+     "title": "NIHSS hesaplayıcı",
+     "mode": "pick",
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "0: inme bulgusu yok",
+       "level": "low"
+      },
+      {
+       "min": 1,
+       "max": 4,
+       "label": "1-4: hafif inme",
+       "level": "low",
+       "note": "Engelleyici defisit (afazi, hemianopsi, yürüyememe) varsa puan düşük olsa da tromboliz düşünülür."
+      },
+      {
+       "min": 5,
+       "max": 15,
+       "label": "5-15: orta inme",
+       "level": "high",
+       "note": "Büyük damar tıkanıklığı için BT anjiyo; tromboliz/trombektomi adayı."
+      },
+      {
+       "min": 16,
+       "max": 20,
+       "label": "16-20: orta-ağır inme",
+       "level": "high",
+       "note": "Büyük damar tıkanıklığı olasılığı yüksek; trombektomi merkezine hızla."
+      },
+      {
+       "min": 21,
+       "max": 42,
+       "label": "21-42: ağır inme",
+       "level": "high",
+       "note": "Yüksek kanama riski ve kötü prognoz; yine de trombektomi adayı olabilir."
+      }
+     ],
+     "note": "Ampütasyon ya da eklem füzyonu nedeniyle puanlanamayan motor/ataksi maddeleri 'UN' kaydedilir ve toplam için 0 sayılır. Komadaki hasta (1a = 3): birçok madde otomatik olarak en yüksek puanı alır.",
+     "groups": [
+      {
+       "label": "1a. Bilinç düzeyi",
+       "options": [
+        {
+         "label": "Uyanık, yanıtlı",
+         "points": 0
+        },
+        {
+         "label": "Uykulu, hafif uyaranla uyanıyor",
+         "points": 1
+        },
+        {
+         "label": "Tekrarlayan ya da ağrılı uyaranla uyanıyor",
+         "points": 2
+        },
+        {
+         "label": "Yalnızca refleks yanıt ya da yanıtsız",
+         "points": 3
+        }
+       ]
+      },
+      {
+       "label": "1b. Sorular: içinde bulunulan ay ve yaşı",
+       "options": [
+        {
+         "label": "İkisi de doğru",
+         "points": 0
+        },
+        {
+         "label": "Biri doğru (entübe, ağır dizartri de 1)",
+         "points": 1
+        },
+        {
+         "label": "İkisi de yanlış (afazik, stupor)",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "1c. Komutlar: gözleri aç-kapa, eli sık-bırak",
+       "options": [
+        {
+         "label": "İkisini de yapıyor",
+         "points": 0
+        },
+        {
+         "label": "Birini yapıyor",
+         "points": 1
+        },
+        {
+         "label": "Hiçbirini yapmıyor",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "2. En iyi bakış (yalnız yatay)",
+       "options": [
+        {
+         "label": "Normal",
+         "points": 0
+        },
+        {
+         "label": "Kısmi bakış felci",
+         "points": 1
+        },
+        {
+         "label": "Zorlu deviasyon ya da tam bakış felci",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "3. Görme alanı",
+       "options": [
+        {
+         "label": "Kayıp yok",
+         "points": 0
+        },
+        {
+         "label": "Kısmi hemianopsi (kadranopsi)",
+         "points": 1
+        },
+        {
+         "label": "Tam hemianopsi",
+         "points": 2
+        },
+        {
+         "label": "Bilateral hemianopsi (kortikal körlük dahil)",
+         "points": 3
+        }
+       ]
+      },
+      {
+       "label": "4. Yüz felci",
+       "options": [
+        {
+         "label": "Normal, simetrik",
+         "points": 0
+        },
+        {
+         "label": "Hafif (nazolabial oluk silik, gülerken asimetri)",
+         "points": 1
+        },
+        {
+         "label": "Kısmi (alt yüzün tam ya da tama yakın felci)",
+         "points": 2
+        },
+        {
+         "label": "Tam (bir ya da iki tarafta üst ve alt yüz)",
+         "points": 3
+        }
+       ]
+      },
+      {
+       "label": "5a. Motor: sol kol (90° oturur / 45° yatar, 10 sn)",
+       "options": [
+        {
+         "label": "Düşme yok",
+         "points": 0
+        },
+        {
+         "label": "10 sn dolmadan aşağı kayıyor, yatağa değmiyor",
+         "points": 1
+        },
+        {
+         "label": "Yerçekimine karşı biraz çaba, yatağa düşüyor",
+         "points": 2
+        },
+        {
+         "label": "Yerçekimine karşı çaba yok, düşüyor",
+         "points": 3
+        },
+        {
+         "label": "Hiç hareket yok",
+         "points": 4
+        }
+       ]
+      },
+      {
+       "label": "5b. Motor: sağ kol",
+       "options": [
+        {
+         "label": "Düşme yok",
+         "points": 0
+        },
+        {
+         "label": "10 sn dolmadan aşağı kayıyor, yatağa değmiyor",
+         "points": 1
+        },
+        {
+         "label": "Yerçekimine karşı biraz çaba, yatağa düşüyor",
+         "points": 2
+        },
+        {
+         "label": "Yerçekimine karşı çaba yok, düşüyor",
+         "points": 3
+        },
+        {
+         "label": "Hiç hareket yok",
+         "points": 4
+        }
+       ]
+      },
+      {
+       "label": "6a. Motor: sol bacak (30°, 5 sn, sırtüstü)",
+       "options": [
+        {
+         "label": "Düşme yok",
+         "points": 0
+        },
+        {
+         "label": "5 sn dolmadan aşağı kayıyor, yatağa değmiyor",
+         "points": 1
+        },
+        {
+         "label": "Yerçekimine karşı biraz çaba, yatağa düşüyor",
+         "points": 2
+        },
+        {
+         "label": "Yerçekimine karşı çaba yok, düşüyor",
+         "points": 3
+        },
+        {
+         "label": "Hiç hareket yok",
+         "points": 4
+        }
+       ]
+      },
+      {
+       "label": "6b. Motor: sağ bacak",
+       "options": [
+        {
+         "label": "Düşme yok",
+         "points": 0
+        },
+        {
+         "label": "5 sn dolmadan aşağı kayıyor, yatağa değmiyor",
+         "points": 1
+        },
+        {
+         "label": "Yerçekimine karşı biraz çaba, yatağa düşüyor",
+         "points": 2
+        },
+        {
+         "label": "Yerçekimine karşı çaba yok, düşüyor",
+         "points": 3
+        },
+        {
+         "label": "Hiç hareket yok",
+         "points": 4
+        }
+       ]
+      },
+      {
+       "label": "7. Ekstremite ataksisi (parmak-burun, topuk-diz)",
+       "options": [
+        {
+         "label": "Yok (ya da güçsüzlükle orantılı, anlamıyor, felçli)",
+         "points": 0
+        },
+        {
+         "label": "Bir ekstremitede",
+         "points": 1
+        },
+        {
+         "label": "İki ekstremitede",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "8. Duyu (iğne ucu)",
+       "options": [
+        {
+         "label": "Normal",
+         "points": 0
+        },
+        {
+         "label": "Hafif-orta kayıp",
+         "points": 1
+        },
+        {
+         "label": "Ağır ya da tam kayıp (koma, bilateral)",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "9. En iyi dil (afazi)",
+       "options": [
+        {
+         "label": "Afazi yok",
+         "points": 0
+        },
+        {
+         "label": "Hafif-orta afazi",
+         "points": 1
+        },
+        {
+         "label": "Ağır afazi (iletişim parçalı)",
+         "points": 2
+        },
+        {
+         "label": "Sessiz, global afazi ya da koma",
+         "points": 3
+        }
+       ]
+      },
+      {
+       "label": "10. Dizartri",
+       "options": [
+        {
+         "label": "Normal",
+         "points": 0
+        },
+        {
+         "label": "Hafif-orta (anlaşılıyor)",
+         "points": 1
+        },
+        {
+         "label": "Ağır (anlaşılmıyor) ya da sessiz",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "11. Söndürme ve ihmal (inatansiyon)",
+       "options": [
+        {
+         "label": "Yok",
+         "points": 0
+        },
+        {
+         "label": "Bir duyu modalitesinde ihmal ya da söndürme",
+         "points": 1
+        },
+        {
+         "label": "Birden fazla modalitede ya da derin hemi-inatansiyon",
+         "points": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**NIHSS ≥ 6** ön dolaşım büyük damar tıkanıklığı olasılığını artırır; ama düşük puan BDT'yi dışlamaz (özellikle arka dolaşım).",
+      "NIHSS arka dolaşımı (baş dönmesi, yürüme ataksisi, disfaji) iyi ölçmez; baziler tıkanıklık düşük puanla gelebilir.",
+      "Sağ hemisfer inmesi aynı büyüklükte sol hemisfer inmesine göre daha düşük puan alır (dil maddeleri sol hemisfere ağırlık verir).",
+      "Trombolizden sonra ilk 24 saatte düzenli tekrarla; **≥ 4 puan kötüleşme** semptomatik kanama açısından acil BT gerektirir."
+     ],
+     "refs": [
+      "nihss"
      ]
     }
    ]
@@ -338,6 +712,16 @@
    "type": "guideline",
    "license": "open-nc",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berge+ESO+guidelines+intravenous+thrombolysis+acute+ischaemic+stroke+2021"
+  },
+  {
+   "id": "nihss",
+   "title": "NIH Stroke Scale (resmi form ve uygulama yönergesi)",
+   "authors": "National Institute of Neurological Disorders and Stroke",
+   "journal": "NINDS",
+   "year": 2003,
+   "type": "tool",
+   "license": "open-commercial",
+   "url": "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale"
   },
   {
    "id": "utd",

@@ -6,12 +6,12 @@ from kaynakca_obs import ERC_NLS
 CH = "pediatri"
 
 # ---------------------------------------------------------------- BLS/ALS
-konu("pediatrik-bls-als", "Pediatrik BLS/ALS", CH, "ERC 2025 Pediatrik Yaşam Desteği",
+konu("pediatrik-bls-als", "Çocuk TYD ve İKYD", CH, "ERC 2025 Pediatrik Yaşam Desteği",
  ["Çocukta arrest çoğunlukla hipoksik veya dolaşım yetmezliği kökenlidir; solunum ve dolaşımı erken tanı ve destek en önemli adımdır.",
   "BLS: 5 kurtarıcı solukla başla, sonra 15:2 (tek kurtarıcı sağlık çalışanı da 15:2 kullanabilir); bası derinliği göğsün 1/3'ü (bebekte ≈ 4 cm, çocukta ≈ 5 cm), hız 100-120/dk.",
   "Adrenalin 10 µg/kg IV/IO (en çok 1 mg), 3-5 dakikada bir; şok edilemeyen ritimde en kısa sürede.",
   "Şok edilebilen ritim: 4 J/kg; 3. ve 5. şoktan sonra amiodaron 5 mg/kg (en çok 300 mg).",
-  "Geri döndürülebilir nedenler (4H-4T); çocukta hipoksi ve hipovolemi en sık."],
+  "Geri döndürülebilir nedenler (5H 5T); çocukta hipoksi ve hipovolemi en sık."],
  [
   B("doz", "Arrest dozları", 3,
     formul("pals", "Pediatrik arrest dozları",

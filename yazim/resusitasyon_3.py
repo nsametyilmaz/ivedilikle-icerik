@@ -33,7 +33,7 @@ konu("gebelikte-arrest", "Gebelikte arrest", CH, "AHA 2025 Part 10 + ERC 2025 Ö
        ["U", "Uterin atoni"],
        ["C", "Kardiyak: kardiyomiyopati, MI, aort diseksiyonu"],
        ["H", "Hipertansiyon: preeklampsi, eklampsi, HELLP"],
-       ["O", "Diğer (other): standart 4H-4T"],
+       ["O", "Diğer (other): standart 5H 5T"],
        ["P", "Plasenta dekolmanı, plasenta previa"],
        ["S", "Sepsis"],
        refs=["aha25sc"]),

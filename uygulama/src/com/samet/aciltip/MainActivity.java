@@ -131,6 +131,7 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void prefSet(String key, String value) { content.prefs.edit().putString("js_" + key, value).apply(); }
         @JavascriptInterface public String unread() { return new org.json.JSONArray(content.unread()).toString(); }
         @JavascriptInterface public void setUnread(String json) { content.prefs.edit().putString("unread", json).apply(); }
+        @JavascriptInterface public void clearNotifications() { try { ((android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE)).cancelAll(); } catch (Exception ignored) { } }
         @JavascriptInterface public String baseUrl() { return content.baseUrl(); }
         @JavascriptInterface public String baseUrlOverride() { return content.prefs.getString("baseUrl", ""); }
         @JavascriptInterface public String defaultBaseUrl() { return Config.CONTENT_BASE_URL; }

@@ -1,9 +1,9 @@
 {
  "id": "eriskin-bls",
- "title": "Erişkin BLS",
+ "title": "Erişkin TYD",
  "chapter": "resusitasyon",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "AHA 2025 Part 7 + ERC 2025",

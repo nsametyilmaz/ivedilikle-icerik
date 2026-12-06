@@ -1,78 +1,92 @@
 {
  "id": "geri-dondurulebilir-nedenler-4h-4t",
- "title": "Geri döndürülebilir nedenler (4H-4T)",
+ "title": "Geri döndürülebilir nedenler (5H 5T)",
  "chapter": "resusitasyon",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-06",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ERC 2025 ALS + AHA 2025 Part 10",
+ "mainGuideline": "ERC 2025 ALS + AHA 2025 Part 9-10",
  "summary": [
-  "4H: hipoksi, hipovolemi, hipo/hiperkalemi ve metabolik, hipo/hipertermi.",
-  "4T: tromboz (koroner veya pulmoner), tansiyon pnömotoraks, tamponad, toksinler.",
+  "5H: Hipoksi, Hipovolemi, Hidrojen iyonu (asidoz), Hipo/Hiperkalemi (ve diğer metabolik: hipoglisemi, hipomagnezemi), Hipotermi (ve hipertermi).",
+  "5T: Tansiyon pnömotoraks, Tamponad (kardiyak), Toksinler, Tromboz (pulmoner), Tromboz (koroner).",
+  "ERC ve AHA aynı nedenleri '4H-4T' ya da 'Hs and Ts' adıyla sayar; Türkçe literatürde yerleşik ad 5H 5T'dir (asidoz ayrı H, iki tromboz ayrı T).",
   "Her ritim kontrolünde listeyi sesli tara; öykü, muayene, POCUS ve kan gazı en hızlı araçlar.",
-  "Her nedenin kendine özgü tedavisi var; standart ALS tek başına bunları çözmez."
+  "Her nedenin kendine özgü tedavisi var; standart İKYD tek başına bunları çözmez."
  ],
  "sections": [
   {
    "key": "tablo",
-   "title": "Nedenler ve tedavi",
-   "minutes": 4,
+   "title": "5H: nedenler ve tedavi",
+   "minutes": 3,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Neden",
-      "İpucu ve tedavi"
+      "H",
+      "İpucu ve arrest sırasında tedavi"
      ],
      "rows": [
       [
-       "Hipoksi",
-       "Boğulma, asfiksi, astım. Yüksek akım O2, ileri havayolu, tüp yerini kapnografiyle doğrula."
+       "**Hipoksi**",
+       "Boğulma, asfiksi, astım, havayolu tıkanıklığı. Yüksek akım O2, etkin ventilasyon, ileri havayolu; tüp yerini dalga formlu kapnografiyle doğrula."
       ],
       [
-       "Hipovolemi",
-       "Kanama, sepsis, anafilaksi. Sıvı ve kan; kanama kontrolü (turnike, pelvik kuşak), TXA."
+       "**Hipovolemi**",
+       "Kanama, sepsis, anafilaksi, yanık. Sıvı ve kan; dış kanama kontrolü (turnike, pelvik kuşak), TXA."
       ],
       [
-       "Hiperkalemi",
-       "Diyaliz, böbrek yetmezliği, geniş QRS. %10 kalsiyum klorür 10 mL IV, insülin 10 Ü + glukoz 25 g, bikarbonat 50 mmol; ROSC sonrası diyaliz, dirençli olguda ECPR."
+       "**Hidrojen iyonu (asidoz)**",
+       "Uzamış arrest, DKA, laktik asidoz, böbrek yetmezliği, toksik alkoller. Önce etkin ventilasyon. Rutin bikarbonat yok (AHA: yararsız); hiperkalemi ve TCA/Na kanal blokeri zehirlenmesinde 50 mmol (1 mEq/kg)."
       ],
       [
-       "Hipokalemi / hipomagnezemi",
-       "Diüretik, kusma. Potasyum ve magnezyum (2 g) replasmanı."
+       "**Hipo/Hiperkalemi ve metabolik**",
+       "Hiperkalemi (diyaliz, geniş QRS): %10 kalsiyum klorür 10 mL IV, insülin 10 Ü + glukoz 25 g, bikarbonat 50 mmol; ROSC sonrası diyaliz, dirençli olguda ECPR. Hipokalemi/hipomagnezemi: K+ ve magnezyum 2 g. Hipoglisemi: %10 dekstroz 250 mL ya da %50 dekstroz 50 mL [T]."
       ],
       [
-       "Hipoglisemi",
-       "Kapiller glukoz. %10 dekstroz 250 mL ya da %50 dekstroz 50 mL [T]."
+       "**Hipotermi (ve hipertermi)**",
+       "< 30 °C: ERC en fazla 3 şok ve ısınana kadar adrenalin yok; 30-35 °C: ilaç aralıklarını iki katına çıkar; ECLS ile ısıtma. Hipertermi (sıcak çarpması, uyarıcılar): buzlu su ile hızlı soğutma (≥ 0,15 °C/dk)."
+      ]
+     ],
+     "refs": [
+      "erc25als",
+      "rcuk25als",
+      "aha25sc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tablo-t",
+   "title": "5T: nedenler ve tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "T",
+      "İpucu ve arrest sırasında tedavi"
+     ],
+     "rows": [
+      [
+       "**Tansiyon pnömotoraks**",
+       "Travma, pozitif basınçlı ventilasyon, tek taraflı solunum sesi yokluğu, ventilasyonda zorluk. İğne ya da parmak torakostomi (4-5. aralık, ön-orta aksiller hat)."
       ],
       [
-       "Hipotermi",
-       "< 30 °C: ERC'ye göre en fazla 3 şok ve adrenalin yok; 30-35 °C: ilaç aralıklarını iki katına çıkar. ECLS ile ısıtma."
+       "**Tamponad (kardiyak)**",
+       "Penetran yaralanma, kalp cerrahisi sonrası, POCUS'ta perikardiyal sıvı. Perikardiyosentez; travmada resüsitatif torakotomi."
       ],
       [
-       "Hipertermi",
-       "Sıcak çarpması, uyarıcılar. Buzlu su ile hızlı soğutma (≥ 0,15 °C/dk)."
+       "**Toksinler**",
+       "Öykü, ilaç kutusu, toksidrom. Spesifik antidot (aşağıda), uzamış CPR ve ECPR."
       ],
       [
-       "Tromboz, koroner",
-       "Dirençli VF, STEMİ öyküsü. Mekanik CPR ile kateter lab; ECPR."
+       "**Tromboz (pulmoner)**",
+       "DVT, immobilizasyon, dar QRS'li PEA. Kesin ya da güçlü şüphede trombolitik (alteplaz 50 mg [T]); sonra CPR'ye 60-90 dk devam. Cerrahi/perkütan embolektomi, ECPR."
       ],
       [
-       "Tromboz, pulmoner",
-       "DVT, immobilizasyon, dar QRS PEA, dilate sağ ventrikül. Trombolitik (alteplaz 50 mg [T]), CPR'ye 60-90 dk devam."
-      ],
-      [
-       "Tansiyon pnömotoraks",
-       "Travma, ventilasyonda zorluk, tek taraflı solunum sesi yokluğu. İğne veya parmak torakostomi (4-5. aralık, ön aksiller hat)."
-      ],
-      [
-       "Tamponad",
-       "Penetran yaralanma, kalp cerrahisi sonrası, POCUS'ta sıvı. Perikardiyosentez; travmada resüsitatif torakotomi."
-      ],
-      [
-       "Toksinler",
-       "Öykü, kutu, toksidrom. Spesifik antidot (aşağıda), uzamış CPR ve ECPR."
+       "**Tromboz (koroner)**",
+       "Göğüs ağrısı öyküsü, dirençli VF. Mekanik CPR ile kateter laboratuvarı; seçilmiş hastada ECPR + anjiyografi."
       ]
      ],
      "refs": [
@@ -139,6 +153,46 @@
    ]
   },
   {
+   "key": "adlandirma",
+   "title": "4H-4T mi, 5H 5T mi?",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Kaynak",
+      "Adı",
+      "Fark"
+     ],
+     "rows": [
+      [
+       "ERC 2025 / RCUK",
+       "4H-4T",
+       "Hipo/hiperkalemi 'metabolik' ile birlikte; hidrojen iyonu ayrı H değil. Tromboz tek T (koroner veya pulmoner)."
+      ],
+      [
+       "AHA 2025",
+       "H's and T's",
+       "Hidrojen iyonu ayrı H; tromboz koroner ve pulmoner olarak ikiye ayrılır (5H-5T ile aynı mantık)."
+      ],
+      [
+       "Türkçe literatür ve eğitimler",
+       "5H 5T",
+       "AHA düzeni: 5 H + 5 T. Bu uygulamada kullanılan ad."
+      ]
+     ],
+     "refs": [
+      "erc25als",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İçerik aynıdır, yalnızca sayma biçimi değişir. Ekipte herkes aynı listeyi kullanmalı."
+    }
+   ]
+  },
+  {
    "key": "enteresan",
    "title": "Bu bilgi enteresan",
    "minutes": 1,
@@ -151,7 +205,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Anımsatıcının İngilizce (4H-4T) ve Türkçe karşılıkları farklı harflerle başlar; ekipte herkesin aynı listeyi okuması için arrest arabasına yapıştırılmış bir kart pratikte çok işe yarar."
+     "text": "Avrupa kılavuzu 4H-4T, Amerikan kılavuzu 'H'ler ve T'ler' der; Türkçe kurslarda yerleşen 5H 5T, Amerikan düzenine karşılık gelir. Arrest arabasına yapıştırılmış tek bir kart, ekipte herkesin aynı listeyi okumasını sağlar."
     }
    ]
   },
@@ -164,8 +218,8 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "4H: Hipoksi, Hipovolemi, Hipo/Hiperkalemi (metabolik), Hipo/Hipertermi.",
-      "4T: Tromboz (koroner/pulmoner), Tansiyon pnömotoraks, Tamponad, Toksinler.",
+      "5H: Hipoksi, Hipovolemi, Hidrojen iyonu (asidoz), Hipo/Hiperkalemi, Hipotermi.",
+      "5T: Tansiyon pnömotoraks, Tamponad, Toksinler, Tromboz (pulmoner), Tromboz (koroner).",
       "Kalsiyum klorür %10 10 mL ≈ kalsiyum glukonat %10 30 mL."
      ]
     }
@@ -181,6 +235,7 @@
      "kind": "exam",
      "items": [
       "Hiperkalemik arrestte ilk ilaç kalsiyumdur (membran stabilizasyonu).",
+      "Asidozda ilk tedavi etkin ventilasyondur; rutin bikarbonat önerilmez.",
       "PE'ye bağlı arrestte trombolitik verildiyse CPR'ye 60-90 dakika devam edilir.",
       "Hipotermik arrestte 'ısıtılmadan ölü sayılmaz'."
      ]
@@ -196,7 +251,7 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Arrestte ilk kan gazından (venöz bile olsa) potasyum, glukoz, hemoglobin ve laktatı 2 dakikada alırsın; her arrestte erkenden gaz al.",
+      "Arrestte ilk kan gazından (venöz bile olsa) pH, potasyum, glukoz, hemoglobin ve laktatı 2 dakikada alırsın; her arrestte erkenden gaz al.",
       "Öyküyü getiren kişiye (ambulans ekibi, yakın) ilk 2 dakikada üç soru sor: ne zaman, ne oldu, hangi ilaçları kullanıyor.",
       "Masif PE şüphesinde trombolitiği ROSC'a kadar ertelemene gerek yok; arrestte bolus verilebilir."
      ]
@@ -213,7 +268,7 @@
      "title": "Kurgu vaka",
      "text": "Ortopedik ameliyattan 5 gün sonra taburcu olan 55 yaşında kadın, evde nefes darlığı sonrası arrest. Dar QRS'li PEA, POCUS'ta perikardiyal sıvı yok, sağ ventrikül genişlemiş.",
      "question": "Ne düşünür, ne yaparsın?",
-     "answer": "Postoperatif dönem + dar QRS PEA: masif PE olasılığı yüksek (sağ ventrikül genişlemesi tek başına kanıt değil ama öyküyle uyumlu). Arrestte trombolitik (alteplaz 50 mg IV bolus [T]) ve CPR'ye 60-90 dk devam; mümkünse ECPR."
+     "answer": "Postoperatif dönem + dar QRS PEA: pulmoner tromboz (masif PE) olasılığı yüksek (sağ ventrikül genişlemesi tek başına kanıt değil ama öyküyle uyumlu). Arrestte trombolitik (alteplaz 50 mg IV bolus [T]) ve CPR'ye 60-90 dk devam; mümkünse ECPR."
     }
    ]
   },
