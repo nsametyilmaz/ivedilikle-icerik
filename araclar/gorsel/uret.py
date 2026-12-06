@@ -13,3 +13,8 @@ import sak
 noro = os.path.join(HERE, '..', '..', 'content', 'images', 'noro')
 os.makedirs(noro, exist_ok=True)
 sak.build(noro)
+# Tomografi şemaları ve etiketli gerçek BT kesitleri -> content/images/bt
+import bt_sema, bt_gercek
+bt = os.path.join(HERE, '..', '..', 'content', 'images', 'bt')
+os.makedirs(bt, exist_ok=True)
+bt_sema.build(bt); bt_gercek.build(bt)

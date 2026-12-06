@@ -1,0 +1,516 @@
+{
+ "id": "toraks-bt-yorumlama",
+ "title": "Toraks BT yorumlama",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "ESC 2019 PE, Fleischner sözlüğü, ACR Appropriateness Criteria",
+ "summary": [
+  "Toraks BT en az iki pencerede okunur: akciğer (−600/1500) ve mediasten (40/400); kemik ayrıca.",
+  "Protokol soruya göre seçilir: kontrastsız, rutin kontrastlı, BT pulmoner anjiyo, EKG senkronize aort BTA.",
+  "BTPA'da emboli kontrast içinde koyu dolum defektidir; sağ ventrikül/sol ventrikül oranı ≥ 1 sağ kalp yüklenmesidir.",
+  "Travmada gizli pnömotoraks, hemotoraks, aort isthmus yaralanması ve diyafram rüptürü aranır."
+ ],
+ "sections": [
+  {
+   "key": "protokol",
+   "title": "Protokol seçimi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Soru",
+      "Protokol",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Pnömotoraks, interstisyel hastalık, nodül",
+       "Kontrastsız",
+       "Düşük doz yeterli olabilir"
+      ],
+      [
+       "Ampiyem, mediasten kitlesi, apse",
+       "Kontrastlı (portal venöz zamanlama)",
+       "Plevra tutulumu kontrastla görülür"
+      ],
+      [
+       "Pulmoner emboli",
+       "BT pulmoner anjiyo",
+       "PA'da bolus takibi; PA ≥ 250 HU hedef"
+      ],
+      [
+       "Aort diseksiyonu",
+       "Kontrastsız + EKG senkronize BTA (göğüs-abdomen-pelvis)",
+       "İntramural hematom kontrastsızda"
+      ],
+      [
+       "Majör travma",
+       "Tüm vücut BT",
+       "Boyun-toraks-abdomen-pelvis tek seferde"
+      ]
+     ],
+     "refs": [
+      "acrac",
+      "escpe19"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "okuma",
+   "title": "Sistematik okuma",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Akciğer penceresi",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-toraks-gercek-pencereler.svg",
+       "title": "Akciğer ve mediasten penceresi",
+       "caption": "Aynı kesit iki pencerede: akciğer penceresinde bronş ve damarlar periferde incelir; mediasten penceresinde damar, kalp ve plevra.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Bulgu",
+        "Tanım",
+        "Ne düşündür"
+       ],
+       "rows": [
+        [
+         "Buzlu cam",
+         "Damarlar görülür, yoğunluk artmış",
+         "Viral pnömoni, ödem, kanama, erken ARDS"
+        ],
+        [
+         "Konsolidasyon",
+         "Damarlar silinir, hava bronkogramı",
+         "Bakteriyel pnömoni, aspirasyon, kontüzyon"
+        ],
+        [
+         "Ağaçta tomurcuk",
+         "Küçük dallanan nodüller",
+         "Enfeksiyöz bronşiolit, aspirasyon, tüberküloz"
+        ],
+        [
+         "Septal kalınlaşma + plevral sıvı",
+         "Interlobüler çizgiler",
+         "Kardiyojenik ödem"
+        ],
+        [
+         "Kaldırım taşı (crazy paving)",
+         "Buzlu cam + septal kalınlaşma",
+         "COVID-19, PJP, alveoler proteinoz"
+        ],
+        [
+         "Pnömotoraks",
+         "Plevral hat, ötesinde damar yok",
+         "Grafide görülmeyen ön (gizli) pnömotoraks sık"
+        ]
+       ],
+       "refs": [
+        "fleischner08"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Ekspiryumda çekilen ya da hareketli BT'de bağımlı (arka) bölgelerde fizyolojik buzlu cam görülür; prone kesit ya da klinikle doğrula.",
+        "Büllöz amfizemde büyük bül pnömotoraks sanılabilir: bülün duvarı içe konkavdır ve ötesinde ince septalar görülür."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Pnömotoraksı akciğer penceresinde en ön (non-dependent) kesitlerde ara; travmada bunların çoğu grafide görülmez."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Buzlu cam, konsolidasyon, pnömotoraks"
+    },
+    {
+     "type": "fold",
+     "title": "Mediasten penceresi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kalp ve perikard: perikard sıvısı > 4 mm anlamlı; kan 35-60 HU.",
+        "Aort: asendan çap > 4 cm dilate; kontrastsızda duvarda hilal şeklinde hiperdens alan = intramural hematom.",
+        "Pulmoner arter: ana PA çapı > 29 mm ya da aortadan geniş = pulmoner hipertansiyon.",
+        "Lenf nodu: kısa eksen > 10 mm büyük.",
+        "Özofagus: perforasyonda periözofageal hava ve sıvı (Boerhaave).",
+        "Pnömomediastinum: damar ve hava yolları çevresinde hava."
+       ],
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kalp, aort, PA, lenf, özofagus"
+    },
+    {
+     "type": "fold",
+     "title": "Plevra",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Sıvı HU: 0-20 transüda ya da basit eksüda, > 30-35 kan (hemotoraks), seviye ve pıhtı aktif kanama ipucu.",
+        "Ampiyem: plevranın iki yaprağı da kalın ve kontrast tutar, aralarında lentiküler sıvı (bölünmüş plevra işareti, split pleura sign).",
+        "Akciğer apsesi ile ampiyemi ayır: apse yuvarlak, duvarı kalın ve düzensiz, göğüs duvarıyla dar açı yapar; ampiyem göğüs duvarına geniş açıyla yaslanır ve akciğeri iter."
+       ],
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "HU sıvının ne olduğunu söyler"
+    },
+    {
+     "type": "fold",
+     "title": "Kemik, yumuşak doku ve üst abdomen",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kaburga, sternum, torakal omurga kırıkları: kemik penceresi ve sagittal MPR.",
+        "Ön kaburga 1-2 ve skapula kırığı yüksek enerji demektir: büyük damar yaralanmasını düşün.",
+        "Üst abdomen kesitleri: serbest hava, dalak ve karaciğer laserasyonu, adrenal kitle.",
+        "Cilt altı amfizem kaynağını ara: pnömotoraks, hava yolu, özofagus."
+       ],
+       "refs": [
+        "atls10"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kenarlar ve kör noktalar"
+    }
+   ]
+  },
+  {
+   "key": "pe",
+   "title": "Pulmoner emboli: BT pulmoner anjiyo",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Bulgular",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-pe.svg",
+       "title": "BTPA bulguları",
+       "caption": "Dolum defekti, polo şekeri ve tren rayı işareti, eyer emboli; sağ ventrikül/sol ventrikül oranı ≥ 1 sağ kalp yüklenmesini gösterir.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-toraks-gercek-kontrastli.svg",
+       "title": "Pulmoner arter düzeyi",
+       "caption": "Kontrastlı toraks BT'de sağ pulmoner arter ve desendan aort. Emboli bu dallarda kontrast içinde koyu alan olarak görülür.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Bulgu",
+        "Akut emboli",
+        "Kronik trombüs"
+       ],
+       "rows": [
+        [
+         "Yeri",
+         "Damarın ortasında, ya da tıkayıcı",
+         "Duvara yapışık, eksantrik"
+        ],
+        [
+         "Damar çapı",
+         "Genişlemiş",
+         "Daralmış, ağ, bant"
+        ],
+        [
+         "Damarla açı",
+         "Dar açı (konveks yüz lümene)",
+         "Geniş açı"
+        ],
+        [
+         "Kalsifikasyon",
+         "Yok",
+         "Olabilir"
+        ]
+       ],
+       "refs": [
+        "wittram04"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kontrast içinde koyu alan"
+    },
+    {
+     "type": "fold",
+     "title": "Sağ ventrikül yüklenmesi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "RV/LV çap oranı ≥ 1,0 (aksiyel ya da dört boşluk rekonstrüksiyonu).",
+        "İnterventriküler septumun sola bombeleşmesi.",
+        "VCİ ve hepatik venlere kontrast reflüsü.",
+        "Bu bulgular orta-yüksek risk sınıflamasında troponin ve klinikle birlikte kullanılır."
+       ],
+       "refs": [
+        "escpe19"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "RV/LV ≥ 1"
+    },
+    {
+     "type": "fold",
+     "title": "Yalancı pozitifler",
+     "blocks": [
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Akım artefaktı: kontrast henüz yeterli değilken alt lob dallarında koyu bulut. Damar sınırı belirsizdir ve sonraki kesitte kaybolur.",
+        "Valsalva (derin inspiryumda ıkınma) VCİ'den kontrastsız kan getirir; geçici kesinti (transient interruption).",
+        "Hiler lenf nodu ya da mukus dolu bronş damar gibi görünebilir: damar ile bronş yan yana gider, ardışık kesitte takip et.",
+        "Solunum hareketi: alt loblarda çift kontur."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "PA'da yoğunluk < 250 HU ya da şüpheli izole subsegmental defekt varsa 'tanısal olmayan' raporu iste; gerekirse alt ekstremite USG ile doğrula."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Akım, Valsalva, lenf nodu"
+    }
+   ]
+  },
+  {
+   "key": "travma",
+   "title": "Toraks travmasında BT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Gizli pnömotoraks: yalnız BT'de görülür; pozitif basınçlı ventilasyon veya transfer öncesi tüp kararı klinikle verilir.",
+      "Hemotoraks: > 35 HU sıvı; aktif ekstravazasyon arteriyel kanama (interkostal, internal mamaryan).",
+      "Pulmoner kontüzyon: segment sınırına uymayan, periferik konsolidasyon; 24-48 saatte artar.",
+      "Aort yaralanması: en sık isthmusta (sol subklaviyan distali, ligamentum arteriosum): intimal flap, psödoanevrizma, kontur bozukluğu, periaortik hematom.",
+      "Diyafram rüptürü: yakalı işareti (collar sign), bağımlı iç organ işareti (dependent viscera), solda daha sık.",
+      "Sternum kırığı: sagittal MPR; kardiyak kontüzyon için EKG ve troponin."
+     ],
+     "refs": [
+      "atls10",
+      "react2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Polo şekeri işareti adını, ortası delik İngiliz nane şekerinden alır: damar dik kesitte, trombüs ortada, kontrast çevrede halka."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "BTPA'da aynı çekimde rastlantısal PE oranı onkoloji hastalarında %1-4'tür; bu yüzden kontrastlı her toraks BT'de pulmoner arterlere de bakılır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Akciğer penceresinde iki taraflı alt lob arkasında görülen buzlu cam, hasta yüzüstü çekildiğinde kaybolursa yalnızca bağımlı atelektazidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Akciğer penceresi −600/1500, mediasten 40/400.",
+      "Akut PE: ortada, damarı genişleten, dar açılı defekt. Kronik: duvara yapışık, ağ, kalsifik.",
+      "RV/LV ≥ 1 sağ ventrikül yüklenmesi.",
+      "Aort yaralanması isthmusta; diyafram rüptürü solda."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ampiyemi akciğer apsesinden ayıran BT bulgusu: bölünmüş plevra işareti (split pleura) ve göğüs duvarıyla geniş açı.",
+      "Kaldırım taşı görünümü: buzlu cam + interlobüler septal kalınlaşma.",
+      "BTPA'da RV/LV oranının eşiği: ≥ 1,0.",
+      "Künt travmada aort yaralanmasının en sık yeri: isthmus."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "BTPA isteğinde 'PE? sağ ventrikül değerlendirilsin' yaz; rapor RV/LV oranını içermiyorsa ölçtür.",
+      "Gizli pnömotorakslı travma hastası ventilatöre bağlanacak veya hava yoluyla transfer edilecekse tüp kararını önceden ver.",
+      "Kontrastlı toraks BT okurken üst abdomen kesitlerini atlama: dalak laserasyonu ve serbest hava burada da görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: senkop ve taşikardi",
+     "text": "45 yaşında erkek, uzun uçak yolculuğu sonrası senkop. Nabız 118, KB 104/68, SpO₂ %91. BTPA'da sağ ve sol ana pulmoner arterlere uzanan eyer emboli, RV/LV oranı 1,4, septum sola bombeli.",
+     "question": "BT'ye göre risk sınıfı nedir ve neye bakmalısın?",
+     "answer": "Hipotansiyon yoksa ve RV/LV ≥ 1 ise troponinle birlikte orta-yüksek risk; antikoagülasyon başlanır ve sistemik tromboliz için yakın izlem yapılır. Eyer emboli tek başına yüksek risk demek değildir; risk hemodinamiye göre belirlenir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "escpe19",
+   "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+   "authors": "Konstantinides SV, et al.",
+   "journal": "Eur Heart J. 2020;41(4):543-603",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=2019+ESC+guidelines+diagnosis+management+acute+pulmonary+embolism+Konstantinides"
+  },
+  {
+   "id": "fleischner08",
+   "title": "Fleischner Society: glossary of terms for thoracic imaging",
+   "authors": "Hansell DM, et al.",
+   "journal": "Radiology. 2008;246(3):697-722",
+   "year": 2008,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hansell+Fleischner+Society+glossary+of+terms+for+thoracic+imaging"
+  },
+  {
+   "id": "wittram04",
+   "title": "CT angiography of pulmonary embolism: diagnostic criteria and causes of misdiagnosis",
+   "authors": "Wittram C, et al.",
+   "journal": "Radiographics. 2004;24(5):1219-1238",
+   "year": 2004,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wittram+CT+angiography+pulmonary+embolism+diagnostic+criteria+causes+of+misdiagnosis"
+  },
+  {
+   "id": "acrac",
+   "title": "ACR Appropriateness Criteria",
+   "authors": "American College of Radiology",
+   "journal": "acsearch.acr.org",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Appropriateness-Criteria"
+  },
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "react2",
+   "title": "Immediate total-body CT scanning versus conventional imaging and selective CT scanning in patients with severe trauma (REACT-2)",
+   "authors": "Sierink JC, et al.",
+   "journal": "Lancet. 2016;388(10045):673-683",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sierink+REACT-2+immediate+total-body+CT+severe+trauma+randomised"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  },
+  {
+   "id": "slicerdata",
+   "title": "3D Slicer örnek verileri (CTBrain, CTChest, CTACardio)",
+   "authors": "Slicer topluluğu",
+   "journal": "slicer.org",
+   "year": 2024,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://slicer.readthedocs.io/en/latest/user_guide/modules/sampledata.html"
+  }
+ ]
+}

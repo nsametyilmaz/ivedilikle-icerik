@@ -1,0 +1,597 @@
+{
+ "id": "abdomen-bt-yorumlama",
+ "title": "Abdomen BT yorumlama",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "ACR Appropriateness Criteria, WSES kılavuzları, AAST",
+ "summary": [
+  "Akut karında çoğu soru portal venöz fazda intravenöz kontrastlı BT ile cevaplanır; oral kontrast genellikle gerekmez.",
+  "Renal kolikte kontrastsız, mezenterik iskemi ve GİS kanamasında çok fazlı (kontrastsız + arteriyel + portal venöz) BT seçilir.",
+  "Serbest havayı akciğer penceresinde ara; sıvının HU değeri (> 30 kan) ve 'nöbetçi pıhtı' kanama kaynağını gösterir.",
+  "Barsakta 3-6-9 kuralı: ince barsak > 3 cm, kolon > 6 cm, çekum > 9 cm genişlemiş."
+ ],
+ "sections": [
+  {
+   "key": "protokol",
+   "title": "Protokol seçimi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Soru",
+      "Protokol",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Renal kolik",
+       "Kontrastsız düşük doz",
+       "Gençte ve gebede önce USG"
+      ],
+      [
+       "Apandisit, divertikülit, ince barsak tıkanıklığı, perforasyon",
+       "Portal venöz faz IV kontrastlı",
+       "Oral kontrast çoğunlukla gereksiz"
+      ],
+      [
+       "Mezenterik iskemi",
+       "Kontrastsız + arteriyel + portal venöz (BTA)",
+       "Kreatinin beklenmez"
+      ],
+      [
+       "Aktif GİS kanaması",
+       "Kontrastsız + arteriyel + portal venöz",
+       "Kanama hızı ≥ 0,3-0,5 mL/dk saptanır"
+      ],
+      [
+       "Pankreatit",
+       "Tanı klinikte kesinse BT gerekmez; komplikasyon için 72 saat sonra",
+       "Erken BT nekrozu hafife alır"
+      ],
+      [
+       "Künt travma",
+       "Portal venöz (± arteriyel ve gecikmiş)",
+       "Gecikmiş faz üriner yaralanma için"
+      ]
+     ],
+     "refs": [
+      "acrac",
+      "wsesami22",
+      "atlanta12"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "okuma",
+   "title": "Sistematik okuma",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Solid organlar",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-abdomen-gercek-kontrastsiz.svg",
+       "title": "Kontrastsız abdomen: böbrek düzeyi",
+       "caption": "Karaciğer, safra kesesi, böbrekler, aort ve vertebra. Kontrastsızda aort ve böbrek gri; taş ve kalsifikasyon bu seride ayırt edilir.",
+       "credit": "Görüntü: TotalSegmentator örnek BT (Wasserthal ve ark.) · Apache-2.0 · etiketler İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-abdomen-gercek-kontrastli.svg",
+       "title": "Kontrastlı abdomen: erken faz",
+       "caption": "Aort parlak, böbrekte korteks ve medulla ayrılmış. Portal venöz fazda böbrek homojenleşir ve karaciğer en parlak hâlini alır.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Karaciğer: kontür, kitle, apse (halka tutulum), laserasyon; portal ven ve hepatik venler açık mı?",
+        "Safra kesesi: duvar > 3 mm, perikolesistik sıvı; taşların çoğu BT'de görülmez (USG daha iyi).",
+        "Dalak: laserasyon, infarkt (kama şeklinde hipodens); arteriyel fazda zebra görünümü normaldir.",
+        "Pankreas: ödem, peripankreatik sıvı, nekroz (kontrast tutmayan alan).",
+        "Böbrek: hidronefroz, perirenal yağda çizgilenme, infarkt, piyelonefrit (çizgili nefrogram).",
+        "Adrenal: travmada hematom; rastlantısal kitle (< 10 HU ise adenom lehine)."
+       ],
+       "refs": [
+        "radyo"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Arteriyel fazda dalağın alacalı (zebra) görünümü normaldir; laserasyon ya da infarkt sanma, portal venöz fazda homojenleşir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Her organ, kontür ve tutulum"
+    },
+    {
+     "type": "fold",
+     "title": "Barsak",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Bulgu",
+        "Eşik / görünüm",
+        "Ne düşündür"
+       ],
+       "rows": [
+        [
+         "Genişleme",
+         "İnce barsak > 3 cm, kolon > 6 cm, çekum > 9 cm (3-6-9)",
+         "Tıkanıklık, ileus, volvulus"
+        ],
+        [
+         "Geçiş noktası",
+         "Geniş-dar barsak bileşkesi",
+         "Mekanik tıkanıklık (bant, herni, tümör)"
+        ],
+        [
+         "Duvar kalınlığı",
+         "> 3 mm (ince barsak, distandü)",
+         "Enflamasyon, iskemi, ödem"
+        ],
+        [
+         "Duvarda tutulum azalması",
+         "Karşı segmente göre soluk",
+         "İskemi"
+        ],
+        [
+         "Pnömatozis + portal ven gazı",
+         "Duvar içinde hava; karaciğer periferinde dallanan hava",
+         "Transmural iskemi (çoğunlukla)"
+        ],
+        [
+         "Dışkı işareti (small bowel feces)",
+         "İnce barsakta dışkı görünümü",
+         "Geçiş noktasına yakın, tıkanıklık"
+        ],
+        [
+         "Girdap işareti",
+         "Mezenter damarlarının dönmesi",
+         "Volvulus, iç herni"
+        ],
+        [
+         "Kapalı ans",
+         "U ya da C şeklinde iki geçiş noktası",
+         "Strangülasyon riski: cerrahi"
+        ]
+       ],
+       "refs": [
+        "wsessbo17",
+        "wsesami22"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Kollabe barsak duvarı kalın görünür; duvar kalınlığını ancak distandü segmentte değerlendir.",
+        "Portal ven gazı (karaciğer periferinde) ile pnömobili (merkezde, hilusa yakın) karışabilir; pnömobili çoğunlukla ERCP ya da sfinkterotomi sonrasıdır."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Tıkanıklıkta en önemli üç soru: geçiş noktası nerede, kapalı ans var mı, iskemi bulgusu (duvar tutulumu azalmış, mezenterde sıvı, pnömatozis) var mı?"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "3-6-9 kuralı, geçiş noktası, iskemi"
+    },
+    {
+     "type": "fold",
+     "title": "Serbest hava ve sıvı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Serbest havayı akciğer penceresinde ara: ön karın duvarı altında, karaciğer önünde, falsiform ligament çevresinde.",
+        "Retroperitoneal hava: duodenum (2-3. kısım) ya da rektum perforasyonu, ERCP komplikasyonu.",
+        "Sıvı HU: 0-20 basit sıvı (asit, idrar), > 30 kan; organın hemen yanında en yoğun pıhtı (nöbetçi pıhtı) kanamanın kaynağını gösterir.",
+        "Aktif ekstravazasyon: arteriyel fazda parlak odak, gecikmiş fazda büyür."
+       ],
+       "refs": [
+        "radyo",
+        "aast18"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Ameliyat sonrası ilk günlerde serbest hava normal olabilir; miktarın artması anastomoz kaçağı lehinedir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Akciğer penceresi, HU, nöbetçi pıhtı"
+    },
+    {
+     "type": "fold",
+     "title": "Damarlar ve retroperiton",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Abdominal aort > 3 cm anevrizma; rüptür bulguları: retroperitoneal hematom, aort duvarının arka omurgaya yapışması (draped aorta), duvarda hiperdens hilal işareti (yakın rüptür).",
+        "SMA ve SMV ilişkisi: SMV normalde SMA'nın sağında; yer değiştirmesi malrotasyon ve volvulus ipucu.",
+        "Psoas hematomu ve rektus kılıf hematomu: antikoagülan kullananda karın ağrısının nedeni.",
+        "Üriner: üreter taşı, perirenal sıvı ve yağda çizgilenme, hidronefroz; flebolitten ayırmak için 'kuyruklu kuyruklu yıldız' (flebolit) ve 'halka' (taş etrafında üreter duvarı) işaretleri."
+       ],
+       "refs": [
+        "esc24aort",
+        "stonenejm"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "AAA, mezenter, retroperiton, üreter"
+    },
+    {
+     "type": "fold",
+     "title": "Akciğer tabanları ve kemik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Akciğer tabanlarında pnömoni, plevral sıvı, PE (kontrastlı çekimde alt lob dalları) karın ağrısının nedeni olabilir.",
+        "Kemik penceresinde lomber vertebra ve pelvis kırıkları, litik-sklerotik lezyonlar."
+       ],
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Karın ağrısının karın dışı nedenleri"
+    }
+   ]
+  },
+  {
+   "key": "aciller",
+   "title": "Sık acil tanılarda anahtar BT bulguları",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tanı",
+      "Anahtar bulgu",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Apandisit",
+       "Apendiks > 6 mm, duvar kalın ve tutulumlu, periapendiküler yağda çizgilenme, apendikolit",
+       "Perforasyon: abse, ekstraluminal hava"
+      ],
+      [
+       "Divertikülit",
+       "Divertikül + segmenter duvar kalınlaşması + perikolik enflamasyon",
+       "Komplike: abse (> 4-5 cm drenaj), serbest hava (WSES)"
+      ],
+      [
+       "İnce barsak tıkanıklığı",
+       "Genişlemiş ince barsak + geçiş noktası + distal kollabe barsak",
+       "Kapalı ans ve iskemi: cerrahi"
+      ],
+      [
+       "Peptik ülser perforasyonu",
+       "Serbest hava, mide-duodenum çevresinde sıvı ve hava",
+       "Duodenal arka duvar: retroperitoneal hava"
+      ],
+      [
+       "Akut pankreatit",
+       "Ödemli pankreas, peripankreatik sıvı; nekroz 72 saatten sonra belirgin",
+       "Modifiye BT ciddiyet indeksi"
+      ],
+      [
+       "Kolesistit",
+       "Duvar kalınlığı, perikolesistik sıvı, kese distandü",
+       "İlk tetkik USG; BT gangren ve perforasyonda iyi"
+      ],
+      [
+       "Renal kolik",
+       "Üreter taşı, hidronefroz, perirenal çizgilenme",
+       "Ateş + tıkanıklık = acil drenaj"
+      ],
+      [
+       "AAA rüptürü",
+       "Retroperitoneal hematom, kontrast kaçağı",
+       "Instabil hastayı BT'ye götürme"
+      ],
+      [
+       "Mezenterik iskemi",
+       "SMA dolum defekti, barsak duvarında tutulum azalması, pnömatozis",
+       "Bkz. Aort ve mezenterik BT anjiyo"
+      ]
+     ],
+     "refs": [
+      "wsesapp20",
+      "wsesdiv20",
+      "wsessbo17",
+      "atlanta12",
+      "stonenejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "travma",
+   "title": "Abdominal travma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Organ yaralanması AAST ölçeğiyle derecelendirilir; derece kadar önemli olan aktif ekstravazasyon, psödoanevrizma ve hemodinamidir.",
+      "Hipoperfüzyon kompleksi (şok BT'si): yassı VCİ, parlak tutulan barsak duvarı ve böbrek, küçük aort, parlak adrenaller. Ağır hipovolemi: resüsitasyonu hızlandır.",
+      "İçi boş organ yaralanması: açıklanamayan serbest sıvı (özellikle erkekte, solid organ yaralanması yokken), mezenterde hematom, barsak duvarı kalınlaşması.",
+      "Pankreas ve duodenum yaralanması ilk BT'de silik olabilir; şüphede kontrol BT.",
+      "Gecikmiş faz: böbrek toplayıcı sistem ve mesane yaralanmasında idrar kaçağı."
+     ],
+     "refs": [
+      "aast18",
+      "atls10",
+      "react2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hipoperfüzyon kompleksi ilk olarak çocuklarda tanımlandı; yassı VCİ ve parlak barsak duvarı, kan basıncı henüz normalken bile ağır hipovolemiyi gösterebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "BT'de görülebilen GİS kanaması dakikada yaklaşık 0,3-0,5 mL'den hızlı olmalıdır; anjiyografi için eşik benzer, sintigrafi daha yavaş kanamayı yakalar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Apandisit tanısında intravenöz kontrastlı BT'nin duyarlılığı ve özgüllüğü %95'in üzerindedir; oral kontrast eklemek tanısal doğruluğu belirgin artırmaz."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Akut karın: portal venöz faz IV kontrast; oral kontrast çoğunlukla gerekmez.",
+      "3-6-9: ince barsak 3, kolon 6, çekum 9 cm.",
+      "Serbest hava akciğer penceresinde; sıvı > 30 HU ise kan.",
+      "Aktif ekstravazasyon gecikmiş fazda büyür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Strangülasyonlu ince barsak tıkanıklığının BT bulguları: kapalı ans, duvar tutulumunda azalma, mezenter ödemi, girdap işareti.",
+      "Nöbetçi pıhtı işareti: kanama kaynağına en yakın en yoğun (en yüksek HU) pıhtı.",
+      "Akut pankreatitte nekrozu en iyi gösteren BT zamanı: semptomlardan 72 saat sonra.",
+      "Portal ven gazı karaciğerde periferde, pnömobili merkezde görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "BT isteğine 'aktif kanama? kontrastsız + arteriyel + portal venöz' gibi soruyu ve fazı yaz.",
+      "Yaşlı hastada karın ağrısı ve muayene uyumsuzluğu varsa mezenterik iskemiyi düşün ve tek fazlı değil çok fazlı BT iste.",
+      "Hemodinamisi bozuk travma hastasını BT'ye değil, ameliyathaneye ya da anjiyografiye gönder; BT stabil ya da yanıt veren hasta içindir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: kusma ve distansiyon",
+     "text": "Geçirilmiş histerektomisi olan 62 yaşında kadın, 1 günlük kusma ve distansiyon. BT'de ince barsak 4 cm, pelviste tek bir geçiş noktası, distal ince barsak ve kolon kollabe; bir segmentte U şeklinde iki geçiş noktası, duvar tutulumu azalmış ve mezenterde sıvı.",
+     "question": "Tanı ve yaklaşım?",
+     "answer": "Adezyona bağlı kapalı ans ince barsak tıkanıklığı ve iskemi bulguları. Konservatif tedavi denenmez; acil cerrahi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acrac",
+   "title": "ACR Appropriateness Criteria",
+   "authors": "American College of Radiology",
+   "journal": "acsearch.acr.org",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Appropriateness-Criteria"
+  },
+  {
+   "id": "wsesami22",
+   "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+   "authors": "Bala M, et al.",
+   "journal": "World J Emerg Surg. 2022;17:54",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bala+acute+mesenteric+ischemia+updated+guidelines+World+Society+of+Emergency+Surgery+2022"
+  },
+  {
+   "id": "wsessbo17",
+   "title": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update",
+   "authors": "ten Broek RPG, et al.",
+   "journal": "World J Emerg Surg. 2018;13:24",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ten+Broek+Bologna+guidelines+adhesive+small+bowel+obstruction+2017+update"
+  },
+  {
+   "id": "wsesapp20",
+   "title": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines",
+   "authors": "Di Saverio S, et al.",
+   "journal": "World J Emerg Surg. 2020;15:27",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Di+Saverio+diagnosis+treatment+acute+appendicitis+2020+update+WSES+Jerusalem+guidelines"
+  },
+  {
+   "id": "wsesdiv20",
+   "title": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+   "authors": "Sartelli M, et al.",
+   "journal": "World J Emerg Surg. 2020;15:32",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sartelli+2020+update+WSES+guidelines+acute+colonic+diverticulitis+emergency+setting"
+  },
+  {
+   "id": "atlanta12",
+   "title": "Classification of acute pancreatitis 2012: revision of the Atlanta classification and definitions by international consensus",
+   "authors": "Banks PA, et al.",
+   "journal": "Gut. 2013;62(1):102-111",
+   "year": 2013,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Banks+classification+acute+pancreatitis+2012+revision+Atlanta+classification"
+  },
+  {
+   "id": "stonenejm",
+   "title": "Ultrasonography versus computed tomography for suspected nephrolithiasis",
+   "authors": "Smith-Bindman R, et al.",
+   "journal": "N Engl J Med. 2014;371(12):1100-1110",
+   "year": 2014,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Smith-Bindman+ultrasonography+versus+computed+tomography+suspected+nephrolithiasis"
+  },
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "aast18",
+   "title": "Kidney, liver and spleen injury scaling: 2018 revision (AAST Organ Injury Scale)",
+   "authors": "Kozar RA, et al.",
+   "journal": "J Trauma Acute Care Surg. 2018;85(6):1119-1122",
+   "year": 2018,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kozar+organ+injury+scaling+2018+update+spleen+liver+kidney+AAST"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "react2",
+   "title": "Immediate total-body CT scanning versus conventional imaging and selective CT scanning in patients with severe trauma (REACT-2)",
+   "authors": "Sierink JC, et al.",
+   "journal": "Lancet. 2016;388(10045):673-683",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sierink+REACT-2+immediate+total-body+CT+severe+trauma+randomised"
+  },
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  },
+  {
+   "id": "slicerdata",
+   "title": "3D Slicer örnek verileri (CTBrain, CTChest, CTACardio)",
+   "authors": "Slicer topluluğu",
+   "journal": "slicer.org",
+   "year": 2024,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://slicer.readthedocs.io/en/latest/user_guide/modules/sampledata.html"
+  },
+  {
+   "id": "totalseg",
+   "title": "TotalSegmentator: robust segmentation of 104 anatomic structures in CT images (örnek BT, Apache-2.0)",
+   "authors": "Wasserthal J, et al.",
+   "journal": "Radiol Artif Intell. 2023;5(5):e230024",
+   "year": 2023,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://github.com/wasserth/TotalSegmentator"
+  }
+ ]
+}

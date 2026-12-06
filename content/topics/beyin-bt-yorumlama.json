@@ -1,0 +1,639 @@
+{
+ "id": "beyin-bt-yorumlama",
+ "title": "Beyin BT yorumlama",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "AHA/ASA 2026 akut iskemik inme, AHA 2023 SAK, Kanada BT kural, derlemeler",
+ "summary": [
+  "Kontrastsız beyin BT acil serviste kanama, kitle etkisi, hidrosefali, kırık ve erken iskemi için ilk tetkiktir.",
+  "Sıra: Blood Can Be Very Bad: kan, sisternler, beyin parankimi, ventriküller, kemik. Her birini ayrı pencerede oku.",
+  "Kanamanın şekli yerini söyler: lens epidural, hilal subdural, sulkus ve sisternde subaraknoid.",
+  "İnmede amaç kanamayı dışlamak ve erken iskemiyi (ASPECTS) ölçmek; LVO için aynı seansta BT anjiyo."
+ ],
+ "sections": [
+  {
+   "key": "protokol",
+   "title": "Ne zaman, hangi protokol",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Tetkik",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Hafif kafa travması",
+       "Kontrastsız BT (Kanada BT kafa kuralı / NICE)",
+       "Antikoagülan kullanan ve > 65 yaş düşük eşikle"
+      ],
+      [
+       "İnme kodu",
+       "Kontrastsız BT + BT anjiyo (arkus-vertex), seçilmiş hastada BT perfüzyon",
+       "Kreatinin beklenmez"
+      ],
+      [
+       "Ani başlayan baş ağrısı (SAK?)",
+       "Kontrastsız BT",
+       "≤ 6 saatte modern BT'nin duyarlılığı ~%100 (Perry)"
+      ],
+      [
+       "Venöz sinüs trombozu şüphesi",
+       "Kontrastsız BT + BT venografi",
+       "Boş delta işareti kontrastlıda"
+      ],
+      [
+       "Kitle, apse, ensefalit",
+       "Kontrastlı BT (MR daha iyi)",
+       "Halka şeklinde tutulum"
+      ],
+      [
+       "İlk nöbet (normal muayene)",
+       "Kontrastsız BT",
+       "MR ayaktan planlanabilir"
+      ]
+     ],
+     "refs": [
+      "cchr",
+      "ais26",
+      "perry6h"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "okuma",
+   "title": "Sistematik okuma: kan, sisterna, beyin, ventrikül, kemik",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Blood: kan",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-kanama-tipleri.svg",
+       "title": "Kafa içi kanama tipleri",
+       "caption": "Lens şekli epidural, hilal subdural; subaraknoid kan sulkus ve sisternlere dağılır; intraventriküler kan oksipital boynuzlarda seviye yapar.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Tip",
+        "Şekil",
+        "Sınır",
+        "Tipik neden"
+       ],
+       "rows": [
+        [
+         "Epidural",
+         "Bikonveks (lens)",
+         "Sütürü geçmez, orta hattı geçebilir",
+         "Temporal kırık + orta meningeal arter"
+        ],
+        [
+         "Subdural",
+         "Hilal (konkav)",
+         "Sütürü geçer, orta hattı geçmez (falks)",
+         "Köprü venler; yaşlı, alkol, antikoagülan"
+        ],
+        [
+         "Subaraknoid",
+         "Sisternde, sulkusta, fissürde ince kan",
+         "Bazal sisternler",
+         "Anevrizma; travmada konveksite sulkusları"
+        ],
+        [
+         "İntraparankimal",
+         "Yuvarlak, çevresinde ödem",
+         "Bazal ganglion, talamus, pons, serebellum: hipertansif; lober: amiloid, AVM",
+         "Hipertansiyon, antikoagülan"
+        ],
+        [
+         "İntraventriküler",
+         "Oksipital boynuzda seviye",
+         "",
+         "Parankimal kanamanın açılması, SAK"
+        ]
+       ],
+       "refs": [
+        "radyo"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Hematomun yaşı",
+        "Görünüm"
+       ],
+       "rows": [
+        [
+         "Hiperakut (saatler)",
+         "İzo-hiperdens, karışık; girdap (swirl) işareti aktif kanama"
+        ],
+        [
+         "Akut (1-3 gün)",
+         "Hiperdens (50-70 HU)"
+        ],
+        [
+         "Subakut (1-3 hafta)",
+         "Giderek izodens: subdural kolay kaçar"
+        ],
+        [
+         "Kronik (> 3 hafta)",
+         "Hipodens; akut üzerine kronikte karışık, seviye"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "İzodens subakut SDH: hilal görülmez; sulkusların bir tarafta silinmesi, gri-beyaz sınırının içe itilmesi ve orta hat kayması ipucudur. Subdural pencereye geç.",
+        "Falks ve tentoryum kalsifikasyonu ya da yaşlıda hiperdens falks SAK sanılabilir; SAK sulkuslara dallanır, falks düz çizgidir.",
+        "Kontrastlı BT'de dural sinüsler ve kortikal venler parlak görünür; kanama sanma."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Epidural hematomda 'girdap' (hiperdens içinde hipodens alan) aktif arteriyel kanama demektir: nöroşirurjiyi hemen ara.",
+        "Kalınlık > 10 mm ya da orta hat kayması > 5 mm olan akut SDH, GKS'den bağımsız cerrahi değerlendirme gerektirir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Şekil yeri söyler"
+    },
+    {
+     "type": "fold",
+     "title": "Cisterns: sisternler",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-beyin-gercek-sisternler.svg",
+       "title": "Bazal sisternler",
+       "caption": "Suprasellar beşgen, mezensefalonu saran perimezensefalik halka ve Sylvian fissürler. SAK en erken burada, sisternlerin silinmesi ise herniasyonun habercisidir.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Dört sisterna: suprasellar (beşgen/yıldız), perimezensefalik (ambiyens), kuadrigeminal, Sylvian fissürler.",
+        "Normalde koyu (BOS). Beyaz ise kan, görünmüyorsa (silinmiş) kafa içi basınç artışı ve transtentoryal herniasyon.",
+        "Perimezensefalik SAK (yalnız mezensefalon önünde ince kan, anevrizma çoğunlukla yok) prognozu daha iyi bir alt tiptir."
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Küçük SAK yalnız interpedinküler fossada ya da oksipital boynuzun bağımlı kısmında olabilir: bu iki noktaya her zaman bak."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Koyu olmalı ve görülmeli"
+    },
+    {
+     "type": "fold",
+     "title": "Brain: beyin parankimi",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-beyin-gercek-bazal-ganglion.svg",
+       "title": "Bazal ganglion düzeyi",
+       "caption": "Bu düzeyde insula, bazal ganglionlar ve iç kapsül görülür; gri-beyaz ayrımı ve iki tarafın simetrisi değerlendirilir.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Simetri: iki hemisferi karşılaştır; sulkuslar bir tarafta silinmiş mi?",
+        "Gri-beyaz ayrımı: kaybı ödemi (iskemi, ensefalit, anoksi) düşündürür.",
+        "Orta hat kayması: septum pellucidum düzeyinde iç tablaya göre ölç; > 5 mm anlamlı.",
+        "Hipodens alan: akut iskemi, eski infarkt (BOS yoğunluğunda, hacim kaybı), ödem, tümör.",
+        "Hiperdens alan: kan, kalsifikasyon (HU > 100), kontrast tutulumu.",
+        "Anoksik beyin hasarında 'ters işaret': beyin hipodens, serebellum ve beyin sapı görece parlak."
+       ],
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Simetri, gri-beyaz ayrımı, kayma"
+    },
+    {
+     "type": "fold",
+     "title": "Ventricles: ventriküller",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hidrosefali: temporal boynuzlar > 2 mm ve üçüncü ventrikül yuvarlaklaşmışsa akut hidrosefali düşün; Evans indeksi > 0,3.",
+        "Atrofiden ayırma: atrofide sulkuslar da genişler; hidrosefalide sulkuslar silik, periventriküler hipodens (transependimal BOS) olabilir.",
+        "Tek taraflı ventrikül genişlemesi: foramen Monro düzeyinde tıkanma (kolloid kist) ya da karşı taraftan kitle etkisi.",
+        "Ventrikülde kan: SAK, parankim kanamasının açılması; hidrosefali riskini artırır."
+       ],
+       "refs": [
+        "sah23"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "SAK ya da posterior fossa kanamasında ilk BT'de temporal boynuzlara özellikle bak: akut hidrosefali ventrikülostomi gerektirebilir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Temporal boynuzlar erken uyarır"
+    },
+    {
+     "type": "fold",
+     "title": "Bone: kemik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kemik penceresinde kalvaryum, kafa tabanı, orbita, sinüsler ve mastoidleri gez.",
+        "Kırık mı sütür mü? Sütür iki tarafta simetrik, kenarı tırtıklı ve sklerotiktir; kırık keskin, düz ve çoğunlukla tek taraflıdır.",
+        "Kafa tabanı kırığı ipuçları: sfenoid sinüste ya da mastoidde sıvı, pnömosefali.",
+        "Çökme kırığı: kemik kalınlığından fazla içe çökme cerrahi değerlendirme gerektirir.",
+        "Yüz kırıkları için 3B ve koronal rekonstrüksiyon iste."
+       ],
+       "refs": [
+        "atls10"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Ayrı pencerede, her BT'de"
+    }
+   ]
+  },
+  {
+   "key": "inme",
+   "title": "İnme: erken iskemi ve ASPECTS",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Erken iskemi bulguları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hiperdens MCA işareti: M1'de trombüs (> 43 HU, karşı tarafla kıyasla). M2 dalında nokta işareti (dot sign).",
+        "İnsular şerit (ribbon) kaybı: insula korteksinin gri-beyaz ayrımının silinmesi.",
+        "Lentiform nükleus silinmesi: bazal ganglion sınırının kaybolması.",
+        "Kortikal sulkus silinmesi ve gri-beyaz ayrımı kaybı.",
+        "İlk 3-6 saatte BT normal olabilir; normal BT iskemiyi dışlamaz."
+       ],
+       "refs": [
+        "ais26"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Hiperdens MCA, yüksek hematokrit ya da damar duvarı kalsifikasyonunda iki taraflı ve simetriktir; tek taraflı olanı ciddiye al."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "İnme penceresi (L 35 / W 30-40) erken iskemiyi belirginleştirir; iki hemisferi aynı düzeyde yan yana kıyasla."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İlk saatlerde BT normal olabilir"
+    },
+    {
+     "type": "fold",
+     "title": "ASPECTS",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-aspects.svg",
+       "title": "ASPECTS bölgeleri",
+       "caption": "Ganglionik düzeyde kaudat, lentiform, iç kapsül, insula ve M1-M3; supraganglionik düzeyde M4-M6. Her erken iskemi bölgesi için 10'dan 1 puan düşülür.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "p",
+       "text": "ASPECTS (Alberta Stroke Program Early CT Score), MCA alanında erken iskemi yaygınlığını 10 puan üzerinden ölçer. Her etkilenen bölge için 1 puan düşülür. ASPECTS ≤ 5 geniş iskemik çekirdek anlamına gelir; güncel kılavuzlarda büyük çekirdekli LVO'da da (ASPECTS 3-5) seçilmiş hastada trombektomi önerilir.",
+       "refs": [
+        "aspects00",
+        "ais26"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "aspects-hesap",
+       "title": "ASPECTS",
+       "mode": "formula",
+       "inputs": [
+        {
+         "id": "n",
+         "label": "Erken iskemi bulgusu olan bölge sayısı",
+         "unit": "bölge",
+         "default": 0,
+         "min": 0,
+         "max": 10,
+         "step": 1
+        }
+       ],
+       "outputs": [
+        {
+         "label": "ASPECTS",
+         "expr": "10-n",
+         "unit": "puan",
+         "decimals": 0
+        }
+       ],
+       "note": "Bölgeler: C, L, IC, I, M1-M6. ≤ 5 geniş çekirdek."
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Eski infarkt (BOS yoğunluğunda, hacim kaybıyla) ASPECTS'ten düşülmez; yalnız akut değişiklik sayılır."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "10 bölge, her biri 1 puan"
+    },
+    {
+     "type": "fold",
+     "title": "Kanama dışlandıktan sonra",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kanama yok ve inme şüphesi varsa aynı masada BT anjiyo: LVO (ICA-T, M1, proksimal M2, baziler) var mı? Bkz. Beyin ve boyun BT anjiyo.",
+        "Son görülme 6-24 saat ya da bilinmiyorsa BT perfüzyon veya MR ile seçim yapılabilir.",
+        "Kreatinin sonucu BT anjiyo için beklenmez."
+       ],
+       "refs": [
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "BT anjiyo aynı seansta"
+    }
+   ]
+  },
+  {
+   "key": "travma",
+   "title": "Travmada beyin BT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kitle etkisi ve herniasyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Subfalksin: singulat girus falksın altından karşıya; ACA sıkışması.",
+        "Transtentoryal (unkal): medial temporal lob suprasellar sisternayı siler; aynı tarafta pupil dilatasyonu.",
+        "Tonsiller: serebellar tonsiller foramen magnumdan aşağı; dördüncü ventrikül silinir.",
+        "Bazal sisternlerin silinmesi ve orta hat kayması > 5 mm acil nöroşirurji konsültasyonu gerektirir."
+       ],
+       "refs": [
+        "atls10"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sisternler silinmişse acil"
+    },
+    {
+     "type": "fold",
+     "title": "Diffüz aksonal hasar ve kontüzyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kontüzyon: frontal ve temporal kutuplarda (coup-contrecoup), ilk 24-48 saatte büyüyebilir (blooming).",
+        "Diffüz aksonal hasar: gri-beyaz bileşkesi, korpus kallozum, beyin sapında küçük kanamalar; BT çoğunlukla bulgudan az gösterir, klinik ağırdır.",
+        "Kötüleşen hastada ya da antikoagülan kullananda kontrol BT düşük eşikle."
+       ],
+       "refs": [
+        "atls10"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "BT çoğunlukla hafife alır"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hiperdens MCA işaretinin uzunluğu trombüs yükünü gösterir: 8 mm'den uzun trombüslerde intravenöz trombolizin tek başına rekanalizasyon şansı çok düşüktür."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Akut hematom yoğunluğu büyük ölçüde hemoglobine (globin proteini) bağlıdır; bu yüzden ağır anemide taze kanama izodens görünebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'Blood Can Be Very Bad' kısaltması kan, sisterna, beyin, ventrikül ve kemik sırasını hatırlatır; acil hekimlerinin BT okumasında yanlışları azalttığı gösterilmiştir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Lens = epidural (sütürü geçmez), hilal = subdural (sütürü geçer).",
+      "Sisternler koyu olmalı ve görülmeli: beyaz = SAK, yok = herniasyon.",
+      "Temporal boynuz > 2 mm: akut hidrosefali.",
+      "ASPECTS 10 bölge; ≤ 5 geniş çekirdek.",
+      "Her kafa BT'si: beyin, subdural ve kemik penceresi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Bikonveks, sütür hattını geçmeyen hiperdens koleksiyon: epidural hematom; en sık orta meningeal arter yaralanması.",
+      "İnmede ilk 3 saatte en erken BT bulguları: hiperdens MCA, insular şerit kaybı, lentiform silinmesi.",
+      "ASPECTS'te ganglionik düzeydeki bölgeler: C, L, IC, I, M1, M2, M3.",
+      "SAK'ta ilk 6 saatte kontrastsız BT negatifse ve nörolojik muayene normalse LP gerekmeyebilir (Perry 2011, AHA 2023).",
+      "Subakut SDH'de neden kaçar? 1-3 haftada izodenstir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Antikoagülan kullanan yaşlıda hafif travmada bile düşük eşikle BT çek; izodens SDH'yi aramak için subdural pencereyi aç.",
+      "İnme kodunda BT'yi kendin ilk bakışta 'kanama var mı, büyük hipodensite var mı?' diye oku; trombolize radyoloji raporunu bekleme.",
+      "Herniasyon bulgusu görürsen BT masasından inmeden başı 30° kaldır, hiperozmolar tedaviyi hazırla ve nöroşirurjiyi ara.",
+      "Kontrol BT için 'ne değişirse ne yapacağım?' sorusunu sor; kötüleşen GKS her zaman kontrol BT nedenidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: düşme sonrası baş ağrısı",
+     "text": "78 yaşında, apiksaban kullanan kadın 10 gün önce evde düşmüş. Bugün konfüzyon ve sağ kolda güçsüzlük. Beyin penceresinde belirgin kanama görülmüyor ama solda sulkuslar silik ve orta hat 4 mm sağa kaymış.",
+     "question": "BT'de neyi kaçırıyor olabilirsin ve nasıl doğrularsın?",
+     "answer": "Subakut (izodens) subdural hematom. Subdural pencerede (L 75 / W 215) hilal belirginleşir; gri-beyaz sınırının içe itilmesi de ipucudur. Antikoagülan geri döndürülür, nöroşirurjiye danışılır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ais26",
+   "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA)",
+   "authors": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 26 Ocak 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000513"
+  },
+  {
+   "id": "sah23",
+   "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA)",
+   "authors": "Hoh BL, et al.",
+   "journal": "Stroke. 2023;54(7):e314-e370",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37212182/"
+  },
+  {
+   "id": "perry6h",
+   "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage",
+   "authors": "Perry JJ, et al.",
+   "journal": "BMJ. 2011;343:d4277",
+   "year": 2011,
+   "type": "cohort",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perry+sensitivity+computed+tomography+six+hours+headache+subarachnoid+haemorrhage+BMJ+2011"
+  },
+  {
+   "id": "cchr",
+   "title": "The Canadian CT Head Rule for patients with minor head injury",
+   "authors": "Stiell IG, et al.",
+   "journal": "Lancet. 2001;357:1391-1396",
+   "year": 2001,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11356436/"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "aspects00",
+   "title": "Validity and reliability of a quantitative computed tomography score in predicting outcome of hyperacute stroke before thrombolytic therapy (ASPECTS)",
+   "authors": "Barber PA, Demchuk AM, Zhang J, Buchan AM.",
+   "journal": "Lancet. 2000;355(9216):1670-1674",
+   "year": 2000,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barber+Demchuk+validity+reliability+quantitative+computed+tomography+score+hyperacute+stroke+ASPECTS"
+  },
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  },
+  {
+   "id": "slicerdata",
+   "title": "3D Slicer örnek verileri (CTBrain, CTChest, CTACardio)",
+   "authors": "Slicer topluluğu",
+   "journal": "slicer.org",
+   "year": 2024,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://slicer.readthedocs.io/en/latest/user_guide/modules/sampledata.html"
+  }
+ ]
+}

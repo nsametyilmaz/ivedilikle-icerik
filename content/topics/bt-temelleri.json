@@ -1,0 +1,697 @@
+{
+ "id": "bt-temelleri",
+ "title": "BT temelleri: HU, pencere, kontrast fazları",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "ACR Contrast Manual, ACR Appropriateness Criteria, derlemeler",
+ "summary": [
+  "BT, dokuları X ışını zayıflatmalarına göre Hounsfield birimiyle (HU) gösterir: su 0, hava −1000, kemik +700 üstü.",
+  "Pencere (L/W), ekranda hangi HU aralığının gri tonlarla gösterileceğini belirler; aynı kesit her soru için ayrı pencerede okunur.",
+  "Kontrastsız BT kan, taş, kalsifikasyon ve serbest hava için; kontrastlı fazlar damar ve organ perfüzyonu için seçilir.",
+  "Kontrastın zamanlaması (pulmoner, arteriyel, portal venöz, gecikmiş) soruya göre seçilir; yanlış faz yanlış negatif verir."
+ ],
+ "sections": [
+  {
+   "key": "hu",
+   "title": "HU ve pencere",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Hounsfield birimi",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-hu-pencere.svg",
+       "title": "HU skalası ve pencereler",
+       "caption": "Her doku bir HU değerine karşılık gelir. Pencere, bu skalanın hangi parçasının siyahtan beyaza yayılacağını seçer.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Doku",
+        "Yaklaşık HU",
+        "Not"
+       ],
+       "rows": [
+        [
+         "Hava",
+         "−1000",
+         "Serbest hava, pnömotoraks, pnömosefali"
+        ],
+        [
+         "Yağ",
+         "−100 (−50 ile −150)",
+         "Yağ içeren lezyon (dermoid, lipom, anjiyomiyolipom)"
+        ],
+        [
+         "Su, BOS, basit kist",
+         "0-15",
+         "Transüda, basit sıvı"
+        ],
+        [
+         "Eksüda, apse içeriği",
+         "15-30",
+         "Protein arttıkça HU artar"
+        ],
+        [
+         "Beyaz / gri cevher",
+         "25 / 40",
+         "Gri-beyaz ayrımı 10-15 HU farka dayanır"
+        ],
+        [
+         "Akut kan",
+         "50-70 (pıhtı 70-90)",
+         "Hematokrit düşükse (anemi) izodens olabilir"
+        ],
+        [
+         "Damar içi kontrast",
+         "150-400",
+         "BT anjiyoda aort > 250 HU hedeflenir"
+        ],
+        [
+         "Kortikal kemik",
+         "700-1000+",
+         "Metal > 2000"
+        ]
+       ],
+       "refs": [
+        "acrcm",
+        "radyo"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Ağır anemide (Hb < 8-10 g/dL) akut hematom beyin dokusuyla aynı yoğunlukta görünebilir.",
+        "Kontrastlı BT'de parlak alanı 'kan' sanmak: önce kontrastsız seriye bak, kontrast mı kan mı?"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Bir alanın ne olduğundan emin değilsen ROI (bölge) koyup HU ölç: 0 civarı sıvı, −100 yağ, 50-70 kan.",
+        "Hiperdens = beyaz, hipodens = koyu, izodens = çevresiyle aynı. Raporda bu kelimeleri kullan."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Su 0, hava −1000, kan 50-70"
+    },
+    {
+     "type": "fold",
+     "title": "Pencere ayarı",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-beyin-gercek-pencereler.svg",
+       "title": "Aynı beyin kesiti, üç pencere",
+       "caption": "Beyin penceresinde parankim; subdural pencerede kemiğe yapışık ince kan; kemik penceresinde kırık ve sinüsler.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-toraks-gercek-pencereler.svg",
+       "title": "Toraks: akciğer ve mediasten penceresi",
+       "caption": "Akciğer penceresinde parankim ve hava yolları; mediasten penceresinde kalp, damarlar, lenf nodu ve plevra sıvısı.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Pencere",
+        "L / W",
+        "Ne için"
+       ],
+       "rows": [
+        [
+         "Beyin",
+         "40 / 80",
+         "Parankim, kanama, iskemi"
+        ],
+        [
+         "İnme",
+         "35 / 30-40",
+         "Erken iskemi (gri-beyaz ayrımı)"
+        ],
+        [
+         "Subdural",
+         "75 / 215",
+         "Kemiğe komşu ince SDH/EDH"
+        ],
+        [
+         "Kemik",
+         "500-600 / 2000-2800",
+         "Kırık, sinüs, pnömosefali"
+        ],
+        [
+         "Akciğer",
+         "−600 / 1500",
+         "Parankim, pnömotoraks, serbest hava"
+        ],
+        [
+         "Mediasten / yumuşak doku",
+         "40 / 400",
+         "Kalp, damar, organ, sıvı"
+        ],
+        [
+         "BT anjiyo",
+         "150 / 600",
+         "Kontrastlı damar duvarı, trombüs"
+        ]
+       ],
+       "refs": [
+        "radyo"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Abdomen BT'yi yalnız yumuşak doku penceresinde okumak: küçük serbest hava akciğer penceresinde görülür.",
+        "Kafa BT'yi yalnız beyin penceresinde okumak: ince subdural kan ve kırık kaçar."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Telefon ya da PACS'ta pencere ön ayarlarını kısayol olarak kaydet; her BT'de en az üç pencerede gez.",
+        "Pencere daraldıkça kontrast artar: şüpheli hipodens alanı inme penceresinde (W 30-40) tekrar değerlendir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Her soru için ayrı pencere"
+    },
+    {
+     "type": "fold",
+     "title": "Düzlem, kalın kesit, MIP ve MPR",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-aort-gercek-sagittal.svg",
+       "title": "Sagittal MIP: aort ve ön dalları",
+       "caption": "Kalın kesit MIP (maksimum yoğunluk izdüşümü) kontrastlı damarları uzun boyunca gösterir; çölyak trunkus ve SMA orijini sagittalde en iyi görülür.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Yöntem",
+        "Ne işe yarar",
+        "Dikkat"
+       ],
+       "rows": [
+        [
+         "Aksiyel ince kesit (0,6-1,25 mm)",
+         "Temel tanı serisi",
+         "Her şey burada doğrulanır"
+        ],
+        [
+         "Koronal / sagittal MPR",
+         "Uzun yapılar: aort, barsak, omurga, diyafram",
+         "Hareket artefaktı yalancı lezyon yapabilir"
+        ],
+        [
+         "MIP (5-20 mm)",
+         "Damar ağacı, nodül tarama",
+         "Kalsifikasyon darlığı gizler, küçük trombüs kaybolur"
+        ],
+        [
+         "Hacim görüntüleme (VR)",
+         "Anatomiyi göstermek, cerraha anlatmak",
+         "Tanı için kullanma"
+        ]
+       ],
+       "refs": [
+        "bae10"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "MIP'te damarı açık görmek: kalın kesitte küçük dolum defekti ve diseksiyon flapı silinir. Tanıyı ince kesitte koy."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Aort ve mezenterik damarlarda önce sagittal MIP ile haritayı çıkar, sonra aksiyel ince kesitte her dalı tek tek doğrula."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Haritayı MIP ile çıkar, tanıyı ince kesitte koy"
+    },
+    {
+     "type": "fold",
+     "title": "Artefaktlar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Artefakt",
+        "Görünüm",
+        "Nereye dikkat"
+       ],
+       "rows": [
+        [
+         "Hareket",
+         "Çift kontur, bulanık sınır",
+         "Asendan aortta yalancı flap; EKG senkronize BTA ile önlenir"
+        ],
+        [
+         "Işın sertleşmesi",
+         "Kemikler arasında koyu bant",
+         "Posterior fossa (pons): yalancı hipodensite"
+        ],
+        [
+         "Metal",
+         "Işınsal parlak-koyu çizgiler",
+         "Protez, klips, elektrot"
+        ],
+        [
+         "Kısmi hacim",
+         "Küçük yapının yoğunluğu ortalanır",
+         "Kalın kesitte küçük kanama ve taş kaçar"
+        ],
+        [
+         "Akım / karışma",
+         "Damar içinde koyu bulut",
+         "PA'da yalancı PE; VCS'den gelen kontrastsız kan"
+        ],
+        [
+         "Merdiven basamağı",
+         "Rekonstrüksiyonda basamaklı kenar",
+         "Koroner ve aort MPR"
+        ]
+       ],
+       "refs": [
+        "wittram04",
+        "radyo"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Şüpheli bulgu iki düzlemde ve ardışık kesitlerde devam ediyorsa gerçektir; tek kesitte kalan ve ışınsal uzanan bulgu çoğunlukla artefakttır."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Gerçek bulgu iki düzlemde görülür"
+    }
+   ]
+  },
+  {
+   "key": "kontrast",
+   "title": "Kontrast ve fazlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kontrastsız mı, kontrastlı mı?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Soru",
+        "İlk seçim",
+        "Neden"
+       ],
+       "rows": [
+        [
+         "Kafa travması, inme kodu, SAK",
+         "Kontrastsız beyin BT",
+         "Akut kan kontrastsızda parlak; kontrast karıştırır"
+        ],
+        [
+         "Renal kolik",
+         "Kontrastsız düşük doz abdomen BT",
+         "Taş kontrastsızda görülür"
+        ],
+        [
+         "PE",
+         "BT pulmoner anjiyo",
+         "Kontrast içinde dolum defekti aranır"
+        ],
+        [
+         "Aort diseksiyonu, AAA rüptürü",
+         "Kontrastsız + arteriyel faz BTA",
+         "İntramural hematom kontrastsızda görülür"
+        ],
+        [
+         "Mezenterik iskemi, GİS kanaması",
+         "Kontrastsız + arteriyel + portal venöz",
+         "Ekstravazasyon ve barsak duvarı perfüzyonu"
+        ],
+        [
+         "Akut karın (çoğu)",
+         "Portal venöz faz abdomen BT",
+         "Organ, barsak duvarı, apse"
+        ],
+        [
+         "Majör travma",
+         "Tüm vücut BT (kafa-boyun kontrastsız, gövde kontrastlı)",
+         "Tek seferde kanama odağı"
+        ]
+       ],
+       "refs": [
+        "acrac",
+        "acrcm"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Soruyu yaz, protokol ondan çıkar"
+    },
+    {
+     "type": "fold",
+     "title": "Fazlar ve zamanlama",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-kontrast-fazlari.svg",
+       "title": "Kontrast fazları",
+       "caption": "Pulmoner arter en erken, aort birkaç saniye sonra, karaciğer portal venöz fazda parlar. Gecikmiş fazda ekstravazasyon büyür, üriner sistem dolar.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-abdomen-gercek-kontrastsiz.svg",
+       "title": "Kontrastsız abdomen",
+       "caption": "Kontrastsız seride aort ve böbrekler gri; taş, kalsifikasyon ve akut kan bu seride değerlendirilir.",
+       "credit": "Görüntü: TotalSegmentator örnek BT (Wasserthal ve ark.) · Apache-2.0 · etiketler İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-abdomen-gercek-kontrastli.svg",
+       "title": "Erken fazda kontrastlı abdomen",
+       "caption": "Aort parlak, böbrekte korteks ile medulla ayrılıyor: arteriyel ya da erken portal faz.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Faz",
+        "Zaman (enjeksiyondan)",
+        "Kullanım"
+       ],
+       "rows": [
+        [
+         "Pulmoner",
+         "~10-15 sn (bolus takibi PA'da)",
+         "BT pulmoner anjiyo"
+        ],
+        [
+         "Arteriyel (erken/geç)",
+         "~25-40 sn (bolus takibi aortta, eşik ~100-150 HU)",
+         "Aort, mezenterik arter, aktif kanama, hipervasküler lezyon"
+        ],
+        [
+         "Portal venöz",
+         "~60-80 sn",
+         "Rutin abdomen, solid organ, apse, venöz tromboz"
+        ],
+        [
+         "Gecikmiş / ürografik",
+         "3-10 dk",
+         "Üreter ve mesane yaralanması, ekstravazasyon değişimi"
+        ]
+       ],
+       "refs": [
+        "bae10"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Portal venöz fazda mezenterik arter 'açık' görünür ama küçük emboli ve diseksiyon kaçabilir; mezenterik iskemide arteriyel faz şart.",
+        "BTPA'da kontrast erken ya da geç gelirse alt lob dallarında yalancı dolum defekti oluşur; PA yoğunluğu < 250 HU ise yorumu sınırlı yaz."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Aktif kanama: arteriyel fazda parlak odak (blush), portal venöz ya da gecikmiş fazda büyüyüp şekil değiştirir. Psödoanevrizma ise arteriyel fazda parlak, gecikmişte aort gibi söner, büyümez.",
+        "Ekstravazasyon odağının HU değeri aortla benzerdir (> 100-150 HU); pıhtı 45-70 HU."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Pulmoner, arteriyel, portal venöz, gecikmiş"
+    },
+    {
+     "type": "fold",
+     "title": "İyotlu kontrast güvenliği",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "ACR/NKF 2020: eGFR ≥ 45 mL/dk/1,73 m² olan hastada kontrasta bağlı AKİ riski çok düşük; eGFR 30-44'te risk belirsiz ve düşük; eGFR < 30 (diyaliz dışı) ya da AKİ'de risk artar. Bu grupta endikasyon gerçekse kontrastı esirgeme, izotonik hidrasyon uygula.",
+        "Hayatı tehdit eden tanıda (diseksiyon, mezenterik iskemi, PE, travmada kanama) kreatinin sonucu beklenmez.",
+        "Metformin: eGFR < 30 ya da AKİ varsa 48 saat ara ve böbrek işlevini kontrol et; diğerlerinde kesmek gerekmez.",
+        "Diyaliz hastasında acil diyaliz gerekmez; mevcut programı sürdür.",
+        "Önceki kontrast reaksiyonu: hafif reaksiyonda premedikasyon tartışmalı; orta-ağır reaksiyonda alternatif yöntemi düşün ya da premedikasyon ve hazırlıklı ekiple çek. Kabuklu deniz ürünü alerjisi kontrast alerjisi değildir."
+       ],
+       "refs": [
+        "acrnkf20",
+        "acrcm"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Gerçek endikasyonda kontrastı esirgeme"
+    },
+    {
+     "type": "fold",
+     "title": "Oral ve rektal kontrast",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Akut karında (apandisit, ince barsak tıkanıklığı, divertikülit) intravenöz kontrastlı BT çoğu zaman yeterlidir; oral kontrast tanıyı geciktirir ve kusma riskini artırır. Anastomoz kaçağı, fistül veya penetran travmada lokal protokole göre oral ya da rektal kontrast eklenebilir.",
+       "refs": [
+        "acrac"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Çoğu akut karında gerekmez"
+    }
+   ]
+  },
+  {
+   "key": "sistematik",
+   "title": "Her BT'de sistematik okuma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Doğru hasta, doğru tarih, doğru protokol: kontrast var mı, hangi faz, kesit kalınlığı ne?",
+      "Klinik soruyu cevapla (ana bulgu), ama burada durma.",
+      "Her organı sırayla ve her pencerede gez (kendi sabit sıranı oluştur).",
+      "Kör noktalar: görüntünün kenarları, akciğer tabanları ve apeksleri, kemikler, yumuşak doku, kesitin ilk ve son kesitleri.",
+      "Karşılaştır: eski tetkik varsa yan yana aç.",
+      "Bulguyu klinikle birleştir; acil olanı (kanama, serbest hava, diseksiyon, herniasyon) hemen ilet, rastlantısal olanı (nodül, adrenal kitle) taburculuk notuna yaz."
+     ],
+     "ordered": true,
+     "refs": [
+      "radyo"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Arama doyumu (satisfaction of search): ilk bulguyu bulunca aramayı bırakmak, acil BT'deki en sık okuma hatasıdır. Bir bulgu bulduğunda 'ikinci bulgu nerede?' diye sor."
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hounsfield birimi, ilk klinik BT tarayıcısını 1971'de geliştiren Godfrey Hounsfield'ın adını taşır; Hounsfield ve Allan Cormack 1979 Nobel Tıp Ödülü'nü paylaştı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Su 0 ve hava −1000 olarak tanımlandığı için her tarayıcı her sabah su fantomuyla kalibre edilir; sudan sapma birkaç HU'yu geçerse ölçümler güvenilmez olur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Psödoanevrizma ile aktif kanamayı ayırmanın en basit yolu iki faza bakmaktır: aktif kanama büyür ve yayılır, psödoanevrizma şeklini korur ve aort gibi söner."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Su 0, yağ −100, akut kan 50-70, kontrast 150-400, kemik 700+ HU.",
+      "Kafa: beyin, subdural ve kemik penceresi. Toraks: akciğer ve mediasten. Abdomen: yumuşak doku, akciğer (serbest hava) ve kemik.",
+      "Fazlar: pulmoner ~15 sn, arteriyel ~25-40 sn, portal venöz ~70 sn, gecikmiş 3-10 dk.",
+      "eGFR ≥ 45'te kontrast güvenli kabul edilir; hayatı tehdit eden tanıda kreatinin beklenmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut subdural hematom kaç günde izodense döner? Yaklaşık 1-3 hafta (subakut evre); 3 haftadan sonra hipodens (kronik).",
+      "BT'de yağ yoğunluğu: −50 ile −150 HU. Yağ içeren böbrek kitlesi: anjiyomiyolipom.",
+      "Kontrastlı BT'de parlak odağın aktif kanama olduğunu gösteren bulgu: gecikmiş fazda büyümesi.",
+      "Işın sertleşmesi artefaktı en sık posterior fossada pons düzeyinde görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "BT istemine soruyu yaz ('aort diseksiyonu? kontrastsız + arteriyel faz'); radyoloji doğru protokolü ancak doğru soruyla seçer.",
+      "Şüpheli bulguyu ROI ile ölç ve iki düzlemde doğrula; kısa bir sayı (HU) uzun bir tartışmayı bitirir.",
+      "Hasta stabil değilse BT'ye gitme kararı ayrı bir karardır: resüsitasyon ekibi ve monitör olmadan tarayıcıya hasta gönderme.",
+      "Rastlantısal bulguları (akciğer nodülü, adrenal kitle, AAA) epikrize ve hastaya yaz; takip edilmeyen rastlantı en sık hukuki sorundur."
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "acrcm",
+   "title": "ACR Manual on Contrast Media",
+   "authors": "American College of Radiology",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual"
+  },
+  {
+   "id": "acrnkf20",
+   "title": "Use of intravenous iodinated contrast media in patients with kidney disease: consensus statements from the ACR and NKF",
+   "authors": "Davenport MS, et al.",
+   "journal": "Radiology. 2020;294(3):660-668",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Davenport+intravenous+iodinated+contrast+media+kidney+disease+consensus+ACR+NKF+2020"
+  },
+  {
+   "id": "acrac",
+   "title": "ACR Appropriateness Criteria",
+   "authors": "American College of Radiology",
+   "journal": "acsearch.acr.org",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Appropriateness-Criteria"
+  },
+  {
+   "id": "bae10",
+   "title": "Intravenous contrast medium administration and scan timing at CT: considerations and approaches",
+   "authors": "Bae KT.",
+   "journal": "Radiology. 2010;256(1):32-61",
+   "year": 2010,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bae+intravenous+contrast+medium+administration+scan+timing+CT+considerations+approaches"
+  },
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "wittram04",
+   "title": "CT angiography of pulmonary embolism: diagnostic criteria and causes of misdiagnosis",
+   "authors": "Wittram C, et al.",
+   "journal": "Radiographics. 2004;24(5):1219-1238",
+   "year": 2004,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wittram+CT+angiography+pulmonary+embolism+diagnostic+criteria+causes+of+misdiagnosis"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  },
+  {
+   "id": "slicerdata",
+   "title": "3D Slicer örnek verileri (CTBrain, CTChest, CTACardio)",
+   "authors": "Slicer topluluğu",
+   "journal": "slicer.org",
+   "year": 2024,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://slicer.readthedocs.io/en/latest/user_guide/modules/sampledata.html"
+  },
+  {
+   "id": "totalseg",
+   "title": "TotalSegmentator: robust segmentation of 104 anatomic structures in CT images (örnek BT, Apache-2.0)",
+   "authors": "Wasserthal J, et al.",
+   "journal": "Radiol Artif Intell. 2023;5(5):e230024",
+   "year": 2023,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://github.com/wasserth/TotalSegmentator"
+  }
+ ]
+}

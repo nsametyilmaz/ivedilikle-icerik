@@ -1,0 +1,565 @@
+{
+ "id": "aort-mezenterik-bt-anjiyo",
+ "title": "Aort ve mezenterik BT anjiyo",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "ESC 2024 aort hastalıkları, ACC/AHA 2022, WSES 2022 mezenterik iskemi",
+ "summary": [
+  "Akut aort sendromu şüphesinde kontrastsız + arteriyel faz, EKG senkronize BT anjiyo göğüs-abdomen-pelvis çekilir.",
+  "Aorttan ön dallar sırayla: çölyak trunkus (T12), SMA (L1), renal arterler (L1-L2), IMA (L3); bifurkasyon L4.",
+  "Diseksiyonda soru asendan aortun tutulup tutulmadığıdır (Stanford A/B); sonra flapın dallara uzanımı ve malperfüzyon.",
+  "Mezenterik iskemide çok fazlı BT anjiyo: SMA'da emboli (orijinden 3-10 cm uzakta) ya da tromboz (orijinde) ve barsak duvarı."
+ ],
+ "sections": [
+  {
+   "key": "anatomi",
+   "title": "Aort ve dalları",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Yol haritası",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-aort-dallar.svg",
+       "title": "Aort ve dalları",
+       "caption": "Çölyak trunkus (ortak hepatik, splenik, sol gastrik), SMA (jejunal-ileal, orta kolik, sağ kolik, ileokolik), renal arterler, IMA (sol kolik, sigmoid, superior rektal) ve iliyak bifurkasyon.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/bt/bt-aort-gercek-sagittal.svg",
+       "title": "Gerçek BT anjiyo: sagittal MIP",
+       "caption": "Çölyak trunkus ve SMA aortanın ön yüzünden ardışık çıkar; SMA aortaya paralel aşağı iner.",
+       "credit": "Görüntü: 3D Slicer örnek verisi, Slicer topluluğu · kısıtlamasız kullanım · etiketler İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Dal",
+        "Düzey",
+        "Beslediği"
+       ],
+       "rows": [
+        [
+         "Çölyak trunkus",
+         "T12",
+         "Mide, karaciğer, safra, dalak, pankreas başı (üst), duodenum 1-2"
+        ],
+        [
+         "SMA",
+         "L1",
+         "Duodenum 3-4, jejunum, ileum, çekum, çıkan kolon, transvers kolonun 2/3'ü"
+        ],
+        [
+         "Renal arterler",
+         "L1-L2",
+         "Böbrekler; aksesuar renal arter sık"
+        ],
+        [
+         "Gonadal arterler",
+         "L2",
+         "Gonadlar"
+        ],
+        [
+         "IMA",
+         "L3",
+         "Transvers kolonun distal 1/3'ü, inen kolon, sigmoid, rektum üstü"
+        ],
+        [
+         "Bifurkasyon",
+         "L4",
+         "Ortak iliyak arterler"
+        ]
+       ],
+       "refs": [
+        "esc24aort"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "T12, L1, L1-L2, L3, L4"
+    },
+    {
+     "type": "fold",
+     "title": "Çölyak trunkus",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kısa bir gövde (1-2 cm), sonra üç dal: ortak hepatik (sağa), splenik (sola, kıvrımlı), sol gastrik (yukarı).",
+        "Ortak hepatik arter gastroduodenal arteri verdikten sonra proper hepatik arter olur.",
+        "Varyasyon sık: sağ hepatik arterin SMA'dan çıkması (replaced right hepatic, ~%10-15), sol hepatiğin sol gastrikten çıkması.",
+        "Medyan arkuat ligament sıkışması: ekspiryumda çölyak orijininde kanca şeklinde daralma; sagittalde görülür."
+       ],
+       "refs": [
+        "radiopaedia"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hepatik, splenik, sol gastrik"
+    },
+    {
+     "type": "fold",
+     "title": "SMA",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Çölyak trunkusun yaklaşık 1 cm altından çıkar, önce öne sonra aortaya paralel aşağı iner.",
+        "Sol renal ven aort ile SMA arasından geçer: aort-SMA açısı normalde 38-65°; < 22° ve mesafe < 8 mm SMA sendromu (duodenum sıkışması) ile uyumlu, sol renal ven sıkışması nutcracker'dır.",
+        "SMV normalde SMA'nın sağındadır; ters ilişki malrotasyon ipucu.",
+        "Dallar: inferior pankreatikoduodenal, jejunal-ileal (sola), orta kolik, sağ kolik ve ileokolik (sağa)."
+       ],
+       "refs": [
+        "radiopaedia",
+        "wsesami22"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "L1, sol renal ven altında"
+    },
+    {
+     "type": "fold",
+     "title": "IMA ve kollateraller",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "IMA L3 düzeyinde aortun sol ön yüzünden çıkar; ince olduğu için ince kesitte aranır.",
+        "Çölyak-SMA bağlantısı: pankreatikoduodenal arkadlar. SMA-IMA bağlantısı: Riolan arkı ve Drummond marjinal arteri.",
+        "Sınır bölgeleri (watershed): splenik fleksura (Griffiths noktası) ve rektosigmoid bileşke (Sudeck noktası); iskemik kolit en sık buralarda.",
+        "AAA tamiri sonrası IMA kapanabilir; sol kolon iskemisi riski."
+       ],
+       "refs": [
+        "radiopaedia"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "L3, Riolan ve Drummond"
+    }
+   ]
+  },
+  {
+   "key": "protokol",
+   "title": "Protokol",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Akut aort sendromu: kontrastsız faz (intramural hematom) + arteriyel faz BTA, göğüs-abdomen-pelvis, mümkünse EKG senkronize (asendan aort hareket artefaktı).",
+      "Mezenterik iskemi: kontrastsız + arteriyel + portal venöz faz (venöz tromboz ve barsak duvarı). Oral pozitif kontrast verilmez: duvar tutulumunu ve damarları gizler.",
+      "Bolus takibi aortta, eşik ~100-150 HU; aort yoğunluğu > 250 HU hedeflenir.",
+      "Okuma: önce sagittal MIP ile harita, sonra aksiyel ince kesitte her dal; koronal MPR ile barsak."
+     ],
+     "refs": [
+      "esc24aort",
+      "wsesami22",
+      "bae10"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aas",
+   "title": "Akut aort sendromları",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Aort diseksiyonu",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-aort-diseksiyon.svg",
+       "title": "Aort diseksiyonu",
+       "caption": "Stanford A asendanı tutar (DeBakey I ve II), Stanford B tutmaz (DeBakey III). Aksiyelde flap, küçük ve parlak gerçek lümen, büyük yalancı lümen; gaga işareti ve örümcek ağı yalancı lümendedir.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Özellik",
+        "Gerçek lümen",
+        "Yalancı lümen"
+       ],
+       "rows": [
+        [
+         "Boyut",
+         "Küçük",
+         "Büyük"
+        ],
+        [
+         "Dolum",
+         "Erken ve parlak",
+         "Geç, daha soluk; trombüs olabilir"
+        ],
+        [
+         "Gaga işareti (flap ile duvar arasında dar açı)",
+         "Yok",
+         "Var"
+        ],
+        [
+         "Örümcek ağı (medyadan kalan lifler)",
+         "Yok",
+         "Var"
+        ],
+        [
+         "Aortik kalsifikasyon",
+         "Dış duvarda",
+         "İç (flap) tarafta kalsifiye intima"
+        ]
+       ],
+       "refs": [
+        "esc24aort",
+        "accaort22"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Stanford A: asendan tutulum, giriş yeri nerede olursa olsun: acil cerrahi.",
+        "Stanford B: sol subklaviyan distali; komplike değilse medikal (kalp hızı < 60, sistolik KB 100-120).",
+        "Komplike bulgular: malperfüzyon (böbrek, barsak, bacak), rüptür, hızlı genişleme, dirençli ağrı veya hipertansiyon.",
+        "Flapın koroner ostiumlara, arkus dallarına, çölyak, SMA ve renal arterlere uzanımını tek tek yaz."
+       ],
+       "refs": [
+        "esc24aort"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Asendan aortta kalp hareketiyle oluşan çift kontur (pulsasyon artefaktı) flap sanılabilir; EKG senkronize çekim ya da birkaç kesitte takip ayırır.",
+        "Sağ brakiyosefalik ven ve perikardiyal reses asendan aort çevresinde flap ya da hematom taklidi yapabilir."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Yalancı lümendeki kısmi trombüs, açık ya da tam trombozlu lümene göre daha kötü uzun dönem prognoz ile ilişkilidir; rapora yazılması önemlidir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Asendan tutulumu soruyu belirler"
+    },
+    {
+     "type": "fold",
+     "title": "İntramural hematom ve penetran ülser",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "İntramural hematom: kontrastsız BT'de aort duvarında hilal şeklinde hiperdens (60-70 HU) kalınlaşma, intimal kalsifikasyon içe itilmiş, flap ve kontrast girişi yok. Bu yüzden kontrastsız faz şart.",
+        "Tedavi ve sınıflama diseksiyon gibi: asendan tutulumu varsa (tip A) çoğunlukla cerrahi.",
+        "Penetran aterosklerotik ülser: ateromlu aortta (çoğunlukla inen aort) kontrastın intimanın ötesine taşan krater görünümü; derinlik ve çap ilerleme riskini belirler."
+       ],
+       "refs": [
+        "esc24aort",
+        "accaort22"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kontrastsız faz olmadan kaçar"
+    },
+    {
+     "type": "fold",
+     "title": "AAA rüptürü",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Retroperitoneal hematom (çoğunlukla sol pararenal), aort duvarında devamsızlık, aktif kontrast kaçağı.",
+        "Yakın rüptür bulguları: kontrastsızda duvar trombüsü içinde hiperdens hilal işareti (crescent sign), aortun arka duvarının omurganın konturunu sarması (draped aorta).",
+        "Instabil hastada BT yapılmaz: yatak başı USG + damar cerrahisi."
+       ],
+       "refs": [
+        "esc24aort"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hiperdens hilal, draped aorta"
+    },
+    {
+     "type": "fold",
+     "title": "Travmatik aort yaralanması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "En sık isthmus (sol subklaviyan distali). Bulgular: intimal flap, psödoanevrizma, kontur düzensizliği, periaortik ve mediastinal hematom.",
+        "Derece: intimal yırtık (1), intramural hematom (2), psödoanevrizma (3), rüptür (4).",
+        "Ductus divertikülü (isthmusta düzgün kenarlı, geniş açılı çıkıntı) normal varyanttır; psödoanevrizma ile karıştırma."
+       ],
+       "refs": [
+        "atls10",
+        "esc24aort"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İsthmusa bak"
+    }
+   ]
+  },
+  {
+   "key": "mezenterik",
+   "title": "Akut mezenterik iskemi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Nedenler ve BT ayrımı",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-mezenterik.svg",
+       "title": "SMA emboli ve trombozu",
+       "caption": "Emboli SMA'da orijinden 3-10 cm uzakta, orta kolik çıkışının distalinde takılır ve proksimal jejunum korunur. Tromboz orijinde, aterom zemininde gelişir ve SMA alanının tamamını etkiler.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Neden",
+        "BT anjiyo",
+        "Barsak"
+       ],
+       "rows": [
+        [
+         "Arteriyel emboli (~%40-50)",
+         "SMA'da orijinden 3-10 cm uzakta yuvarlak dolum defekti; başka emboli (dalak, böbrek infarktı)",
+         "Proksimal jejunum korunur"
+        ],
+        [
+         "Arteriyel tromboz",
+         "Orijinde tıkanma, yoğun kalsifikasyon, kollateraller",
+         "SMA alanının tamamı"
+        ],
+        [
+         "Non-oklüzif (NOMI)",
+         "Damarlar açık ama dallar ince ve spastik (pruned tree)",
+         "Yama tarzı, sınır bölgeleri"
+        ],
+        [
+         "Mezenterik ven trombozu",
+         "Portal venöz fazda SMV'de dolum defekti",
+         "Duvar kalın, ödemli, mezenter ödemi"
+        ]
+       ],
+       "refs": [
+        "wsesami22"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Emboli distalde, tromboz orijinde"
+    },
+    {
+     "type": "fold",
+     "title": "Barsak bulguları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Erken: barsak duvarında tutulum azalması (kağıt ince duvar), duvar kalınlaşması (venöz ve reperfüzyonda).",
+        "Geç: pnömatozis intestinalis, portal ve mezenterik ven gazı, serbest hava, barsak dilatasyonu.",
+        "BT'nin duyarlılığı ~%93, özgüllüğü ~%95; şüphede kreatinin beklenmeden çok fazlı BTA (WSES 2022).",
+        "Laktat normal olabilir: normal laktat iskemiyi dışlamaz."
+       ],
+       "refs": [
+        "wsesami22"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Tek fazlı portal venöz BT'de SMA'daki küçük emboli ve erken duvar perfüzyon kaybı kaçabilir.",
+        "Pnömatozis her zaman iskemi değildir (KOAH, ilaç, iyi huylu pnömatozis); klinikle birleştir."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kağıt ince duvar, pnömatozis"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SMA embolisinin orta kolik çıkışının hemen distaline takılması, SMA'nın bu noktada daralması ve öne doğru açı yapmasıyla açıklanır; bu yüzden proksimal jejunum ve transvers kolon çoğunlukla korunur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Aort diseksiyonunda yalancı lümendeki 'örümcek ağı', medyanın yırtılmadan kalan liflerinden oluşur ve gerçek ile yalancı lümeni ayırmanın en güvenilir bulgusudur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Medyan arkuat ligament çölyak trunkusu ekspiryumda sıkıştırır; bu yüzden aynı hasta inspiryumda çekildiğinde darlık kaybolabilir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Çölyak T12, SMA L1, renal L1-L2, IMA L3, bifurkasyon L4.",
+      "Stanford A = asendan tutulum = acil cerrahi.",
+      "Gerçek lümen küçük ve parlak; gaga ve örümcek ağı yalancı lümende.",
+      "İntramural hematomu kontrastsız faz gösterir.",
+      "SMA emboli orijinden 3-10 cm uzakta; tromboz orijinde."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut aort sendromunda kontrastsız faz neden gerekir? İntramural hematomun hiperdens hilalini göstermek için.",
+      "SMA sendromu: aort-SMA açısı < 22°, mesafe < 8 mm; duodenumun 3. kısmı sıkışır.",
+      "Nutcracker fenomeni: sol renal venin aort ile SMA arasında sıkışması.",
+      "Yalancı lümeni gösteren bulgular: gaga işareti, örümcek ağı, büyük ve geç dolan lümen.",
+      "NOMI'nin BT anjiyo görünümü: açık ama ince ve spastik mezenterik dallar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Göğüs ağrısında aort diseksiyonu ön planda ise isteği 'akut aort sendromu protokolü: kontrastsız + EKG senkronize BTA göğüs-abdomen-pelvis' diye yaz.",
+      "Diseksiyon raporunda flapın hangi dallara uzandığını ve böbrek ile barsak perfüzyonunu sor; malperfüzyon tedaviyi değiştirir.",
+      "Muayeneyle orantısız karın ağrısı ve AF: mezenterik iskemi; kreatinini bekleme, çok fazlı BTA iste ve cerrahiyi erken çağır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: AF ve şiddetli karın ağrısı",
+     "text": "76 yaşında, antikoagülan kullanmayan AF'li kadın, 3 saattir şiddetli karın ağrısı; karın yumuşak, laktat 2,1 mmol/L. BTA'da SMA orijini açık, orijinden yaklaşık 6 cm uzakta SMA'da yuvarlak dolum defekti; ayrıca dalakta kama şeklinde infarkt. Jejunum duvarları normal, ileum ansları soluk tutuluyor.",
+     "question": "Tanı ve sonraki adım?",
+     "answer": "Akut SMA embolisi (orijinden uzak, başka organda emboli). Heparin başlanır ve hemen damar cerrahisi ve genel cerrahi ile revaskülarizasyon (endovasküler ya da açık) ve barsak canlılığı değerlendirilir. Normal laktat iskemiyi dışlamaz."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24aort",
+   "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+   "authors": "Mazzolai L, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3538-3700",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Peripheral-Artery-and-Aortic-Diseases"
+  },
+  {
+   "id": "accaort22",
+   "title": "2022 ACC/AHA Guideline for the diagnosis and management of aortic disease",
+   "authors": "Isselbacher EM, et al.",
+   "journal": "Circulation. 2022;146(24):e334-e482",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Isselbacher+2022+ACC+AHA+guideline+diagnosis+management+aortic+disease"
+  },
+  {
+   "id": "wsesami22",
+   "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+   "authors": "Bala M, et al.",
+   "journal": "World J Emerg Surg. 2022;17:54",
+   "year": 2022,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bala+acute+mesenteric+ischemia+updated+guidelines+World+Society+of+Emergency+Surgery+2022"
+  },
+  {
+   "id": "bae10",
+   "title": "Intravenous contrast medium administration and scan timing at CT: considerations and approaches",
+   "authors": "Bae KT.",
+   "journal": "Radiology. 2010;256(1):32-61",
+   "year": 2010,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bae+intravenous+contrast+medium+administration+scan+timing+CT+considerations+approaches"
+  },
+  {
+   "id": "atls10",
+   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
+   "authors": "American College of Surgeons",
+   "journal": "ACS, 2018",
+   "year": 2018,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  },
+  {
+   "id": "slicerdata",
+   "title": "3D Slicer örnek verileri (CTBrain, CTChest, CTACardio)",
+   "authors": "Slicer topluluğu",
+   "journal": "slicer.org",
+   "year": 2024,
+   "type": "dataset",
+   "license": "open-commercial",
+   "url": "https://slicer.readthedocs.io/en/latest/user_guide/modules/sampledata.html"
+  }
+ ]
+}

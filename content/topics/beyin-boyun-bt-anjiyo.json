@@ -1,0 +1,517 @@
+{
+ "id": "beyin-boyun-bt-anjiyo",
+ "title": "Beyin ve boyun BT anjiyo",
+ "chapter": "tomografi",
+ "version": 1,
+ "updatedAt": "2026-12-06",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Görüntü yorumunu radyoloji raporu ve kendi kurum protokolünle karşılaştır.",
+ "mainGuideline": "AHA/ASA 2026 akut iskemik inme, AHA 2023 SAK, derlemeler",
+ "summary": [
+  "BT anjiyo arkus aortadan vertekse kadar çekilir; okuma da aynı yolu izler: arkus, boyun, kafa tabanı, Willis, MCA dalları.",
+  "İnmede birinci soru LVO var mı: ICA terminal (T), M1, proksimal M2, baziler. İkinci soru kollateraller.",
+  "Boyunda diseksiyon (konik daralma, flap, intramural hematom) ve ileri darlık; kafa içinde anevrizma ve spot işareti aranır.",
+  "Kalın kesit MIP harita çıkarır, tanı ince kesitte konur."
+ ],
+ "sections": [
+  {
+   "key": "anatomi",
+   "title": "Arkus aortadan MCA'ya anatomi",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Yol haritası",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-arkus-mca.svg",
+       "title": "Arkus aortadan MCA'ya",
+       "caption": "Arkustan çıkan üç dal (brakiyosefalik trunkus, sol ortak karotis, sol subklaviyan), boyunda karotis bifurkasyonu, ICA'nın kafa tabanı ve sifon seyri, Willis poligonu ve MCA; arka dolaşım vertebral ve baziler arterle.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Arkus aorta: üç dalın orijini, darlık, plak, diseksiyon.",
+        "Ortak karotis arterler: sağda brakiyosefalik trunkustan, solda doğrudan arkustan.",
+        "Karotis bifurkasyonu (C3-C4, tiroid kıkırdak üst kenarı): ICA arkada-dışta, dalsız; ECA önde-içte, dallı.",
+        "Servikal ICA: kafa tabanına kadar dal vermez; diseksiyonun en sık yeri kafa tabanının hemen altı.",
+        "Petröz ve kavernöz ICA (sifon): kalsifikasyon burada yoğundur.",
+        "ICA terminali: ACA (A1) ve MCA'ya (M1) ayrılır; M1 lateralde Sylvian fissüre girer, bifurkasyon ya da trifurkasyonla M2'ye ayrılır.",
+        "Arka dolaşım: subklaviyandan vertebral arter (V1 orijin-C6, V2 transvers foramenler, V3 atlas çevresi, V4 dura içi), iki vertebral birleşip baziler arteri yapar, baziler tepe iki PCA'ya ayrılır."
+       ],
+       "ordered": true,
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Arkus, boyun, kafa tabanı, Willis"
+    },
+    {
+     "type": "fold",
+     "title": "Arkus varyasyonları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Varyasyon",
+        "Sıklık",
+        "Önemi"
+       ],
+       "rows": [
+        [
+         "Bovine arkus (sol CCA brakiyosefalik trunkustan)",
+         "%10-25",
+         "Kateterizasyonu etkiler; patoloji değil"
+        ],
+        [
+         "Sol vertebral arter arkustan",
+         "%3-6",
+         "Vertebral değerlendirmede gözden kaçmasın"
+        ],
+        [
+         "Aberan sağ subklaviyan (lusoria)",
+         "%0,5-1",
+         "Özofagusun arkasından geçer"
+        ]
+       ],
+       "refs": [
+        "radiopaedia"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Normal varyantları tanı"
+    },
+    {
+     "type": "fold",
+     "title": "Karotis ve ICA segmentleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Segment (Bouthillier)",
+        "Yer",
+        "Not"
+       ],
+       "rows": [
+        [
+         "C1 servikal",
+         "Bifurkasyondan kafa tabanına",
+         "Dalsız; diseksiyon ve aterosklerotik darlık"
+        ],
+        [
+         "C2 petröz",
+         "Karotis kanalında",
+         "Kafa tabanı kırığında yaralanabilir"
+        ],
+        [
+         "C3 laserum",
+         "Foramen laserum üstü",
+         ""
+        ],
+        [
+         "C4 kavernöz",
+         "Kavernöz sinüs içinde",
+         "Karotiko-kavernöz fistül"
+        ],
+        [
+         "C5 klinoid",
+         "Ön klinoid çıkıntı düzeyi",
+         ""
+        ],
+        [
+         "C6 oftalmik",
+         "Oftalmik arter çıkışı",
+         "Anevrizma için sık yer"
+        ],
+        [
+         "C7 komünikan",
+         "PComA'dan terminal bifurkasyona",
+         "PComA anevrizması: 3. sinir felci"
+        ]
+       ],
+       "refs": [
+        "radiopaedia"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Darlık NASCET yöntemiyle ölçülür: en dar lümen, darlığın distalindeki normal ICA çapıyla kıyaslanır. %50-69 orta, %70-99 ileri darlık; 'neredeyse tıkalı' (near-occlusion) ICA'da distal damar incelir ve hatalı olarak hafif darlık sanılabilir.",
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Dalsız ICA, dallı ECA"
+    },
+    {
+     "type": "fold",
+     "title": "Vertebrobaziler sistem",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Vertebral arterler çoğunlukla asimetriktir; tek taraflı hipoplazi (< 2-2,5 mm) normal varyanttır, tıkanmayla karıştırma.",
+        "PICA vertebral arterden (V4), AICA ve SCA baziler arterden çıkar.",
+        "Baziler tıkanma: ince kesitte baziler arterde kontrast yokluğu ya da tepe bölgesinde dolum defekti; klinik olarak bilinç bozukluğu, göz hareket bozuklukları, tetraparezi."
+       ],
+       "refs": [
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Asimetri çoğunlukla normaldir"
+    },
+    {
+     "type": "fold",
+     "title": "Willis poligonu ve LVO noktaları",
+     "blocks": [
+      {
+       "type": "image",
+       "src": "images/bt/bt-anjiyo-willis.svg",
+       "title": "Willis poligonu",
+       "caption": "ICA, A1, AComA, PComA ve P1'in oluşturduğu halka. Kırmızı halkalar trombektomi açısından aranan büyük damar tıkanıklığı noktalarıdır.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Tam poligon kişilerin yalnız yaklaşık yarısında görülür; hipoplazik A1 ya da PComA normal varyanttır.",
+        "Fetal PCA: PCA'nın ICA'dan (PComA yoluyla) beslenmesi; P1 incedir. Bu durumda ICA tıkanması PCA alanını da etkiler.",
+        "AComA, ICA tıkanmasında karşı taraftan kollateral akımı sağlar."
+       ],
+       "refs": [
+        "radiopaedia"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Varyasyon kuraldır"
+    }
+   ]
+  },
+  {
+   "key": "okuma",
+   "title": "Okuma sırası",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Adım adım",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kalitenin kontrolü: arkusta ve ICA'da yeterli kontrast var mı (venöz kontaminasyon az mı)?",
+        "Arkus ve orijinler: darlık, plak, diseksiyon, varyasyon.",
+        "Servikal karotis: bifurkasyonda plak ve darlık (NASCET), ICA boyunca diseksiyon.",
+        "Vertebral arterler: orijinden V4'e kadar iki taraf; hipoplazi mi tıkanma mı?",
+        "Kafa içi ön dolaşım: ICA-T, M1, M2 ve A1-A2; karşı tarafla kıyasla.",
+        "Kafa içi arka dolaşım: baziler arter boyunca ve tepesi, PCA'lar.",
+        "Kollateraller: tıkanmanın distalinde damarlar karşı tarafa göre ne kadar dolmuş?",
+        "Anevrizma: AComA, PComA, MCA bifurkasyonu, baziler tepe.",
+        "Görüntüdeki diğer her şey: akciğer apeksleri (nodül, pnömotoraks), tiroid, servikal omurga, yumuşak doku."
+       ],
+       "ordered": true,
+       "refs": [
+        "ais26",
+        "radyo"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Hızlı LVO taraması için koronal ve aksiyel 10-20 mm MIP'te iki MCA'yı yan yana kıyasla: tek taraflı 'kesik' damar ya da dal sayısının azalması LVO'dur. Sonra ince kesitte doğrula."
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Arkustan vertekse"
+    },
+    {
+     "type": "fold",
+     "title": "Kollateraller",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Kollateral dolaşım, tıkanmanın distalindeki pial damarların karşı tarafa göre dolumuna göre değerlendirilir. İyi kollateral daha küçük iskemik çekirdek ve trombektomiden daha fazla yarar ile ilişkilidir. Çok fazlı (multiphase) BTA, tek fazda geç dolan kollateralleri de gösterir.",
+       "refs": [
+        "mcta15"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İyi kollateral, küçük çekirdek"
+    }
+   ]
+  },
+  {
+   "key": "lvo",
+   "title": "İnme ve büyük damar tıkanıklığı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LVO tanımı (trombektomi açısından): ICA, ICA-T, M1, seçilmiş hastada proksimal M2, baziler arter.",
+      "Tandem lezyon: servikal ICA tıkanıklığı ya da diseksiyonu + intrakraniyal tıkanma; girişim planını değiştirir.",
+      "BT perfüzyon (seçilmiş hastada): iskemik çekirdek (rCBF < %30) ve hipoperfüze doku (Tmax > 6 sn); uyumsuzluk kurtarılabilir dokuyu gösterir.",
+      "BT anjiyo için kreatinin beklenmez; kontrast nefropatisi riski, gecikmenin zararından çok küçüktür."
+     ],
+     "refs": [
+      "ais26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "M1'in proksimal kısmı açık, distali tıkalıysa koronal MIP'te kaçabilir; Sylvian fissür boyunca dal sayısını karşı tarafla kıyasla.",
+      "ICA'nın kafa tabanında kontrastsız görünmesi her zaman tıkanma değildir: distal tıkanmaya bağlı yavaş akım (pseudo-occlusion) olabilir; geç faz görüntü ayırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diseksiyon",
+   "title": "Servikal arter diseksiyonu",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bulgular: konik ya da alev şeklinde daralma (flame), ipe benzer uzun segment darlık (string sign), intimal flap, çift lümen, damar duvarında hilal şeklinde intramural hematom, psödoanevrizma.",
+      "ICA diseksiyonu: bifurkasyonun 2-3 cm distalinde başlar, kafa tabanına uzanır; Horner sendromu ve boyun ağrısı.",
+      "Vertebral diseksiyonu: çoğunlukla V3 (atlas çevresi); ense ağrısı ve arka dolaşım inmesi.",
+      "Ateroskleroz bifurkasyonda ve kalsifikasyonla; diseksiyon ise kalsifikasyonsuz, düzgün konik daralmadır."
+     ],
+     "refs": [
+      "radiopaedia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Kanama, anevrizma ve venöz yapılar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Spot işareti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "İntraserebral hematom içinde BT anjiyoda görülen kontrast odağı (spot sign), aktif kanamayı ve hematom büyümesi riskini gösterir; kan basıncı ve antikoagülan geri dönüşümünü hızlandırmak için bir uyarıdır.",
+       "refs": [
+        "spotsign"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hematom içinde kontrast"
+    },
+    {
+     "type": "fold",
+     "title": "SAK'ta anevrizma",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "SAK saptanan hastada BT anjiyo anevrizmayı çoğunlukla gösterir (3 mm'den büyüklerde duyarlılık yüksek); negatifse ve kan dağılımı anevrizmal SAK'a uyuyorsa DSA yapılır. Kanamanın en yoğun olduğu yer çoğu zaman anevrizmanın yerini gösterir: interhemisferik fissür (AComA), Sylvian fissür (MCA), interpedinküler (baziler tepe).",
+       "refs": [
+        "sah23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kanın yeri anevrizmayı gösterir"
+    },
+    {
+     "type": "fold",
+     "title": "Venöz sinüs trombozu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Kontrastsız BT'de sinüs içinde hiperdens trombüs (yoğun delta, kordon işareti); BT venografide süperior sagital sinüste kontrast içinde üçgen dolum defekti (boş delta işareti). Venöz infarkt arteriyel alana uymaz ve sıklıkla kanamalıdır.",
+       "refs": [
+        "radyo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Boş delta"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bovine arkus adı yanıltıcıdır: sığırların arkus anatomisi aslında tek bir brakiyosefalik gövdeden bütün dalların çıkmasıdır; insandaki varyasyona pek benzemez."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Willis poligonu klasik 'tam halka' biçiminde insanların yalnızca yaklaşık yarısında bulunur; geri kalanında en az bir segment hipoplazik ya da yoktur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ICA'nın boyundaki bölümünün hiç dal vermemesi, BT anjiyoda ICA ile ECA'yı ayırmanın en güvenilir yoludur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Arkus: brakiyosefalik trunkus, sol CCA, sol subklaviyan.",
+      "Bifurkasyon C3-C4; ICA dalsız, ECA dallı.",
+      "LVO noktaları: ICA-T, M1, proksimal M2, baziler.",
+      "Diseksiyon: konik daralma, flap, intramural hematom.",
+      "Kreatinin BTA için beklenmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Bovine arkus nedir? Sol ortak karotis arterin brakiyosefalik trunkusla ortak gövdeden çıkması; normal varyant.",
+      "Boyunda dal vermeyen arter: servikal ICA.",
+      "Karotis darlığı hangi yöntemle ölçülür? NASCET: en dar lümen / distal normal ICA çapı.",
+      "Spot işareti neyi öngörür? Hematom büyümesi ve kötü sonuç.",
+      "Boş delta işareti: kontrastlı BT'de süperior sagital sinüs trombozu."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnme kodunda BTA'yı arkustan vertekse iste; yalnız kafa içi çekim tandem lezyonu ve diseksiyonu kaçırır.",
+      "BTA görüntüsünü kendin aç: koronal MIP'te iki MCA'yı kıyaslamak 1 dakika sürer ve trombektomi merkezine sevki hızlandırır.",
+      "Genç inmede ve boyun travması sonrası nörolojik bulguda diseksiyonu ara: ICA'yı kafa tabanına kadar takip et.",
+      "BTA'da akciğer apekslerine bak: pnömotoraks, kitle ve tiroid nodülü burada rastlantısal görülür."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: sol hemiparezi ve boyun ağrısı",
+     "text": "39 yaşında erkek, spor salonunda boynunu zorladıktan sonra sağda Horner sendromu ve 2 saat sonra sol hemiparezi. Kontrastsız BT normal. BTA'da sağ ICA bifurkasyonun 2 cm distalinden başlayıp kafa tabanına uzanan konik daralma ve sağ M1 tıkanıklığı.",
+     "question": "Tanı nedir ve bu bilgi tedaviyi nasıl etkiler?",
+     "answer": "Sağ ICA diseksiyonu ile tandem M1 tıkanıklığı. Uygunsa trombolitik verilebilir; trombektomi planı tandem lezyona göre (servikal lezyondan geçiş) yapılır. Bu yüzden BTA boyun dahil çekilmelidir."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ais26",
+   "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA)",
+   "authors": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 26 Ocak 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000513"
+  },
+  {
+   "id": "sah23",
+   "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA)",
+   "authors": "Hoh BL, et al.",
+   "journal": "Stroke. 2023;54(7):e314-e370",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37212182/"
+  },
+  {
+   "id": "aspects00",
+   "title": "Validity and reliability of a quantitative computed tomography score in predicting outcome of hyperacute stroke before thrombolytic therapy (ASPECTS)",
+   "authors": "Barber PA, Demchuk AM, Zhang J, Buchan AM.",
+   "journal": "Lancet. 2000;355(9216):1670-1674",
+   "year": 2000,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barber+Demchuk+validity+reliability+quantitative+computed+tomography+score+hyperacute+stroke+ASPECTS"
+  },
+  {
+   "id": "mcta15",
+   "title": "Multiphase CT angiography: a new tool for the imaging triage of patients with acute ischemic stroke",
+   "authors": "Menon BK, et al.",
+   "journal": "Radiology. 2015;275(2):510-520",
+   "year": 2015,
+   "type": "study",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Menon+multiphase+CT+angiography+imaging+triage+acute+ischemic+stroke"
+  },
+  {
+   "id": "spotsign",
+   "title": "Prediction of haematoma growth and outcome in patients with intracerebral haemorrhage using the CT-angiography spot sign (PREDICT)",
+   "authors": "Demchuk AM, et al.",
+   "journal": "Lancet Neurol. 2012;11(4):307-314",
+   "year": 2012,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Demchuk+PREDICT+CT+angiography+spot+sign+haematoma+growth"
+  },
+  {
+   "id": "radyo",
+   "title": "Systematic approach to chest radiograph and head CT interpretation for emergency physicians (derlemeler)",
+   "authors": "Perron AD, et al. / Mattu A.",
+   "journal": "Am J Emerg Med / Emerg Med Clin North Am",
+   "year": 2017,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=emergency+physician+interpretation+head+CT+chest+radiograph+systematic+approach"
+  },
+  {
+   "id": "radiopaedia",
+   "title": "Radiopaedia.org (vaka ve makale arşivi)",
+   "authors": "Radiopaedia topluluğu",
+   "journal": "radiopaedia.org",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://radiopaedia.org/"
+  }
+ ]
+}

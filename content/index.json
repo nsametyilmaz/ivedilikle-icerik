@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 48,
+ "contentVersion": 49,
  "updatedAt": "2026-12-06",
  "chapters": [
   {
@@ -190,6 +190,13 @@
    "no": 27,
    "title": "Hastane öncesi, afet, yönetim",
    "mainSources": "Triyaj sistemleri, çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu), KBRN, ateşli silah yaralanması, hasta güvenliği ve transfer, adli rapor ve olgular, aydınlatılmış onam ve tıbbi hukuk, ölüm belgesi ve beyin ölümü, acil serviste kalabalık",
+   "kind": "topic"
+  },
+  {
+   "id": "tomografi",
+   "no": 28,
+   "title": "Tomografi",
+   "mainSources": "ACR, ESC, AHA/ASA, WSES, Radiopaedia (bağlantı)",
    "kind": "topic"
   },
   {
@@ -4891,9 +4898,117 @@
    "updatedAt": "2026-12-05",
    "minutes": 15,
    "summary": "Hiperkalemide EKG değişikliği varsa veya K ≥ 6,5 ise önce kalsiyum: miyokardı korur, potasyumu düşürmez."
+  },
+  {
+   "id": "abdomen-bt-yorumlama",
+   "title": "Abdomen BT yorumlama",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 22,
+   "summary": "Akut karında çoğu soru portal venöz fazda intravenöz kontrastlı BT ile cevaplanır; oral kontrast genellikle gerekmez.",
+   "kind": "topic"
+  },
+  {
+   "id": "aort-mezenterik-bt-anjiyo",
+   "title": "Aort ve mezenterik BT anjiyo",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 26,
+   "summary": "Akut aort sendromu şüphesinde kontrastsız + arteriyel faz, EKG senkronize BT anjiyo göğüs-abdomen-pelvis çekilir.",
+   "kind": "topic"
+  },
+  {
+   "id": "beyin-boyun-bt-anjiyo",
+   "title": "Beyin ve boyun BT anjiyo",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 26,
+   "summary": "BT anjiyo arkus aortadan vertekse kadar çekilir; okuma da aynı yolu izler: arkus, boyun, kafa tabanı, Willis, MCA dalları.",
+   "kind": "topic"
+  },
+  {
+   "id": "beyin-bt-yorumlama",
+   "title": "Beyin BT yorumlama",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 22,
+   "summary": "Kontrastsız beyin BT acil serviste kanama, kitle etkisi, hidrosefali, kırık ve erken iskemi için ilk tetkiktir.",
+   "kind": "topic"
+  },
+  {
+   "id": "bt-temelleri",
+   "title": "BT temelleri: HU, pencere, kontrast fazları",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 16,
+   "summary": "BT, dokuları X ışını zayıflatmalarına göre Hounsfield birimiyle (HU) gösterir: su 0, hava −1000, kemik +700 üstü.",
+   "kind": "topic"
+  },
+  {
+   "id": "toraks-bt-yorumlama",
+   "title": "Toraks BT yorumlama",
+   "chapter": "tomografi",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-06",
+   "minutes": 22,
+   "summary": "Toraks BT en az iki pencerede okunur: akciğer (−600/1500) ve mediasten (40/400); kemik ayrıca.",
+   "kind": "topic"
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-06-aort-mezenterik-bt-anjiyo-v1",
+   "date": "2026-12-06",
+   "topicId": "aort-mezenterik-bt-anjiyo",
+   "title": "Aort ve mezenterik BT anjiyo eklendi",
+   "note": "Yeni: Aort ve mezenterik BT anjiyo (çölyak trunkus, SMA, IMA damar haritası, diseksiyon, intramural hematom, AAA rüptürü, travma, mezenterik iskemi); 3 şema + 1 gerçek görüntü."
+  },
+  {
+   "id": "2026-12-06-beyin-boyun-bt-anjiyo-v1",
+   "date": "2026-12-06",
+   "topicId": "beyin-boyun-bt-anjiyo",
+   "title": "Beyin ve boyun BT anjiyo eklendi",
+   "note": "Yeni: Beyin ve boyun BT anjiyo (arkus aortadan MCA'ya damar haritası, Willis poligonu, LVO, diseksiyon, spot işareti, venöz); 2 şema."
+  },
+  {
+   "id": "2026-12-06-abdomen-bt-yorumlama-v1",
+   "date": "2026-12-06",
+   "topicId": "abdomen-bt-yorumlama",
+   "title": "Abdomen BT yorumlama eklendi",
+   "note": "Yeni: Abdomen BT yorumlama (protokol, organ, barsak, serbest hava, damar, sık acil tanılar, travma); 2 gerçek görüntü."
+  },
+  {
+   "id": "2026-12-06-toraks-bt-yorumlama-v1",
+   "date": "2026-12-06",
+   "topicId": "toraks-bt-yorumlama",
+   "title": "Toraks BT yorumlama eklendi",
+   "note": "Yeni: Toraks BT yorumlama (protokol, akciğer-mediasten-plevra okuma, BTPA, travma); 3 görsel."
+  },
+  {
+   "id": "2026-12-06-beyin-bt-yorumlama-v1",
+   "date": "2026-12-06",
+   "topicId": "beyin-bt-yorumlama",
+   "title": "Beyin BT yorumlama eklendi",
+   "note": "Yeni: Beyin BT yorumlama (kan, sisterna, beyin, ventrikül, kemik; erken iskemi, ASPECTS hesaplayıcı, travma); 4 görsel."
+  },
+  {
+   "id": "2026-12-06-bt-temelleri-v1",
+   "date": "2026-12-06",
+   "topicId": "bt-temelleri",
+   "title": "BT temelleri: HU, pencere, kontrast fazları eklendi",
+   "note": "Yeni Tomografi bölümünün ilk konusu: HU, pencere, kontrast fazları, artefakt ve kontrast güvenliği; 6 görsel."
+  },
   {
    "id": "2026-12-06-subaraknoid-kanama-v2",
    "date": "2026-12-06",
