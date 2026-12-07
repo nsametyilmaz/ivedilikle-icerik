@@ -1,6 +1,8 @@
 /* İvedilikle arayüzü. İçerik Android köprüsünden (window.Android) okunur; tarayıcıda test için ../content'ten okur. */
 (function () {
 'use strict';
+// 1.8.0 logo: entübasyon tüpünden İ + Urbanist 600 "vedilikle" (araclar/logo/ üretir)
+const LOGOTYPE = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -4 975 206" class="ltype" role="img" aria-label="İvedilikle"><g transform="translate(16,196) scale(1.0) translate(0,-196)"><g transform="translate(0,196) skewX(-10) translate(0,-196)"><g stroke="currentColor" stroke-linecap="round" fill="none"><path d="M-22,92 H0" stroke-width="7"/><path d="M-36,116 H-4" stroke-width="7"/><path d="M-22,140 H-2" stroke-width="7"/></g><path d="M11.3,120.6 L10.3,121.6 L9.5,122.6 L8.7,123.7 L8.0,124.7 L7.3,125.7 L6.7,126.7 L6.2,127.8 L5.6,128.8 L5.1,129.8 L4.7,130.8 L4.3,131.9 L3.9,132.9 L3.5,133.9 L3.2,134.9 L2.9,136.0 L2.7,137.0 L2.4,138.0 L2.2,139.0 L2.1,140.0 L2.0,141.1 L1.9,142.1 L1.8,143.1 L1.8,144.1 L1.9,145.1 L1.9,146.0 L2.0,147.0 L2.1,148.0 L2.3,149.0 L2.4,149.9 L2.6,150.9 L2.9,151.8 L3.2,152.7 L3.5,153.7 L3.8,154.6 L4.2,155.5 L4.6,156.4 L5.0,157.3 L5.5,158.1 L5.9,159.0 L6.4,159.8 L7.0,160.7 L7.5,161.5 L8.1,162.3 L8.7,163.1 L9.4,163.9 L10.0,164.7 L10.7,165.4 L11.4,166.2 L12.2,166.9 L12.9,167.6 L13.7,168.3 L14.5,169.0 L15.3,169.7 L16.2,170.3 L17.1,170.9 L18.0,171.6 L18.9,172.1 L19.9,172.7 L20.9,173.2 L22.1,173.7 L51.2,162.0 L51.8,161.0 L52.3,160.2 L52.7,159.3 L53.1,158.5 L53.5,157.7 L53.9,156.9 L54.2,156.1 L54.6,155.3 L54.9,154.5 L55.2,153.8 L55.5,153.0 L55.7,152.3 L56.0,151.6 L56.2,150.8 L56.4,150.1 L56.6,149.4 L56.8,148.7 L57.0,148.0 L57.1,147.3 L57.3,146.6 L57.4,146.0 L57.5,145.3 L57.6,144.6 L57.6,144.0 L57.7,143.3 L57.7,142.6 L57.7,142.0 L57.6,141.3 L57.6,140.7 L57.5,140.0 L57.4,139.4 L57.3,138.7 L57.2,138.1 L57.0,137.4 L56.8,136.8 L56.6,136.1 L56.3,135.5 L56.1,134.8 L55.8,134.2 L55.4,133.5 L55.1,132.9 L54.7,132.2 L54.3,131.6 L53.9,130.9 L53.5,130.2 L53.0,129.5 L52.5,128.9 L52.0,128.2 L51.4,127.5 L50.8,126.8 L50.2,126.1 L49.6,125.4 L48.9,124.6 L48.2,123.9 L47.5,123.2 L46.7,122.4 L45.9,121.7 L45.1,120.9 L44.1,120.1 L43.1,119.3 Z" fill="#E10600" fill-opacity=".30" stroke="#E10600" stroke-width="2.4"/><path d="M17.2,59.3 L17.0,60.4 L16.8,61.6 L16.6,62.7 L16.4,63.8 L16.2,65.0 L16.0,66.1 L15.8,67.2 L15.7,68.3 L15.5,69.4 L15.3,70.6 L15.2,71.7 L15.0,72.8 L14.8,73.9 L14.7,75.0 L14.5,76.1 L14.4,77.2 L14.3,78.3 L14.1,79.4 L14.0,80.5 L13.9,81.6 L13.7,82.6 L13.6,83.7 L13.5,84.8 L13.4,85.9 L13.3,86.9 L13.2,88.0 L13.1,89.1 L13.0,90.1 L12.9,91.2 L12.8,92.2 L12.7,93.3 L12.7,94.3 L12.6,95.4 L12.5,96.4 L12.5,97.5 L12.4,98.5 L12.4,99.5 L12.3,100.6 L12.3,101.6 L12.2,102.6 L12.2,103.6 L12.1,104.7 L12.1,105.7 L12.1,106.7 L12.1,107.7 L12.1,108.7 L12.0,109.7 L12.0,110.7 L12.0,111.7 L12.0,112.7 L12.0,113.7 L12.0,114.7 L12.1,115.7 L12.1,116.7 L12.1,117.6 L12.1,118.6 L12.2,119.6 L12.2,120.6 L12.2,121.5 L12.3,122.5 L12.3,123.5 L12.4,124.4 L12.4,125.4 L12.5,126.3 L12.6,127.3 L12.6,128.2 L12.7,129.2 L12.8,130.1 L12.9,131.1 L13.0,132.0 L13.1,132.9 L13.2,133.9 L13.3,134.8 L13.4,135.7 L13.5,136.6 L13.6,137.6 L13.7,138.5 L13.9,139.4 L14.0,140.3 L14.1,141.2 L14.3,142.1 L14.4,143.0 L14.6,143.9 L14.7,144.8 L14.9,145.7 L15.0,146.6 L15.2,147.5 L15.4,148.4 L15.5,149.2 L15.7,150.1 L15.9,151.0 L16.1,151.9 L16.3,152.7 L16.5,153.6 L16.7,154.4 L16.9,155.3 L17.1,156.2 L17.3,157.0 L17.6,157.9 L17.8,158.7 L18.0,159.6 L18.3,160.4 L18.5,161.2 L18.8,162.1 L19.0,162.9 L19.3,163.7 L19.5,164.6 L19.8,165.4 L20.1,166.2 L20.3,167.0 L20.6,167.8 L20.9,168.6 L21.2,169.4 L21.5,170.2 L21.8,171.0 L22.1,171.8 L22.4,172.6 L22.7,173.4 L23.0,174.2 L23.4,175.0 L23.7,175.8 L24.0,176.5 L24.4,177.3 L24.7,178.1 L63.6,184.5 L63.2,184.0 L62.8,183.5 L62.4,183.1 L62.1,182.6 L61.7,182.1 L61.4,181.6 L61.0,181.1 L60.6,180.7 L60.3,180.2 L59.9,179.7 L59.6,179.2 L59.3,178.7 L58.9,178.2 L58.6,177.7 L58.3,177.2 L57.9,176.7 L57.6,176.1 L57.3,175.6 L57.0,175.1 L56.7,174.6 L56.3,174.1 L56.0,173.5 L55.7,173.0 L55.4,172.5 L55.1,171.9 L54.8,171.4 L54.5,170.8 L54.3,170.3 L54.0,169.7 L53.7,169.2 L53.4,168.6 L53.1,168.1 L52.9,167.5 L52.6,166.9 L52.3,166.3 L52.1,165.8 L51.8,165.2 L51.5,164.6 L51.3,164.0 L51.0,163.4 L50.8,162.8 L50.6,162.2 L50.3,161.6 L50.1,161.0 L49.8,160.4 L49.6,159.8 L49.4,159.2 L49.2,158.6 L48.9,157.9 L48.7,157.3 L48.5,156.7 L48.3,156.0 L48.1,155.4 L47.9,154.8 L47.7,154.1 L47.5,153.5 L47.3,152.8 L47.1,152.1 L46.9,151.5 L46.7,150.8 L46.6,150.2 L46.4,149.5 L46.2,148.8 L46.0,148.1 L45.9,147.4 L45.7,146.7 L45.5,146.1 L45.4,145.4 L45.2,144.7 L45.1,144.0 L44.9,143.3 L44.8,142.5 L44.7,141.8 L44.5,141.1 L44.4,140.4 L44.3,139.7 L44.1,138.9 L44.0,138.2 L43.9,137.5 L43.8,136.7 L43.7,136.0 L43.6,135.2 L43.5,134.5 L43.4,133.7 L43.3,132.9 L43.2,132.2 L43.1,131.4 L43.0,130.6 L42.9,129.8 L42.8,129.1 L42.8,128.3 L42.7,127.5 L42.6,126.7 L42.6,125.9 L42.5,125.1 L42.4,124.3 L42.4,123.5 L42.3,122.7 L42.3,121.9 L42.2,121.0 L42.2,120.2 L42.2,119.4 L42.1,118.5 L42.1,117.7 L42.1,116.9 L42.1,116.0 L42.1,115.2 L42.0,114.3 L42.0,113.5 L42.0,112.6 L42.0,111.7 L42.0,110.9 L42.0,110.0 L42.1,109.1 L42.1,108.2 L42.1,107.4 L42.1,106.5 L42.1,105.6 L42.2,104.7 L42.2,103.8 L42.2,102.9 L42.3,102.0 L42.3,101.1 L42.4,100.2 L42.4,99.2 L42.5,98.3 L42.5,97.4 L42.6,96.5 L42.7,95.5 L42.7,94.6 L42.8,93.6 L42.9,92.7 L43.0,91.7 L43.1,90.8 L43.2,89.8 L43.2,88.9 L43.3,87.9 L43.5,86.9 L43.6,86.0 L43.7,85.0 L43.8,84.0 L43.9,83.0 L44.0,82.0 L44.2,81.0 L44.3,80.0 L44.4,79.0 L44.6,78.0 L44.7,77.0 L44.8,76.0 L45.0,75.0 L45.1,74.0 L45.3,73.0 L45.5,71.9 L45.6,70.9 L45.8,69.9 L46.0,68.8 L46.2,67.8 L46.3,66.7 L46.5,65.7 L46.7,64.6 Z" fill="#E10600"/><path d="M13.7,82.6 L25.7,84.0" stroke="#fff" stroke-width="2.2"/><path d="M12.7,93.3 L24.7,94.2" stroke="#fff" stroke-width="2.2"/><path d="M12.2,103.6 L24.2,104.1" stroke="#fff" stroke-width="2.2"/><path d="M12.0,114.7 L24.0,114.5" stroke="#fff" stroke-width="2.2"/><path d="M12.4,125.4 L31.6,124.2" stroke="#fff" stroke-width="2.2"/><ellipse cx="44.0" cy="187.3" rx="4.2" ry="2.6" transform="rotate(56.7 44.0 187.3)" fill="#fff"/><path d="M17,30 H47 V50 H17 Z" fill="#E10600"/><path d="M20,56 H44 L43.5,66 H20.5 Z" fill="#E10600"/><rect x="11" y="49" width="42" height="8" rx="4" fill="#E10600"/><path d="M40,90 C58,88 62,72 60,52 C59,34 53,22 44,19" fill="none" stroke="#E10600" stroke-width="2.6" stroke-linecap="round"/><g transform="rotate(-55 32 10)"><ellipse cx="32" cy="10" rx="10" ry="13" fill="currentColor"/><rect x="29" y="22" width="6" height="6" rx="1" fill="currentColor"/></g></g></g><g transform="translate(0,196) skewX(-10) translate(0,-196)"><text x="68" y="196" font-family="Urbanist" font-weight="600" font-size="233.1" letter-spacing="-1" fill="currentColor">vedilikle</text></g></svg>';
 
 // ---------- köprü ----------
 const A = window.Android || (function () {
@@ -71,7 +73,7 @@ const S = {
 function loadIndex() {
   _calcCount = null;
   S.index = JSON.parse(A.read('index.json'));
-  S.topics = {}; S.searchIdx = null; S.allImgs = null;
+  S.topics = {}; S.searchIdx = null; S.allImgs = null; S.changes = null;
   try { S.unread = new Set(JSON.parse(A.unread())); } catch (e) { S.unread = new Set(); }
 }
 function meta(id) { return S.index.topics.find((t) => t.id === id); }
@@ -113,7 +115,7 @@ function applyTheme() {
 // ---------- gezinme ----------
 const cur = () => S.stack[S.stack.length - 1];
 function go(view) { saveScroll(); S.stack.push(view); render(true); }
-function tab(v) { saveScroll(); if (v !== 'updates') S.seenNew = null; S.stack = [{ v }]; render(true); }
+function tab(v) { saveScroll(); if (v !== 'updates') S.seenNew = null; S.stack = v === 'updates' ? [{ v: 'home' }, { v: 'updates' }] : [{ v }]; render(true); }
 function back() { if (S.stack.length <= 1) return false; saveScroll(); S.stack.pop(); render(false); return true; }
 function openTopic(id, page, block, q) {
   clearUnread(id);
@@ -144,6 +146,7 @@ function refreshBanner() { const el = $('#updbanner'); if (el) el.outerHTML = up
 function header(title, sub) {
   return '<div class="top"><h1>' + title + (sub ? '<span class="sub">' + esc(sub) + '</span>' : '') + '</h1>' +
     '<button class="icon" data-act="search" aria-label="Ara">' + icon('search') + '</button>' +
+    '<button class="icon bell" data-act="updates" aria-label="Bildirimler">' + icon('bell') + (S.unread.size ? '<span class="badge">' + S.unread.size + '</span>' : '') + '</button>' +
     '<button class="icon" data-act="settings" aria-label="Ayarlar">' + icon('gear') + '</button></div>';
 }
 function bar(title, extra) {
@@ -160,8 +163,8 @@ function topicRow(m) {
 }
 
 function homeHeader() {
-  return '<div class="top mast"><h1 class="brand"><img src="logo.svg" alt=""><span class="wordmark">İvedilikle</span></h1><span class="nsy" aria-hidden="true">NSY</span>' +
-    '<button class="icon" data-act="search" aria-label="Ara">' + icon('search') + '</button>' +
+  return '<div class="top mast"><h1 class="brand">' + LOGOTYPE + '</h1><span class="nsy" aria-hidden="true">NSY</span>' +
+    '<button class="icon bell" data-act="updates" aria-label="Bildirimler">' + icon('bell') + (S.unread.size ? '<span class="badge">' + S.unread.size + '</span>' : '') + '</button>' +
     '<button class="icon" data-act="settings" aria-label="Ayarlar">' + icon('gear') + '</button></div>';
 }
 // Günün seçkisi: tarih + "başka" sayacıyla konu ve kutu seçer (her gün değişir, aynı gün sabit kalır)
@@ -190,6 +193,26 @@ function examCard() {
     '<div class="card hq"><div class="small muted">Günün sorusu · ' + esc(p.m.title) + '</div><div class="qq">' + rich(q, '') + '</div>' +
     '<button class="btn tonal full" data-reveal>Cevabı göster</button><div class="qa" style="display:none"><div>' + rich(cloze ? a : p.text, '') + '</div>' +
     '<button class="btn ghost" data-goto="' + esc(p.m.id) + '" data-page="' + p.page + '" data-block="' + p.bi + '">Konuda aç ›</button></div></div>';
+}
+// Konulardaki "Ne değişti" kutuları: tüm konulardan derlenir, ana sayfada her gün biri (Başka ↻ ile sıradaki)
+function allChanges() {
+  if (S.changes) return S.changes;
+  const out = [];
+  S.index.topics.forEach((m) => {
+    if (!ready(m)) return; const t = topic(m.id); if (!t) return;
+    eachBlock(t, (b, id, sec, si) => { if (b.type === 'change') out.push({ b, m, page: pageOf(t, si), bi: id }); });
+  });
+  out.sort((x, y) => String(y.b.date || '').localeCompare(String(x.b.date || '')));
+  return (S.changes = out);
+}
+function changeCard() {
+  const L = S.changes || []; if (!L.length) return '';
+  const p = L[((dayNo() % L.length) + pref('off_change', 0)) % L.length], b = p.b;
+  return '<div class="sech"><span>Ne değişti</span><i></i><button class="btn ghost" data-act="more" data-k="change">Başka ↻</button></div>' +
+    '<div class="card tap hchg" data-goto="' + esc(p.m.id) + '" data-page="' + p.page + '" data-block="' + p.bi + '">' +
+    '<div class="small muted">' + esc(p.m.title) + (b.date ? ' · ' + esc(b.date) : '') + '</div>' +
+    '<div class="chg"><div class="old"><div class="k">Eski</div>' + rich(b.old, '') + '</div><div class="nw"><div class="k">Yeni</div>' + rich(b.new, '') + '</div></div>' +
+    '<div class="small" style="color:var(--primary);font-weight:600">Konuda aç ›</div></div>';
 }
 function interestingCard() {
   const p = dailyPick('interesting'); if (!p) return '';
@@ -230,7 +253,7 @@ function vHome() {
     }
   }
   h += taptazeStrip();
-  h += examCard();
+  h += '<div id="chgbox">' + (S.changes ? changeCard() : '') + '</div>';
   h += interestingCard();
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
@@ -316,7 +339,7 @@ function vUpdates() {
   // Sekmeye girmek tüm yenilikleri okundu sayar; bu ziyarette "YENİ" etiketleri yine görünür.
   if (S.unread.size) { S.seenNew = new Set(S.unread); S.unread = new Set(); A.setUnread('[]'); }
   const fresh = S.seenNew || new Set();
-  let h = header('Güncellenenler', syncText()) + updateBanner();
+  let h = bar('Bildirimler') + '<div class="small muted" style="padding:0 20px 6px">' + esc(syncText()) + '</div>' + updateBanner();
   h += '<div style="display:flex;align-items:center;gap:12px;margin:4px 16px 8px"><button class="btn tonal" data-act="sync" ' + (S.syncing ? 'disabled' : '') + '>' + (S.syncing ? 'Kontrol ediliyor…' : 'Şimdi kontrol et') + '</button><span class="small">' + esc(S.syncMsg) + '</span></div>';
   const cleared = new Set(pref('clearedLog', []));
   const list = S.index.changelog.filter((c) => !cleared.has(c.id)).sort((a, b) => (a.date < b.date ? 1 : -1));
@@ -587,7 +610,7 @@ function allImages() {
   return (S.allImgs = out);
 }
 function vGalleryAll() {
-  return bar('Galeri') + '<div class="searchbox">' + icon('search') + '<input id="gq" type="text" enterkeyhint="search" autocomplete="off" placeholder="Görsellerde ara: EF, B çizgisi, FAST…" value="' + esc(S.gq || '') + '">' +
+  return (S.stack.length > 1 ? bar('Galeri') : header('Galeri')) + '<div class="searchbox">' + icon('search') + '<input id="gq" type="text" enterkeyhint="search" autocomplete="off" placeholder="Görsellerde ara: EF, B çizgisi, FAST…" value="' + esc(S.gq || '') + '">' +
     '<button class="icon" data-act="cleargq" style="width:36px;height:36px' + (S.gq ? '' : ';display:none') + '">' + icon('close') + '</button></div><div id="gres"></div>';
 }
 function renderGallery() {
@@ -788,6 +811,7 @@ function render(fresh) {
     const q = $('#gq');
     q.addEventListener('input', () => { S.gq = q.value; renderGallery(); });
   }
+  if (c.v === 'home' && !S.changes) setTimeout(() => { allChanges(); const el = $('#chgbox'); if (el) el.innerHTML = changeCard(); }, 250);
   if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; }, 400);
   if (c.v === 'search') {
     renderResults();
@@ -810,9 +834,10 @@ function render(fresh) {
 }
 function renderTabs() {
   const root = S.stack[0].v;
-  const T = [['home', 'Ana sayfa', 'home'], ['topics', 'Konular', 'book'], ['drugs', 'İlaçlar', 'pill'], ['calcs', 'Hesapla', 'calc'], ['updates', 'Güncel', 'bell']];
+  const T = [['home', 'Ana sayfa', 'home'], ['topics', 'Konular', 'book'], ['drugs', 'İlaçlar', 'pill'], ['calcs', 'Hesapla', 'calc'], ['gallery', 'Galeri', 'image']];
   $('#tabs').innerHTML = T.map(([v, l, ic]) => '<button data-tab="' + v + '" class="' + (root === v ? 'on' : '') + '"><span class="ic">' + icon(ic) + '</span>' + l +
-    (v === 'updates' && S.unread.size ? '<span class="badge">' + S.unread.size + '</span>' : '') + '</button>').join('');
+    '</button>').join('');
+  const bl = $('.bell'); if (bl) { const n = S.unread.size, bd = bl.querySelector('.badge'); if (n && !bd) bl.insertAdjacentHTML('beforeend', '<span class="badge">' + n + '</span>'); else if (bd) { if (n) bd.textContent = n; else bd.remove(); } }
 }
 
 // ---------- olaylar ----------
@@ -860,6 +885,7 @@ document.addEventListener('click', (ev) => {
     case 'settings': return go({ v: 'settings' });
     case 'taptaze': return go({ v: 'taptaze' });
     case 'galeri': return go({ v: 'gallery' });
+    case 'updates': return go({ v: 'updates' });
     case 'more': setPref('off_' + d.k, pref('off_' + d.k, 0) + 1); return render(false);
     case 'cleargq': S.gq = ''; $('#gq').value = ''; return renderGallery();
     case 'back': return back();

@@ -326,3 +326,13 @@ body.gece { --brand: #FF2D45; }
 .box.key { --tone: var(--brand); background: color-mix(in srgb, var(--tone) 10%, var(--surface)); border: 2px solid var(--tone); border-left-width: 8px; }
 .box.key .bt { color: var(--tone); font-family: var(--tech); font-weight: 700; font-size: .95rem; letter-spacing: .06em; text-transform: uppercase; }
 .box.key > div:not(.bt):not(.tag), .box.key li { font-size: 1.06rem; font-weight: 600; line-height: 1.5; }
+
+/* ---------- 1.8.0: tüp İ logosu, zil, Ne değişti kutusu ---------- */
+@font-face { font-family: "Urbanist"; font-weight: 100 900; font-display: block; src: url(fonts/urbanist-var.ttf) format("truetype"); }
+.mast { padding-top: 24px; }
+.mast .brand { flex: 1; min-width: 0; }
+.mast .brand .ltype { height: 46px; width: auto; max-width: 100%; color: var(--text); display: block; margin: 2px 0 0 -6px; }
+.nsy { font-family: "Urbanist", sans-serif; font-weight: 600; }
+.icon.bell { position: relative; }
+.icon.bell .badge { position: absolute; top: 4px; right: 2px; background: var(--high); color: #fff; font-size: .65rem; min-width: 18px; height: 18px; border-radius: 9px; display: grid; place-items: center; padding: 0 4px; font-weight: 600; }
+.hchg .chg { margin: 8px 0 10px; }

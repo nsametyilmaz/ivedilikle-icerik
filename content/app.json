@@ -1,6 +1,6 @@
 {
- "versionCode": 12,
- "versionName": "1.7.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.7.0.apk",
- "notes": "Yeni İvedilikle başlığı (fütüristik yazı, acil kırmızısı, NSY). İlaçlar A-Z sözlük listesi. Güncel'de Bildirimleri temizle. Konular'da galeri satırı kaldırıldı. Seçmeli hesaplayıcılar (NIHSS, NEWS2, MEWS, SOFA, SOFA-2) ve renkli tanım kutuları."
+ "versionCode": 13,
+ "versionName": "1.8.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.8.0.apk",
+ "notes": "Yeni logo: entübasyon tüpünden İ (Urbanist yazı) ve yeni uygulama ikonu. Alt menüde Güncel yerine Galeri; bildirimler sağ üstteki zilde. Ana sayfada arama ikonu kaldırıldı; Sınavda çıkar kutusunun yerine konulardaki Ne değişti kutusu geldi."
 }
