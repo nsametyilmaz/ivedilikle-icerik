@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 51,
+ "contentVersion": 52,
  "updatedAt": "2026-12-09",
  "chapters": [
   {
@@ -4069,7 +4069,7 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 2,
+   "version": 3,
    "updatedAt": "2026-12-09",
    "minutes": 17,
    "summary": "Başlıca alfa-1, daha az beta-1 agonist: vazokonstriksiyon, hafif inotropi."
@@ -4967,6 +4967,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-09-ilac-noradrenalin-v3",
+   "date": "2026-12-09",
+   "topicId": "ilac-noradrenalin",
+   "title": "Noradrenalin (norepinefrin) güncellendi",
+   "note": "Hazırlama örneği yenilendi: 2 ampul (8 mg) / 100 mL SF, 5 mL/saat, 80 kg için µg/dk ve µg/kg/dk hesabı."
+  },
   {
    "id": "2026-12-09-ilac-vazopressin-v2",
    "date": "2026-12-09",

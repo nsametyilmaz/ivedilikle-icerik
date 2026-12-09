@@ -3,7 +3,7 @@
  "title": "Noradrenalin (norepinefrin)",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 2,
+ "version": 3,
  "updatedAt": "2026-12-09",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
@@ -147,14 +147,16 @@
    "blocks": [
     {
      "type": "example",
-     "title": "Örnek: septik şok",
-     "text": "75 kg hasta, 8 mg noradrenalin 250 mL %5 dekstroz içinde (32 µg/mL), hedef 0,1 µg/kg/dk.",
+     "title": "Örnek: 2 ampul / 100 mL SF",
+     "text": "2 ampul noradrenalin (1 ampul = 4 mg = 4000 µg) 100 mL SF içinde, 5 mL/saat ile başlandı. Hasta 80 kg.",
      "steps": [
-      "0,1 x 75 = 7,5 µg/dk",
-      "7,5 x 60 = 450 µg/saat",
-      "450 / 32 = 14 mL/saat"
+      "Konsantrasyon: 2 x 4000 µg = 8000 µg / 100 mL = 80 µg/mL",
+      "Saatlik doz: 5 mL/saat x 80 µg/mL = 400 µg/saat",
+      "Dakikalık doz: 400 / 60 = 6,7 µg/dk",
+      "Kiloya göre: 6,7 / 80 = 0,083 µg/kg/dk (saatte 400 / 80 = 5 µg/kg/saat)",
+      "Pratik kural (bu hazırlamada, 80 kg): her 1 mL/saat = 1,33 µg/dk ≈ 0,017 µg/kg/dk; 0,1 µg/kg/dk için yaklaşık 6 mL/saat"
      ],
-     "result": "Yaklaşık 14 mL/saat."
+     "result": "5 mL/saat = 6,7 µg/dk = 0,083 µg/kg/dk."
     },
     {
      "type": "list",
