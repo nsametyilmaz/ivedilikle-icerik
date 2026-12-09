@@ -105,6 +105,7 @@ def skor(id, title, items, bands, note=None):
 
 
 def ornek(text, steps, result, title="Örnek hesaplama"):
+    assert not isinstance(steps, str) and isinstance(result, str), ("ornek(): steps liste, result metin olmalı", text)
     return {"type": "example", "title": title, "text": text, "steps": list(steps), "result": result}
 
 

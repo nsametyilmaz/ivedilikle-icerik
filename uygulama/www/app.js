@@ -522,7 +522,7 @@ function refs(b, t) {
   const names = b.refs.map((r) => { const s = (t.sources || []).find((x) => x.id === r); if (!s) return null; const a = (s.authors || '').split(',')[0].replace(/ et al\.?/, '').trim(); return a && s.year ? a + ' ' + s.year : s.title.slice(0, 30); }).filter(Boolean);
   return names.length ? '<div class="refs">Kaynak: ' + esc(names.join(', ')) + '</div>' : '';
 }
-function list(items, ordered) { const tg = ordered ? 'ol' : 'ul'; return '<' + tg + ' class="b">' + (items || []).map((x) => '<li>' + rich(x) + '</li>').join('') + '</' + tg + '>'; }
+function list(items, ordered) { const tg = ordered ? 'ol' : 'ul'; return '<' + tg + ' class="b">' + (typeof items === 'string' ? [items] : items || []).map((x) => '<li>' + rich(x) + '</li>').join('') + '</' + tg + '>'; }
 
 function blockHtml(b, t, key) {
   switch (b.type) {

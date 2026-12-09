@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 50,
- "updatedAt": "2026-12-06",
+ "contentVersion": 51,
+ "updatedAt": "2026-12-09",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -4069,8 +4069,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-09",
    "minutes": 17,
    "summary": "Başlıca alfa-1, daha az beta-1 agonist: vazokonstriksiyon, hafif inotropi."
   },
@@ -4102,8 +4102,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-09",
    "minutes": 17,
    "summary": "V1 reseptörü üzerinden katekolaminden bağımsız vazokonstriksiyon."
   },
@@ -4967,6 +4967,20 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-09-ilac-vazopressin-v2",
+   "date": "2026-12-09",
+   "topicId": "ilac-vazopressin",
+   "title": "Vazopressin güncellendi",
+   "note": "İlk sürüm (taslak)."
+  },
+  {
+   "id": "2026-12-09-ilac-noradrenalin-v2",
+   "date": "2026-12-09",
+   "topicId": "ilac-noradrenalin",
+   "title": "Noradrenalin (norepinefrin) güncellendi",
+   "note": "İlk sürüm (taslak)."
+  },
   {
    "id": "2026-12-06-pediatrik-ilac-dozlari-v2",
    "date": "2026-12-06",
