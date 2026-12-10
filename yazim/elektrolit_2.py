@@ -138,12 +138,12 @@ konu("kan-gazi-yorumu", "Kan gazı yorumu", CH, "Berend 2014 (NEJM) fizyolojik y
  [ASITBAZ, LITFL_AB, UTD("Simple and mixed acid-base disorders", "acid base disorders interpretation")])
 
 # ---------------------------------------------------------------- Metabolik asidoz
-konu("metabolik-asidoz-ve-anyon-acigi", "Metabolik asidoz ve anyon açığı", CH, "Berend 2014 + BICAR-ICU",
+konu("metabolik-asidoz-ve-anyon-acigi", "Metabolik asidoz ve anyon açığı", CH, "Berend 2014 + BICAR-ICU + BICARICU-2",
  ["Anyon açığı yüksek asidoz: laktik asidoz, ketoasidoz (diyabetik, alkolik, açlık), böbrek yetmezliği, toksik alkoller, salisilat, 5-oksoprolin (parasetamol).",
   "Anyon açığı normal (hiperkloremik) asidoz: ishal, renal tübüler asidoz, büyük hacimli SF, üreterosigmoidostomi, asetazolamid.",
   "Laktat yüksekliği her zaman hipoperfüzyon değildir: metformin, beta agonist (salbutamol), adrenalin, karaciğer yetmezliği, nöbet, tiamin eksikliği.",
   "Tedavi altta yatan nedene yöneliktir.",
-  "Sodyum bikarbonat: pH ≤ 7,2 ve orta-ağır AKI'de (BICAR-ICU) diyaliz ihtiyacını azaltıp sağkalımı artırabilir; diğer durumlarda rutin değil."],
+  "Sodyum bikarbonat: pH ≤ 7,2 + orta-ağır AKI'de **diyaliz ihtiyacını azaltır, mortaliteyi azaltmaz** (BICARICU-2, 2025). Hipervolemik-oligürik hastada diyaliz tercih edilir; diğer durumlarda rutin değil."],
  [
   B("ayirici", "Ayırıcı tanı", 3,
     tb(["Anyon açığı yüksek (GOLD MARK)", ""],
@@ -162,10 +162,13 @@ konu("metabolik-asidoz-ve-anyon-acigi", "Metabolik asidoz ve anyon açığı", C
        refs=["berend14"])),
   B("tedavi", "Tedavi", 2,
     li("Nedene yönelik: perfüzyonu düzelt, DKA'da insülin ve sıvı, toksik alkolde fomepizol ve diyaliz, salisilatta alkalinizasyon ve diyaliz.",
-       "Bikarbonat düşün: pH ≤ 7,2 + KDIGO evre 2-3 AKI; hiperkalemi; trisiklik veya sodyum kanal bloker zehirlenmesi; normal AA asidozda bikarbonat kaybı.",
+       "Bikarbonat düşün: pH ≤ 7,2 + KDIGO evre 2-3 AKI (hasta hipervolemik değilse; amaç diyalizden kaçınmak); hiperkalemi; trisiklik veya sodyum kanal bloker zehirlenmesi; salisilat; normal AA asidozda bikarbonat kaybı.",
+       "Kanıt: BICAR-ICU (2018) genel grupta mortaliteyi değiştirmedi, AKI alt grubunda yarar işareti verdi. Bunu test eden BICARICU-2 (2025, n = 627, pH ≤ 7,20 + orta-ağır AKI): 90. gün mortalite %62,1'e %61,7 (fark yok), diyaliz %35'e %50 (azaldı).",
+       "Laktik asidoz (şok) ve DKA'da bikarbonat sonucu iyileştirmez; önce nedeni tedavi et (DKA'da yalnız çok ağır asidozda, pH < 6,9-7,0).",
+       "Hedef HCO3 20-22, pH > 7,2; açık ≈ 0,5 × kg × (hedef − ölçülen HCO3), ilk 24 saatte yarısı. Hesaplayıcı ve hız tablosu: 'Akut böbrek hasarı' konusu, bikarbonat bölümü.",
        "Bikarbonat yan etkileri: hipernatremi, sıvı yüklenmesi, hipokalsemi, hücre içi asidoz (ventilasyon artırılmazsa).",
        "Entübe ediyorsan dakika ventilasyonunu hastanın önceki düzeyine yakın tut.",
-       refs=["bicaricu"])),
+       refs=["bicaricu", "bicaricu2"])),
   enteresan(
     "Normal salin yaklaşık 154 mmol/L klor içerir; plazmanın 100 mmol/L civarındaki klorundan çok fazladır. Büyük hacim SF bu yüzden hiperkloremik asidoz yapar."),
   hatirlatma(
@@ -176,16 +179,17 @@ konu("metabolik-asidoz-ve-anyon-acigi", "Metabolik asidoz ve anyon açığı", C
   sinav(
     "Tip 1 RTA (distal): idrar pH > 5,5, hipokalemi, taş. Tip 4 RTA: hiperkalemi (hipoaldosteronizm).",
     "Alkolik ketoasidozda beta-hidroksibütirat baskındır; idrar dipstik ketonu düşük çıkabilir.",
-    "D-laktat standart laktat testinde ölçülmez."),
+    "D-laktat standart laktat testinde ölçülmez.",
+    "BICARICU-2: ağır asidoz + orta-ağır AKI'de bikarbonat mortaliteyi değiştirmedi, diyaliz ihtiyacını azalttı."),
   pratik(
     "Astımlı hastada yüksek laktatı salbutamol etkisi olarak düşün ama hipoperfüzyonu da dışla.",
-    "Metformin kullanan AKI'li hastada laktat > 5 ve pH < 7,2 ise diyalizi tartış."),
+    "Metformin kullanan AKI'li hastada laktat > 20 mmol/L ya da pH ≤ 7,0 ise diyaliz (EXTRIP); laktat 15-20 ya da pH 7,0-7,1 ise diyalizi tartış."),
   vakalar(
     vaka("Kurgu vaka", "Kronik alkolik, kusma, pH 7,22, HCO3 11, AA 26, glukoz 92, laktat 2,5, osmolar açık 8.",
          "Tanı?",
          "Alkolik ketoasidoz (glukoz normal, beta-hidroksibütirat yüksek). Tedavi: tiamin, dekstrozlu sıvı, elektrolit (K, Mg, P) replasmanı; insülin gerekmez.")),
  ],
- [ASITBAZ, BICAR, LITFL_AB, UTD("Approach to the adult with metabolic acidosis", "metabolic acidosis approach adults")])
+ [ASITBAZ, BICAR, BICAR2, LITFL_AB, UTD("Approach to the adult with metabolic acidosis", "metabolic acidosis approach adults")])
 
 # ---------------------------------------------------------------- Metabolik alkaloz
 konu("metabolik-alkaloz", "Metabolik alkaloz", CH, "AJKD 2022 metabolik alkaloz derlemesi",

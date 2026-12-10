@@ -12,6 +12,8 @@ REFEED = ARA("aspenrefeed", "ASPEN consensus recommendations for refeeding syndr
              "guideline", "paid", "da Silva ASPEN consensus recommendations refeeding syndrome 2020")
 ASITBAZ = ARA("berend14", "Physiological approach to assessment of acid-base disturbances", "Berend K, de Vries APJ, Gans ROB.", "N Engl J Med. 2014;371(15):1434-1445", 2014,
               "review", "paid", "Berend physiological approach assessment acid-base disturbances NEJM 2014")
+BICAR2 = K("bicaricu2", "Sodium Bicarbonate for Severe Metabolic Acidemia and Acute Kidney Injury: The BICARICU-2 Randomized Clinical Trial", "Jaber S, et al.",
+           "JAMA. 2025;334(22):2000-2010", 2025, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/41159812/")
 BICAR = ARA("bicaricu", "Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU)", "Jaber S, et al.",
             "Lancet. 2018;392(10141):31-40", 2018, "rct", "paid", "Jaber sodium bicarbonate severe metabolic acidaemia intensive care BICAR-ICU")
 ALKALOZ = ARA("alkaloz", "Metabolic alkalosis pathogenesis, diagnosis, and treatment: core curriculum 2022", "Do C, Vasquez PC, Soleimani M.", "Am J Kidney Dis. 2022;80(4):536-551", 2022,
