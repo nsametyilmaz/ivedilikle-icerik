@@ -63,3 +63,10 @@ RESCUEICP = K("rescueicp", "Trial of decompressive craniectomy for traumatic int
               "N Engl J Med. 2016;375(12):1119-1130", 2016, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/27602507/")
 PECARN_CSPINE = K("pecarncs", "Prediction of cervical spine injury in young pediatric patients: a prospective observational study (PECARN)", "Leonard JC, et al.",
                   "Lancet Child Adolesc Health. 2024;8(7):482-490", 2024, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Leonard+PECARN+cervical+spine+injury+prediction+2024")
+ABA = K("aba", "ABA Guidelines for Burn Patient Referral (2022) ve Advanced Burn Life Support", "American Burn Association", "ABA, 2022", 2022, "guideline", "free-copyright", "https://ameriburn.org/resources/burn-center-referral-resources/")
+ISBI = K("isbi", "ISBI Practice Guidelines for Burn Care", "ISBI Practice Guidelines Committee", "Burns. 2016;42(5):953-1021", 2016, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/27542292/")
+
+WSES_PELV = K("wses17pelvis", "Pelvic trauma: WSES classification and guidelines", "Coccolini F, et al.", "World J Emerg Surg. 2017;12:5", 2017, "guideline", "open-commercial", "https://pubmed.ncbi.nlm.nih.gov/28115984/")
+EAUTRAUMA = K("eautrauma", "EAU Guidelines on Urological Trauma", "European Association of Urology", "EAU, 2025", 2025, "guideline", "free-copyright", "https://uroweb.org/guidelines/urological-trauma")
+SWISSHYPO = K("brownhypo", "Accidental hypothermia", "Brown DJA, Brugger H, Boyd J, Paal P", "N Engl J Med. 2012;367(20):1930-1938", 2012, "review", "paid",
+              "https://pubmed.ncbi.nlm.nih.gov/23150960/")
