@@ -1,67 +1,185 @@
 {
  "id": "uriner-sistem-travmasi",
- "title": "Üriner sistem travması",
+ "title": "Genitoüriner travma",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "EAU Ürolojik travma kılavuzu + ATLS 10",
+ "mainGuideline": "ATLS 11 (2025), bölüm 21 + EAU Ürolojik travma kılavuzu",
  "summary": [
-  "Böbrek yaralanmalarının çoğu künt ve konservatif izlenir; instabilite veya devam eden kanamada anjiyoembolizasyon veya cerrahi.",
-  "Görüntüleme endikasyonu: makroskopik hematüri, mikroskopik hematüri + hipotansiyon, ciddi deselerasyon veya ilgili yaralanmalar; kontrastlı BT + geç (ekskresyon) faz.",
-  "Mesane rüptürü: intraperitoneal (cerrahi onarım) ve ekstraperitoneal (çoğunlukla sonda drenajı).",
-  "Üretra yaralanması: meatusta kan, perine hematomu, idrar yapamama; sonda öncesi retrograd üretrografi.",
-  "Testis travması: US; rüptürde erken cerrahi."
+  "Böbrek, üreter, mesane, üretra ve dış genital yaralanmaları çoğunlukla çoklu travmanın parçasıdır; **önce xABCDE.**",
+  "**Makroskopik hematüri** ya da yan ve sırtta ezik, hematom = üriner sistemi görüntüle (kontrastlı BT + geç faz).",
+  "Hematüri olmaması dışlamaz: **renal pedikül yaralanması ve renal arter trombozunda** hematüri olmayabilir.",
+  "Künt böbrek yaralanmasının çoğu **ameliyatsız** izlenir; hemodinamik bozukluk ya da süren kanamada anjiyoembolizasyon ya da cerrahi.",
+  "Penetran travmada mikroskopik ya da makroskopik hematüri = **üreter yaralanmasını** düşün (geç fazlı BT).",
+  "**Üretra ağzında kan, perine hematomu:** sonda yok, önce retrograd üretrografi. Prostat palpasyonu güvenilir değil.",
+  "Mesane rüptürü: **intraperitoneal = cerrahi;** ekstraperitoneal = çoğu sonda drenajı."
  ],
  "sections": [
   {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Makroskopik hematüri:** BT (arteriyel, venöz, geç/ekskresyon fazı).",
+      "**Hematüri yok ≠ sağlam:** pedikül ve renal arter.",
+      "**Böbrek:** çoğu ameliyatsız.",
+      "**Üreter:** penetranda kuşkulan.",
+      "**Üretra:** ağızda kan = RUG, sonra sonda ya da suprapubik.",
+      "**Mesane:** BT sistografi; intraperitoneal = onarım.",
+      "**Üroloji** erken."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
    "key": "yaralanmalar",
-   "title": "Yaralanmalar",
-   "minutes": 3,
+   "title": "Organlara göre",
+   "minutes": 4,
    "blocks": [
     {
      "type": "table",
      "headers": [
       "Organ",
-      "Tanı",
+      "İpucu ve tanı",
       "Tedavi"
      ],
      "rows": [
       [
-       "Böbrek",
-       "BT (arteriyel + venöz + ekskresyon fazı), AAST derecesi I-V",
-       "Çoğu konservatif; aktif kanamada anjiyoembolizasyon; instabil hastada cerrahi"
+       "**Böbrek**",
+       "Yan ve sırtta ezik, alt kot ve transvers çıkıntı kırığı, makroskopik hematüri. Kontrastlı BT (arteriyel + venöz + geç faz), AAST derece I-V. **Yavaşlama** mekanizmasında pedikül yaralanması ve arter trombozu hematürisiz olabilir",
+       "Çoğu ameliyatsız (yatış, Hb ve idrar izlemi); aktif kontrast kaçağında anjiyoembolizasyon; hemodinamisi bozuk hastada cerrahi"
       ],
       [
-       "Üreter",
-       "Geç tanı sık; BT ekskresyon fazında kontrast kaçağı",
-       "Stent veya cerrahi onarım"
+       "**Üreter**",
+       "Sıklıkla penetran; tanı sık gecikir. Geç (ekskresyon) fazlı BT'de kontrast kaçağı",
+       "Stent ya da cerrahi onarım (üroloji)"
       ],
       [
-       "Mesane",
-       "BT veya retrograd sistografi (en az 300-350 mL kontrast)",
-       "İntraperitoneal: cerrahi. Ekstraperitoneal: sonda 10-14 gün (komplike olanlar cerrahi)"
+       "**Mesane**",
+       "Pelvis kırığı + makroskopik hematüri; dolu mesaneye künt darbe. **BT sistografi** ya da konvansiyonel retrograd sistografi",
+       "**İntraperitoneal** (kubbe): cerrahi onarım. **Ekstraperitoneal:** çoğu sonda drenajı (10-14 gün); mesane boynu yaralanması, kemik parçası ya da birlikte ameliyat edilen hastada onarım"
       ],
       [
-       "Posterior üretra",
-       "Pelvik kırık + meatusta kan; retrograd üretrografi",
-       "Suprapubik kateter, gecikmiş veya erken endoskopik onarım"
+       "**Arka üretra**",
+       "Pelvis kırığı (özellikle simfizis ayrılması), üretra ağzında kan, idrar yapamama",
+       "Suprapubik kateter ya da üroloji eşliğinde erken endoskopik hizalama; kesin onarım gecikmeli"
       ],
       [
-       "Anterior üretra",
-       "Ata biner tarzı düşme; perine hematomu (kelebek)",
-       "Suprapubik veya üroloji ile dikkatli sonda"
+       "**Ön üretra**",
+       "Ata biner tarzı düşme; perine 'kelebek' hematomu",
+       "Suprapubik ya da üroloji eşliğinde dikkatli sonda"
       ],
       [
-       "Testis",
-       "US: tunika albuginea bütünlüğü",
-       "Rüptürde 72 saat içinde cerrahi"
+       "**Testis ve penis**",
+       "Skrotal hematom: USG ile tunika albuginea bütünlüğü. Penis kırığı: cinsel ilişki sırasında 'çat' sesi, ani detümesans, patlıcan görünümü",
+       "Testis rüptürü ve penis kırığında **erken cerrahi**"
       ]
      ],
      "refs": [
-      "eautrauma",
-      "atls10"
+      "atls11",
+      "eautrauma"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yan ve sırtta kontüzyon, hematom ya da ekimoz böbrek yaralanmasının habercisidir; idrar yolu görüntülenir (BT; yoksa IVP).",
+      "Üriner sistem yaralanmasında **üroloji konsültasyonu.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teknik",
+   "title": "Retrograd üretrografi ve sistografi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Retrograd üretrografi (RUG)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Endikasyon: üretra ağzında kan, perine ya da skrotum hematomu, sonda takılamaması, pelvis kırığıyla birlikte idrar yapamama.",
+        "Yaklaşık **8 Fr** sonda meatusun hemen içine yerleştirilir, balon **1,5-2 mL** ile hafifçe şişirilir (fossa navikülariste).",
+        "Yaklaşık **30-35 mL sulandırılmamış** kontrast hafif basınçla verilir; hasta hafif oblik, grafi ya da floroskopi.",
+        "Kontrastın üretra dışına kaçması = yaralanma; mesaneye geçiyorsa üretra bütündür."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Sistografi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Konvansiyonel: mesane sondasından yaklaşık **350 mL** kontrast, yerçekimiyle (yaklaşık 40 cm yükseklikten) ya da hasta tolere edene dek; sonra 50 mL daha. Doldurma öncesi, dolu ve boşaltma sonrası grafiler (boşaltma grafisi arkaya kaçağı gösterir).",
+        "**BT sistografi** aynı amaçla, BT sırasında retrograd doldurmayla yapılır ve sık tercih edilir. Yalnız klemplenmiş sondayla 'pasif doldurma' rüptürü dışlamaz.",
+        "IVP (BT yoksa): yaklaşık **200 mg iyot/kg** hızlı İV kontrast, böbrek ve üreter görüntülenir."
+       ],
+       "refs": [
+        "atls11",
+        "eautrauma"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Hematüri yok diye yavaşlama mekanizmalı hastada renal pedikülü dışlamak.",
+      "Üretra ağzında kan varken 'bir deneyelim' diye sonda itmek: kısmi yırtığı tama çevirebilir.",
+      "Klemplenmiş sondayla yapılan rutin BT'yi sistografi yerine saymak.",
+      "Skrotal hematomu USG yapmadan 'kontüzyon' diye taburcu etmek."
+     ],
+     "refs": [
+      "atls11",
+      "eautrauma"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Hematüri miktarı yaralanmanın ağırlığını göstermez.",
+      "Penetran yan ve sırt yaralanmasında BT'ye geç faz ekle (üreter).",
+      "Kuşkulu üretrada suprapubik kateter, üretraya zarar vermeden mesaneyi boşaltır."
+     ],
+     "refs": [
+      "atls11",
+      "eautrauma"
      ]
     }
    ]
@@ -74,12 +192,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Hematüri miktarı böbrek yaralanmasının derecesiyle iyi ilişkili değildir; renal pedikül yaralanmasında hematüri hiç olmayabilir."
+     "text": "Ekstraperitoneal mesane rüptürlerinin çoğu pelvis kırığı parçalarıyla ilişkilidir; intraperitoneal rüptür ise dolu mesanenin kubbesine (örneğin kemerle) ani basınç binince olur ve kubbe mesanenin en zayıf yeridir."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Ekstraperitoneal mesane rüptürlerinin çoğu pelvik kırık fragmanlarıyla ilişkilidir; intraperitoneal rüptür ise dolu mesaneye künt darbe (örneğin emniyet kemeri) ile kubbeden olur."
+     "text": "Çocukta böbrek görece büyük ve daha az korunaklıdır; erişkine göre küçük darbelerle de yaralanabilir."
     }
    ]
   },
@@ -92,10 +210,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Meatusta kan = sonda yok, önce üretrografi.",
-      "Böbrek: çoğu konservatif.",
+      "Makroskopik hematüri = BT + geç faz.",
+      "Hematüri yokluğu pedikülü dışlamaz.",
+      "Ağızda kan = önce RUG.",
       "İntraperitoneal mesane = cerrahi.",
-      "BT'de geç faz unutulmasın."
+      "Böbrek: çoğu ameliyatsız.",
+      "Üroloji erken."
      ]
     }
    ]
@@ -109,9 +229,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Posterior üretra yaralanması pelvik kırıkla; anterior üretra ata biner tarzı düşmeyle.",
-      "Rektal muayenede yüksek yerleşimli prostat posterior üretra yaralanmasını düşündürür (güvenilirliği düşük).",
-      "Çocukta mikroskopik hematüri bile böbrek yaralanmasını gösterebilir."
+      "Arka üretra yaralanması pelvis kırığıyla; ön üretra ata biner tarzı düşmeyle.",
+      "Rektal muayenede prostatın yüksek olması güvenilir bir üretra yaralanması bulgusu değildir (ATLS 11).",
+      "Renal pedikül yaralanması ve renal arter trombozunda hematüri olmayabilir.",
+      "RUG: 8 Fr sonda, balon 1,5-2 mL, 30-35 mL kontrast."
      ]
     }
    ]
@@ -125,9 +246,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Retrograd üretrografi: 60 mL enjektör, 20-30 mL kontrast, hasta 30-45° oblik; kontrast kaçağı = yaralanma.",
-      "Penetran yan ve sırt yaralanmalarında böbrek ve üreteri BT geç fazla mutlaka değerlendir.",
-      "Testis travmasında 'hematom' tanısıyla taburcu etmeden önce US ile rüptürü dışla."
+      "Pelvis kırıklı her hastada sonda takmadan önce üretra ağzına ve perineye bak.",
+      "Üroloji ulaşılamıyorsa ve mesane dolu ise USG eşliğinde suprapubik kateter düşün.",
+      "Testis travmasında USG'yi geciktirme; rüptürde erken onarım testisi kurtarır."
      ]
     }
    ]
@@ -140,14 +261,24 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Merdivenden düşüp sol beline çarpan 25 yaşında erkek; makroskopik hematüri, hemodinamik stabil.",
+     "text": "Merdivenden düşüp sol beline çarpan 25 yaşında erkek; makroskopik hematüri, hemodinamik olarak normal.",
      "question": "Görüntüleme ve tedavi?",
-     "answer": "Makroskopik hematüri: kontrastlı BT (arteriyel + venöz + ekskresyon fazı). Stabil hastada böbrek yaralanması çoğunlukla konservatif (yatak istirahati, seri Hb, idrar izlemi); aktif kontrast kaçağında anjiyoembolizasyon."
+     "answer": "Kontrastlı BT (arteriyel, venöz ve geç faz). Hemodinamisi normal böbrek yaralanması çoğunlukla ameliyatsız: yatış, seri Hb, idrar izlemi; aktif kontrast kaçağında anjiyoembolizasyon. Üroloji konsültasyonu."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "eautrauma",
    "title": "EAU Guidelines on Urological Trauma",
@@ -157,16 +288,6 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://uroweb.org/guidelines/urological-trauma"
-  },
-  {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
-   "type": "textbook",
-   "license": "paid",
-   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
   },
   {
    "id": "utd",

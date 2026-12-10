@@ -1,0 +1,387 @@
+{
+ "id": "travma-sistemleri-ve-kitlesel-olay",
+ "title": "Travma sistemleri, kitlesel olay ve afet",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 16-17",
+ "summary": [
+  "Travma sisteminin amacı: **doğru hasta, doğru yerde, doğru zamanda doğru bakım.** Travma merkezinde tedavi edilenlerde ölüm riski travma merkezi olmayanlara göre yaklaşık **%25 daha düşük** bulundu.",
+  "Kapsayıcı (inclusive) sistem bölgedeki tüm hastaneleri ağa katar; dışlayıcı sistem yalnız büyük merkezi kapsar. Bileşenler: önleme ve izlem, ambulans, hastane, rehabilitasyon, afet hazırlığı, kayıt, kalite, eğitim ve araştırma.",
+  "**Kitlesel yaralanma olayı (MCI):** yaralı sayısı bireysel bakım olanağını **aşar.** Hedef bireyin değil, **yaralı topluluğunun en büyük yararı.**",
+  "Triyajın ilk işi: kim yaşıyor, kim ölü, yaşayanlardan kimin **hemen** bakıma gereksinimi var. Kategoriler: **kırmızı (hemen), sarı (gecikebilir), yeşil (hafif), beklenen (yaşaması beklenmeyen), siyah (ölü).**",
+  "Kitlesel olayda primer bakı ve hasar kontrolü yapılır; sekonder bakı, görüntüleme ve kesin tedavi kurtarılabilir kritik yaralılar stabil olana dek ertelenir.",
+  "Olay Komuta Sistemi (OKS / ICS): komuta, operasyon, planlama, lojistik, finans-idare; kişi başı 3-7 kişi yönetilir. **Dört K:** iletişim, koordinasyon, kooperasyon (iş birliği), kolaborasyon.",
+  "Güvenlik önce: KKE, kirlenmiş yaralı acile girmeden **dekontaminasyon** (giysi çıkar, sabun ve su); hayat kurtarıcı girişim ve antidot dekontaminasyondan önce de yapılabilir."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Sistem:** bölgendeki merkezleri ve sevk yollarını önceden bil.",
+      "**MCI zihniyeti:** bireyden topluluğa.",
+      "**Triyaj:** kırmızı, sarı, yeşil, beklenen, siyah; sürekli yeniden triyaj.",
+      "**Eksik ve fazla triyaj** ikisi de kritik ölüm oranını artırır.",
+      "**OKS'ye uy:** unvan değil işlev belirler.",
+      "**Kendini koru:** KKE, dekontaminasyon, ikinci saldırı riski."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "sistem",
+   "title": "Travma sistemi ve merkezler",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Travma sistemi, belli bir coğrafyada ırk, cinsiyet, din, yaş ya da ödeme gücü gözetmeksizin tüm yaralılara tam bakım veren, halk sağlığıyla bütünleşik, örgütlü bir yapıdır.",
+      "**Önleme ve izlem:** kayıt ve epidemiyolojik veriyle önceliklendirme; alkol taraması ve kısa girişim; ateşli silaha erişim; coğrafi bilgi sistemiyle riskli bölgeleri bulma.",
+      "Rehabilitasyon **ilk gün** başlar; amaç yaralanma öncesi duruma dönüş.",
+      "Veri toplama ve kalite iyileştirme olmadan sistem gelişmez; transferler de gözden geçirilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Düzey (ABD)",
+      "Özellik"
+     ],
+     "rows": [
+      [
+       "I",
+       "Bölgesel kaynak, üçüncü basamak; her yaralanmada önlemeden rehabilitasyona tam bakım, eğitim ve araştırma; yılda ≥ 1200 travma yatışı ya da ağır yaralı yatışında yüksek hacim"
+      ],
+      [
+       "II",
+       "Ağır yaralının çoğunun kesin bakımını verebilir"
+      ],
+      [
+       "III",
+       "I-II'ye hızlı erişimi olmayan bölge; resüsitasyon, acil ameliyat, stabilizasyon; **sürekli genel cerrah;** üst merkezle sevk anlaşması"
+      ],
+      [
+       "IV",
+       "Çoğunlukla kırsal; sevk öncesi ileri travma yaşam desteği; 24 saat hekim ya da yardımcı klinisyen; hastaların çoğu sevk edilir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Dünyada travma sistemi uygulaması çok değişken; Gana, Meksika ve ABD karşılaştırmasında ülkenin geliri arttıkça travma ölümü azaldı, ama her gelir düzeyinde ölümlerin çoğu **hastane öncesinde** oldu: önleme her yerde önemli.",
+      "Kısıtlı kaynaklı bölgede yüksek kaynaklı ülkelerin standartlarını kopyalamak yerine yerel olarak ulaşılabilir standartlar konup kademeli yükseltilmeli; en kısıtlı yerde bile temel veri toplanmalı.",
+      "Türkiye'de travma bakımı sağlık hizmet basamakları ve bölgesel sevk zinciriyle yürür; bölgenizdeki travma ve uzman merkezlerini bilin [T]."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "triyaj",
+   "title": "Kitlesel olayda triyaj",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tanım",
+      "ATLS 11"
+     ],
+     "rows": [
+      [
+       "Kitlesel yaralanma etkinliği (MCE)",
+       "Çok yaralı, kaynaklar **zorlanır ama aşılmaz;** her yaralı tam ATLS bakımı alır"
+      ],
+      [
+       "Kitlesel yaralanma olayı (MCI)",
+       "Yaralı gereksinimi bireysel bakım olanağını **aşar**"
+      ],
+      [
+       "Kitlesel olay (MEI)",
+       "Sağlık sisteminin kendisi de bozulur (hastane yıkılır); mevcut hastalar da yer değiştirir: **felaket boyutunda MCI**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kategori",
+      "Tablo",
+      "Ne yap"
+     ],
+     "rows": [
+      [
+       "**Kırmızı (hemen)**",
+       "Bilinçsiz ya da nabızsız ya da solunum sıkıntılı ya da ölümcül kanama **ve mevcut kaynakla yaşaması olası**",
+       "Hayat kurtarıcı girişim; hastanede hasar kontrol cerrahisi"
+      ],
+      [
+       "**Sarı (gecikebilir)**",
+       "Bilinçli, nabız var, solunum sıkıntısı ve ölümcül kanama yok, **ama önemli yaralanma**",
+       "İzle ve destekle; kötüleşirse kırmızıya"
+      ],
+      [
+       "**Yeşil (hafif)**",
+       "Aynı, **küçük yaralanma**",
+       "Sekonder bakı tamamlanana dek izle; küçük tedavi ve taburcu"
+      ],
+      [
+       "**Beklenen**",
+       "Kırmızı bulgular var **ama mevcut kaynakla yaşaması olası değil**",
+       "Konfor bakımı; kaynak artarsa kırmızıya geçebilir"
+      ],
+      [
+       "**Siyah (ölü)**",
+       "Yaşam belirtisi yok",
+       "Sahada yerinde bırak; hastanede morg ya da ayrı alan"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kritik olmayan yaralılar genellikle **en yakın hastaneye kendileri gelir** (coğrafi etki) ve önce ulaşır; kaynakları onlara harcarsan sonra gelen kritik yaralıya kalmaz.",
+      "Günlük travmada kabul edilen yüksek fazla triyaj, MCI'da kritik yaralının tanınmasını geciktirip ölümü artırır.",
+      "**Triyaj sorumlusu** hekim olmak zorunda değil; hızlı şok değerlendirmesinde deneyimli, **mutlak yetkili** ve durum farkındalığı yüksek olmalı. Kendisi yalnız çok kısa hayat kurtarıcı girişim yapar, ekip atar.",
+      "Hata kaçınılmazdır: **hataya dayanıklı sistem** kur; sarı-yeşil alanda kötüleşmeyi izle (eksik triyaj), ikincil ve üçüncül triyajla gereksiz aciliyeti ayıkla (fazla triyaj).",
+      "Kırmızı yaralı acile alınır, kritik olmayanlar belirlenen geçici bakım alanlarında kalır; kritik akış azalınca tam ATLS.",
+      "Aynı olaydan çok hasta varken kötü haberden önce **kimliği doğrula;** aileler arasında mahremiyeti koru.",
+      "Saha triyaj sistemleri (START, SALT vb.): Triyaj sistemleri konusu; saha triyajı 2021 ölçütleri: Primer bakı konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "evreler",
+   "title": "Afet evreleri ve hastane",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Ne olur"
+     ],
+     "rows": [
+      [
+       "**Hazırlık (ready)**",
+       "Planlama ve azaltma; yerel düzeyde **en az 5 gün kendine yetme**; düzenli tatbikat; esnek plan; KBRN eğitimi"
+      ],
+      [
+       "**Yanıt (response)**",
+       "Olay yeri değerlendirmesi ve ihtiyaç analizi; tehlikeli madde tespiti; alanı yalnız eğitimlilere aç (ikinci saldırı riski); arama-kurtarma; yalnız hızlı triyaj"
+      ],
+      [
+       "**İyileşme (recovery)**",
+       "**24 saat içinde** tüm personelle bilgilendirme toplantısı; 2-3 ayda kritik mortalite ve triyaj doğruluğu analizi; onarım; psikolojik ilk yardım ve ruh sağlığı desteği"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hastane: acil, ameliyathane ve yoğun bakımı hızla boşalt, personel ve ekipmanı çağır, afet planını başlat; rutin hastalar için de yer ayır.",
+      "**Hastane kapatma (lockdown):** yaralı, aile, basın ve meraklı akınını kontrol et; içeride de iyi niyetli ama fazla personelin bakım alanını doldurmasını engelle.",
+      "Her bakım noktasında (giriş, travma odası, ameliyathane, yoğun bakım, servis) bir triyaj sorumlusu kaynak dağıtır.",
+      "Hastane yıkılabilir: **tahliye planı** her afet planının parçası olmalı.",
+      "Ayrıntılı afet yönetimi: Hastane öncesi ve afet yönetimi bölümü."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "oks",
+   "title": "Olay Komuta Sistemi ve güvenlik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "OKS birimi",
+      "Görev"
+     ],
+     "rows": [
+      [
+       "Olay komutanı",
+       "Hedef ve öncelikleri koyar, genel sorumluluk; yanında irtibat, halkla ilişkiler ve güvenlik sorumluları"
+      ],
+      [
+       "Operasyon",
+       "Olay eylem planını uygular, tıbbi personel dahil tüm kaynakları yönetir"
+      ],
+      [
+       "Planlama",
+       "Eylem planı yazar, bilgiyi toplar ve değerlendirir, kaynak durumunu izler"
+      ],
+      [
+       "Lojistik",
+       "Olayın ve müdahale edenlerin gereksinimlerini sağlar"
+      ],
+      [
+       "Finans-idare",
+       "Maliyet, sözleşme, hukuki danışmanlık, personel kaydı"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yapı her afette aynıdır; anahtar kişiler olaydan **önce** belirlenir ve 7/24 doldurulur. Hastanedeki karşılığı HOKS (HICS). Olağan yönetim hiyerarşisi kullanılmaz.",
+      "**Sahada tehlikeler:** trafik, düşme, yıkılmış yapı, kesik ve yanık, enfeksiyon, duman, KBRN, silah ve patlayıcı, hava koşulları, elektrik ve gaz hatları, düşmanca eylem.",
+      "**KKE:** iş eldiveni, baret, bot, gözlük, kafa lambası; cerrahi eldiven, N95 ya da kimyasal filtreli maske, geçirimsiz tulum. Radyasyonda **kişisel dozimetre.**",
+      "Kirlenmiş yaralı (biyolojik toksin, kimyasal, radyoaktif partikül) acile girmeden **dekontaminasyon:** en az giysileri çıkar, sabun ve suyla yıka. Kanama kontrolü, göğüs dekompresyonu, havayolu ve antidot dekontaminasyon öncesi de yapılabilir, uygun KKE ile."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11'e göre kitlesel olayda 'beklenen' kategorisi, olağan acil bakımla afet tıbbı arasındaki en temel farkı gösterir: kurtarılması çok zor olana ayrılmayan zaman, önlenebilir birçok ölümü engeller."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Olay Komuta Sistemi ilk olarak 1970'lerde Kaliforniya'daki orman yangınlarında farklı kurumların birlikte çalışamaması üzerine geliştirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Doğru hasta, doğru yer, doğru zaman.",
+      "MCI: topluluğun en büyük yararı.",
+      "Kırmızı, sarı, yeşil, beklenen, siyah.",
+      "Sürekli yeniden triyaj.",
+      "OKS: komuta, operasyon, planlama, lojistik, finans.",
+      "Dekontaminasyon acilden önce."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "MCE kaynakları zorlar, MCI aşar, MEI sağlık sisteminin kendisini bozar.",
+      "Afet planı en az 5 gün yerel kendine yetmeyi öngörmeli.",
+      "OKS'de bir kişi 3-7 kişiyi yönetir.",
+      "Kitlesel olayda ilk gelenler çoğunlukla hafif yaralılardır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Acil servisinizin afet planında triyaj sorumlusunun kim olduğunu ve yeşil alanın nerede açılacağını bugünden öğren.",
+      "Afet anında kendini kahramanca olay yerine atma: OKS'ye bildir, sana görev verilsin.",
+      "Kimyasal olayda yaralı kapıdan girdiyse, acilin bir bölümü de artık kirlenmiştir: alanı kapat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Şehir içinde patlama. Acile ilk 10 dakikada 15 yürüyerek gelen yaralı (kesik, kulak çınlaması), sonra ambulansla 3 ağır yaralı geliyor.",
+     "question": "Nasıl organize olursun?",
+     "answer": "Afet planını ve HOKS'u başlat; girişte triyaj sorumlusu. Yürüyen yaralıları yeşil alana al ama patlama olduğu için kulak zarı ve akciğer barotravması açısından yeniden triyaj et. Ağır yaralılar kırmızı: x ve primer bakı, hasar kontrol; sekonder bakı ve BT sonraya. İkinci saldırı ve kimyasal kirlenme olasılığını düşün; güvenlik."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Mass casualty incident triage",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=mass%20casualty%20triage"
+  }
+ ]
+}

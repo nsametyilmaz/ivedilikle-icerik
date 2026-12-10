@@ -1,20 +1,44 @@
 {
  "id": "txa",
- "title": "TXA",
+ "title": "TXA (traneksamik asit)",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "CRASH-2 + CRASH-3 + Avrupa travma kılavuzu 2023",
+ "mainGuideline": "ATLS 11 (2025) + CRASH-2 + CRASH-3 + Avrupa travma kılavuzu 2023",
  "summary": [
-  "Traneksamik asit: kanayan veya kanama riski yüksek travma hastasına yaralanmadan sonraki ilk 3 saatte.",
-  "Doz: 1 g IV 10 dakikada, ardından 1 g 8 saatte (infüzyon).",
-  "3 saatten sonra başlanması önerilmez (CRASH-2'de kanamaya bağlı ölüm arttı).",
-  "Hafif-orta TBH'de (GKS 9-15) ilk 3 saatte TXA kafa travmasına bağlı ölümü azalttı (CRASH-3).",
-  "Postpartum kanamada da 1 g, ilk 3 saatte (WOMAN)."
+  "**Endikasyon:** ağır kanamalı (özellikle hipotansif) ya da kanama riski yüksek travma hastası, **yaralanmadan sonraki ilk 3 saat** içinde. Ne kadar erken o kadar iyi.",
+  "**Doz (ATLS 11):** 1 g IV 10 dakikada + 1 g 8 saatte infüzyon **ya da tek doz 2 g IV;** ikisi de güvenli ve etkili. Doz kurum protokolüne göre.",
+  "**3 saatten sonra başlanmaz** (hiperfibrinoliz kanıtı yoksa): CRASH-2'de geç TXA kanamaya bağlı ölümü artırdı.",
+  "**TBH:** ATLS 11, ilk 3 saatte tek doz 2 g ya da 1 g + 1 g'yi destekliyor; CRASH-3'te hafif-orta TBH'de kafa travmasına bağlı ölüm azaldı.",
+  "Postpartum kanamada da (WOMAN) ilk 3 saat; **GİS kanamada önerilmez** (HALT-IT)."
  ],
  "sections": [
+  {
+   "key": "tekbakis",
+   "title": "TXA tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Kime:** kanayan ya da kanama riski yüksek travma; TBH.",
+      "**Ne zaman:** ilk 3 saat; ideal ilk 1 saat.",
+      "**Doz:** 1 g + 1 g/8 saat ya da 2 g tek doz.",
+      "**Kime değil:** > 3 saat (hiperfibrinoliz yoksa), GİS kanama."
+     ],
+     "refs": [
+      "atls11",
+      "crash2",
+      "crash3"
+     ]
+    }
+   ],
+   "ozet": true
+  },
   {
    "key": "kullanim",
    "title": "Kullanım",
@@ -29,19 +53,27 @@
      "rows": [
       [
        "Travmada kanama",
-       "1 g IV 10 dk + 1 g 8 saat; ilk 3 saat (ideal 1 saat)"
+       "1 g IV 10 dk + 1 g 8 saat, **ya da 2 g IV tek doz;** ilk 3 saat (ideal 1 saat)"
       ],
       [
-       "TBH (GKS 9-15, BT'de kanama veya hafif)",
-       "Aynı doz, ilk 3 saat (CRASH-3)"
+       "TBH",
+       "İlk 3 saatte 2 g tek doz ya da 1 g + 1 g (CRASH-3: hafif-orta TBH'de yarar; ağır TBH'de yarar gösterilemedi)"
+      ],
+      [
+       "Hastane öncesi",
+       "Birçok sistemde sahada başlıyor (STAAMP: 2 g tek doz, alt gruplarda yarar; PATCH-Trauma: 6 ayda iyi fonksiyonel sonuç artmadı, erken mortalite daha düşük)"
+      ],
+      [
+       "> 3 saat",
+       "Hiperfibrinoliz (viskoelastik testte) kanıtlanmadıkça başlama"
       ],
       [
        "Postpartum kanama",
-       "1 g IV 10 dk; 30 dk sonra kanama sürerse ikinci 1 g"
+       "1 g IV 10 dk; 30 dk sonra kanama sürerse ikinci 1 g (WOMAN)"
       ],
       [
        "GİS kanama",
-       "Önerilmez (HALT-IT: yarar yok, tromboz arttı)"
+       "Önerilmez (HALT-IT: yarar yok, venöz tromboz arttı)"
       ],
       [
        "Epistaksis",
@@ -49,9 +81,12 @@
       ]
      ],
      "refs": [
+      "atls11",
       "crash2",
       "crash3",
-      "eutrauma23"
+      "eutrauma23",
+      "staamp",
+      "patch"
      ]
     },
     {
@@ -84,7 +119,64 @@
        "decimals": 0
       }
      ],
-     "note": "Çocukta doz kaynaklar arasında değişir (15 mg/kg yükleme + 2 mg/kg/saat ya da 15 mg/kg tekrar) [T]. Erişkinde 1 g + 1 g."
+     "note": "Çocukta doz kaynaklar arasında değişir (15 mg/kg yükleme + 2 mg/kg/saat ya da 15 mg/kg tekrar) [T]. Erişkinde 1 g + 1 g ya da 2 g."
+    }
+   ]
+  },
+  {
+   "key": "mekanizma",
+   "title": "Nasıl çalışır",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "TXA sentetik bir lizin analoğudur: plazminojenin **lizin bağlama bölgesine** geri dönüşümlü bağlanır, plazminin fibrine bağlanmasını engeller, fibrinolizi azaltır ve pıhtıyı sabitler. Travmada patolojik hiperfibrinoliz süren kanamaya katkıda bulunur.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Kanıt",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Hasta",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "CRASH-2 (2010)",
+       "20.211 kanamalı travma hastası",
+       "Tüm nedenli ölüm %16,0'dan %14,5'e indi; kanamaya bağlı ölüm ilk 1 saatte belirgin azaldı; **3 saatten sonra** verilince arttı"
+      ],
+      [
+       "CRASH-3 (2019)",
+       "12.737 TBH, ilk 3 saat",
+       "Hafif-orta TBH'de (GKS 9-15) kafa travmasına bağlı ölüm azaldı; ağır TBH'de fark yok"
+      ],
+      [
+       "STAAMP (2021)",
+       "Hastane öncesi, kanama riski olan",
+       "30 gün mortalitede genel fark yok; erken verilenlerde ve ağır şokta yarar sinyali"
+      ],
+      [
+       "PATCH-Trauma (2023)",
+       "Hastane öncesi, koagülopati riski yüksek",
+       "6 ayda iyi fonksiyonel sonuç farkı yok; 24 saat ve 28 gün mortalite daha düşük"
+      ]
+     ],
+     "refs": [
+      "crash2",
+      "crash3",
+      "staamp",
+      "patch"
+     ]
     }
    ]
   },
@@ -96,12 +188,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "TXA'nın etkisi zamanla hızla azalır: CRASH-2 analizinde her 15 dakikalık gecikme yararı yaklaşık %10 azaltıyordu."
+     "text": "CRASH-2 analizinde TXA'nın yararı her 15 dakikalık gecikmede yaklaşık %10 azalıyordu: TXA zamana bağımlı bir ilaçtır."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "PATCH-Trauma (2023) çalışmasında prehospital TXA 6 ayda iyi fonksiyonel sonucu artırmadı, ancak 24 saatte ve 28 günde mortalite daha düşüktü."
+     "text": "ATLS 11'in ayrılış kontrol listesi TXA dozunu doğrudan '2 g IV' olarak yazıyor; tek doz uygulama sahada ve acilde pratikliği nedeniyle yaygınlaşıyor."
     }
    ]
   },
@@ -114,7 +206,8 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "1 g + 1 g, ilk 3 saat.",
+      "İlk 3 saat.",
+      "1 g + 1 g ya da 2 g.",
       "3 saatten sonra verme.",
       "GİS kanamada yok.",
       "TBH (GKS 9-15) yararlı."
@@ -132,8 +225,9 @@
      "kind": "exam",
      "items": [
       "TXA plazminojenin lizin bağlama bölgesini bloke ederek fibrinolizi inhibe eder.",
+      "3 saatten sonra başlanan TXA CRASH-2'de kanamaya bağlı ölümü artırdı.",
       "Nöbet yüksek dozlarda yan etkidir.",
-      "HALT-IT: üst ve alt GİS kanamada TXA mortaliteyi azaltmadı, venöz trombozu artırdı."
+      "HALT-IT: GİS kanamada TXA yararsız, VTE arttı."
      ]
     }
    ]
@@ -147,9 +241,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Ambulans ilk dozu verdiyse saatini kaydet; ikinci dozu (8 saat infüzyon) acilde başlat.",
-      "Yaralanma saati bilinmiyorsa en kötü senaryoyu düşün; 3 saati geçtiği kesinse verme.",
-      "TXA'yı 100 mL SF içinde 10 dakikada ver; hızlı bolus hipotansiyon yapabilir."
+      "Ambulans çağrısında yaralanma saatini mutlaka sor ve yaz: TXA kararı ona bağlı.",
+      "Sahada 1 g verildiyse acilde ikinci 1 g'yi 8 saatlik infüzyonla devam ettir; 2 g tek doz verildiyse tekrar gerekmez.",
+      "TXA, kanama kontrolünün yerini tutmaz: turnike, kuşak ve ameliyat gecikmesin."
      ]
     }
    ]
@@ -162,14 +256,24 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Düşme sonrası 2 saat içinde getirilen 70 yaşında erkek, GKS 13, BT'de küçük subdural hematom, başka kanama yok.",
-     "question": "TXA verir misin?",
-     "answer": "Evet. CRASH-3'e göre hafif-orta TBH'de ilk 3 saatte 1 g IV 10 dakikada + 1 g 8 saatte kafa travmasına bağlı ölümü azaltır. Antikoagülan kullanımını sor ve gerekirse geri döndür."
+     "text": "Yaralanmadan 50 dakika sonra gelen, KB 86/50, pelvik kırıklı hasta. Ambulansta TXA verilmemiş.",
+     "question": "TXA?",
+     "answer": "Evet: ilk 3 saat içinde, hipotansif kanama. 2 g IV tek doz ya da 1 g 10 dakikada + 1 g 8 saatte. Pelvik kuşak, MTP, kalsiyum ve kaynak kontrolüyle birlikte."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "crash2",
    "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
@@ -201,8 +305,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
   },
   {
+   "id": "staamp",
+   "title": "Prehospital tranexamic acid use in injured patients at risk for hemorrhage: the STAAMP randomized clinical trial",
+   "authors": "Guyette FX, et al.",
+   "journal": "JAMA Surg. 2021;156(1):11-20",
+   "year": 2021,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33016996/"
+  },
+  {
+   "id": "patch",
+   "title": "Prehospital tranexamic acid for severe trauma (PATCH-Trauma)",
+   "authors": "PATCH-Trauma Investigators and ANZICS Clinical Trials Group",
+   "journal": "N Engl J Med. 2023;389(2):127-136",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37314244/"
+  },
+  {
    "id": "utd",
-   "title": "UpToDate: Tranexamic acid: Drug information",
+   "title": "UpToDate: Tranexamic acid in trauma",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,

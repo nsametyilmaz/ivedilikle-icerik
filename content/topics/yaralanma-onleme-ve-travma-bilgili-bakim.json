@@ -1,0 +1,365 @@
+{
+ "id": "yaralanma-onleme-ve-travma-bilgili-bakim",
+ "title": "Yaralanma önleme ve travma bilgili bakım",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 18-19",
+ "summary": [
+  "Kazalar çoğunlukla **öngörülebilir ve önlenebilir:** belirli yerlerde ve gruplarda kümelenir. Travma ekibi önleme için en güncel yerel veriyi taşır.",
+  "**Üç E:** çevre/mühendislik (en etkili), eğitim (en az etkili), yasa ve denetim (enforcement); en iyisi üçünü birlikte kullanmak. Bazıları dördüncü E olarak **hakkaniyeti** (equity) ekler.",
+  "**Pasif önlem** (hava yastığı, sıcak su ısısı sınırlayıcı) kişinin karar vermesini gerektirmez ve daha etkilidir; **aktif önlem** (emniyet kemeri) her seferinde seçim ister. **Haddon matrisi:** insan-araç-çevre × olay öncesi-olay-olay sonrası.",
+  "Taramalar: yakın partner şiddeti için **HARK** (≥ 1 evet = pozitif), çocuk ve yaşlı istismarı, ruh sağlığı (travma sonrası depresyon %30-40, TSSB %20-30).",
+  "**Travma bilgili bakım:** hastanın ve ekibin geçmiş travmaları olduğunu bilerek iletişim kurmak, **yeniden travmatize etmemek.** Dört R: fark et (realize), tanı (recognize), yanıt ver (respond), yeniden travmatizasyondan kaçın (resist).",
+  "Bağırma, tehdit ('bağlarız'), yargılama ve alay yerine: kendini tanıt, adını sor, ne yaptığını açıkla, açık uçlu soru sor, 'Size nasıl yardım edebilirim?'"
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Önleme:** bağlamı kaydet ve sevkte aktar (Üç E ile).",
+      "**Tara:** HARK, istismar, alkol, intihar ve ruh sağlığı; kaynağın varsa.",
+      "**Konuş:** sakin ses, göz teması, açıkla, seçenek sun.",
+      "**Kaçın:** bağırma, tehdit, yargı, alay.",
+      "**Ekibe de bak:** ikincil travma ve tükenmişlik."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "onleme",
+   "title": "Yaralanma önleme çerçeveleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Eşik noktalar haritada kümelenir: yanlış ayarlı trafik ışığı, görünmeyen yaya geçidi, içki satış yerlerine yakınlık. Kök nedenler çoğu zaman **sağlığın sosyal belirleyicileridir** (yoksulluk, barınma, eğitim, sağlığa erişim).",
+      "**Haddon matrisi:** 'modern yaralanma önlemenin babası' William Haddon (1968); hava yastığı 'olay' anında 'araca' ait bir önlemdir.",
+      "**Birincil önleme:** olayı hiç yaşatmamak (alkollü sürücü denetimi, silaha erişimi azaltma, yanmaz yapı malzemesi). **İkincil:** erken tanı ve tekrarı önleme (emniyet kemeri, duman dedektörü, toplum şiddet müdahalesi). **Üçüncül:** uzun dönem sonuçları azaltma (rehabilitasyon, kaliteli acil ve sağlık hizmetine erişim).",
+      "**Hastaneye dayalı şiddet müdahale programları** tekrar yaralanmayı azaltır, maliyet etkindir.",
+      "Düşük gelirli ülkeler dünyadaki araçların yaklaşık %1'ine sahip ama trafik ölümlerinin %13'ü orada; trafik yaralanması 1-29 yaşta ölümün **önde gelen** nedeni. Bogota 1996-2006'da çok yönlü bir programla trafik ölümünü %50 azalttı. **Vizyon Sıfır** İsveç'te başladı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "Risk etmeni",
+      "Önleme"
+     ],
+     "rows": [
+      [
+       "Yaşlıda düşme",
+       "Kırılganlık, çevre",
+       "Senkop araştırması, düşme değerlendirmesi, ev güvenliği, ilaç gözden geçirme"
+      ],
+      [
+       "Kişiler arası şiddet",
+       "Yoksulluk, sosyal belirleyiciler",
+       "Hastane temelli şiddet müdahalesi, tarama, barınma, iş"
+      ],
+      [
+       "Kendine zarar",
+       "Depresyon, silaha kolay erişim, alkol",
+       "Birinci basamak taraması, farkındalık, ruh sağlığına erişim"
+      ],
+      [
+       "Yüksekten düşme (inşaat)",
+       "Gevşek güvenlik, alkol",
+       "Mevzuat, ekipman denetimi, çift korkuluk, emniyet kemeri"
+      ],
+      [
+       "Motosiklet",
+       "Kask yasası yok, alkol",
+       "Mevzuat, koruyucu donanım"
+      ],
+      [
+       "Araç-yaya",
+       "Alkol, kötü yol tasarımı, yaş",
+       "Farkındalık, gece parlak giysi ve reflektör"
+      ],
+      [
+       "Kazara ateşli silah",
+       "Silaha erişim",
+       "Silah güvenliği eğitimi, tetik kilidi"
+      ],
+      [
+       "Yakın partner şiddeti",
+       "Önceki şiddet, sosyoekonomik, sağlıksız baş etme",
+       "Eğitim, her düzeyde tarama, mevzuat"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İlk muayenede bağlamı not et (köşe mi, yolun ortası mı; kask; alkol; barınma; düşmenin olduğu yer, halı, merdiven) ve sevkte aktar: bu bilgi kaybolursa geri getirilemez.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tarama",
+   "title": "Tarama araçları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "calc",
+     "id": "hark",
+     "title": "HARK (yakın partner şiddeti, son 1 yıl)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "H: Partneriniz ya da eski partneriniz sizi aşağıladı ya da başka biçimde duygusal istismar etti mi?",
+       "points": 1
+      },
+      {
+       "label": "A: Partnerinizden ya da eski partnerinizden korktunuz mu?",
+       "points": 1
+      },
+      {
+       "label": "R: Partneriniz ya da eski partneriniz sizi tecavüze ya da herhangi bir cinsel etkinliğe zorladı mı?",
+       "points": 1
+      },
+      {
+       "label": "K: Partneriniz ya da eski partneriniz sizi tekmeledi, vurdu, tokatladı ya da başka biçimde fiziksel olarak incitti mi?",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "Negatif",
+       "level": "low",
+       "note": "Yine de şüphede bırakma; sonraki karşılaşmada tekrar sor"
+      },
+      {
+       "min": 1,
+       "label": "Pozitif: yakın partner şiddeti",
+       "level": "high",
+       "note": "Güvenlik sorularını sor, güvenlik planı, sosyal hizmet ve yasal bildirim"
+      }
+     ],
+     "note": "Cinsiyet, yaş, gelir, eğitim ya da meslekten bağımsız herkese uygulanır; aynı cinsiyetten ilişkilerde de olur. Kadınların 4'te 1'i, erkeklerin 10'da 1'e yakını yaşamı boyunca yakın partner şiddeti yaşar (ATLS 11)."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Çocuk istismarı tarama soruları** (ATLS 11 örneği): ciddiyete göre gecikmiş başvuru, öyküyle bulgunun uyumsuzluğu, yürümeyen çocukta herhangi bir ezik ya da saçlı deri/ekstremite şişliği gibi muayene bulguları, bakımsızlık, ek kaygı. Pozitif tarama hekime bildirim başlatır; tek başına yasal bildirim eşiği değildir.",
+      "**Yaşlı istismarı:** dünyada her 6 yaşlıdan 1'i; fiziksel, psikolojik, cinsel, mali, ihmal ve kişisel hak ihlali.",
+      "**Ruh sağlığı:** **PC-PTSD-5** (son 1 ayda kâbus ya da istenmeyen düşünce, kaçınma, sürekli tetikte olma, uyuşma ve kopma, suçluluk; 'evet' sayısı arttıkça olasılık artar) ve **Yaralanmış Travma Sağ Kalanı Taraması (ITSS):** yatışta TSSB ve depresyon riski (her alt ölçekte ≥ 2 pozitif).",
+      "Tarama başlatmadan önce **yönlendirme kaynağı** olsun; yoksa sonucu kesin bakım merkezine ilet."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tic",
+   "title": "Travma bilgili bakım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hasta ve aile geçmiş ve kuşaklar boyu travmayla gelir; tepkiler farklıdır (kapanma ya da saldırganlık). Kendi tepkini başkasına yükleme.",
+      "**SAMHSA'nın altı ilkesi:** güvenlik; güvenilirlik ve şeffaflık; akran desteği; iş birliği ve karşılıklılık; güçlendirme, söz hakkı ve seçim; kültürel, tarihsel ve cinsiyet konuları.",
+      "Kontrol duygusunu geri ver: iletişim için tek bir kişi, uygunsa telefonuna erişim, güvenliyse oturtup çevresini görmesini sağlama.",
+      "Şiddet mağdurları damgalanabilir; yargılayıcı ve alaycı yorum yapma. Hastanın onayı olmayan kolluk varlığı güvensizlik yaratır.",
+      "Travma bilgili bakım taburculukta bitmez: izlemin önündeki engelleri birlikte planla. Aile için temiz, güvenli bekleme alanı, su, mendil, tuvalet."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yap",
+      "Yapma"
+     ],
+     "rows": [
+      [
+       "Normal, sakin sesle saygılı konuş; göz teması; olumlu beden dili; etkin dinle; açık uçlu sor; nezaket, sabır, kabul",
+       "Bağırma, sözünü kesme, yargılama, varsayımda bulunma, alay etme"
+      ],
+      [
+       "'Ben acil hekimi Dr. X; trafik kazası nedeniyle acil servistesiniz. Çok şey oluyor ama hepimiz size yardım için buradayız. Sesime odaklanın, ne yaptığımızı ve nedenini anlatacağım.'",
+       "'Kavga etmeyi bırak. Sakin ol. Bunu yapmak zorundayız.'"
+      ],
+      [
+       "'Size nasıl hitap etmemi istersiniz?' 'Burada olduğunuzu haber vermemizi istediğiniz biri var mı?'",
+       "'Seni bağlayacağız.'"
+      ],
+      [
+       "Direnen hastaya: 'Bunun zor olduğunu anlıyorum; ama ciddi bir yaralanmanız var mı bulmak için size dokunarak muayene etmem gerekiyor.'",
+       "'Eminim hak etmiştir.' 'Kesin yalnızca kendi işine bakıyordu.'"
+      ],
+      [
+       "Yanıt vermeyen ama uyanık hastaya: 'Yanıt vermeme hakkınıza saygı duyuyorum; muayeneye devam edip her şeyi açıklayacağım.'",
+       ""
+      ],
+      [
+       "Tehdit ve küfürde: 'Az önce ___ dediniz; bu dil burada kabul edilmiyor.' Çalışanı korumak da travma bilgili bakımın parçasıdır",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekip",
+   "title": "Sağlık çalışanında travma",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**İkincil travma:** başkasının acısına tanıklıktan doğan erken belirtiler (istenmeyen düşünceler, kaçınma, olumsuz duygudurum); TSSB tanısına varabilir, mesleki risk etmenidir.",
+      "**Dolaylı (vicarious) travma:** tekrarlayan maruziyetle dünya görüşünün kalıcı değişmesi.",
+      "Koruyucu etmenler: iş yükünün düzenlenmesi, iş ortamında sosyal destek, ekip içi bağlantı, yapılandırılmış bilgilendirme toplantıları. Travma bilgili kurumlarda iş doyumu artar, tükenmişlik azalır."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Haddon matrisi 1968'de karayolu güvenliği için tasarlandı; bugün yanıktan ateşli silaha kadar her mekanizmada beyin fırtınası aracı olarak kullanılıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11, travma bilgili bakımı yeni bir bölüm olarak ekledi ve dünyanın bazı yerlerinde 'insancıl bakım' adıyla anıldığını belirtiyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kaza istatistiklerinde ölümcül olmayan yaralanmalar polis kayıtlarında eksik kalır; San Francisco'da hastanelerin verisi Vizyon Sıfır önceliklerini değiştirdi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Üç E: mühendislik, eğitim, denetim.",
+      "Pasif önlem > aktif önlem.",
+      "HARK ≥ 1 = pozitif.",
+      "Dört R: fark et, tanı, yanıt ver, yeniden travmatize etme.",
+      "'Bağlarız' deme; 'Size nasıl yardım edebilirim?' de."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Haddon matrisinin eksenleri: insan, araç, çevre × olay öncesi, olay, olay sonrası.",
+      "Travma sonrası depresyon %30-40, TSSB %20-30.",
+      "Emniyet kemeri aktif, hava yastığı pasif önlemdir.",
+      "Trafik yaralanması dünyada 1-29 yaşta ölümün önde gelen nedenidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ajite travma hastasında ilk 30 saniyede kendini tanıt ve adını sor; çoğu zaman kısıtlamaya gerek kalmaz.",
+      "Düşen yaşlının taburculuk notuna 'ev güvenliği, ilaç gözden geçirme, görme kontrolü' önerisini yaz.",
+      "Partner şiddeti şüphesinde soruları partner odadan çıkınca sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Bacağından iki kurşun yarası olan 25 yaşında erkek, vital bulgular normal, sedyede doğrulmuş, 'Ne yapıyorsunuz?' diye bağırıyor ve monitör kablolarını çekiyor. Bir çalışan 'Sakin ol ve yat' diye bağırıyor, hemşire bağlama kayışlarını getiriyor.",
+     "question": "Ne yaparsın?",
+     "answer": "Sesini alçalt, kendini tanıt, adını sor, nerede olduğunu ve neden kabloların takıldığını açıkla, 'Size nasıl yardım edebilirim?' diye sor; tek kişi konuşsun. Kontrol duygusunu ver (oturmasına izin, telefonunu sor). Muayeneye devam ederken her adımı anlat. Kısıtlama son çaredir. Sonra şiddet bağlamı, güvenlik ve ruh sağlığı taraması."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Intimate partner violence: Intervention and patient management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=intimate%20partner%20violence%20screening"
+  }
+ ]
+}

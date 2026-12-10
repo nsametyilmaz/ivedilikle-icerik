@@ -1,80 +1,463 @@
 {
  "id": "abdominal-travma-ve-fast",
- "title": "Abdominal travma ve FAST",
+ "title": "Karın travması: FAST, BT ve laparotomi kararı",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + WSES",
+ "mainGuideline": "ATLS 11 (2025), bölüm 21-22 + WSES + EAST",
  "summary": [
-  "İnstabil hasta + FAST pozitif = laparotomi (veya kanama kontrolü); stabil hastada kontrastlı BT.",
-  "FAST'ın negatif olması, özellikle retroperitoneal ve içi boş organ yaralanmasını dışlamaz.",
-  "Emniyet kemeri izi + Chance kırığı = içi boş organ yaralanması düşün.",
-  "Solid organ (karaciğer, dalak) yaralanmalarının çoğu stabil hastada konservatif/anjiyoembolizasyonla izlenir.",
-  "Penetran yaralanma: peritonit, şok veya evisserasyon = laparotomi; stabil bıçaklanmada BT, seri muayene veya lokal yara keşfi."
+  "İlk iş: **dolaşım basamağında gövde kanamasını ara.** Hemodinamisi bozuk, çoklu künt yaralı hastada FAST (yoksa DPL) ile karın içi kanama ya da kirlenme hızla değerlendirilir.",
+  "**Hemodinamisi bozuk + FAST pozitif = laparotomi.** Hemodinamisi bozuk + FAST negatif + pelvis kırığı = **pelvis kanamasını** düşün.",
+  "**BT hemodinamisi normal hastada** yapılır; acil ameliyatı ya da sevki geciktiriyorsa yapılmaz.",
+  "Karın muayenesi bilinç bozukluğu, zehirlenme, omurilik yaralanması ve komşu kırıklarda güvenilmez. **Barsak sesleri güvenilmez; istemsiz defans güvenilir.**",
+  "Künt travmada en sık **dalak ve karaciğer;** bıçakta karaciğer, ateşli silahta **ince barsak** önde.",
+  "Ateşli silahla periton delindiyse neredeyse her zaman ciddi organ yaralanması var: **laparotomi.** Bıçakta seçici yaklaşım: seri muayene, BT, lokal yara keşfi.",
+  "Kemer izi ve Chance kırığı = **içi boş organ** yaralanması. Hemodinamisi normal solid organ yaralanmasında çoğu hasta ameliyatsız izlenir."
  ],
  "sections": [
   {
-   "key": "fast",
-   "title": "FAST ve eFAST",
+   "key": "tekbakis",
+   "title": "Tek bakışta",
    "minutes": 2,
    "blocks": [
     {
-     "type": "list",
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
      "items": [
-      "Pencereler: Morison (sağ üst kadran), splenorenal (sol üst kadran), pelvis (mesane arkası), subksifoid (perikard); eFAST'ta iki taraflı akciğer kayması.",
-      "Morison boşluğu en duyarlı penceredir; karaciğerin alt ucuna (kaudal uç) bak.",
-      "Yaklaşık 200 mL'nin üzerindeki serbest sıvıyı gösterir [T]; dolu mesane pelvis penceresini iyileştirir.",
-      "Tekrarlanabilir: klinik değişiklikte yeniden yap."
+      "**Bozuk + FAST(+):** ameliyathane.",
+      "**Bozuk + FAST(−):** göğüs, pelvis, uzun kemik, dış kanama; FAST'ı tekrarla, gerekirse DPL.",
+      "**Normal hemodinami:** kontrastlı BT (muayene güvenilmezse ya da mekanizma, bulgu, ek tetkik kuşku veriyorsa).",
+      "**Ateşli silah + periton penetrasyonu:** laparotomi.",
+      "**Bıçak, stabil:** seri muayene / BT / lokal yara keşfi.",
+      "**Kemer izi:** içi boş organ, pankreas, Chance.",
+      "**Sevk erken:** gereksiz tetkikle zaman kaybetme."
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "anatomi",
+   "title": "Bölgeler ve mekanizma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Sınırlar ve önem"
+     ],
+     "rows": [
+      [
+       "**Torakoabdominal**",
+       "Önde meme başı hattı, arkada skapula altı hattı ile kosta kenarları arası. Ekspiryumda diyafram 4. aralığa çıkar: alt göğüs yarası karın organlarını da yaralayabilir"
+      ],
+      [
+       "Ön karın",
+       "Kosta kenarları, inguinal bağlar, simfizis ve ön aksiller hatlar arası"
+      ],
+      [
+       "Yan (flank)",
+       "Ön ve arka aksiller hatlar arası, 6. aralıktan iliak kristaya; kalın kas duvarı kısmen korur"
+      ],
+      [
+       "Sırt",
+       "Arka aksiller hatlar arası, skapula ucundan iliak kristaya; retroperiton organları"
+      ],
+      [
+       "Pelvis",
+       "Rektum, mesane, iliak damarlar, kadında iç genital organlar"
+      ],
+      [
+       "Retroperiton",
+       "Abdominal aort, VCİ, duodenumun çoğu, pankreas, böbrekler, üreterler, kolonun bir kısmı: **fizik muayene ve FAST'ta zor görülür**"
+      ]
+     ],
+     "refs": [
+      "atls11"
      ]
     },
     {
-     "type": "flow",
-     "title": "Künt abdominal travma",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Künt karın travması"
-      },
-      {
-       "kind": "decision",
-       "text": "Hemodinamik instabil mi?",
-       "yes": "FAST",
-       "no": "Kontrastlı BT"
-      },
-      {
-       "kind": "decision",
-       "text": "FAST pozitif mi?",
-       "yes": "Laparotomi / kanama kontrolü",
-       "no": "Başka kanama kaynağı ara (göğüs, pelvis, uzun kemik, dış); FAST tekrarı"
-      }
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "En sık yaralanan (yaklaşık, ATLS 11)"
+     ],
+     "rows": [
+      [
+       "Künt",
+       "Dalak %40-55, karaciğer %35-45, ince barsak %5-10; laparotomide retroperiton hematomu %15"
+      ],
+      [
+       "Bıçak",
+       "Karaciğer %40, ince barsak %30, diyafram %20, kolon %15"
+      ],
+      [
+       "Ateşli silah",
+       "İnce barsak %50, kolon %40, karaciğer %30, karın damarları %25"
+      ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Emniyet sistemi",
+      "Akla gelecek yaralanma"
+     ],
+     "rows": [
+      [
+       "Yalnız kucak kemeri (ya da yanlış takılmış)",
+       "Mezenterde yırtık ('kova sapı'), barsak rüptürü, iliak arter ya da aort trombozu, **Chance kırığı,** pankreas ve duodenum"
+      ],
+      [
+       "Omuz kemeri",
+       "Altından kayma (submarining) ile karın üst organları; karotis ya da vertebral arterde intima hasarı, servikal kırık, kot kırığı, akciğer kontüzyonu"
+      ],
+      [
+       "Hava yastığı",
+       "Yüz ve göz yaralanması, kalp ve omurga yaralanması (özellikle çocuk ve kısa boylu)"
+      ]
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
-   "key": "ozel",
-   "title": "Özel durumlar",
-   "minutes": 2,
+   "key": "muayene",
+   "title": "Muayene",
+   "minutes": 3,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "**Dalak yaralanması:** stabil hastada konservatif; kontrast kaçağı varsa anjiyoembolizasyon. Splenektomi sonrası aşılar.",
-      "**Karaciğer:** çoğu konservatif; instabilde paketleme (hasar kontrol).",
-      "**İçi boş organ:** BT'de açıklanamayan serbest sıvı, bağırsak duvarı kalınlaşması, mezenter hematomu; seri muayene.",
-      "**Pankreas ve duodenum:** geç bulgu verir; amilaz/lipaz yükselmesi, BT tekrarı.",
-      "**Penetran (bıçak):** ön karında stabil hasta seri muayene veya BT; ateşli silah yaralanmasında periton penetrasyonu çoğunlukla laparotomi."
+      "**Bak:** ezik, sıyrık, kesi, karın gerginliği (büyük hemoperiton gerginlik olmadan da birikebilir), kemer izi, evisserasyon. Hastayı erkenden döndür: sırt, koltuk altı, perine, genital, cilt kıvrımları.",
+      "**Dinle:** barsak seslerinin varlığı ya da yokluğu **tanısal değildir** (kan, kırık, ekstra-abdominal yaralanma ileus yapar).",
+      "**Perküsyon:** hafif hassasiyet bile peritonit işaretidir; ayrıca rebound aramaya gerek yok.",
+      "**Palpasyon:** istemli kas gerginliği güvenilmez; **istemsiz defans** periton irritasyonunun güvenilir bulgusudur. Gebede uterus.",
+      "**Pelvis:** hipotansiyon + pelvis kırığı = kanama kaynağı pelvis olabilir. Pelvisi elle ittirip çekme; kırık kuşkusunda **büyük trokanterler düzeyinde pelvik kuşak.**",
+      "**Perine, rektum, vajina, gluteal bölge:** üretra ağzında kan, perine hematomu; rektumda kan, sfinkter tonusu; vajinada kesi, unutulmuş tampon. Gluteal penetran yaralanmada rektum yaralanması sık.",
+      "**Prostat palpasyonu** üretra yaralanması için güvenilir değildir."
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Muayeneyi güvenilmez kılanlar: bilinç bozukluğu, alkol ve madde, omurilik yaralanması, kot-omurga-pelvis kırıkları. Bu hastalarda **ek tetkike düşük eşik.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekler",
+   "title": "Ekler: tüp, sonda, grafi, FAST, DPL, BT",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Mide tüpü:** dilatasyonu giderir, aspirasyon riskini azaltır; aspiratta kan üst GİS yaralanmasını düşündürür (yutulmuş kan olabilir). Yüz ortası ya da kafa tabanı kırığında **orogastrik.**",
+      "**İdrar sondası:** üretra ağzında kan, perine hematomu ya da kuşkulu üretra yaralanmasında **retrograd üretrografiden önce takılmaz.** FAST'tan sonra tak (dolu mesane pelvis penceresini iyileştirir).",
+      "**Grafi:** ayakta göğüs grafisi serbest havayı gösterebilir. Hemodinamisi bozuk künt travmada pelvis grafisi kanama kaynağını gösterir; bilinci açık, ağrısı ve hassasiyeti olmayan hastada pelvis grafisi şart değildir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "**FAST**",
+      "**DPL / DPA**",
+      "**Kontrastlı BT**"
+     ],
+     "rows": [
+      [
+       "Endikasyon",
+       "Hemodinamisi bozuk hastada kanama var mı?",
+       "Hemodinamisi bozuk hastada, FAST yoksa ya da kararsızsa",
+       "Hemodinamisi **normal** hasta"
+      ],
+      [
+       "Artıları",
+       "Hızlı, yatak başı, tekrarlanabilir, invaziv değil",
+       "Hızlı, duyarlı; içi boş organ içeriğini de gösterir",
+       "En özgül; organı ve yaralanma derecesini gösterir, retroperitonu görür"
+      ],
+      [
+       "Eksileri",
+       "Uygulayıcıya bağlı; barsak, diyafram, pankreas ve retroperitonu kaçırır; obezite ve cilt altı hava görüntüyü bozar",
+       "İnvaziv; organı ve dereceyi göstermez; retroperitonu kaçırır",
+       "Zaman alır, hastayı taşımak gerekir; kontrast ve radyasyon; barsak, diyafram ve pankreası **erken dönemde kaçırabilir**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**FAST pencereleri:** perikard (subksifoid), hepatorenal (Morison), splenorenal, pelvis; eFAST'ta iki akciğer. Durum değişirse **tekrarla.** Negatif FAST karın içi yaralanmayı dışlamaz.",
+      "**DPL pozitifliği:** aspiratta GİS içeriği, sebze lifi ya da safra; hemodinamisi bozuk hastada **≥ 10 mL kan.** Pelvis kırığı ya da ileri gebelikte açık, **göbek üstü** giriş.",
+      "**BT'de** solid organ yaralanması olmadan serbest sıvı = barsak ya da mezenter yaralanması kuşkusu (erken cerrahi görüş).",
+      "Kısıtlı ortamda (BT ya da USG yoksa) DPL/DPA ve **seri muayene** hâlâ değerlidir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kunt",
+   "title": "Künt karın travmasında karar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Künt karın travması",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Primer bakı + kan ürünleri + TXA (endikasyonda)"
+      },
+      {
+       "kind": "decision",
+       "text": "Hemodinami bozuk mu?",
+       "yes": "FAST (ya da DPL)",
+       "no": "Muayene güvenilmez ya da mekanizma, bulgu, ek tetkik kuşkulu ise kontrastlı BT"
+      },
+      {
+       "kind": "decision",
+       "text": "FAST pozitif mi?",
+       "yes": "Laparotomi (hasar kontrolü); merkez yetersizse ameliyat ya da sevk kararı hemen",
+       "no": "Göğüs, pelvis, uzun kemik, dış kanama ara; pelvik kuşak; FAST tekrarı ya da DPL"
+      },
+      {
+       "kind": "end",
+       "text": "BT'de solid organ yaralanması + hemodinami normal: ameliyatsız izlem, gerekirse anjiyoembolizasyon (cerrahi ekiple)"
+      }
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Künt travmada laparotomi endikasyonları (ATLS 11)"
+     ],
+     "rows": [
+      [
+       "Hemodinamisi bozuk hastada FAST pozitif ya da karın içi kanama kanıtı"
+      ],
+      [
+       "Peritonit"
+      ],
+      [
+       "Serbest hava, retroperitonda hava ya da diyafram yırtığı"
+      ],
+      [
+       "BT'de GİS rüptürü, ağır genitoüriner ya da ağır solid organ yaralanması (merkez yaklaşımına göre)"
+      ],
+      [
+       "DPL'de GİS içeriği ya da safra"
+      ],
+      [
+       "Hemodinamisi bozuk hastada DPL'de ≥ 10 mL kan"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "organ",
+   "title": "Organlara göre",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Organ",
+      "İpucu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "**Dalak, karaciğer, böbrek**",
+       "Sol ya da sağ üst kadran ağrısı, alt kot kırıkları; BT'de laserasyon, kontrast kaçağı",
+       "Şok, hemodinamik bozukluk ya da süren kanama = acil ameliyat. **Hemodinami normalse çoğu ameliyatsız** (yatış, seri muayene, Hb, cerrah); kontrast kaçağında anjiyoembolizasyon. Eşlik eden içi boş organ yaralanması < %5"
+      ],
+      [
+       "**İçi boş organ** (ince barsak, kolon, mezenter)",
+       "**Kemer izi,** Chance kırığı; bazen kanama yok; cilt hassasiyeti peritoniti maskeler",
+       "BT'de açıklanamayan serbest sıvı, barsak duvarı kalınlaşması, mezenter infiltrasyonu; seri muayene, düşük eşikle cerrahi"
+      ],
+      [
+       "**Duodenum**",
+       "Kemersiz sürücüde önden çarpışma, **bisiklet gidonu;** midede kanlı aspirat, retroperitonda hava",
+       "Çift kontrastlı BT, üst GİS pasajı ya da laparotomi"
+      ],
+      [
+       "**Pankreas**",
+       "Epigastriuma doğrudan darbe (omurgaya ezilir)",
+       "**Erken amilaz normal olabilir,** başka nedenle de yükselir. BT ilk **8 saatte** atlayabilir: kuşku sürerse BT tekrarı ya da MRKP; kararsızsa cerrahi keşif"
+      ],
+      [
+       "**Diyafram**",
+       "Sol posterolateral, 5-10 cm; ilk grafi normal olabilir",
+       "Sol torakoabdominal penetranda tanısal laparoskopi; gecikmiş herniasyon riski"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Dalak ve karaciğerde ameliyatsız izlem (WSES)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Ön koşul: **hemodinami normal ya da kan ürünüyle hızla düzelen hasta,** sürekli izleyebilecek ortam, gerektiğinde hemen açılabilecek ameliyathane ve anjiyografi.",
+        "Yaralanma derecesi tek başına ameliyat endikasyonu değildir; karar **fizyolojiye** göre.",
+        "BT'de kontrast kaçağı, psödoanevrizma ya da arteriyovenöz fistül = anjiyoembolizasyon düşün (dalakta ayrıca ağır derece).",
+        "Hemodinamisi bozuk, yanıtsız hasta = ameliyat (dalakta splenektomi; karaciğerde hasar kontrolü, paketleme).",
+        "Splenektomi ya da geniş dalak embolizasyonu sonrası kapsüllü bakterilere karşı aşılama.",
+        "Ameliyatsız izlenen dalakta sonraki günlerde **gecikmiş rüptür** olabilir; taburculukta uyarı."
+       ],
+       "refs": [
+        "wsesdalak",
+        "wseskc"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "WSES 2017 (dalak) ve 2020 (karaciğer)"
+    }
+   ]
+  },
+  {
+   "key": "penetran",
+   "title": "Penetran karın ve pelvis travması",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tüm yaraları bul, **say ve yerini yaz;** hangisinin giriş hangisinin çıkış olduğunu söyleme. Yaraları radyoopak işaretçiyle işaretleyip grafi çek; yara + mermi sayısı genellikle **çifttir** (eski mermi hariç).",
+      "Yarayı **sondalama,** saplı cismi **acilde çıkarma** (ameliyathanede). Evisserasyonu nemli ve örtülü tut.",
+      "**Ateşli silah + periton penetrasyonu:** neredeyse her zaman ciddi karın içi yaralanma; **laparotomi.**",
+      "**Ön karın bıçak yarası:** hastaların yarısından fazlası hipotansiyon, peritonit ya da evisserasyonla gelir (bunlar ameliyat). Kalanlarda periton delinse bile bir bölümünde ameliyat gerektiren yaralanma yoktur: **seçici yaklaşım.**",
+      "Seçici yaklaşım: 24 saat **seri muayene** (çok yüksek doğruluk), BT, ön karında **lokal yara keşfi** (fasya delinmişse ileri değerlendirme, gözlem ya da ameliyat). Bunun için cerrah, personel ve açık ameliyathane gerekir.",
+      "**Yan ve sırt yaraları:** kalın kas koruyucu; hemodinamisi normal hastada seri muayene, **üç kontrastlı BT** (ağız, damar, rektum) ya da DPL.",
+      "**Sol torakoabdominal yara:** diyafram yaralanması kolay kaçar; tanısal laparoskopi sık kullanılır.",
+      "**Kısıtlı ortamda** (savaş alanı, BT ve gözlem olanağı yoksa) seçici ameliyatsız yaklaşım güvenli değildir: **keşif.**"
+     ],
+     "refs": [
+      "atls11",
+      "eastpen"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Penetran travmada laparotomi endikasyonları (ATLS 11)"
+     ],
+     "rows": [
+      [
+       "Hemodinamik instabilite"
+      ],
+      [
+       "Peritonit"
+      ],
+      [
+       "Rektumdan kan"
+      ],
+      [
+       "Mide tüpünden kan ya da hematemez"
+      ],
+      [
+       "Barsak evisserasyonu"
+      ],
+      [
+       "Saplı cisim (impalement)"
+      ],
+      [
+       "FAST pozitif"
+      ],
+      [
+       "DPA'da barsak içeriği ya da > 10 mL kan"
+      ],
+      [
+       "Görüntülemede serbest hava"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hemostaz sağlanana dek **dengeli resüsitasyon:** tam kan ya da kan ürünleri, kanamayı artırmamak için daha düşük arter basıncı hedefi; ABC skoru ≥ 2 ise masif transfüzyon protokolü (hesaplayıcı: C: Dolaşım, şok ve masif transfüzyon). Antibiyotik ve gerekirse tetanoz.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Negatif FAST ile hemodinamisi bozuk hastayı 'karın temiz' diye BT'ye götürmek.",
+      "Kemer izi olan, ilk BT'si 'normal' hastayı muayenesi tekrarlanmadan taburcu etmek: içi boş organ ve pankreas geç belli olur.",
+      "Normal amilazla pankreası dışlamak.",
+      "Bıçak yarasını acilde parmakla ya da klemple sondalamak."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Aynı hekim seri muayene yapsın; küçük değişiklikler böyle yakalanır.",
+      "Açıklanamayan BT serbest sıvısı = barsak ya da mezenter; cerraha haber ver.",
+      "Ateşli silahta yara + mermi sayısı tek ise görüntüleme alanını genişlet (embolize mermi, GİS içinde mermi)."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -87,12 +470,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "FAST'ın duyarlılığı yaklaşık %70-90; ama instabil hastada FAST pozitifliği için özgüllük %95'in üzerindedir. Bu yüzden FAST 'dahil etme' aracıdır, 'dışlama' aracı değildir."
+     "text": "ATLS 11, penetran karın travmasında hasta için en önemli tek kararın 'periton delindi mi?' sorusu olduğunu vurgular: ateşli silahta yanıt evetse ameliyat, bıçakta ise yanıt evet olsa bile seçici yaklaşım mümkündür."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Dalağı alınmış hastalarda kapsüllü bakterilerle (pnömokok, meningokok, H. influenzae) yaşam boyu fulminan sepsis riski vardır."
+     "text": "Barsak sesi dinlemek travmada tanıya katkı sağlamaz; kan, kırık ve karın dışı yaralanma da ileus yapar."
     }
    ]
   },
@@ -105,10 +488,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "İnstabil + FAST pozitif = ameliyathane.",
-      "Stabil = BT.",
-      "Emniyet kemeri izi = içi boş organ.",
-      "FAST negatif dışlamaz."
+      "Bozuk + FAST(+) = laparotomi.",
+      "Bozuk + FAST(−) + pelvis kırığı = pelvis kanaması.",
+      "BT yalnız hemodinamisi normal hastaya.",
+      "İstemsiz defans güvenilir, barsak sesi değil.",
+      "Ateşli silah + periton = laparotomi.",
+      "Kemer izi = içi boş organ.",
+      "Normal amilaz pankreası dışlamaz."
      ]
     }
    ]
@@ -122,9 +508,11 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Kehr bulgusu: dalak yaralanmasında sol omuz ağrısı.",
-      "Grey Turner ve Cullen bulguları retroperitoneal kanamayı gösterir.",
-      "Chance kırığı (lomber fleksiyon-distraksiyon) ile içi boş organ yaralanması birlikteliği."
+      "Künt travmada en sık yaralanan organ: dalak; ateşli silahta ince barsak.",
+      "DPL pozitifliği: GİS içeriği ya da safra; hemodinamisi bozuk hastada ≥ 10 mL kan.",
+      "Pelvis kırığı ya da ileri gebelikte DPL: açık, göbek üstü.",
+      "Bisiklet gidonu travması: duodenum ve pankreas.",
+      "Kehr bulgusu: dalak yaralanmasında sol omuz ağrısı."
      ]
     }
    ]
@@ -138,9 +526,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Seri karın muayenesini aynı hekimin yapması değişiklikleri yakalamayı kolaylaştırır.",
-      "Sarhoş veya entübe hastada karın muayenesi güvenilmez; düşük eşikle BT.",
-      "Antikoagülan kullanan hastada geç dalak rüptürüne karşı taburculuk uyarısı ver."
+      "İdrar sondasını FAST'tan sonraya bırak: dolu mesane pelvis penceresini açar.",
+      "Entübe ya da sarhoş hastada karın muayenesine güvenme; BT eşiğini düşür.",
+      "Ameliyatsız izlenen dalak ve karaciğer hastasına taburculukta geç kanama belirtilerini yazılı anlat."
      ]
     }
    ]
@@ -153,23 +541,60 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Trafik kazası, 30 yaşında kadın. KB 78/40, nabız 135, FAST'ta Morison ve splenorenal boşlukta sıvı. Pelvis stabil.",
+     "text": "Trafik kazası, 30 yaşında kadın. KB 78/40, nabız 135, FAST'ta Morison ve splenorenal boşlukta sıvı. Pelvis grafisi normal.",
      "question": "Ne yaparsın?",
-     "answer": "İnstabil + FAST pozitif: masif transfüzyon, TXA, acil laparotomi (BT'ye götürme)."
+     "answer": "Hemodinamisi bozuk + FAST pozitif: masif transfüzyon, TXA, BT'ye götürmeden acil laparotomi; merkez yetersizse ameliyat ya da sevk kararı hemen."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Sol üst kadranda tek bıçak yarası, 24 yaşında erkek. KB 125/80, nabız 88, karın yumuşak, evisserasyon yok.",
+     "question": "Yaklaşım?",
+     "answer": "Sol torakoabdominal bölge: diyafram yaralanması kaçabilir. Cerrahi ekiple seçici yaklaşım: BT, seri muayene; diyafram için tanısal laparoskopi düşünülür."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "wsesdalak",
+   "title": "Splenic trauma: WSES classification and guidelines for adult and pediatric patients",
+   "authors": "Coccolini F, et al.",
+   "journal": "World J Emerg Surg. 2017;12:40",
+   "year": 2017,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28828034/"
+  },
+  {
+   "id": "wseskc",
+   "title": "Liver trauma: WSES 2020 guidelines",
+   "authors": "Coccolini F, et al.",
+   "journal": "World J Emerg Surg. 2020;15:24",
+   "year": 2020,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32228707/"
+  },
+  {
+   "id": "eastpen",
+   "title": "Practice management guidelines for selective nonoperative management of penetrating abdominal trauma",
+   "authors": "Como JJ, et al.",
+   "journal": "J Trauma. 2010;68(3):721-733",
+   "year": 2010,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20220426/"
   },
   {
    "id": "utd",

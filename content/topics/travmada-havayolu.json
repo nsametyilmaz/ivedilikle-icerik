@@ -1,0 +1,687 @@
+{
+ "id": "travmada-havayolu",
+ "title": "A: Travmada havayolu",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 4 + DAS 2018 kritik hasta entübasyonu",
+ "summary": [
+  "**Konuşabilen hastanın havayolu o an açıktır;** yine de yüz, boyun ve yanık yaralanmasında ödem saatler içinde artar: sık yeniden değerlendir.",
+  "ATLS 11'in yeni vurgusu: **önce resüsite et, sonra entübe et.** RSİ ilaçları ve pozitif basınçlı ventilasyon hipovolemik hastayı kollaps ettirir; dozlar azaltılır, vazopresör hazır.",
+  "Kesin havayolunun mutlak ve acil endikasyonu: **basit manevralarla düzelmeyen havayolu tıkanmasına bağlı yaşamı tehdit eden hipoksi.**",
+  "Entübasyon **video laringoskopla,** buji hazır, **en fazla 3 deneme;** tüp yeri **en az 7 solukta süren EtCO2** ile doğrulanır.",
+  "Entübe edilemiyor, oksijenlenemiyor (CICO): **neşter-buji-tüp krikotirotomi;** başlandıysa kanamaya rağmen tamamlanır.",
+  "Künt travmada tüm manevralar **manuel hat içi stabilizasyonla;** entübasyon sırasında boyunluğun ön kısmı açılır."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Travma havayolu tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Değerlendir:** konuşma, stridor, ses kısıklığı, ağızda kan, yüz/boyun yaralanması, GKS.",
+      "**Basit:** aspirasyon, çene itme, OPA/NPA, balon-valf-maske (iki el, 'mengene' tutuşu), supraglottik cihaz.",
+      "**Hazırla:** ön oksijen, damar yolu ve **resüsitasyon,** kapnografi, kontrol listesi, plan A-B-C-D.",
+      "**RSİ:** azaltılmış doz indüksiyon + nöromüsküler bloker (roküronyum ≥ 1,2 mg/kg ya da süksinilkolin 1 mg/kg), vazopresör hazır.",
+      "**Doğrula:** sürekli EtCO2 (≥ 7 soluk); grafi özofagusu dışlamaz.",
+      "**CICO:** neşter-buji-tüp."
+     ],
+     "refs": [
+      "atls11",
+      "das18"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "endikasyon",
+   "title": "Ne zaman ve ne zaman değil",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Primer bakıda havayolu müdahalesi gerektiren durumlar",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Havayolu tıkanması ya da tehdidi",
+       "Yüz-mandibula kırığı, boyunda büyüyen hematom, laringotrakeal yaralanma, havayolu yanığı, stridor"
+      ],
+      [
+       "Havayolunu koruyamama",
+       "Bilinç bozukluğu, GKS ≤ 8, aspirasyon riski"
+      ],
+      [
+       "Oksijenlenme ya da ventilasyon yetersizliği",
+       "Basit önlemlerle düzelmeyen hipoksi ya da hiperkapni"
+      ],
+      [
+       "Öngörülen kötüleşme ve güvenli nakil",
+       "İlerleyen ödem (yanık, yüz yaralanması), uzun nakil, ajitasyon nedeniyle tetkik yapılamaması"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hemen RSİ'ye iten",
+      "Ertelemeye iten"
+     ],
+     "rows": [
+      [
+       "Maske ya da supraglottik cihazla oksijenlenememe (mutlak endikasyon)",
+       "İyi çalışan üst havayolu cihazı ya da kendi havayolunu koruyan hasta"
+      ],
+      [
+       "Kan, kusmuk, regürjitasyon nedeniyle havayolu açık tutulamıyor",
+       "Hipotansiyon, hemodinamik bozukluk (önce resüsitasyon)"
+      ],
+      [
+       "Yeterli resüsitasyon yapılmış, hemodinami uygun",
+       "Zor havayolu şüphesi ve uzman yolda"
+      ],
+      [
+       "Güvenli nakil için kesin havayolu gerekli",
+       "Daha acil öncelikler; yetersiz personel ya da deneyim"
+      ],
+      [
+       "Uzman hemen ulaşılabilir",
+       "Çok yaralılı olay"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sahada konmuş ve iyi çalışan supraglottik cihaz hemen değiştirilmek zorunda değildir; uygun ekip ve ekipman hazır olunca kontrollü entübasyon yapılır.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Doğrudan havayolu yaralanmaları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Laringotrakeal yaralanma bulguları:** disfaji, ses kısıklığı, stridor, cilt altı ya da mediastinal amfizem, larinks çıkıntısının kaybı, muayeneyle orantısız hassasiyet, krepitasyon, kıkırdak asimetrisi, ekimoz, büyüyen hematom, açık penetran yara.",
+        "Pozitif basınç, tüp ve cerrahi girişim kısmi yırtığı tama çevirebilir ya da yalancı yol açabilir.",
+        "Çoklu yüz-mandibula kırıklarında yumuşak doku sırtüstü pozisyonda geriye düşer; **kondil kırığı trismus** yapabilir.",
+        "Kendini en iyi soluyabildiği pozisyonda (çoğu zaman oturarak) bırak; boyunluk havayolunu tıkamayacak biçimde ayarlanır.",
+        "En güvenli yol bazen **uyanık trakeostomidir** (deneyimli cerrah)."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Havayolu yanığı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Acil entübasyon bulguları:** bilinç bozukluğu, dispne, SpO2 düşmesi, stridor, retraksiyon, tam kat yüz yanığı, ağız ve dil ödemi.",
+        "**Yakın izlem gerektiren bulgular** (tek başına entübasyon endikasyonu değil): kapalı alanda yangın, yanık yüz ve burun kılları, ağızda is, ses kısıklığı, disfaji, salya, karbonlu balgam, hışıltı, geniş yüzeyli yanık.",
+        "CO ve siyanür zehirlenmesini unutma (bkz. İnhalasyon hasarı)."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Zor havayolu öngörüsü",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Anatomik: yüz-boyun travması, kısa boyun, obezite, sınırlı ağız açıklığı, servikal hareket kısıtlaması, ağızda kan.",
+        "Fizyolojik: hipoksi, hipotansiyon, metabolik asidoz, sağ kalp yetmezliği.",
+        "Mallampati acil travmada çoğu zaman uygulanamaz."
+       ],
+       "refs": [
+        "atls11",
+        "das18"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Ek araçlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kapnografi:** dalga formu tüp yerini, ventilasyonu ve perfüzyonu gösterir.",
+        "**Nabız oksimetresi:** desatürasyon geç bulgudur; CO zehirlenmesinde yanıltır.",
+        "**Görüntüleme:** BT larinks-trakea yaralanmasını gösterir; nazoendoskopi (varsa) larinks ve yanığı değerlendirir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "basit",
+   "title": "Oksijen ve temel havayolu",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Oksijen:** rezervuarlı maske; uygunsa yüksek akışlı nazal oksijen (HFNO) ön oksijenlenme ve apneik oksijenlenmede kullanılabilir.",
+      "**Aspirasyon:** kalın uçlu (Yankauer) ile kan ve kusmuk; yabancı cisim.",
+      "**Çene itme:** servikal hareket olmadan dili kaldırır. Baş geri-çene kaldırma künt travmada yapılmaz.",
+      "**Maske ventilasyonu:** iki el ile 'mengene' tutuşu ve ikinci kişi balonu sıkar; OPA ile birlikte en etkili.",
+      "**OPA:** öğürme refleksi olmayan hastada. **NPA:** öğürme refleksi korunmuş hastada; **kafa tabanı kırığı şüphesinde dikkat.**",
+      "**Supraglottik cihaz (laringeal maske vb.):** geçici kurtarma; kesin havayolu değildir.",
+      "Kusma riski olan, havayolunu koruyamayan ama hemen entübe edilemeyen hastada **yan pozisyon** (log-roll ile) düşünülebilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rsi",
+   "title": "Değiştirilmiş hızlı ardışık entübasyon (RSİ)",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Travmada RSİ",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Karar: entübasyon gerekli; x kontrol altında, resüsitasyon başladı"
+      },
+      {
+       "kind": "step",
+       "text": "**Hazırlık:** pozisyon, ön oksijenlenme (nazal O2 15 L/dk ekle), damar yolu ve resüsitasyon, monitör + kapnografi, tansiyon 1-2 dk'da bir"
+      },
+      {
+       "kind": "step",
+       "text": "Roller, plan A (VL ile entübasyon), B (supraglottik/maske), C (bekle-uyandırma değil, oksijenlen), D (cerrahi havayolu) söylenir; **kontrol listesi**"
+      },
+      {
+       "kind": "step",
+       "text": "İndüksiyon (azaltılmış doz) + nöromüsküler bloker; gerekirse aynı anda vazopresör bolusu"
+      },
+      {
+       "kind": "step",
+       "text": "Apne başlayınca hafif maske ventilasyonu (hipoksi, TBH ya da asidoz varsa özellikle)"
+      },
+      {
+       "kind": "step",
+       "text": "~60 sn sonra laringoskopi; manuel hat içi stabilizasyon, boyunluğun önü açık"
+      },
+      {
+       "kind": "decision",
+       "text": "Başarılı mı? (≥ 7 solukta EtCO2)",
+       "yes": "Tüpü sabitle, derinliği yaz, grafi, entübasyon sonrası kontrol listesi",
+       "no": "Maske/LMA ile oksijenlen; bir şeyi değiştir (pozisyon, alet, buji, kişi); en fazla 3 deneme"
+      },
+      {
+       "kind": "decision",
+       "text": "3 denemede başarısız: 'başarısız entübasyon' ilan et. LMA ya da maske ile oksijenlenebiliyor mu?",
+       "yes": "Dur ve düşün: LMA ile sürdür, uzman bekle",
+       "no": "**CICO** ilan et: neşter-buji-tüp krikotirotomi"
+      }
+     ],
+     "refs": [
+      "atls11",
+      "das18"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz (ATLS 11)",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Ketamin (RSİ)",
+       "0,5-2 mg/kg",
+       "Şokta doz azalt; çoğu zaman taşikardi ve hafif hipertansiyon. KİBAS etkisi sanıldığından az"
+      ],
+      [
+       "Ketamin (sedasyon)",
+       "0,5 mg/kg, gerekirse tekrar",
+       "Havayolu ve solunum kollapsı yapabilir"
+      ],
+      [
+       "Etomidat",
+       "0,2-0,3 mg/kg",
+       "Tek doz adrenal baskılanmanın klinik önemi düşük"
+      ],
+      [
+       "Fentanil",
+       "0,5-1 mcg/kg",
+       "İzole kafa travmasında laringoskopi yanıtını azaltır; hipovolemide hipotansiyon"
+      ],
+      [
+       "Propofol, tiyopental",
+       "Deneyimli kişi belirler",
+       "Belirgin hipotansiyon; şokta doz %90'a varan oranda azaltılabilir"
+      ],
+      [
+       "Roküronyum",
+       "0,6-1,2 mg/kg (RSİ için ≥ 1,2)",
+       "Süksinilkolin kadar iyi koşul; sugammadeks travmada pratikte kurtarıcı değil"
+      ],
+      [
+       "Süksinilkolin",
+       "1 mg/kg",
+       "45-60 sn'de etki, 3-5 dk süre. **Hiperkalemi:** yanıktan 24 saat sonra, uzun immobilizasyon, spinal kord yaralanması"
+      ],
+      [
+       "Metaraminol",
+       "0,5-1 mg (ya da 10 mcg/kg) bolus",
+       "İndüksiyona bağlı vazodilatasyon"
+      ],
+      [
+       "Fenilefrin",
+       "50 mcg (ya da 1 mcg/kg) bolus",
+       ""
+      ],
+      [
+       "Efedrin",
+       "6 mg (ya da 0,5 mg/kg) bolus",
+       ""
+      ],
+      [
+       "Adrenalin",
+       "10-50 mcg (1-5 mcg/kg) bolus; 0,05-2 mcg/kg/dk infüzyon",
+       "Ağır hipotansiyonda; yüksek dozda dikkat"
+      ],
+      [
+       "Noradrenalin",
+       "0,1-1 mcg/kg/dk infüzyon",
+       "Periferden seyreltik (ör. 20 mcg/mL), güvenilir yoldan"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Vazopresör, sedatiflerin yaptığı vazodilatasyonu dengelemek içindir. **Kanayan hastada sıvı ve kanın yerini tutmaz.**",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Krikoid bası** tartışmalıdır; görüşü bozuyorsa bırak.",
+      "Görüş yoksa laringoskobu biraz geri çek ve **BURP** (larinksi geriye, yukarı, sağa it) uygula.",
+      "Her yeni deneme bir şeyi değiştirmeli; yoksa başarı şansı artmaz, ödem artar.",
+      "**Tüp yeri:** sürekli EtCO2 (arrestte bile saptanır). Tüpün tellerden geçtiğini görmek, solunum sesi, göğüs hareketi ve SpO2 **güvenilmez.** Grafi endobronşiyal entübasyonu ve pnömotoraksı gösterir, özofageal entübasyonu dışlayamaz."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cerrahi",
+   "title": "Cerrahi (insizyonel) havayolu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Maske, LMA ve entübasyonla oksijenlenemeyen hastada (**CICO**) endikedir. Ağır yüz ve üst havayolu yaralanmasında diğer yöntemler denenmeden de yapılabilir. İlk başarısız entübasyon denemesinden sonra başka bir üye seti açar.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yardımcı manuel servikal stabilizasyonu sürdürür; boyunluğun önü açılır.",
+      "Baskın olmayan el **'larinks tokalaşması'** ile tiroid kıkırdağı tutar, dokuyu gerer, krikotiroid aralığı işaret parmağıyla bulur; el bırakılmaz.",
+      "Tiroid kıkırdaktan krikoide **orta hatta 3-5 cm dikey** cilt kesisi (büyük damarları korur).",
+      "Künt/keskin diseksiyonla membran palpe edilir.",
+      "Membran **enine** kesilir (aşağı-yukarı testere hareketi arka duvarı yaralar).",
+      "Neşterin sapı kesiye sokulup döndürülerek genişletilir; parmakla sert boruya girildiği doğrulanır.",
+      "Sap kılavuzluğunda **buji** trakeaya geçirilir.",
+      "Buji üzerinden yaklaşık **6.0 numara kaflı tüp,** yalnız kaf trakeaya girene kadar ilerletilir.",
+      "Kaf şişirilir, ventilasyon, **EtCO2** ve iki taraflı solunum sesiyle doğrulanır; tüp cilde dikilir."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Kanama ve hava püskürmesi beklenir; **başlandıysa tamamlanır.** Gecikmiş cerrahi havayolu felakettir.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İğne krikotirotomi ve jet ventilasyon küçük çocukta geçici bir seçenektir; ayrıntı için Havayolu bölümündeki Krikotirotomi konusuna bak.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sonrasi",
+   "title": "Entübasyon sonrası",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Yapılacak"
+     ],
+     "rows": [
+      [
+       "A",
+       "Tüpü sabitle, sürekli EtCO2, aspirasyon, grafi (endobronşiyal tüp, pnömotoraks)"
+      ],
+      [
+       "B",
+       "Pozitif basınçla gelişebilecek **tansiyon pnömotoraksı** ara; kan gazı"
+      ],
+      [
+       "C",
+       "Resüsitasyona devam; sedasyona bağlı vazodilatasyon için vazopresör"
+      ],
+      [
+       "D",
+       "Sedasyon ve paralizi muayeneyi kısıtlar, pupil refleksi korunur; boyunluğu yeniden tak"
+      ],
+      [
+       "E",
+       "Sedasyon hipotermiyi artırır: ısıt. Gastrik sonda (kafa tabanı kırığında oral)"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Başlangıç ventilatör ayarı (ATLS 11)",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Tidal hacim",
+       "En fazla **6 mL/kg ideal kilo**"
+      ],
+      [
+       "PEEP",
+       "5 cmH2O (obezde daha yüksek gerekebilir)"
+      ],
+      [
+       "FiO2",
+       "%100 başla, SpO2'ye göre azalt"
+      ],
+      [
+       "Solunum sayısı",
+       "14/dk; PaCO2 35-45 mmHg (EtCO2 30-40) hedefle"
+      ],
+      [
+       "TBH",
+       "PaCO2 **35 mmHg'ye yakın**"
+      ],
+      [
+       "Metabolik asidoz",
+       "Biraz daha düşük PaCO2 pH'yi kısmen düzeltir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hipovolemide EtCO2, PaCO2'yi güvenilir yansıtmaz: sık kan gazı al.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "DOPE: entübe hastada ani kötüleşme",
+      "Ne yap"
+     ],
+     "rows": [
+      [
+       "D: Displacement (yer değiştirme)",
+       "Tüp yerinden çıktı ya da sağ ana bronşa kaydı"
+      ],
+      [
+       "O: Obstruction (tıkanma)",
+       "Mukus tıkacı, kan, tüp bükülmesi: aspirasyon"
+      ],
+      [
+       "P: Pneumothorax",
+       "Pozitif basınçla gelişen basit ya da tansiyon pnömotoraks"
+      ],
+      [
+       "E: Equipment (ekipman)",
+       "Ventilatörden ayır, balonla elle soluttur"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozelgrup",
+   "title": "Özel gruplar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Fark"
+     ],
+     "rows": [
+      [
+       "TBH",
+       "Hipotansiyon, hipoksi ve hiperkapniden kaçın; apne süresini kısalt; yeterli sedasyon KİBAS artışını önler"
+      ],
+      [
+       "Obez",
+       "Başı yukarıda pozisyon, erken OPA, hızlı desatürasyon, daha yüksek PEEP, doz ayarı"
+      ],
+      [
+       "Gebe",
+       "Reflü ve regürjitasyon, azalmış FRK; obez hastaya benzer"
+      ],
+      [
+       "Yaşlı",
+       "Takma dişler maske ventilasyonu için yerinde, entübasyon için çıkar; RSİ sonrası hipotansiyona eğilim: doz azalt"
+      ],
+      [
+       "Çocuk",
+       "Yapılar küçük; büyük oksiput (omuz altına destek); tüm yaşlarda kaflı tüp uygun"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11 'cerrahi havayolu' yerine sık sık 'insizyonel havayolu' ifadesini kullanıyor: amaç cerrah olmayan klinisyenin de bu işlemi yapabileceğini vurgulamak."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kaf ses tellerinin altında olsa bile 'kesin' havayolu kalıcı değildir: hasta her hareket ettirildiğinde (log-roll, BT masası) tüp yer değiştirebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11'e göre iyi hazırlanmış bir ekip bile güvenli RSİ için 5-10 dakikaya ihtiyaç duyar; 'hızlı' kelimesi ilaçla tüp arasındaki kısa süreyi anlatır, telaşı değil."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Konuşan hasta = açık havayolu (şimdilik).",
+      "Önce resüsite et, sonra entübe et.",
+      "VL + buji, en fazla 3 deneme.",
+      "EtCO2 ≥ 7 soluk.",
+      "CICO: neşter-buji-tüp.",
+      "DOPE."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kesin havayolunun mutlak endikasyonu: basit manevralarla düzelmeyen tıkanmaya bağlı yaşamı tehdit eden hipoksi.",
+      "Süksinilkolin hiperkalemisi: yanıktan 24 saat sonra, denerve doku, uzun immobilizasyon.",
+      "Tüp yerinin en güvenilir doğrulaması: sürekli EtCO2. Grafi özofageal entübasyonu dışlayamaz.",
+      "Krikotirotomide cilt kesisi **dikey,** membran kesisi **enine.**",
+      "Entübasyon sonrası ani kötüleşme: **DOPE.**"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Entübasyondan önce kendine sor: 'Bu hastanın şokunu düzelttim mi, yoksa ilacı verince arrest mi olacak?' Kanı takılı, vazopresörü elinde olsun.",
+      "Şoktaki hastada ketamin dozunu yarıya ya da daha azına indir; roküronyumu tam dozda ver (dolaşım yavaş, etki gecikir).",
+      "Video laringoskop ekranını ekibin görebileceği yere çevir: zorlukta yardım hızlanır.",
+      "Krikotirotomi setini (10 numara neşter, buji, 6.0 tüp) entübasyon tepsisinin yanına koy; CICO'da aramakla vakit kaybedilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yüzüstü düşme, 45 yaşında erkek. Bilateral mandibula kırığı, ağızda yoğun kan, oturmak istiyor, SpO2 %90, KB 100/60, GKS 14.",
+     "question": "Yaklaşım?",
+     "answer": "Oturur pozisyonda bırak, aspirasyon, O2. Kanama ve ödem artacak; entübasyon zor olacak. Deneyimli kişiyi çağır, resüsitasyonu başlat, cerrahi havayolu setini aç. Mümkünse uyanık teknik ya da cerrahi havayolu; RSİ yapılacaksa ilk başarısızlıkta hemen neşter-buji-tüp."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "das18",
+   "title": "Guidelines for the management of tracheal intubation in critically ill adults",
+   "authors": "Higgs A, et al. (DAS/ICS/FICM/RCoA)",
+   "journal": "Br J Anaesth. 2018;120(2):323-352",
+   "year": 2018,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29406182/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Airway management in trauma",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=airway%20management%20trauma%20adult"
+  }
+ ]
+}

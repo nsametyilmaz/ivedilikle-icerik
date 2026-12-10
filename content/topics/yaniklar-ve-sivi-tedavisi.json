@@ -2,23 +2,101 @@
  "id": "yaniklar-ve-sivi-tedavisi",
  "title": "Yanıklar ve sıvı tedavisi",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + ABA + ISBI",
+ "mainGuideline": "ATLS 11 (2025), bölüm 9 + ABA",
  "summary": [
-  "Yanık alanı (TYVA): erişkinde dokuzlar kuralı, çocukta Lund-Browder; yüzeyel (1. derece) yanık hesaba katılmaz.",
-  "Sıvı: ATLS 10 başlangıç hızı erişkinde 2 mL/kg/%TYVA (çocukta 3, elektrik yanığında 4); yarısı ilk 8 saatte. Klasik Parkland 4 mL/kg/%TYVA.",
-  "Sıvıyı formüle değil idrar çıkışına göre titre et: erişkin 0,5 mL/kg/saat, çocuk (< 30 kg) 1 mL/kg/saat, elektrik 1-1,5 mL/kg/saat.",
-  "Aşırı sıvı (fluid creep): kompartman sendromu ve ARDS riski.",
-  "Yanık merkezine sevk ölçütlerini bil; çevresel derin yanıkta eskarotomi."
+  "**Önce yanmayı durdur:** ateşi söndür, kaynaktan uzaklaştır; kimyasal tozu fırçala, bol suyla yıka. Yanığı **20 dakika oda ısısında akan suyla** soğut (ilk 3 saatte etkili); **buz yok;** sonra sıcak, kuru örtü.",
+  "ATLS 11 / ABA: **≥ %20 TYVA'da TYVA hesaplanmadan, yaşa göre sabit hızla** Ringer laktat başla: **≤ 5 yaş 125, 6-12 yaş 250, ≥ 13 yaş 500 mL/saat.**",
+  "TYVA belli olunca **düzeltilmiş saatlik hız = (katsayı × kg × %TYVA) ÷ 16:** erişkin ve ≥ 13 yaş **2 mL,** < 13 yaş **3 mL,** elektrik yanığı **4 mL.** Klasik 'yarısı ilk 8 saatte' kalıbına körü körüne uyma.",
+  "Sıvıyı **saatlik idrara göre %10-30 artır ya da azalt:** erişkin **0,5 mL/kg/saat (30-50 mL/saat),** çocuk **1 mL/kg/saat;** elektrikte pigment varken erişkin 100 mL/saat, çocuk 2 mL/kg/saat.",
+  "**Bolus verme** (hipotansiyon yoksa): üçüncü boşluğa gider. ≤ 30 kg çocuğa ek olarak **%5 dekstrozlu RL idame.**",
+  "Profilaktik sistemik antibiyotik yok; tetanoz. Çevresel derin yanıkta eskarotomi. ABA sevk ölçütlerine göre yanık merkezi."
  ],
  "sections": [
   {
-   "key": "alan",
-   "title": "Yanık alanı ve derinlik",
+   "key": "tekbakis",
+   "title": "Yanık tek bakışta",
    "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Dur:** yanmayı durdur, 20 dk akan su, sonra ısıt ve ört.",
+      "**A:** solunum sıkıntısı, stridor, ses kısıklığı, bilinç bozukluğu = entübasyon; en deneyimli kişi, yeterince büyük tüp (erişkin ≥ 7 mm).",
+      "**B:** %100 O2; COHb; kapalı alan = CO ve siyanür.",
+      "**C:** yaşa göre 125 / 250 / 500 mL/saat RL; sonra (2-3-4 × kg × %TYVA) ÷ 16.",
+      "**İdrar:** 0,5 (erişkin) / 1 (çocuk) mL/kg/saat; ±%10-30.",
+      "**E:** hipotermi; çevresel yanıkta nabız ve eskarotomi."
+     ],
+     "refs": [
+      "atls11",
+      "aba"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "primer",
+   "title": "Primer bakıda yanık öncelikleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Durdur:** katran gibi yapışan maddede yanığın dokunulduğunda soğuk olduğundan emin ol. Kimyasalda ekibi koru, dekontaminasyon.",
+      "**Havayolu:** kapalı alanda duman veya kimyasal buhar öyküsü kuşku uyandırmalı. Risk: büyük ve derin yanık, baş-yüzde derin yanık, ağız içi yanık. Çocuğun havayolu daha dar: tıkanma riski daha yüksek. Boyun ve göğüste çevresel yanık havayolunu ve gaz değişimini bozabilir.",
+      "**Solunum:** tüm yanıklılara %100 O2; akciğer grafisi ve kan gazı (başlangıç normal olsa da kötüleşebilir).",
+      "**Dolaşım:** yanık tek başına yaşamı tehdit eden kanama yapmaz; hipotansif yanıklı hastada **başka kanama ara.** Periferik yol hızla açılamazsa IO. Tüm ekstremitelerde nabız.",
+      "**D:** pupiller, GKS, ekstremite hareketi; bilinç değişikliği hipoksi ya da şoku gösterebilir.",
+      "**E:** hipotermi sık; büyük yanıkta soğutma sistemik hipotermi riskini aşabilir, dikkatli ol."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hemen entübasyon",
+      "Havayolu girişimi düşün"
+     ],
+     "rows": [
+      [
+       "Havayolu tıkanması bulgusu: ses kısıklığı, stridor, yardımcı kas kullanımı, sternal çekilme",
+       "Çok büyük alev yanığı (genellikle > %40-50 TYVA)"
+      ],
+      [
+       "Solunum yetmezliği: sekresyonu temizleyememe, yorgunluk, kötü oksijenlenme ya da ventilasyon",
+       "Yaygın ve derin yüz yanığı"
+      ],
+      [
+       "Koruyucu refleksleri bozan bilinç azalması",
+       "Ağız içi yanık"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İlk deneme **kesin olan** olmalı: en deneyimli kişi, yaşa ve cinsiyete uygun büyüklükte tüp. Küçük tüp ventilasyonu, sekresyon temizliğini ve bronkoskopiyi zorlaştırır; ödem gelişirken tüp değiştirmek tehlikelidir. Erişkin bronkoskopu **7 mm,** çocuk bronkoskopu **4,5 mm** iç çaplı tüpe girer.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "alan",
+   "title": "Yanık alanı ve derinliği",
+   "minutes": 3,
    "blocks": [
     {
      "type": "table",
@@ -60,30 +138,136 @@
       ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
      ]
     },
     {
      "type": "list",
      "items": [
-      "Hastanın avuç içi (parmaklar dahil) yaklaşık %1 TYVA'dır; dağınık yanıklarda kullanışlı.",
-      "Derinlik: yüzeyel (eritem), yüzeyel kısmi kalınlık (bül, nemli, ağrılı), derin kısmi kalınlık (soluk, ağrı azalmış), tam kalınlık (beyaz-deri gibi, ağrısız)."
+      "**Yüzeyel (1. derece) yanık hesaba katılmaz.**",
+      "Dağınık yanıkta hastanın **avucu + birleşik parmakları ≈ %1.**",
+      "Büyük yanıkta yanmayan alanı sayıp 100'den çıkarmak kolaydır.",
+      "Sırtı görmek için log-roll; kurum ve büller tabanı gizler, gerekirse sil. Çok açık ya da koyu tenli hastada derinliği gözle ayırmak zordur: dokun.",
+      "Lund-Browder çizelgesi ya da uygulamalar da kabul edilir."
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Derinlik",
+      "Görünüm",
+      "Ağrı"
+     ],
+     "rows": [
+      [
+       "Yüzeyel (1. derece)",
+       "Eritem, bül yok (güneş yanığı)",
+       "Ağrılı; TYVA'ya girmez"
+      ],
+      [
+       "Yüzeyel kısmi kalınlık (2. derece)",
+       "Nemli, homojen pembe, basmakla solar, bül olabilir",
+       "Çok ağrılı"
+      ],
+      [
+       "Derin kısmi kalınlık (2. derece)",
+       "Daha kuru, kırmızı ya da benekli, basmakla solmaz",
+       "Daha az ağrılı"
+      ],
+      [
+       "Tam kalınlık (3. derece)",
+       "Deri gibi; koyu kırmızı, kahverengi ya da mumsu beyaz; kuru, solmaz",
+       "Hafif dokunma ve iğneye duyarsız"
+      ]
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
    "key": "sivi",
-   "title": "Sıvı hesabı",
-   "minutes": 3,
+   "title": "Sıvı resüsitasyonu",
+   "minutes": 4,
    "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre",
+      "Ne ver",
+      "Not"
+     ],
+     "rows": [
+      [
+       "**Başlangıç (TYVA bilinmeden), ≥ %20 göründüğünde**",
+       "≤ 5 yaş **125 mL/saat;** 6-12 yaş **250 mL/saat;** ≥ 13 yaş **500 mL/saat** RL",
+       "Sahada başlanır, primer bakıda sürer; gecikme yanık şokunu artırır"
+      ],
+      [
+       "**Düzeltilmiş hız (sekonder bakıda)**",
+       "Termal/kimyasal: ≥ 13 yaş **2 mL × kg × %TYVA ÷ 16;** < 13 yaş ve ≤ 30 kg **3 mL × kg × %TYVA ÷ 16.** Elektrik (her yaş): **4 mL × kg × %TYVA ÷ 16**",
+       "Ilık izotonik kristaloid, tercihen RL"
+      ],
+      [
+       "**Titrasyon (saatlik)**",
+       "İdrar hedefin altındaysa hızı **%10-30 artır;** üstündeyse **%10-30 azalt**",
+       "Ozmotik diürez (glukozüri, alkol, mannitol) idrarı yanıltır"
+      ],
+      [
+       "**Küçük çocuk (< 30 kg)**",
+       "Ek olarak **%5 dekstrozlu RL idame hızında** (titre edilmez)",
+       "Hipoglisemiyi önler; hiperglisemide dekstrozu çıkar"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "aba"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "İdrar hedefi"
+     ],
+     "rows": [
+      [
+       "Erişkin ve ≥ 13 yaş",
+       "0,5 mL/kg/saat (30-50 mL/saat)"
+      ],
+      [
+       "< 13-14 yaş",
+       "1 mL/kg/saat"
+      ],
+      [
+       "Elektrik yanığı, idrar pigmentli",
+       "Erişkin **100 mL/saat,** çocuk **2 mL/kg/saat;** idrar berraklaşınca 1-1,5 mL/kg/saat, sonra standart"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Formülasyon yalnız **o anki saatlik hızı** hesaplamak içindir; sonraki saatleri yazmaz. Hız idrara göre azaltılır.",
+      "İlk 24-48 saatte **bolus yok;** hipotansiyon varsa resüsitasyon yetersizdir: bolus ver ve saatlik hızı artır. Yalnız düşük idrar, hızın kademeli artırılmasıyla düzeltilir.",
+      "Hem eksik hem aşırı resüsitasyondan kaçın: aşırı sıvı (fluid creep) kompartman sendromu ve ARDS yapar. İnhalasyon hasarı, böbrek yetmezliği, diüretik ve alkol gereksinimi değiştirir.",
+      "Formal resüsitasyon alan her hastaya **idrar sondası.** Ödem geleceği için uzun IV kateter kullan, tüp yerini sık kontrol et."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
     {
      "type": "calc",
      "id": "parkland",
-     "title": "Yanık sıvı hesabı",
+     "title": "Yanık sıvısı (ATLS 11 / ABA)",
      "mode": "formula",
      "inputs": [
       {
@@ -106,83 +290,205 @@
       },
       {
        "id": "katsayi",
-       "label": "Katsayı (erişkin 2, çocuk 3, elektrik 4, Parkland 4)",
+       "label": "Katsayı (≥ 13 yaş 2, < 13 yaş 3, elektrik 4)",
        "unit": "mL/kg/%",
        "default": 2,
-       "min": 1,
+       "min": 2,
        "max": 4,
        "step": 1
-      },
-      {
-       "id": "gecen",
-       "label": "Yanıktan bu yana geçen süre",
-       "unit": "saat",
-       "default": 1,
-       "min": 0,
-       "max": 7.5,
-       "step": 0.5
       }
      ],
      "outputs": [
       {
-       "label": "24 saatlik toplam",
+       "label": "24 saatlik tahmini toplam",
        "expr": "katsayi*kg*tyva",
        "unit": "mL",
        "decimals": 0
       },
       {
-       "label": "İlk 8 saatte verilecek",
-       "expr": "katsayi*kg*tyva/2",
-       "unit": "mL",
-       "decimals": 0
-      },
-      {
-       "label": "İlk 8 saat hızı (geçen süre düşülerek)",
-       "expr": "(katsayi*kg*tyva/2)/(8-gecen)",
+       "label": "Düzeltilmiş başlangıç hızı (toplam ÷ 16)",
+       "expr": "katsayi*kg*tyva/16",
        "unit": "mL/saat",
        "decimals": 0
       },
       {
-       "label": "Sonraki 16 saat hızı",
-       "expr": "(katsayi*kg*tyva/2)/16",
+       "label": "İdrar hedefi (erişkin 0,5 mL/kg/saat)",
+       "expr": "0.5*kg",
        "unit": "mL/saat",
        "decimals": 0
       }
      ],
-     "note": "Ringer laktat. İlk 8 saat yanık anından itibaren sayılır, acile geliş anından değil. Daha önce verilen sıvıyı düş. Çocukta ayrıca idame sıvısı (dekstrozlu) ekle. Formül yalnızca başlangıç; idrar çıkışına göre titre et."
+     "note": "Ringer laktat. TYVA bilinmeden ≥ %20 yanıkta yaşa göre 125 (≤ 5 yaş) / 250 (6-12) / 500 (≥ 13) mL/saat ile başla. Çocukta idrar hedefi 1 mL/kg/saat; ≤ 30 kg çocuğa ayrıca %5 dekstrozlu RL idame. Hızı saatlik idrara göre %10-30 ayarla."
     },
     {
      "type": "example",
      "title": "Örnek hesaplama",
-     "text": "80 kg erişkin, %40 kısmi ve tam kalınlık termal yanık, 2 saat sonra acilde.",
+     "text": "100 kg erkek, %80 TYVA termal yanık. Ambulansta 500 mL/saat RL başlanmış.",
      "steps": [
-      "ATLS 10: 2 × 80 × 40 = 6400 mL / 24 saat",
-      "İlk 8 saat: 3200 mL; 2 saat geçmiş, kalan 6 saatte: 3200 / 6 ≈ 533 mL/saat",
-      "Sonraki 16 saat: 3200 / 16 = 200 mL/saat",
-      "Hedef idrar: 0,5 mL/kg/saat = 40 mL/saat"
+      "Tahmini 24 saat: 2 × 100 × 80 = 16.000 mL",
+      "Düzeltilmiş hız: 16.000 ÷ 16 = 1000 mL/saat",
+      "İdrar hedefi: 0,5 × 100 = 50 mL/saat (30-50 aralığı)"
      ],
-     "result": "Başlangıç ≈ 530 mL/saat Ringer laktat; idrar 30-50 mL/saat aralığında kalacak şekilde saatlik ayarla."
+     "result": "Sekonder bakıda hızı 500'den 1000 mL/saate çıkar; sonraki saatlerde idrara göre %10-30 azalt ya da artır."
+    },
+    {
+     "type": "change",
+     "date": "2025 (ATLS 11)",
+     "old": "ATLS 10: termal yanıkta 2 mL/kg/%TYVA (çocuk 3, elektrik 4); yarısı ilk 8 saatte, kalan 16 saatte.",
+     "new": "ABA'ya uyumlu: TYVA bilinmeden yaşa göre 125/250/500 mL/saat; TYVA belli olunca toplam ÷ 16 = saatlik hız; idrara göre %10-30 titrasyon; 'ilk 8 saatte yarısı' katı kural değil.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cevresel",
+   "title": "Çevresel yanık, ağrı ve yara bakımı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yüzük ve sıkan giysiyi erken çıkar, ekstremiteyi yükselt, nörovasküler durumu sık değerlendir.",
+      "**Kompartman sendromu bulguları:** beklenenden fazla ve orantısız ağrı, pasif germede ağrı, gergin şişlik, distal parestezi; **nabız kaybı geç bulgudur, bekleme.**",
+      "Eskar varsa yanık merkeziyle **eskarotomi:** ekstremitede iç ve dış yüzden, gerekirse eklemleri geçerek.",
+      "**Göğüs ve karında çevresel yanık:** tepe inspiratuvar basınç ve karın içi basıncı artar; ön aksiller hatlardan ve göğüs-karın birleşiminde çapraz kesiyle eskarotomi.",
+      "Yüksek voltaj elektrik yanığında kas kompartmanı için **fasyotomi** gerekebilir.",
+      "**Ağrı ve anksiyete:** huzursuzluk önce hipoksemi ve hipovolemiyi düşündürmeli; sonra küçük, tekrarlanan IV opioid dozları. Yarayı örtmek ağrıyı azaltır.",
+      "**Yara:** büyük yanıkta temiz kuru örtü; küçük yanıkta yapışmayan pansuman ya da **streç film.** Bülleri patlatma, antiseptik sürme (merkez yapacak). **Profilaktik sistemik antibiyotik yok;** tetanoz."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Kimyasal, elektrik ve istismar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kimyasal yanık",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hasarı yalnız **temas süresi** değiştirilebilir: hemen yıka.",
+        "Kuru toz önce fırçalanır, sonra ılık suyla **en az 20-30 dakika** (alkalide daha uzun) duş ya da hortumla yıkanır; pH kâğıdıyla deri pH'si kontrol edilir.",
+        "**Nötralize edici ajan kullanma:** reaksiyon ısısı ek hasar yapar.",
+        "Gözde palpebral sulkusa sabitlenmiş ince kanülle yıkama.",
+        "**Hidroflorik asitte** hemen topikal kalsiyum; sistemik toksisite için zehir danışma.",
+        "Malzeme güvenlik bilgi formunu iste."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Yıka, nötralize etme"
+    },
+    {
+     "type": "fold",
+     "title": "Elektrik yaralanması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Yüksek voltaj ≥ 1000 V,** düşük < 1000 V. Derin dokuda ısı daha fazla: normal görünen deri altında kas nekrozu. Küçük giriş yarası + **kasılmış el** = derin hasar, fasyotomi.",
+        "Her hastaya **EKG.** Bilinç kaybı yok, yara yükü az ve EKG normal **düşük voltaj** hastası taburcu edilebilir.",
+        "Uzun monitör: ağır yanık, bilinç kaybı, yüksek voltaj ya da başlangıç EKG'sinde ritim bozukluğu; ayrıca ABH gelişirse 12 derivasyon EKG.",
+        "Düşme ve zorlu kas kasılması: omurga ve kas-iskelet yaralanması ara.",
+        "**Rabdomiyoliz:** koyu kırmızı idrar = hemokromojen; miyoglobin bak. Sıvı **4 mL/kg/%TYVA;** pigment varken erişkin 100 mL/saat, çocuk 2 mL/kg/saat idrar hedefi.",
+        "Ayrıntı: Çevresel aciller bölümündeki Elektrik ve yıldırım yaralanması konusu."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Görünen buzdağının ucu"
+    },
+    {
+     "type": "fold",
+     "title": "İstismarı düşündüren yanık paternleri",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Keskin kenarlı temas izi (ütü gibi).",
+        "Çocukta **ayak tabanında haşlanma** (suya sokulma), **kalçaların korunması** (küvet tabanına temas).",
+        "Bağımlı yaşlıda banyo yanıkları.",
+        "Yeni kırıkla birlikte eski yanık ya da farklı yaşta yanıklar.",
+        "Kendini yakma ile intihar girişimi.",
+        "**Öykü ve mekanizma yanık paterniyle uyumlu olmalı.**"
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Öykü paterne uymuyor"
     }
    ]
   },
   {
    "key": "sevk",
-   "title": "Sevk ve özel durumlar",
+   "title": "Yanık merkezi danışma ve sevk (ABA 2022)",
    "minutes": 2,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "Yanık merkezine sevk (ABA): > %10 kısmi kalınlık, tam kalınlık yanık, yüz-el-ayak-genital-perine ve büyük eklem yanıkları, elektrik ve kimyasal yanık, inhalasyon hasarı, ciddi eşlik eden hastalık veya travma, çocuk ve bakım gereksinimi.",
-      "Çevresel tam kalınlık göğüs yanığı: ventilasyon güçlüğünde eskarotomi; ekstremitede distal iskemi bulgusu varsa eskarotomi.",
-      "Kimyasal yanık: bol suyla en az 20-30 dakika yıka (alkali daha uzun); hidroflorik asitte kalsiyum glukonat jel.",
-      "Elektrik yanığı: EKG, CK, miyoglobinüri; görünen yanık iç hasarı yansıtmaz.",
-      "Tetanoz profilaksisi; profilaktik sistemik antibiyotik önerilmez."
+     "type": "table",
+     "headers": [
+      "Yaralanma",
+      "Hemen danış, sevki düşün",
+      "Danış"
+     ],
+     "rows": [
+      [
+       "Termal yanık",
+       "Tam kalınlık; kısmi kalınlık ≥ %10 TYVA; yüz, el, genital, ayak, perine ya da eklem üzerinde derin kısmi/tam kalınlık; eşlik eden hastalık ya da travma; kontrol edilemeyen ağrı",
+       "Kısmi kalınlık < %10; derin olabilecek her yanık"
+      ],
+      [
+       "İnhalasyon",
+       "Şüphelenilen her inhalasyon hasarı",
+       "Yüzde flaş yanık, yanık yüz kılları, duman maruziyeti"
+      ],
+      [
+       "Çocuk (≤ 14 yaş ya da < 30 kg)",
+       "Tüm çocuk yanıkları (ağrı, pansuman, rehabilitasyon, istismar)",
+       ""
+      ],
+      [
+       "Kimyasal",
+       "Tüm kimyasal yaralanmalar",
+       ""
+      ],
+      [
+       "Elektrik",
+       "Tüm yüksek voltaj (≥ 1000 V); yıldırım",
+       "Düşük voltaj: gecikmiş belirti ve görme sorunları için izlem"
+      ]
      ],
      "refs": [
-      "aba",
-      "isbi",
-      "atls10"
+      "atls11",
+      "aba"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nakil öncesi tüm sonuçlar, vital bulgular, verilen sıvı ve idrar, **TYVA çizimi** gönderilir.",
+      "Havayolu nakilden önce yeniden değerlendirilir; entübe edilmeden gidecekse nakil ekibi ve alıcı merkezle konuşulur."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -195,12 +501,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "ATLS 10. baskı, sıvı yüklenmesi (fluid creep) nedeniyle başlangıç hızını Parkland'ın 4 mL'sinden 2 mL/kg/%TYVA'ya indirdi; amaç yine idrar çıkışına göre titrasyon."
+     "text": "ATLS 11, sıvı resüsitasyonunu Amerikan Yanık Derneği (ABA) ile uyumlu hale getirdi: hasta tartılmadan ve TYVA hesaplanmadan, yalnız yaşa bakılarak 125-250-500 mL/saat ile başlanıyor."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Yanık hastalarında hipotermi hızla gelişir; soğuk su ile uzun süre yıkama büyük yanıklarda zararlıdır (yalnız ilk 20 dakika, küçük alanda)."
+     "text": "Yanık şoku kanamadan farklıdır: kayıp, kılcal kaçakla saatler içinde ve yanık alanıyla orantılı olarak ilerler. Bu yüzden bolus değil, sürekli ve ayarlanan hız gerekir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Su ile soğutma yanıktan 3 saat sonrasına kadar yararlı olabilir; ama büyük yanıkta soğutma hipotermi riski taşır."
     }
    ]
   },
@@ -213,10 +524,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Dokuzlar kuralı; avuç = %1.",
-      "ATLS: 2 mL (erişkin), 3 mL (çocuk), 4 mL (elektrik).",
-      "Yarısı ilk 8 saat (yanık anından).",
-      "İdrar 0,5 / 1 / 1-1,5 mL/kg/saat."
+      "Durdur, 20 dk akan su, ört.",
+      "125 / 250 / 500 mL/saat.",
+      "2-3-4 × kg × % ÷ 16.",
+      "İdrar 0,5 / 1 mL/kg/saat; ±%10-30.",
+      "Bolus yalnız hipotansiyonda.",
+      "Antibiyotik yok, tetanoz var."
      ]
     }
    ]
@@ -231,9 +544,10 @@
      "kind": "exam",
      "items": [
       "Yüzeyel (1. derece) yanık sıvı hesabına girmez.",
-      "Çocukta baş oranı büyük: bebekte baş %18.",
-      "Elektrik yanığında rabdomiyoliz ve aritmi; idrar hedefi daha yüksek.",
-      "Karbon monoksit SpO2'yi yanlış normal gösterir."
+      "Çocukta baş oranı büyük: bebekte baş %18, her bacak %14.",
+      "ATLS 11 başlangıç hızları: ≤ 5 yaş 125, 6-12 yaş 250, ≥ 13 yaş 500 mL/saat.",
+      "Elektrik yanığı katsayısı 4 mL/kg/%TYVA; pigmentüride erişkin idrar hedefi 100 mL/saat.",
+      "Kimyasal yanıkta nötralize edici ajan kullanılmaz; hidroflorik asitte kalsiyum."
      ]
     }
    ]
@@ -247,9 +561,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Yanık alanını genellikle fazla tahmin ederiz; özellikle yüzeyel yanığı hesaba katmak gereksiz sıvıya yol açar.",
-      "Kısmi kalınlık yanıkta bülleri temiz örtüyle kapat, gümüşlü veya yapışmayan pansuman; streç film ilk taşımada iyi bir geçici örtüdür.",
-      "Yüksek sıvı hızında karın içi basıncı (mesane basıncı) izle."
+      "Yanık alanını genellikle fazla tahmin ederiz; yüzeyel yanığı katmak gereksiz sıvıya yol açar.",
+      "Hızı her saat başı idrara bakarak değiştir; bunu hemşireyle birlikte tabloya yaz.",
+      "Streç film, yanık merkezine giderken temiz, ucuz ve ağrıyı azaltan bir örtüdür (bütün çevreyi sarma).",
+      "Yanıklı hasta hipotansifse 'yanık şoku' demeden önce kanama, tansiyon pnömotoraks ve spinal yaralanma ara."
      ]
     }
    ]
@@ -264,34 +579,18 @@
      "title": "Kurgu vaka",
      "text": "20 kg, 5 yaşında çocuk; kaynar suyla göğüs ve iki kolda %20 kısmi kalınlık yanık, 1 saat önce.",
      "question": "Sıvı planı?",
-     "answer": "ATLS 10 çocuk: 3 × 20 × 20 = 1200 mL/24 saat. İlk 8 saatte 600 mL; 1 saat geçtiği için kalan 7 saatte ≈ 86 mL/saat Ringer laktat. Ek olarak dekstrozlu idame sıvısı. Hedef idrar 1 mL/kg/saat = 20 mL/saat. Yanık merkezine sevk (çocuk, %20)."
-    }
-   ]
-  },
-  {
-   "key": "degisiklik",
-   "title": "Ne değişti",
-   "minutes": 1,
-   "blocks": [
-    {
-     "type": "change",
-     "date": "2018",
-     "old": "Parkland: 4 mL/kg/%TYVA, tüm erişkinler.",
-     "new": "ATLS 10: termal yanıkta erişkin 2, çocuk 3, elektrik 4 mL/kg/%TYVA ile başla; idrara göre titre et.",
-     "refs": [
-      "atls10"
-     ]
+     "answer": "Başlangıçta 125 mL/saat RL (≤ 5 yaş). TYVA belli olunca: 3 × 20 × 20 = 1200 mL/24 saat, ÷ 16 = 75 mL/saat RL + ayrıca %5 dekstrozlu RL idame (≤ 30 kg). İdrar hedefi 1 mL/kg/saat = 20 mL/saat; saatlik %10-30 ayarla. Paternin öyküyle uyumuna bak; çocuk olduğu için yanık merkezine danış."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"

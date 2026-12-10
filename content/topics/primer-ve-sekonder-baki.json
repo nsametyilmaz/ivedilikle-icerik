@@ -1,94 +1,441 @@
 {
  "id": "primer-ve-sekonder-baki",
- "title": "Primer ve sekonder bakı",
+ "title": "Primer bakı (xABCDE)",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10. baskı + Avrupa travma kılavuzu 2023",
+ "mainGuideline": "ATLS 11 (2025), bölüm 1 + Avrupa travma kılavuzu 2023",
  "summary": [
-  "Primer bakı: xABCDE; ölümcül olanı bulduğun anda tedavi et.",
-  "x = dış kanama kontrolü (bası, turnike) havayolundan bile önce gelir.",
-  "Primer bakıya ek: EKG, SpO2, EtCO2, kan gazı, FAST/eFAST, akciğer ve pelvis grafisi.",
-  "Sekonder bakı yalnızca primer bakı tamamlanıp hasta stabilleşince: baştan ayağa muayene ve AMPLE öyküsü.",
-  "Tersiyer bakı (24 saat içinde) atlanan yaralanmaları yakalar."
+  "**ATLS 11'in omurgası xABCDE'dir:** x = ölümcül dış kanama, A = havayolu (servikal hareket kısıtlamasıyla), B = solunum, C = dolaşım ve kanama kontrolü, D = nörolojik durum, E = açığa çıkarma ve çevre (ısı).",
+  "**Üç ilke:** en büyük tehdidi önce tedavi et; kesin tanı yokluğu acil tedaviyi geciktirmez; ayrıntılı öykü başlamak için gerekmez.",
+  "Ekipte adımlar **aynı anda** yürür; lider sırayı xABCDE ile yönetir. Her müdahaleden ve her kötüleşmeden sonra **primer bakıyı baştan tekrarla**.",
+  "Şokun en sık nedeni **kanamadır**; kaynak 'bir yerde ve dört daha': göğüs, karın, pelvis/retroperiton, uzun kemik ve yumuşak doku + dışarısı (yer).",
+  "Primer bakıya ek: EKG, SpO2, kapnografi, kan gazı ve laktat, akciğer ve pelvis grafisi, FAST/eFAST (ya da DPL), idrar ve gastrik sonda, pelvik kuşak, femur ateli.",
+  "Hastanın ihtiyacı kurumun olanaklarını aşıyorsa **naklin planlanması primer bakı sırasında** başlar."
  ],
  "sections": [
   {
-   "key": "primer",
-   "title": "Primer bakı (xABCDE)",
-   "minutes": 3,
+   "key": "tekbakis",
+   "title": "Primer bakı tek bakışta",
+   "minutes": 2,
    "blocks": [
     {
-     "type": "table",
-     "headers": [
-      "Adım",
-      "Değerlendir",
-      "Hemen yap"
-     ],
-     "rows": [
-      [
-       "x: ölümcül dış kanama",
-       "Fışkıran kanama, ekstremite amputasyonu",
-       "Doğrudan bası, turnike, hemostatik pansuman"
-      ],
-      [
-       "A: havayolu + servikal omurga",
-       "Konuşabiliyor mu? Stridor, yüz yaralanması, GKS ≤ 8",
-       "Çene itme, aspirasyon, havayolu; servikal koruma (manuel)"
-      ],
-      [
-       "B: solunum",
-       "SS, SpO2, göğüs hareketi, solunum sesleri, eFAST",
-       "O2; tansiyon pnömotoraks dekompresyonu; açık pnömotoraksa valfli örtü"
-      ],
-      [
-       "C: dolaşım",
-       "Nabız, KB, kapiller dolum, FAST, pelvis",
-       "İki geniş damar yolu (veya IO), kan, TXA, pelvik kuşak"
-      ],
-      [
-       "D: nörolojik",
-       "GKS, pupiller, lateralizan bulgu, glukoz",
-       "Hipoksi ve hipotansiyonu önle (sekonder beyin hasarı)"
-      ],
-      [
-       "E: açığa çıkar",
-       "Tüm vücut, log-roll ile sırt",
-       "Hipotermiyi önle: ısıtılmış sıvı, battaniye"
-      ]
+     "type": "callout",
+     "kind": "key",
+     "title": "xABCDE: 6 cümlede primer bakı",
+     "items": [
+      "**x:** fışkıran ya da göllenen kanamaya bası, tampon, turnike. Saniyeler sürer, havayolu ile aynı anda yapılır.",
+      "**A:** konuşabiliyor mu? Aspirasyon, çene itme, gerekirse kesin havayolu. Künt travmada servikal hareket kısıtlaması.",
+      "**B:** her hastaya O2; tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs ara ve hemen tedavi et.",
+      "**C:** şok kanamadır, aksi kanıtlanana dek. İki kısa-kalın damar yolu ya da IO, kan ürünü, TXA, pelvik kuşak, kaynak kontrolü.",
+      "**D:** GKS (özellikle motor), pupiller, lateralizasyon, spinal bulgu; ikincil beyin hasarını önle (hipoksi, hipotansiyon).",
+      "**E:** tümüyle soy, log-roll ile sırta bak, onuru koru; hipotermiyi önle."
      ],
      "refs": [
-      "atls10",
-      "eutrauma23"
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "ilkeler",
+   "title": "Başlangıç değerlendirmesinin bileşenleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hastane öncesi değerlendirme ve tedavi (saha triyajı)",
+      "Triyaj (çok sayıda yaralıda)",
+      "Hazırlık: ekip, kişisel koruyucu ekipman, kurumun olanakları",
+      "**Primer bakı (xABCDE) ve eş zamanlı resüsitasyon**",
+      "Primer bakı ekleri (izlem, görüntüleme, sondalar, pelvik ve ekstremite stabilizasyonu)",
+      "Yeniden değerlendirme ve izlem",
+      "Sekonder bakı (baştan ayağa muayene + öykü) ve ekleri",
+      "Nakil gereksiniminin belirlenmesi",
+      "Kesin (definitif) tedavi"
+     ],
+     "ordered": true,
+     "refs": [
+      "atls11"
      ]
     },
     {
      "type": "p",
-     "text": "Ekip yaklaşımında xABCDE aynı anda (yatay) yürütülür: ekip lideri sesli özetler, her üye bir adımdan sorumludur.",
+     "text": "ATLS bu sırayı doğrusal anlatır; gerçek resüsitasyonda adımlar aynı anda yapılır. Deneyimli klinisyen xABCDE'yi katı bir sıra yerine **unutturmayan bir anımsatıcı** olarak kullanır.",
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Kesin havayolu (ATLS tanımı)",
+     "text": "Trakeada, kafı ses tellerinin altında şişirilmiş tüp: orotrakeal, nazotrakeal ya da cerrahi (krikotirotomi, trakeostomi).",
+     "refs": [
+      "atls11"
+     ],
+     "tone": "mavi",
+     "tag": "Tanım"
+    }
+   ]
+  },
+  {
+   "key": "hazirlik",
+   "title": "Hazırlık ve saha triyajı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Kişisel koruyucu ekipman:** en az göz ve yüz koruması, eldiven, önlük. Kurumun olanakları (kan, BT, cerrah, yoğun bakım, nakil anlaşmaları) hasta gelmeden bilinmeli.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Saha triyajı 2021 (ABD ulusal rehberi)",
+      "Ölçüt"
+     ],
+     "rows": [
+      [
+       "**Kırmızı ölçüt: yaralanma paterni**",
+       "Baş, boyun, gövde ve proksimal ekstremitenin penetran yaralanması; kafatası deformitesi; yeni motor/duysal kayıplı spinal yaralanma şüphesi; göğüs duvarı instabilitesi; pelvik kırık şüphesi; ≥ 2 proksimal uzun kemik kırığı; ezilmiş, soyulmuş, parçalanmış ya da nabızsız ekstremite; el bileği/ayak bileği proksimalinde amputasyon; turnike ya da sürekli bası gerektiren aktif kanama"
+      ],
+      [
+       "**Kırmızı ölçüt: bilinç ve vital bulgu**",
+       "Emirlere uyamıyor (GKS motor < 6); SS < 10 ya da > 29; solunum sıkıntısı ya da destek gereksinimi; oda havasında SpO2 < %90; 0-9 yaş: sistolik < 70 + 2×yaş; 10-64 yaş: sistolik < 90 ya da nabız > sistolik; ≥ 65 yaş: sistolik < 110 ya da nabız > sistolik"
+      ],
+      [
+       "→ Kırmızıdan biri varsa",
+       "Bölgedeki en üst düzey travma merkezine"
+      ],
+      [
+       "**Sarı ölçüt: mekanizma**",
+       "Araçtan fırlama; ciddi kabin içi deformasyon; sıkışma/kurtarma gereksinimi; aynı kabinde ölüm; emniyetsiz çocuk; motosiklet/ATV/at sürücüsünün ayrılması; yaya veya bisikletlinin fırlatılması ya da ezilmesi; > 3 m (10 ft) düşme"
+      ],
+      [
+       "**Sarı ölçüt: risk etmenleri**",
+       "≤ 5 yaş ya da ≥ 65 yaşta başa çarpmalı düşük düşme; antikoagülan; çocuk istismarı şüphesi; > 20 haftalık gebelik; travmaya eşlik eden yanık; özel bakım gereksinimi; çocuklar çocuk travma merkezine"
+      ],
+      [
+       "→ Yalnız sarı varsa",
+       "Tercihen bir travma merkezine (en üst düzey olması gerekmez)"
+      ]
+     ],
+     "refs": [
+      "fieldtriage21",
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ambulanstan devirde **MIST** (mekanizma, yaralanmalar, belirti ve bulgular, tedavi ve gidiş) ya da genişletilmiş **IMIST-AMBO** kullanılır; ayrıntılar 'Travma ekibi ve iletişim' konusunda.",
+     "refs": [
+      "atls11",
+      "imist"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "xabcde",
+   "title": "xABCDE adım adım",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "x · Ölümcül dış kanama",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hasta, giysiler ve sedye **göllenme, sürekli büyük hacimli ya da fışkıran** kanama için gözle taranır.",
+        "Sıra: **doğrudan bası → yara içine tampon (paketleme) → turnike.** Ekstremite kanaması bası ve tamponla hızla durmuyorsa turnike.",
+        "Sık atlanan kaynak: **saçlı deri.** Bası, sütür ya da klipsle kontrol et.",
+        "Boyun, farenks ve ağız kanaması turnikeye uygun değildir: bası, tampon ve hızla anjiyografi/ameliyat.",
+        "Kasık ve aksilla (bileşke bölge) kanamasında doğrudan bası; bileşke turnikeleri için sivil veri yetersiz."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bası, tampon, turnike"
+    },
+    {
+     "type": "fold",
+     "title": "A · Havayolu ve servikal hareket kısıtlaması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hasta **konuşabiliyorsa** havayolu o an büyük olasılıkla açıktır; yine de sık yeniden değerlendir.",
+        "Ağızda kan, kusmuk, yabancı cisim, yüz-mandibula-trakea kırığı ara; aspirasyon yap.",
+        "Yanıkta havayolu ödemi ve duman inhalasyonu bulgularına bak.",
+        "**GKS ≤ 8** ya da bilinç bozukluğu çoğunlukla kesin havayolu gerektirir.",
+        "Geçici açıklık: çene itme, orofaringeal/nazofaringeal havayolu, balon-valf-maske, supraglottik cihaz.",
+        "**Önce resüsite et, sonra entübe et:** RSİ ilaçları ve pozitif basınçlı ventilasyon hipovolemik hastayı kollaps ettirebilir. Vazopresör yalnız entübasyon sırasındaki hipotansiyon için geçici destektir; şokun birinci tedavisi değildir.",
+        "Künt travmada tüm havayolu manevraları **servikal hareket kısıtlamasıyla** (manuel hat içi stabilizasyon) yapılır. Cerrahi havayolu seti ve buji hazır."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Konuşabiliyor mu?"
+    },
+    {
+     "type": "fold",
+     "title": "B · Solunum ve ventilasyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Boyun ve göğsü açığa çıkar: trakea yeri, boyun venleri, göğüs hareketi, solunum sesleri, perküsyon, eFAST.",
+        "**Primer bakıda yakalanacaklar:** tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs ve pulmoner kontüzyon, trakeobronşiyal yaralanma.",
+        "Her travma hastasına **ek oksijen** (rezervuarlı maske). SpO2 ve, varsa, sürekli EtCO2.",
+        "Tansiyon pnömotoraks **klinik tanıdır**; grafi bekleme. Dekompresyon hem solunumu hem dolaşımı düzeltir.",
+        "Basit pnömotoraks entübasyon ve pozitif basınçla **tansiyona dönebilir**.",
+        "EtCO2 hem ventilasyonu hem perfüzyonu yansıtır: **düşük EtCO2 erken şok bulgusu** olabilir. Ventilasyonu EtCO2'ye göre ayarlamadan önce kan gazındaki PaCO2 ile karşılaştır."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Göğsün 6 ölümcül tablosu"
+    },
+    {
+     "type": "fold",
+     "title": "C · Dolaşım, kanama kontrolü ve şok",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Şok = yetersiz doku perfüzyonu ve oksijenlenmesi.** Erken bulgular: taşikardi, takipne, soğuk ve soluk deri, uzamış kapiller dolum, anksiyete.",
+        "**Sistolik basınç düşüklüğü geç bulgudur:** kompansasyon, kan hacminin %30'u kaybedilene kadar sistolik basıncı koruyabilir. Kan gazı ve laktat daha erken bozulur.",
+        "Travmada şok **önce kanama** kabul edilir. Obstrüktif nedenler (tansiyon pnömotoraks, tamponad) kanama araştırmasından önce ya da onunla birlikte çözülür.",
+        "Kanama kaynakları: **'bir yerde, dört daha'** (göğüs, karın, pelvis/retroperiton, uzun kemik/kas/cilt altı + dış kanama).",
+        "**En etkili tedavi kanamayı durdurmaktır;** hacim yerine koyma, kanama durmadan şoku düzeltmez.",
+        "Kanamada **kristaloid yerine kan ürünü ya da tam kan.** Masif transfüzyon protokolünü erken başlat.",
+        "**Hedef basınç mekanizmaya göre:** izole penetran gövde yaralanmasında izinli (permisif) hipotansiyon; travmatik beyin hasarında daha yüksek, yaşa göre sistolik hedef (BTF).",
+        "Göğüs temiz, pelvis ve femur kırığı yok, dış kanama yok ama şok sürüyorsa: **kaynak karındır**, kanıtlanamasa bile."
+       ],
+       "refs": [
+        "atls11",
+        "eutrauma23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Şok kanamadır"
+    },
+    {
+     "type": "fold",
+     "title": "D · Nörolojik durum",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Bilinç düzeyi (GKS), pupil boyutu ve ışık yanıtı, lateralizan bulgu, spinal kord düzeyi.",
+        "GKS'nin **motor bileşeni** sonuçla en iyi ilişkili olandır.",
+        "Bilinç değişikliği; hipoglisemi, alkol ya da ilaçla açıklanmadan önce **travmaya bağlı kabul edilir.**",
+        "Amaç ikincil beyin hasarını önlemek: **hipoksi ve hipotansiyondan kaçın.** Sık yeniden muayene et.",
+        "Spinal kord bulgulu hipotansif hastada **önce kanamayı dışla;** nörojenik ve hemorajik şok birlikte olabilir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "GKS, pupil, lateralizasyon"
+    },
+    {
+     "type": "fold",
+     "title": "E · Açığa çıkarma ve çevre",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Tüm giysi ve takılar çıkarılır; log-roll ile sırt, perine ve aksilla görülür.",
+        "**Hastanın onurunu ve mahremiyetini koru;** eşyalar kurum kuralına göre kayıt altına alınır.",
+        "Hipotermi şoku ve koagülopatiyi ağırlaştırır: ısıtılmış battaniye, konvektif ısıtıcı, sıcak oda, ısıtılmış sıvı ve kan."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Soy, bak, ört, ısıt"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**'Tansiyonu normal, şokta değil':** sistolik basınç %30 kayba kadar korunabilir. Taşikardi, nabız basıncı daralması, laktat ve baz açığına bak.",
+      "**Sporcu ve beta-bloker kullananlar** taşikardi göstermeyebilir; yaşlıda 'normal' basınç onun için düşük olabilir.",
+      "**Spinal kord bulgusu olan hipotansif hasta:** nörojenik şok tanısı koymadan önce kanamayı dışla.",
+      "**Bilinç bulanık, alkol kokuyor:** önce kafa travması ve hipoperfüzyon."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Kötüleşme olursa **xABCDE'ye baştan dön.**",
+      "Her işlemden (entübasyon, göğüs tüpü, transfer, log-roll) sonra A ve B'yi yeniden kontrol et.",
+      "Primer bakı bitmeden **sekonder bakıya geçme;** hemodinamisi bozuk hasta resüsitasyona yanıt verene kadar sekonder bakı beklemelidir."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
    "key": "ekler",
-   "title": "Ekler ve sekonder bakı",
+   "title": "Primer bakı ekleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Kural:** bir izlem aracı, tetkik ya da işlem yaşamı tehdit eden durumu yönetmeye yardım ediyorsa primer bakının parçasıdır. Hemodinamisi bozuk hastada FAST/DPL, femur ateli ya da pelvik kuşak primer bakıda yapılır.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ek",
+      "Ne söyler, nelere dikkat"
+     ],
+     "rows": [
+      [
+       "EKG",
+       "Açıklanamayan taşikardi, AF, VES, ST değişikliği: künt kalp yaralanması. NEA: tamponad, tansiyon pnömotoraks, ağır hipovolemi. Bradikardi ve iletim bozukluğu: hipoksi, hipoperfüzyon, hipotermi."
+      ],
+      [
+       "Nabız oksimetresi",
+       "Karbonmonoksit zehirlenmesinde yanıltıcı yüksek. Kan gazıyla karşılaştır; uyumsuzluk varsa biri hatalıdır."
+      ],
+      [
+       "Kapnografi (EtCO2)",
+       "Tüp yerini doğrular (yerini kesinleştirmez); hipo/hiperventilasyonu önler; düşük EtCO2 düşük kalp debisi ve şok işareti; CPR kalitesi ve ROSC tahmini."
+      ],
+      [
+       "Kan gazı, laktat",
+       "pH ve baz açığı şoku basınç düşmeden gösterir; trend resüsitasyon yanıtını izler."
+      ],
+      [
+       "Akciğer ve pelvis grafisi (AP)",
+       "Resüsitasyonu kesmeden, yatak başında. Pelvik kırık erken kan gereksinimini düşündürür. Gebede de gerekli grafiler çekilir."
+      ],
+      [
+       "FAST / eFAST / DPL",
+       "Periton içi kan; eFAST pnömo- ve hemotoraks. Retroperitonu göstermez. Hemodinamisi bozuk hastada pozitif FAST ya da DPL = cerrahi."
+      ],
+      [
+       "İdrar sondası",
+       "Saatlik idrar perfüzyonun duyarlı göstergesi. **Meatusta kan ya da perine ekimozu** varsa önce retrograd üretrografi."
+      ],
+      [
+       "Gastrik sonda",
+       "Mide distansiyonunu ve aspirasyon riskini azaltır (sıfırlamaz). **Kribriform plak kırığı şüphesinde oral yoldan.**"
+      ],
+      [
+       "IV/IO yol",
+       "Kısa ve kalın periferik kateter idealdir; IO humerus ya da tibiadan."
+      ],
+      [
+       "Spinal hareket kısıtlaması",
+       "Boyunluk ve log-roll. **Uzun sırt tahtasında bekletme;** gerçek immobilizasyon sağlamaz, bası yarası yapar."
+      ],
+      [
+       "Pelvik kuşak, femur ateli",
+       "Pelvik kırık şüphesi olan hemodinamisi bozuk hastada çarşaf ya da ticari kuşak; femur kırığında atel kanamayı azaltır."
+      ],
+      [
+       "Seri muayene",
+       "GKS tekrarı, ekstremite çevresi, büyüyen hematom, nabız, karın muayenesi. Ağrının niteliğinin değişmesi kötüleşmeyi haber verebilir."
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Grafi ve tetkik **resüsitasyonu ya da kesin tedaviye nakli geciktirmemeli.** Hemodinamisi bozuk hastayı BT'ye götürme.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel gruplar ve kayıt",
    "minutes": 2,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "eFAST: perikard, sağ ve sol üst kadran, pelvis, iki taraflı akciğer kayması.",
-      "Grafiler: akciğer (sırtüstü), pelvis (instabil hastada).",
-      "Kateterler: idrar sondası öncesi meatusta kan ve perine hematomuna bak; nazogastrik sonda öncesi kafa tabanı kırığı bulgusuna bak.",
-      "**AMPLE öyküsü:** alerji, ilaçlar (antikoagülan!), geçmiş hastalık/gebelik, son yemek, olay (mekanizma).",
-      "Sekonder bakı: kafa derisi, kulak zarı (hemotimpanum), yüz, boyun, göğüs, karın, pelvis, perine, ekstremiteler, sırt, nörolojik muayene."
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Primer bakıda akılda tut"
+     ],
+     "rows": [
+      [
+       "Çocuk",
+       "Büyük fizyolojik rezerv: hipovolemi bulguları geç çıkar, sonra ani çöküş. Isı kaybı fazla; hipotermi koagülopatiyi ağırlaştırır. Doz ve hacim kiloya göre."
+      ],
+      [
+       "Gebe",
+       "Hipotansiyon gelişmeden daha çok kan kaybedebilir. 20. haftadan sonra **uterusu sola it** (ya da sola eğim). Hafif mekanizma bile anne ve fetus için kötü sonuç verebilir."
+      ],
+      [
+       "Yaşlı erişkin",
+       "Kırılganlık, ilaçlar (antikoagülan, beta-bloker), azalmış rezerv. Hipertansif hastada 'normal' basınç yetersiz olabilir. Düşük enerjili düşme ciddi kafa ve omurga yaralanması yapabilir."
+      ],
+      [
+       "Obez",
+       "Entübasyon, FAST, DPL ve BT zor. Sıvı ideal kiloya göre; eşlik eden kalp-akciğer hastalığı."
+      ],
+      [
+       "Sporcu",
+       "Erken şok bulguları (taşikardi, takipne) olmayabilir; istirahat basıncı düşük olabilir."
+      ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ayrıntılı kayıt için bir ekip üyesini **kayıtçı** olarak görevlendir.",
+      "Acil durumda onam alınamıyorsa yapılanı sonra hastaya ya da yakınına açıkla.",
+      "Suç şüphesinde giysi, mermi gibi **delilleri sakla**; neden saklandığını aileye açıkla. Kan alkol ve ilaç düzeyi yerel protokole göre.",
+      "Nakilde tüm belgeler, görüntüler ve yapılanlar hastayla gider."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -101,12 +448,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "ATLS 10. baskı, ABC yerine xABCDE kavramını yaygınlaştırdı; askeri deneyim, travmada önlenebilir ölümlerin en sık nedeninin kontrol edilmeyen ekstremite kanaması olduğunu gösterdi."
+     "text": "ATLS 11, kursun tamamını xABCDE etrafında yeniden kurdu. 10. baskıda yalnız beceri istasyonları ABCDE'ye göre düzenlenmişti; 11. baskıda 'x' (ölümcül dış kanama) ayrı bir bölüm oldu, şok bölümü 'C' içine, kafa ve omurga bölümleri tek bir 'D' bölümüne alındı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Antikoagülan kullanan yaşlı hastada 'hafif' düşme bile ölümcül intrakraniyal kanamaya yol açabilir; AMPLE'deki 'M' (ilaçlar) bu yüzden kritik."
+     "text": "ATLS 'dokuma (weave) kavramı' adını verdiği bir yaklaşım getirdi: ekip çalışması, kötü haber verme, yaralanma önleme, travma bilgili bakım ve afet konuları her klinik senaryonun içine örülüyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastanın daha önce yaşadığı travma yalnız fiziksel değildir; duygusal ya da sosyal olabilir. Gergin ya da öfkeli görünen hasta 'uyumsuz' değil, geçmiş bir kötü deneyimin etkisinde olabilir."
     }
    ]
   },
@@ -119,10 +471,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "xABCDE.",
-      "Bul ve hemen tedavi et.",
-      "AMPLE: alerji, ilaç, geçmiş, son yemek, olay.",
-      "Ölümcül üçlü: hipotermi, asidoz, koagülopati."
+      "x → A → B → C → D → E.",
+      "En büyük tehdit önce.",
+      "Tanı beklenmez, tedavi başlar.",
+      "Şok = kanama, aksi kanıtlanana dek.",
+      "Bir yerde, dört daha.",
+      "Kötüleşirsen baştan başla.",
+      "Nakil kararı erken."
      ]
     }
    ]
@@ -136,9 +491,12 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Primer bakıda saptanan ölümcül toraks yaralanmaları: havayolu obstrüksiyonu, tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs, tamponad.",
-      "Hemotimpanum, Battle bulgusu, rakun gözleri, BOS rinore/otore = kafa tabanı kırığı.",
-      "Kafa tabanı kırığında nazogastrik sonda yerine orogastrik."
+      "ATLS 11'de primer bakının ilk adımı: **x, ölümcül dış kanamanın kontrolü.**",
+      "Kesin havayolu tanımı: trakeada, kafı ses tellerinin altında şişirilmiş tüp.",
+      "Sistolik basınç düşmeden kaybedilebilecek kan: yaklaşık **%30.**",
+      "Kribriform plak kırığı şüphesinde gastrik sonda **oral** yoldan.",
+      "Meatusta kan ya da perine ekimozu: idrar sondası öncesi **retrograd üretrografi.**",
+      "Nakilde iletişim aracı: **S-xABCDE-BAR.** Ambulans devri: **MIST / IMIST-AMBO.**"
      ]
     }
    ]
@@ -152,9 +510,11 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Ekip gelmeden önce rolleri dağıt (havayolu, sol taraf, sağ taraf, kayıt) ve ambulanstan alınan MIST bilgisini (mekanizma, yaralanmalar, bulgular, tedavi) sesli tekrarla.",
-      "Her müdahaleden sonra ABC'ye geri dön: entübasyon, transfer ve pozisyon değişikliği sonrası yeniden değerlendir.",
-      "Sedyeye yatırırken kayma tahtası kullan; sert tahtada uzun süre bekletme bası yarası ve solunum kısıtlılığı yapar."
+      "Hasta gelmeden 30 saniyelik ekip toplantısı yap: kim havayolu, kim sağ, kim sol, kim kayıt, kan istendi mi, MTP hazır mı?",
+      "Lider yatak ayakucunda durur, işlem yapmaz; her 'bulgu'yu yüksek sesle söyletir.",
+      "Primer bakı bitince 15 saniyelik **taktik duraklama:** 'xABCDE özeti, şu an durum, plan.'",
+      "Sedye örtüsünü ve yere damlayan kanı unutma; 'yerdeki kan' beşinci kanama yeridir.",
+      "Sırt tahtasını mümkün olan en kısa sürede çıkar; log-roll'u sırt muayenesiyle birleştir."
      ]
     }
    ]
@@ -167,20 +527,20 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Araç içi trafik kazası, 35 yaşında erkek. Sol uyluktan fışkıran kanama, SS 32, sağda solunum sesi yok, KB 80/50.",
-     "question": "Öncelik sırası?",
-     "answer": "x: uyluğa turnike. A: havayolu açık mı, servikal koruma. B: sağ göğüste tansiyon pnömotoraks şüphesi, iğne veya parmak torakostomi. C: iki damar yolu, kan, TXA, pelvik kuşak, FAST. Sonra D ve E."
+     "text": "Motosiklet kazası, 28 yaşında erkek. Sağ uyluktan fışkıran kanama, inleyerek konuşuyor, SS 30, sağda solunum sesi azalmış, boyun venleri dolgun, nabız 130, KB 82/50, GKS 13.",
+     "question": "xABCDE sırasıyla ilk dakikalarda ne yaparsın?",
+     "answer": "**x:** sağ uyluğa, yaranın 5-8 cm proksimaline turnike (kanama durmazsa ikincisi), saati yaz. **A:** konuşuyor, havayolu açık; servikal hareket kısıtlaması. **B:** sağda tansiyon pnömotoraks: hemen iğne ya da parmak torakostomi, ardından göğüs tüpü; O2. **C:** iki kalın periferik yol (ya da IO), MTP, TXA, pelvik kuşak, FAST. **D:** GKS ve pupiller, hipoksi-hipotansiyondan kaçın. **E:** soy, ısıt. Kötüleşirse baştan başla; olanaklar yetersizse nakil hemen planlanır."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
@@ -194,6 +554,26 @@
    "type": "guideline",
    "license": "open-commercial",
    "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "fieldtriage21",
+   "title": "National guideline for the field triage of injured patients: Recommendations of the National Expert Panel on Field Triage, 2021",
+   "authors": "Newgard CD, et al.",
+   "journal": "J Trauma Acute Care Surg. 2022;93(2):e49-e60",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35475939/"
+  },
+  {
+   "id": "imist",
+   "title": "Design and trial of a new ambulance-to-emergency department handover protocol: 'IMIST-AMBO'",
+   "authors": "Iedema R, et al.",
+   "journal": "BMJ Qual Saf. 2012;21(8):627-633",
+   "year": 2012,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22626739/"
   },
   {
    "id": "utd",

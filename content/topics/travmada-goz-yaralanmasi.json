@@ -1,0 +1,382 @@
+{
+ "id": "travmada-goz-yaralanmasi",
+ "title": "Travmada göz: görmeyi kurtaran ilk saat",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 23",
+ "summary": [
+  "**Hayat, uzuv, görme:** hayatı tehdit edenler çözülünce görmeyi tehdit eden göz yaralanması **ilk saatlerde** aranır.",
+  "Gözün üç 'vital bulgusu': **görme keskinliği, göz içi basıncı (GİB), pupiller.** Her göz ayrı ayrı.",
+  "**Kimyasal yanık:** göz doktoru beklenmeden **hemen ve bol yıkama;** gözyaşı pH'ı nötr (yaklaşık 7) olana dek.",
+  "**Orbital kompartman sendromu (retrobülber kanama):** gergin kapaklar, proptozis, görme kaybı, yüksek GİB = **BT beklemeden lateral kantotomi ve inferior kantolizis.** Kalıcı görme kaybı yaklaşık 90 dakikada başlar.",
+  "**Açık glob:** basınç ölçme, muayeneyi zorlama; **sert kalkan** (basılı sargı yok), IV antibiyotik (florokinolon), tetanoz, baş 30°, ağrı, bulantı ve öksürüğü tedavi et; acil göz cerrahisi ya da sevk.",
+  "**Hifema:** kalkan, istirahat, göz konsültasyonu. **Kas sıkışması:** yukarı bakış kısıtlı + bulantı; 48 saat içinde onarım."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Kimyasal:** yıka, yıka, yıka (sonra ara).",
+      "**Kompartman:** kantotomi + kantolizis, sonra sevk.",
+      "**Açık glob:** kalkan + antibiyotik + sevk (onarım ideali 12 saat, en geç 24 saat).",
+      "**Hifema:** kalkan, yatak başı 30°, göz doktoru.",
+      "**Sıkışma:** yukarı bakış + bulantı; 48 saatte onarım.",
+      "**Kapak kesisi:** medialde gözyaşı kanalı; 72 saatte onarım."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "muayene",
+   "title": "Muayene: gözün üç vital bulgusu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Vital bulgu",
+      "Nasıl",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "**Görme**",
+       "Yakın görme kartı ya da herhangi bir yazı, her göz ayrı; gözlük yoksa **iğne deliği** (kartonda ~0,2 mm delik). Okuyamazsa parmak sayma (mesafeyi yaz), el hareketi, ışık algısı",
+       "Muayeneden sonra kontakt lensi çıkar"
+      ],
+      [
+       "**Göz içi basıncı**",
+       "El tonometresi, topikal anestezik; kapağı kemik orbitaya dayanarak aç; 2-3 ölçüm, normal 8-21 mmHg. Cihaz yoksa iki işaret parmağıyla kapak üstünden karşılaştır",
+       "**Açık glob kuşkusunda ölçme.** Glob üstüne basmak, mekanik ventilasyon ve Valsalva değeri yükseltir"
+      ],
+      [
+       "**Pupiller**",
+       "Eşit, yuvarlak, ışığa yanıtlı, afferent pupil defekti yok",
+       "Göze bağlı (sfinkter yırtığı) geniş pupil genellikle biraz yanıt verir; göz öyküsü yoksa **kafa içi neden** ara"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yüze bak: ezik, şişlik, kanama, kesi, yabancı cisim, kimyasal (sıvı ya da toz) izi. Bunlar kimyasal yanık, orbital kompartman sendromu, açık glob, hifema, kas sıkışmalı orbita kırığı ya da gözyaşı kanalını tutan kapak kesisinin habercisidir.",
+      "Muayeneyi **şişlik artmadan** erken yap; ama önce hayatı ve uzvu tehdit edenler."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "acil",
+   "title": "Görmeyi tehdit eden dört tablo",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kimyasal yanık",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hasta gelir gelmez yıkamaya başla; **göz konsültasyonunu bekleme.**",
+        "İdeal: serum fizyolojik ya da Ringer laktat 1 L + **Morgan lensi;** başı sıvı şakağa (öbür göze değil) akacak şekilde eğ. Yoksa ucu kesilmiş serum seti, iki göz için burun kökü üstüne konan **nazal kanül;** steril sıvı yoksa musluk suyu.",
+        "**Alkaliler** genellikle daha yıkıcıdır ve daha uzun yıkama ister. Toz parçacıkları forniklerde takılır: kapağı çevir, 10 mL enjektörle doğrudan yıka.",
+        "Her litrede ya da ~30 dakikada bir dur, **5-10 dakika** bekle, gözyaşı pH'ına bak; nötrse (yaklaşık 7) dur. Değilse döngüyü sürdür; saatler ve litreler sürebilir.",
+        "Ayrıntı: Kimyasal göz yanığı."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Orbital kompartman sendromu (retrobülber kanama)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Bulgular: ezik, **gergin sert kapaklar, proptozis,** kapak üstünden sertlik, görme azalması, tembel pupil, konjonktiva altı kanama, göz hareketi kısıtlı, GİB yüksek.",
+        "Kalıcı görme kaybı yaklaşık **90 dakikalık** iskemide başlar. **BT için bekleme;** kapak dokusu iyileşir, optik sinir iyileşmez.",
+        "**Yalnız kantotomi (deriyi kesmek) yetmez;** kantal tendonun kesilmesi (kantolizis) orbitanın 'fasyotomisi'dir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Lateral kantusa (yapılabiliyorsa) adrenalinli %2 lidokain.",
+        "İsteğe bağlı: iyi anestezi varsa hemostatı lateral kantusa 1 dakika yatay kapat (kanamayı azaltır).",
+        "**Lateral kantotomi:** künt makasla lateral kantusu tam kat, kemik orbita kenarına dek 1-2 cm kes.",
+        "**İnferior kantolizis:** dişli pensle alt kapağı kenarından tutup gözden uzağa çek; makasın bir ağzı konjonktiva tarafında, öbürü deride, ağız köşesine ya da burun kanadına doğru açılı tutarak 1-2 cm kes. Tendon 'gitar teli' gibi hissedilebilir.",
+        "Başarılıysa alt kapak serbestçe sallanır; sallanmıyorsa kalan bantları bulup kes. Kan fışkırması olmayabilir.",
+        "Görme ve GİB'i yeniden ölç. Düzelmediyse **üst kantolizis** ve **asetazolamid 500 mg IV** düşün."
+       ],
+       "ordered": true,
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ayrıntı: Retrobülber hematom ve lateral kantotomi.",
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Açık (yırtık) glob",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kuşku: şekli bozuk göz, **damla biçimli (sivri) pupil,** sığ ön kamara, kornea ya da sklera kesisi, sklera ya da korneadan dışarı itilen pigmentli doku, gözde ya da gözden çıkan yabancı cisim. Küçük kaçak: **Seidel testi** (floresein mavi ışıkta yeşil akım).",
+        "Hemen göz doktoru; ameliyat ya da sevke hazırla.",
+        "**Sert kalkan:** altına gazlı bez ya da yumuşak ped koyma (bası içeriği dışarı iter, ped çıkan dokuya yapışır). Çıkan yabancı cisim varsa kesilmiş köpük ya da kâğıt bardak.",
+        "**IV antibiyotik:** vitreusa iyi geçen **florokinolon** (moksifloksasin, levofloksasin); bazıları vankomisin ekler. Florokinolon yoksa geniş spektrumlu IV antibiyotik. **Tetanoz.**",
+        "Göz hareketini azalt (iki göz birlikte hareket eder); omurga temizse yatak başı 30°, değilse ters Trendelenburg.",
+        "**Ağrı, bulantı ve öksürüğü agresif tedavi et** (Valsalva içeriği dışarı iter); entübe hastada aşırı pozitif basınçtan kaçın.",
+        "Görme ve bakmak dışında muayene yok. Tedavi merkezinde yapılacaksa ince kesitli (≤ 1 mm) **kontrastsız orbita BT;** sevki BT için geciktirme.",
+        "Çocukta muayene için sedasyon gerekebilir (ağlama = Valsalva). Antibiyotik: florokinolon ya da vankomisin + geniş spektrumlu sefalosporin; aileyle konuş ve kaydet."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Hifema",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kapalı gözde iris ve pupil bulanık görülüyorsa **ön kamarada kan:** dağınık (görüşü bulandırır) ya da tabakalı (altta seviye).",
+        "Göz ciddi darbe almıştır ve **GİB yükselme riski** yüksektir. Kalkan, birkaç gün istirahat, göz doktoru."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Orbita kırığında sıkışma, kapak kesisi, sevk",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kas sıkışması:** kompartman sendromu yokken göz hareketi kısıtlı, özellikle ağrı, bulantı, baş dönmesi ve terlemeyle; genç erişkin ve çocukta daha sık. Çoğunlukla taban kırığı **inferior rektusu** yakalar: hastaya yukarı baktır; kısıtlılık ya da bulantı-kusma = acil göz ya da yüz cerrahisi. Onarım **48 saat içinde** (kas iskemisi).",
+      "**Kapak kesisi** (köpek ısırığı, kedi tırmığı, keskin cisim): önce açık globu dışla; sonra **medial** kapakta punktum ve kanalikül yırtığını ara. Gözyaşı kanalı onarımı ideal olarak **24-72 saat** içinde, şişlik artmadan (kronik sulanmayı önler)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sevkten önce yap",
+      "Neden"
+     ],
+     "rows": [
+      [
+       "Kimyasal yanığı **yıka** (göz doktorunu aramadan önce)",
+       "Hasar dakikalar içinde ilerler"
+      ],
+      [
+       "Gerekirse **lateral kantotomi + inferior kantolizis**",
+       "Yaklaşık 90 dakikada geri dönüşsüz iskemi"
+      ],
+      [
+       "Açık globda **kalkan + antibiyotik**",
+       "Onarım ideali 12 saat, kabul edilebilir 24 saat"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Göz hastaları bulantı, ağrı ve görme kaybı yaşar; nakil boyunca destek ve açıklama gerekir.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Kimyasal yanıkta önce göz doktorunu aramak ya da pH kâğıdı aramak: önce yıka.",
+      "Retrobülber kanamayı BT ile 'doğrulamak' için kantotomiyi geciktirmek.",
+      "Yalnız deriyi kesip (kantotomi) tendonu kesmemek (kantolizis yok).",
+      "Açık globa ped ve basılı sargı ya da tonometri."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "İki göze aynı anda yıkama: burun köküne nazal kanül.",
+      "Kantolizis başarısını alt kapağın serbestçe sallanmasıyla anla.",
+      "Açık glob kuşkusunda antiemetiği erken ver."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11, göz için yeni ve ayrı bir bölüm ekledi; kantotomi ve kantolizisi acil hekiminin göz doktoru gelmeden yapması gereken bir 'orbita fasyotomisi' olarak tanımlıyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sistemik verildiğinde vitreusa tedavi düzeyinde geçen tek antibiyotik sınıfı florokinolonlardır; açık globda ilk seçim olmalarının nedeni budur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Görme, basınç, pupil.",
+      "Kimyasal: önce yıka, pH 7.",
+      "Kompartman: kantotomi + kantolizis, 90 dakika.",
+      "Açık glob: kalkan, florokinolon, tetanoz, basınç ölçme.",
+      "Sıkışma: 48 saat; kapak kanalı: 72 saat."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Normal GİB: 8-21 mmHg.",
+      "Seidel testi: floresein ile ön kamara sıvısı kaçağı.",
+      "Kantotomi tek başına yetmez; inferior kantolizis şart.",
+      "Orbita taban kırığında en sık sıkışan kas: inferior rektus."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İğne deliği için kartona ataşla delik aç; kırma kusurunu büyük ölçüde düzeltir.",
+      "Kantotomi setini (künt makas, dişli pens, hemostat, adrenalinli lidokain) acil serviste hazır tut.",
+      "Kimyasal yanıkta kimyasalın türünü yıkarken sor; alkali ise daha uzun yıka."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Yumruk darbesi sonrası sağ gözde şiddetli ağrı, gergin kapaklar, proptozis, görme el hareketi düzeyinde, afferent pupil defekti, GİB 52 mmHg.",
+     "question": "Ne yaparsın?",
+     "answer": "Orbital kompartman sendromu: BT beklemeden lateral kantotomi + inferior kantolizis; görme ve GİB'i yeniden ölç, düzelmezse üst kantolizis ve asetazolamid 500 mg IV; sonra göz doktoru ve BT."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Approach to eye injuries in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ocular%20trauma"
+  }
+ ]
+}

@@ -1,61 +1,319 @@
 {
  "id": "gebe-travmasi",
- "title": "Gebe travması",
+ "title": "Gebede travma",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + ACOG",
+ "mainGuideline": "ATLS 11 (2025), bölüm 13 + ACOG",
  "summary": [
-  "Annenin resüsitasyonu fetüsü kurtarmanın en iyi yoludur.",
-  "≥ 20 hafta: uterusu elle sola it (veya sol yan eğim); aortokaval basıyı kaldır.",
-  "Gebelikte fizyolojik değişiklikler: kan hacmi %40-50 artar; %30'a varan kayıpta vital bulgular normal kalabilir (fetüs ise erkenden etkilenir).",
-  "≥ 20-24 hafta: en az 4-6 saat kardiyotokografi (dekolman için).",
-  "Rh negatif anneye anti-D immünoglobulin; gerekli görüntüleme (BT dahil) esirgenmemeli."
+  "**Bebeği kurtarmanın en iyi yolu anneyi kurtarmaktır.** Fetal ölümün başlıca nedeni annede şok ve ölümdür. Önce anne, sonra fetüs, sonra sekonder bakı.",
+  "≥ 20 hafta travmada kadın doğum ekibi travma ekibiyle **aynı anda** çağrılır; ≥ 22 haftada yenidoğan da haberdar edilir. Yoksa erken telefonla danış.",
+  "Sağlıklı gebe **1200-1500 mL** kaybedene dek bulgu vermeyebilir, ama uterus kanlanması çoktan azalmıştır: **fetal kalp hızı** ilk uyarı olabilir.",
+  "≥ 18-20 haftada sırtüstü yatış kalp debisini **%30** düşürür: **uterusu elle sola it** ya da omurga kısıtlamasını koruyarak **15-30° sola eğ.** Damar yolu **diyaframın üstünden;** IO gerekiyorsa **humerus.**",
+  "Hemorajik şokta **vazopresör ilk seçenek değil** (uterus kanlanmasını azaltır); erken MTP, tercihen O Rh(−). Rh(−) yoksa Rh(+) vermek yetersiz resüsitasyondan iyidir. TXA travmada fetüs için güvenli kabul edilir.",
+  "**Plasenta dekolmanı:** ağır yaralılarda %40'a kadar; çoğu ilk 6 saatte, 24 saate kadar. En duyarlı gösterge **uterus kasılmaları;** USG güvenilmez. En az 6 saat elektronik fetal monitör; > 6 kasılma/saat ise 24 saate uzat.",
+  "Tüm Rh(−) gebelere **en az bir doz anti-D (300 mcg),** 72 saat içinde. Annede arrestte uterus göbek hizasında ya da üstündeyse ve 5 dakikada ROSC yoksa **resüsitatif sezaryen.**"
  ],
  "sections": [
   {
-   "key": "yonetim",
-   "title": "Yönetim",
+   "key": "tekbakis",
+   "title": "Gebe travması tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**x:** aynı ilkeler.",
+      "**A:** her gebe havayolu **zor havayolu;** en deneyimli kişi erken, daha küçük tüp (6-7), aspirasyona karşı RSI.",
+      "**B:** SpO2 ≥ %95; PaCO2 40 mmHg gebede **yaklaşan solunum yetmezliği.** Göğüs tüpü 1-2 aralık yukarıdan (2-3. aralık).",
+      "**C:** sol uterus itme, diyafram üstü damar yolu, erken MTP, vazopresör ilk seçenek değil.",
+      "**D:** nöbet = eklampsi de olabilir.",
+      "**Fetüs:** primer bakıdan sonra fetal kalp, sonra sekonder bakı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "fizyoloji",
+   "title": "Gebeliğin değiştirdikleri",
    "minutes": 3,
    "blocks": [
     {
-     "type": "list",
-     "items": [
-      "xABCDE; oksijen bol ver (fetal hipoksiyi önle).",
-      "Uterus yer değiştirme (≥ 20 hafta); omurga koruması gerekiyorsa sırt tahtasını sola eğ.",
-      "İki geniş damar yolu; sıvı ve kan; vazopresörler uterus kan akımını azaltabilir ama gerekiyorsa kullan.",
-      "FAST; fetal kalp sesi ve gebelik haftası (fundus yüksekliği).",
-      "Kardiyotokografi: ≥ 20-24 hafta, en az 4-6 saat; kasılma, hassasiyet, vajinal kanama veya anormal trase varsa daha uzun.",
-      "Kleihauer-Betke; Rh negatifte anti-D (genellikle 300 mcg, KB testine göre ek doz).",
-      "Gerekli BT'yi yap; fetal doz çoğu travma BT'sinde düşük.",
-      "Arrestte perimortem sezaryen (bkz. Gebelikte arrest)."
+     "type": "table",
+     "headers": [
+      "Sistem",
+      "Değişiklik",
+      "Travmada anlamı"
      ],
-     "ordered": true,
+     "rows": [
+      [
+       "Uterus",
+       "12. haftaya kadar pelvis içinde; 20. haftada göbek, 34-36. haftada kot kenarı",
+       "İkinci yarıda uterus ve fetüs açıkta; barsaklar yukarıda (fundus üstü penetran yara karmaşık barsak yaralanması yapar)"
+      ],
+      [
+       "Plasenta",
+       "Esnek değil; damarları katekolamine çok duyarlı; uterus akımı ~500 mL/dk",
+       "Makaslama kuvvetiyle dekolman; annede hacim kaybı fetüsü erkenden etkiler"
+      ],
+      [
+       "Solunum",
+       "Tidal hacim %30-40 artar, FRC %25 azalır, O2 tüketimi %20 artar, diyafram 4 cm yükselir",
+       "Hızlı desatürasyon; kompanse solunum alkalozu (PaCO2 27-32 mmHg)"
+      ],
+      [
+       "Havayolu",
+       "Hiperemi ve ödem; alt özofagus sfinkteri gevşek, mide boşalması gecikmiş",
+       "Zor havayolu, aspirasyon; erken gastrik dekompresyon düşün"
+      ],
+      [
+       "Dolaşım",
+       "Plazma hacmi artar (34. haftada plato); Htc %31-35 normal; kalp hızı %20, debi %40-50 artar; KB 2. trimesterde 5-15 mmHg düşer",
+       "Şok bulguları geç; sırtüstü aortokaval bası"
+      ],
+      [
+       "Pıhtılaşma",
+       "Fibrinojen 400-450 mg/dL; trombosit artar",
+       "**Fibrinojen < 200 mg/dL** yaklaşan DİK'i gösterir"
+      ],
+      [
+       "EKG",
+       "Sol eksen, DIII ve aVF'de düz ya da ters T, ektopik atımlar",
+       "Normal varyasyonu kontüzyon sanma"
+      ],
+      [
+       "Böbrek",
+       "GFR artar; kreatinin ve üre yarıya iner; glukozüri sık",
+       "'Normal' kreatinin böbrek hasarı olabilir"
+      ],
+      [
+       "Kas-iskelet",
+       "Simfiz 4-8 mm açılır, sakroiliak aralık genişler; pelvik damarlar dolgun",
+       "Pelvis grafisini yanlış okuma; pelvis kırığında büyük retroperiton kanaması"
+      ]
+     ],
      "refs": [
-      "atls10",
-      "acog"
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kan gazı",
+      "Gebe değil",
+      "Gebe"
+     ],
+     "rows": [
+      [
+       "pH",
+       "7,35-7,45",
+       "7,40-7,45"
+      ],
+      [
+       "PaCO2",
+       "37-40 mmHg",
+       "27-32 mmHg"
+      ],
+      [
+       "HCO3",
+       "22-26 mmol/L",
+       "18-21 mmol/L"
+      ],
+      [
+       "PaO2",
+       "75-100 mmHg",
+       "~105 mmHg"
+      ]
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
-   "key": "ozel",
-   "title": "Özel tablolar",
+   "key": "primer",
+   "title": "Primer bakı ve ekler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kadın doğum ekibi gelmeden: fetal monitör kemerleri yatakta, USG hazır, iki ekip rolleri konuşur.",
+      "**Dolaşım:** belirgin bulgu yoksa da annede hipovolemi fetüsü etkiler; erken kristaloid ya da kan. Şok kuşkusunda **MTP'yi erken** başlat; acil O Rh(−) ES ya da tam kan. Standart oranlar.",
+      "Rh duyarlanması stabilizasyondan sonra düşünülür; kanayan gebede **düşük titreli O Rh(+) tam kanın yararı** duyarlanma riskinden (%3-20) fazladır.",
+      "**Sol uterus itme:** omurga kısıtlaması gerekiyorsa bir kişi uterusu elle sola iter; el yoksa sırt tahtasıyla 15-30° sola eğ. Kalp debisini %25'e kadar artırır.",
+      "**Damar yolu diyaframın üstünden:** alt ekstremite ve femoral yoldan verilen sıvı ve ilaç merkeze ulaşmayabilir. IO için humerus.",
+      "**Fetal FAST** (deneyimli kişi varsa, anneyi geciktirmeden): fetüs sayısı, prezentasyon, plasenta yeri, amniyon sıvısı, kalp aktivitesi, **femur uzunluğu > 4 cm = yaşayabilir.** Yoksa USG ya da Doppler ile fetal kalp hızı.",
+      "**D:** 20. haftadan sonra başka nedeni olmayan yeni nöbet **eklampsi** olabilir (hipertansiyon, hiperrefleksi, proteinüri, trombositopeni, karaciğer bozukluğu); kafa travmasını taklit eder. Beyin cerrahisi ve kadın doğumla birlikte.",
+      "Tetkikler: kan gazı, laktat, tam kan, biyokimya, kan grubu (Rh), **fibrinojen,** koagülasyon; varsa viskoelastik test."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sekonder",
+   "title": "Sekonder bakı ve fetal izlem",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AMPLE'ye ek **CODE** öyküsü: **C**omplications (gebelik komplikasyonları), **O**bstetrik öykü ve izleyen hekim, **D**ating (son adet ya da USG'ye göre tahmini doğum), **E**vent (sıvı gelmesi, kanama, kasılma, bebek hareketi).",
+      "Perine: vajinadan kanama ya da sıvı gelmesine bak; **izinle,** sınırlı muayene. Kanama ya da yaklaşan doğum yoksa tam pelvik muayene ve serviks değerlendirmesi kadın doğumla daha sonra.",
+      "**Elektronik fetal monitör ve tokometri:** karın muayenesi ve log-roll'dan sonra başlat; anne tetkiklerini geciktirme. En az **6 saat;** herhangi bir saatte **> 6 kasılma** varsa **24 saate** uzat. Fetal sıkıntı annede gelişen kardiyopulmoner sorunu haber verebilir.",
+      "Fetal FAST'te kalp hızı, sıvı ve plasenta normalse acil görüntülemeye git; taşınabilir monitörle izlemeyi sürdür.",
+      "Az yaralı gebe de dekolmanı dışlamak için **izlem yatışı** gerektirebilir. Varış yeri: travma + kadın doğum + gebelik haftasına uygun yenidoğan yoğun bakımı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Plasenta dekolmanı",
+      "ATLS 11"
+     ],
+     "rows": [
+      [
+       "Mekanizma",
+       "Hızlanma-yavaşlama; esnek uterus ile sert plasenta arasında makaslama ya da karşı darbe; **küçük travmada da**"
+      ],
+      [
+       "Sıklık",
+       "Ağır yaralı kadınların %40'ına kadar; travmada fetal ölümün ikinci sık nedeni"
+      ],
+      [
+       "Zaman",
+       "Çoğu ilk 6 saatte; 24 saate kadar bildirildi"
+      ],
+      [
+       "Bulgu",
+       "Klasik üçlü: **kasılma, kanama, karın ağrısı;** gizli dekolmanda vajinal kanama olmayabilir. Kaynağı olmayan hipotansiyonda düşün"
+      ],
+      [
+       "Tanı",
+       "**Kasılmalar en duyarlı gösterge;** elektronik fetal izlem ve tokometri. USG duyarlılığı %24'e kadar düşük; BT duyarlılığı %100, özgüllüğü %54-56. Kleihauer-Betke dekolmanı göstermez"
+      ],
+      [
+       "Güvence",
+       "İlk 4 saatlik izlemde kasılmalar 10 dakikada birden seyrekse dekolman bildirilmedi"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "goruntuleme",
+   "title": "Görüntüleme, Rh ve anti-D",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "**Plasenta dekolmanı:** vajinal kanama, uterus hassasiyeti, kasılmalar, fetal distres; künt travmadan saatler sonra bile olabilir; US duyarlılığı düşük.",
-      "**Uterus rüptürü:** şok, karın ağrısı, fetal parçaların palpasyonu.",
-      "**Fizyolojik değerler:** nabız 10-15/dk artar, KB ikinci trimesterde 5-15 mmHg düşer, PaCO2 30 mmHg civarı normaldir (35-40 göreceli hiperkapni), fibrinojen yüksektir.",
-      "**Aile içi şiddet:** gebelikte artar; yalnız görüşme ve tarama."
+      "Klinik gerektiriyorsa **gebelikten bağımsız** görüntüle. **< 50 mGy (5 rad)** fetüse çok az ya da hiç risk getirmez; travma BT'leri genellikle bunun çok altındadır. 10 rad altında teratojenite gösterilmedi; SSS etkisi en çok 8-15. haftada ve eşik en az 20-40 rad.",
+      "Çok sayıda çekim beklenirse radyologla doz hesabı ve protokol uyarlaması; gereksiz tekrarı azalt.",
+      "Hasta fetüs için kaygılanır: eksik tanının riskini ve fetal riskin düşüklüğünü anlat.",
+      "Nüfusun %15-17'si Rh(−). **Tüm Rh(−) travmalı gebelere en az bir doz anti-D,** KB ya da akım sitometrisi negatif ya da yapılamıyorsa bile; 72 saat içinde. **300 mcg ≤ 30 mL** fetal tam kanı karşılar; KB yalnız ek doz hesabı içindir."
      ],
      "refs": [
-      "atls10",
+      "atls11",
       "acog"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "anti-d",
+     "title": "Anti-D dozu (Kleihauer-Betke)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kb",
+       "label": "Kleihauer-Betke (fetal hücre)",
+       "unit": "%",
+       "default": 0.5,
+       "min": 0,
+       "max": 10,
+       "step": 0.1
+      },
+      {
+       "id": "hacim",
+       "label": "Annenin kan hacmi",
+       "unit": "mL",
+       "default": 5000,
+       "min": 3000,
+       "max": 8000,
+       "step": 100
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Fetal tam kan",
+       "expr": "kb/100*hacim",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "300 mcg flakon (yukarı yuvarla, + 1)",
+       "expr": "round(kb/100*hacim/30+0.499)+1",
+       "unit": "flakon",
+       "decimals": 0
+      }
+     ],
+     "note": "ATLS 11: Rh(−) her travmalı gebeye en az bir doz 300 mcg; bir doz ≤ 30 mL fetal tam kanı karşılar. Gebede ortalama kan hacmi ~5000 mL. Bir flakon ekleme alışkanlığı güvenlik payıdır [T]. Doz için kan bankası ve kadın doğumla konuş."
+    }
+   ]
+  },
+  {
+   "key": "arrest",
+   "title": "Annede arrest ve resüsitatif sezaryen",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İKYD algoritmasını uygula, travmaya bağlı nedenleri düzelt. **El yeri değişmez;** hasta **sırtüstü,** uterus **elle sola itilir** (eğmek göğüs basısını bozar).",
+      "**Resüsitatif sezaryen:** uterus **göbek hizasında ya da üstündeyse** ve uygun resüsitasyonun **5. dakikasında ROSC yoksa,** fetal kalp aktivitesinden bağımsız. Uterusun hızla boşaltılması aortokaval basıyı kaldırır; annede ROSC olasılığı %50'nin üstüne çıkabilir.",
+      "Eski adı 'perimortem sezaryen'; amaç fetüs değil **annenin fizyolojisi.** Ekip fetal duruma değil kaliteli göğüs basısı ve nedenlerin düzeltilmesine odaklanır.",
+      "Kurumlar kim, nerede, ne zaman sorularını önceden protokole bağlamalı. Ayrıntı: Gebelikte arrest konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "siddet",
+   "title": "Partner şiddeti ve travma bilgili bakım",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kasıtlı yaralanmanın en sık nedeni **yakın partner şiddeti** (gebeliklerin %4-8'i; az bildirilir). Gövdeye yakın ve orta hat yaralanmaları: **boyun, meme, yüz, üst kol, uyluk dış yanı.**",
+      "Sonuçları: kilo alamama, enfeksiyon, anemi, ölü doğum, pelvis kırığı, dekolman, fetal yaralanma, erken doğum, düşük doğum ağırlığı.",
+      "Herkesi tara; güvenli yer ve kaynaklara yönlendir.",
+      "Gebenin kaygısını 'uyumsuzluk' sanma; konuşurken 'hasta' ve 'fetüs' yerine **'anne' ve 'bebek'** de.",
+      "Emniyet kemeri: kucak kemeri uterusun **altından,** kalçalardan; omuz kemeri memeler arasından. Yanlış takılan kemer dekolman ve uterus rüptürü yapar."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -68,12 +326,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Gebelikteki hipervolemi nedeniyle anne kan hacminin %30'unu kaybedene kadar vital bulgular normal kalabilir, ama uteroplasental akım erkenden azalır; fetal taşikardi veya bradikardi annenin ilk şok bulgusu olabilir."
+     "text": "ATLS 11, 'perimortem sezaryen' yerine 'resüsitatif sezaryen' terimini kullanıyor: işlemin asıl amacı annenin dolaşımını geri getirmek."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Emniyet kemerinin yanlış (karın üstünden) takılması plasenta dekolmanı riskini artırır; kucak kemeri karın altından, pelvis kemiklerinin üzerinden geçmeli."
+     "text": "Gebede damar yolu diyaframın üstünden açılmalı; IO gerekirse tibia değil humerus seçilir, çünkü uterusun bastırdığı vena kavadan sıvı merkeze ulaşmayabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gebelikte normal fibrinojen gebe olmayan kadının iki katına yakındır; 'normal' görünen 200 mg/dL aslında DİK habercisi olabilir."
     }
    ]
   },
@@ -86,10 +349,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Anneyi kurtar, fetüsü kurtar.",
-      "≥ 20 hafta: uterusu sola it.",
-      "4-6 saat CTG.",
-      "Rh negatif = anti-D."
+      "Önce anne.",
+      "Uterusu sola it.",
+      "Diyafram üstü damar yolu; IO humerus.",
+      "PaCO2 40 = alarm.",
+      "En az 6 saat fetal monitör; > 6 kasılma/saat → 24 saat.",
+      "Rh(−) = anti-D.",
+      "Arrestte 5. dakikada sezaryen."
      ]
     }
    ]
@@ -103,9 +369,11 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Gebelikte PaCO2 normali yaklaşık 30 mmHg'dir.",
-      "Dekolman künt travmada fetal ölümün en sık nedenidir.",
-      "Fibrinojen gebelikte yüksektir; 'normal' değer DİK'i gizleyebilir."
+      "Uterus 20. haftada göbek hizasında.",
+      "Gebede travmada fetal ölümün ikinci sık nedeni plasenta dekolmanı; birincisi annede şok ve ölüm.",
+      "Dekolmanın en duyarlı göstergesi uterus kasılmaları.",
+      "Anti-D 300 mcg ≤ 30 mL fetal tam kanı karşılar.",
+      "Gebede fibrinojen < 200 mg/dL yaklaşan DİK'i gösterir."
      ]
     }
    ]
@@ -119,9 +387,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Kadın doğum ekibini erkenden çağır; fetal monitörizasyonu acil serviste başlat.",
-      "Gebelik testini doğurganlık çağındaki tüm travma kadınlarında yap.",
-      "Taburculukta: kanama, sıvı gelmesi, kasılma ve bebek hareketlerinde azalma için uyarı."
+      "Sırt tahtasındaki gebenin altına sağdan rulo havlu koy; elin başka işe yarıyor.",
+      "Gebe hastanın kan grubunu ilk kan alırken iste; Rh(−) ise anti-D'yi unutma.",
+      "Fetal kalp hızı anormalse annenin hacmini ve oksijenini düşün: bebek annenin monitörüdür.",
+      "Göğüs tüpünü bir-iki aralık yukarıdan tak; diyafram yükselmiştir."
      ]
     }
    ]
@@ -134,20 +403,20 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "32 haftalık gebe, düşük hızlı trafik kazası; şikâyeti yok, vital bulgular normal, Rh negatif.",
-     "question": "Plan?",
-     "answer": "Uterusu sola it, FAST, en az 4-6 saat kardiyotokografi, Kleihauer-Betke ve anti-D immünoglobulin. Kasılma, kanama veya anormal trase yoksa uyarılarla taburculuk."
+     "text": "32 haftalık gebe, emniyet kemerli araç kazası. KB 108/70, nabız 104, karın hafif hassas, vajinal kanama yok. Fetal kalp 150.",
+     "question": "Taburcu edilebilir mi?",
+     "answer": "Hayır. Sol uterus itme, diyafram üstü iki geniş damar yolu, kan grubu ve Rh, fibrinojen. Kadın doğumla en az 6 saat elektronik fetal monitör ve tokometri; > 6 kasılma/saat ise 24 saat. Gizli dekolman olabilir. Rh(−) ise anti-D 300 mcg. Partner şiddeti taraması."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"

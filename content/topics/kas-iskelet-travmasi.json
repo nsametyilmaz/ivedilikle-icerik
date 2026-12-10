@@ -1,0 +1,538 @@
+{
+ "id": "kas-iskelet-travmasi",
+ "title": "Kas-iskelet sistemi travması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 10",
+ "summary": [
+  "ATLS 11 kas-iskelet yaralanmasını üç önceliğe ayırır: **yaşamı tehdit eden** (pelvis ve büyük arter kanaması, travmatik amputasyon, iki taraflı femur), **uzvu tehdit eden** (açık kırık, eklem içine penetran yara, büyük eklem çıkığı, iskemik damar yaralanması, kompartman, ezilme) ve **kalıcı işlev kaybı yapabilen** (sinir, eklem-bağ, izole kırık).",
+  "Aktif kanaması olmayan damar yaralanması yaşamı tehdit eden sorunların önüne geçmez: **önce x ve ABCDE, sonra uzuv.**",
+  "Kapalı femur cisim kırığı **2 L'ye kadar** kan kaybettirir; iki taraflı kırık iki katı. Hemodinamisi bozuk femur kırığında **çekme ve atel resüsitasyonun parçasıdır.**",
+  "**Açık kırık:** tüm hastalara IV antibiyotik, ideal olarak **acile gelişin ilk 1 saatinde** (3 saatten sonra enfeksiyon artar), nemli steril örtü, tetanoz, fotoğraf, ortopedi.",
+  "**Atel öncesi ve sonrası nörovasküler muayeneyi yaz.** Uzunluk, dizilim ve rotasyon düzeltilmeden perfüzyon tam değerlendirilemez.",
+  "Ezilme sendromu: CK > 10.000 U/L, koyu idrar, hiperkalemi; erken IV sıvı, ama kanayan hastada aşırıya kaçmadan."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Kas-iskelet tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**x:** büyük arter kanaması ve amputasyon: bası, yara doldurma, turnike.",
+      "**C:** pelvis kuşağı (trokanter hizası), femurda çekme-atel; TXA ve kan.",
+      "**Uzuv:** açık kırıkta 1 saatte antibiyotik; çıkığı ve deformiteyi hizala, atelle.",
+      "**Nörovasküler muayene:** önce, sonra, sık.",
+      "**Grafi:** kemiğin tamamı, iki dik görüntü, üst ve alt eklem.",
+      "**Ağrı:** küçük titre IV opioid; kompartman riski varsa rejyonel blok yok."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "oncelik",
+   "title": "Üç öncelik",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Öncelik",
+      "Yaralanma",
+      "İlk adım"
+     ],
+     "rows": [
+      [
+       "**Yaşamı tehdit eden** (primer bakı)",
+       "Pelvis halkası kanaması; büyük arter yaralanması ve travmatik amputasyon; iki taraflı femur ya da çoklu uzun kemik kırığı; ezilme sendromu",
+       "Bası, turnike, pelvis kuşağı, çekme-atel, hemostatik resüsitasyon, TXA"
+      ],
+      [
+       "**Uzvu tehdit eden** (resüsitasyondan sonra)",
+       "Açık kırık ve eklem içine penetran yara; büyük eklem çıkığı; iskemik damar yaralanması; kompartman sendromu; ağır ezilme",
+       "Antibiyotik, hizalama, atel, API, erken ortopedi ve damar cerrahisi"
+      ],
+      [
+       "**Kalıcı işlev kaybı**",
+       "Sinir yaralanması; eklem ve bağ yaralanması; izole kırık; kontüzyon ve laserasyon",
+       "Ayrıntılı muayene, atel, yeniden değerlendirme"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Pelvis:** 4-6 L kan alabilir; kanamanın **%85'i venöz** olduğu için kuşak işe yarar. Pelvisi ayırarak (distraksiyon) stabilite testi yapma; ASIS'ten hafif önden, iliak kanattan yandan bası yeterli. Ayrıntı: Pelvik kırık konusu.",
+      "Hemodinamisi bozuk pelvis kırığı, kırık tipinden bağımsız olarak **WSES evre IV** kabul edilir.",
+      "**İki taraflı femur:** daha fazla kan kaybı, eşlik eden ağır yaralanma, akciğer komplikasyonu, çoklu organ yetmezliği ve ölüm. Çekme-atel, kanama kontrolü, dikkatli resüsitasyon; ortopedisi güçlü merkeze erken sevk.",
+      "**Yağ embolisi:** çoklu kırıkta kemik iliği akciğere gider; hipovolemiyle birlikte ağır solunum yetmezliği yapabilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "acik",
+   "title": "Açık kırık ve eklem içine penetran yara",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kırığın yakınındaki her yara açık kırık değildir, ama **şüphede açık kırık gibi davran.** Yarayı sondalama.",
+      "Gizli açık eklem yaralanmasında BT: **eklem içinde hava** güvenilir bulgudur, erken ortopedi.",
+      "Hastaneden önce başlayan belgeleme: yaranın tarifi ve **fotoğrafı** (izinle, yerel kurala uygun) konsültanın tekrar tekrar açmasını önler.",
+      "Acilde görünen kirleri steril aletle temizle, **nemli steril örtü** kapat, hizala ve atelle. Kemik ucu yeniden içeri kaçabilir: ilk görüneni yaz.",
+      "**IV antibiyotik tanı anında;** gecikme 3 saati geçerse enfeksiyon artar. Ağırlığa göre doz.",
+      "**Tetanoz** profilaksisi (son aşı kanıtlanmadıkça). Ayrıntı: Tetanoz ve profilaksi konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Gustilo-Anderson",
+      "Kirlenme yok",
+      "Toprak kirlenmesi",
+      "Tatlı su",
+      "Tuzlu su"
+     ],
+     "rows": [
+      [
+       "**Tip I-II**",
+       "Sefazolin 2 g IV 8 saatte bir",
+       "Sefazolin 2 g + metronidazol 500 mg IV 8 saatte bir (ya da seftriakson 2 g/gün + metronidazol)",
+       "Değişiklik yok",
+       "Değişiklik yok"
+      ],
+      [
+       "**Tip III**",
+       "Sefazolin 2 g 8 saatte bir + gentamisin 5 mg/kg/gün ya da seftriakson 2 g/gün",
+       "Seftriakson 2 g/gün + metronidazol ya da sefazolin + gentamisin + metronidazol",
+       "Piperasilin-tazobaktam 4,5 g IV 6 saatte bir",
+       "Piperasilin-tazobaktam + doksisiklin 100 mg 12 saatte bir"
+      ],
+      [
+       "**Beta-laktam alerjisi**",
+       "Tip I-II: vankomisin (yükleme 20-35 mg/kg); tip III: klindamisin 900 mg 8 saatte bir",
+       "Klindamisin 900 mg (± gentamisin)",
+       "İmipenem 500 mg 6 saatte bir ya da meropenem 1 g 8 saatte bir",
+       "Karbapenem + doksisiklin"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "> 120 kg'da sefazolin **3 g.** MRSA riski varsa sefazolin yerine vankomisin.",
+      "Doksisiklin yerine florokinolon kullanılabilir.",
+      "Süre: tip I-II'de yara kapandıktan **24 saat,** tip III'te **72 saat** sonra kesilir.",
+      "Gustilo-Anderson: tip I temiz ve < 1 cm; tip III ağır kirli, geniş yumuşak doku hasarı (IIIC: onarım isteyen damar yaralanması).",
+      "Antibiyotik seçimi yerel protokol ve dirence göre değişebilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinir",
+   "title": "Sinir yaralanması ve çıkıklar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sinir",
+      "Motor",
+      "Duyu",
+      "İlişkili yaralanma"
+     ],
+     "rows": [
+      [
+       "Ulnar",
+       "İşaret ve küçük parmak abdüksiyonu",
+       "Küçük parmak",
+       "Dirsek"
+      ],
+      [
+       "Median (distal)",
+       "Tenar kasılma, opozisyon",
+       "İşaret parmağı ucu",
+       "El bileği kırığı ya da çıkığı"
+      ],
+      [
+       "Anterior interosseöz",
+       "İşaret parmağı ucunu bükme",
+       "Yok",
+       "Çocukta suprakondiler humerus"
+      ],
+      [
+       "Muskulokutanöz",
+       "Dirsek fleksiyonu",
+       "Ön kolun radial yüzü",
+       "Ön omuz çıkığı"
+      ],
+      [
+       "Radial",
+       "Başparmak ve MKF ekstansiyonu",
+       "1. dorsal web aralığı",
+       "Distal humerus cismi, ön omuz çıkığı"
+      ],
+      [
+       "Aksiller",
+       "Deltoid",
+       "Omuz dış yüzü",
+       "Ön omuz çıkığı, proksimal humerus"
+      ],
+      [
+       "Femoral",
+       "Diz ekstansiyonu",
+       "Diz önü",
+       "Pubik ramus kırıkları"
+      ],
+      [
+       "Obturator",
+       "Kalça addüksiyonu",
+       "Uyluk iç yüzü",
+       "Obturator halka kırıkları"
+      ],
+      [
+       "Posterior tibial",
+       "Ayak parmağı fleksiyonu",
+       "Ayak tabanı",
+       "Diz çıkığı"
+      ],
+      [
+       "Yüzeyel peroneal",
+       "Ayak bileği eversiyonu",
+       "Ayak sırtı dış yanı",
+       "Fibula boynu kırığı, diz çıkığı"
+      ],
+      [
+       "Derin peroneal",
+       "Ayak bileği ve parmak dorsifleksiyonu",
+       "1-2. parmak arası sırt",
+       "Fibula boynu kırığı, kompartman sendromu"
+      ],
+      [
+       "Siyatik",
+       "Ayak bileği dorsi ve plantar fleksiyonu",
+       "Ayak",
+       "Arka kalça çıkığı"
+      ],
+      [
+       "Süperior / inferior gluteal",
+       "Kalça abdüksiyonu / gluteus maksimus",
+       "Kalça üst / alt",
+       "Asetabulum kırığı"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Muayeneyi **her girişimden önce** yaz: sonradan gelişen uyuşukluğun yaralanmadan mı girişimden mi olduğunu ayırmanın tek yolu budur.",
+      "Çoklu travmada ilk muayene zor; stabilizasyondan sonra tekrarla. İlerleyen defisit süren basıyı gösterir, cerrahi kararı değiştirir.",
+      "Deneyimli hekim çıkığı yerine koyabilir; sonra nörovasküler durumu yeniden değerlendir ve yaptığını devret. Olmazsa olduğu pozisyonda atelle.",
+      "**Diz çıkığı** sıklıkla kendiliğinden yerine oturur: çoklu bağ yaralanmalı dizi çıkık kabul et, damar durumuna bak (Ekstremite vasküler yaralanması)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atel",
+   "title": "Atel ve immobilizasyon",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kırık tanısı: ağrı, hassasiyet, şişlik, deformite. **Anormal hareket ve krepitasyon arama:** ağrıyı ve doku hasarını artırır.",
+      "Uzun kemikte **üst ve alt eklemi,** eklem yaralanmasında üst ve alt kemiği kapsa.",
+      "Yaşam kurtaran girişimler atelden önce gelir; **istisna:** hemodinamiyi bozan femur cisim kırığı (çekme resüsitasyonun parçası).",
+      "Yerine koyma ve atelleme ağrılıdır: anlat ve analjezi ver."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Yöntem"
+     ],
+     "rows": [
+      [
+       "Femur cismi",
+       "Hat boyunca çekme, sonra **çekme ateli** (ayak bileğinden çeker, gluteal katlantıya dayanır). Yoksa ayak bileğinden bele uzun atel ya da sağlam bacağa bağla"
+      ],
+      [
+       "Çekme ateli **kullanma**",
+       "Pelvis kırığı, femur boynu ya da peritrokanterik kırık, aynı tarafta tibia + femur (**yüzen diz**), distal amputasyon, canlı olmayan uzuv"
+      ],
+      [
+       "Diz",
+       "Uzun arka atel, dizde **~10° fleksiyon** (arka nörovasküler yapıların gerilimini azaltır)"
+      ],
+      [
+       "Tibia",
+       "Uyluk altı, diz ve ayak bileğini kapsayan iyi pedli atel (kompartman riskini de azaltır)"
+      ],
+      [
+       "Ayak bileği",
+       "Arka + U (sugar-tong) atel, kemik çıkıntılarını pedle"
+      ],
+      [
+       "El",
+       "Bilek 10-45° ekstansiyon, MKF 60-90° fleksiyon, İFE'ler düz (fonksiyonel pozisyon)"
+      ],
+      [
+       "Ön kol, dirsek, kol, omuz",
+       "Pedli düz atel; dirsek fleksiyonda; kol askısı ve gövdeye bağlama (sling-swathe), omuzda askı ya da yaka-manşet"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Çekme atelinden sonra nörovasküler durum kötüleşirse çekmeyi azalt ya da ateli çıkarıp yeniden konumlandır.",
+      "Atelden sonra nabız zayıfladı ya da ağrı arttıysa: gevşet, yeniden değerlendir, yaz."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "grafi",
+   "title": "Grafi, sekonder bakı ve ağrı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Primer bakıda yalnız şoka katkı yapabilecek kırık için (göğüs ve AP pelvis). Diğerleri sekonder bakıda, aciliyeti geciktirmeden ve tek seferde.",
+      "Kural: **kemiğin tamamı, iki dik görüntü, üst ve alt eklem.**",
+      "Nörovasküler bozulma ya da deri gerginliği (soluk, gergin deri) varsa, özellikle ayak bileği kırıklı çıkığında, **grafiyi bekleme:** hizala ve atelle (deri nekrozu dakikalar-saatler içinde).",
+      "Sekonder bakıda mekanizmayı yeniden kur; AMPLE'ye ek olarak eski işlev düzeyi, ilaç, alkol ve madde. Yağlı ve kaslı bölgeler kırığı gizler; mobilizasyonda saatler-günler sonra ortaya çıkan kırık sık. **Yeniden değerlendir.**",
+      "Önemli kırığa rağmen ağrısı olmayan hasta: kafa ya da omurilik yaralanması, alkol ve madde düşün.",
+      "**Analjezi:** atel ağrıyı azaltır; küçük titre IV opioid. Sedasyonla çıkık redüksiyonunda solunum durması riski: resüsitasyon seti, nalokson, flumazenil hazır.",
+      "**Rejyonel sinir bloğu** etkilidir; ama önce distal nörovasküler durumu yaz. **Kompartman sendromu riski varsa periferik blok kontrendike** (belirtiyi maskeler)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ezilme",
+   "title": "Ezilme sendromu ve yumuşak doku",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Ezilme sendromu (travmatik rabdomiyoliz):** büyük kas grubunun (uyluk, baldır) uzun basısı; miyoglobin, potasyum ve asit salınır. Reperfüzyonda ani **hiperkalemi** ölümcül aritmi yapar.",
+      "Sahada sıkışma süresi ve iskemi zamanını öğren (araç içine sıkışma, enkaz).",
+      "Tanı: **koyu kehribar idrar, dipstikte 'hemoglobin' pozitif** (eritrosit yok); idrar miyoglobini yoksa **CK > 10.000 U/L** rabdomiyolizi gösterir. Metabolik asidoz, hiperkalemi, hipokalsemi, koagülopati.",
+      "**Erken IV sıvı** böbreği korur; ama kanayan travma hastasında aşırı sıvı pıhtıyı bozar ve dilüsyon yapar: dengele.",
+      "Bikarbonatla alkalinizasyonun ilk resüsitasyonda yeri konusunda uzlaşı yok; sonraki dönemde yoğun bakımda düşünülebilir.",
+      "Ayrıntı: Rabdomiyoliz konusu; afet koşulları için Çoklu yaralanma ve afet tıbbı (deprem, ezilme sendromu) konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Laserasyon:** temizle, debride et, dik; fasya altına inen yarada cerrahi değerlendirme.",
+      "**Kontüzyon:** başlangıçta hafif görünür, saatler-günler içinde genişler; yerini ve boyutunu yaz, yeniden bak.",
+      "**İç soyulma (Morel-Lavallée):** deri ve cilt altı fasyadan ayrılır, kan ve sıvı birikir; deri nekrozu riski. Üstteki sıyrık ve morluk derin kas hasarını gösterebilir.",
+      "**Tetanoz riski yüksek yara:** > 6 saatlik, derin kontüze ya da sıyrık, > 1 cm derin, yanık ya da yüksek hızlı, ağır kirli, iskemik ya da denerve doku."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "transfer",
+   "title": "Sevk ve kısıtlı ortam",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Merkez tüm sistemlerin gereksinimine yetmeli (örneğin femur kırığı + ileri gebelik: ortopedi + kadın doğum + yenidoğan).",
+      "Atel, kuşak ve pansumanı sabitle, basınç noktalarını pedle.",
+      "Belgede: nörovasküler durum, **turnike süreleri,** yapılan girişimler, kesin ve şüpheli yaralanmalar, antibiyotik ve tetanoz.",
+      "Kısıtlı ortamda tahta, ip, bez, su ya da taş dolu şişeyle çekme ve atel; yastık ve battaniyeyle ped.",
+      "Yaşlı ve kırılgan hastada önemsiz enerji kırık yapabilir; düz grafide gizli kırık için düşük eşikle BT."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11'e göre pelvis kanamasının yaklaşık %85'i venöz: basit bir çarşafın trokanter hizasında sıkıca bağlanması bu yüzden bu kadar etkili."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kapalı tek femur kırığı 70 kg erişkinde kan hacminin %40'ından fazlasını kaybettirebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çekme ateli Birinci Dünya Savaşı'nda (Thomas ateli) açık femur kırığı mortalitesini dramatik biçimde düşürdü."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce yaşam, sonra uzuv, sonra işlev.",
+      "Açık kırık: 1 saatte antibiyotik, nemli örtü, tetanoz.",
+      "Femurda çekme; yüzen dizde ve pelviste çekme ateli yok.",
+      "Atel öncesi ve sonrası nörovasküler muayene.",
+      "Kemiğin tamamı, iki görüntü, üst ve alt eklem.",
+      "Kompartman riskinde blok yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kapalı femur cisim kırığında kan kaybı 2 L'ye kadar çıkabilir.",
+      "Arka kalça çıkığı siyatik, ön omuz çıkığı aksiller sinirle ilişkilidir.",
+      "Açık kırıkta tip I-II için sefazolin; tip III'te gram negatif eklenir (gentamisin ya da seftriakson).",
+      "Profilaktik antibiyotik: tip I-II'de kapanıştan 24 saat, tip III'te 72 saat sonra kesilir.",
+      "Ezilme sendromunda en tehlikeli erken sorun reperfüzyonla gelen hiperkalemi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Açık kırığın fotoğrafını çek, pansumanı tekrar açtırma: her açılış kirlenme demek.",
+      "Sefazolin dozunu kiloya göre ver (> 120 kg 3 g); açık kırığa gelir gelmez order'ı yaz.",
+      "Enkaz altından çıkan hastada sıkıştırma kalkmadan önce IV yol, sıvı ve monitör hazır olsun.",
+      "Çekme atelini takmadan önce ayak nabzını ve duyuyu kayda geçir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazası, 30 yaşında erkek. KB 85/50, iki taraflı femur deformitesi, sağ bacakta kemik ucu dışarıda, pelvis hassas.",
+     "question": "İlk sıra?",
+     "answer": "x yok ise ABCDE: pelvis kuşağı, kan ve MTP, TXA; iki femura hat boyunca çekme ve atel (sağ taraf açık kırık olduğu için çekme ateli yerine uzun atel ya da kemik dışarıdayken dikkatli hizalama). Açık kırığa 1 saat içinde sefazolin (Gustilo III ise + gentamisin), nemli steril örtü, fotoğraf, tetanoz. Atel öncesi ve sonrası nörovasküler muayeneyi yaz; erken ortopedi ve travma merkezine sevk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of orthopedic injuries",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=orthopedic%20injuries%20trauma"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Open fractures: Initial management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=open%20fracture%20management"
+  }
+ ]
+}

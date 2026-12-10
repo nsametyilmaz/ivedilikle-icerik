@@ -1,36 +1,89 @@
 {
  "id": "inhalasyon-hasari",
- "title": "İnhalasyon hasarı",
+ "title": "İnhalasyon hasarı, CO ve siyanür",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + ABA + ISBI",
+ "mainGuideline": "ATLS 11 (2025), bölüm 4 ve 9 + ISBI",
  "summary": [
-  "Kapalı alan yangını, yüzde yanık, yanık burun kılları, ağızda kurum, ses kısıklığı, stridor = inhalasyon hasarı düşün.",
-  "Üst havayolu ödemi saatler içinde artar: stridor, ses değişikliği, derin yüz-boyun yanığında erken entübasyon (geniş tüp, ≥ 8,0).",
-  "Karbon monoksit: SpO2 normal görünebilir; COHb ölç, %100 O2 (gerekirse hiperbarik).",
-  "Siyanür: kapalı alan yangını + bilinç bozukluğu/şok + laktat > 8 mmol/L = hidroksokobalamin 5 g IV.",
-  "Alt havayolu hasarı: bronkospazm, atelektazi, pnömoni; nebülize heparin ve N-asetilsistein kanıtı sınırlı."
+  "Yanık merkezine yatanların **%2-14'ünde** inhalasyon hasarı; deri yanığı olmadan da olur. Üç tip: **supraglottik (ısı, ödem), subglottik (kimyasal, partikül), sistemik zehirlenme (CO, siyanür).**",
+  "Kapalı alanda yangın öyküsü + solunum sıkıntısı, stridor, ses kısıklığı ya da bilinç bozukluğu = **hemen entübasyon** (en deneyimli kişi, yeterince büyük tüp).",
+  "Yanık yüz kılları, ağızda kurum, karbonlu balgam **tek başına entübasyon nedeni değildir;** sık yeniden değerlendirme gerektirir. Subglottik hasar 12-24 saatte belirginleşir.",
+  "**CO:** SpO2 %98-100 gösterebilir; COHb ölç (kan gazı). **%100 O2,** COHb bilinmiyorsa 4-6 saat. Yarı ömür oda havasında ~4 saat, %100 O2 ile 40-50 dk.",
+  "**Siyanür:** açıklanamayan hipotansiyon ve ağır metabolik asidoz. Ampirik **hidroksokobalamin** adayı: sahada CPR, bilinç kaybı, GKS < 10, laktat > 10, COHb > %10.",
+  "ATLS 11: kritik yanığın **primer resüsitasyonunda hiperbarik oksijenin yeri yok.**"
  ],
  "sections": [
   {
+   "key": "tekbakis",
+   "title": "İnhalasyon tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Tıkanma bulgusu ya da solunum yetmezliği = entübe et;** ilk deneme kesin olsun.",
+      "**%100 O2** herkese; COHb ve laktat.",
+      "**SpO2'ye güvenme** (CO).",
+      "**Siyanür şüphesi:** hidroksokobalamin 5 g IV.",
+      "**Normal başlangıç grafi ve gazı hasarı dışlamaz.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
    "key": "havayolu",
    "title": "Havayolu kararı",
-   "minutes": 2,
+   "minutes": 3,
    "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hemen entübasyon (ATLS 11)",
+      "Yakın izlem ve yeniden değerlendirme"
+     ],
+     "rows": [
+      [
+       "Ses kısıklığı, stridor, yardımcı kas kullanımı, sternal çekilme",
+       "Kapalı alanda yangın, duman ya da sıcak gaz soluma"
+      ],
+      [
+       "Sekresyonu temizleyememe, solunum yorgunluğu, kötü oksijenlenme/ventilasyon",
+       "Yanık yüz ve burun kılları, ağızda kurum, karbonlu balgam"
+      ],
+      [
+       "Koruyucu refleksleri bozan bilinç azalması",
+       "Disfaji, salya, hışıltı, ses değişikliği başlangıcı"
+      ],
+      [
+       "Tam kat yüz yanığı, ağız ve dil ödemi, SpO2 düşmesi",
+       "Büyük TYVA (resüsitasyonla ödem artacak)"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
     {
      "type": "list",
      "items": [
-      "Entübasyon endikasyonları: stridor, solunum sıkıntısı, ses değişikliği, derin yüz ve boyun yanığı, orofaringeal ödem, bilinç bozukluğu, büyük yanık (> %40) ve uzun transfer.",
-      "Yalnızca yüzde yanık veya burun kılı yanığı tek başına entübasyon nedeni değil; fiberoptik değerlendirme veya yakın gözlem [T].",
-      "Geniş tüp (≥ 8,0): bronkoskopi ve sekresyon temizliği için.",
-      "Süksinilkolin ilk 24 saatte güvenli; sonra hiperkalemi riski."
+      "Girişim düşünülecek diğer durumlar: **> %40-50 alev yanığı,** yaygın derin yüz yanığı, ağız içi yanık.",
+      "Çocuğun havayolu dar: tıkanma daha hızlı.",
+      "Tüp: erişkinde **≥ 7 mm** iç çap (bronkoskop girmeli); çocukta 4,5 mm bronkoskopa uygun. Ödemli havayolunda tüp değiştirmek tehlikeli.",
+      "Şüphede, hasarı artırmadan orofarenkste inflamasyon, mukoza hasarı, kurum ve ödem ara; varsa **nazoendoskopi.**",
+      "**Süksinilkolin:** yanıktan 24 saat sonra hiperkalemi riski.",
+      "Entübasyonu ertelediysen hastayı yalnız bırakma; ödem 24-48 saatte zirve yapar."
      ],
      "refs": [
-      "atls10",
-      "isbi"
+      "atls11"
      ]
     }
    ]
@@ -38,34 +91,106 @@
   {
    "key": "toksik",
    "title": "Karbon monoksit ve siyanür",
-   "minutes": 3,
+   "minutes": 4,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Toksin",
-      "Tanı",
-      "Tedavi"
+      "COHb",
+      "Bulgu"
      ],
      "rows": [
       [
-       "Karbon monoksit",
-       "COHb (venöz gaz yeterli); sigara içmeyende > %3, içende > %10 anlamlı; baş ağrısı, konfüzyon, kardiyak iskemi",
-       "%100 O2 (rezervuarlı maske veya entübe); hiperbarik O2: bilinç kaybı, nörolojik bulgu, gebelik, COHb > %25, iskemi [T]"
+       "< %20",
+       "Belirti olmayabilir"
       ],
       [
-       "Siyanür",
-       "Laktat > 8 mmol/L, açıklanamayan şok veya bilinç bozukluğu, yüksek venöz O2",
-       "Hidroksokobalamin 5 g IV 15 dk'da (çocuk 70 mg/kg); gerekirse ikinci 5 g"
+       "%20-30",
+       "Baş ağrısı, bulantı"
+      ],
+      [
+       "%30-40",
+       "Konfüzyon"
+      ],
+      [
+       "%40-60",
+       "Koma"
+      ],
+      [
+       "> %60",
+       "Ölüm"
       ]
      ],
      "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "CO'nun hemoglobine afinitesi oksijenden **> 200 kat;** O2-Hb eğrisini sola kaydırır.",
+      "Kapalı alanda yanan herkes CO'ya maruz kalmış kabul edilir. Tanı: öykü + COHb (CO-oksimetreli kan gazı). **COHb > %10** belirgin maruziyet.",
+      "Standart nabız oksimetresi %98-100 gösterebilir; gerçek satürasyonu kan gazı verir.",
+      "**%100 O2;** COHb bilinmiyorsa 4-6 saat ampirik.",
+      "Hiperbarik O2: ATLS 11'e göre kritik yanığın ilk resüsitasyonunda yeri yok. İzole CO zehirlenmesinde (yanıksız) bilinç kaybı, nörolojik bulgu, gebelik ya da yüksek COHb'de zehir danışma ile değerlendirilebilir [T]."
+     ],
+     "refs": [
+      "atls11",
       "isbi"
      ]
     },
     {
-     "type": "p",
-     "text": "Hidroksokobalamin idrarı ve cildi kırmızıya boyar ve bazı laboratuvar ölçümlerini (kolorimetrik testler, CO-oksimetri) bozar; vermeden önce kan örneklerini al."
+     "type": "table",
+     "headers": [
+      "Siyanür",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Kaynak",
+       "Kapalı alanda plastik, köpük ve sentetik malzemenin yanması"
+      ],
+      [
+       "İpucu",
+       "Başka nedenle açıklanamayan **süren hipotansiyon** ve **derin metabolik asidoz** (yüksek laktat)"
+      ],
+      [
+       "Ampirik tedavi adayı (ATLS 11)",
+       "Sahada CPR, bilinç kaybı, **GKS < 10, laktat > 10, COHb > %10** birlikteliği"
+      ],
+      [
+       "Antidot",
+       "**Hidroksokobalamin 5 g IV 15 dk** (çocuk 70 mg/kg); gerekirse ikinci 5 g [T]. Yanık ya da zehir merkezine danış"
+      ],
+      [
+       "Dikkat",
+       "İdrarı ve deriyi kırmızıya boyar, kolorimetrik testleri ve CO-oksimetriyi bozar: **önce kan örneklerini al**"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "isbi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "alt",
+   "title": "Alt havayolu hasarı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kimyasal ve partikül hasar: bronkospazm, sekresyon, atelektazi, pnömoni. Tedavi destekleyicidir.",
+      "Hipoksi nedenleri: inhalasyon hasarı, çevresel göğüs yanığına bağlı yetersiz ventilasyon, eşlik eden göğüs travması.",
+      "Başlangıç akciğer grafisi ve kan gazı normal olabilir; seri değerlendirme gerekir.",
+      "Akciğer koruyucu ventilasyon; bronkoskopi ile tanı ve temizlik (merkezde). Nebülize heparin ve N-asetilsistein kanıtı sınırlı [T]."
+     ],
+     "refs": [
+      "atls11",
+      "isbi"
+     ]
     }
    ]
   },
@@ -77,12 +202,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Yangından kurtulan hastalarda ölümün en sık nedeni yanık değil, inhalasyon hasarı ve karbon monoksittir."
+     "text": "Yangından kurtulanlarda ölümün en sık nedeni çoğu zaman yanığın kendisi değil, inhalasyon hasarı ve karbon monoksittir."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Hidroksokobalamin, siyanürü bağlayarak siyanokobalamine (B12 vitamini) dönüştürür ve idrarla atılır."
+     "text": "Hidroksokobalamin siyanürü bağlayıp siyanokobalamine (B12 vitamini) çevirir ve idrarla atılır; hastanın derisi ve idrarı günlerce kırmızı kalabilir."
     }
    ]
   },
@@ -96,9 +221,11 @@
      "kind": "reminder",
      "items": [
       "Stridor, ses kısıklığı = erken entübasyon.",
+      "Erişkin tüp ≥ 7 mm.",
       "SpO2 CO'da yanıltır.",
-      "Laktat > 8 + yangın = siyanür, hidroksokobalamin 5 g.",
-      "Tüp ≥ 8,0."
+      "%100 O2 4-6 saat.",
+      "Laktat > 10 + yangın = hidroksokobalamin.",
+      "Primer resüsitasyonda hiperbarik yok."
      ]
     }
    ]
@@ -112,9 +239,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "CO'nun hemoglobine afinitesi oksijenden yaklaşık 200-250 kat fazladır.",
-      "%100 O2 ile COHb yarı ömrü yaklaşık 60-90 dakika; hiperbarik O2 ile yaklaşık 20-30 dakika.",
-      "Siyanür sitokrom oksidazı inhibe eder: venöz kan arteriyelleşir."
+      "CO'nun hemoglobine afinitesi oksijenden 200 kattan fazla.",
+      "COHb yarı ömrü: oda havasında ~4 saat, %100 O2 ile 40-50 dk.",
+      "Siyanür sitokrom oksidazı inhibe eder: venöz kan arteriyelleşir, laktat yükselir.",
+      "Subglottik inhalasyon hasarının bulguları 12-24 saatte belirginleşir."
      ]
     }
    ]
@@ -129,8 +257,8 @@
      "kind": "practice",
      "items": [
       "Yangından gelen hastada ilk gazı CO-oksimetreyle iste (COHb ve methemoglobin).",
-      "Entübasyonu erteleme kararı verdiysen hastayı izlemsiz bırakma; ödem 24-48 saat içinde zirve yapar.",
-      "Gebede CO zehirlenmesinde fetal hemoglobin CO'yu daha çok bağlar; hiperbarik O2 için eşik düşük."
+      "Hidroksokobalamin vermeden önce tüm kan tüplerini al; sonra ölçümler bozulur.",
+      "Gebede CO zehirlenmesinde fetal hemoglobin CO'yu daha çok bağlar: zehir danışma ile hiperbarik eşiği düşük."
      ]
     }
    ]
@@ -143,20 +271,20 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Ev yangınından çıkarılan 45 yaşında erkek, ağızda kurum, ses kısık, GKS 12, KB 85/50, laktat 11 mmol/L, SpO2 %98.",
+     "text": "Ev yangınından çıkarılan 45 yaşında erkek, ağızda kurum, ses kısık, GKS 9, KB 85/50, laktat 11 mmol/L, SpO2 %98, COHb %24.",
      "question": "Yönetim?",
-     "answer": "İnhalasyon hasarı + olası CO ve siyanür zehirlenmesi. Erken entübasyon (geniş tüp), %100 O2, COHb ölçümü, örnekleri aldıktan sonra hidroksokobalamin 5 g IV 15 dakikada. Şok için sıvı ve vazopresör; hiperbarik O2 değerlendirmesi."
+     "answer": "İnhalasyon hasarı + CO ve olası siyanür (GKS < 10, laktat > 10, COHb > %10). En deneyimli kişiyle erken entübasyon (≥ 7 mm tüp), %100 O2, örnekleri aldıktan sonra hidroksokobalamin 5 g IV 15 dakikada. Hipotansiyon için başka kanama nedeni de ara; yaşa göre yanık sıvısı. Yanık merkezine danış."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"

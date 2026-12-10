@@ -1,0 +1,523 @@
+{
+ "id": "sekonder-baki",
+ "title": "Sekonder bakı",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 14",
+ "summary": [
+  "Primer bakı ölümcül olanı bulur; **sekonder bakı her yaralanmayı bulur.** Primer bakı bitmeden ve hasta hemodinamik olarak normal ya da düzelmiş değilse **başlamaz.**",
+  "Üç parça: **ayrıntılı öykü (AMPLE + mekanizma), baştan ayağa muayene, laboratuvar ve görüntüleme ekleri.**",
+  "Vital bulgular sekonder bakı boyunca tekrarlanır; bozulma olursa **xABCDE'ye geri dön.**",
+  "Turnike gözden geçirme zamanıdır: şokta olmayan, < 6 saatlik turnikede **kontrollü dönüşüm** düşünülür.",
+  "Bilinci bozuk, zehirli, çocuk, yaşlı ya da bilişsel engelli hastada gözden kaçan yaralanma riski yüksek: **yüksek şüphe, aileden ve ekipten bilgi, sık yeniden değerlendirme.**",
+  "Tetanoz, antibiyotik ve analjezi sekonder bakının parçasıdır."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Sekonder bakı tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Ne zaman:** primer bakı bitti + hemodinami normal ya da düzeliyor.",
+      "**Öykü:** AMPLE + mekanizma (ambulans, aile, tanık).",
+      "**Muayene:** önce bak (dış travma izi), sonra yokla, dinle; bölge bölge aç ve ört.",
+      "**Ekler:** EKG, laboratuvar, grafi, USG, BT/BTA, MR; tüpler ve sonda.",
+      "**Tedavi:** tetanoz, antibiyotik, analjezi, atel, yara bakımı.",
+      "**Yeniden değerlendir.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "oyku",
+   "title": "Öykü ve mekanizma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "AMPLE",
+      "Sor"
+     ],
+     "rows": [
+      [
+       "**A**lerji",
+       "Özellikle ilaç ve bakımda kullanılacak maddeler"
+      ],
+      [
+       "**M**edikasyon",
+       "Reçeteli, reçetesiz, bitkisel; antikoagülan ve antiplatelet; son doz saati"
+      ],
+      [
+       "**P**ast (geçmiş ve sosyal öykü)",
+       "Kronik hastalık, ameliyat, işlev durumu, **gebelik olasılığı,** alkol-madde, sigara, barınma, riskli meslek, tercih ettiği dil"
+      ],
+      [
+       "**L**ast (son yemek-içme)",
+       "Anestezi ve cerrahi planı için"
+      ],
+      [
+       "**E**vents (olay)",
+       "Mekanizma ve çevre; şiddet ya da istismar kuşkusunda **güvenlik soruları**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Künt mekanizma",
+      "Akla gelecek yaralanmalar"
+     ],
+     "rows": [
+      [
+       "Önden çarpışma",
+       "Yüz, alt ekstremite, **aort,** servikal kırık, miyokard kontüzyonu"
+      ],
+      [
+       "Arkadan çarpışma",
+       "Servikal hiperekstansiyon, santral kord sendromu"
+      ],
+      [
+       "Yandan çarpışma",
+       "Karşı taraf boyun gerilmesi, servikal kırık, kafa; yelken göğüs, pnömotoraks, aort, diyafram; dalak, karaciğer ya da böbrek; pelvis; klavikula, humerus"
+      ],
+      [
+       "Devrilme",
+       "Fırlama olasılığı, ezilme, kompresyon kırıkları"
+      ],
+      [
+       "Araçtan fırlama",
+       "Kemer takılmamış; **hemen her yaralanma riski,** yüksek mortalite"
+      ],
+      [
+       "Ön camda hasar",
+       "Kafa, yüz ve kafatası kırıkları, servikal kırık"
+      ],
+      [
+       "Direksiyonda hasar",
+       "Sternum ve kot kırıkları, yelken göğüs, kalp kontüzyonu, aort, hemopnömotoraks"
+      ],
+      [
+       "Torpidoda hasar",
+       "Pelvis ve asetabulum, **kalça çıkığı**"
+      ],
+      [
+       "Yaya çarpması",
+       "Kafa ve yüz, aort, karın organları, tibia-fibula ve diz, femur, pelvis"
+      ],
+      [
+       "Yüksekten düşme (LD50 11-18 m)",
+       "Kafa, aksiyel omurga, karın organları, pelvis-asetabulum, iki taraflı bacak ve **kalkaneus** kırıkları, böbrek ve böbrek damarı"
+      ],
+      [
+       "Motosiklet",
+       "Pelvis, kafa, ekstremite, yumuşak doku; koruyucu ekipman yoksa daha ağır"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Araç kazasında: hız değişimi, çarpma yönü, kabin içine girme, oturduğu yer, kemer, hava yastığı, sıkışma, fırlama, araçta ölen kişi.",
+      "Yalnız kucak kemeri: **Chance kırığı,** karın içi, kafa ve yüz yaralanması. Yalnız omuz kemeri: altından kayma ve fırlama. Hava yastığı çocuk ve kısa boylu erişkinde kafa ve göğüs yaralanması yapabilir.",
+      "**Bıçak:** dış yara derinliği göstermez (buz kıracağı gibi ince cisim); sol torakoabdominal bölgede diyafram, dalak. **Ateşli silah:** silah tipi, mesafe, atış sayısı; mermi ve yaralardan yol tahmini.",
+      "**Yanık ve tehlikeli ortam:** kapalı alan (CO, siyanür), kaçmak için atlama (gizli künt travma), kimyasal ve radyasyon ekibi de tehdit eder.",
+      "**Patlama:** birincil (basınç: akciğer barotravması, kulak zarı yırtığı, barsak perforasyonu, glob rüptürü, beyin hasarı), ikincil (şarapnel), üçüncül (savrulma), dördüncül (yanık, toksik). Ayrıntı: Savaş ve kısıtlı ortamda travma."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Şiddet açıklayan hastada güvenlik soruları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Şu an tehlikede misiniz? Partneriniz şu an hastanede mi?",
+        "Eve partnerinizle mi dönmek istiyorsunuz, dönmek zorunda mısınız? Gidebileceğiniz güvenli bir yer var mı?",
+        "Çocuklara yönelik tehdit oldu mu? Hayatınızın tehlikede olduğundan korkuyor musunuz?",
+        "Şiddet artıyor ya da sıklaşıyor mu? Silah, alkol ya da madde kullanıyor mu?",
+        "Sizi ya da çocukları zorla tuttu mu? Sizi izliyor, takip ediyor mu? Sizi, kendini ya da çocukları öldürmekle tehdit etti mi?"
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Yanıtlar güvenlik planını belirler"
+    }
+   ]
+  },
+  {
+   "key": "muayene",
+   "title": "Baştan ayağa muayene",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Her bölgede **önce bak** (kesi, ezik, deformite, yabancı cisim), ne yapacağını anlat, sırayla aç ve ört. Dış iz derin yaralanmanın habercisi olabilir. Kanama kontrolü yapılan yerleri yeniden kontrol et.",
+      "Vital bulgular: KB, nabız, solunum, SpO2, varsa kapnografi. Bozulmada (basit pnömotoraksın tansiyona dönüşmesi, süren karın içi kanama) **primer bakıya dön.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Bak ve ara"
+     ],
+     "rows": [
+      [
+       "**Nörolojik**",
+       "Bilinç, bellek, GKS; kraniyal sinirler II-XII; tüm ekstremitelerde motor ve duyu (dermatom, kas gücü 0-5). Kötüleşmede önce ventilasyon ve perfüzyonu düzelt, beyin cerrahisine haber ver"
+      ],
+      [
+       "**Baş ve yüz**",
+       "Saçlı deri, kemiklerin tümünü yokla; burundan **BOS** gelişi; yüz ortası kırığında **nazal tüp yok** (kribriform plak); **septal hematom** (septum iskemisi) ve kulak kepçesi hematomu (kıkırdak nekrozu) boşaltılır; kırık ya da oynak diş; **hemotimpanum ve mastoid ekimozu** = kafa tabanı kırığı"
+      ],
+      [
+       "**Göz**",
+       "Pupil, göz hareketleri (kas sıkışması), görme keskinliği (cihaz üstündeki yazıyı okut), lens, glob kesisi, proptozis, retrobulber kanama; Wood lambasıyla kornea abrazyonu. **Ödem artmadan erken bak**"
+      ],
+      [
+       "**Boyun**",
+       "Künt baş-yüz-boyun travmasında servikal yaralanma varsay. Yardımcı başı iki elle tutar, boyunluğun önü açılır. Trakea kayması, emniyet kemeri izi, boyun ven dolgunluğu, cilt altı amfizem, orta hat hassasiyeti, karotiste hematom, thrill ya da **üfürüm.** Platizmayı geçen yarayı **sondalama;** aktif kanama, büyüyen hematom, üfürüm, krepitasyon ya da havayolu sorunu = cerrahi"
+      ],
+      [
+       "**Göğüs**",
+       "Ön ve arka; ezik, deformite, **paradoksal hareket** (yelken göğüs, altta kontüzyon); solunum sesleri, uzak kalp sesleri; kotlar, klavikula, sternum. Perikard sıvısı ve hemopnömotoraks **zamanla büyür**"
+      ],
+      [
+       "**Karın**",
+       "Ezik, distansiyon, penetran yara, **kemer izi** (içi boş organ ve pankreas); her kadranda hassasiyet, defans. **Normal ilk muayene karın yaralanmasını dışlamaz;** omurga kırığı ağrıyı yansıtabilir"
+      ],
+      [
+       "**Pelvis**",
+       "Hafifçe yokla; **ittirip çekme yok** (yararsız ve ağrılı). Yan, iliak kanat, pubis, labia ya da skrotumda ekimoz = pelvis kırığı ya da retroperiton hematomu. Pelvis kırığında üretra ve mesane yaralanması"
+      ],
+      [
+       "**Perine, rektum, genital**",
+       "Kontüzyon, hematom, kesi, **üretra ağzında kan.** Rektal muayene seçilmiş hastada (lümende kan, duvar bütünlüğü, sfinkter tonusu). Vajinal muayene risk, kanama ya da kesi varsa. Doğurganlık çağındaki her kadına **gebelik testi.** Açıkla, oda sakin, perdeler kapalı, **her zaman refakatçi**"
+      ],
+      [
+       "**Ekstremiteler**",
+       "Kesi, deformite, şişlik, hassasiyet; nabız, kapiller dolum, duyu; eklem hareketi. Atel sonrası nörovasküler muayene. Kafa ya da omurilik yaralanmalıda gizli kırık için sık tekrar; kompartman riski"
+      ],
+      [
+       "**Sırt**",
+       "Modifiye log-roll; hassasiyet, basamak, deformite. Torakolomber kırık bulgusuz olabilir: mekanizmaya göre görüntüle. Hasta **sert zeminde,** sırt tahtasında değil; kalıyorsa hemen al. Omurga temizlenene kadar ters Trendelenburg ile baş yükseltilebilir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kraniyal sinir",
+      "Hızlı test"
+     ],
+     "rows": [
+      [
+       "II, III, IV, VI",
+       "Görme keskinliği, göz takibi, pupil yanıtı"
+      ],
+      [
+       "V, VII, XII",
+       "Gülümse, kaşını çat, dilini çıkar, çene gücü, kornea refleksi"
+      ],
+      [
+       "VII, IX, X, XII",
+       "Konuşma, 'aa' de, yutma, öğürme"
+      ],
+      [
+       "VIII",
+       "Her kulağa fısılda; denge, vertigo"
+      ],
+      [
+       "XI",
+       "Omuz kaldırmaya direnç"
+      ],
+      [
+       "I",
+       "Alkollü pamuk, kahve, sabun kokusu"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekler",
+   "title": "Ekler: tetkik, görüntüleme, tüp ve sonda",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**EKG:** künt kalp yaralanması ya da altta kalp hastalığı kuşkusu; yaşlıda travmaya yol açan tıbbi neden.",
+      "**Laboratuvar** primer bakıda alınır; sekonder bakıda sonuçlara bak, fizyolojiye göre tekrarla.",
+      "**Grafi:** göğüs ve pelvis primer bakıda; tüp ve kateter yerleri için tekrar göğüs grafisi; ekstremite; mermi için yabancı cisim grafisi (yaraları işaretle).",
+      "**USG:** durum değişince FAST/eFAST'i tekrarla; gebede fetal kalp; ekokardiyografi.",
+      "**BT ve BT anjiyo:** hemodinamisi bozuk hastayı BT'ye götürme; BT acil ameliyatı ya da sevki geciktirmemeli. Yolda bozulursa yeniden değerlendir ve cerrahiye danış.",
+      "Servikal kırık, mandibula ya da kafa tabanı kırığı, karmaşık orta yüz kırığı ya da kafa BT'siyle açıklanamayan nörolojik defisit = **baş-boyun BT anjiyo** (künt serebrovasküler yaralanma); yoksa dupleks USG.",
+      "**MR:** omurilik, sinir, bağ ve yumuşak dokuda seçici."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Mide tüpü:** dekompresyon ve üst GİS kanaması tanısı; aspirasyon riskini azaltır ama sıfırlamaz. Grafi ya da aspiratla yerini doğrula, aspirasyona bağla. **Kribriform plak kırığında orogastrik.**",
+      "**İdrar sondası:** idrar çıkışı ve mesane dekompresyonu. **Üretra ağzında kan ya da perine ekimozu** varsa retrograd üretrografi olmadan sondalama. Darlık ya da prostat büyümesinde zorlamadan üroloji.",
+      "Ağrılı ya da utandırıcı işlemlerde açıkla, lokal ya da sistemik analjezi ver, destek ol."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tetanoz, antibiyotik ve analjezi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Derin kesi, ağır kirlenme, açık kırık: **antibiyotik ve yara yıkama;** kesiler debride edilir, onarılır ya da örtülür.",
+      "Kırık ve çıkıkta ağrı hizalama ve atelle azalır; ama redüksiyon anında şiddetli ağrı: yeterli analjezi, ABC'yi izleyerek. Atel öncesi ve sonrası nörovasküler muayene.",
+      "Kot kırığında kötü ağrı kontrolü solunum yetmezliği yapar: SpO2 ve **teşvik edici spirometriyle vital kapasite** izle.",
+      "Künt gövde travmalı Rh(−) gebeye anti-D. Beyin hasarında sedasyon, KİBAS tedavisi, nöbet profilaksisi."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yaş ve aşı öyküsü (ATLS 11, CDC)",
+      "Temiz, küçük yara",
+      "Diğer tüm yaralar"
+     ],
+     "rows": [
+      [
+       "0-6 yaş, DaBT-İPA serisi bilinmiyor ya da eksik",
+       "DaBT",
+       "DaBT + **TİG**"
+      ],
+      [
+       "0-6 yaş, yaşına göre tam",
+       "Gerek yok",
+       "Gerek yok"
+      ],
+      [
+       "7-10 yaş, bilinmiyor ya da eksik",
+       "Tdap + yakalama aşısı",
+       "Tdap + yakalama + **TİG**"
+      ],
+      [
+       "7-10 yaş, seri tamam, son doz < 5 yıl",
+       "Gerek yok",
+       "Gerek yok"
+      ],
+      [
+       "7-10 yaş, seri tamam, son doz ≥ 5 yıl",
+       "Gerek yok",
+       "Td (10 yaşta Tdap tercih)"
+      ],
+      [
+       "≥ 11 yaş, bilinmiyor ya da < 3 doz",
+       "Tdap + yakalama aşısı",
+       "Tdap + yakalama + **TİG**"
+      ],
+      [
+       "≥ 11 yaş, ≥ 3 doz, son doz < 5 yıl",
+       "Gerek yok",
+       "Gerek yok"
+      ],
+      [
+       "≥ 11 yaş, ≥ 3 doz, son doz 5-10 yıl",
+       "Gerek yok",
+       "**Tdap** (daha önce almadıysa) ya da Td"
+      ],
+      [
+       "≥ 11 yaş, ≥ 3 doz, son doz > 10 yıl",
+       "Tdap ya da Td",
+       "Tdap ya da Td"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Gebede son Td'den ≥ 5 yıl geçmişse yara için tetanoz toksoidi önerilebilir; verilecekse Tdap. Türkiye'deki aşı adları ve takvimi farklı olabilir; ayrıntı ve TİG dozu için Tetanoz ve profilaksi konusu [T].",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yeniden",
+   "title": "Yeniden değerlendirme ve özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Gözlem boyunca planlı tekrar muayene; daha önce anormal bulunan yerlere ve yeni yakınmalara odaklan; vital bulgular sık.",
+      "Gecikmiş pnömo ya da hemotoraks; ventilasyon ve oksijenasyonda değişiklik.",
+      "Kanama belirtileri: büyüyen hematom, artan ağrı, taşikardi, hipotansiyon, kötüleşen metabolik asidoz.",
+      "Kırıkta kompartman sendromu: nörovasküler muayeneyi tekrarla, cerrahiye hemen danış.",
+      "Çocuk, yaşlı, bilişsel engelli: öykü eksik; aile, bakım veren, ambulans ve kayıtlardan bilgi topla. İşitme cihazı, tercüman, işaret dili, aile desteği.",
+      "**Kısıtlı ortam:** düz grafi, tanısal periton lavajı ve **kararlı seri muayene** ile de çok iyi sonuç alınabilir; her hastane kendi kaynağına göre protokol yazmalı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11'e göre yüksekten düşmede LD50 (yaralananların yarısının öldüğü yükseklik) yaklaşık 11-18 metre."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sekonder bakı sırasında turnike dönüşümü ATLS 11'de ayrı bir adım olarak tarif ediliyor: amaç, gereksiz yere uzun süre sıkılı kalan turnikenin uzuv kaybı yapmasını önlemek."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Sekonder bakı primer bakı bitmeden başlamaz.",
+      "AMPLE + mekanizma.",
+      "Bak, yokla, dinle; aç ve ört.",
+      "Bozulma = xABCDE'ye dön.",
+      "Üretra ağzında kan = sondadan önce üretrografi.",
+      "Yüz ortası kırığında nazal tüp yok.",
+      "Tetanoz, antibiyotik, analjezi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Hemotimpanum ve mastoid ekimozu (Battle) kafa tabanı kırığı bulgusudur.",
+      "Torpido hasarı kalça çıkığı ve asetabulum kırığını düşündürür.",
+      "Yalnız kucak kemeri Chance kırığı ve içi boş organ yaralanması yapar.",
+      "Tetanoz: bilinmeyen ya da < 3 doz aşı + kirli yara = Tdap + TİG."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sekonder bakıyı yüksek sesle, bölge bölge yap; yazıcı her bölgeyi işaretlesin.",
+      "Entübe hastada sırtı muayene etmeyi unutma; log-roll'u sırt tahtasını almakla birleştir.",
+      "Kulak kepçesindeki hematomu bugün boşalt; yarın karnabahar kulak olur.",
+      "Görme keskinliği için Snellen aramaya gerek yok: monitör üstündeki yazıyı okut."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Önden çarpışma, emniyet kemersiz sürücü. Primer bakı sonrası KB 118/76. Sekonder bakıda direksiyon izi, torpido izi, sağ kalça iç rotasyonda ve kısa.",
+     "question": "Neleri ararsın?",
+     "answer": "Direksiyon: sternum ve kot kırıkları, kalp kontüzyonu (EKG, troponin), aort yaralanması (göğüs grafisi, BT anjiyo). Torpido: arka kalça çıkığı (siyatik sinir muayenesi, erken redüksiyon), asetabulum ve pelvis. Ön cam varsa kafa ve servikal. Tetanoz, analjezi; bozulmada xABCDE'ye dön."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial management of trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=trauma%20secondary%20survey"
+  }
+ ]
+}

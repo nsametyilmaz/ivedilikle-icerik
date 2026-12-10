@@ -196,12 +196,12 @@ def alt(title, *blocks, sub=None):
     return b
 
 
-def yaniltir(*items):
-    return kutu("pitfall", items=items, title="⚠️ Yanıltır")
+def yaniltir(*items, refs=()):
+    return kutu("pitfall", items=items, title="⚠️ Yanıltır", refs=refs)
 
 
-def yanitlar(*items):
-    return kutu("pearl", items=items, title="✅ Yanıtlar")
+def yanitlar(*items, refs=()):
+    return kutu("pearl", items=items, title="✅ Yanıtlar", refs=refs)
 
 
 def ozet_bolumu(sec):

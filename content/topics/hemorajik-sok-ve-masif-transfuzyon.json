@@ -1,92 +1,656 @@
 {
  "id": "hemorajik-sok-ve-masif-transfuzyon",
- "title": "Hemorajik şok ve masif transfüzyon",
+ "title": "C: Dolaşım, şok ve masif transfüzyon",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Avrupa travma kılavuzu 2023 + PROPPR",
+ "mainGuideline": "ATLS 11 (2025), bölüm 6 + Avrupa travma kılavuzu 2023 + PROPPR",
  "summary": [
-  "Masif transfüzyon: 24 saatte ≥ 10 ünite eritrosit ya da 1 saatte ≥ 3-4 ünite; erken öngörü için ABC skoru veya şok indeksi.",
-  "Erken kan ürünleri: eritrosit:TDP:trombosit 1:1:1'e yakın oran; kristaloidi sınırla.",
-  "Hedefler: sistolik 80-90 mmHg (TBH yoksa), Hb 7-9, fibrinojen > 1,5 g/L, iyonize Ca > 1,1 mmol/L, ısı > 36 °C.",
-  "TXA ilk 3 saatte; viskoelastik test (ROTEM/TEG) varsa hedefe yönelik tedavi.",
-  "Antikoagülan kullanan hastada hızlı geri döndürme."
+  "**Travmada şokun en sık nedeni kanamadır.** Soğuk deri + taşikardi = şok, aksi kanıtlanana dek. Taşikardi en erken ölçülebilir bulgudur; hipotansiyon geç.",
+  "ATLS 11 kanamayı **sınıf I-IV yüzdeleri yerine bir ağırlık sürekliliği** olarak anlatır: nabız, sistolik basınç, nabız basıncı, SS, bilinç ve **baz açığı** (0/-2 → -10 ve altı) birlikte değerlendirilir.",
+  "**Şok indeksi (nabız/sistolik):** normal ≤ 0,7; ≥ 0,8 transfüzyon ve acil cerrahiyle, ≥ 1 artmış mortaliteyle ilişkili.",
+  "**İdeal sıvı kandır:** eritrosit:plazma:trombosit **1:1:1** ya da tam kan. Kan yoksa erişkinde **250-500 mL,** < 20 kg çocukta **10 mL/kg** kristaloidle başla; kristaloidi en aza indir. Sıvılar **39 °C'ye** ısıtılır.",
+  "**İzinli hipotansiyon:** kesin kanama kontrolü yakınsa sistolik **~90 mmHg** (normal bilinç, orta dolgunlukta radiyal nabız), 100-200 mL'lik kan bolusları. **Kafa, spinal kord yaralanması ya da hipertansiyon öyküsünde 110 mmHg.**",
+  "Yanıt: **yanıt veren, geçici yanıt veren, yanıtsız.** Yanıtsızda önce kanama dışı şoku (tansiyon, tamponad, nörojenik, kardiyojenik) ara; yoksa acil ameliyat ya da anjiyoembolizasyon.",
+  "Vazopresör hemorajik şokun **birincil tedavisi değildir;** yalnız geçici destek ve RSİ hipotansiyonu için."
  ],
  "sections": [
   {
-   "key": "protokol",
-   "title": "Masif transfüzyon protokolü",
+   "key": "tekbakis",
+   "title": "C tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Tanı:** taşikardi, soğuk deri, nabız basıncı daralması, laktat/baz açığı; şok indeksi ≥ 0,8-1.",
+      "**Kaynak:** göğüs, karın, pelvis/retroperiton, uzun kemik/yumuşak doku + dış kanama.",
+      "**Kanamayı durdur:** turnike/tampon, göğüs tüpü, pelvik kuşak, ateller, cerrahi ya da anjiyoembolizasyon.",
+      "**Damar yolu:** iki adet ≥ 16 G kısa kateter; olmazsa IO (humerus başı, proksimal tibia).",
+      "**Kan:** 0 grubu eritrosit + AB plazma, 1:1:1 ya da tam kan, MTP erken, TXA, kalsiyum, ısıtma.",
+      "**Hedef:** sistolik ~90 (TBH/SKY/HT: 110) kesin kontrole kadar.",
+      "**Antikoagülanı tersine çevir.**"
+     ],
+     "refs": [
+      "atls11",
+      "eutrauma23"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "tipler",
+   "title": "Şok tipleri ve tanı",
    "minutes": 3,
    "blocks": [
     {
-     "type": "flow",
-     "title": "Masif transfüzyon",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "ABC ≥ 2 veya şok indeksi > 1 + kanama"
-      },
-      {
-       "kind": "step",
-       "text": "Protokolü aktive et; kan bankasına haber ver"
-      },
-      {
-       "kind": "step",
-       "text": "İlk paket: 4 eritrosit + 4 TDP (+ 1 aferez trombosit)"
-      },
-      {
-       "kind": "step",
-       "text": "TXA 1 g + kalsiyum; ısıtılmış ürünler, hızlı infüzör"
-      },
-      {
-       "kind": "step",
-       "text": "30-60 dakikada bir: kan gazı (Hb, laktat, iyonize Ca), koagülasyon, fibrinojen veya ROTEM/TEG"
-      },
-      {
-       "kind": "decision",
-       "text": "Kanama kontrol altında mı?",
-       "yes": "Protokolü sonlandır, hedefe yönelik tedavi",
-       "no": "Sonraki paket; cerrahi/girişimsel kanama kontrolü"
-      }
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Travmada örnek",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "**Hemorajik/hipovolemik**",
+       "Dış kanama, göğüs, karın, pelvis, uzun kemik",
+       "En sık; önce bu dışlanır"
+      ],
+      [
+       "Obstrüktif",
+       "Tansiyon pnömotoraks, kalp tamponadı",
+       "Kanama araştırmasından önce ya da birlikte çözülür; dolgun boyun venleri"
+      ],
+      [
+       "Kardiyojenik",
+       "Künt kalp yaralanması (en sık sağ atriyum, sonra sağ ventrikül), travmayı başlatan Mİ",
+       "Aritmi, EKG değişikliği, ekoda duvar hareket bozukluğu"
+      ],
+      [
+       "Dağılımsal: nörojenik",
+       "Servikal ya da yüksek torakal spinal kord yaralanması",
+       "Hipotansiyon + **bradikardi** + sıcak ekstremite + nörolojik defisit"
+      ],
+      [
+       "Dağılımsal: septik, anafilaktik",
+       "Geç başvuran içi boş organ perforasyonu, kan ürünü reaksiyonu",
+       "Nadir; zamanlama ve öykü"
+      ]
      ],
      "refs": [
-      "eutrauma23",
-      "proppr"
+      "atls11"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "Antikoagülan",
-      "Geri döndürme"
+      "Parametre",
+      "Hafif",
+      "Hafif-orta",
+      "Orta-ağır",
+      "Ağır"
      ],
      "rows": [
       [
-       "Varfarin",
-       "4F-PKK 25-50 Ü/kg (INR'ye göre) + K vitamini 10 mg IV yavaş"
+       "Nabız",
+       "Değişmez",
+       "Değişmez ya da artmış",
+       "> 100",
+       "**> 120**"
       ],
       [
-       "Dabigatran",
-       "İdarusizumab 5 g IV"
+       "Sistolik basınç",
+       "Değişmez",
+       "Değişmez",
+       "Değişmez ya da düşük",
+       "**< 90**"
       ],
       [
-       "Apiksaban, rivaroksaban, edoksaban",
-       "Andeksanet alfa (bulunuyorsa) ya da 4F-PKK 25-50 Ü/kg"
+       "Nabız basıncı",
+       "Değişmez",
+       "Azalmış",
+       "Azalmış",
+       "Azalmış"
       ],
       [
-       "Heparin",
-       "Protamin: son 2-3 saatte verilen her 100 Ü için 1 mg (en fazla 50 mg)"
+       "Solunum sayısı",
+       "Değişmez",
+       "Değişmez ya da artmış",
+       "Artmış",
+       "Artmış"
       ],
       [
-       "Antiagregan",
-       "Rutin trombosit transfüzyonu önerilmez; cerrahi gerekirse düşün"
+       "Bilinç",
+       "Değişmez",
+       "Değişmez",
+       "Azalmış",
+       "Belirgin azalmış"
+      ],
+      [
+       "Baz açığı (mEq/L)",
+       "0 ile -2",
+       "-2 ile -6",
+       "-6 ile -10",
+       "**-10 ve altı**"
+      ],
+      [
+       "Kan ürünü",
+       "Olası değil",
+       "Olası",
+       "Büyük olasılıkla",
+       "**MTP**"
+      ],
+      [
+       "Resüsitasyona yanıt",
+       "Hızlı, kalıcı",
+       "Oldukça hızlı, kalıcı",
+       "Geçici",
+       "Az ya da yok"
+      ],
+      [
+       "Cerrahi kanama kontrolü",
+       "Olası değil",
+       "Olası",
+       "Büyük olasılıkla",
+       "Neredeyse kesin"
       ]
      ],
      "refs": [
-      "eutrauma23"
+      "atls11"
      ]
+    },
+    {
+     "type": "p",
+     "text": "Yanıt, kaybedilen hacimden çok **kanamanın sürüp sürmediğine** bağlıdır. Erişkinde kan hacmi vücut ağırlığının yaklaşık **%7'si** (70 kg'da ~5 L); obezde **ideal kiloya** göre hesaplanır. Çocukta: bebek 80 mL/kg, 1-3 yaş 75 mL/kg, 3 yaş üstü 70 mL/kg.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bebek, yaşlı, beta-bloker, kalp pili, sporcu ve gebede vital bulgular yanıltır; **metabolik asidoz her yaşta** şok ve yanıtı değerlendirmede yararlıdır.",
+      "Başlangıç hemoglobini normal olabilir; **seri** Hb, laktat ve baz açığı izlenir.",
+      "Düşük EtCO2, zayıf ve ipliksi nabız, uzamış kapiller dolum, bilinç değişikliği."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sok-indeksi",
+     "title": "Şok indeksi",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "nabiz",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 110,
+       "min": 20,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "sks",
+       "label": "Sistolik basınç",
+       "unit": "mmHg",
+       "default": 100,
+       "min": 30,
+       "max": 250,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Şok indeksi (normal ≤ 0,7; ≥ 0,8 transfüzyon riski; ≥ 1 yüksek mortalite)",
+       "expr": "nabiz/sks",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "Beta-bloker ve kalp pili oranı yanıltıcı biçimde düşük gösterebilir."
+    }
+   ]
+  },
+  {
+   "key": "kaynak",
+   "title": "Kanama kaynağını bul ve durdur",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Boşluk",
+      "Tanı",
+      "Geçici / kesin kontrol"
+     ],
+     "rows": [
+      [
+       "Dış (yer)",
+       "Bak: sedye, giysi, saçlı deri",
+       "Bası, tampon, turnike; sütür"
+      ],
+      [
+       "Göğüs",
+       "Muayene, akciğer grafisi, eFAST",
+       "Göğüs tüpü; torakotomi"
+      ],
+      [
+       "Karın",
+       "FAST, DPL, (stabilse) BT",
+       "Laparotomi, anjiyoembolizasyon"
+      ],
+      [
+       "Pelvis / retroperiton",
+       "Pelvis grafisi, muayene, BT",
+       "**Pelvik kuşak** (büyük trokanterler hizasında, kalçalar iç rotasyonda), preperitoneal paketleme, anjiyoembolizasyon, eksternal fiksatör"
+      ],
+      [
+       "Uzun kemik / yumuşak doku",
+       "Muayene, uyluk çevresi",
+       "Redüksiyon, atel, traksiyon"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pelvik kırığı düşündüren klinik veriler",
+      ""
+     ],
+     "rows": [
+      [
+       "Mekanizma",
+       "Araç veya motosiklet kazası, yüksekten düşme, kırılgan hastada düşme, hayvandan düşme, ezilme, bisiklet kazası"
+      ],
+      [
+       "Belirti",
+       "Pelvis, alt karın, kalça, bacağa yayılan ya da bel ağrısı"
+      ],
+      [
+       "Bulgu",
+       "Hipotansiyon, taşikardi; pelvis palpasyonunda ağrı; kalça hareketinde ağrı; bacaklarda dış rotasyon; sakrum/koksiks hassasiyeti; suprapubik açılma; suprapubik, iliak ya da **perine ekimozu; meatusta kan; vajinal kanama**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dış kanama yok, göğüs ve pelvis temiz, femur kırığı yok ama şok sürüyorsa kaynak **karın içidir.** FAST pozitif ve hemodinamisi bozuksa ameliyat; olanak yoksa nakil.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "resusitasyon",
+   "title": "Hacim resüsitasyonu",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlke",
+      "ATLS 11"
+     ],
+     "rows": [
+      [
+       "Ne zaman",
+       "Kanama bulgusu ya da şüphesi olur olmaz; **FAST ve BT'den önce;** hipotansiyon ya da kesin tanı beklenmez"
+      ],
+      [
+       "Damar yolu",
+       "**≥ 16 G kısa ve kalın periferik kateter** (akım yarıçapın 4. kuvvetiyle artar, uzunlukla azalır). Zorsa IO (humerus başı, tibial tüberozitenin 1-3 cm distali-medial; kırığın distaline değil), sonra santral"
+      ],
+      [
+       "Ürün",
+       "Eritrosit ve diğer kan ürünleri ya da **tam kan** ideal. **1:1:1** (eritrosit:plazma:trombosit) yaygın uygulama; tam kan tercih edilebilir"
+      ],
+      [
+       "Kan yoksa",
+       "Erişkin **250-500 mL,** < 20 kg çocuk **10 mL/kg** izotonik kristaloid; kristaloid olabildiğince sınırlı. Kolloid ve hipertonik sıvının yararı yok"
+      ],
+      [
+       "Acil kan",
+       "Aktif kanamada **0 grubu eritrosit ve AB plazma;** doğurganlık çağındaki kadında **Rh negatif,** diğerlerinde Rh pozitif. Tipe özgü ve çapraz karşılaştırılmış kan hazır olunca geçilir"
+      ],
+      [
+       "Isı",
+       "Sıvı ve kanı **39 °C'ye** ısıt; hipotermi koagülopatiyi ağırlaştırır"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "İzinli (permisif) hipotansiyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kontrol edilmemiş kanamada 'normal' basınca yükseltmek kanamayı artırabilir.",
+        "**Penetran gövde yaralanmasında mortaliteyi azalttığı gösterildi** (Bickell 1994).",
+        "Kesin hemostaz yakında planlanıyorsa **normal bilinç ve orta dolgunlukta radiyal nabız** makul hedeftir.",
+        "Künt travmada kesin veri yok; sistolik **~90 mmHg,** 100-200 mL'lik ürün bolusları.",
+        "**Kafa ya da spinal kord yaralanması, hipertansiyon öyküsü: sistolik 110 mmHg.**",
+        "İzinli hipotansiyon; ulaşılabilir hemostaz girişiminin yerine geçmez, ameliyatsız izlem gerekçesi değildir, gözetimsiz nakilde ya da kaynağı belli künt travmada kullanılmaz."
+       ],
+       "refs": [
+        "atls11",
+        "bickell",
+        "eutrauma23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Penetran gövdede kanıtlı"
+    },
+    {
+     "type": "fold",
+     "title": "Masif transfüzyon protokolü (MTP)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Tetikleyiciler (ATLS 11 ayrılış kontrol listesi): **1 saatte > 4 ünite kan ürünü, ABC skoru ≥ 2 ya da şok bulgusu.**",
+        "Klasik tanım: 24 saatte ≥ 10 ünite eritrosit; dinamik tanım: 1 saatte ≥ 3-4 ünite.",
+        "Paket örneği: 4-6 eritrosit + 4-6 plazma + 1 aferez trombosit; ısıtılmış, hızlı infüzör.",
+        "Her 30-60 dakikada: kan gazı (Hb, laktat, iyonize Ca), PT/aPTT/INR, fibrinojen, trombosit ya da **viskoelastik test** (ROTEM/TEG).",
+        "Avrupa kılavuzu hedefleri: Hb 7-9 g/dL, fibrinojen > 1,5 g/L, iyonize Ca > 1,1 mmol/L (sitrat nedeniyle), ısı > 36 °C, trombosit > 50.000 (süren kanama ya da TBH'de > 100.000)."
+       ],
+       "refs": [
+        "atls11",
+        "eutrauma23",
+        "proppr"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "abc-skoru",
+       "title": "ABC skoru (masif transfüzyon öngörüsü)",
+       "mode": "sum",
+       "items": [
+        {
+         "label": "Penetran mekanizma",
+         "points": 1
+        },
+        {
+         "label": "Acilde sistolik ≤ 90 mmHg",
+         "points": 1
+        },
+        {
+         "label": "Acilde nabız ≥ 120/dk",
+         "points": 1
+        },
+        {
+         "label": "Pozitif FAST",
+         "points": 1
+        }
+       ],
+       "bands": [
+        {
+         "min": 0,
+         "max": 1,
+         "label": "Düşük olasılık",
+         "level": "low",
+         "note": "Klinik yargı; seri değerlendirme"
+        },
+        {
+         "min": 2,
+         "max": 4,
+         "label": "MTP düşün",
+         "level": "high",
+         "note": "≥ 2: masif transfüzyon olasılığı yüksek; ATLS 11 kontrol listesinde MTP tetikleyicisi"
+        }
+       ],
+       "note": "Nunez ve ark. 2009. Duyarlılık ve özgüllük yaklaşık %75-85."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Erken başlat, erken bitir"
+    }
+   ]
+  },
+  {
+   "key": "yanit",
+   "title": "Resüsitasyona yanıt",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yanıt",
+      "Tablo",
+      "Ne yap"
+     ],
+     "rows": [
+      [
+       "**Yanıt veren**",
+       "İlk bolustan sonra hemodinami normal, perfüzyon düzelmiş; ciddi kayıp ve süren kanama yok",
+       "Ek kan hemen gerekmez ama tiplenmiş kan hazır; tetkike devam"
+      ],
+      [
+       "**Geçici yanıt veren**",
+       "Önce düzelir, sıvı azaltılınca bozulur: süren kanama ya da yetersiz resüsitasyon",
+       "Kan (yoksa kristaloid), cerrah; olanak yoksa nakil başlatılır"
+      ],
+      [
+       "**Yanıtsız**",
+       "Hacme yanıt yok",
+       "xABCDE'yi tekrarla; kanama dışı şoku ara; yoksa acil ameliyat ya da anjiyoembolizasyon; olanak yoksa nakil"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yanıtsızlık nedeni",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Süren kanama: basıyla kontrol edilebilir ama yetersiz",
+       "Gözden kaçan yara, yetersiz tampon, pelvik kuşak ya da turnike sorunu"
+      ],
+      [
+       "Süren kanama: basıyla kontrol edilemeyen",
+       "Karın içi, pelvik arter, penetran bileşke damar"
+      ],
+      [
+       "Koagülopati",
+       "Antikoagülan/antiagregan, dengesiz ürün, hiperfibrinoliz"
+      ],
+      [
+       "Yetersiz resüsitasyon",
+       "Yumuşak doku ve kas içi kanama, kırık kanaması, yanık, gelmeden önceki görünmeyen kayıp"
+      ],
+      [
+       "Kanama dışı şok",
+       "Tansiyon pnömo/hemotoraks, tamponad, nörojenik, kardiyojenik (KKY, Mİ), septik, DKA, adrenal yetmezlik"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Perfüzyon belirteci",
+      "Şok",
+      "Düzelme",
+      "Sınırlılık"
+     ],
+     "rows": [
+      [
+       "SSS",
+       "Erken ajitasyon, geç letarji",
+       "Bilincin düzelmesi",
+       "TBH, intoksikasyon, ilaçlar, entübasyon"
+      ],
+      [
+       "Deri",
+       "Soğuk, nemli; kapiller dolum > 3 sn",
+       "Isınma, dolumun kısalması",
+       "Öznel; ortam ısısı"
+      ],
+      [
+       "Böbrek",
+       "Oligüri",
+       "Erişkin 0,5 mL/kg/saat, çocuk 1-2 mL/kg/saat",
+       "Saatler sürer; diüretik, hiperglisemi, KBH"
+      ],
+      [
+       "Hemodinami",
+       "Taşikardi, zayıf nabız, hipotansiyon",
+       "Normalleşme eğilimi",
+       "Makro hemodinamik normal olsa da hücresel perfüzyon düzelmemiş olabilir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Deneyimli elde eFAST ile **VCİ çapı** resüsitasyonun yeterliliğini doğrulamaya yardım eder.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antikoagulan",
+   "title": "Antikoagülan ve antiagreganı tersine çevirme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Karar kliniğe göre: yanıtsız hemorajik şok, kafa içi kanama ya da planlanan ameliyat tersine çevirmeyi destekler. Tersine çevirme ajanları tromboz yapabilir; **yaşamı tehdit eden, ağır kafa içi ya da belirgin spinal kanama** ile sınırlı tutulur.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Seçenek (ATLS 11)",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Antiagregan (aspirin, klopidogrel, tikagrelor, prasugrel)",
+       "Minör kanama: **desmopressin 0,3 mcg/kg** tek doz. Majör/yaşamı tehdit eden ya da nöroşirürji planı: **trombosit transfüzyonu**",
+       "Rutin trombosit transfüzyonu yararsız, zararlı olabilir; TXA yararlı olabilir"
+      ],
+      [
+       "Varfarin",
+       "**K vitamini 5-10 mg IV** + **4F-PKK** (INR 2-<4: 25 Ü/kg; 4-6: 35 Ü/kg; > 6: 50 Ü/kg ya da sabit 1000-5000 Ü); PKK yoksa TDP 10-15 mL/kg",
+       "Yaşlı ve kalp hastasında hacim yükü"
+      ],
+      [
+       "Dabigatran",
+       "**İdarusizumab 5 g IV;** yoksa 4F-PKK",
+       "Son doz < 2 saatse aktif kömür; diyaliz"
+      ],
+      [
+       "Rivaroksaban, apiksaban",
+       "**Andeksanet alfa** (düşük doz: 400 mg bolus + 480 mg/2 saat; yüksek doz: 800 mg + 960 mg/2 saat) ya da **4F-PKK** (2000-5000 Ü ya da 40-50 Ü/kg, en fazla 5000)",
+       "Yüksek doz: rivaroksaban > 10 mg ya da apiksaban > 5 mg son doz < 8 saat ya da bilinmiyor"
+      ],
+      [
+       "Edoksaban",
+       "Endikasyon dışı yüksek doz andeksanet ya da 4F-PKK",
+       ""
+      ],
+      [
+       "Fondaparinuks",
+       "aPKK (FEIBA) 20 Ü/kg; yoksa rFVIIa 90 mcg/kg",
+       ""
+      ],
+      [
+       "Heparin (infüzyon)",
+       "**Protamin 1 mg / son 2 saatte verilen 100 Ü,** en fazla 50 mg",
+       "aPTT izle"
+      ],
+      [
+       "DMAH (enoksaparin)",
+       "Son 8 saatte: **1 mg protamin / 1 mg DMAH;** 8-12 saat: 0,5 mg/mg; > 12 saat: verme",
+       "En fazla 50 mg"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Önerileri sık değişir; kurum protokolünü ve güncel kılavuzu izle. Ayrıntılı dozlar için İlaçlar sekmesindeki PKK, idarusizumab ve protamin kartlarına bak.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Vazopresör, nörojenik ve kardiyojenik şok, travmatik arrest",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Vazopresör:** prekapiller arteriyolleri daraltıp periferik perfüzyonu bozar; uzun kullanımda hücresel perfüzyon kötüleşir. Yalnız geçici destek ve RSİ hipotansiyonu için.",
+      "**Nörojenik şok:** önce kanama kontrolü. Kanama yoksa izotonik kristaloid; hedef **OAB 85 mmHg.** Yetmezse **noradrenalin** (tüm düzeylerde); **fenilefrin** T6 altı yaralanmada seçenek (β1 etkisi yok, yüksek yaralanmada bradikardiyi artırır). Acilde periferden başlanabilir.",
+      "**Tamponad:** ameliyat; USG eşliğinde perikardiyosentez geçici. Arrest ya da arreste yakın hastada, eğitimli ekip varsa **resüsitatif sol torakotomi.**",
+      "**Künt kalp yaralanması:** EKG ya da ritim bozukluğu varsa 24-48 saat monitör. **Normal EKG + normal troponin** ile güvenle taburcu edilebilir (septum rüptürü gibi gecikmiş nadir tablolar atlanabilir). ST yükselmesi: kontüzyon ya da koroner yaralanma (anjiyografi). Tam blok: pacemaker."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Travmatik kardiyak arrest (ATLS 11 özeti)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Nedenler: **hipovolemi, hipoksemi, tansiyon pnömotoraks, tamponad.** Hepsi hızla tedavi edilir.",
+        "Damar içi hacim boş olduğu için göğüs kompresyonu etkisizdir: **hacmi yerine koymak kompresyon ve İKYD'den önce gelir.**",
+        "Havayolu ve O2, dış kanama kontrolü, hızlı sıvı/kan, **iki taraflı göğüs dekompresyonu.**",
+        "Kurum olanağına göre ROSC yoksa resüsitatif torakotomi.",
+        "**Boşuna (futile) kabul et:** künt travmada > 10 dk, penetran travmada > 15 dk CPR; ya da tek yaşam belirtisi elektriksel aktivite iken USG'de tamponad yok ve kalp hareketi yok.",
+        "Yaşam belirtileri: pupil yanıtı, spontan solunum, palpe edilen nabız, ölçülebilir basınç, ekstremite hareketi, kalp elektriksel aktivitesi.",
+        "Ayrıntı: Resüsitasyon bölümündeki **Travmatik arrest** ve **REBOA** konuları."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Önce hacim, sonra kompresyon"
     }
    ]
   },
@@ -103,12 +667,21 @@
      "inputs": [
       {
        "id": "kg",
-       "label": "Ağırlık",
+       "label": "İdeal ağırlık",
        "unit": "kg",
        "default": 70,
        "min": 3,
        "max": 200,
        "step": 1
+      },
+      {
+       "id": "mlkg",
+       "label": "mL/kg (erişkin 70; 3 yaş altı 75-80)",
+       "unit": "mL/kg",
+       "default": 70,
+       "min": 60,
+       "max": 90,
+       "step": 5
       },
       {
        "id": "yuzde",
@@ -122,29 +695,30 @@
      ],
      "outputs": [
       {
-       "label": "Kan hacmi (70 mL/kg)",
-       "expr": "70*kg",
+       "label": "Kan hacmi",
+       "expr": "mlkg*kg",
        "unit": "mL",
        "decimals": 0
       },
       {
        "label": "Tahmini kayıp",
-       "expr": "70*kg*yuzde/100",
+       "expr": "mlkg*kg*yuzde/100",
        "unit": "mL",
        "decimals": 0
       }
      ],
-     "note": "Erişkinde kan hacmi yaklaşık 70 mL/kg, çocukta 80 mL/kg."
+     "note": "Obezde ideal kilo kullan; gerçek kilo hacmi fazla gösterir."
     },
     {
      "type": "example",
      "title": "Örnek hesaplama",
-     "text": "80 kg erkek, sınıf III kanama (%31-40).",
+     "text": "80 kg erkek, nabız 128, sistolik 88, baz açığı -11.",
      "steps": [
-      "Kan hacmi = 80 × 70 = 5600 mL",
-      "%35 kayıp = 1960 mL"
+      "Şok indeksi = 128 / 88 ≈ 1,45 (≥ 1)",
+      "Baz açığı ≤ -10: ağır kanama sütunu",
+      "Kan hacmi ≈ 80 × 70 = 5600 mL; kayıp büyük olasılıkla > 1,5-2 L"
      ],
-     "result": "Yaklaşık 2 L kan kaybı: kristaloid değil, erken kan ve kanama kontrolü."
+     "result": "MTP aç, 1:1:1 ya da tam kan, TXA, kalsiyum, ısıtma; kaynak kontrolü için ameliyathane/anjiyo."
     }
    ]
   },
@@ -156,12 +730,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Tam kan (whole blood) askeri ve bazı sivil merkezlerde yeniden kullanılmaya başladı: tek üründe eritrosit, plazma ve trombosit bulunduğu için seyreltmeyi azaltıyor."
+     "text": "ATLS 11, uzun yıllar öğretilen dört sınıflı kanama tablosunu (sınıf I-IV ve yüzdeler) bir 'ağırlık sürekliliği'ne çevirdi ve tabloya baz açığını ekledi: gerçek hastalar yüzdelere uymuyordu."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Hipokalsemi masif transfüzyonda sık ve sinsidir: sitrat kalsiyumu bağlar; iyonize kalsiyum < 1 mmol/L mortalite ile ilişkili."
+     "text": "Akım katetere göre yarıçapın dördüncü kuvvetiyle değişir: 14 G kısa periferik kateter, uzun ve ince santral kateterden daha hızlı kan verir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kalp pili olan yaşlı hastada nabız ne kadar kan kaybederse kaybetsin cihazın ayarlı hızında kalabilir: 'nabız 70, şok yok' tuzağı."
     }
    ]
   },
@@ -174,10 +753,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "1:1:1'e yakın.",
-      "Fibrinojen > 1,5 g/L, iCa > 1,1.",
-      "Varfarin: PKK + K vitamini.",
-      "Dabigatran: idarusizumab 5 g."
+      "Şok = kanama, aksi kanıtlanana dek.",
+      "Taşikardi erken, hipotansiyon geç.",
+      "Şok indeksi ≥ 1.",
+      "Kan > kristaloid; 1:1:1 ya da tam kan.",
+      "Sistolik 90; TBH'de 110.",
+      "Yanıtsız: tansiyon, tamponad, nörojenik, kardiyojenik.",
+      "Vazopresör çözüm değil."
      ]
     }
    ]
@@ -191,9 +773,12 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Masif transfüzyon tanımı: 24 saatte ≥ 10 ünite eritrosit.",
-      "Sitrat toksisitesi: hipokalsemi, hipotansiyon, QT uzaması.",
-      "TDP'de tüm pıhtılaşma faktörleri; kriyopresipitatta fibrinojen, faktör VIII, vWF, faktör XIII."
+      "En erken ölçülebilir hipovolemi bulgusu: **taşikardi.**",
+      "ATLS 11 kanama tablosu baz açığı aralıkları: 0/-2, -2/-6, -6/-10, ≤ -10.",
+      "Kan yoksa başlangıç kristaloidi: erişkinde 250-500 mL, < 20 kg çocukta 10 mL/kg (eski 1-2 L değil).",
+      "İzinli hipotansiyonun RCT kanıtı: penetran gövde yaralanması (Bickell 1994).",
+      "Nörojenik şokta OAB hedefi 85 mmHg; T6 üstünde fenilefrin bradikardiyi artırabilir.",
+      "Travmatik arrestte boşuna sınırı: künt > 10 dk, penetran > 15 dk CPR."
      ]
     }
    ]
@@ -207,9 +792,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Masif transfüzyonda bir kişiyi yalnızca ürünleri saymak, saat ve laboratuvar takibi ile görevlendir.",
-      "0 Rh negatif kan doğurganlık çağındaki kadınlarda; erkeklerde 0 Rh pozitif kullanılabilir (kurum politikası).",
-      "ROTEM'de FIBTEM A5 düşükse fibrinojen, EXTEM CT uzunsa TDP/PKK."
+      "Kan bankasına 'MTP açıyorum' dediğin an, bir kişiyi yalnızca ürün sayma, saat ve iyonize kalsiyum takibine ata.",
+      "Damar yolu zorsa vakit kaybetme: 90 saniyede humerus IO; humerustan akım tibiadan iyidir.",
+      "Pelvik kuşağı iliak kanatlara değil **büyük trokanterlere** yerleştir; dizleri ve ayak bileklerini bağlayarak kalçaları iç rotasyonda tut.",
+      "Yaşlı, beta-bloker kullanan hastada 'nabız 80, KB 110' şokta olmadığı anlamına gelmez; laktat ve baz açığına bak."
      ]
     }
    ]
@@ -222,14 +808,24 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Apiksaban kullanan 78 yaşında kadın, merdivenden düşme, pelvik kırık ve aktif kanama. KB 85/50.",
-     "question": "Geri döndürme ve kan ürünü planı?",
-     "answer": "Masif transfüzyon protokolü, TXA, pelvik kuşak. Apiksaban için andeksanet (yoksa 4F-PKK 25-50 Ü/kg). Kalsiyum ve fibrinojeni izle; anjiyoembolizasyon veya preperitoneal paketleme."
+     "text": "Yayaya araç çarpması, 34 yaşında kadın. Nabız 132, KB 84/56, SS 28, GKS 14. Göğüs grafisi temiz, pelvis grafisinde simfiz açılması, FAST negatif. 2 ünite kandan sonra KB 100/60, 10 dakika sonra 78/50.",
+     "question": "Yanıt tipi ve plan?",
+     "answer": "Geçici yanıt veren. Kaynak büyük olasılıkla pelvis/retroperiton (FAST retroperitonu göstermez). Pelvik kuşak (trokanter hizası, bacaklar bağlı), MTP, TXA, kalsiyum, ısıtma; doğurganlık çağında 0 Rh negatif. Anjiyoembolizasyon ve/veya preperitoneal paketleme; olanak yoksa hemen nakil."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "eutrauma23",
    "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
@@ -251,14 +847,34 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/25647203/"
   },
   {
+   "id": "bickell",
+   "title": "Immediate versus delayed fluid resuscitation for hypotensive patients with penetrating torso injuries",
+   "authors": "Bickell WH, et al.",
+   "journal": "N Engl J Med. 1994;331(17):1105-1109",
+   "year": 1994,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7935634/"
+  },
+  {
+   "id": "pamper",
+   "title": "Prehospital plasma during air medical transport in trauma patients at risk for hemorrhagic shock (PAMPer)",
+   "authors": "Sperry JL, et al.",
+   "journal": "N Engl J Med. 2018;379(4):315-326",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30044935/"
+  },
+  {
    "id": "utd",
-   "title": "UpToDate: Massive blood transfusion",
+   "title": "UpToDate: Initial management of moderate to severe hemorrhage in the adult trauma patient",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=massive%20transfusion%20trauma"
+   "url": "https://www.uptodate.com/contents/search?search=hemorrhage%20adult%20trauma"
   }
  ]
 }

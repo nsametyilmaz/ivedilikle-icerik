@@ -1,0 +1,299 @@
+{
+ "id": "e-aciga-cikarma-ve-travma-hipotermisi",
+ "title": "E: Açığa çıkarma ve travmada hipotermi",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 8-9",
+ "summary": [
+  "E'nin iki amacı: **1) tümüyle soyup gözden kaçan yaralanmayı bulmak, 2) yaşamı tehdit eden çevresel durumu (hipotermi, hipertermi) hemen tedavi etmek.**",
+  "**Travmada hipotermi (< 35 °C)** resüsitasyon sırasında hastaların %66'sına kadarında görülür ve **bağımsız mortalite belirleyicisidir.** Ölümcül üçlünün parçası: hipotermi + asidoz + koagülopati.",
+  "< 35 °C'de pıhtılaşma kaskadı ve trombosit agregasyonu bozulur: kanama kontrolü zorlaşır.",
+  "Isıtma basamaklı: sıcak oda, ısıtılmış battaniye ve konvektif ısıtıcı, **39 °C'ye ısıtılmış sıvı ve kan;** evre III-IV'te ekstrakorporeal destek.",
+  "Muayene bitince hasta **tamamen örtülür:** hem mahremiyet hem ısı için."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "E tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Soy:** giysi, takı, hastane öncesi pansumanlar (makasla).",
+      "**Bak:** sıyrık, ezik, kanama, yara, yabancı cisim, yanık, donuk; rektum ve vajinadan kanama.",
+      "**Çevir:** omurga riski varsa log-roll ile sırt.",
+      "**Ört ve ısıt:** muayene edilmeyen yeri ört; sonunda tamamen ört.",
+      "**Ölç:** çekirdek ısı (özofagus, mesane, rektum)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "adimlar",
+   "title": "Açığa çıkarma adımları",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tüm giysi, takı ve hastane öncesi pansumanları çıkar (gerekirse makasla).",
+      "Dış yaralanma bulgularını ara: sıyrık, kontüzyon, kanama, yara, yabancı cisim, yanık, donuk.",
+      "Omurga yaralanması riski varsa servikal önlemlerle **log-roll** yap, sırt yüzünü muayene et.",
+      "Mahremiyet ve ısı için muayene sırasında mümkün olduğunca, bitince **tamamen** ört."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Açığa çıkarma ve örtme anı insancıl bakım için bir fırsattır: görünen yaralanmayı ve olası etkisini hastaya kabul et; karşılıklı saygıya dayanan ortak bir plan kurduğunu söyle.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Lokal",
+      "Sistemik"
+     ],
+     "rows": [
+      [
+       "**Soğuk**",
+       "Donuk: 40 °C dolaşan su banyosunda ısıt; trombolitik için değerlendir",
+       "Hipotermi: basamaklı ısıtma"
+      ],
+      [
+       "**Sıcak**",
+       "Yanık: yanığı soğut, sıvı resüsitasyonu başlat",
+       "Hipertermi: dış soğutma; varsa iletken soğutma"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hipotermi",
+   "title": "Hipotermi evreleri ve ısıtma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Evre (İsviçre)",
+      "Çekirdek ısı",
+      "Bulgu",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "I",
+       "32-35 °C",
+       "Bilinç açık, titreme var",
+       "Sıcak ortam ve giysi, aktif hareket, sıcak içecek"
+      ],
+      [
+       "II",
+       "28-< 32 °C",
+       "Bilinç bozuk, titreme yok",
+       "Kalp monitörü, **aritmi riskine karşı nazik hareket,** tüm vücut yalıtımı, aktif dış ve minimal invaziv ısıtma (kimyasal, elektrikli ya da sıcak havalı battaniye, ısıtılmış IV sıvı)"
+      ],
+      [
+       "III",
+       "24-< 28 °C",
+       "Bilinç kapalı, vital bulgular var",
+       "Yukarıdakiler + entübasyon; varsa ekstrakorporeal destekle ısıtma"
+      ],
+      [
+       "IV",
+       "< 24 °C",
+       "Vital bulgu yok",
+       "Yukarıdakiler + CPR; **en fazla 3 doz adrenalin ve defibrilasyon** (yanıt varsa sürdürülebilir); ekstrakorporeal yoksa aktif dış/iç ısıtmaya devam"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "brownhypo"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Travma hastası sahada maruziyet, IV sıvı, kanama ve hastane içinde soyulma nedeniyle ısı kaybeder.",
+      "Her evre hipotermi koagülopatiyi ağırlaştırır; resüsitasyonu zorlaştırır.",
+      "Çekirdek ısı özofagus, mesane ya da rektumdan ölçülür.",
+      "Kristaloid gerekiyorsa (izole nörojenik şok, izole büyük yanık) **ısıtılmış** ver ve ısıyı izle. Kanayan hastada kristaloid koagülopati ve hipotermiye katkıda bulunur.",
+      "Ayrıntılı kaza hipotermisi yönetimi: Çevresel aciller bölümündeki Hipotermi konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hipertermi",
+   "title": "Hipertermi ve sıcak çarpması",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Hipertermi:** dış kaynaklı çekirdek ısı > 37,5 °C (ateşten farklı); **> 40,5 °C ağır.**",
+      "**Sıcak çarpması üçlüsü:** 40-43,6 °C, SSS işlev bozukluğu (konfüzyon, letarji, deliryum; fokal değil), aşırı sıcak ya da efor öyküsü. Mortalite %63'e kadar.",
+      "**Eforla ilişkili** (genç, ağır egzersiz) ve **klasik** (yaşlı, kronik hastalık, sıcak dalgası) tipler.",
+      "**Soğutma hemen ve sahada başlar:** soğuk suya daldırma en etkili; yoksa boyun-aksilla-kasığa buz, sürekli ıslatma + fan; varsa damar içi soğutma kateteri. Hedef **38,9 °C.**",
+      "Ayrıntı: Çevresel aciller bölümündeki Sıcak çarpması konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "donuk",
+   "title": "Donuk ve donmayan soğuk yaralanması",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Donuk:** dokuların donması; buz kristalleri hücre zarı ve mikrodolaşımı bozar, ısıtmada reperfüzyon hasarı. Başlangıçta soğuk, sert, beyaz, uyuşuk.",
+      "Evreler 1-4 (hiperemi/ödem → berrak bül → hemorajik bül, tam kat → kas ve kemik nekrozu); evreleme başlangıçta prognozu iyi göstermez.",
+      "**Yeniden donma riski varsa ısıtma.** Islak, sıkı giysiyi çıkar; **40 °C dolaşan suda** pembe renk ve perfüzyon dönene kadar (20-30 dk). Ovma, masaj, kuru ısı yok. Isıtma çok ağrılıdır: analjezi.",
+      "**İlk 24 saatte** trombolitik tedavi bölge merkeziyle tartışılır; siyanotik dokuda BT anjiyo perfüzyonu gösterebilir. Protokol içinde uygulanınca en etkili.",
+      "Sistemik ampirik antibiyotik yok; enfekte olmayan bülleri 7-10 gün koru; sigara ve vazokonstriktör yasak. Sınır belirginleşmesi haftalar sürer; erken amputasyon nadiren gerekir.",
+      "**Donmayan soğuk yaralanması (siper/ıslak ayak):** 1,6-10 °C'de uzun süre ıslaklık; önce soğuk ve uyuşuk, 24-48 saatte ağrılı hiperemi, ödem, bül, ülser. Ayak hijyeni.",
+      "Ayrıntı: Çevresel aciller bölümündeki Donma konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11 çevresel tehditleri 2×2'lik bir tabloyla öğretiyor: soğuk-sıcak ve lokal-sistemik. Donuk lokal soğuk, yanık lokal sıcak yaralanmadır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hipotermi ve sıcak çarpması daha önce ATLS'nin eklerindeydi; 11. baskıda primer bakının E adımına taşındı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Soy, bak, çevir, ört.",
+      "< 35 °C = hipotermi; ölümcül üçlü.",
+      "Sıvı ve kan 39 °C.",
+      "Evre IV: en fazla 3 doz adrenalin.",
+      "Sıcak çarpması: hemen soğuk suya, hedef 38,9.",
+      "Donuk: 40 °C dolaşan su."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "İsviçre evreleri: I 32-35, II 28-32, III 24-28, IV < 24 °C.",
+      "Ölümcül üçlü: hipotermi, asidoz, koagülopati.",
+      "Sıcak çarpmasında en etkili soğutma: soğuk suya daldırma.",
+      "Donukta ısıtma suyu: 40 °C, dolaşan."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Travma odasının ısısını hasta gelmeden yükselt; sıvı ısıtıcısını önceden aç.",
+      "Log-roll ile sırta bakarken aynı anda ıslak çarşafı çek, sıcak ve kuru örtü ser.",
+      "BT'ye giden hastanın üstünü aç bırakma: BT odası soğuktur.",
+      "Rektum ve vajinadan kanama E adımında görülür; atlama."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Kış gecesi şarampole yuvarlanan araçtan 2 saatte çıkarılan 60 yaşında erkek. Titreme yok, konfüze, ısı 30 °C, KB 90/60, pelvik kırık.",
+     "question": "E adımında ne yaparsın?",
+     "answer": "Evre II hipotermi + kanama. Islak giysiyi kes, nazikçe hareket ettir (aritmi), monitör, sıcak havalı battaniye, 39 °C'ye ısıtılmış kan ve sıvı, sıcak oda. Pelvik kuşak ve MTP sürerken ısıyı izle; hipotermi koagülopatiyi ağırlaştırır."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "brownhypo",
+   "title": "Accidental hypothermia",
+   "authors": "Brown DJA, Brugger H, Boyd J, Paal P",
+   "journal": "N Engl J Med. 2012;367(20):1930-1938",
+   "year": 2012,
+   "type": "review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23150960/"
+  }
+ ]
+}

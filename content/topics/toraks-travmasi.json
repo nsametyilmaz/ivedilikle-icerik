@@ -1,99 +1,380 @@
 {
  "id": "toraks-travmasi",
- "title": "Toraks travması",
+ "title": "B: Solunum ve göğsün ani tehditleri",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + EAST",
+ "mainGuideline": "ATLS 11 (2025), bölüm 5 + EAST",
  "summary": [
-  "Ölümcül altılı (primer bakıda): havayolu obstrüksiyonu, tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs, tamponad.",
-  "Tansiyon pnömotoraks klinik tanıdır: iğne (5. aralık ön-orta aksiller hat) veya parmak torakostomi.",
-  "Masif hemotoraks: ilk tüpte > 1500 mL ya da 2-4 saat boyunca > 200 mL/saat drenaj = torakotomi.",
-  "Kot kırıklarında ağrı kontrolü (rejyonel blok) solunum komplikasyonlarını azaltır.",
-  "Künt aort yaralanması: geniş mediasten, BT anjiyo; kalp hızı < 100 ve sistolik < 100 mmHg hedefi."
+  "**Bak, dinle, hisset:** boyun ve göğsü aç (boyunluğun önünü geçici aç, manuel stabilizasyonu sürdür), trakea yeri, boyun venleri, hareket simetrisi, ön (2-3. aralık) ve yan (5-6. aralık) solunum sesleri, hassasiyet ve krepitasyon.",
+  "**Tansiyon pnömotoraks klinik tanıdır** (mekanizma + solunum sesi yok + hipotansiyon): grafi ya da USG beklemeden **iğne ya da parmak torakostomi,** ardından göğüs tüpü.",
+  "İğne yerleri: **5. aralık, ön-orta aksiller hat arası (meme altı kıvrım düzeyi)** ya da **2. aralık, midklaviküler hat;** ≥ 14 G kateter.",
+  "ATLS 11: pnömotoraks ve hemotoraksta **14 Fr kateter, kalın tüp kadar etkili** ve daha az ağrılı. Masif ya da tansiyon hemotoraksta genellikle ≥ 24 Fr.",
+  "Masif hemotoraksta ameliyat kararı **fizyolojiye** (şok, süren kanama) göre verilir; tek başına tüp drenaj hacmi belirleyici değildir.",
+  "Kaburga kırıklarında asıl katil **pnömonidir:** multimodal analjezi (bölgesel blok dahil) ve solunum fizyoterapisi."
  ],
  "sections": [
   {
-   "key": "yaralanmalar",
-   "title": "Yaralanmalar",
-   "minutes": 4,
+   "key": "tekbakis",
+   "title": "B tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Tansiyon:** ses yok + hipotansiyon → hemen dekompresyon (iğne/parmak), sonra tüp.",
+      "**Açık pnömotoraks:** üç kenarı yapışık ya da valfli örtü, ayrı kesiden tüp.",
+      "**Masif hemotoraks:** şok + ses azalmış + boyun venleri düz → kalın tüp, kan, cerrah.",
+      "**Yelken göğüs:** paradoks hareket; sorun alttaki kontüzyon ve ağrı.",
+      "**Kontüzyon:** 24-72 saatte kötüleşir; sıvı yüklemesi yapma.",
+      "**Trakeobronşiyal:** tüpten sonra süren büyük hava kaçağı, akciğer açılmıyor."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "bulgu",
+   "title": "Fizik muayene tablosu",
+   "minutes": 3,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Yaralanma",
-      "Bulgu",
-      "Tedavi"
+      "Tablo",
+      "Solunum sesi",
+      "Trakea",
+      "Boyun venleri",
+      "Kan basıncı",
+      "Not"
      ],
      "rows": [
       [
-       "Tansiyon pnömotoraks",
-       "Solunum sesi yok, hipotansiyon, JVD",
-       "İğne/parmak torakostomi, göğüs tüpü"
+       "Pulmoner kontüzyon",
+       "Normal ya da azalmış",
+       "Orta hatta",
+       "Etkilenmez",
+       "Etkilenmez",
+       "Bulgular ağırlığa göre değişir"
+      ],
+      [
+       "Basit hemo/pnömotoraks",
+       "Normal ya da azalmış",
+       "Orta hatta",
+       "Etkilenmez",
+       "Etkilenmez",
+       ""
+      ],
+      [
+       "**Tansiyon hemo/pnömotoraks**",
+       "Azalmış ya da yok",
+       "**Karşı tarafa itilmiş**",
+       "Dolgun (kanama varsa olmayabilir)",
+       "**Düşük**",
+       "Kritik klinik tanı"
       ],
       [
        "Açık pnömotoraks",
-       "Emici göğüs yarası",
-       "Valfli göğüs örtüsü (veya üç kenarı bantlı), göğüs tüpü"
+       "Anormal, azalmış",
+       "Orta hatta",
+       "Etkilenmez",
+       "Etkilenmez",
+       "Göğüs duvarında yara, 'emen' ses"
       ],
       [
-       "Masif hemotoraks",
-       "Matite, şok",
-       "Göğüs tüpü (28-32 F yeterli), kan; > 1500 mL veya > 200 mL/saat ise torakotomi"
+       "**Masif hemotoraks**",
+       "Azalmış",
+       "Orta hatta (tansiyonda itilebilir)",
+       "**Düz**",
+       "**Düşük**",
+       "Hemorajik şok"
       ],
       [
        "Yelken göğüs",
-       "Paradoks hareket, ≥ 2 kotta ≥ 2 yerde kırık",
-       "Analjezi, O2, gerekirse NIV/entübasyon; kot fiksasyonu tartışılır"
-      ],
-      [
-       "Pulmoner kontüzyon",
-       "Hipoksi, 24-48 saatte kötüleşme",
-       "Dikkatli sıvı, O2, ventilasyon"
-      ],
-      [
-       "Künt kalp yaralanması",
-       "Aritmi, troponin yüksekliği",
-       "EKG + troponin normalse dışlanır; anormalse monitör ve eko"
-      ],
-      [
-       "Künt aort yaralanması",
-       "Geniş mediasten, sol apikal başlık",
-       "BT anjiyo; HR < 100, sistolik < 100; TEVAR"
-      ],
-      [
-       "Trakeobronşiyal yaralanma",
-       "Dirençli hava kaçağı, cilt altı amfizem",
-       "Bronkoskopi, cerrahi"
+       "Azalmış",
+       "Orta hatta",
+       "Etkilenmez",
+       "Etkilenmez",
+       "Hipoksiyi alttaki kontüzyon belirler"
       ],
       [
        "Diyafram yaralanması",
-       "Göğüste barsak, nazogastrik sonda göğüste",
-       "Cerrahi"
+       "Azalmış",
+       "Orta hatta",
+       "Etkilenmez*",
+       "Etkilenmez*",
+       "*Sol göğse büyük herniasyon tansiyon fizyolojisi yapabilir"
+      ],
+      [
+       "Trakeobronşiyal",
+       "Azalmış, anormal",
+       "Orta hatta",
+       "Etkilenmez",
+       "Etkilenmez",
+       "Tüpten sonra süren hava kaçağı, yaygın cilt altı amfizem"
       ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ajite, konfüze ya da uykuya eğilimli travma hastasında **gaz değişimi bozukluğu** aksi kanıtlanana dek kabul edilir.",
+      "Siyanoz geç bulgudur. Giderek yüzeyelleşen hızlı solunum sinsi ama önemli bir işarettir.",
+      "Entübe hastada azalmış solunum sesi önce **ana bronş entübasyonu** düşündürmeli (çocukta trakea kısa)."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
-   "key": "hesap",
-   "title": "Kot kırığı ve analjezi",
+   "key": "pnomotoraks",
+   "title": "Pnömotoraks: basit, tansiyon, açık, gizli",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Tansiyon pnömotoraks",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tek yönlü valf: hava girer, çıkamaz. Akciğer kollabe olur, mediasten karşıya itilir, ven dönüşü ve kalp debisi düşer. **Pozitif basınçlı ventilasyon basit pnömotoraksı dakikalar içinde tansiyona çevirebilir.** Künt travmada ölenlerin %19'una kadarında pnömotoraks bulunur.",
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Yöntem",
+        "Nasıl",
+        "Dikkat"
+       ],
+       "rows": [
+        [
+         "İğne torakostomi",
+         "≥ 14 G kateter; **5. aralık ön-orta aksiller hat arası** ya da **2. aralık midklaviküler hat**",
+         "Hızlı ama göğüs duvarı kalınlığı, kateter bükülmesi nedeniyle başarısız olabilir; obezde uzun kateter"
+        ],
+        [
+         "Parmak torakostomi",
+         "5. aralık ön-orta aksiller hat arası, neşterle kesi, parmakla plevraya gir",
+         "Göğüs tüpünün ilk adımı; dokular kapanırsa tansiyon yinelenebilir, tekrar parmakla aç"
+        ],
+        [
+         "Göğüs tüpü",
+         "Her pnömo/hemotoraksın **kesin tedavisi;** dekompresyondan hemen sonra",
+         "14 Fr kateter kalın tüp kadar etkili; deneyim varsa USG eşliğinde"
+        ]
+       ],
+       "refs": [
+        "atls11",
+        "pigtail"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "warning",
+       "text": "Tanı için grafi ya da USG bekleme. Hipotansif, tek tarafta solunum sesi olmayan travma hastası **dekomprese edilir.**",
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Açık pnömotoraks (emen göğüs yarası)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Defekt trakea çapının yaklaşık **2/3'ünden** büyükse hava tercihen yaradan girer; akciğer açılamaz.",
+        "Yaranın kenarlarını aşan steril **örtü üç kenarından yapıştırılır** (flap valf) ya da ticari **valfli göğüs mührü** kullanılır.",
+        "Göğüs tüpü **ayrı bir kesiden;** kesin tedavi cerrahi kapatma.",
+        "Dört kenarı kapalı örtüyü göğüs tüpü olmadan bırakma: tansiyon gelişebilir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Gizli ve asemptomatik pnömotoraks",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yalnız BT'de görülen pnömotoraks = **gizli (okült).** AP sırtüstü grafi öndeki pnömotoraksı kaçırabilir; travmada cilt altı amfizem çoğunlukla pnömotoraks demektir.",
+        "BT'de göğüs duvarından **< 3,5 cm (35 mm)** asemptomatik pnömotoraks tüpsüz izlenebilir.",
+        "Tüpsüz izlemin başarısızlığı: pozitif basınçlı ventilasyon, ağır göğüs yaralanması, eşlik eden hemotoraks.",
+        "Seri grafilerde büyüyorsa tüp.",
+        "**Hava ile nakil:** irtifada pnömotoraks büyüyebilir; gönderen ve alan hekim tüpü önceden konuşur."
+       ],
+       "refs": [
+        "atls11",
+        "eastptx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "hemotoraks",
+   "title": "Hemotoraks ve masif hemotoraks",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kaynak: akciğer, interkostal ya da internal mammaryan arter, kaburga kırığı, göğüs organları ya da diyaframdan geçen karın kanaması.",
+      "Sırtüstü grafide hemotoraks yalnız **hafif opasite** olarak görünebilir; eFAST ve BT daha duyarlı.",
+      "**> 300 mL** tahmin edilen hemotoraks tüple boşaltılır (pıhtılaşıp akciğeri hapsetmesin). Pratikte çoğu travmatik hemotoraksa tüp konur.",
+      "**Masif ya da tansiyon hemotoraks:** hem kanama hem ven dönüşü bozulur; parmak ardından tüp torakostomi (genellikle ≥ 24 Fr), acil transfüzyon, cerrah.",
+      "**Ameliyat kararı:** şok ve süren kanama (fizyoloji) belirler, yalnız ilk ya da saatlik tüp drenaj hacmi değil.",
+      "Kanama kontrol altına alındıktan sonra tüp içi yıkama protokolleri retansiyone hemotoraks ve geç cerrahiyi azaltabilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025 (ATLS 11)",
+     "old": "Masif hemotoraksta torakotomi için katı drenaj eşikleri (ör. ilk 1500 mL ya da 2-4 saat boyunca 200 mL/saat) öğretiliyordu.",
+     "new": "Karar hastanın fizyolojisine (şok, transfüzyon gereksinimi, süren kanama) göre verilir; drenaj hacmi tek başına belirleyici değil. 14 Fr kateter basit hemotoraksta kalın tüp kadar etkili.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gogusduvari",
+   "title": "Kaburga kırıkları, yelken göğüs, kontüzyon",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Radyolojik yelken segment",
+     "text": "Görüntülemede **2 veya daha fazla komşu kaburganın 2 veya daha fazla yerden** kırılması.",
+     "refs": [
+      "atls11"
+     ],
+     "tone": "turuncu",
+     "tag": "Tanım"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Klinik yelken göğüs",
+     "text": "Solunum sırasında göğüs duvarının **paradoks hareketi** (inspiryumda içeri, ekspiryumda dışarı). Radyolojik yelken klinik yelken olmadan olabilir; tersi olmaz. Pozitif basınçlı ventilasyonda paradoks hareket kaybolur.",
+     "refs": [
+      "atls11"
+     ],
+     "tone": "kirmizi",
+     "tag": "Tanım"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**1. ve 2. kaburga** (kalın, korunmuş) ya da çok sayıda kaburga kırığı büyük enerjiyi ve altta yatan organ yaralanmasını düşündürür.",
+      "Kaburga kırıklarını en iyi **BT** gösterir; 'kaburga grafisi serisi' büyük ölçüde terk edildi.",
+      "**Pulmoner kontüzyon** en sık göğüs içi yaralanmadır; kaburga kırığı olmadan da olur (özellikle çocukta). Grafi bulgusu ortalama **6 saatte** çıkar (hemen ya da 48 saate kadar); BT hemen gösterir. Ağırlık **24-72 saatte** artar; yaklaşık %20'sinde pnömoni gelişir.",
+      "Kontüzyonda O2, **sıvı yüklemesinden kaçınma** ama dolaşımı destekleme; gerekirse ventilasyon desteği.",
+      "**Kaburga kırığında tedavi = ağrı kontrolü + akciğer tuvaleti:** parasetamol, NSAİİ, ketamin, lidokain, bölgesel bloklar (serratus anterior, erektör spina, epidural); teşvik spirometrisi ve göğüs fizyoterapisi; opioid yükünü azalt.",
+      "Entübasyon: yelken segment nedeniyle soluyamama, ağır kontüzyona bağlı hipoksi, ya da yeterli analjezi ancak sedasyonla sağlanabiliyorsa.",
+      "Seçilmiş yelken göğüste **cerrahi kaburga stabilizasyonu** morbiditeyi azaltır.",
+      "Kırılgan ve yaşlı hasta, yapılandırılmış bakım yolundan ve travma merkezinden yarar görür."
+     ],
+     "refs": [
+      "atls11",
+      "eastrib"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diyafram",
+   "title": "Diyafram ve trakeobronşiyal yaralanma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Diyafram yaralanması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Tüm travmaların yaklaşık **%0,5'i;** 2/3'ü penetran. Künt yırtık çoğunlukla **solda** (karaciğer sağı korur), büyük ve radyal; penetran delikler küçük (%80'i < 2 cm) ve gözden kaçar.",
+        "Grafi: yükselmiş hemidiyafram, loküle pnömotoraks ya da subpulmoner hematom gibi görünebilir. **Nazogastrik sonda diyaframın üstünde** görünürse mide herniasyonu tanısaldır.",
+        "BT (enteral kontrastla) duyarlılığı yalnız ~%80; kesin tanı ameliyatta (gerekirse laparoskopi).",
+        "**Sol meme başı altındaki sol göğüs ve yan bıçak yaraları** diyafram yaralanması açısından şüphelidir.",
+        "Herniasyon varsa strangülasyon riski nedeniyle acil onarım. Göğüs tüpü takarken fıtıklaşmış organa dikkat.",
+        "Seçilmiş sağ diyafram yaralanmaları ameliyatsız izlenebilir (karaciğer yaralanması eşlik ediyorsa biliyoplevral fistül riski)."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Trakeobronşiyal yaralanma",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Çoğu **karinanın 2,5 cm'si içinde.** Hemoptizi, boyunda cilt altı hava, tansiyon pnömotoraks, siyanoz.",
+        "**Göğüs tüpüne rağmen akciğer açılmıyor ve büyük hava kaçağı sürüyor** = trakeobronşiyal yaralanma.",
+        "Tanı bronkoskopi. Entübasyon zor olabilir: lifoptik eşliğinde tüpü yırtığın distaline ilerletme ya da sağlam bronşa seçici entübasyon. Ek göğüs tüpü gerekebilir; büyük yırtık ameliyat."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "nakil",
+   "title": "Nakil ve özel gruplar",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "Yaşlıda kot kırığı yüksek mortaliteyle ilişkili: her ek kot kırığında risk artar.",
-      "Multimodal analjezi: parasetamol, NSAİİ (kontrendikasyon yoksa), düşük doz ketamin, opioid; rejyonel bloklar (serratus anterior, erector spinae).",
-      "Teşvik edici spirometri ve erken mobilizasyon."
+      "Orta-ağır göğüs travmalı hasta travma merkezinden yarar görür (bölgesel analjezi, fizyoterapi, kaburga stabilizasyonu).",
+      "Semptomatik hastada göğüs tüpü **nakilden önce** takılır (özellikle hava ile ya da dekompresyon yapamayacak ekiple nakil). Nakilde **-20 cmH2O** aspirasyon.",
+      "**Gebe (geç dönem):** diyafram yüksek; torakostomiyi **1-2 aralık yukarıdan** yap; iğne için 2. aralık midklaviküler hat tercih edilebilir.",
+      "**Çocuk:** meme altı kıvrım düzeyinde ya da biraz üstünde; küçük tüp. Esnek göğüs duvarı nedeniyle kırıksız kontüzyon sık.",
+      "**Obez:** kısa iğne plevraya ulaşmayabilir; uzun kateter ya da parmak torakostomi, daha geniş kesi.",
+      "Göğüs tüpü yoksa geçici olarak endotrakeal tüp kullanılabilir (balonu şişirilerek sabitlenir)."
      ],
      "refs": [
-      "atls10"
+      "atls11"
      ]
     }
    ]
@@ -106,12 +387,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Parmak torakostomi, iğne dekompresyonuna göre daha güvenilir: iğnenin göğüs duvarını geçemediği ya da kıvrıldığı olgular %40'a kadar bildirilmiş."
+     "text": "Açık pnömotoraksta yara trakea çapının 2/3'ünden büyük olunca hava, direnci daha az olan göğüs duvarı deliğinden girer: hasta trakeasıyla değil yarasıyla nefes alır."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Künt aort yaralanmasına uğrayanların büyük çoğunluğu olay yerinde ölür; hastaneye ulaşanlarda yırtık genellikle ligamentum arteriozum hizasında ve adventisya tarafından tamponlanmıştır."
+     "text": "Diyaframdan herniye olan mide, grafide nazogastrik sondanın sol göğüste kıvrılmasıyla kendini ele verir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11, onyıllardır öğretilen 'masif hemotoraks = 1500 mL' kuralının yerine fizyolojiye dayalı karar vermeyi koydu."
     }
    ]
   },
@@ -124,10 +410,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "1500 mL veya 200 mL/saat = torakotomi.",
-      "Tansiyon = klinik tanı, hemen dekompresyon.",
-      "Açık pnömotoraks = valfli örtü.",
-      "Kot kırığı + yaşlı = agresif analjezi."
+      "Tansiyon = klinik tanı.",
+      "İğne: 5. aralık ön-orta aksiller ya da 2. aralık MKH.",
+      "Parmak, sonra tüp.",
+      "Açık pnömotoraks: 3 kenar.",
+      "14 Fr yeterli; masif hemotoraksta ≥ 24 Fr.",
+      "Kaburga = ağrı + akciğer tuvaleti.",
+      "Kontüzyon 72 saatte zirve."
      ]
     }
    ]
@@ -141,9 +430,12 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "İğne dekompresyonu: ATLS 10 erişkinde 4-5. interkostal aralık ön-orta aksiller hat (çocukta 2. aralık orta klavikular).",
-      "Beck üçlüsü: tamponad.",
-      "Sternal kırık künt kalp yaralanmasını düşündürür."
+      "Tansiyon pnömotoraksta trakea **karşı tarafa** itilir, boyun venleri dolgun (kanama varsa olmayabilir), solunum sesi yok, hipotansiyon.",
+      "Masif hemotoraksta boyun venleri **düz,** trakea orta hatta, şok.",
+      "Radyolojik yelken: 2 veya daha fazla komşu kaburga, 2 veya daha fazla yerden kırık.",
+      "Göğüs tüpüne rağmen süren büyük hava kaçağı: trakeobronşiyal yaralanma.",
+      "Okült pnömotoraks < 35 mm (BT) ve asemptomatik: tüpsüz izlem.",
+      "Künt diyafram rüptürü çoğunlukla solda."
      ]
     }
    ]
@@ -157,9 +449,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Göğüs tüpünü 4-5. aralık, orta-ön aksiller hat, 'güvenli üçgen'den tak; kotun üst kenarından gir.",
-      "Ventile travma hastasında tek taraflı bulgu varsa grafi beklemeden parmak torakostomi.",
-      "Göğüs tüpünden ilk 1500 mL gelirse klempleme yapma; cerrahiyi ara ve kanı hazırla."
+      "Parmak torakostomide parmağını kesinin içinde tut ya da yeniden sok: deri kapanınca tansiyon geri gelir.",
+      "Entübasyondan hemen sonra kötüleşen göğüs travmalı hastada ilk düşünce: tansiyon pnömotoraks (DOPE'un P'si).",
+      "Kaburga kırıklı yaşlı hastayı taburcu etmeden önce derin nefes alıp öksürebiliyor mu bak; alamıyorsa yatış ve blok.",
+      "Sol alt göğüs bıçak yarasında 'temiz grafi' diyafram yaralanmasını dışlamaz: cerrahla konuş."
      ]
     }
    ]
@@ -172,33 +465,63 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Bıçaklanma, sağ göğüs. Göğüs tüpünden ilk anda 1800 mL kan geliyor, KB 85/50.",
-     "question": "Sonraki adım?",
-     "answer": "Masif hemotoraks (> 1500 mL): acil torakotomi için göğüs cerrahisi, masif transfüzyon protokolü, TXA."
+     "text": "Trafik kazası, entübasyondan 2 dakika sonra SpO2 %78'e, KB 70/40'a düşüyor. Sol tarafta solunum sesi yok, tepe basıncı yükseldi.",
+     "question": "Ne yaparsın?",
+     "answer": "DOPE: tüp yerinde ve EtCO2 var, aspirasyon sonrası değişmiyor. Sol tansiyon pnömotoraks (pozitif basınçla dönüşüm): hemen sol 5. aralık ön-orta aksiller hattan parmak (ya da iğne) torakostomi, ardından göğüs tüpü. Sonra A ve B'yi yeniden değerlendir."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
   },
   {
+   "id": "pigtail",
+   "title": "Randomized clinical trial of pigtail catheter versus chest tube in injured patients with uncomplicated traumatic pneumothorax",
+   "authors": "Kulvatunyou N, et al.",
+   "journal": "Br J Surg. 2014;101(2):17-22",
+   "year": 2014,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://academic.oup.com/bjs/article/101/2/17/6054644"
+  },
+  {
+   "id": "eastptx",
+   "title": "Observing pneumothoraces: the 35-millimeter rule is safe for both blunt and penetrating chest trauma",
+   "authors": "Bou Zein Eddine S, et al.",
+   "journal": "J Trauma Acute Care Surg. 2019;86(4):557-564",
+   "year": 2019,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30629009/"
+  },
+  {
+   "id": "eastrib",
+   "title": "Pain management in blunt thoracic trauma (BTT): an Eastern Association for the Surgery of Trauma practice management guideline",
+   "authors": "Galvagno SM Jr, et al.",
+   "journal": "J Trauma Acute Care Surg. 2016;81(5):936-951",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27533913/"
+  },
+  {
    "id": "utd",
-   "title": "UpToDate: Initial evaluation and management of blunt thoracic trauma in adults",
+   "title": "UpToDate: Initial evaluation and management of chest wall trauma in adults",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=blunt%20chest%20trauma"
+   "url": "https://www.uptodate.com/contents/search?search=chest%20wall%20trauma%20adults"
   }
  ]
 }

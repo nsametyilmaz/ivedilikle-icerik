@@ -1,0 +1,305 @@
+{
+ "id": "kotu-haber-verme",
+ "title": "Travmada kötü haber verme ve bakım hedefleri",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 20",
+ "summary": [
+  "Kötü haber de primer bakı gibi **hazırlık ve yapı** ister; doğaçlama nadiren işe yarar.",
+  "Önce **hastanın istekleri:** vasiyet, yaşamı sürdürme talimatları; karar verme yetisi yoksa vekil ya da yasal yakın. Karar paylaşılan ve iş birliğine dayalıdır.",
+  "Dört anahtar: **1) düşünceni düzenle** (başlık = olgu + anlam), **2) görüşmeye hazırlan** (ne, nerede, kim, nasıl, neden), **3) görüş** (ABCDE), **4) ekiple bilgilendirme toplantısı.**",
+  "ABCDE: **A**ile ile tanış ve sor (ne biliyorlar?), **B**aşlamadan uyar ('Size ciddi bir haberim var'), **C**ok kısa özet (başlık), **D**ur ve sessiz kal (10-15 sn), **E**mosyonları kabul et, soruları al, bir planla bitir.",
+  "Ölümü bildirirken yumuşatma yok: **'öldü'** sözcüğünü açıkça kullan.",
+  "Görüşme içeriği, vekilin bilgileri ve bakım hedefleri dosyaya yazılır ve **sevkte hastayla gider.**"
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Hazırlan:** en önemli yaralanmayı seç, başlık cümlesini kur, kimin geleceğine karar ver, tercüman.",
+      "**Ortam:** sessiz, özel, herkes oturur, göz hizası; çıkış yolu açık.",
+      "**Uyar, sonra başlık.**",
+      "**Sus:** 10-15 saniye.",
+      "**NURSE** ile duyguya yanıt ver.",
+      "**Planla bitir;** ulaşma bilgisini ver; yaz; ekiple konuş."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "hazirlik",
+   "title": "Hazırlık",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Durum değerlendirmesi noktaları (ilk stabilizasyon sonrası, sevk öncesi, yatıştan sonra 24 saat içinde) ve **her belirgin klinik değişiklik** aileyi bilgilendirme fırsatıdır.",
+      "**Başlık = olgu + anlam.** Örnek: 'Korkarım ciddi bir haberim var. Kızınızın boynundaki omurilik yaralandı ve bu nefes almasını etkiliyor. Nefes alabilmesi için boğazına bir tüp yerleştirmemiz gerekiyor.' Ayrıntılar konuşma ilerledikçe.",
+      "**Ne:** hedef ve mesaj; aileye ne söylendiğini öğren. **Nerede:** özel, rahat, yeterli yer. **Kim:** hangi ekip üyeleri; konsültanlarla mesajı önceden uzlaştır. **Nasıl:** görünüşüne dikkat; kesintisiz; telefonu bırak. **Tercüman:** aile üyesi değil, eğitimli tercüman.",
+      "Güvenlik: haber şok ya da öfke doğurabilir; kalabalık gruba kapıya yakın otur, kapıyı açık ve önünü boş tut; kurumsal protokol.",
+      "Hazır yapılar: SPIKES, REMAP (bakım hedefleri), ABCDE; hangisini seçersen seç dört anahtar geçerli."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gorusme",
+   "title": "Görüşme: ABCDE",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Ne yap",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "**A:** Ailenle tanış, sor",
+       "Tanıştıktan sonra açık uçlu sor ve dinle; varsa vasiyet ya da yaşamı sürdürme istekleri",
+       "'Şu ana kadar size neler anlatıldı?'"
+      ],
+      [
+       "**B:** Başta uyar",
+       "Başlıktan önce uyarı cümlesi",
+       "'Size ciddi bir haberim var.'"
+      ],
+      [
+       "**C:** Çok kısa özet",
+       "En ağır yaralanmanın olgusu ve **anlamı** (beyin hasarı mı, felç mi, yaşayacak mı?); her yaralanmayı sayma; aşırı iyimserlikten kaçın",
+       "Ölümde: 'Çok ciddi bir haberim var. Eşiniz trafik kazasında kalbinden ve beyninden ağır yaralandı. Elimizden gelen her şeyi yaptık; birkaç dakika önce öldü.'"
+      ],
+      [
+       "**D:** Dur, konuşma",
+       "10-15 saniye sessizlik; sessizliği ailenin bozmasına izin ver",
+       ""
+      ],
+      [
+       "**E:** Emosyon, soru, bitiş",
+       "Duyguyu kabul et; soruların altındaki duyguya da yanıt ver; gerekirse ara ver ve geri dön; özetle, planı ve sonraki görüşmeyi söyle; vekilin adını ve iletişimini doğrula",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "NURSE",
+      "Örnek cümle"
+     ],
+     "rows": [
+      [
+       "**N**ame (adlandır)",
+       "'Ağrı çekeceğinden endişe ediyorsunuz gibi görünüyor.'"
+      ],
+      [
+       "**U**nderstand (anla)",
+       "'Anladığım kadarıyla bunun aileniz için ne anlama geleceğinden korkuyorsunuz.'"
+      ],
+      [
+       "**R**espect (saygı)",
+       "'Bu anda açılma cesaretinize saygı duyuyorum.'"
+      ],
+      [
+       "**S**upport (destek)",
+       "'Bu süreçte yanınızda olacağım.'"
+      ],
+      [
+       "**E**xplore (keşfet)",
+       "'Üzgün görünüyorsunuz; neler hissettiğinizi anlatır mısınız?'"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hedef ilk görüşmede tüm olası gelecekleri anlatmak değil; özellikle beyin hasarında seyir belirsizdir. Ama ölüm olası sonuçsa **söyle.**",
+      "Yumuşatma girişimleri yanlış anlaşılmaya ve güvensizliğe yol açar."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sonra",
+   "title": "Ekiple bilgilendirme ve özel durumlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kayıt:** kim vardı, ne söylendi, hangi adımlar kararlaştırıldı; vekilin adı ve iletişimi; ileri bakım planı belgeleri. Sevkte hastayla gider.",
+      "**Tedavi hedefleri:** ailenin anladığı seyir, sonraki görüşme, destek sistemleri.",
+      "Yoğun ya da başarısız resüsitasyondan sonra ekip üyelerinin kendi duygularını konuşabileceği **yapılandırılmış bilgilendirme toplantısı;** sosyal hizmet, manevi destek, ruh sağlığı. Kalite odaklı toplantı ayrı tutulmalı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Çocuk",
+       "Ebeveyne çocuğun ağır yaralanması ya da ölümü en zor konuşmadır; saygı ve duyarlılıkla verilen haber uzun dönem stresi azaltabilir"
+      ],
+      [
+       "Gebe",
+       "Bebek kaybında 'gebelik ürünü', 'embriyo', 'fetüs' yerine **'bebek'** de; cinsiyet biliniyorsa ona uygun hitap"
+      ],
+      [
+       "Yaşlı",
+       "Yaşam sonu sınırlamalarını sor; bağımsızlık ve işlevi konuş; **yaşa dayalı ön yargıdan** kaçın: prognozu yaş tek başına belirlemez"
+      ],
+      [
+       "Kitlesel olay",
+       "Haberden önce **kimliği doğrula;** birden çok ailede mahremiyet"
+      ],
+      [
+       "Kültür",
+       "Aileden önemli geleneklerini (ölüm sonrası bakım dahil) söylemesini iste; kimin bilgi alacağına aile de karar verir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11, kötü haberi primer bakıya benzetiyor: en ölümcül yaralanmayı önceliklendirdiğin gibi en önemli haberi de 'başlık' olarak seçiyorsun."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kötü haberden sonraki 10-15 saniyelik sessizlik, hekimlerin en sık atladığı adımdır: sessizliği doldurmak için konuşmaya başlamak aileyi bilgiye boğar."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Başlık = olgu + anlam.",
+      "Önce uyar.",
+      "'Öldü' de.",
+      "Sus: 10-15 saniye.",
+      "NURSE.",
+      "Yaz ve sevkte gönder."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ATLS 11 aile görüşmesi algoritması ABCDE: tanış-sor, uyar, kısa özet, sessizlik, duygu-soru-bitiş.",
+      "NURSE: adlandır, anla, saygı, destek, keşfet.",
+      "Tercüman olarak aile üyesi değil eğitimli tercüman kullanılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Aileyle görüşmeden önce kapının dışında 30 saniye dur ve başlık cümleni yüksek sesle bir kez söyle.",
+      "Kanlı önlüğü çıkar; görünüşün mesajın parçasıdır.",
+      "Görüşmeden sonra ailenin seni ya da ekibi nasıl bulacağını yazılı olarak ver."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Motosiklet kazasında ağır beyin hasarıyla gelen 19 yaşında genç resüsitasyona rağmen öldü. Annesi ve babası bekleme salonunda.",
+     "question": "Nasıl söylersin?",
+     "answer": "Hazırlan: hemşire ve sosyal hizmetle birlikte, sessiz bir odada, herkes oturarak; önce ne bildiklerini sor. Uyar: 'Çok ciddi bir haberim var.' Kısa: 'Oğlunuz kazada başından çok ağır yaralandı. Kalbi durdu, elimizden gelen her şeyi yaptık; birkaç dakika önce öldü.' Sus. Duyguyu kabul et (NURSE), soruları yanıtla, görmek isterlerse eşlik et, dini ve kültürel isteklerini sor, sonraki adımları ve iletişimi ver. Sonra ekip toplantısı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Discussing serious news",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=breaking%20bad%20news%20SPIKES"
+  }
+ ]
+}

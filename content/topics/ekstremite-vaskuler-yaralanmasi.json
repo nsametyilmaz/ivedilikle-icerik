@@ -1,59 +1,102 @@
 {
  "id": "ekstremite-vaskuler-yaralanmasi",
- "title": "Ekstremite vasküler yaralanması",
+ "title": "Ekstremite vasküler yaralanması ve amputasyon",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + EAST 2012 penetran ekstremite",
+ "mainGuideline": "ATLS 11 (2025), bölüm 10 + EAST",
  "summary": [
-  "Kesin (hard) bulgular: pulsatil kanama, büyüyen hematom, nabız yokluğu, üfürüm/thrill, distal iskemi = doğrudan cerrahi.",
-  "Şüpheli (soft) bulgular: stabil hematom, azalmış nabız, büyük damar komşuluğu, sinir defisiti = arteriyel basınç indeksi (API/ABI) ve gerekirse BT anjiyo.",
-  "API < 0,9 = BT anjiyo; ≥ 0,9 ise klinik izlem.",
-  "Turnike: kontrol edilemeyen ekstremite kanamasında hemen; saati yaz.",
-  "Diz çıkığında popliteal arter yaralanması sık: her olguda API ölç."
+  "**Kesin bulgular** (pulsatil kanama, büyüyen ya da pulsatil hematom, distal nabız yokluğu, üfürüm/thrill, distal iskemi) = arter yaralanması: kanamayı kontrol et, **doğrudan cerrahi.**",
+  "**Şüpheli bulgular** (stabil hematom, azalmış nabız, büyük damar komşuluğu, sinir defisiti) = **API/ABI;** < 0,9 ise BT anjiyo. **Doppler sesi duyulması arter yaralanmasını dışlamaz.**",
+  "Önce **uzunluk, dizilim ve rotasyonu düzelt:** kırık ve çıkığı hizalamak çoğu zaman akımı geri getirir; perfüzyon ancak sonra değerlendirilebilir.",
+  "Turnike gereken uzuv **tanım gereği tehdit altındadır.** Yaranın 5-8 cm proksimaline, eklem üstüne değil; saatini yaz. 90-120 dakikayı aşınca kontrollü gevşetip yeniden değerlendirmek düşünülebilir.",
+  "Ampute parça: RL ile temizle, **nemli steril gazlı beze, sonra nemli havluya,** kapalı poşete, **buzlu kabın içine;** doğrudan buza değmesin."
  ],
  "sections": [
   {
+   "key": "tekbakis",
+   "title": "Vasküler yaralanma tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Kanama:** bası, yara doldurma, turnike; saati yaz.",
+      "**Hizala ve atelle,** sonra nabzı tekrar değerlendir.",
+      "**Kesin bulgu = cerrahi;** BT anjiyo revaskülarizasyonu geciktirmesin.",
+      "**Şüpheli bulgu = API;** < 0,9 BT anjiyo.",
+      "**Diz çıkığında herkese API.**"
+     ],
+     "refs": [
+      "atls11",
+      "east12ext"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
    "key": "yaklasim",
-   "title": "Yaklaşım",
+   "title": "Değerlendirme",
    "minutes": 3,
    "blocks": [
     {
      "type": "flow",
-     "title": "Ekstremite yaralanması + vasküler şüphe",
+     "title": "Ekstremite yaralanması + damar şüphesi",
      "steps": [
       {
        "kind": "start",
-       "text": "Penetran veya ciddi künt ekstremite yaralanması"
+       "text": "Penetran, ağır künt, ezilme, burkulma ya da çıkık"
+      },
+      {
+       "kind": "decision",
+       "text": "Aktif ölümcül kanama var mı?",
+       "yes": "x: bası, yara doldurma, turnike; cerrahi",
+       "no": "Uzunluk, dizilim, rotasyonu düzelt, atelle"
       },
       {
        "kind": "decision",
        "text": "Kesin bulgu var mı?",
-       "yes": "Kanama kontrolü (bası/turnike), doğrudan ameliyathane",
+       "yes": "Damar cerrahisi, ameliyathane (BT anjiyo yalnız konsültasyonla, geciktirmeden)",
        "no": "API ölç"
       },
       {
        "kind": "decision",
        "text": "API < 0,9 mu?",
        "yes": "BT anjiyografi",
-       "no": "Seri muayene, gözlem"
+       "no": "Seri muayene ve gözlem"
       },
       {
        "kind": "end",
-       "text": "Revaskülarizasyon sonrası kompartman sendromunu izle"
+       "text": "Revaskülarizasyondan sonra kompartman sendromunu izle"
       }
      ],
      "refs": [
-      "atls10",
+      "atls11",
       "east12ext"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nabız yerlerini işaretle; iki tarafı karşılaştır. Önceden alınan nabzın kaybı damar yaralanmasıdır.",
+      "Tıkayıcı olmayan yaralanma (intima yırtığı, dış bası): soğukluk, gecikmiş kapiller dolum, zayıf nabız, anormal API. Tam kesintide uzuv **soğuk, soluk, nabızsız.**",
+      "Kollateral akım uzvu başta canlı gösterebilir; kas ve sinir nekrozu **saatler içinde** başlar.",
+      "Eklem çıkığı + arter yaralanması: dikkatle redüksiyon dene ya da olduğu gibi atelle, ortopedi.",
+      "Atel ve çevresel pansuman damarı sıkıştırabilir: gevşet, yeniden değerlendir, yaz."
+     ],
+     "refs": [
+      "atls11"
      ]
     },
     {
      "type": "calc",
      "id": "api",
-     "title": "Arteriyel basınç indeksi (API)",
+     "title": "Arteriyel basınç indeksi (API) / yaralı ekstremite indeksi",
      "mode": "formula",
      "inputs": [
       {
@@ -67,7 +110,7 @@
       },
       {
        "id": "saglam",
-       "label": "Sağlam kol sistolik",
+       "label": "Sağlam kol sistolik (Doppler)",
        "unit": "mmHg",
        "default": 130,
        "min": 40,
@@ -77,22 +120,58 @@
      ],
      "outputs": [
       {
-       "label": "API",
+       "label": "İndeks",
        "expr": "yarali/saglam",
        "unit": "",
        "decimals": 2
       }
      ],
-     "note": "< 0,9: arteriyel yaralanma olasılığı yüksek, BT anjiyografi."
+     "note": "Ayak bileği için: en yüksek ayak bileği sistoliği ÷ brakiyal sistolik. Kolda: yaralı kol ÷ sağlam kol (yaralı ekstremite indeksi). < 0,9 damar yaralanması için kaygı verici: BT anjiyografi."
     },
+    {
+     "type": "p",
+     "text": "Ölçüm: manşeti sağlam kolda sistoliğin üstüne şişir, yavaşça indir, el Doppler'iyle akımın döndüğü basıncı bul; aynısını yaralı ekstremitede yap ve oranla.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "turnike",
+   "title": "Turnike ve kanama kontrolü",
+   "minutes": 2,
+   "blocks": [
     {
      "type": "list",
      "items": [
-      "Turnike: yaranın 5-7 cm proksimaline, nabız kaybolana kadar sık; 2 saatin altında komplikasyon düşük. Gerekirse ikinci turnikeyi hemen proksimaline koy.",
-      "Hemostatik pansuman: kavşak bölgelerinde (kasık, aksilla) bası ile birlikte."
+      "Ölümcül olmayan kanamada sıra: deformiteyi hizala → doğrudan bası → yara doldurma → turnike (elle ya da pnömatik).",
+      "Turnike yaranın **5-8 cm (2-3 inç) proksimaline,** eklem üstüne değil. Yalnız veni tıkayan gevşek turnike kanamayı artırır, uzvu morartır.",
+      "Pnömatik turnikede kolda **≥ 250 mmHg,** bacakta **≥ 400 mmHg** gerekebilir; basıncın çoğu yumuşak dokuda kaybolur.",
+      "Uzuv canlılığı yaralanma, iskemi süresi ve şokun derinliğine bağlı. **90-120 dakikayı** aşınca kontrollü gevşetip kanamayı yeniden değerlendir; gerekirse yeniden sık ya da başka yönteme geç. Ayrıntı: x: Ölümcül dış kanama kontrolü (turnike dönüşümü).",
+      "Damar cerrahisi olan travma merkezine erken sevk."
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "amputasyon",
+   "title": "Travmatik amputasyon",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Genellikle sahada erken turnike gerekir.",
+      "Replantasyon çoğunlukla **izole ekstremite yaralanmasında;** yoğun resüsitasyon ya da acil cerrahi gereken çoklu travmalı hasta genellikle aday değildir. Karar replantasyon deneyimli ekiple.",
+      "**Parçanın saklanması:** izotonik sıvıyla (RL) temizle → nemli steril gazlı bez → nemli steril havlu → kapalı plastik poşet → **ezilmiş buz dolu yalıtımlı kap.** Doğrudan buza koyma (donma), alıcı ekip aksini söylemedikçe.",
+      "Amputasyon ağır bir ruhsal travmadır: psikolojik destek."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -105,12 +184,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Askeri deneyimle turnikenin erken ve geniş kullanımı önlenebilir ölümleri belirgin azalttı; Boston Maraton saldırısı sonrası sivil 'Stop the Bleed' programları yaygınlaştı."
+     "text": "Askeri deneyimle turnikenin erken ve geniş kullanımı önlenebilir ölümleri belirgin azalttı; Boston Maratonu saldırısından sonra sivil 'Stop the Bleed' programları yaygınlaştı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Diz çıkıklarının bir kısmı hastaneye gelmeden kendiliğinden yerine oturur; normal görünen dizde de popliteal arter yaralanması olabilir."
+     "text": "Diz çıkıklarının bir kısmı hastaneye gelmeden yerine oturur; normal görünen dizde de popliteal arter yaralanması olabilir."
     }
    ]
   },
@@ -123,10 +202,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Kesin bulgu = ameliyathane.",
+      "Hizala, sonra nabız.",
+      "Kesin bulgu = cerrahi.",
       "API < 0,9 = BT anjiyo.",
-      "Turnike saatini yaz.",
-      "Diz çıkığı = API."
+      "Doppler sesi ≠ sağlam arter.",
+      "Turnike saatini yaz; 90-120 dakikada yeniden düşün.",
+      "Parça poşette, poşet buzda."
      ]
     }
    ]
@@ -141,8 +222,9 @@
      "kind": "exam",
      "items": [
       "Popliteal arter yaralanmasında 6-8 saatten sonra amputasyon oranı belirgin artar.",
-      "Supracondyler humerus kırığında brakiyal arter yaralanması (çocuk).",
-      "Nabız alınması arter yaralanmasını dışlamaz."
+      "Çocukta suprakondiler humerus kırığında brakiyal arter yaralanması.",
+      "Nabız alınması arter yaralanmasını dışlamaz.",
+      "Pnömatik turnike basıncı: kol ≥ 250, bacak ≥ 400 mmHg."
      ]
     }
    ]
@@ -156,9 +238,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Turnikeyi gevşetip 'kontrol etmek' kanama ve reperfüzyon hasarına yol açabilir; cerrahiye kadar dokunma.",
       "Doppler'i hem el hem ayak bileğinde kullanmayı alışkanlık edin; API hızlı ve ucuz bir taramadır.",
-      "Kasık yaralanmasında turnike işe yaramaz: parmakla doğrudan bası, yarayı gazlı bezle doldur (packing)."
+      "Kasık ve aksillada turnike işe yaramaz: parmakla doğrudan bası, yarayı gazlı bezle doldur.",
+      "Turnike saatini hastanın alnına ya da turnikenin üstüne yaz; devirde kaybolmasın."
      ]
     }
    ]
@@ -173,18 +255,18 @@
      "title": "Kurgu vaka",
      "text": "Uyluk iç yüzünden bıçaklanma, kanama durmuş, stabil hematom. Ayak nabızları zayıf, API 0,78.",
      "question": "Sonraki adım?",
-     "answer": "Şüpheli bulgu + API < 0,9: BT anjiyografi ve damar cerrahisi konsültasyonu."
+     "answer": "Şüpheli bulgu + API < 0,9: BT anjiyografi ve damar cerrahisi konsültasyonu; seri nörovasküler muayene."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"

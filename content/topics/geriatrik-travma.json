@@ -1,70 +1,346 @@
 {
  "id": "geriatrik-travma",
- "title": "Geriatrik travma",
+ "title": "Yaşlı erişkinde travma",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + EAST geriatrik travma",
+ "mainGuideline": "ATLS 11 (2025), bölüm 12 + EAST",
  "summary": [
-  "Yaşlıda 'normal' vital bulgular şoku gizleyebilir: beta-bloker, hipertansiyon öyküsü, azalmış fizyolojik rezerv.",
-  "≥ 65 yaşta sistolik < 110 mmHg şok olarak değerlendirilmeli [T]; travma ekibi aktivasyonu için düşük eşik.",
-  "Düşük enerjili düşme bile ciddi yaralanma (subdural hematom, servikal kırık, kot kırıkları) yapabilir.",
-  "Antikoagülan ve antiagregan sorgusu; hızlı geri döndürme.",
-  "Kot kırıkları mortaliteyi artırır: agresif analjezi ve solunum fizyoterapisi."
+  "En sık mekanizma **ayakta düşme;** önemsiz görünen düşme kot kırıkları, beyin kanaması, servikal kırık ve pelvis kırığı yapar. Yaşlı travma hastası **sık olarak eksik triyajlanır.**",
+  "**Normal görünen KB hipotansiyon olabilir:** > 65 yaşta **sistolik < 110 mmHg** hipotansiyon kabul edilir. Beta bloker, kalsiyum kanal blokeri ve yaş taşikardiyi baskılar.",
+  "Gizli hipoperfüzyon: **baz açığı < −6, laktat ≥ 2,4 mmol/L, şok indeksi ≥ 0,7** (> 65 yaşta transfüzyon gereksinimini %83 özgüllükle öngörür).",
+  "Antikoagülan ve antiplatelet sık: **erken ve hızlı geri döndür;** hacim yükü nedeniyle TDP yerine PCC ya da özgül antidot tercih edilir.",
+  "Beyin atrofisi kanamayı gizler: **BT'yi geniş endikasyonla çek,** bilinç iyi görünse bile. Bütün vücut BT gizli yaralanmayı yakalar.",
+  "Kırılganlık (yaşlıların en az üçte biri) en güçlü sonuç belirleyicisidir; **bakım hedeflerini** erken konuş."
  ],
  "sections": [
   {
-   "key": "ozellik",
-   "title": "Yaşlıda farklar",
+   "key": "tekbakis",
+   "title": "Yaşlı travma hastası tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**x:** kırılgan deri; pansumanı dikkatle çıkar, hematom büyüyebilir.",
+      "**A:** refleksler zayıf: erken kesin havayolu. RSI'da sedatif dozu **%20-40 azalt.** Takma dişi, havayolunu tıkamıyorsa maske ventilasyonunda yerinde bırak.",
+      "**B:** rezerv az; erken solunum yetmezliği. Kot kırığını hızla tedavi et.",
+      "**C:** sistolik < 110 = hipotansiyon; laktat, baz açığı, şok indeksi; erken kan.",
+      "**D:** antikoagülanı geri döndür, geniş BT.",
+      "**E:** hipotermi; sırt tahtası ve boyunluktan erken kurtar (bası yarası, deliryum)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "mekanizma",
+   "title": "Mekanizma ve yaşlanma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Düşme:** en sık mekanizma; neden araştır (senkop, aritmi, inme, ilaç, hipoglisemi, enfeksiyon). Uzun süre yerde kalma: rabdomiyoliz, hipotermi, bası yarası.",
+      "**Araç kazası:** görme, işitme ve tepki süresinde azalma; yaya yaralanmalarında mortalite yüksek.",
+      "**Yanık:** az kıl folikülü nedeniyle sıcak sıvı dökülmesi bile **tam kat** yanık yapar; rezerv az.",
+      "**Penetran yaralanma:** ≥ 65 yaşta travmatik ölümün dördüncü sık nedeni; ateşli silahla ölümlerin önemli kısmı **intihar:** ruh sağlığını sor.",
+      "Yaşlanmayla: kifoz ve kireçlenme, akciğer kompliyansı ve öksürük refleksi azalır; beyin atrofisi köprü venlerini gerer; ateroskleroz, sarkopeni, osteopeni, ince deri, cilt altı yağ kaybı."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "primer",
+   "title": "Primer bakıda farklar",
    "minutes": 3,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Konu",
-      "Dikkat"
+      "Adım",
+      "Yaşla gelen değişiklik",
+      "Ne yap"
      ],
      "rows": [
       [
-       "Vital bulgular",
-       "Beta-bloker taşikardiyi maskeler; normalde hipertansif hastada 120 mmHg göreceli hipotansiyon olabilir"
+       "**A**",
+       "Ağız ve boyunda artrit, makroglossi, koruyucu refleks azalması, dişsizlik",
+       "Uygun boy laringoskop ve tüp; dişsizde maske sızdırmazlığı için yanak-diş eti arasına gazlı bez; RSI ilaç dozunu ayarla"
       ],
       [
-       "Laktat ve baz açığı",
-       "Gizli hipoperfüzyonu gösterir; erken ölç"
+       "**B**",
+       "Kifoskolyoz, FRC ve gaz değişimi azalır, öksürük ve mukosiliyer temizlik zayıf",
+       "Solunum yetmezliğini erken tanı; kot kırıklarını hızla yönet; ventilatörü doğru ayarla. **Entübasyon eşiği düşük**"
       ],
       [
-       "Kafa travması",
-       "Atrofi nedeniyle subdural hematom geç belirti verebilir; antikoagülanla düşük eşikte BT"
+       "**C**",
+       "Kalp hastalığı, hipertansiyon, 'klasik' hipovolemi yanıtı yok, kalp ilaçları",
+       "Doku hipoperfüzyonunu ara; belirgin şokta erken dengeli resüsitasyon ve kan; zamanında ileri monitörizasyon"
       ],
       [
-       "Servikal omurga",
-       "Kanada kuralına göre ≥ 65 yaş = görüntüleme; C1-C2 kırıkları sık"
+       "**D**",
+       "Beyin atrofisi, dejeneratif omurga, önceden var olan nörolojik ve psikiyatrik hastalık",
+       "Beyin ve omurga için **BT'yi geniş kullan;** antikoagülan ve antiplateleti **erken geri döndür**"
       ],
       [
-       "Toraks",
-       "Her ek kot kırığında mortalite ve pnömoni riski artar"
-      ],
-      [
-       "İlaçlar",
-       "Antikoagülan, antiagregan, beta-bloker, insülin; polifarmasi"
-      ],
-      [
-       "Neden",
-       "Düşmenin nedenini ara: senkop, aritmi, inme, enfeksiyon, hipoglisemi"
+       "**E**",
+       "Cilt altı yağ ve deri esnekliği kaybı, artrit, beslenme yetersizliği",
+       "Sırt tahtası ve boyunluktan erken kurtar; kemik çıkıntılarını pedle; **hipotermiyi önle**"
       ]
      ],
      "refs": [
-      "atls10",
-      "eastger"
+      "atls11"
      ]
     },
     {
-     "type": "p",
-     "text": "Kırılganlık (frailty) ölçeği prognozu tahmin etmede yaştan daha iyidir; erken palyatif bakım ve hasta tercihleri konuşulmalıdır.",
+     "type": "list",
+     "items": [
+      "Boyunluk yaşlıda aspirasyon riskini artırır.",
+      "Hipoksiye kalp hızı yanıtı da baskılanır: solunum yetmezliği sinsi gelir.",
+      "Kalp ilaçları ve yaş nedeniyle şokta damar direnci artışına güvenilir; **dolaşım yetmezliği çoğunlukla aktif kanamadır.**",
+      "Travmayı başlatan inme, MI ya da aritmi olabilir: **EKG,** troponin; kalp işlevi kuşkusunda eko.",
+      "Kafa travmasında GKS bilişsel bozukluk, işitme ve görme kaybı ya da dil farkıyla yanıltıcı olabilir.",
+      "Girişim komplikasyonları (santral kateter vb.) yaşlıda daha sık."
+     ],
      "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "sok-indeksi-yasli",
+     "title": "Yaşlıda gizli şok",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "nabiz",
+       "label": "Nabız",
+       "unit": "/dk",
+       "default": 88,
+       "min": 20,
+       "max": 250,
+       "step": 1
+      },
+      {
+       "id": "sks",
+       "label": "Sistolik KB",
+       "unit": "mmHg",
+       "default": 118,
+       "min": 30,
+       "max": 260,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Şok indeksi (nabız ÷ sistolik)",
+       "expr": "nabiz/sks",
+       "unit": "",
+       "decimals": 2
+      }
+     ],
+     "note": "> 65 yaşta şok indeksi ≥ 0,7 transfüzyon gereksinimini öngörür (özgüllük %83); sistolik < 110 mmHg hipotansiyon kabul edilir. Baz açığı < −6 ya da laktat ≥ 2,4 mmol/L gizli hipovolemiyi düşündürür. Beta bloker taşikardiyi maskeler."
+    }
+   ]
+  },
+  {
+   "key": "ekler",
+   "title": "Ek tetkikler ve yeniden değerlendirme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Göğüs ve pelvis grafisi, eFAST; tam kan, koagülasyon, biyokimya ve karaciğer, **kardiyak enzim,** alkol-madde taraması, kan gazı, idrar.",
+      "Antikoagülan kullanan ya da kanayan hastada **viskoelastik test (TEG/ROTEM)** resüsitasyona yol gösterir.",
+      "Gizli yaralanma sık: bilinç bozukluğu, demans, ensefalopati ya da zehirlenmede **bütün vücut BT.**",
+      "Yeniden değerlendir: hematomlar büyüyor mu, kanama kontrolde mi? Ek hastalık, ilaç ve **yaralanma öncesi işlev düzeyini** öğren. Açık kırık ve karmaşık yarada antibiyotik, tetanoz."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antikoagulan",
+   "title": "Antikoagülan ve antiplatelet geri döndürme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Geri döndürme (ATLS 11)",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Varfarin",
+       "K vitamini 5-10 mg IV + **PCC 25-50 IU/kg** (ya da TDP 10-15 mL/kg)",
+       "K vitamini yavaş; acilde PCC"
+      ],
+      [
+       "Fraksiyone olmayan heparin",
+       "Protamin 1 mg / 100 ünite heparin (en çok 50 mg)",
+       "Son saatlerde verilen miktara göre"
+      ],
+      [
+       "Enoksaparin",
+       "Protamin 1 mg / 1 mg (< 8 saat); 0,5 mg / 1 mg (> 8 saat)",
+       "Kısmi etki; anti-Xa izle"
+      ],
+      [
+       "Dabigatran",
+       "**İdarusizumab 5 g IV** (2 × 2,5 g, 15 dk içinde)",
+       "Özgül, hızlı"
+      ],
+      [
+       "Rivaroksaban, apiksaban",
+       "Andeksanet alfa (400-800 mg bolus + 4-8 mg/dk) ya da **PCC 50 IU/kg**",
+       "Andeksanet her yerde yok"
+      ],
+      [
+       "Fondaparinuks",
+       "PCC 25-50 IU/kg ya da rFVIIa 20-40 mcg/kg",
+       "Özgül antidot yok (endikasyon dışı)"
+      ],
+      [
+       "Aspirin, klopidogrel",
+       "Kritik kanamada trombosit 1-2 ünite; desmopressin 0,3 mcg/kg IV",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Seçimde aciliyet, tromboz riski ve ek hastalıklar; PCC ve andeksanet tromboembolik olay riski taşır. Geri döndürmeden sonra koagülasyonu izle.",
+      "Kalp yetmezliğinde büyük hacim TDP aşırı yükleme yapar: PCC tercih.",
+      "Antiplatelet ve kafa travmasında trombosit transfüzyonunun yararı tartışmalıdır (PATCH çalışmasında spontan beyin kanamasında zararlı); karar beyin cerrahisiyle [T].",
+      "Ayrıntı: Antikoagülanla ilişkili kanama ve geri döndürme konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozgul",
+   "title": "Kırılgan hastada sık yaralanmalar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kot kırıkları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "En sık neden ayakta düşme. Ana komplikasyon **pnömoni** (%30'a kadar); **her ek kot kırığı mortaliteyi doğrusal artırır.**",
+        "Amaç: ağrı kontrolü + pulmoner hijyen. **Multimodal, opioid azaltan** analjezi; opioid dikkatle (solunum depresyonu, deliryum). Epidural, paravertebral ya da USG eşliğinde blok (serratus, erektör spina) olumlu.",
+        "Teşvik edici spirometri ile izlem; risk sınıflamalı protokollerle **yoğun bakım** eşiği düşük."
+       ],
+       "refs": [
+        "atls11",
+        "eastrib"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Her kot mortaliteye eklenir"
+    },
+    {
+     "type": "fold",
+     "title": "Beyin hasarı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Atrofi ve kırılgan köprü venleri: küçük travmada subdural. Belirti sinsi; deliryum, demans ve depresyon değerlendirmeyi zorlaştırır.",
+        "Bilişsel işlev sağlam görünse bile **geniş endikasyonla BT.**",
+        "Antikoagülan ya da antiplatelet kullananda kanama sıklığı ve ölüm daha yüksek: **erken ve agresif geri döndürme** sonucu iyileştirebilir.",
+        "Kötümser yaklaşım sonucu kötüleştirir; kararı hastanın değerleri ve bakım hedefleriyle ver."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bilinç iyi diye BT'den vazgeçme"
+    },
+    {
+     "type": "fold",
+     "title": "Servikal omurga ve omurilik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Osteoporoz ve dejenerasyon: düşmede **hiperekstansiyon,** alına darbe. **Dens kırığı** çok sık ve hangi tedaviyle olursa olsun iyileşmesi kötü.",
+        "Boyunluk bası yarası, KİBAS, yutma güçlüğü, solunum sorunu ve deliryum yapabilir.",
+        "**Ankilozan spondilit** ya da sabit kifozda boynu boyunluğa uydurmak için zorlama: kırığı kötüleştirir. Bunun yerine kum torbası ya da destekle **mevcut kifozda** sabitle.",
+        "Servikal darlıkta **santral kord sendromu** (kollar bacaklardan daha güçsüz). Beyin cerrahisi."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kifoz düzeltilmez, desteklenir"
+    },
+    {
+     "type": "fold",
+     "title": "Pelvis kırığı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Sarkopeni ve osteopeni: düşük enerjiyle kırık. Mortalite gençlere göre **4 kat;** kanamaya yatkın olmayan kırık tipinde bile transfüzyon gereksinimi daha fazla; anjiyoembolizasyon gerekebilir.",
+        "Bağımsız yaşama dönüş daha az; düşmeyi önlemek temel."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Düşük enerji, yüksek risk"
+    }
+   ]
+  },
+  {
+   "key": "kirilganlik",
+   "title": "Kırılganlık, ilaçlar, istismar ve bakım hedefleri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kırılganlık:** azalmış fizyolojik rezerv; uzun yatış, bakım evine gidiş ve ölüm. Kırılganlık indeksi (ör. 15 maddelik travma özgül indeks: ek hastalıklar, günlük yaşam, sağlık tutumu, işlev, beslenme; > 0,25 = kırılgan) yakın izlem gerektiren hastayı gösterir.",
+      "**Bakım hedefleri:** hastanın istek ve değerleriyle; vasiyet, yaşamı sürdürme talimatları ya da resüsitasyon yapılmaması kararlarını öğren. Ağır yaralı kırılgan hastada bakım bu hedeflerle uyumlu olmalı.",
+      "**İlaçlar:** 55 yaş üstünün %72'si en az bir, %20'si dört ya da daha fazla ilaç kullanır. Antihipertansif, sedatif, nöroleptik, antidepresan, benzodiazepin düşme riskini artırır. Sekonder bakıda ilaç listesini yaz.",
+      "**Yaşlı istismarı:** istismara uğrayanlarda mortalite 3 kat; olguların %60'tan fazlasında fail aile üyesi ve %20'den azı bildirilir. İpuçları: açıklanamayan ezik, yanık, kesik; kırık gözlük, bağlama izi, bası yarası, bakımsızlık, kilo kaybı, tıbbi araçların (gözlük, yürüteç, protez, ilaç) eksikliği, hasta ve bakım verenin öyküsünün uyuşmaması, gecikmiş başvuru. **Bildir ve hastayı zararlı ortamdan çıkar.**",
+      "**Sevk:** beyin hasarı, omurilik, karmaşık kırık, çoklu kot kırığı ve karın içi yaralanma travma merkezine; eksik triyajdan kaçın."
+     ],
+     "refs": [
+      "atls11",
       "eastger"
      ]
     }
@@ -78,12 +354,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Yaşlı travma hastaları sıklıkla 'alt triyaj' edilir: aynı yaralanma şiddetinde gençlere göre daha az travma merkezine gönderilir ve mortaliteleri daha yüksektir."
+     "text": "ATLS 11 yaşlıda hipotansiyon eşiğini sistolik 110 mmHg olarak veriyor: hipertansif bir hasta için 120 mmHg, gerçekte belirgin bir düşüş olabilir."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kalça kırığı ile gelen yaşlıların yaklaşık %30'u bir yıl içinde ölür; erken (48 saat içinde) cerrahi ve ortogeriatri katkısı sonuçları iyileştirir."
+     "text": "Dünyada 2050'ye kadar insanların neredeyse yarısı, nüfusunun en az %20'si 60 yaş üstünde olan ülkelerde yaşayacak."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yaşlıda sıcak su dökülmesi gençte yüzeyel kalacak bir yanığı tam kat yanığa çevirebilir: deri eki az olduğu için yeniden epitelleşme zayıf."
     }
    ]
   },
@@ -96,10 +377,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "≥ 65 yaş: sistolik < 110 = şok olabilir [T].",
-      "Antikoagülan sor, geri döndür.",
-      "Düşmenin nedenini ara.",
-      "Kot kırığı + yaşlı = yoğun analjezi."
+      "> 65 yaş: sistolik < 110 = hipotansiyon.",
+      "Şok indeksi ≥ 0,7, laktat ≥ 2,4.",
+      "Antikoagülanı hemen geri döndür; PCC.",
+      "Geniş BT endikasyonu.",
+      "RSI dozu %20-40 az.",
+      "Kot kırığı = pnömoni riski; multimodal analjezi."
      ]
     }
    ]
@@ -113,9 +396,11 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Yaşlıda travmaya bağlı ölümün en sık mekanizması düşmedir.",
-      "Santral kord sendromu yaşlıda hiperekstansiyon yaralanmasıyla gelir.",
-      "Fasya iliaka bloğu kalça kırığında opioid ihtiyacını azaltır."
+      "Yaşlıda en sık travma mekanizması ayakta düşme.",
+      "Dabigatranın antidotu idarusizumab 5 g.",
+      "Yaşlıda servikal omurgada en sık kırıklardan biri dens kırığı.",
+      "Santral kord sendromunda kollar bacaklardan daha çok etkilenir.",
+      "Her ek kot kırığı yaşlıda mortaliteyi artırır."
      ]
     }
    ]
@@ -129,9 +414,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Yaşlı hastanın evdeki ilaç listesini aileden veya eczane kaydından al.",
-      "Uzun süre yerde kalmış hastada CK, potasyum ve basınç yaralarını kontrol et.",
-      "Deliryumu önle: gözlük ve işitme cihazı, yakını yanında, gereksiz sondalardan kaçın."
+      "Yaşlı düşme hastasında 'neden düştü?' sorusunu sor: EKG, glukoz, enfeksiyon, ilaç.",
+      "Antikoagülan kullanan kafa travmasında BT'yi beklemeden ilacı ve son doz saatini öğren, PCC'yi hazırlat.",
+      "Takma dişleri çıkarıp kaybetme; hastayla birlikte gitsin.",
+      "Kifotik boyna standart boyunluk zorlama; yastık ve rulo havluyla destekle."
      ]
     }
    ]
@@ -144,20 +430,20 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "82 yaşında kadın, ayakta düşme; metoprolol ve varfarin kullanıyor. KB 112/70, nabız 72, GKS 15, baş ağrısı.",
-     "question": "Değerlendirme?",
-     "answer": "Beta-bloker taşikardiyi maskeleyebilir; laktat ve Hb'ye bak. Varfarin + kafa travması: hemen BT, INR; kanama varsa 4F-PKK + K vitamini. Düşmenin nedenini (senkop, aritmi) araştır."
+     "text": "82 yaşında kadın, evde ayakta düşme, apiksaban kullanıyor. GKS 15, KB 124/70, nabız 72 (bisoprolol), sağ 4-7. kotlarda kırık.",
+     "question": "Ne düşünürsün?",
+     "answer": "Beta bloker ve hipertansiyon şoku gizleyebilir: laktat, baz açığı, şok indeksi (72/124 = 0,58). GKS 15'e rağmen kafa BT (antikoagülan + yaş), servikal BT. Kafa içi kanama varsa PCC 50 IU/kg ya da andeksanet. Kot kırıkları için multimodal analjezi ve blok, teşvik edici spirometri, yoğun bakım değerlendirmesi. Düşmenin nedenini araştır, bakım hedeflerini konuş."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
@@ -171,6 +457,16 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/23114492/"
+  },
+  {
+   "id": "eastrib",
+   "title": "Pain management in blunt thoracic trauma (BTT): an Eastern Association for the Surgery of Trauma practice management guideline",
+   "authors": "Galvagno SM Jr, et al.",
+   "journal": "J Trauma Acute Care Surg. 2016;81(5):936-951",
+   "year": 2016,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27533913/"
   },
   {
    "id": "utd",

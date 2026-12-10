@@ -1,0 +1,444 @@
+{
+ "id": "penetran-travma",
+ "title": "Penetran travma: ateşli silah, bıçak ve saplı cisim",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 22",
+ "summary": [
+  "Yaklaşım künt travmadaki gibi **xABCDE;** ama 'x' (dış kanama) ve 'E' (tam soyma) penetran travmada daha da kritiktir.",
+  "**Tüm yaraları bul, say ve yerini yaz;** giriş-çıkış yorumu yapma. Koltuk altı, kasık, gluteal kıvrım, perine, skrotum ve saçlı deri gizli yara yerleridir.",
+  "**Yara + mermi sayısı genellikle çifttir;** tek ise yeniden muayene et ve görüntüleme alanını genişlet (eski mermi, embolize mermi, GİS içinde mermi).",
+  "Yarayı **körlemesine sondalama;** saplı cismi acilde **çıkarma** (ameliyathanede).",
+  "Kompansasyon yapan genç hastada **RSI ilaçları ve pozitif basınç** ani kollaps yapabilir: önce hacim ve kanama kontrolü.",
+  "Penetran göğüs travmasında ameliyat gereksinimi künt travmaya göre belirgin yüksek (%15-30'a karşı < %10). **Kardiyak kutu** içi yara = kalp yaralanması, ama ateşli silahta kutu daha geniş düşünülür.",
+  "Damar yaralanmasının **kesin bulguları** = acil cerrahi; **yumuşak bulgular** = görüntüleme. Yaralı ekstremite indeksi < 0,9 = ileri değerlendirme."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**x:** bası, paketleme, turnike; sahadaki turnikeyi kontrol et.",
+      "**E:** tümüyle soy, sırtı erken çevir; yaraları say ve işaretle.",
+      "**Çift kuralı:** yara + mermi = çift sayı.",
+      "**Sondalama yok, saplı cisim yerinde.**",
+      "**RSI'dan önce kan.**",
+      "**Göğüs:** parmak torakostomi → tüp; kardiyak kutu; transmediastinal yol.",
+      "**Karın:** ayrıntı Karın travması konusunda.",
+      "**Ekstremite:** kesin bulgu = ameliyat; IEI < 0,9 = görüntüleme."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme ilkeleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Penetran cisimler: tabanca, tüfek, av tüfeği (saçma), havalı silah, ok ve yay, bıçak, kılıç, iğne, buz kıracağı, patlama parçası (ikincil patlama yaralanması), çivi, cam, kemik parçası. Mermi parçalanabilir, kırdığı kemik **ikincil mermi** olur.",
+      "Doku dayanıklılığı farklıdır: deri, kas, barsak ve damar esner; **karaciğer, dalak, böbrek ve beyin** kolay yırtılır ve parçalanır. Kinetik enerji arttıkça hasar ve derinlik artar.",
+      "Erişkinde yükselen aort yaralanması kan hacminin beşte birini **saniyeler içinde** kaybettirebilir; bu yüzden saha süresi ve ilk dakikalar belirleyicidir.",
+      "Sahadaki bilgi değerlidir ama **yanlış olabilir:** hastanın tamamını kendin gör. Sedyeden sedyeye alırken sırta bak.",
+      "**Turnike:** yerini ve etkinliğini kontrol et; fizyoloji normal ya da düzeliyor olana dek genellikle yerinde kalır (dönüştürme: sekonder bakı)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yaraları vücut şemasına ya da yazıyla kaydet; çevredeki **hematomun boyutunu** not et (büyüme = süren kanama).",
+      "Yara çevresinde **krepitasyon, üfürüm, thrill** ara (aerodigestif ya da damar yaralanması). Akıntının niteliğine bak: kan, barsak içeriği, BOS.",
+      "Damar yakınından geçen yarada nabızları muayene et; zayıf ya da yoksa Doppler ve **yaralı ekstremite indeksi (IEI) ya da ABİ:** < 0,9 = ileri değerlendirme.",
+      "**Venöz yaralanma** sinsidir: bası ve hareketsizlikle durur, harekette yeniden kanar; gecikmiş hematom ya da DVT yapabilir.",
+      "**Saplı cisim** kanamayı tamponlayabilir; yerinde sabitle, gerekirse boyunu kısaltmak için özel ekip, ameliyathanede çıkar. Görüntüleme derinliği ve komşu yapıları gösterir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bas",
+   "title": "Baş, yüz ve boyun",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kafa ateşli silah yaralanması:** hastaların ancak küçük bir bölümü hastaneye canlı ulaşır, ulaşanların da yaklaşık yarısı acilde ölür. Yine de **ilk dakikalarda sonuç öngörülemez: agresif resüsitasyon** ve erken beyin cerrahisi.",
+      "Saçlı deri ve venöz sinüslerden **dış kanama** hemorajik şok yapabilir; doku tromboplastini koagülopatiyi artırır. **Bası, dikiş ya da zımba;** paketleme genellikle önerilmez. Beyin dokusu çıkıyor mu, not et.",
+      "İlaçlardan önce kısa nörolojik muayene; KİBAS'ta serebral perfüzyonu koruyarak tedavi (ayrıntı: Kafa travması). Tetanoz; mermi **sinüslerden geçtiyse antibiyotik.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Mermi yolu (kafa)",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "Penetran",
+       "Giriş var, çıkış yok"
+      ],
+      [
+       "Perforan",
+       "Giriş ve çıkış var, beyinden geçen yol"
+      ],
+      [
+       "Teğet",
+       "Kafaya yan çarpar, beyne girmez; saçlı deri kesisi, kırık, kontüzyon olabilir"
+      ],
+      [
+       "Sekme (ricochet)",
+       "Kafatası iç tablasından bir ya da birkaç kez seker"
+      ],
+      [
+       "Kayma (careening)",
+       "Kafatasına girer, korteks çevresinde ilerler; parankime girmez ama **dural venöz sinüsleri** yaralayabilir"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Yüz:** zengin kanlanma, dar alan; göz, sinir, omurga ve beyin komşuluğu. Ağız içi kanamada bilinci açık hasta **oturtulur** (omurga kısıtlaması yoksa) ya da **ters Trendelenburg,** aspirasyon; kesin havayolu hazırlanırken **cerrahi havayolu seti açık** (ayrıntı: Yüz ve maksillofasiyal travma).",
+      "**Boyun:** ayrıntı Penetran boyun yaralanması konusunda."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gogus",
+   "title": "Penetran göğüs travması",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hastaların çoğuna **yalnız göğüs tüpü** yeter; ama ameliyat gereksinimi künt travmadan belirgin yüksek (%15-30). En hızlı öldürenler: büyük kanama, havayolu kaybı, tamponad, tansiyon pnömotoraks.",
+      "Göğüs içi kanama dışarıdan görünmez; hasta şok, tansiyon + kanama, tamponad ya da yetersiz oksijenasyonla gelir. **Cerrahi erken.**",
+      "Entübasyon ve pozitif basınçlı ventilasyondan **önce hacim (kan):** ilaçlar ve pozitif basınç dolaşımı çökertebilir.",
+      "Tansiyon fizyolojisi: **parmak torakostomi, sonra göğüs tüpü.** Hemotoraks boşaltıldığı hâlde şok sürüyorsa: **cerrahi keşif.** Büyük hava kaçağı ve süren pnömotoraksta ikinci tüp.",
+      "Yaraları **radyoopak işaretçiyle** (ataş, EKG elektrodu) işaretle. Önde meme başı, arkada skapula ucu altındaki yaralar **diyafram altını** da yaralayabilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kardiyak kutu",
+      "Sınırlar ve not"
+     ],
+     "rows": [
+      [
+       "Klasik",
+       "Yukarıda klavikulalar, aşağıda kosta kenarları, yanlarda meme başı hatları (önde ve arkada aynı izdüşüm)"
+      ],
+      [
+       "**Genişletilmiş (ateşli silah)**",
+       "Ön ve arka göğüs, yanlarda **ön ve arka aksiller hatlara** kadar; mermi yolu öngörülemez"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kalp yaralanmasında **Beck üçlüsü** (boyun venlerinde dolgunluk, derinden gelen kalp sesleri, düşük debi) çoğu zaman yoktur; hasta asemptomatik, üçlüsüz instabil ya da arrestte gelebilir. Sırt üstü yatamamak bir ipucudur. **Bulgu yokluğuna güvenme:** eFAST'ta perikard sıvısı.",
+      "Arrest ya da ağır hipotansiyonla gelen hastada, arrest süresi **15 dakikayı aşmamışsa acil servis torakotomisi** (eğitimli ekip; ayrıntı: C: Dolaşım, şok ve masif transfüzyon).",
+      "**Transmediastinal ateşli silah:** instabil hastada büyük damar yaralanmasıyla ölüm oranı %50'nin üzerinde; hızlı tanı ve ameliyat. Stabil hastaların ancak bir bölümü (%7-33) ameliyat gerektirir: eFAST ve göğüs grafisi (hemo/pnömotoraks, yol tahmini), **göğüs BT** (yol ve yapılar), gerekirse anjiyografi, özofagus ve havayolu endoskopisi, özofagografi; ameliyathanede **perikard penceresi.** Cerrahiye erken haber ver.",
+      "Stabil hastada eFAST, grafi ve BT ile **yeniden değerlendir;** yaralanmalar zamanla belirginleşir. Tetanoz ve özellikle göğüs tüpü takılanlarda antibiyotik."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekstremite",
+   "title": "Penetran ekstremite travması",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Önce hayatı tehdit eden kanama: **bası ya da paketleme;** başarısızsa, birden fazla kanama odağı varsa ya da ellerin başka işe gerekiyorsa yaranın üstüne **turnike.**",
+      "Sahadan gelen turnike: ne zaman takıldı, yeri doğru mu, **etkin mi?** Turnike ile deri arasına parmak giriyorsa etkisizdir ve **venöz turnike** gibi çalışıp kanamayı artırabilir: ilkinin üstüne **ikinci turnike.**",
+      "Turnikenin altında nabız alınmaz, motor ve duyu bozulur; bunu yaralanma bulgusu sanma.",
+      "Primer bakı bitip hemodinami normalse turnikenin **hemostatik ya da basınçlı sargıya dönüştürülmesi** değerlendirilir (cerrahla).",
+      "Grafi: yabancı cisim ve kırık; mermi ve parçaların damar seyrine yakınlığı. Kırık = **açık kırık:** antibiyotik profilaksisi ve atel. Eklem içinde olabilecek cisim için uzman görüşü.",
+      "Seri muayene: büyüyen hematom, kanama, **kompartman sendromu.** Venöz kanamada elastik bandajla bası yardımcı olur."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kesin bulgular (acil cerrahi)",
+      "Yumuşak bulgular (görüntüleme)"
+     ],
+     "rows": [
+      [
+       "Pulsatil aktif kanama",
+       "Büyümeyen hematom"
+      ],
+      [
+       "Nabız kaybı",
+       "Ekstremitede solukluk"
+      ],
+      [
+       "Hızla büyüyen hematom",
+       "Nörolojik defisit"
+      ],
+      [
+       "Nabızsızlık, akut iskemi",
+       "Olay yerinde çok kanama öyküsü"
+      ],
+      [
+       "Thrill, üfürüm",
+       "Anormal ABİ ya da IEI; süren hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ayrıntı ve hesaplayıcı (ABİ): Ekstremite damar yaralanması ve amputasyon.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekler",
+   "title": "Ekler, sevk ve özel gruplar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hemodinamisi normal hastada Doppler ve arter dupleksi (ekstremite, boyun), **tekrarlanan eFAST** (pnömotoraks, perikard sıvısı ve karın içi kanama zamanla büyür).",
+      "**Yabancı cisim serisi:** yaralar işaretlenir; karında göğüs, karın ve pelvis grafisi **yatay (landscape)** plakla, bir yan ciltten öbür yan cilde; obezde birden çok plak gerekebilir.",
+      "Kuşkuda **BT anjiyo;** gerekirse anjiyografi, açık ya da endovasküler tedavi.",
+      "**Torakoabdominal yaralar:** diyafram yaralanması kolay kaçar; solda tanısal laparoskopi sık, sağda karaciğer kısmen korur.",
+      "Laboratuvar: transaminaz yüksekliği karaciğer, amilaz ya da lipaz pankreas ya da barsak, hematüri genitoüriner yaralanmayı düşündürür. **Hemodinamisi normal görünen hastada metabolik asidoz ya da laktat yüksekliği = kan kaybı.**",
+      "Gerekirse mide tüpü ve idrar sondası (içerikte kan ileri araştırma ister)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Sevk:** önce kanama kontrolü ve resüsitasyon; yolda kötüleşmeye hazır ol. Şoktaki penetran karın yaralısında, olanak varsa **sevkten önce kanamayı durduran ameliyat** düşünülebilir.",
+      "**Yaşlı:** bazal KB yüksek, taşikardi yanıtı körelmiş; bağ dokusu zayıf olduğundan beklenmedik kanama; kalsifiye damar zor kapanır; aşırı sıvı solunumu bozar, düşük Hb kötü tolere edilir.",
+      "**Gebe:** gebelikte travma maternal ölümün önemli bir nedeni; penetran travmada fetal kayıp yüksek (%40-65), ileri gebelikte uterus yaralanırsa daha da yüksek. Diyafram yukarıda: alt göğüs yarası karın organlarını yaralayabilir.",
+      "**Çocuk:** ateşli silah yaralanması trafik kazasından çok daha ölümcül; ateşli silah yaralı çocuk daha sık acil ameliyat gerektirir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kısıtlı ortamda penetran travma",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kan kısıtlıysa kan kaybını sınırlamak her şeydir: arter basıncını düşük tut (**OAB yaklaşık 60 mmHg**), 'yükselt, yeniden kanat' döngüsünden kaçın. Kan yoksa kristaloid sınırlı miktarda; vazopresör kanama kontrolü ya da kanın yerini tutmaz.",
+        "Basıya ya da paketlemeye yanıt vermeyen dış kanama = turnike. **2 saatten kısa** turnike sürelerinde turnikeye bağlı komplikasyon görülmemiş.",
+        "**TXA:** ilk 3 saatte.",
+        "eFAST yoksa DPL ya da DPA.",
+        "Seçici ameliyatsız yaklaşım her ortamda güvenli değildir: görüntüleme, yakın gözlem ve deneyim yoksa **keşif** (savaş alanı)."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Sahadan 'tek bıçak yarası' diye gelen hastayı soymadan değerlendirmek.",
+      "Kurşunun yerine bakarak yolu tahmin etmek: mermi sekebilir, parçalanabilir, damar içinde embolize olabilir.",
+      "Kompansasyondaki genç hastayı kan vermeden RSI'ya almak.",
+      "Kalp yaralanmasını Beck üçlüsü yok diye dışlamak."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Yaraları say, işaretle, grafide çift kuralını kontrol et.",
+      "Transmediastinal yolda hemodinami iyi olsa da BT ve hedefe yönelik endoskopi.",
+      "Turnike ile deri arasına parmak giriyorsa turnike yok sayılır."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11'e göre penetran göğüs travması ABD'de travma ölümlerinin küçük bir bölümünü oluşturur ama künt travmadan daha ölümcüldür; buna karşın hastaların çoğu yalnız bir göğüs tüpüyle iyileşir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Genişletilmiş kardiyak kutu kavramı, ateşli silah yaralanmalarında klasik kutunun dışındaki (sırt, yan göğüs) yaraların da kalbi yaralayabildiği gözlemlerinden doğdu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "x ve E: kanamayı durdur, tümüyle soy.",
+      "Yara + mermi = çift.",
+      "Sondalama yok; saplı cisim ameliyathanede çıkar.",
+      "RSI'dan önce kan.",
+      "Kardiyak kutu; ateşli silahta genişletilmiş.",
+      "Kesin bulgu = ameliyat; IEI < 0,9 = görüntüle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Kardiyak kutu: klavikulalar, kosta kenarları, meme başı hatları.",
+      "Acil servis torakotomisi: penetran travmada arrest süresi ≤ 15 dakika.",
+      "Kafada 'kayma (careening)' yolu dural venöz sinüsleri yaralayabilir.",
+      "Kısıtlı ortamda turnike süresi < 2 saat: turnikeye bağlı komplikasyon beklenmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Grafiden önce her yaraya ataş bant; giriş-çıkış yerine 'yara 1, yara 2' yaz.",
+      "Saplı bıçağı kısaltmak gerekiyorsa sabitlemeden kesme; titreşim ek hasar yapar.",
+      "Penetran göğüs yaralısında tüp takarken parmakla göğüs boşluğunu yokla: diyafram ve akciğer hakkında bilgi verir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Göğsünde iki ateşli silah yarası (sağ ön ve sol arka) olan 22 yaşında erkek. KB 100/60, nabız 115. Grafide yalnız sağ hemotoraks, sol göğüste mermi.",
+     "question": "Neyi düşünür, ne yaparsın?",
+     "answer": "İki yara + bir mermi = tek sayı: başka mermi ya da yara ara, görüntüleme alanını genişlet. Yol transmediastinal olabilir: sağa göğüs tüpü, kan, cerrahiye erken haber; hemodinami izin veriyorsa göğüs BT ile yol ve yapılar, gerekirse özofagus ve havayolu endoskopisi, perikard penceresi."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Initial evaluation and management of penetrating thoracic trauma in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=penetrating%20thoracic%20trauma"
+  }
+ ]
+}

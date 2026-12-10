@@ -1,0 +1,494 @@
+{
+ "id": "travma-ekibi-ve-iletisim",
+ "title": "Travma ekibi ve iletişim",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 2",
+ "summary": [
+  "Önlenebilir hataların çoğu **durumsal farkındalık ve iletişim** hatasıdır. ATLS 11 ekip çalışmasını ekten çıkarıp ayrı bölüm yaptı.",
+  "Beş temel: **liderlik ve izleyicilik, dikkat ve farkındalık, sözel iletişim, karar verme, görev yönetimi.**",
+  "Beş an: **geliş öncesi toplantı → geliş devri (IMIST-AMBO) → ara değerlendirme (taktik duraklama) → ayrılış devri (S-xABCDE-BAR) → olay sonrası değerlendirme (debrif).**",
+  "Talimat **üç C** ile: isim söyle (Cite), açık ol (Clear), kapalı döngü (Closed-loop).",
+  "Endişeni **CUS** ile dile getir: Endişeliyim, Rahatsızım, Bu bir güvenlik sorunu."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Ekip tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Lider **ayakucunda**, işlem yapmaz, büyük resmi görür.",
+      "Geliş: **20-30 sn 'eller çekili, gözler hastada'** devir.",
+      "Talimat: isim + açık + geri okuma.",
+      "Geçişlerde **taktik duraklama:** xABCDE özeti, durum, plan.",
+      "Ayrılmadan önce **kontrol listesi;** sonra **debrif.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "roller",
+   "title": "Ekip yapısı ve roller",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Rol",
+      "Görev"
+     ],
+     "rows": [
+      [
+       "Ekip lideri",
+       "Ayakucunda; işlem yapmaz, sabitlenme hatasından kaçınır, xABCDE'yi yönetir, kararları sesli verir. Ayırt edici renkte önlük önerilir."
+      ],
+      [
+       "Primer bakı hekimi",
+       "Muayeneyi yapar, her bulguyu **yüksek sesle** ekibe bildirir."
+      ],
+      [
+       "Havayolu sorumlusu",
+       "Zor havayolu deneyimi olan kişi; ilaçlar ve cihazlar hasta gelmeden hazır. Kaygısını lidere hemen bildirir."
+      ],
+      [
+       "Kayıt hemşiresi",
+       "Liderin yanında; zaman ve ürün kaydı, hemşire görev dağılımı."
+      ],
+      [
+       "İlaç hemşiresi, işlem hemşiresi",
+       "İlaç ve kan ürünü hazırlama; damar yolu, sonda, ateller."
+      ],
+      [
+       "Ek üyeler",
+       "Solunum terapisti, cerrahi branşlar, yoğun bakım, sosyal hizmet."
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Büyük merkezlerde en az **2 hekim + 3 hemşire.** Küçük ekipte de aynı roller paylaşılır; önemli olan kimin neyden sorumlu olduğunun söylenmesidir.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "anlar",
+   "title": "Beş iletişim anı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "1 · Geliş öncesi toplantı (prebrief)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Bilinen bilgiler, olası yaralanmalar, gerekli ekipman ve roller.",
+        "Oda hazırlığı: ısıtılmış oda ve sıvı, cihazlar çalışıyor, kan ürünü ve MTP durumu.",
+        "Haber verilmeden gelen hastada lider rolleri hızla dağıtır, ilk planı söyler ve ilk ara değerlendirmenin ne zaman olacağını bildirir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "2 · Geliş devri: IMIST-AMBO",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Harf",
+        "İçerik"
+       ],
+       "rows": [
+        [
+         "I",
+         "Tanıtım (Introduction): devreden kişi, hasta adı, yaşı"
+        ],
+        [
+         "M",
+         "Mekanizma"
+        ],
+        [
+         "I",
+         "Yaralanmalar ve şikâyetle ilgili bilgiler (Injuries/Information)"
+        ],
+        [
+         "S",
+         "Belirti ve bulgular (Signs): vital bulgular, GKS, trend"
+        ],
+        [
+         "T",
+         "Yapılan tedavi (Treatment) ve yanıtı"
+        ],
+        [
+         "A",
+         "Alerjiler"
+        ],
+        [
+         "M",
+         "İlaçlar (Medications)"
+        ],
+        [
+         "B",
+         "Özgeçmiş (Background)"
+        ],
+        [
+         "O",
+         "Diğer bilgiler (Other): sosyal durum, olay yeri, eşyalar"
+        ]
+       ],
+       "refs": [
+        "imist",
+        "atls11"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Hasta ambulans sedyesindeyken **20-30 saniyelik 'eller çekili, gözler hastada'** dönemi; devreden konuşur, lider göz teması kurar, sonunda soru sorulur, sonra hasta yatağa alınır.",
+        "**İstisna:** CPR, ağır solunum yetmezliği ya da fiziksel kısıtlama gerektiren hasta hemen aktarılır; devir hemen ardından alınır.",
+        "Ön bildirimde en az: mekanizma, havayolu durumu, bilinç ve sistolik basınç."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "3 · Resüsitasyon sırasında: üç C ve taktik duraklama",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Üç C",
+        "Örnek"
+       ],
+       "rows": [
+        [
+         "İsim söyle (Cite)",
+         "'Ayşe, ...'"
+        ],
+        [
+         "Açık ol (Clear)",
+         "'... bir ünite eritrositi basınçla tak ...'"
+        ],
+        [
+         "Kapalı döngü (Closed-loop)",
+         "'... bitince bana söyle.' Ayşe: 'Bir ünite eritrositi basınçla takıyorum, bitince söyleyeceğim.'"
+        ]
+       ],
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Taktik duraklama:** geçiş anlarında (primer bakı sonu, entübasyon sonrası) lider 1) xABCDE özeti, 2) şimdiki durum, 3) plan söyler. Örnek: 'Havayolu güvende, tansiyon pnömotoraksı boşalttık. İki ünite kana rağmen hipotansif, FAST pozitif. Hemorajik şok düşünüyorum. MTP açık, ameliyathaneye hazırlanıyoruz.'",
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "CUS: kademeli kararlılık",
+        "Örnek cümle"
+       ],
+       "rows": [
+        [
+         "Concerned: endişeliyim",
+         "'Tansiyon pnömotoraksı atlıyor olabiliriz diye endişeliyim.'"
+        ],
+        [
+         "Uncomfortable: rahatsızım",
+         "'Hasta hâlâ hipotansif ve nedenini bilmiyoruz, bu beni rahatsız ediyor.'"
+        ],
+        [
+         "Safety issue: güvenlik sorunu",
+         "'Durmamız gerek; bu hipotansif hastayı BT'ye götürmek güvenli değil.'"
+        ]
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "4 · Ayrılış: kontrol listesi ve S-xABCDE-BAR",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Travma odasından çıkış hedefleri sınırlıdır: **hemodinamisi bozuk hasta için ameliyathane ya da anjiyografi** (ya da nakil); stabil hasta için BT, ardından servis, yoğun bakım, ameliyathane veya anjiyografi. Küçük merkezde tek hedef çoğu zaman sevktir; bu, hasta gelmeden bile başlatılabilir.",
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Havayolu bozulabilir mi? Bozulabilirse çıkmadan güvenceye alındı mı?",
+        "Akciğer ve pelvis grafileri görüldü mü?",
+        "Şokta mı? Travma cerrahı haberdar mı?",
+        "Kan ürünü ya da MTP gerekiyor mu? (1 saatte > 4 ünite, ABC skoru ≥ 2 ya da şok bulgusu)",
+        "Dış kanama kontrol altında mı? TXA endike mi?",
+        "Isı kaydedildi mi, hipotermi (< 35 °C) tedavi edildi mi?",
+        "Analjezi, antibiyotik ve tetanoz düşünüldü mü?",
+        "Dört ekstremitenin nörovasküler durumu kayıtlı mı?",
+        "Damar yolları yeterli ve çalışıyor mu? Nakil ilaçları ve monitörü hazır mı?",
+        "Aile bilgilendirildi mi? Alıcı birim arandı mı? Ekipte endişesi olan var mı?"
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "5 · Olay sonrası değerlendirme (debrif)",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "TAKE STOCK",
+        "Anlamı"
+       ],
+       "rows": [
+        [
+         "T",
+         "Talimat kartını al"
+        ],
+        [
+         "A",
+         "'Herkes iyi mi?' diye sor"
+        ],
+        [
+         "K",
+         "Molaya ihtiyacı olanı bil"
+        ],
+        [
+         "E",
+         "Ekipman sorunları"
+        ],
+        [
+         "S",
+         "Olayı özetle"
+        ],
+        [
+         "T",
+         "İyi gidenler"
+        ],
+        [
+         "O",
+         "Öğrenme fırsatları"
+        ],
+        [
+         "C",
+         "Soğuk (ertelenmiş) debrif gerekli mi?"
+        ],
+        [
+         "K",
+         "Kimlerin bulunduğunu kaydet"
+        ]
+       ],
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Kısa sürede bile 'Nasıl hissettiniz?' + 'Ne iyi gitti, bir dahaki sefere ne değişir?' yeterlidir. Debrif **cezalandırıcı değildir;** psikolojik güvenlik şarttır.",
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "farkindalik",
+   "title": "Durumsal farkındalık ve havayolu ekibi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Düzey",
+      "Yararı",
+      "Riski"
+     ],
+     "rows": [
+      [
+       "Algılama",
+       "Birçok uyarıyı tarar, tek uyarana takılmaz",
+       "Aşırı yük, önceliklendirememe"
+      ],
+      [
+       "Anlama",
+       "Önceliklendirir, önemsiz ipuçlarını eler, örüntü tanır",
+       "Sabitlenme, önemli ipucunu kaçırma, olmayan örüntüyü görme, erken kapanma"
+      ],
+      [
+       "Öngörme",
+       "Gelecek olayları tahmin eder",
+       "Yanlış varsayım, yeni fikirlere direnç"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Havayolu yönetiminde plan ve yedek planlar (başarısız entübasyon, cerrahi havayolu, fizyolojik kötüleşme) ekibe söylenir; **kontrol listesi** ortak zihinsel model oluşturur.",
+      "Kafa travmalı, sıkıntısı olmayan hastada entübasyon zamanlaması nöroşirürji ile birlikte konuşulabilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "IMIST-AMBO'yu kullanan ambulans devirlerinde bilgi tekrarlama ihtiyacı ve devir süresi azaldı; Avustralya'da geliştirilen bu araç ATLS 11'e girdi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TAKE STOCK sıcak debrif aracı İngiltere'de bir acil serviste kalite iyileştirme projesi olarak geliştirildi ve ATLS 11'e alındı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS'ye göre ekip liderinin işlem yapmaması, 'işe el atma' isteğine karşı bir disiplin gerektirir: lider ellerini kullandığı anda durumsal farkındalık düşer."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Prebrief → IMIST-AMBO → taktik duraklama → S-xABCDE-BAR → debrif.",
+      "Üç C: isim, açık, kapalı döngü.",
+      "CUS: endişeliyim, rahatsızım, güvenlik sorunu.",
+      "Lider ayakucunda, eli boş."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "IMIST-AMBO açılımı: tanıtım, mekanizma, yaralanma/bilgi, bulgular, tedavi, alerji, ilaç, özgeçmiş, diğer.",
+      "ATLS 11 nakil devri: **S-xABCDE-BAR** (durum, xABCDE, öykü, değerlendirme, öneri).",
+      "Durumsal farkındalığın üç düzeyi: algılama, anlama, öngörme.",
+      "Sabitlenme hatası (fixation error) tek bir bulguya kilitlenip büyük resmi kaçırmaktır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Telefonla ön bildirim gelince tahtaya yaz: saat, mekanizma, A-B-C-D, tahmini varış, roller.",
+      "Herkese rolünü söyleyip adını bant üzerine yazdırmak, karmaşada 'Ayşe' diye seslenmeyi kolaylaştırır.",
+      "Ameliyathane ya da BT'ye çıkmadan önce kontrol listesini sesli oku; 'kimsenin endişesi var mı?' sorusuyla bitir.",
+      "Ağır bir olgudan sonra 3 dakikalık debrif bile ekibin bir sonraki vakaya hazır olmasını sağlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ön bildirimsiz gelen trafik kazası. Ekipten iki kişi aynı anda damar yolu açmaya, biri entübasyon hazırlığına girişiyor, kimse kayıt tutmuyor. Lider göğüs tüpü takmaya başlıyor.",
+     "question": "Sorun ve çözüm?",
+     "answer": "Rol dağılımı yok ve lider işleme girdiği için büyük resim kayboldu. Lider ayakucuna dönmeli, rolleri isimle dağıtmalı (havayolu, sağ, sol, kayıt), ilk taktik duraklamanın zamanını söylemeli; göğüs tüpünü başka bir hekim takmalı."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "imist",
+   "title": "Design and trial of a new ambulance-to-emergency department handover protocol: 'IMIST-AMBO'",
+   "authors": "Iedema R, et al.",
+   "journal": "BMJ Qual Saf. 2012;21(8):627-633",
+   "year": 2012,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22626739/"
+  }
+ ]
+}
