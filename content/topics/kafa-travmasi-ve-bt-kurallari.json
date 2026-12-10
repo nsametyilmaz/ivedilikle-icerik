@@ -1,24 +1,49 @@
 {
  "id": "kafa-travmasi-ve-bt-kurallari",
- "title": "Kafa travması ve BT kuralları",
+ "title": "D: Travmatik beyin hasarı ve BT kuralları",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "NICE NG232 (2023) + Kanada BT kafa kuralı + BTF 4. baskı",
+ "mainGuideline": "ATLS 11 (2025), bölüm 7 + BTF 4. baskı + ACEP 2023 + NICE NG232",
  "summary": [
-  "Hafif kafa travmasında (GKS 13-15) BT ihtiyacı için Kanada BT kafa kuralı veya NICE ölçütleri.",
-  "Antikoagülan kullananda düşük eşik: NICE'a göre başka risk yoksa bile 8 saat içinde BT.",
-  "Ağır TBH'de sekonder beyin hasarını önle: SpO2 > %94, sistolik ≥ 100-110 mmHg, PaCO2 35-45, normoglisemi, normotermi.",
-  "Herniasyon bulgusunda (anizokori, Cushing, GKS düşüşü) hipertonik salin veya mannitol, kısa süreli hiperventilasyon, nöroşirürji.",
-  "GKS'yi bileşenleriyle yaz (E, V, M)."
+  "**Amaç ikincil beyin hasarını önlemek:** tek bir hipoksi ya da hipotansiyon atağı bile ölümü artırır; ikisi birlikte riski **iki katına** çıkarır.",
+  "**ATLS 11 hedefleri:** SpO2 **≥ %94,** sistolik **≥ 100 mmHg** (15 yaş ve üstü; < 15 yaşta > 70 + 2×yaş), OAB > 80, EtCO2/PaCO2 **35-40/35-45,** Hb > 7, INR ≤ 1,4, trombosit ≥ 75.000, ısı 36-38 °C, glukoz 100-180 mg/dL, Na 135-145.",
+  "TBH'de **izinli hipotansiyon yok.** Kan yoksa izotonik salin; dekstrozlu hipotonik sıvı yok.",
+  "**Kritik nörolojik kötüleşme** (GKS motor düşüşü, yeni pupil asimetrisi ya da yanıtsızlığı, yeni fokal defisit, Cushing): tanı beklemeden **baş 30-45°, sedasyon, %5 NaCl 250 mL ya da %20 mannitol 250 mL, geçici hiperventilasyon (PaCO2/EtCO2 30-35),** acil BT ve nöroşirürji.",
+  "TXA: orta-ağır TBH'de **ilk 3 saatte** 2 g tek doz ya da 1 g + 1 g.",
+  "**Yapma:** rutin steroid, profilaktik hiperventilasyon, planlı (ICP'ye yönelmeyen) hiperozmolar tedavi, furosemid, profilaktik hipotermi."
  ],
  "sections": [
   {
-   "key": "gks",
-   "title": "GKS",
+   "key": "tekbakis",
+   "title": "TBH tek bakışta",
    "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Sınıf:** hafif GKS 13-15, orta 9-12, ağır ≤ 8 (resüsitasyondan sonra, sedasyonsuz).",
+      "**Havayolu:** GKS ≤ 8 entübe; ajitasyon ve kötüleşme de endikasyon; RSİ öncesi pupil, motor ve GKS'yi kaydet.",
+      "**Hedef:** SpO2 ≥ %94, sistolik ≥ 100, PaCO2 35-45, normotermi, normoglisemi, INR ≤ 1,4.",
+      "**BT:** GKS ≤ 12'de her zaman (> %80'inde lezyon); hafif TBH'de ACEP/Kanada ölçütleri.",
+      "**Herniasyon:** hipertonik salin/mannitol + geçici PaCO2 30-35 + nöroşirürji.",
+      "**Antikoagülanı hemen tersine çevir.**"
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme",
+   "minutes": 3,
    "blocks": [
     {
      "type": "calc",
@@ -62,12 +87,12 @@
        "decimals": 0
       }
      ],
-     "note": "Göz: 4 kendiliğinden, 3 sesle, 2 ağrıyla, 1 yok. Sözel: 5 oryante, 4 konfüze, 3 uygunsuz kelimeler, 2 anlamsız sesler, 1 yok. Motor: 6 emre uyar, 5 ağrıyı lokalize eder, 4 çeker, 3 anormal fleksiyon, 2 ekstansiyon, 1 yok."
+     "note": "Göz: 4 kendiliğinden, 3 sese, 2 basıya, 1 yok. Sözel: 5 oryante, 4 konfüze konuşma, 3 kelimeler, 2 sesler, 1 yok. Motor: 6 emre uyar, 5 lokalize eder, 4 normal fleksiyon (çekme), 3 anormal fleksiyon, 2 ekstansiyon, 1 yok. Test edilemeyen bileşen NT (ör. entübe: V-NT) yazılır."
     },
     {
      "type": "table",
      "headers": [
-      "Ağırlık",
+      "TBH sınıfı",
       "GKS"
      ],
      "rows": [
@@ -85,16 +110,89 @@
       ]
      ],
      "refs": [
-      "btf4"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "GKS önce **kendiliğinden** davranış, sonra sözel uyaran, yanıt yoksa **bası** (parmak ucu, supraorbital, trapez) ile değerlendirilir; her bileşende en iyi yanıt alınır.",
+      "Ağırlık **resüsitasyon sonrası, sedasyon ve paralizi olmadan** belirlenir. GKS'nin **motor** bileşeni uzun dönem sonuçla en ilişkili olandır.",
+      "Pupil: tek taraflı dilatasyon aynı taraf herniasyon; iki taraflı orta boy (4-5 mm) ışığa yanıtsız pupil orta beyin hasarı; iki taraflı fiks dilate pupil kötü prognoz.",
+      "Öykü: yaralanma saati, sahadaki GKS ve pupiller, **antikoagülan/antiagregan.** Bilinç kaybı → uyanıklık (**lüsid aralık**) → yeniden bilinç kaybı epidural hematomun büyümesiyle ilişkili.",
+      "Entübasyon gerekiyorsa RSİ öncesinde pupil, kaba motor-duysal muayene ve GKS'yi hızla kaydet."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
    "key": "bt",
-   "title": "BT kuralları",
-   "minutes": 3,
+   "title": "Görüntüleme ve BT kuralları",
+   "minutes": 4,
    "blocks": [
+    {
+     "type": "p",
+     "text": "Tercih edilen tetkik **kontrastsız beyin BT.** GKS ≤ 12 tek başına BT endikasyonudur. Yüksek enerjili mekanizmada ya da GKS ≤ 12'de, varsa **tüm vücut BT.** Nakil gerekiyorsa görüntüleme için nakil geciktirilmez.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bilinç kaybı ya da travma sonrası amnezi VARSA (> 16 yaş): BT",
+      "Bilinç kaybı ya da amnezi YOKSA: BT düşün"
+     ],
+     "rows": [
+      [
+       "GKS < 15",
+       "GKS ≤ 15 ve aşağıdakilerden biri"
+      ],
+      [
+       "Yaş > 60",
+       "Yaş > 65"
+      ],
+      [
+       "Klavikula üstünde travma bulgusu",
+       "Koagülopati (supraterapötik INR, trombositopeni)"
+      ],
+      [
+       "Koagülopati, antikoagülan",
+       "Fokal nörolojik defisit"
+      ],
+      [
+       "Baş ağrısı",
+       "Şiddetli baş ağrısı"
+      ],
+      [
+       "Kusma",
+       "Kusma"
+      ],
+      [
+       "İlaç ya da alkol intoksikasyonu",
+       "Kafa tabanı kırığı bulguları"
+      ],
+      [
+       "Kısa süreli bellek kusuru",
+       "Araçtan fırlama, araç çarpan yaya"
+      ],
+      [
+       "Travma sonrası nöbet",
+       "5 basamaktan ya da > 1 m'den düşme"
+      ],
+      [
+       "Fokal nörolojik defisit",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "acepmtbi23"
+     ]
+    },
     {
      "type": "calc",
      "id": "cchr",
@@ -180,30 +278,374 @@
     },
     {
      "type": "p",
-     "text": "NICE: bilinç kaybı/amnezi + (≥ 65 yaş, kanama bozukluğu, tehlikeli mekanizma, > 30 dk retrograd amnezi) ise 8 saat içinde BT. Antikoagülan kullananda başka ölçüt olmasa da 8 saat içinde BT [T].",
+     "text": "NICE: bilinç kaybı/amnezi + (≥ 65 yaş, kanama bozukluğu, tehlikeli mekanizma, > 30 dk retrograd amnezi) varsa 8 saat içinde BT. Antikoagülan kullananda başka ölçüt olmasa da 8 saat içinde BT. GFAP, UCH-L1 ve S100B gibi beyin biyobelirteçleri seçilmiş hastada BT kararı için araştırılıyor.",
      "refs": [
-      "niceng232"
+      "niceng232",
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "BT'de ne ararsın",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Lezyon",
+        "BT görünümü"
+       ],
+       "rows": [
+        [
+         "Epidural hematom",
+         "Bikonveks (mercek), hiperdens, **sütürleri geçmez**"
+        ],
+        [
+         "Subdural hematom",
+         "Hilal (konkav), hiperdens, **sütürleri geçer**"
+        ],
+        [
+         "Kontüzyon",
+         "Düzensiz hiperdens odaklar; saatler içinde büyüyebilir"
+        ],
+        [
+         "Travmatik SAK",
+         "Sulkuslarda kan (anevrizmal SAK'ta bazal sisternler)"
+        ],
+        [
+         "Diffüz aksonal hasar",
+         "Subkortikal beyaz cevherde peteşiyal hiperdensiteler; MR daha duyarlı"
+        ],
+        [
+         "Pnömosefali",
+         "Siyah hava; açık kırık, kraniyofasiyal ve sinüs yaralanması"
+        ],
+        [
+         "**KİBAS bulguları**",
+         "Bazal sisternlerin silinmesi (duyarlılık %86), **> 5 mm orta hat kayması** (%81), gri-beyaz cevher ayrımının kaybı"
+        ]
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Künt serebrovasküler yaralanma (BCVI) taraması",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Klasik tarama ölçütleri yaralanmaların yaklaşık **%20'sini** kaçırır. ATLS 11: mekanizma nedeniyle kafa ya da servikal BT çekilen her önemli yaralanmada **boyun BT anjiyografi** önerilir.",
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Saçlı deri soyulma yaralanması; GKS < 6 ağır TBH; göğüs yaralanmalı TBH",
+        "Görüntülemeyle açıklanmayan nörolojik bulgu; fokal defisit (TİA, hemiparezi, vertebrobaziler belirti, Horner)",
+        "BT/MR'de iskemi ya da damar alanında ödem",
+        "Karotis kanalı ya da petröz kemiği tutan kafa tabanı kırığı; sinüs ya da orbitayı tutan karmaşık kırık; Le Fort II-III; mandibula kırığı",
+        "**Servikal omurga kırığı**",
+        "Boyun, burun ya da ağızdan arteriyel kanama; boyunda yumuşak doku yaralanması (emniyet kemeri izi, asılma, hematom), krepitasyon",
+        "Anoksik beyin hasarlı asılma; çamaşır ipi tipi yaralanma",
+        "< 50 yaşta servikal üfürüm; üst kaburga kırıkları; torasik damar yaralanmaları; künt kalp rüptürü"
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Boyun BT anjiyo"
+    },
+    {
+     "type": "p",
+     "text": "USG ile **optik sinir kılıf çapı** yatak başında KİBAS hakkında fikir verir; eşik konusunda uzlaşı yok.",
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
-   "key": "agir",
-   "title": "Ağır TBH yönetimi",
+   "key": "tedavi",
+   "title": "Tedavi: ikincil hasarı önle",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Parametre",
+      "ATLS 11 hedefi"
+     ],
+     "rows": [
+      [
+       "Sistolik basınç",
+       "**≥ 100 mmHg** (≥ 15 yaş); < 15 yaş: > 70 + 2×yaş"
+      ],
+      [
+       "OAB",
+       "> 80 mmHg"
+      ],
+      [
+       "SpO2 / PaO2",
+       "≥ %94 / 80-100 mmHg"
+      ],
+      [
+       "PaCO2 / EtCO2",
+       "35-45 / 35-40 mmHg"
+      ],
+      [
+       "Isı",
+       "36-38 °C"
+      ],
+      [
+       "Glukoz",
+       "100-180 mg/dL"
+      ],
+      [
+       "Hemoglobin",
+       "> 7 g/dL"
+      ],
+      [
+       "INR / trombosit",
+       "≤ 1,4 / ≥ 75.000"
+      ],
+      [
+       "Sodyum / ozmolalite",
+       "135-145 mEq/L / ≤ 320 mOsm"
+      ],
+      [
+       "pH",
+       "7,35-7,45"
+      ],
+      [
+       "Serebral perfüzyon basıncı / KİB (izleniyorsa)",
+       "60-70 / < 22 mmHg; PbtO2 ≥ 15 mmHg"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Havayolu ve solunum",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**GKS ≤ 8: entübasyon.** Ajitasyon, kötüleşen nörolojik durum, C5 üstü spinal kord yaralanması ya da dirençli hipoksemi de endikasyondur.",
+        "Manuel hat içi stabilizasyon; boyunluğun önü gevşetilir ya da çıkarılır. En deneyimli kişi entübe eder; başarısızlıkta cerrahi havayolu.",
+        "Kafa tabanı kırığı, orta yüz yaralanması ya da nazofarenks hasarı bulgusunda **nazofaringeal havayolu konmaz.**",
+        "Hastane öncesi GKS < 9'da deneyimli ekip entübe edebilir; yerel kurala göre hastaneye ertelenebilir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "GKS ≤ 8"
+    },
+    {
+     "type": "fold",
+     "title": "Dolaşım",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Orta-ağır TBH ve spinal kord yaralanmasında **izinli hipotansiyon uygulanmaz.**",
+        "Kan ürünleri tercih edilir; yoksa izotonik salin güvenlidir. Bir çalışmada dengeli kristaloidle taburculuk durumu daha kötüydü.",
+        "Dekstrozlu hipotonik sıvılar beyin ödemini artırır: verme. Hastane öncesi hipertonik salin salinden üstün değil.",
+        "Sıvı ve kana rağmen hipotansiyon sürerse vazopresör (fenilefrin, noradrenalin).",
+        "Antikoagülan ve antiagregan etkisini hızla tersine çevir (bkz. C: Dolaşım). Koagülopati politravmanın %25-30'unda; beyin lezyonlarının yaklaşık üçte biri ilk saatlerde büyür. Antiagregan alan, trombositi normal TBH'de rutin trombosit tartışmalı; nöroşirürji yapılacaksa trombosit ver.",
+        "**TXA:** orta-ağır TBH, ilk 3 saat: 2 g tek doz ya da 1 g 10 dk + 1 g 8 saat. Hafif TBH'de kafa içi kanama varsa ya da iki pupili reaktif ağır TBH'de yararı belirsiz."
+       ],
+       "refs": [
+        "atls11",
+        "crash3"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hipotansiyon yok"
+    },
+    {
+     "type": "fold",
+     "title": "Analjezi ve sedasyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yeterli analjezi-sedasyon O2 tüketimini, beyin kan akımını ve KİB'i azaltır, ventilatör uyumunu artırır.",
+        "Kısa etkili ajanlar (propofol, fentanil) sık nörolojik muayeneye izin verir; propofol hipotansiyon yapar.",
+        "Ketaminin KİB'e olumsuz etkisi yok; RSİ için güvenilir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kısa etkili"
+    },
+    {
+     "type": "fold",
+     "title": "Kritik nörolojik kötüleşme ve basamaklı tedavi",
+     "blocks": [
+      {
+       "type": "callout",
+       "kind": "def",
+       "title": "Kritik nörolojik kötüleşme",
+       "items": [
+        "GKS motor skorunda kendiliğinden düşüş",
+        "Yeni pupil yanıtsızlığı ya da asimetrisi; iki taraflı dilate pupil",
+        "Yeni fokal motor defisit",
+        "Cushing üçlüsü: nabız basıncı genişlemesi, bradikardi, düzensiz solunum"
+       ],
+       "refs": [
+        "atls11"
+       ],
+       "tone": "kirmizi",
+       "tag": "Acil"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Entübe değilse entübe et, kontrollü ventilasyon.",
+        "**Baş 30-45°,** boyun nötral (instabil omurgada ters Trendelenburg). Boyunluk ve tüp bağı juguler venleri sıkmasın.",
+        "**Geçici hiperventilasyon:** PaCO2/EtCO2 **30-35 mmHg** (yalnız köprü tedavi; uzun süreli iskemi yapar).",
+        "Analjezi ve sedasyonu optimize et.",
+        "**Hiperozmolar bolus:** %5 NaCl 250 mL ya da %20 mannitol 250 mL.",
+        "Normotermi (36-37,4 °C).",
+        "Acil BT ve kitle boşaltımı ya da dekompresif kraniyektomi için nöroşirürji."
+       ],
+       "ordered": true,
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Hiperozmolar ajan",
+        "Doz (ATLS 11)",
+        "Not"
+       ],
+       "rows": [
+        [
+         "Mannitol %20",
+         "1 g/kg (5 mL/kg) 5-15 dk'da",
+         "KİB 1-5 dk'da düşer, tepe 20-60 dk; 4-6 saatte tekrarlanabilir; ozmotik diürezle hipotansiyon"
+        ],
+        [
+         "%5 NaCl",
+         "2,5-5 mL/kg 5-20 dk'da (çocuk 2-5 mL/kg 10-20 dk)",
+         "İdeal santral; acilde periferik güvenli"
+        ],
+        [
+         "%7,5 NaCl",
+         "1,5-2,5 mL/kg 5-20 dk'da",
+         ""
+        ],
+        [
+         "%23,4 NaCl",
+         "30 mL 10-20 dk'da (çocuk 0,5 mL/kg, en fazla 30 mL)",
+         "Ekstravazasyonu izle"
+        ]
+       ],
+       "refs": [
+        "atls11"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Hipertonik salin ile mannitol arasında nörolojik sonuç farkı gösterilmemiş. **Na > 160 mEq/L ya da ozmolalite > 320 mOsm** ise ek doz etkisizdir.",
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Tanı beklemeden tedavi"
+    }
+   ]
+  },
+  {
+   "key": "cerrahi",
+   "title": "Cerrahi endikasyonlar ve diğer önlemler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Lezyon",
+      "Cerrahi düşündüren (ATLS 11)"
+     ],
+     "rows": [
+      [
+       "Akut subdural hematom",
+       "**> 10 mm kalınlık** ya da **> 5 mm orta hat kayması;** herhangi bir boyutta ama GKS'de ≥ 2 puan düşüş ya da asimetrik/yanıtsız pupil"
+      ],
+      [
+       "Akut epidural hematom",
+       "**> 25 mL hacim, > 15 mm kalınlık,** > 5 mm orta hat kayması ya da GKS ≤ 8"
+      ],
+      [
+       "Kontüzyon",
+       "GKS ≤ 8 ve > 5 mm orta hat kayması ya da herniasyon"
+      ],
+      [
+       "Serebellar kanama",
+       "> 3 cm çap, kitle etkisi, beyin sapı basısı ya da hidrosefali"
+      ],
+      [
+       "Çökme kırığı",
+       "Çökme kafatası kalınlığından fazla ya da kontamine yara; perioperatif antibiyotik"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**KİB monitörü:** resüsitasyon sonrası GKS 3-8 ve anormal BT.",
+      "**Dekompresif kraniyektomi:** medikal tedaviye dirençli KİB artışında kurtarıcı; RESCUEicp'de 100 hastada 21 ek sağkalan (üçte biri evin dışında bağımsız, üçte biri evde bağımsız, üçte biri bağımlı).",
+      "**Nöbet profilaksisi:** ağır (GKS ≤ 8) ve penetran TBH'de. Orta TBH'de çökme kırığı, SDH, kortikal kontüzyon, EDH, intraserebral hematom ya da ilk 24 saatte nöbet varsa. **GKS 14-15, izole tSAK, izole İVK, GKS ≥ 13 izole SDH'de önerilmez.** Levetirasetam (10-20 mg/kg günde 2 kez) ya da fenitoin; **valproat kullanılmaz;** 7 günde kesilir.",
+      "**VTE:** girişe aralıklı pnömatik kompresyon; kontrol BT stabil ve cerrahi olasılığı düşükse 24-48 saatte DMAH.",
+      "**Elektrolit:** hiponatremiden kaçın; Dİ ve SIADH/serebral tuz kaybı. Enteral beslenme 24-72 saatte.",
+      "**Yapma:** ilk 24 saatte profilaktik PaCO2 < 30, planlı hiperozmolar tedavi, furosemid, **rutin steroid,** profilaktik hipotermi, burst supresyon için yüksek doz propofol, rutin SPB > 90. Antibiyotik yalnız penetran yaralanma ya da kirli açık yarada; pnömosefali veya BOS kaçağında profilaksi yok."
+     ],
+     "refs": [
+      "atls11",
+      "rescueicp",
+      "btf4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel gruplar ve penetran yaralanma",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "Havayolu: GKS ≤ 8 veya korumasız havayolu; entübasyonda hipotansiyon ve hipoksiden kaçın.",
-      "BTF: sistolik ≥ 100 mmHg (50-69 yaş), ≥ 110 mmHg (15-49 ve > 70 yaş).",
-      "Herniasyon: %3 NaCl 250 mL (veya %23,4 30 mL santral) ya da mannitol 0,25-1 g/kg; geçici hiperventilasyon (PaCO2 30-35).",
-      "Baş 30°, boyun düz, servikal yaka sıkmasın.",
-      "Antikoagülanı geri döndür; trombosit ve fibrinojeni düzelt.",
-      "Erken nöbet profilaksisi: levetirasetam veya fenitoin 7 gün (ağır TBH)."
+      "**Çocuk:** 0-4 yaşta TBH'nin en sık nedeni darp: yüksek enerjili öykü yoksa istismarı düşün. Asemptomatik epidural hematom ve bebekte çökme kırığı ameliyatsız izlenebilir. Ayrıntı: Pediatri bölümündeki PECARN konusu.",
+      "**Yaşlı (> 74 yaş):** mortalite iki katından fazla; basit düşme bile ciddi TBH yapabilir; antikoagülan yaygın; BT eşiği düşük. Yaş tek başına tedavi yoğunluğunu belirlemez.",
+      "**Penetran:** yara küçük ve muayene normal olsa bile **BT.** Yaralar temizlenip kapatılır; kısa süreli geniş spektrumlu antibiyotik önerilir. İki hemisferi ventrikül/bazal ganglion düzeyinde geçen, beyin sapını ya da arka çukuru tutan yaralanmaların prognozu çok kötü. Damar yaralanması şüphesinde BT anjiyo (geç psödoanevrizma).",
+      "**Uzak ve kaynak kısıtlı ortam:** nakil için BT beklenmez. Nöroşirürji makul sürede yoksa ve GKS < 8 + orta hat kaydıran ekstra-aksiyel hematom + anizokori varsa **burr-hole** düşünülebilir (tercihen nöroşirürjinin uzaktan yönlendirmesiyle)."
      ],
      "refs": [
-      "btf4"
+      "atls11"
      ]
     }
    ]
@@ -216,12 +658,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kanada BT kafa kuralı, hafif kafa travmalı hastalarda nöroşirürjik girişim gerektiren yaralanmalar için %100'e yakın duyarlılık gösterdi ve BT kullanımını belirgin azalttı."
+     "text": "ATLS 11, hafif TBH'de BT kararını ACEP 2023 klinik politikasına dayandırıyor: bu politika Kanada BT kafa kuralı, New Orleans ölçütleri ve NEXUS-II'yi birlikte değerlendirdi."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Tek bir hipotansiyon atağı (sistolik < 90) ağır TBH'de mortaliteyi yaklaşık iki katına çıkarır."
+     "text": "RESCUEicp: dekompresif kraniyektomi ölümü azalttı ama sağkalanların önemli bir kısmı bağımlı kaldı. Ailelerle hedefleri konuşmanın önemi buradan gelir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Valproat, fenitoine göre erken travma sonrası nöbet profilaksisinde daha yüksek ölümle ilişkili bulunduğu için ATLS 11'de açıkça 'kullanılmaz' deniyor."
     }
    ]
   },
@@ -234,10 +681,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "GKS ≤ 8 = ağır, entübe.",
-      "Hipoksi ve hipotansiyon = sekonder hasar.",
-      "Antikoagülan + kafa travması = BT.",
-      "Herniasyon: hipertonik salin/mannitol + PaCO2 30-35 kısa süre."
+      "Hipoksi + hipotansiyon = ölüm × 2.",
+      "Sistolik ≥ 100, SpO2 ≥ 94.",
+      "GKS ≤ 8: entübe.",
+      "Herniasyon: baş yukarı, %5 NaCl ya da mannitol 250 mL, PaCO2 30-35.",
+      "INR ≤ 1,4.",
+      "Steroid yok."
      ]
     }
    ]
@@ -251,10 +700,12 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Epidural hematom: bikonveks, orta meningeal arter, lusid aralık.",
-      "Subdural hematom: hilal şeklinde, köprü venler, yaşlı ve alkolik.",
-      "Cushing üçlüsü: hipertansiyon, bradikardi, düzensiz solunum.",
-      "Unkal herniasyon: aynı taraf pupil dilatasyonu, karşı taraf hemiparezi."
+      "Epidural hematom: bikonveks, sütürleri geçmez, lüsid aralık.",
+      "Subdural hematom: hilal şekilli, sütürleri geçer, köprü venler.",
+      "Cushing üçlüsü: nabız basıncı genişlemesi (hipertansiyon), bradikardi, düzensiz solunum.",
+      "Unkal herniasyon: aynı taraf pupil dilatasyonu, karşı taraf hemiparezi.",
+      "Akut SDH'de cerrahi: > 10 mm ya da > 5 mm kayma; EDH'de > 25 mL, > 15 mm.",
+      "Nöbet profilaksisi 7 gün; valproat yok."
      ]
     }
    ]
@@ -268,9 +719,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Taburcu edilen hafif kafa travmalı hastaya yazılı uyarı ver ve yanında 24 saat bir yetişkin kalmasını öner.",
-      "Yaşlıda geç subdural hematom olabilir; antikoagülan kullananda tekrar BT kararı kurum protokolüne göre [T].",
-      "Sarhoş hastada GKS düşüklüğünü alkole bağlama; BT çek."
+      "Entübasyondan önce GKS'yi bileşenleriyle (E-V-M) ve pupilleri yaz; ilaçtan sonra muayene kaybolur.",
+      "Herniasyon belirtisinde hipertonik saline 'BT çıksın' diye bekleme; ver ve BT'ye öyle git.",
+      "Taburcu edilen hafif TBH'li hastaya yazılı uyarı ver ve 24 saat yanında bir yetişkin kalmasını öner.",
+      "Sarhoş hastada GKS düşüklüğünü alkole bağlama; BT çek ve yeniden değerlendir."
      ]
     }
    ]
@@ -283,14 +735,34 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "68 yaşında erkek, merdivenden düştü, birkaç saniye bilinç kaybı. GKS 15, kusma yok, antikoagülan kullanmıyor.",
-     "question": "Kanada kuralına göre BT gerekir mi?",
-     "answer": "Evet: yaş ≥ 65 yüksek risk ölçütüdür. BT çek."
+     "text": "Motosiklet kazası, GKS 7 (E1 V2 M4), sağ pupil 6 mm yanıtsız, KB 168/60, nabız 52, düzensiz solunum.",
+     "question": "Ne yaparsın?",
+     "answer": "Kritik nörolojik kötüleşme ve herniasyon (Cushing). xABCDE; manuel hat içi stabilizasyonla RSİ (hipotansiyon ve hipoksiden kaçın), baş 30°, %5 NaCl 250 mL ya da %20 mannitol 250 mL, geçici hiperventilasyon (EtCO2 30-35), sedasyon, normotermi, TXA (ilk 3 saatte). Acil BT ve nöroşirürji; olanak yoksa nakil."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "acepmtbi23",
+   "title": "Clinical Policy: Critical issues in the management of adult patients presenting to the emergency department with mild traumatic brain injury",
+   "authors": "Valente JH, et al. (ACEP)",
+   "journal": "Ann Emerg Med. 2023;81(5):e63-e105",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37085214/"
+  },
   {
    "id": "niceng232",
    "title": "Head injury: assessment and early management (NG232)",
@@ -330,6 +802,16 @@
    "type": "rct",
    "license": "open-commercial",
    "url": "https://pubmed.ncbi.nlm.nih.gov/31623894/"
+  },
+  {
+   "id": "rescueicp",
+   "title": "Trial of decompressive craniectomy for traumatic intracranial hypertension (RESCUEicp)",
+   "authors": "Hutchinson PJ, et al.",
+   "journal": "N Engl J Med. 2016;375(12):1119-1130",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27602507/"
   },
   {
    "id": "utd",

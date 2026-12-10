@@ -1,29 +1,206 @@
 {
  "id": "pediatrik-travma",
- "title": "Pediatrik travma",
+ "title": "Çocukta travma",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + PECARN + APLS",
+ "mainGuideline": "ATLS 11 (2025), bölüm 11 + PECARN",
  "summary": [
-  "Çocuk küçük erişkin değildir: hipotansiyon geç ve ani gelir; taşikardi ve kapiller dolum erken uyarır.",
-  "Sıvı: ATLS 10'a göre 20 mL/kg kristaloid bolus, yanıt yoksa erken kan (10-20 mL/kg).",
-  "Kafa travmasında BT kararı için PECARN kuralları (< 2 yaş ve ≥ 2 yaş ayrı).",
-  "Kilo tahmini, ilaç ve ekipman için uzunluğa dayalı bant veya formül.",
-  "İstismar şüphesi: öyküyle uyumsuz yaralanma, TEN-4-FACESp bulguları."
+  "Çocuk küçük erişkin değildir: küçük gövdeye düşen enerji **çoklu yaralanma** yapar; büyük baş **kafa travmasını** sıklaştırır; geniş yüzey alanı **hızlı hipotermi** demektir.",
+  "**Havayolu, yaralı çocukta değiştirilebilir en önemli ölüm nedenidir.** Hipoksi, çocukta arrestin en sık nedenidir.",
+  "Kan hacminin **%30'u** gidene dek sistolik KB normal kalabilir. Erken bulgular: **taşikardi, zayıflayan periferik nabız, nabız basıncı < 20 mmHg, alacalı ve soğuk ekstremite, ağrıya yanıtın küntleşmesi.** Hipotansiyon = **> %45 kayıp,** dekompanse şok.",
+  "Resüsitasyon: **20 mL/kg kristaloid;** kalıcı yanıt yoksa **10 mL/kg ES ya da tam kan.** Kanama düşünülüyor ve kan hazırsa **doğrudan kanla** başla. Sonra 10-20 mL/kg ES + TDP + trombosit (pediatrik MTP).",
+  "Kilo: önce aileye sor, sonra uzunluk bandı, son çare **(2 × yaş) + 10.** Kan hacmi: bebek 80, 1-3 yaş 75, > 3 yaş 70 mL/kg.",
+  "Stabil çocukta katı organ yaralanmasının çoğu **ameliyatsız** izlenir; kontrast kaçağı tek başına embolizasyon nedeni değildir. Radyasyonu azalt: gereksiz ve tekrar BT yok.",
+  "İstismarı her zaman düşün: öyküyle uyumsuz yaralanma, gecikmiş başvuru, yürümeyen çocukta alt ekstremite kırığı, < 24 ayda kafatası ya da kot kırığı."
  ],
  "sections": [
   {
-   "key": "degerlendirme",
-   "title": "Fizyoloji ve kilo",
+   "key": "tekbakis",
+   "title": "Çocuk travması tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**x:** dış kanamayı durdur.",
+      "**A:** çene itme, aspirasyon, %100 O2; oksiput altına değil **gövde altına ped.** En deneyimli kişi entübe eder; **kaflı tüp** (kaf basıncı < 20-25 cmH2O), derinlik **3 × tüp çapı.**",
+      "**B:** tansiyon pnömotoraks en sık acil tehdit; çocuk balon-maske < 30 kg.",
+      "**C:** 20 mL/kg kristaloid → 10 mL/kg kan (ya da doğrudan kan); IO erken.",
+      "**D:** hipoksi ve hipotansiyonu önle; < 4 yaşta sözel GKS uyarlanır.",
+      "**E:** ısıt; aileyi yanında tut."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "fizyoloji",
+   "title": "Vital bulgular ve kan kaybı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yaş",
+      "Kilo (kg)",
+      "Nabız",
+      "Sistolik KB",
+      "Solunum",
+      "İdrar (mL/kg/saat)"
+     ],
+     "rows": [
+      [
+       "Bebek (0-12 ay)",
+       "0-10",
+       "< 160",
+       "> 60",
+       "< 60",
+       "2,0"
+      ],
+      [
+       "1-2 yaş",
+       "10-14",
+       "< 150",
+       "> 70",
+       "< 40",
+       "1,5"
+      ],
+      [
+       "3-5 yaş",
+       "14-18",
+       "< 140",
+       "> 75",
+       "< 35",
+       "1,0"
+      ],
+      [
+       "6-12 yaş",
+       "18-36",
+       "< 120",
+       "> 80",
+       "< 30",
+       "1,0"
+      ],
+      [
+       "≥ 13 yaş",
+       "36-70",
+       "< 100",
+       "> 90",
+       "< 30",
+       "0,5"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sistem",
+      "Hafif (< %30)",
+      "Orta (%30-45)",
+      "Ağır (> %45)"
+     ],
+     "rows": [
+      [
+       "Dolaşım",
+       "Taşikardi, zayıf periferik nabız, sistolik normal (80-90 + 2 × yaş)",
+       "Belirgin taşikardi, zayıf santral nabız, periferik nabız yok, sistolik düşük-normal (70-80 + 2 × yaş), dar nabız basıncı",
+       "Taşikardiden **bradikardiye,** santral nabız çok zayıf ya da yok, **hipotansiyon (< 70 + 2 × yaş)**"
+      ],
+      [
+       "Bilinç",
+       "Kaygılı, huzursuz, konfüze",
+       "Letarjik, ağrıya küt yanıt",
+       "Koma"
+      ],
+      [
+       "Deri",
+       "Soğuk, alacalı, uzamış kapiller dolum",
+       "Siyanotik, belirgin uzamış dolum",
+       "Soluk ve soğuk"
+      ],
+      [
+       "İdrar",
+       "Düşük",
+       "Minimal",
+       "Yok"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ortalama normal sistolik: **90 + 2 × yaş** (en çok 120). Diyastolik sistoliğin yaklaşık üçte ikisi.",
+      "Taşikardi ağrı ve korkudan da olur; tırnak yatağı ve dudak rengi koyu tenli çocukta da işe yarar.",
+      "Bebekte taşikardiden bradikardiye geçiş ani olabilir.",
+      "Hipotansif çocuk kan hacminin yarısına yakınını kaybetmiştir: **arreste yakın** kabul et."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "havayolu",
+   "title": "Havayolu ve solunum",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Büyük oksiput sırtüstü yatışta boynu büker: **omuzdan kalçaya gövde altına ped,** yüz ve gövde sedyeye paralel.",
+      "Büyük dil, sık tonsil hipertrofisi, daha yukarıda ve önde larinks, büyük ve gevşek epiglot (**düz bıçak** yardımcı olabilir). Trakea yenidoğanda ~5 cm: sağ ana bronş entübasyonu ve tüp kayması kolay.",
+      "Orofaringeal havayolu yalnız bilinçsiz çocukta; dil basacağıyla, ters çevirip döndürmeden yerleştir. Kafa tabanı ya da yüz kırığı şüphesinde nazal havayolu yok.",
+      "**Entübasyon endikasyonları:** temel manevralara rağmen açık tutulamayan havayolu, solunum yetmezliği, bilinç değişikliği, ödemle tıkanacak yüz-ağız-boyun yaralanması (özellikle yanık).",
+      "Tüp: uzunluk bandı ya da kart; pratik ölçü burun deliği ya da serçe parmağı çapı. **Kaflı tüp makul** (AHA 2020); yarım numara büyük ve küçüğünü hazırla.",
+      "**Atropin** (0,02 mg/kg, en az doz sınırı yok, en çok 1 mg): bradikardi riski yüksekse, özellikle süksinilkolin alan < 1 yaş ve küçük çocukta düşün.",
+      "İndüksiyon (ATLS 11 şeması): hipovolemide etomidat 0,1 mg/kg ya da midazolam 0,1 mg/kg; normovolemide etomidat 0,3 mg/kg. Kas gevşetici: süksinilkolin < 10 kg 2 mg/kg, > 10 kg 1 mg/kg ya da roküronyum 0,6 mg/kg.",
+      "Apneik oksijenasyon için nazal kanül; en deneyimli kişi. Tüp kordların 2-3 cm altına; kapnografi ile doğrula, akciğer grafisi.",
+      "Nazotrakeal entübasyon çocukta önerilmez. Başarısızlıkta: balon-maske, supraglottik araç, iğne krikotiroidotomi (oksijenlenme sağlar, CO2 birikir). **Cerrahi krikotiroidotomi genellikle ~12 yaştan önce yapılmaz.**",
+      "Entübe çocukta ani kötüleşme **DOPE:** yer değiştirme, tıkanma, pnömotoraks, ekipman."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tidal hacim bebek-küçük çocukta 6-8 mL/kg (gerekirse 10); **< 30 kg'da çocuk balonu** (erişkin balon volü-barotravma yapar).",
+      "Solunum asidozu en sık asit-baz bozukluğu: ventilasyonu düzelt; **bikarbonat verme.**",
+      "İğne dekompresyonu: 3. kotun üstünden midklaviküler ya da 5. aralık midaksiller; çocuğa göre 16-22 G, 2,5-4,5 cm iğne. Göğüs tüpü yeri erişkinle aynı.",
+      "Kot kırığı nadirdir; varsa **çok yüksek enerji.** Esnek göğüs duvarı kırıksız akciğer kontüzyonu yapar. Hareketli mediasten tansiyon pnömotoraksı kolaylaştırır.",
+      "Çoğu göğüs yaralanması düz grafide görülür; BT yalnız anormal mediasten ya da açıklanamayan bulguda. **< 2,7 cm gizli pnömotoraks** büyümüyor ve belirti vermiyorsa girişim gerekmez. Asemptomatik izole pnömomediasten çoğunlukla iyi huyludur."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dolasim",
+   "title": "Dolaşım, damar yolu ve sıvı",
    "minutes": 3,
    "blocks": [
     {
      "type": "calc",
      "id": "cocuk-kilo",
-     "title": "Kilo tahmini ve sıvı (APLS)",
+     "title": "Çocukta kilo, kan hacmi ve resüsitasyon (ATLS 11)",
      "mode": "formula",
      "inputs": [
       {
@@ -31,104 +208,188 @@
        "label": "Yaş",
        "unit": "yıl",
        "default": 4,
-       "min": 1,
-       "max": 12,
+       "min": 0,
+       "max": 14,
        "step": 1
       }
      ],
      "outputs": [
       {
-       "label": "Tahmini kilo",
-       "expr": "yas<=5 ? 2*yas+8 : 3*yas+7",
+       "label": "Tahmini kilo (2 × yaş + 10)",
+       "expr": "2*yas+10",
        "unit": "kg",
        "decimals": 0
       },
       {
-       "label": "Sıvı bolusu 20 mL/kg",
-       "expr": "20*(yas<=5 ? 2*yas+8 : 3*yas+7)",
+       "label": "Tahmini kan hacmi",
+       "expr": "(yas<1 ? 80 : (yas<=3 ? 75 : 70))*(2*yas+10)",
        "unit": "mL",
        "decimals": 0
       },
       {
-       "label": "Kan 10 mL/kg",
-       "expr": "10*(yas<=5 ? 2*yas+8 : 3*yas+7)",
+       "label": "Kristaloid bolusu 20 mL/kg",
+       "expr": "20*(2*yas+10)",
        "unit": "mL",
        "decimals": 0
       },
       {
-       "label": "Alt sınır sistolik KB (70 + 2 × yaş)",
+       "label": "ES ya da tam kan 10 mL/kg",
+       "expr": "10*(2*yas+10)",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "Hipotansiyon eşiği (70 + 2 × yaş)",
        "expr": "70+2*yas",
        "unit": "mmHg",
        "decimals": 0
       }
      ],
-     "note": "APLS formülü (1-5 yaş: 2 × yaş + 8; 6-12 yaş: 3 × yaş + 7). Mümkünse uzunluğa dayalı bant veya gerçek kilo kullan."
+     "note": "Önce aileye kiloyu sor, sonra uzunluk bandı; formül son çaredir. Kan hacmi: bebek 80, 1-3 yaş 75, > 3 yaş 70 mL/kg. Kan hazırsa ve kanama düşünülüyorsa kristaloid yerine doğrudan 10 mL/kg kanla başla."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Damar yolu sırası:** periferik (antekübital, ayak bileğinde safen) → **IO** (bebekte 18 G, küçük çocukta 15 G; tercih **tibia proksimali, tüberositasın altı, anteromedial;** alternatif distal femur) → Seldinger ile femoral ven → cut-down (son çare, genellikle > 10 dk).",
+      "IO kırık ekstremiteye ya da IO denenmiş kemiğe yapılmaz. Komplikasyon: selülit, osteomiyelit, kompartman, kırık.",
+      "Juguler ve subklaviyen yollar çocuk uzmanına bırakılır; boyunluk varken ya da havayolu sorununda kullanılmaz."
+     ],
+     "refs": [
+      "atls11"
+     ]
     },
     {
      "type": "table",
      "headers": [
-      "Yaş",
-      "Nabız",
-      "Sistolik KB alt sınırı",
-      "Solunum"
+      "Yanıt",
+      "Anlamı",
+      "Ne yap"
      ],
      "rows": [
       [
-       "< 1 yaş",
-       "110-160",
-       "> 70",
-       "30-40"
+       "Erken yanıt veren",
+       "Kristaloidle düzelir, kan gerekmez",
+       "İzle"
       ],
       [
-       "1-2 yaş",
-       "100-150",
-       "> 70 + 2 × yaş",
-       "25-35"
+       "Yanıt veren",
+       "Kristaloid + kanla düzelir: kanama durmuş",
+       "İzle, cerrahi değerlendirme"
       ],
       [
-       "2-5 yaş",
-       "95-140",
-       "> 70 + 2 × yaş",
-       "25-30"
+       "Geçici yanıt veren",
+       "Önce düzelir, sonra kötüleşir: **süren kanama**",
+       "Ek kan ürünü, MTP, erken cerrahi"
       ],
       [
-       "5-12 yaş",
-       "80-120",
-       "> 70 + 2 × yaş",
-       "20-25"
-      ],
-      [
-       "> 12 yaş",
-       "60-100",
-       "> 90",
-       "15-20"
+       "Yanıtsız",
+       "Hızlı kanama",
+       "MTP, hemen cerrahi"
       ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hasar kontrol resüsitasyonu çocukta da benimsendi: kısıtlı kristaloid, dengeli oranlarda ES, TDP, trombosit. Kan ürünü olmayan merkezde sevke kadar yavaş kristaloid kabul edilebilir.",
+      "**İdrar hedefi:** bebek 1-2, 1 yaştan ergenliğe 1-1,5, ergen 0,5 mL/kg/saat. IV kontrast idrarı yanlış yükseltir.",
+      "**Isı:** ısıtıcı lamba, sıcak battaniye, oda; sıvı, kan ve solunan gaz ısıtılır.",
+      "**Arrest:** sahada CPR ile ROSC sağlanan çocukların yaklaşık yarısı nörolojik sağlam yaşar. Acile arrestte gelen künt travmada, **> 15 dk CPR** ya da **sabit dilate pupil** varsa sağkalım yok denecek kadar azdır; uzun resüsitasyon yarar sağlamaz. Morarma (livor) ya da rigor görülünce dur."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
   },
   {
-   "key": "pecarn",
-   "title": "PECARN kafa travması kuralı",
+   "key": "karin",
+   "title": "Karın",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Emniyet kemeri izi + lomber kırık (Chance), serbest sıvı ya da süren taşikardi = **içi boş organ yaralanması aksi kanıtlanana dek.**",
+      "Muayeneyi sakin ortamda, aile yanında, derin ve ağrılı palpasyon yapmadan; ağlayan çocuk hava yutar: **orogastrik tüp** (bebek ve kafa tabanı kırığı şüphesinde nazal değil).",
+      "**BT:** stabil ya da sıvıya kalıcı yanıt veren çocukta IV kontrastlı; oral kontrast nadiren. Sevk edilecekse **sevk öncesi BT çekme;** varışta tekrarlama. Yalnız gerekli bölge, en düşük doz.",
+      "**FAST** tekrarlanabilir ve radyasyonsuzdur ama **parankim içi yaralanmayı göremez** (katı organ yaralanmasının üçte biri). Negatif FAST karın yaralanmasını dışlamaz; stabil çocukta az sıvı varsa BT.",
+      "**Ameliyatsız izlem:** stabil çocukta sıvı miktarı, derece ya da kontrast kaçağı laparotomi gerektirmez; cerrah yönetir, çocuk yoğun bakımı olan merkezde. **Kontrast kaçağı tek başına anjiyoembolizasyon nedeni değildir** (erişkinden farklı); yalnız instabilite ya da süren kanamada.",
+      "Çocukta daha sık: gidon yaralanması (pankreas, duodenum), Treitz yakınında ince barsak perforasyonu, mezenter yırtığı, **mesane rüptürü** (sığ pelvis), perine yaralanmasında periton içi hasar."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kafa",
+   "title": "Kafa ve omurga",
    "minutes": 3,
    "blocks": [
     {
+     "type": "list",
+     "items": [
+      "Hipoksi ve hipotansiyon beyin hasarını katlar; tek başına en kötü etken **hipovolemiye bağlı hipotansiyon.** Hipotansiyonu yalnız kafa travmasına bağlama (istisna: bebekte subgaleal, epidural ya da ventrikül içi kanama).",
+      "Açık fontanelli bebek kitleyi geç belli eder; **bombeli fontanel ya da sütür ayrılması** ağır yaralanma: erken beyin cerrahisi.",
+      "Kusma ve amnezi sık ve tek başına KİBAS demek değil; **süren ya da sıklaşan kusma** BT gerektirir. Erken (darbe) nöbet sık ve kendini sınırlar; ama her nöbete BT.",
+      "Kitle lezyonu az, beyin şişmesi sık. GKS ≤ 8, motor 1-2, büyük resüsitasyon ya da acil cerrahi gerektiren eşlik eden yaralanma, BT'de kanama ya da herniasyon = **KİB monitörü için erken beyin cerrahisi.**",
+      "Tedavide %3 hipertonik salin ve mannitol; nöbette levetirasetam ya da fenitoin; dozlar kiloya göre."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
      "type": "table",
      "headers": [
-      "< 2 yaş",
+      "Sözel yanıt (< 4 yaş)",
+      "V puanı"
+     ],
+     "rows": [
+      [
+       "Uygun sözcük ya da sosyal gülümseme, göz takibi",
+       "5"
+      ],
+      [
+       "Ağlıyor ama avutulabiliyor",
+       "4"
+      ],
+      [
+       "Sürekli huzursuz",
+       "3"
+      ],
+      [
+       "Huzursuz, ajite",
+       "2"
+      ],
+      [
+       "Yanıt yok",
+       "1"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "PECARN kafa kuralı: < 2 yaş",
       "≥ 2 yaş"
      ],
      "rows": [
       [
-       "GKS < 15, bilinç değişikliği veya palpabl kafatası kırığı → BT",
-       "GKS < 15, bilinç değişikliği veya kafa tabanı kırığı bulgusu → BT"
+       "GKS < 15, bilinç değişikliği ya da ele gelen kafatası kırığı → BT",
+       "GKS < 15, bilinç değişikliği ya da kafa tabanı kırığı bulgusu → BT"
       ],
       [
-       "Oksipital/paryetal/temporal hematom, ≥ 5 sn bilinç kaybı, ağır mekanizma, ebeveyne göre normal değil → gözlem veya BT",
-       "Bilinç kaybı öyküsü, kusma, ağır mekanizma, şiddetli baş ağrısı → gözlem veya BT"
+       "Oksipital, paryetal ya da temporal hematom, ≥ 5 sn bilinç kaybı, ağır mekanizma, ebeveyne göre normal değil → gözlem ya da BT",
+       "Bilinç kaybı öyküsü, kusma, ağır mekanizma, şiddetli baş ağrısı → gözlem ya da BT"
       ],
       [
        "Hiçbiri yok → BT gerekmez (risk < %0,02)",
@@ -145,23 +406,89 @@
      "refs": [
       "pecarn"
      ]
+    },
+    {
+     "type": "fold",
+     "title": "Çocukta omurga",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Spinal kord yaralanmalarının yalnız %5'i çocukta. Büyük baş ve gevşek bağlar: yaralanma daha çok **oksiput-C3** arasında.",
+        "**Radyolojik bulgusuz kord yaralanması** çocukta daha sık: kord yaralanması olan çocukların üçte ikisine kadarında servikal grafi normal olabilir. Klinik şüphede normal grafi yaralanmayı dışlamaz: hareketi kısıtla, danış.",
+        "**Psödosubluksasyon:** < 7 yaşta ~%40'ta C2'nin C3 üzerinde öne kayması. Omuzdan kalçaya (başa değil) ~2,5 cm ped koyup tekrarla; gerçek subluksasyon düzelmez.",
+        "Dens-C1 ön ark aralığı küçük çocukta erişkin sınırını sık aşar; büyüme merkezleri (dens tabanı sinkondrozu, apikal epifiz, spinöz çıkıntı) kırığa benzer.",
+        "**İlk görüntüleme düz grafi;** BT ve MR rutin tarama değil. BT/MR: grafi yetersiz ya da anormal, nörolojik bulgu, kafa travmalı çocuk. BT bağ yaralanmasını kaçırabilir.",
+        "Küçük çocukta servikal görüntüleme kararı için PECARN servikal omurga kuralı (2024) kullanılabilir: bilinç değişikliği, anormal havayolu-solunum-dolaşım, fokal nörolojik bulgu, boyun ağrısı, tortikolis, ciddi gövde yaralanması, yüksek riskli araç kazası, suya dalma gibi bulgular riski artırır [T]."
+       ],
+       "refs": [
+        "atls11",
+        "pecarncs"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Grafi normal diye güvenme"
+    }
+   ]
+  },
+  {
+   "key": "iskelet",
+   "title": "Çocuk iskeleti",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Fizis** (büyüme plağı) kemiğin en zayıf yeridir: Salter-Harris sınıflaması. **Tip V (ezilme)** grafide zor görülür, prognozu en kötü.",
+      "Yeşil ağaç, torus (buckle) kırık ve plastik deformasyon çocuğa özgü.",
+      "**Suprakondiler** (dirsek ve diz) kırıkta damar yaralanması, kompartman ve fizis riski yüksek.",
+      "Kalın periost nedeniyle pelvis kanaması erişkinden az; ama açık kitap pelvis + şok = kuşak, resüsitasyon, çocuk travma merkezi. Esnek pelviste hafif kayma bile yüksek enerji: kafa ve karın yaralanması ara.",
+      "**Kapalı femur kırığı çocukta hemodinamiyi bozacak kadar kanamaz:** instabilitede başka kaynak (çoğunlukla karın) ara.",
+      "Damar bozulması varsa ve ortopedi yoksa, analjezi ve sedasyonla **tek bir kapalı redüksiyon denemesi,** sonra atel ve sevk. Kalça çıkığını **6 saatten önce** yerine koy (avasküler nekroz).",
+      "Farklı iyileşme evrelerinde kırıklar ve yürümeyen çocukta alt ekstremite kırığı istismarı düşündürür."
+     ],
+     "refs": [
+      "atls11"
+     ]
     }
    ]
   },
   {
    "key": "istismar",
-   "title": "İstismar şüphesi",
+   "title": "Çocuk istismarı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Öykü kuşkuları:** öyküyle yaralanma ağırlığı uyumsuz (yataktan düşüp bilinç kaybı, yürümeyen bebekte femur kırığı); gecikmiş başvuru; tekrarlayan travma başvuruları; bakım verenlerin öyküsü farklı ya da değişiyor; hastane değiştirme; aile önerilere uymuyor; mekanizma gelişim düzeyine uymuyor.",
+      "**Muayene kuşkuları:** farklı renklerde çoklu ekimoz; eski skar ya da iyileşmiş kırık; ağız çevresi, genital ya da perianal yaralanma; **< 3 yaşta uzun kemik kırığı;** büyük künt travma olmadan iç organ rüptürü; taze kafatası kırığı olmadan çoklu subdural hematom; **retina kanaması;** ısırık, sigara yanığı, ip izi; keskin sınırlı 2-3. derece yanık; **< 24 ayda kafatası ya da kot kırığı.**",
+      "**TEN-4-FACESp:** < 4 yaşta gövde, kulak, boyun; frenulum, çene açısı, yanak, göz kapağı, subkonjonktiva ekimozu; < 4 ayda herhangi bir ekimoz; desenli yara. Ayrıntı: Çocuk istismarı konusu.",
+      "Şüphe bile bildirim yükümlülüğü doğurur; ölen istismar kurbanlarının üçte biri daha önce istismara uğramıştır. Türkiye'de sağlık çalışanı için adli bildirim zorunludur [T]."
+     ],
+     "refs": [
+      "atls11",
+      "ten4"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekip",
+   "title": "Ekip ve hazırlık",
    "minutes": 1,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "**TEN-4-FACESp:** 4 yaş altında gövde (torso), kulak, boyun ekimozu; 4 aydan küçükte herhangi bir ekimoz; frenulum, açı (çene), yanak, göz kapağı, subkonjonktival ekimoz; desenli yara.",
-      "Öyküyle uyumsuz, gelişim düzeyine uymayan yaralanma, gecikmiş başvuru, farklı evrede kırıklar.",
-      "Şüphede sosyal hizmet ve adli bildirim yükümlülüğü (Türkiye'de yasal bildirim zorunluluğu) [T]."
+      "Çoğu çocuk önce çocuk uzmanlığı sınırlı bir merkeze gelir. Erişkin ekip için: deneyimli lider, ileri çocuk havayolu becerisine erişim, IO, kiloya göre ilaç ve **tüm boyutlarda ekipman** (uzunluk bandı), erken çocuk cerrahisi.",
+      "Aile resüsitasyonda yanında olabilir; travma bilgili bakım.",
+      "Kötü sonuçlu çocuk vakasından sonra ekip bilgilendirme toplantısı (debriefing) ve ruh sağlığı desteği.",
+      "Çocuk yaralanmalarının **%80'e kadarı** önlenebilir."
      ],
      "refs": [
-      "atls10"
+      "atls11"
      ]
     }
    ]
@@ -174,12 +501,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Çocukların göğüs duvarı esnek olduğu için kot kırığı olmadan ciddi akciğer kontüzyonu gelişebilir; çocukta kot kırığı varsa yüksek enerjili travma veya istismar düşün."
+     "text": "ATLS 11, çocukta kaflı tüpü 'makul' kabul ediyor: doğru boyut ve < 20-25 cmH2O kaf basıncıyla subglottik darlık riski artmıyor, kapnografi daha doğru, tüp değişimi daha az."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Çocukta hipotansiyon kan hacminin %30-45'i kaybedildiğinde ortaya çıkar; bu nedenle hipotansif çocuk 'arreste yakın' kabul edilir."
+     "text": "Krikoid kıkırdağın 'huni' şeklinde olduğu öğretisi yeni çalışmalarla sorgulandı: bebekte eliptik, erişkinde yuvarlak."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çocuklukta BT çekilen her 1000 hastadan birinde ölümcül kanser gelişebileceği öngörülüyor; bu yüzden sevk öncesi BT önerilmiyor."
     }
    ]
   },
@@ -192,10 +524,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Kilo: 1-5 yaş 2 × yaş + 8; 6-12 yaş 3 × yaş + 7.",
-      "Sistolik alt sınır 70 + 2 × yaş.",
-      "20 mL/kg kristaloid, sonra 10-20 mL/kg kan.",
-      "PECARN: < 2 ve ≥ 2 yaş ayrı."
+      "Kilo: 2 × yaş + 10 (önce aileye sor).",
+      "Hipotansiyon < 70 + 2 × yaş = > %45 kayıp.",
+      "20 mL/kg kristaloid → 10 mL/kg kan.",
+      "Tüp derinliği 3 × çap.",
+      "Kontrast kaçağı ≠ embolizasyon (çocuk).",
+      "Femur kırığı + şok = karına bak."
      ]
     }
    ]
@@ -209,9 +543,11 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "SCIWORA: radyolojik bulgusuz spinal kord yaralanması; MR gerekir.",
-      "Çocukta en sık ölüm nedeni kafa travmasıdır.",
-      "IO erişim: proksimal tibia, tüberositas tibianın 1-2 cm altı ve medial."
+      "Çocukta ilk acil tehdit olarak en sık tansiyon pnömotoraks.",
+      "Psödosubluksasyon en sık C2-C3'te.",
+      "Salter-Harris tip V'in prognozu en kötü.",
+      "IO tercih yeri: proksimal tibia, tüberositasın altı, anteromedial.",
+      "Cerrahi krikotiroidotomi genellikle 12 yaş altında yapılmaz."
      ]
     }
    ]
@@ -225,9 +561,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Uzunluğa dayalı bant (Broselow) kullanmak ilaç ve ekipman hatalarını azaltır.",
-      "Çocuğu ebeveyniyle birlikte değerlendir; sakinleşen çocukta muayene daha güvenilir.",
-      "Radyasyonu azaltmak için seçici BT: PECARN ve gözlem stratejisi."
+      "Uzunluk bandını sedyenin yanında tut; ilaç ve ekipman hatasını azaltır.",
+      "Çocuğu ebeveyniyle birlikte değerlendir; sakinleşen çocukta karın muayenesi daha güvenilir.",
+      "Çocuğu sevk edeceksen BT için bekletme; karşı merkez kendi protokolüyle çeker.",
+      "Ağlayan, karnı şiş çocukta önce orogastrik tüp: muayene ve solunum düzelir."
      ]
     }
    ]
@@ -240,6 +577,13 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
+     "text": "4 yaşında, araç çarpması. Nabız 170, KB 76/40, ekstremiteler soğuk, ağrıya küt yanıt. Aile 18 kg diyor.",
+     "question": "Kaybı ve ilk tedaviyi değerlendir.",
+     "answer": "Hipotansiyon eşiği 70 + 8 = 78: hipotansif, dekompanse şok (> %45 kayıp; kan hacmi 70 × 18 ≈ 1260 mL). İki IO/periferik yol, kan hazırsa doğrudan 10 mL/kg (180 mL) ES ya da tam kan, pediatrik MTP, TXA, ısıtma, FAST, acil cerrahi. Yanıtsızsa ameliyathane."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
      "text": "4 yaşında erkek çocuk, 1 metre yükseklikten düşme; GKS 15, bilinç kaybı yok, kusma yok, baş ağrısı hafif, davranışı normal.",
      "question": "PECARN'a göre BT gerekir mi?",
      "answer": "≥ 2 yaş: GKS 15, bilinç değişikliği yok, kafa tabanı kırığı bulgusu yok; bilinç kaybı, kusma, ağır mekanizma (1 m < 1,5 m) ve şiddetli baş ağrısı yok. Çok düşük risk: BT gerekmez, uyarılarla taburculuk."
@@ -249,11 +593,11 @@
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
@@ -267,6 +611,26 @@
    "type": "cohort",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/19758692/"
+  },
+  {
+   "id": "pecarncs",
+   "title": "PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma: a multicentre prospective observational study",
+   "authors": "Leonard JC, et al.",
+   "journal": "Lancet Child Adolesc Health. 2024;8(7):482-490",
+   "year": 2024,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38843852/"
+  },
+  {
+   "id": "ten4",
+   "title": "Validation of a clinical decision rule to predict abuse in young children based on bruising characteristics (TEN-4-FACESp)",
+   "authors": "Pierce MC, et al.",
+   "journal": "JAMA Netw Open. 2021;4(4):e215832",
+   "year": 2021,
+   "type": "cohort",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pierce+TEN-4-FACESp+bruising+clinical+decision+rule+abuse+JAMA+Netw+Open+2021"
   },
   {
    "id": "utd",

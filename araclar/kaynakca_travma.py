@@ -23,15 +23,15 @@ ATLS11 = K("atls11", "Advanced Trauma Life Support (ATLS) Course Manual, 11th ed
            "ACS, 2025", 2025, "textbook", "paid", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/")
 FIELDTRIAGE = K("fieldtriage21", "National guideline for the field triage of injured patients: Recommendations of the National Expert Panel on Field Triage, 2021",
                 "Newgard CD, et al.", "J Trauma Acute Care Surg. 2022;93(2):e49-e60", 2022, "guideline", "free-copyright",
-                "https://pubmed.ncbi.nlm.nih.gov/?term=Newgard+National+guideline+field+triage+2021")
+                "https://pubmed.ncbi.nlm.nih.gov/35475939/")
 IMIST = K("imist", "Design and trial of a new ambulance-to-emergency department handover protocol: 'IMIST-AMBO'", "Iedema R, et al.",
-          "BMJ Qual Saf. 2012;21(8):627-633", 2012, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=IMIST-AMBO+Iedema")
+          "BMJ Qual Saf. 2012;21(8):627-633", 2012, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/22626739/")
 TQ_TEIXEIRA = K("tqteixeira", "Civilian prehospital tourniquet use is associated with improved survival in patients with peripheral vascular injury",
                 "Teixeira PGR, et al.", "J Am Coll Surg. 2018;226(5):769-776", 2018, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/29605726/")
 TQ_AAST = K("tqaast", "AAST multicenter prospective analysis of prehospital tourniquet use for extremity trauma", "Schroll R, et al.",
             "J Trauma Acute Care Surg. 2022;92(6):997-1004", 2022, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/35609289/")
 TQ_SR = K("tqsr", "Prehospital tourniquets in civilians: a systematic review", "Eilertsen KA, et al.",
-          "Prehosp Disaster Med. 2021;36(1):86-94", 2021, "systematic-review", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Eilertsen+Prehospital+tourniquets+in+civilians+systematic+review")
+          "Prehosp Disaster Med. 2021;36(1):86-94", 2021, "systematic-review", "paid", "https://pubmed.ncbi.nlm.nih.gov/33138876/")
 TCCC = K("tccc", "Tactical Combat Casualty Care (TCCC) Guidelines", "Committee on TCCC, Joint Trauma System", "2024", 2024, "guideline", "free-copyright",
          "https://deployedmedicine.com/market/31/content/40")
 DAS18 = K("das18", "Guidelines for the management of tracheal intubation in critically ill adults", "Higgs A, et al. (DAS/ICS/FICM/RCoA)",
@@ -41,28 +41,28 @@ PROPPR_K = K("proppr", "Transfusion of plasma, platelets, and red blood cells in
 CRASH2_K = K("crash2", "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
              "CRASH-2 trial collaborators", "Lancet. 2010;376:23-32", 2010, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/20554319/")
 STAAMP = K("staamp", "Prehospital tranexamic acid use in injured patients at risk for hemorrhage: the STAAMP randomized clinical trial",
-           "Guyette FX, et al.", "JAMA Surg. 2021;156(1):11-20", 2021, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=STAAMP+tranexamic+Guyette")
+           "Guyette FX, et al.", "JAMA Surg. 2021;156(1):11-20", 2021, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/33016996/")
 PATCH = K("patch", "Prehospital tranexamic acid for severe trauma (PATCH-Trauma)", "PATCH-Trauma Investigators and ANZICS Clinical Trials Group",
-          "N Engl J Med. 2023;389(2):127-136", 2023, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=PATCH-Trauma+tranexamic+N+Engl+J+Med+2023")
+          "N Engl J Med. 2023;389(2):127-136", 2023, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/37314244/")
 BICKELL = K("bickell", "Immediate versus delayed fluid resuscitation for hypotensive patients with penetrating torso injuries", "Bickell WH, et al.",
             "N Engl J Med. 1994;331(17):1105-1109", 1994, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/7935634/")
 PAMPER = K("pamper", "Prehospital plasma during air medical transport in trauma patients at risk for hemorrhagic shock (PAMPer)", "Sperry JL, et al.",
            "N Engl J Med. 2018;379(4):315-326", 2018, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/30044935/")
-EAST_PTX = K("eastptx", "Occult pneumothorax: 35-mm rule (Bou Zein Eddine et al.)", "Bou Zein Eddine S, et al.",
-             "J Trauma Acute Care Surg. 2019;86(4):557-564", 2019, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Bou+Zein+Eddine+35-mm+occult+pneumothorax")
-PIGTAIL = K("pigtail", "14 French pigtail catheters or 28 French chest tubes in patients with traumatic pneumothorax: a randomized trial", "Kulvatunyou N, et al.",
-            "J Trauma Acute Care Surg. 2014;77(6):820-825", 2014, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Kulvatunyou+14+French+pigtail+28+French+randomized")
+EAST_PTX = K("eastptx", "Observing pneumothoraces: the 35-millimeter rule is safe for both blunt and penetrating chest trauma", "Bou Zein Eddine S, et al.",
+             "J Trauma Acute Care Surg. 2019;86(4):557-564", 2019, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/30629009/")
+PIGTAIL = K("pigtail", "Randomized clinical trial of pigtail catheter versus chest tube in injured patients with uncomplicated traumatic pneumothorax", "Kulvatunyou N, et al.",
+            "Br J Surg. 2014;101(2):17-22", 2014, "rct", "paid", "https://academic.oup.com/bjs/article/101/2/17/6054644")
 EAST_RIB = K("eastrib", "Pain management in blunt thoracic trauma (BTT): an Eastern Association for the Surgery of Trauma practice management guideline",
-             "Galvagno SM Jr, et al.", "J Trauma Acute Care Surg. 2016;81(5):936-951", 2016, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Galvagno+pain+management+blunt+thoracic+trauma+EAST")
+             "Galvagno SM Jr, et al.", "J Trauma Acute Care Surg. 2016;81(5):936-951", 2016, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/27533913/")
 ACEP_MTBI = K("acepmtbi23", "Clinical Policy: Critical issues in the management of adult patients presenting to the emergency department with mild traumatic brain injury",
               "Valente JH, et al. (ACEP)", "Ann Emerg Med. 2023;81(5):e63-e105", 2023, "guideline", "free-copyright",
-              "https://pubmed.ncbi.nlm.nih.gov/?term=Valente+clinical+policy+mild+traumatic+brain+injury+2023")
+              "https://pubmed.ncbi.nlm.nih.gov/37085214/")
 AANS_SCI = K("aanssci13", "Guidelines for the management of acute cervical spine and spinal cord injuries: 2013 update", "Walters BC, et al.",
-             "Neurosurgery. 2013;60(Suppl 1):82-91", 2013, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Walters+2013+update+acute+cervical+spine+spinal+cord+injuries")
+             "Neurosurgery. 2013;60(Suppl 1):82-91", 2013, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/23839357/")
 RESCUEICP = K("rescueicp", "Trial of decompressive craniectomy for traumatic intracranial hypertension (RESCUEicp)", "Hutchinson PJ, et al.",
               "N Engl J Med. 2016;375(12):1119-1130", 2016, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/27602507/")
-PECARN_CSPINE = K("pecarncs", "Prediction of cervical spine injury in young pediatric patients: a prospective observational study (PECARN)", "Leonard JC, et al.",
-                  "Lancet Child Adolesc Health. 2024;8(7):482-490", 2024, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/?term=Leonard+PECARN+cervical+spine+injury+prediction+2024")
+PECARN_CSPINE = K("pecarncs", "PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma: a multicentre prospective observational study", "Leonard JC, et al.",
+                  "Lancet Child Adolesc Health. 2024;8(7):482-490", 2024, "cohort", "paid", "https://pubmed.ncbi.nlm.nih.gov/38843852/")
 ABA = K("aba", "ABA Guidelines for Burn Patient Referral (2022) ve Advanced Burn Life Support", "American Burn Association", "ABA, 2022", 2022, "guideline", "free-copyright", "https://ameriburn.org/resources/burn-center-referral-resources/")
 ISBI = K("isbi", "ISBI Practice Guidelines for Burn Care", "ISBI Practice Guidelines Committee", "Burns. 2016;42(5):953-1021", 2016, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/27542292/")
 

@@ -1,0 +1,443 @@
+{
+ "id": "olumcul-dis-kanama-kontrolu",
+ "title": "x: Ölümcül dış kanama kontrolü",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 3 + Avrupa travma kılavuzu 2023",
+ "summary": [
+  "**x adımı:** sürekli, büyük hacimli ya da fışkıran, **basıyla kontrol edilebilir** dış kanamayı hastanın gelişiyle birlikte durdur. Havayolu ile aynı anda yapılır.",
+  "Sıra: **doğrudan bası → yara içine sargı bezi tamponu → turnike.**",
+  "Turnike endikasyonu: bası ve tamponla hızla durmayan ekstremite kanaması, **fışkıran arteriyel kanama, tam ya da tama yakın amputasyon.**",
+  "Turnike: kanamanın **5-8 cm proksimaline**, eklem üzerine değil, çıplak deriye; **distal nabız kaybolana ve kanama durana kadar** sık. Durmazsa ikincisini 5-8 cm proksimale. **Saati yaz.**",
+  "Körlemesine klemp konmaz. Gövde, pelvis, bileşke bölge kanaması basıyla kontrol edilemez: bunlar C adımında (pelvik kuşak, ameliyat, anjiyoembolizasyon) çözülür."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "x tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Göllenme, sürekli akış, fışkırma: **x var.**",
+      "**Bas → tamponla → turnike.**",
+      "Turnike **çıplak deriye, 5-8 cm proksimale, eklemden uzak; distal nabız yok olana kadar.**",
+      "İkinci turnike ilkinin proksimaline.",
+      "Saati cihazın üzerine yaz; 2 saatin altında komplikasyon artmıyor."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "degerlendirme",
+   "title": "Değerlendirme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Basıyla kontrol edilebilen kanama",
+     "text": "Kesi yapmadan, bası, tampon ya da turnikeyle durdurulabilecek görünür kanama: ekstremite yaralanması ya da büyük, gövde dışı yaralar (saçlı deri dahil).",
+     "refs": [
+      "atls11"
+     ],
+     "tone": "kirmizi",
+     "tag": "x"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Basıyla kontrol edilemeyen kanama",
+     "text": "Göğüs, karın, pelvis boşlukları ve **bileşke bölgeler** (turnike için fazla proksimal: kasık, aksilla, boyun kökü).",
+     "refs": [
+      "atls11"
+     ],
+     "tone": "turuncu",
+     "tag": "C"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hasta, giysiler ve sedye taranır: **göllenme, sürekli büyük hacimli akış, fışkırma.**",
+      "Kanama küçükse ya da sahada kontrol edildiyse vakit kaybetmeden A adımına geçilir.",
+      "Sahada konmuş turnikeyi **çıkarma;** yeterli sıkılıkta mı ve kanama durdu mu kontrol et (distal nabız alınmamalı)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Kademeli kanama kontrolü",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "x: Ölümcül dış kanama",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Büyük hacimli, sürekli ya da fışkıran dış kanama"
+      },
+      {
+       "kind": "step",
+       "text": "Bölgeyi tamamen aç; yaranın çevresindeki ve proksimalindeki giysiyi çıkar"
+      },
+      {
+       "kind": "step",
+       "text": "Sargı beziyle kanama noktasına olabildiğince tam **doğrudan bası**"
+      },
+      {
+       "kind": "step",
+       "text": "Geniş ve derin yarayı basıyı sürdürerek **sargı beziyle doldur (tampon)**; varsa hemostatik sargı"
+      },
+      {
+       "kind": "decision",
+       "text": "Kanama durdu mu?",
+       "yes": "Baskılı pansuman; primer bakıya devam ederken yarayı izle",
+       "no": "Ekstremite ise **turnike**; gövde/bileşke ise bası ve tamponu sürdür, C adımına ve kesin kontrole"
+      },
+      {
+       "kind": "decision",
+       "text": "Turnikeden sonra kanama sürüyor ya da distal nabız var mı?",
+       "yes": "Daha sık ya da **ikinci turnikeyi 5-8 cm proksimale** koy",
+       "no": "Saati cihaza yaz; resüsitasyondan sonra turnike dönüşümünü değerlendir"
+      }
+     ],
+     "refs": [
+      "atls11",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Turnike kuralı",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "Yer",
+       "Kanamanın **5-8 cm (2-3 inç) proksimali;** eklemin üstüne değil"
+      ],
+      [
+       "Zemin",
+       "Hastanede **çıplak deriye,** giysi üzerine değil"
+      ],
+      [
+       "Sıkılık",
+       "Sistolik basıncı yenecek kadar: **kanama durur, distal nabız alınmaz.** Doğru sıkılmış turnike ağrılıdır; analjezi ver ama gevşetme"
+      ],
+      [
+       "Yetersizse",
+       "İlki daha sıkılır ya da ikincisi hemen proksimaline konur (özellikle kalın uylukta)"
+      ],
+      [
+       "Zaman",
+       "Uygulama saati tercihen **turnikenin üzerine** yazılır"
+      ],
+      [
+       "Süre",
+       "< 2 saatte amputasyon ve turnikeye bağlı komplikasyon artışı gösterilmemiş"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Saçlı deri:** bası; ardından hızlı sütür ya da klips. Karmaşık yara kanama durduktan sonra da izlenir.",
+      "**Boyun, ağız, farenks:** turnike yok; bası, tampon (gerekirse Foley balon tamponu) ve hızla anjiyografi ya da ameliyat.",
+      "**Kasık ve aksilla:** doğrudan, güçlü bası ve tampon. Bileşke turnikeleri askeri ortamda denendi, sivil veri yetersiz.",
+      "**REBOA** gibi kateter temelli yöntemler ATLS kapsamı dışında; ayrıntı için Resüsitasyon bölümündeki REBOA konusuna bak."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "donusum",
+   "title": "Turnike dönüşümü",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Primer bakı ve yeterli resüsitasyondan sonra, turnikenin başka bir kanama kontrol yöntemiyle **planlı olarak değiştirilmesi** değerlendirilir. ATLS 11 bunu sekonder bakı bölümünde anlatır ve beceri istasyonuna ekledi.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Dönüştür",
+      "Yerinde bırak"
+     ],
+     "rows": [
+      [
+       "Başka hemostaz yöntemleri (tampon, baskılı pansuman, cerrah) hazır",
+       "Turnike amputasyon ya da tama yakın amputasyon kanamasını kontrol ediyor"
+      ],
+      [
+       "Hasta **şokta değil,** vital bulgular normal",
+       "Daha önce denenmiş dönüşüm başarısız olmuş"
+      ],
+      [
+       "Yara yeniden kanama için izlenebilir",
+       "Turnike **6 saatten uzun** süredir yerinde (reperfüzyon sendromu riski): zamanlamaya cerrahlar karar verir"
+      ],
+      [
+       "Turnike amputasyon kanaması için konmamış",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Cerrahi danışmanları sürece kat; dönüşüm başarısız olursa planı (ameliyathane ya da nakil, süresi) önceden belirle.",
+      "Ekstremiteyi tamamen aç, atlanan yaralanma ara. Yedek turnike ve tampon malzemesi hazır olsun.",
+      "Eski tamponu çıkar. Aktif kanama yoksa çevirme kolunu açarak turnikeyi **yavaşça gevşet ama çıkarma.**",
+      "Arteriyel kanama yoksa yarayı tamponla, **3 dakika baskılı pansuman** uygula ve izle.",
+      "Kanama yeniden başlarsa ilk turnikeyi yeniden sık; yetmezse **proksimaline ikincisini** koy.",
+      "Turnike sonrası uyuşma, karıncalanma ve güçsüzlük genelde hızla geçer."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Turnike **2 saatten uzun** kaldıysa açıldıktan sonra metabolik bozukluk (hiperkalemi, asidoz), aritmi ve böbrek yetmezliği için yakın izle; 6 saatten uzun kalan turnikede iskemik doku kaybı ve amputasyon olasıdır.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Turnike, yalnız **kanama kontrolü sağlandıktan ve hasta resüsite edildikten sonra** gevşetilir. Şoktaki hastada turnikeyi 'nabız gelsin diye' açma.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Kanıt",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Bulgu"
+     ],
+     "rows": [
+      [
+       "Askeri deneyim (1990'lar-2010'lar)",
+       "Turnikenin yaygınlaşmasıyla ekstremite kanamasına bağlı ölüm yaklaşık **%85** azaldı"
+      ],
+      [
+       "Teixeira 2018 (sivil, çok merkezli)",
+       "Periferik damar yaralanmasında hastane öncesi turnike daha iyi sağkalımla ilişkili"
+      ],
+      [
+       "AAST 2022 (prospektif, çok merkezli)",
+       "Hastane öncesi turnike yaygın, komplikasyon oranı düşük; uygun olmayan uygulamalar da var"
+      ],
+      [
+       "Eilertsen 2021 (sistematik derleme)",
+       "Sivil turnike kullanımı güvenli görünüyor, kanıt gözlemsel"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "tqteixeira",
+      "tqaast",
+      "tqsr"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sandy Hook (2012) sonrası Hartford uzlaşısı, halk için **Stop the Bleed** eğitimine dönüştü. Turnike setleri birçok ülkede OED'lerin yanına konuyor.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Turnike iki dünya savaşında da kullanıldı, ama uzun uygulamaların amputasyon, rabdomiyoliz ve nöropatiye yol açması yüzünden 20. yüzyılın ikinci yarısında neredeyse terk edildi. Irak ve Afganistan deneyimi onu geri getirdi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "'x' küçük harfle yazılır: ATLS, dış kanamanın havayolunu ikinci plana atmadığını, saniyeler içinde ve havayolu ile eş zamanlı yapılan bir adım olduğunu vurgulamak istiyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Doğru sıkılmış turnike ağrılıdır. Hasta 'çok acıyor' dediğinde gevşetmek yerine analjezi vermek gerekir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Bas → tamponla → turnike.",
+      "5-8 cm proksimal, eklem değil, çıplak deri.",
+      "Distal nabız yok olmalı.",
+      "Olmadıysa ikinci turnike.",
+      "Saati turnikeye yaz.",
+      "Körlemesine klemp yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Turnike endikasyonları: bası/tamponla durmayan ekstremite kanaması, fışkıran arteriyel kanama, tam ya da tama yakın amputasyon.",
+      "Doğru turnike: distal nabız **palpe edilmez.**",
+      "Basıyla kontrol edilemeyen kanama: göğüs, karın, pelvis ve bileşke bölgeler.",
+      "En sık atlanan dış kanama kaynaklarından biri: **saçlı deri.**"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalın uylukta tek turnike çoğu zaman yetmez: ikinci turnikeyi hemen proksimaline koymaktan çekinme.",
+      "Sahadan gelen turnikenin altından kanama sürüyorsa sıkılık yetersizdir; venöz staz kanamayı artırabilir.",
+      "Turnike saatini hem cihaza hem hastanın alnına ya da kayda yaz; devirde ilk söylenecek bilgilerdendir.",
+      "Tampon yaparken sargı bezini yaranın dibine, kanayan noktaya doğru parmakla it; en az 3 dakika sürekli bas."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Cam kesisi, sol kolda brakiyal arter trasesinde fışkıran kanama. Sahada uygulanan bası yetersiz. Nabız 128, KB 95/60.",
+     "question": "Ne yaparsın?",
+     "answer": "x: yaranın 5-8 cm proksimaline, çıplak deriye turnike; radiyal nabız kaybolana ve kanama durana kadar sık, saati yaz, analjezi ver. Sonra A-B-C: damar yolu, kan, TXA. Resüsitasyon sonrası damar cerrahisi ile kesin tamir; turnike dönüşümü cerrahi ekiple."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "eutrauma23",
+   "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+   "authors": "Rossaint R, et al.",
+   "journal": "Crit Care. 2023;27(1):80",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+  },
+  {
+   "id": "tqteixeira",
+   "title": "Civilian prehospital tourniquet use is associated with improved survival in patients with peripheral vascular injury",
+   "authors": "Teixeira PGR, et al.",
+   "journal": "J Am Coll Surg. 2018;226(5):769-776",
+   "year": 2018,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29605726/"
+  },
+  {
+   "id": "tqaast",
+   "title": "AAST multicenter prospective analysis of prehospital tourniquet use for extremity trauma",
+   "authors": "Schroll R, et al.",
+   "journal": "J Trauma Acute Care Surg. 2022;92(6):997-1004",
+   "year": 2022,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35609289/"
+  },
+  {
+   "id": "tqsr",
+   "title": "Prehospital tourniquets in civilians: a systematic review",
+   "authors": "Eilertsen KA, et al.",
+   "journal": "Prehosp Disaster Med. 2021;36(1):86-94",
+   "year": 2021,
+   "type": "systematic-review",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33138876/"
+  },
+  {
+   "id": "tccc",
+   "title": "Tactical Combat Casualty Care (TCCC) Guidelines",
+   "authors": "Committee on TCCC, Joint Trauma System",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://deployedmedicine.com/market/31/content/40"
+  }
+ ]
+}

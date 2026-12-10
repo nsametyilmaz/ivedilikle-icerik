@@ -1,93 +1,263 @@
 {
  "id": "spinal-kord-yaralanmasi",
- "title": "Spinal kord yaralanması",
+ "title": "D: Spinal kord yaralanması ve nörojenik şok",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ATLS 10 + AANS/CNS 2013",
+ "mainGuideline": "ATLS 11 (2025), bölüm 7 + AANS/CNS 2013",
  "summary": [
-  "Defisit düzeyini ve tamlığını belirle (ASIA/ISNCSCI); sakral koruma (perianal duyu, istemli anal kasılma) varsa yaralanma tam değildir.",
-  "Nörojenik şok (T6 üstü): hipotansiyon + bradikardi + sıcak cilt; önce kanamayı dışla.",
-  "OAB hedefi ilk 7 gün 85-90 mmHg (AANS/CNS 2013) [T].",
-  "Yüksek doz metilprednizolon rutin önerilmez.",
-  "Yüksek servikal yaralanmada (C5 ve üstü) solunum yetmezliği: erken havayolu."
+  "**Sakral koruma** (perianal duyu, istemli anal kasılma, ayak başparmağı fleksiyonu) varsa yaralanma **tam değildir:** prognoz daha iyi. Bulbokavernöz refleks ya da anal refleks sakral koruma sayılmaz.",
+  "**Nörojenik şok** (genellikle T6 üstü): hipotansiyon + bradikardi + sıcak ekstremite + defisit. **Önce kanamayı dışla;** ikisi birlikte olabilir.",
+  "İzole spinal kord yaralanmasında **OAB 85-90 mmHg, 7 gün** (ATLS 11 başlangıçta > 90 der). Sıvı yetmezse **noradrenalin** (her düzeyde); fenilefrin yalnız T6 altında.",
+  "**C5 ve üstü** yaralanma ya da dirençli hipoksemi: erken entübasyon. Kord ödemiyle düzey ilk saatlerde yukarı çıkabilir.",
+  "**Rutin steroid yok** (seçilmiş eksik kord yaralanmasında uzman önerebilir). Erken (8-24 saat) dekompresyon ve stabilizasyon fonksiyonel sonucu iyileştirebilir."
  ],
  "sections": [
   {
-   "key": "degerlendirme",
-   "title": "Değerlendirme",
+   "key": "tekbakis",
+   "title": "Spinal kord tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Muayene:** düzey (dermatom, miyotom), tam/eksik (sakral koruma), ASIA formu.",
+      "**Şok:** kanama mı, nörojenik mi, ikisi birden mi?",
+      "**Hedef:** OAB 85-90 (7 gün), Hb ≥ 7, SpO2 ≥ %94.",
+      "**Solunum:** C5 üstü erken havayolu; vital kapasite ve muayeneyi sık tekrarla.",
+      "**Steroid yok,** erken cerrahi."
+     ],
+     "refs": [
+      "atls11",
+      "aanssci13"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "muayene",
+   "title": "Nörolojik muayene",
    "minutes": 3,
    "blocks": [
     {
      "type": "table",
      "headers": [
+      "Dermatom",
+      "Yer"
+     ],
+     "rows": [
+      [
+       "C5",
+       "Deltoid üzeri"
+      ],
+      [
+       "C6",
+       "Başparmak"
+      ],
+      [
+       "C7",
+       "Orta parmak"
+      ],
+      [
+       "C8",
+       "Serçe parmak"
+      ],
+      [
+       "T4",
+       "Meme başı hizası"
+      ],
+      [
+       "T8",
+       "Ksifoid"
+      ],
+      [
+       "T10",
+       "Göbek"
+      ],
+      [
+       "T12",
+       "Simfiz pubis"
+      ],
+      [
+       "L4",
+       "Baldırın iç yüzü"
+      ],
+      [
+       "L5",
+       "1. ve 2. ayak parmağı arası"
+      ],
+      [
+       "S1",
+       "Ayağın dış kenarı"
+      ],
+      [
+       "S3",
+       "İskiyal tüberosite"
+      ],
+      [
+       "S4-S5",
+       "Perianal bölge"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Duysal düzey:** normal duyunun olduğu en alt dermatom; iki tarafta farklı olabilir.",
+      "Kas gücü 0 (paralizi) ile 5 (normal) arasında, iki taraflı ve sistemli.",
+      "Rektal muayene: tonus ve duyu yaralanma düzeyinin altındaki tek işlev olabilir ve yaralanmayı **tamdan eksiğe** çevirir.",
+      "**Priapizm** çoğunlukla tam servikal kord yaralanmasında.",
+      "**ASIA (ISNCSCI) formu** düzeyi ve derecesini standartlaştırır; seri muayenede kötüleşmeyi gösterir.",
+      "Yüksek tam yaralanmada hasta yalnız yüz buruşturma ya da boyun hareketiyle yanıt verebilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sendrom",
+   "title": "Kord sendromları ve periferik sinir",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
       "Sendrom",
+      "Sıklık ve mekanizma",
       "Bulgu"
      ],
      "rows": [
       [
-       "Santral kord",
-       "Kollarda bacaklardan daha fazla güçsüzlük; yaşlı, hiperekstansiyon, servikal darlık"
+       "**Santral kord**",
+       "Tüm SKY'nin %15-25'i; servikal darlığı olan yaşlıda hiperekstansiyon",
+       "**Kollarda bacaklardan belirgin fazla güçsüzlük;** değişken duyu ve mesane-barsak kaybı"
       ],
       [
-       "Anterior kord",
-       "Motor kayıp + ağrı/ısı kaybı; propriosepsiyon korunur; kötü prognoz"
+       "**Brown-Séquard**",
+       "%4; genellikle bıçak ya da ateşli silah, kordun yarısı",
+       "**Aynı taraf** motor kayıp ve arka kolon (vibrasyon, pozisyon, ince dokunma) kaybı; **karşı taraf** ağrı-ısı kaybı"
       ],
       [
-       "Brown-Séquard",
-       "Aynı taraf motor ve propriosepsiyon kaybı, karşı taraf ağrı/ısı kaybı; penetran yaralanma; iyi prognoz"
-      ],
-      [
-       "Konus medullaris / kauda ekuina",
-       "Eyer anestezisi, idrar retansiyonu, anal tonus kaybı"
+       "Ön ve arka kord",
+       "Travmada nadir, çoğunlukla damarsal",
+       "Ön: motor + ağrı-ısı kaybı, pozisyon korunur"
       ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
      ]
     },
     {
+     "type": "p",
+     "text": "**Periferik sinir yaralanması** arter, ven ve eklem çıkığına eşlik eder. Çıkığa bağlı sinir yaralanmasında **acil redüksiyon;** sinir cerrahisi danışımı.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sok",
+   "title": "Nörojenik şok ve dolaşım",
+   "minutes": 3,
+   "blocks": [
+    {
      "type": "table",
      "headers": [
-      "Şok tipi",
-      "Bulgular"
+      "",
+      "Nörojenik şok",
+      "Hemorajik şok",
+      "Spinal şok"
      ],
      "rows": [
       [
-       "Nörojenik şok",
-       "Hipotansiyon, bradikardi, sıcak ve kuru cilt; sempatik kayıp"
+       "Ne",
+       "Sempatik çıkış kaybı, periferik direnç düşer",
+       "Hacim kaybı",
+       "Yaralanma altında geçici arefleksi ve flask paralizi (hemodinamik değil)"
       ],
       [
-       "Spinal şok",
-       "Yaralanma altında geçici arefleksi ve flask paralizi (hemodinamik değil)"
+       "Nabız",
+       "**Bradikardi** (T6 üstü)",
+       "Taşikardi",
+       "-"
+      ],
+      [
+       "Deri",
+       "**Sıcak,** kuru",
+       "Soğuk, nemli",
+       "-"
       ]
      ],
      "refs": [
-      "atls10"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Önce kanama kontrolü ve kan ürünü; kanama kontrol edilip resüsitasyon tamamlanınca kristaloid.",
+      "İzole SKY'de **OAB 85-90 mmHg, 7 gün** sürdürülür. TBH eşlik ediyorsa TBH basınç hedefleri izlenir; SKY'de izinli hipotansiyon yok.",
+      "**Noradrenalin** (α1 + β1): her düzeyde seçenek; nabzı ve kontraktiliteyi de artırır.",
+      "**Fenilefrin:** yalnız T6 altında; β1 etkisi olmadığından yüksek yaralanmada bradikardiyi artırır.",
+      "Acilde vazopresör periferden başlanabilir; ideal santral.",
+      "Trakeal aspirasyon gibi vagal uyaranlar ağır bradikardi ve asistoli yapabilir: **atropin** hazır.",
+      "Hb ≥ 7 g/dL."
+     ],
+     "refs": [
+      "atls11",
+      "aanssci13"
      ]
     }
    ]
   },
   {
    "key": "tedavi",
-   "title": "Tedavi",
+   "title": "Havayolu, cerrahi ve izlem",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Havayolu:** C5 üstü SKY ya da dirençli hipoksemi entübasyon nedeni. Manuel hat içi stabilizasyon, boyunluğun önü açık, video laringoskop, deneyimli kişi.",
+      "**Süksinilkolin:** ilk 24 saatten sonra denerve kas nedeniyle **hiperkalemi** riski; roküronyum tercih edilebilir.",
+      "Kord ödemiyle servikal yaralanmanın işlevsel düzeyi ilk saatlerde **yukarı** çıkabilir: solunum yetmezliği gelişebilir. Sık yeniden değerlendir.",
+      "Nörolojik defisiti olmayan instabil omurga kırığı yer değiştirip kord hasarı yapabilir: yeni belirtileri erken yakala.",
+      "**Erken (8-24 saat) dekompresyon ve stabilizasyon** deneyimli merkezde fonksiyonel sonucu iyileştirebilir; pulmoner komplikasyon, bası yarası ve VTE'yi azaltır. Solunum ve hemodinami stabilleşene kadar ertelenebilir.",
+      "Mesane sondası, gastrik sonda (ileus), bası yarası önlemleri, VTE profilaksisi (pnömatik kompresyon, 24-48 saatte DMAH).",
+      "**Steroid rutin değil:** mortaliteyi artırabilir, GİS sorunları, hiperglisemi ve enfeksiyon. Seçilmiş eksik SKY'de uzman önerebilir. Kanıtlanmış nöroprotektif ilaç yok.",
+      "Olanak varsa nöroşirürji/omurga merkezine erken nakil."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "Özel gruplar ve penetran omurga",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "Omurga hareket kısıtlaması; log-roll.",
-      "Havayolu: C5 ve üstünde erken entübasyon (video laringoskop, manuel inline stabilizasyon). Süksinilkolin ilk 48 saatte güvenli; sonra hiperkalemi riski.",
-      "Hipotansiyonda önce kanamayı dışla; sıvı, sonra noradrenalin (bradikardide), atropin.",
-      "OAB hedefi 85-90 mmHg (7 gün) [T].",
-      "Mesane sondası, nazogastrik sonda (ileus), bası yaralarının önlenmesi, DVT profilaksisi.",
-      "Erken (< 24 saat) cerrahi dekompresyon için omurga cerrahisi."
+      "**Çocuk:** < 15 yaştaki SKY'lerin %10'undan azı. < 2 yaş üst servikal yaralanmaya yatkın (büyük baş, gevşek bağ, yatay faset, zayıf boyun kasları). Bağ esnekliği kordunkinden fazladır: **SCIWORA** (BT normal, kord hasarı var). Anormal nörolojik muayenede BT normal olsa da SHK sürer; MR.",
+      "**Yaşlı:** en sık neden düşme; osteoporoz, artrit, ankilozan spondilit küçük travmada kırığa yatkınlık yapar; kifozda dolgu ile rahat pozisyon.",
+      "**Penetran (ateşli silah 3. sık neden):** çoğu tam (ASIA A); eşlik eden damar yaralanmasına dikkat. Çoğu ameliyatsız; omurga instabilitesi nadir. Antibiyotik verilecekse kısa süreli (aşırı kontaminasyon hariç). Metal parça MR'yi engelleyebilir. İlerleyen defisitli eksik yaralanmada ya da parça göçünde cerrahi."
      ],
-     "ordered": true,
      "refs": [
-      "atls10"
+      "atls11"
      ]
     }
    ]
@@ -100,12 +270,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "NASCIS çalışmalarından sonra yıllarca rutin uygulanan yüksek doz metilprednizolon, artan enfeksiyon ve GİS kanama riski nedeniyle bugün rutin önerilmiyor."
+     "text": "NASCIS çalışmalarından sonra yıllarca rutin verilen yüksek doz metilprednizolon, artan enfeksiyon ve GİS kanama riski nedeniyle bugün rutin önerilmiyor."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Nörojenik şokta bradikardi, trakeal aspirasyon gibi vagal uyarılarla asistoliye kadar ilerleyebilir; aspirasyon öncesi atropin hazır tut."
+     "text": "Bulbokavernöz refleksin varlığı spinal şokun bittiğini gösterir ama sakral koruma sayılmaz; yaralanmanın tam olup olmadığını istemli anal kasılma ve perianal duyu belirler."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Servikal kordun işlevsel düzeyi ilk saatlerde ödemle birkaç segment yukarı çıkabilir: C5'te nefes alan hasta birkaç saat sonra diyaframını kaybedebilir."
     }
    ]
   },
@@ -118,10 +293,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Nörojenik şok: hipotansiyon + bradikardi + sıcak cilt.",
+      "Nörojenik: hipotansiyon + bradikardi + sıcak deri.",
       "Önce kanamayı dışla.",
-      "Sakral koruma = tam olmayan yaralanma.",
-      "Rutin steroid yok."
+      "OAB 85-90, 7 gün.",
+      "Noradrenalin her düzeyde; fenilefrin T6 altı.",
+      "Sakral koruma = eksik yaralanma.",
+      "Steroid yok."
      ]
     }
    ]
@@ -136,8 +313,10 @@
      "kind": "exam",
      "items": [
       "C3-4-5 diyaframı canlı tutar (frenik sinir).",
-      "Priapizm yüksek spinal kord yaralanmasının bulgusu olabilir.",
-      "Otonomik disrefleksi: T6 üstü kronik yaralanmada mesane/barsak distansiyonu ile ağır hipertansiyon."
+      "Santral kord: kollar bacaklardan daha güçsüz; yaşlı, hiperekstansiyon.",
+      "Brown-Séquard: aynı taraf motor ve arka kolon, karşı taraf ağrı-ısı kaybı.",
+      "T4 meme başı, T10 göbek, L5 1-2. parmak arası, S1 ayak dış kenarı.",
+      "Otonomik disrefleksi: T6 üstü kronik yaralanmada mesane/barsak distansiyonuyla ağır hipertansiyon."
      ]
     }
    ]
@@ -151,9 +330,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Nörolojik muayeneyi zamanlı olarak kaydet; ilerleme cerrahi kararını değiştirir.",
-      "Sert tahtadan ilk fırsatta indir; bası yaraları saatler içinde başlar.",
-      "Spinal kord yaralanmalı hastada karın muayenesi güvenilmez; düşük eşikle BT."
+      "Nörolojik muayeneyi saatiyle kaydet; ilerleme cerrahi kararını değiştirir.",
+      "Nörojenik şok düşündüğün hastada FAST ve pelvis grafisi olmadan karar verme.",
+      "Spinal kord yaralanmalı hastada karın muayenesi güvenilmez: düşük eşikle BT.",
+      "Aspirasyondan önce atropini çek: bradikardik SKY hastası asistoliye kayabilir."
      ]
     }
    ]
@@ -166,23 +346,33 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Sığ suya atlayan 20 yaşında erkek, kollarda ve bacaklarda güçsüzlük. KB 82/50, nabız 52, cilt sıcak. FAST negatif, pelvis stabil.",
+     "text": "Sığ suya atlayan 20 yaşında erkek, kollarda ve bacaklarda güçsüzlük. KB 82/50, nabız 52, deri sıcak. FAST negatif, pelvis grafisi normal.",
      "question": "Şokun nedeni ve tedavi?",
-     "answer": "Servikal spinal kord yaralanmasına bağlı nörojenik şok (kanama dışlandı). Omurga koruması, solunumu izle (gerekirse erken entübasyon), dikkatli sıvı, noradrenalin, bradikardide atropin; OAB hedefi 85-90 [T], BT ve MR, omurga cerrahisi."
+     "answer": "Servikal spinal kord yaralanmasına bağlı nörojenik şok (kanama araştırıldı). SHK, solunumu yakından izle (C5 üstü ise erken entübasyon, süksinilkolinden kaçın), kristaloid, OAB 85-90 hedefiyle noradrenalin, bradikardide atropin. BT, gerekirse MR, erken omurga cerrahisi; steroid yok."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
    "type": "textbook",
    "license": "paid",
    "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "aanssci13",
+   "title": "Guidelines for the management of acute cervical spine and spinal cord injuries: 2013 update",
+   "authors": "Walters BC, et al.",
+   "journal": "Neurosurgery. 2013;60(Suppl 1):82-91",
+   "year": 2013,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23839357/"
   },
   {
    "id": "utd",

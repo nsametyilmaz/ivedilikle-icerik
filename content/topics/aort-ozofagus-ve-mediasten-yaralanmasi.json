@@ -1,0 +1,403 @@
+{
+ "id": "aort-ozofagus-ve-mediasten-yaralanmasi",
+ "title": "Künt aort, kalp, özofagus ve mediasten yaralanması",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 21 + EAST",
+ "summary": [
+  "Bu yaralanmalar primer bakıda çoğu zaman sessizdir; **mekanizmadan şüphelenip sekonder bakıda aranır.**",
+  "**Künt aort yaralanması:** ani yavaşlama (araç, motosiklet, yaya, düşme). Hastaneye canlı ulaşanların tedavisiz kalan bir bölümü ilk günlerde ölür. **Normal göğüs grafisi dışlamaz; tanı ve dışlama BT anjiyo ile.**",
+  "Düşük dereceli aort yaralanmasında ilk ve çoğu zaman kesin tedavi **kan basıncı ve nabız kontrolüdür** (SKB < 100, nabız < 100; önce kısa etkili beta bloker, esmolol).",
+  "Aort yaralanmalı hastada ağır hipotansiyon genellikle **başka bir kanamadan** kaynaklanır; serbest aort rüptürü hastaneye ulaşmadan öldürür.",
+  "**Künt kalp yaralanması:** tarama EKG (ve troponin); ikisi de normalse anlamlı yaralanma olasılığı çok düşük.",
+  "**Özofagus yaralanması** çoğunlukla penetrandır, mediastinit gelişene dek sessiz kalabilir: BT + özofagoskopi, erken üst merkez."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Mekanizma:** ani yavaşlama = aortu düşün.",
+      "**Grafi normal ≠ aort sağlam:** BT anjiyo.",
+      "**Aort tedavisi:** SKB < 100, nabız < 100 (esmolol); derece III-IV onarım; merkez yoksa erken sevk.",
+      "**Kalp:** EKG + troponin; anormalse monitör, eko.",
+      "**Pnömomediasten:** çoğu alveol kaynaklı; transmediastinal yaralanmada özofagus ve havayolunu ara.",
+      "**Özofagus:** BT + nazik özofagoskopi; erken onarım, erken sevk."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "aort",
+   "title": "Künt aort yaralanması",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yaralanma çoğunlukla **ligamentum arteriozum** düzeyinde, sabit inen aort ile hareketli arkusun birleştiği yerde olur.",
+      "Mekanizma: önden ya da yandan yüksek hızlı çarpışma, motosiklet, yaya çarpması, yüksekten düşme, ezilme.",
+      "Yaşayarak gelen hastada yırtık adventisya ve çevre dokuyla geçici olarak sınırlıdır; tedavisiz kalırsa bir bölümü ilk 1-2 günde rüptüre olur."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Göğüs grafisinde aort yaralanması işaretleri",
+      "Not"
+     ],
+     "rows": [
+      [
+       "**Geniş mediasten**",
+       "Yatarak > 8 cm, ayakta > 6 cm (ATLS 11)"
+      ],
+      [
+       "Aort topuzu silik, büyük ya da arkus konturu bozuk",
+       ""
+      ],
+      [
+       "Sol apikal başlık (apical cap)",
+       "Plevra dışı kan"
+      ],
+      [
+       "Büyük sol hemotoraks",
+       ""
+      ],
+      [
+       "Sol ana bronşun aşağı itilmesi",
+       ""
+      ],
+      [
+       "Mide tüpünün ve trakeanın sağa kayması",
+       ""
+      ],
+      [
+       "Sol paravertebral çizginin genişlemesi",
+       ""
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Bu işaretlerin hiçbiri tek başına güvenilir değildir; normal grafi aort yaralanmasını dışlamaz.** Kuşkuda göğüs BT anjiyo yapılır; duyarlılığı ve negatif öngörü değeri %95-100 düzeyinde. BT kararsızsa transözofageal eko, damar içi USG ya da anjiyografi (nadiren gerekir).",
+     "refs": [
+      "atls11",
+      "eastbai"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Derece (SVS)",
+      "Lezyon",
+      "Genel yaklaşım"
+     ],
+     "rows": [
+      [
+       "I",
+       "İntima yırtığı",
+       "Medikal tedavi (KB ve nabız kontrolü), izlem BT"
+      ],
+      [
+       "II",
+       "İntramural hematom",
+       "Çoğunlukla medikal tedavi; seçilmiş hastada onarım"
+      ],
+      [
+       "III",
+       "Psödoanevrizma",
+       "**Onarım** (çoğunlukla endovasküler, TEVAR)"
+      ],
+      [
+       "IV",
+       "Rüptür (serbest kaçak)",
+       "**Acil onarım**"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "eastbai"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Medikal tedavi (hemen başla, cerrah gelene dek bekleme):** SKB < 100 mmHg ve nabız < 100/dk hedefi; ilk ilaç titre edilebilen kısa etkili beta bloker (esmolol). Ağrıyı iyi kontrol et.",
+      "Beta bloker ancak **kanaması kontrol altına alınmış** hastada; şoktaki hastada önce kanamayı durdur.",
+      "EAST 2015: uygun hastada açık cerrahiye göre **endovasküler onarım** (daha az ölüm ve parapleji), mümkünse **gecikmeli** onarım (önce diğer yaralanmalar stabilize edilir).",
+      "Merkezde vasküler ya da toraks cerrahisi yoksa **tanı konur konmaz sevk** başlatılır; sevk sırasında KB ve nabız hedefleri sürdürülür."
+     ],
+     "refs": [
+      "atls11",
+      "eastbai"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kalp",
+   "title": "Künt kalp yaralanması",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Mekanizma: direksiyon ya da ön göğse doğrudan darbe, sternum kırığı. Tablolar: aritmi (taşikardi, AF, VES, dal bloğu), duvar hareket bozukluğu, kapak ya da septum rüptürü, nadiren koroner diseksiyon.",
+      "**Tarama:** kuşkulu her hastaya **12 derivasyonlu EKG.** EKG normalse anlamlı yaralanma olasılığı düşüktür; EKG'ye **troponin I** eklenmesi negatif öngörü değerini artırır. İkisi de normalse kalp yönünden ek izleme gerek yok.",
+      "Yeni EKG bulgusu ya da yüksek troponin: **monitörlü izlem (24-48 saat).** Hemodinamik bozukluk ya da süren aritmi: **ekokardiyografi.**",
+      "**Sternum kırığı tek başına** künt kalp yaralanmasını göstermez; EKG ve troponin normalse kalp için yatış gerekmez.",
+      "Tamponad ve perikard sıvısı primer bakıda eFAST ile aranır (ayrıntı: C: Dolaşım, şok ve masif transfüzyon; Tamponad)."
+     ],
+     "refs": [
+      "atls11",
+      "eastbci"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mediasten",
+   "title": "Pnömomediasten ve özofagus yaralanması",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Pnömomediasten",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hava kaynağı: trakeobronşiyal ağaç, pnömotoraks ya da özofagus. Künt travmada büyük havayolu ve özofagus yaralanması nadirdir; **çoğu olguda hava yırtılan alveollerden** bronş kılıfları boyunca mediastene ilerler.",
+        "Çoğunda eşlik eden akciğer kontüzyonu, laserasyon ya da kot kırığı vardır.",
+        "İpuçları: boyun kökünde cilt altı amfizem, kalp sesleriyle eş zamanlı çıtırtı (**Hamman bulgusu**); nefes darlığı, ses değişikliği, göğüs ağrısı özgül değildir.",
+        "Grafide görülebilir; **BT daha duyarlı.** Transmediastinal ateşli silah yaralanmasında hemodinami düzeldikten sonra BT; kaynak bulunamaz ya da kuşku sürerse suda çözünen kontrastla yutma, özofagoskopi ve/veya bronkoskopi.",
+        "Tedavi nedene yöneliktir; izole alveol kaynaklı pnömomediasten genellikle izlenir."
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Özofagus yaralanması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Çoğunlukla **penetran**; künt travmada omurga kırığı parçası, mideye ani basınç, patlama ya da (özellikle bebekte) **agresif balon-maske ventilasyonu** lümen içi basıncı artırıp yırtabilir.",
+        "Kuşku: transmediastinal ateşli silah, omurga cismi kırığıyla birlikte ateşli silah yaralanması. Yüksek hızlı merminin kavitasyonu **gecikmiş perforasyon** yapabilir.",
+        "Göğüs ağrısı sık ama özgül değil; **mediastinit ve septik şok gelişene dek sessiz kalabilir.**",
+        "Ölümcül kanamada acil ameliyat; ameliyatta özofagus da bakılır. Hemodinamisi yeterli hastada **BT + özofagoskopi** en duyarlı ikili. BT bulguları: özofagus çevresinde hava-sıvı, mediastende toplanma, lümenle bağlantı.",
+        "Floroskopik (BT dışı) kontrastlı çalışma yaralanmaların **beşte birine kadarını** atlayabilir. Endoskopi az hava ile, nazikçe (sınırlı yırtığı büyütmemek için).",
+        "**Erken onarım daha iyi sonuç** verir; uygun merkezde stent, ameliyatı kaldıramayan hastada yatak başı drenaj. Yönetim karmaşık: **erken üst merkeze sevk.**"
+       ],
+       "refs": [
+        "atls11"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Diyafram ve göğüs duvarı (kısa)",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Künt diyafram yırtığı çoğunlukla **sol posterolateral,** 5-10 cm; sağ tarafı karaciğer korur. Grafide diyafram yüksek ya da silik, hemotoraks, anormal gaz gölgesi, göğüste mide tüpü; **ilk grafi normal olabilir.** Ayrıntı: B: Solunum ve göğsün ani tehditleri.",
+      "Birinci-ikinci kot, skapula ya da sternum kırığı yüksek enerjinin işaretidir: aort, kalp ve büyük damar yaralanmasını ara."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Geniş mediasten yatarak çekilen grafide sık 'sahte pozitif' verir; ama dar mediasten de aortu dışlamaz. Karar BT anjiyoya göre.",
+      "Şoktaki aort yaralanmalı hastaya esmolol başlamak: önce kanamayı bul (karın, pelvis, göğüs); hipotansiyonun nedeni çoğunlukla aort değildir.",
+      "Pnömomediasteni her zaman özofagus sanmak (çoğu alveoler) ya da her zaman masum sanmak (transmediastinal yaralanmada değil)."
+     ],
+     "refs": [
+      "atls11",
+      "eastbai"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Aort kuşkusunda KB ve nabız hedefini BT sonucunu beklemeden koy (ağrı kontrolü + esmolol).",
+      "EKG + troponin I ikisi de normal = künt kalp yaralanması yönünden güvenli.",
+      "Transmediastinal yaralanmada BT, yolu (trajektoriyi) göstererek hangi yapının araştırılacağını belirler."
+     ],
+     "refs": [
+      "atls11",
+      "eastbci"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Aort yaralanmasının en sık yeri olan istmus, fetal yaşamın kalıntısı ligamentum arteriozumun hemen distalidir: arkus sallanır, inen aort sabit kalır ve yırtılma bu menteşede olur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hamman bulgusu adını 1939'da kendiliğinden pnömomediasteni tanımlayan Louis Hamman'dan alır; travmada da aynı 'kalple birlikte çıtırdayan' sestir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ani yavaşlama = aort.",
+      "Normal grafi dışlamaz; BT anjiyo.",
+      "SKB < 100, nabız < 100, esmolol.",
+      "Derece III-IV = onarım.",
+      "Kalp: EKG + troponin.",
+      "Özofagus: BT + nazik endoskopi; erken sevk."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Künt aort yaralanmasının en sık yeri: ligamentum arteriozum düzeyi (istmus).",
+      "Göğüs grafisinde mediasten genişliği sınırı: yatarak > 8 cm, ayakta > 6 cm.",
+      "Künt kalp yaralanması taramasında ilk test: EKG.",
+      "Floroskopik kontrastlı özofagus çalışması yaralanmaların beşte birine kadarını atlayabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağır yavaşlamalı hastada travma BT protokolüne göğüs BT anjiyoyu baştan ekle.",
+      "Esmololü başlamadan önce yeterli opioid ver; ağrı ve ajitasyon KB'yi yükselten en kolay düzeltilen etkenlerdir.",
+      "Sevk edeceğin aort yaralanmalı hastada esmolol infüzyonunu ve hedefleri yazılı devret."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 km/sa önden çarpışma, emniyet kemerli 45 yaşında sürücü. KB 150/90, nabız 110. Yatarak çekilen grafide mediasten 9 cm, aort topuzu silik. FAST negatif.",
+     "question": "Ne yaparsın?",
+     "answer": "Künt aort yaralanması kuşkusu: göğüs BT anjiyo. Ağrı kontrolü ve esmolol ile SKB < 100, nabız < 100. Derece III-IV ise onarım (çoğunlukla TEVAR); merkezde olanak yoksa tanı konur konmaz sevk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "eastbai",
+   "title": "Evaluation and management of blunt traumatic aortic injury: a practice management guideline from the Eastern Association for the Surgery of Trauma",
+   "authors": "Fox N, et al.",
+   "journal": "J Trauma Acute Care Surg. 2015;78(1):136-146",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25539215/"
+  },
+  {
+   "id": "eastbci",
+   "title": "Screening for blunt cardiac injury: an Eastern Association for the Surgery of Trauma practice management guideline",
+   "authors": "Clancy K, et al.",
+   "journal": "J Trauma Acute Care Surg. 2012;73(5 Suppl 4):S301-S306",
+   "year": 2012,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23114485/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Blunt thoracic aortic injury",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=blunt%20thoracic%20aortic%20injury"
+  }
+ ]
+}

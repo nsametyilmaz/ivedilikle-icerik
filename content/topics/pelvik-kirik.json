@@ -1,86 +1,241 @@
 {
  "id": "pelvik-kirik",
- "title": "Pelvik kırık",
+ "title": "Pelvis kırığı ve kanama",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "WSES 2017 + Avrupa travma kılavuzu 2023",
+ "mainGuideline": "ATLS 11 (2025), bölüm 10 ve 21 + WSES 2017 + Avrupa travma kılavuzu 2023",
  "summary": [
-  "Yüksek enerjili travmada instabil pelvik kırık ciddi retroperitoneal kanama yapar; kanamanın çoğu venöz pleksustan.",
-  "Pelvik kuşak, büyük trokanterler hizasına; pelvisi tekrar tekrar sıkıştırarak muayene etme.",
-  "İnstabil hastada: kan, TXA, pelvik kuşak; sonra preperitoneal paketleme ve/veya anjiyoembolizasyon (merkeze göre); gerekirse REBOA.",
-  "Meatusta kan, perine hematomu, yüksek prostat = üretra yaralanması; sonda takmadan önce retrograd üretrografi.",
-  "Açık pelvik kırık (rektum, vajina) yüksek mortaliteli; antibiyotik ve diversiyon."
+  "Pelvis kırığına bağlı ölümde **geri döndürülebilir en büyük etken kanamadır.** Hipotansif pelvis kırıklı hastanın ölüm oranı yüksektir.",
+  "Pelvis 4-6 L kan alabilir; kanamanın büyük bölümü (yaklaşık %85) **venöz pleksus ve kırık yüzeylerinden,** kalanı iç iliak dallarından.",
+  "Kanamalı kırıkta çoğunlukla **arka halka** (sakroiliak ve bağlar) bozulmuştur.",
+  "**Pelvik kuşak büyük trokanterler düzeyinde;** pelvisi ittirip çekerek muayene etme. Kuşak geçici bir önlemdir.",
+  "Hemodinamisi bozuk hastada sıra: kan ürünleri, TXA, kuşak, FAST; sonra **anjiyoembolizasyon ve/veya preperitoneal paketleme,** gerekirse eksternal fiksatör.",
+  "**REBOA** yalnız aynı merkezde kesin kanama kontrolü yapılabiliyorsa; sevk öncesi stabilizasyon aracı değildir.",
+  "Kaynak yoksa **erken sevk.** Üretra ağzında kan ya da perine hematomu = sondadan önce retrograd üretrografi."
  ],
  "sections": [
   {
-   "key": "tedavi",
-   "title": "Yönetim",
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Hipotansiyon + pelvis kırığı:** kanama pelvisten olabilir; FAST negatifse daha da olası.",
+      "**Kuşak:** büyük trokanterler, dizler ve ayak bilekleri birbirine bağlı (iç rotasyon).",
+      "**Kan + TXA + kuşak**, sonra anjiyo ve/veya paketleme.",
+      "**FAST(+) ise** önce laparotomi (+ preperitoneal paketleme).",
+      "**REBOA:** yalnız kesin tedavi aynı yerdeyse.",
+      "**Üretra:** ağızda kan = önce RUG.",
+      "**Yaşlı:** düşük enerjili yan bası bile kanatır."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "mekanizma",
+   "title": "Mekanizma ve sınıflama",
    "minutes": 3,
    "blocks": [
     {
-     "type": "flow",
-     "title": "Pelvik kırık + hemodinamik instabilite",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Pelvik kırık + şok"
-      },
-      {
-       "kind": "step",
-       "text": "Pelvik kuşak (büyük trokanter), kan ürünleri, TXA"
-      },
-      {
-       "kind": "step",
-       "text": "FAST: karın içi kanama?"
-      },
-      {
-       "kind": "decision",
-       "text": "FAST pozitif mi?",
-       "yes": "Laparotomi + preperitoneal paketleme",
-       "no": "Anjiyoembolizasyon ve/veya preperitoneal paketleme"
-      },
-      {
-       "kind": "step",
-       "text": "Eksternal fiksasyon"
-      },
-      {
-       "kind": "end",
-       "text": "Dirençli şok: REBOA (merkeze göre)"
-      }
+     "type": "table",
+     "headers": [
+      "Young-Burgess",
+      "Mekanizma",
+      "Ne olur",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "**Ön-arka bası (APC, 'açık kitap')**",
+       "Motosiklet, önden çarpışma",
+       "Yarım pelvis **dışa döner,** simfizis ayrılır, arka bağlar yırtılır; pelvis hacmi artar, venöz pleksus ve iç iliak dalları yırtılır",
+       "APC II-III'te **ağır kanama**"
+      ],
+      [
+       "**Yan bası (LC)**",
+       "Araç kazasında **en sık** mekanizma",
+       "Yarım pelvis **içe döner,** hacim azalır; pubis mesane ve üretrayı yaralayabilir",
+       "Çoğu stabil; ama **yaşlı ve kırılganda** düşük enerjide bile ağır kanama"
+      ],
+      [
+       "**Dikey kayma (VS)**",
+       "Yüksekten düşme",
+       "Sakroiliak eklem dikey yerinden oynar, iliak damarlar yırtılır, sakrospinöz ve sakrotüberöz bağlar kopar",
+       "**En instabil,** ağır kanama"
+      ],
+      [
+       "Kombine",
+       "Birden fazla kuvvet",
+       "",
+       "Değişken"
+      ]
      ],
      "refs": [
-      "wses17pelvis",
-      "eutrauma23"
+      "atls11",
+      "wses17pelvis"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "Young-Burgess",
-      "Mekanizma ve risk"
+      "WSES sınıfı",
+      "Mekanik (Young-Burgess)",
+      "Hemodinami",
+      "Genel yol"
      ],
      "rows": [
       [
-       "APC (ön-arka bası, 'açık kitap')",
-       "Simfizis ayrılması; APC II-III yüksek kanama riski"
+       "**I (hafif)**",
+       "APC I, LC I",
+       "Stabil",
+       "Ameliyatsız (BT, izlem)"
       ],
       [
-       "LC (yan bası)",
-       "En sık; çoğu stabil, LC III daha ağır"
+       "**II (orta)**",
+       "LC II-III, APC II-III",
+       "Stabil",
+       "Kuşak, BT; arteriyel kaçakta anjiyoembolizasyon; sonra ortopedik tespit"
       ],
       [
-       "VS (dikey kayma)",
-       "Yüksekten düşme; en instabil"
+       "**III (orta)**",
+       "VS, kombine",
+       "Stabil",
+       "Aynı; VS'de iskelet traksiyonu ya da erken tespit"
       ],
       [
-       "Kombine",
-       "Birden fazla mekanizma"
+       "**IV (ağır)**",
+       "Herhangi biri",
+       "**Bozuk**",
+       "Kuşak, kan, TXA; preperitoneal paketleme, eksternal fiksasyon, anjiyoembolizasyon; seçilmiş hastada REBOA"
       ]
      ],
      "refs": [
+      "wses17pelvis",
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Kanamalı pelvis kırığında yönetim",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Pelvis kırığı + hemorajik şok",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "xABCDE, kan ürünleri (oranlı), TXA"
+      },
+      {
+       "kind": "step",
+       "text": "Pelvik kuşak (ya da çarşaf) büyük trokanterler düzeyinde; dizleri ve ayak bileklerini bağla"
+      },
+      {
+       "kind": "step",
+       "text": "FAST ve pelvis grafisi; erken travma cerrahı, ortopedi, girişimsel radyoloji"
+      },
+      {
+       "kind": "decision",
+       "text": "FAST pozitif mi?",
+       "yes": "Laparotomi + preperitoneal paketleme (± eksternal fiksatör)",
+       "no": "Preperitoneal paketleme ve/veya anjiyoembolizasyon (merkezde hangisi hızlıysa)"
+      },
+      {
+       "kind": "step",
+       "text": "Gerekirse ikinci yöntem: yöntemler birbirini dışlamaz"
+      },
+      {
+       "kind": "end",
+       "text": "Olanak yoksa: hasar kontrol resüsitasyonu sürerken erken sevk"
+      }
+     ],
+     "refs": [
+      "atls11",
+      "wses17pelvis",
+      "eutrauma23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Pelvik kuşak:** ticari kuşak, çarşaf ya da benzeri; **büyük trokanterler** hizasında (iliak kanatlarda değil). Bacakların iç rotasyonu hacmi azaltır. Geçici önlemdir: sıkı ya da uzun kalırsa kemik çıkıntılarda **cilt yarası** yapar; düzenli kontrol et, mümkün olan en kısa sürede kesin tespit.",
+      "**Anjiyoembolizasyon:** arteriyel kanamada (BT'de kontrast kaçağı) sık kullanılır.",
+      "**Preperitoneal paketleme:** ilk girişim olarak ya da anjiyo gecikecek veya yoksa; venöz ve kırık yüzeyi kanamasına etkili.",
+      "**REBOA:** bazı merkezlerde pelvis kanamalı şokta; balon şişikken resüsitasyon sürer ve **hemen** kesin girişime geçilir. ATLS 11: sevk öncesi stabilizasyon için değildir, aynı kurumda kesin hemostaz yoksa yerleştirilmez (ayrıntı: REBOA konusu).",
+      "Hemodinamisi bozuk pelvis kırıklı hastada ya da önemli solid organ yaralanmasında **cerrahi ve anjiyografi olanağının olmaması erken sevk endikasyonudur.**"
+     ],
+     "refs": [
+      "atls11",
+      "wses17pelvis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "eslik",
+   "title": "Eşlik eden yaralanmalar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Üretra ve mesane:** özellikle LC ve simfizis ayrılmasında. Üretra ağzında kan, perine ya da skrotum hematomu, idrar yapamama: sondadan önce **retrograd üretrografi** (ayrıntı: Genitoüriner travma).",
+      "**Açık pelvis kırığı:** perine, rektum ya da vajinada kesi; rektal ve vajinal muayene şart. Ölüm oranı yüksek; geniş spektrumlu antibiyotik, erken cerrahi; gerekirse dışkı diversiyonu.",
+      "**Morel-Lavallée lezyonu:** büyük trokanter üzerinde cilt altı yağın fasyadan sıyrılması; enfeksiyon ve cerrahi kesi planı için önemli.",
+      "Sakrum kırığında lumbosakral pleksus; asetabulum kırığında kalça çıkığı ve siyatik sinir."
+     ],
+     "refs": [
+      "atls11",
+      "wses17pelvis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Kuşağı iliak kanatlara ya da beline takmak: etkisiz, hatta kırığı açabilir.",
+      "Pelvisi tekrar tekrar sıkıştırıp 'stabil mi' diye bakmak: pıhtıyı bozar.",
+      "Yaşlıda yan bası kırığını 'düşük enerji, stabil' diye geçmek.",
+      "REBOA'yı sevk öncesi köprü sanmak."
+     ],
+     "refs": [
+      "atls11",
+      "wses17pelvis"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Mekanizma pelvis kırığını düşündürüyorsa kuşağı grafiden önce tak.",
+      "Hemodinamisi bozuk + FAST negatif + pelvis kırığı = kaynak pelvis; girişimsel radyoloji ya da paketleme ekibini erken çağır.",
+      "Kuşak altındaki cildi düzenli kontrol et, saatini yaz."
+     ],
+     "refs": [
+      "atls11",
       "wses17pelvis"
      ]
     }
@@ -94,12 +249,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Pelvik kuşak yanlışlıkla iliak kanatlara takılırsa etkisiz kalır, hatta kırığı açabilir; doğru yer büyük trokanterlerdir."
+     "text": "Pelvis kanamasının büyük bölümü venöz olduğu için anjiyoembolizasyon her hastada yetmez; preperitoneal paketleme bu yüzden Avrupa'da ve Kuzey Amerika'da giderek ilk basamak olarak kullanılıyor."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "İnstabil pelvik kırıklı hastaların yaklaşık %85'inde kanama venöz pleksus ve kırık yüzeylerinden kaynaklanır; bu yüzden anjiyoembolizasyon her zaman yeterli olmaz ve preperitoneal paketleme gerekir."
+     "text": "Destot bulgusu (inguinal bağ üstünde, skrotumda ya da uylukta hematom) pelvis kırığına bağlı kanamanın dışa yansımasıdır."
     }
    ]
   },
@@ -113,9 +268,11 @@
      "kind": "reminder",
      "items": [
       "Kuşak = büyük trokanter.",
-      "Pelvisi tekrar tekrar sıkıştırma.",
-      "Meatusta kan = önce retrograd üretrografi.",
-      "Venöz kanama = paketleme; arteriyel = anjiyo."
+      "Pelvisi ittirip çekme.",
+      "Kanamanın çoğu venöz: paketleme; arteriyel kaçak: anjiyo.",
+      "REBOA yalnız kesin tedavi aynı yerdeyse.",
+      "Ağızda kan = önce RUG.",
+      "Erken sevk."
      ]
     }
    ]
@@ -129,9 +286,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "APC kırıklarında pelvik hacim artar, kanama riski en yüksektir.",
-      "Morel-Lavallée lezyonu: büyük trokanter üzerinde deri altı yağın fasyadan ayrılması.",
-      "Destot bulgusu: inguinal ligament üstünde veya skrotumda hematom."
+      "En sık pelvis kırığı mekanizması: yan bası (LC).",
+      "En çok hacim artıran: ön-arka bası (açık kitap).",
+      "En instabil: dikey kayma (yüksekten düşme).",
+      "WSES IV: mekanizmadan bağımsız, hemodinamisi bozuk pelvis kırığı."
      ]
     }
    ]
@@ -145,9 +303,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Kuşak yoksa çarşafı trokanterler hizasında sıkıca bağla ve klemple.",
-      "Kuşağı takınca dizleri ve ayak bileklerini birbirine bağlamak iç rotasyonu korur.",
-      "Kuşağın altında cilt basısı olur; 24 saat içinde çıkarılmak veya kesin tespit yapılmalı."
+      "Kuşak yoksa çarşafı trokanterler hizasında sıkıca sar ve klemple.",
+      "Kuşağı takınca dizleri ve ayak bileklerini bant ya da sargıyla birbirine bağla.",
+      "Femoral arter yolu gerekecekse kuşağı kasık bölgesini açık bırakacak şekilde konumlandır."
      ]
     }
    ]
@@ -160,14 +318,24 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Motosiklet kazası, 40 yaşında erkek; KB 80/50, pelvis grafisinde simfizis ayrılması (açık kitap), FAST negatif, meatusta kan.",
+     "text": "Motosiklet kazası, 40 yaşında erkek; KB 80/50, nabız 130. Pelvis grafisinde simfizis ayrılması (açık kitap), FAST negatif, üretra ağzında kan.",
      "question": "Yönetim?",
-     "answer": "APC tipi instabil pelvik kırık. Büyük trokanterlere pelvik kuşak, masif transfüzyon, TXA, FAST negatif olduğu için anjiyoembolizasyon ve/veya preperitoneal paketleme. Meatusta kan: sonda takma, retrograd üretrografi, gerekirse suprapubik kateter."
+     "answer": "APC tipi, hemodinamisi bozuk pelvis kırığı (WSES IV). Büyük trokanterlere kuşak, oranlı kan ve TXA; FAST negatif olduğu için preperitoneal paketleme ve/veya anjiyoembolizasyon. Üretra ağzında kan: sonda yok, retrograd üretrografi, gerekirse suprapubik kateter. Olanak yoksa erken sevk."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "wses17pelvis",
    "title": "Pelvic trauma: WSES classification and guidelines",
@@ -187,16 +355,6 @@
    "type": "guideline",
    "license": "open-commercial",
    "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/"
-  },
-  {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
-   "type": "textbook",
-   "license": "paid",
-   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
   },
   {
    "id": "utd",

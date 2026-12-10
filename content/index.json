@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 54,
+ "contentVersion": 55,
  "updatedAt": "2026-12-10",
  "chapters": [
   {
@@ -105,7 +105,7 @@
    "id": "travma",
    "no": 15,
    "title": "Travma",
-   "mainSources": "ATLS, WSES, NICE, EAST",
+   "mainSources": "ATLS 11 (2025), EAST, WSES, Avrupa travma kılavuzu, NICE, TCCC",
    "kind": "topic"
   },
   {
@@ -2393,134 +2393,123 @@
   },
   {
    "id": "primer-ve-sekonder-baki",
-   "title": "Primer ve sekonder bakı",
+   "title": "Primer bakı (xABCDE)",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Primer bakı: xABCDE; ölümcül olanı bulduğun anda tedavi et.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 24,
+   "summary": "**ATLS 11'in omurgası xABCDE'dir:** x = ölümcül dış kanama, A = havayolu (servikal hareket kısıtlamasıyla), B = solunum, C = dolaşım ve kanama kontrolü, D = nörolojik durum, E = açığa çıkarma ve çevre (ısı).",
    "kind": "topic"
   },
   {
-   "id": "hemorajik-sok-ve-masif-transfuzyon",
-   "title": "Hemorajik şok ve masif transfüzyon",
+   "id": "travma-ekibi-ve-iletisim",
+   "title": "Travma ekibi ve iletişim",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Masif transfüzyon: 24 saatte ≥ 10 ünite eritrosit ya da 1 saatte ≥ 3-4 ünite; erken öngörü için ABC skoru veya şok indeksi.",
+   "updatedAt": "2026-12-10",
+   "minutes": 17,
+   "summary": "Önlenebilir hataların çoğu **durumsal farkındalık ve iletişim** hatasıdır. ATLS 11 ekip çalışmasını ekten çıkarıp ayrı bölüm yaptı.",
    "kind": "topic"
   },
   {
-   "id": "txa",
-   "title": "TXA",
+   "id": "olumcul-dis-kanama-kontrolu",
+   "title": "x: Ölümcül dış kanama kontrolü",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 10,
-   "summary": "Traneksamik asit: kanayan veya kanama riski yüksek travma hastasına yaralanmadan sonraki ilk 3 saatte.",
+   "updatedAt": "2026-12-10",
+   "minutes": 18,
+   "summary": "**x adımı:** sürekli, büyük hacimli ya da fışkıran, **basıyla kontrol edilebilir** dış kanamayı hastanın gelişiyle birlikte durdur. Havayolu ile aynı anda yapılır.",
    "kind": "topic"
   },
   {
-   "id": "kafa-travmasi-ve-bt-kurallari",
-   "title": "Kafa travması ve BT kuralları",
+   "id": "travmada-havayolu",
+   "title": "A: Travmada havayolu",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "Hafif kafa travmasında (GKS 13-15) BT ihtiyacı için Kanada BT kafa kuralı veya NICE ölçütleri.",
-   "kind": "topic"
-  },
-  {
-   "id": "servikal-omurga-nexus-kanada-c-spine",
-   "title": "Servikal omurga: NEXUS ve Kanada C-spine",
-   "chapter": "travma",
-   "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Uyanık ve stabil hastada görüntüleme ihtiyacını NEXUS veya Kanada C-spine kuralı belirler; Kanada kuralı daha duyarlı ve özgül.",
-   "kind": "topic"
-  },
-  {
-   "id": "spinal-kord-yaralanmasi",
-   "title": "Spinal kord yaralanması",
-   "chapter": "travma",
-   "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Defisit düzeyini ve tamlığını belirle (ASIA/ISNCSCI); sakral koruma (perianal duyu, istemli anal kasılma) varsa yaralanma tam değildir.",
+   "updatedAt": "2026-12-10",
+   "minutes": 30,
+   "summary": "**Konuşabilen hastanın havayolu o an açıktır;** yine de yüz, boyun ve yanık yaralanmasında ödem saatler içinde artar: sık yeniden değerlendir.",
    "kind": "topic"
   },
   {
    "id": "toraks-travmasi",
-   "title": "Toraks travması",
+   "title": "B: Solunum ve göğsün ani tehditleri",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 27,
+   "summary": "**Bak, dinle, hisset:** boyun ve göğsü aç (boyunluğun önünü geçici aç, manuel stabilizasyonu sürdür), trakea yeri, boyun venleri, hareket simetrisi, ön (2-3. aralık) ve yan (5-6. aralık) solunum sesleri, hassasiyet ve krepitasyon.",
+   "kind": "topic"
+  },
+  {
+   "id": "hemorajik-sok-ve-masif-transfuzyon",
+   "title": "C: Dolaşım, şok ve masif transfüzyon",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 31,
+   "summary": "**Travmada şokun en sık nedeni kanamadır.** Soğuk deri + taşikardi = şok, aksi kanıtlanana dek. Taşikardi en erken ölçülebilir bulgudur; hipotansiyon geç.",
+   "kind": "topic"
+  },
+  {
+   "id": "txa",
+   "title": "TXA (traneksamik asit)",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
    "minutes": 14,
-   "summary": "Ölümcül altılı (primer bakıda): havayolu obstrüksiyonu, tansiyon pnömotoraks, açık pnömotoraks, masif hemotoraks, yelken göğüs, tamponad.",
+   "summary": "**Endikasyon:** ağır kanamalı (özellikle hipotansif) ya da kanama riski yüksek travma hastası, **yaralanmadan sonraki ilk 3 saat** içinde. Ne kadar erken o kadar iyi.",
    "kind": "topic"
   },
   {
-   "id": "abdominal-travma-ve-fast",
-   "title": "Abdominal travma ve FAST",
+   "id": "kafa-travmasi-ve-bt-kurallari",
+   "title": "D: Travmatik beyin hasarı ve BT kuralları",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 12,
-   "summary": "İnstabil hasta + FAST pozitif = laparotomi (veya kanama kontrolü); stabil hastada kontrastlı BT.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 26,
+   "summary": "**Amaç ikincil beyin hasarını önlemek:** tek bir hipoksi ya da hipotansiyon atağı bile ölümü artırır; ikisi birlikte riski **iki katına** çıkarır.",
    "kind": "topic"
   },
   {
-   "id": "pelvik-kirik",
-   "title": "Pelvik kırık",
+   "id": "servikal-omurga-nexus-kanada-c-spine",
+   "title": "D: Omurga hareket kısıtlaması ve servikal omurga",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Yüksek enerjili travmada instabil pelvik kırık ciddi retroperitoneal kanama yapar; kanamanın çoğu venöz pleksustan.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 19,
+   "summary": "ATLS 11 'immobilizasyon' yerine **spinal hareket kısıtlaması (SHK)** der: hiçbir yöntem tam immobilizasyon sağlamaz.",
    "kind": "topic"
   },
   {
-   "id": "uriner-sistem-travmasi",
-   "title": "Üriner sistem travması",
+   "id": "spinal-kord-yaralanmasi",
+   "title": "D: Spinal kord yaralanması ve nörojenik şok",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Böbrek yaralanmalarının çoğu künt ve konservatif izlenir; instabilite veya devam eden kanamada anjiyoembolizasyon veya cerrahi.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 22,
+   "summary": "**Sakral koruma** (perianal duyu, istemli anal kasılma, ayak başparmağı fleksiyonu) varsa yaralanma **tam değildir:** prognoz daha iyi. Bulbokavernöz refleks ya da anal refleks sakral koruma sayılmaz.",
    "kind": "topic"
   },
   {
-   "id": "ekstremite-vaskuler-yaralanmasi",
-   "title": "Ekstremite vasküler yaralanması",
+   "id": "e-aciga-cikarma-ve-travma-hipotermisi",
+   "title": "E: Açığa çıkarma ve travmada hipotermi",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Kesin (hard) bulgular: pulsatil kanama, büyüyen hematom, nabız yokluğu, üfürüm/thrill, distal iskemi = doğrudan cerrahi.",
-   "kind": "topic"
-  },
-  {
-   "id": "kompartman-sendromu",
-   "title": "Kompartman sendromu",
-   "chapter": "travma",
-   "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Kapalı fasya bölmesinde basınç artışı: kas ve sinir iskemisi. En sık tibia kırığı ve ön bacak kompartmanı.",
+   "updatedAt": "2026-12-10",
+   "minutes": 18,
+   "summary": "E'nin iki amacı: **1) tümüyle soyup gözden kaçan yaralanmayı bulmak, 2) yaşamı tehdit eden çevresel durumu (hipotermi, hipertermi) hemen tedavi etmek.**",
    "kind": "topic"
   },
   {
@@ -2528,32 +2517,197 @@
    "title": "Yanıklar ve sıvı tedavisi",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 16,
-   "summary": "Yanık alanı (TYVA): erişkinde dokuzlar kuralı, çocukta Lund-Browder; yüzeyel (1. derece) yanık hesaba katılmaz.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 28,
+   "summary": "**Önce yanmayı durdur:** ateşi söndür, kaynaktan uzaklaştır; kimyasal tozu fırçala, bol suyla yıka. Yanığı **20 dakika oda ısısında akan suyla** soğut (ilk 3 saatte etkili); **buz yok;** sonra sıcak, kuru örtü.",
    "kind": "topic"
   },
   {
    "id": "inhalasyon-hasari",
-   "title": "İnhalasyon hasarı",
+   "title": "İnhalasyon hasarı, CO ve siyanür",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Kapalı alan yangını, yüzde yanık, yanık burun kılları, ağızda kurum, ses kısıklığı, stridor = inhalasyon hasarı düşün.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 18,
+   "summary": "Yanık merkezine yatanların **%2-14'ünde** inhalasyon hasarı; deri yanığı olmadan da olur. Üç tip: **supraglottik (ısı, ödem), subglottik (kimyasal, partikül), sistemik zehirlenme (CO, siyanür).**",
    "kind": "topic"
   },
   {
-   "id": "maksillofasiyal-travma",
-   "title": "Maksillofasiyal travma",
+   "id": "kas-iskelet-travmasi",
+   "title": "Kas-iskelet sistemi travması",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Öncelik havayolu: kanama, ödem, instabil mandibula veya orta yüz kırığı havayolunu tıkayabilir.",
+   "updatedAt": "2026-12-10",
+   "minutes": 29,
+   "summary": "ATLS 11 kas-iskelet yaralanmasını üç önceliğe ayırır: **yaşamı tehdit eden** (pelvis ve büyük arter kanaması, travmatik amputasyon, iki taraflı femur), **uzvu tehdit eden** (açık kırık, eklem içine penetran yara, büyük eklem çıkığı, iskemik damar yaralanması, kompartman, ezilme) ve **kalıcı işlev kaybı yapabilen** (sinir, eklem-bağ, izole kırık).",
+   "kind": "topic"
+  },
+  {
+   "id": "ekstremite-vaskuler-yaralanmasi",
+   "title": "Ekstremite vasküler yaralanması ve amputasyon",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 16,
+   "summary": "**Kesin bulgular** (pulsatil kanama, büyüyen ya da pulsatil hematom, distal nabız yokluğu, üfürüm/thrill, distal iskemi) = arter yaralanması: kanamayı kontrol et, **doğrudan cerrahi.**",
+   "kind": "topic"
+  },
+  {
+   "id": "kompartman-sendromu",
+   "title": "Kompartman sendromu",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 14,
+   "summary": "Esnemeyen bölmede basınç artışı: iskemi, venöz konjesyon, kas ve sinir hasarı. Fasya şart değil: **deri tek başına** kısıtlayıcı olabilir; **açık kırıkta da** gelişir.",
+   "kind": "topic"
+  },
+  {
+   "id": "pediatrik-travma",
+   "title": "Çocukta travma",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 29,
+   "summary": "Çocuk küçük erişkin değildir: küçük gövdeye düşen enerji **çoklu yaralanma** yapar; büyük baş **kafa travmasını** sıklaştırır; geniş yüzey alanı **hızlı hipotermi** demektir.",
+   "kind": "topic"
+  },
+  {
+   "id": "geriatrik-travma",
+   "title": "Yaşlı erişkinde travma",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 25,
+   "summary": "En sık mekanizma **ayakta düşme;** önemsiz görünen düşme kot kırıkları, beyin kanaması, servikal kırık ve pelvis kırığı yapar. Yaşlı travma hastası **sık olarak eksik triyajlanır.**",
+   "kind": "topic"
+  },
+  {
+   "id": "gebe-travmasi",
+   "title": "Gebede travma",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 24,
+   "summary": "**Bebeği kurtarmanın en iyi yolu anneyi kurtarmaktır.** Fetal ölümün başlıca nedeni annede şok ve ölümdür. Önce anne, sonra fetüs, sonra sekonder bakı.",
+   "kind": "topic"
+  },
+  {
+   "id": "sekonder-baki",
+   "title": "Sekonder bakı",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 24,
+   "summary": "Primer bakı ölümcül olanı bulur; **sekonder bakı her yaralanmayı bulur.** Primer bakı bitmeden ve hasta hemodinamik olarak normal ya da düzelmiş değilse **başlamaz.**",
+   "kind": "topic"
+  },
+  {
+   "id": "definitif-bakima-transfer",
+   "title": "Definitif bakıma transfer",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 20,
+   "summary": "Sonuç, hastanın **zamanında doğru merkeze** ulaşmasına bağlıdır. Transfer planlı ve yapılandırılmış bir olaydır; travma merkezi içinde acilden ameliyathaneye geçiş de transferdir.",
+   "kind": "topic"
+  },
+  {
+   "id": "travma-sistemleri-ve-kitlesel-olay",
+   "title": "Travma sistemleri, kitlesel olay ve afet",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 18,
+   "summary": "Travma sisteminin amacı: **doğru hasta, doğru yerde, doğru zamanda doğru bakım.** Travma merkezinde tedavi edilenlerde ölüm riski travma merkezi olmayanlara göre yaklaşık **%25 daha düşük** bulundu.",
+   "kind": "topic"
+  },
+  {
+   "id": "yaralanma-onleme-ve-travma-bilgili-bakim",
+   "title": "Yaralanma önleme ve travma bilgili bakım",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 17,
+   "summary": "Kazalar çoğunlukla **öngörülebilir ve önlenebilir:** belirli yerlerde ve gruplarda kümelenir. Travma ekibi önleme için en güncel yerel veriyi taşır.",
+   "kind": "topic"
+  },
+  {
+   "id": "kotu-haber-verme",
+   "title": "Travmada kötü haber verme ve bakım hedefleri",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 16,
+   "summary": "Kötü haber de primer bakı gibi **hazırlık ve yapı** ister; doğaçlama nadiren işe yarar.",
+   "kind": "topic"
+  },
+  {
+   "id": "aort-ozofagus-ve-mediasten-yaralanmasi",
+   "title": "Künt aort, kalp, özofagus ve mediasten yaralanması",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 22,
+   "summary": "Bu yaralanmalar primer bakıda çoğu zaman sessizdir; **mekanizmadan şüphelenip sekonder bakıda aranır.**",
+   "kind": "topic"
+  },
+  {
+   "id": "abdominal-travma-ve-fast",
+   "title": "Karın travması: FAST, BT ve laparotomi kararı",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 33,
+   "summary": "İlk iş: **dolaşım basamağında gövde kanamasını ara.** Hemodinamisi bozuk, çoklu künt yaralı hastada FAST (yoksa DPL) ile karın içi kanama ya da kirlenme hızla değerlendirilir.",
+   "kind": "topic"
+  },
+  {
+   "id": "pelvik-kirik",
+   "title": "Pelvis kırığı ve kanama",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 21,
+   "summary": "Pelvis kırığına bağlı ölümde **geri döndürülebilir en büyük etken kanamadır.** Hipotansif pelvis kırıklı hastanın ölüm oranı yüksektir.",
+   "kind": "topic"
+  },
+  {
+   "id": "uriner-sistem-travmasi",
+   "title": "Genitoüriner travma",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 19,
+   "summary": "Böbrek, üreter, mesane, üretra ve dış genital yaralanmaları çoğunlukla çoklu travmanın parçasıdır; **önce xABCDE.**",
+   "kind": "topic"
+  },
+  {
+   "id": "penetran-travma",
+   "title": "Penetran travma: ateşli silah, bıçak ve saplı cisim",
+   "chapter": "travma",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-10",
+   "minutes": 28,
+   "summary": "Yaklaşım künt travmadaki gibi **xABCDE;** ama 'x' (dış kanama) ve 'E' (tam soyma) penetran travmada daha da kritiktir.",
    "kind": "topic"
   },
   {
@@ -2561,43 +2715,43 @@
    "title": "Penetran boyun yaralanması",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Platizmayı geçen yaralanma ciddi kabul edilir; yarayı acilde derinlemesine keşfetme veya sonda ile yoklama.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 21,
+   "summary": "**Platizmayı geçen** yaralanma ciddidir. Penetran boyun yaralanmalarında damar yaralanması sık (%40'a kadar), aerodigestif yaralanma da sık.",
    "kind": "topic"
   },
   {
-   "id": "geriatrik-travma",
-   "title": "Geriatrik travma",
+   "id": "maksillofasiyal-travma",
+   "title": "Yüz ve maksillofasiyal travma",
    "chapter": "travma",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Yaşlıda 'normal' vital bulgular şoku gizleyebilir: beta-bloker, hipertansiyon öyküsü, azalmış fizyolojik rezerv.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 19,
+   "summary": "**Önce havayolu:** kanama, ödem, yumuşak doku çökmesi, iki taraflı mandibula ya da orta yüz kırığı havayolunu tıkar; **sırt üstü yatışta daha kötü.** Kondil kırığı ağız açıklığını (trismus) kısıtlar.",
    "kind": "topic"
   },
   {
-   "id": "gebe-travmasi",
-   "title": "Gebe travması",
+   "id": "travmada-goz-yaralanmasi",
+   "title": "Travmada göz: görmeyi kurtaran ilk saat",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Annenin resüsitasyonu fetüsü kurtarmanın en iyi yoludur.",
+   "updatedAt": "2026-12-10",
+   "minutes": 22,
+   "summary": "**Hayat, uzuv, görme:** hayatı tehdit edenler çözülünce görmeyi tehdit eden göz yaralanması **ilk saatlerde** aranır.",
    "kind": "topic"
   },
   {
-   "id": "pediatrik-travma",
-   "title": "Pediatrik travma",
+   "id": "savas-ve-kisitli-ortamda-travma",
+   "title": "Savaş ve kısıtlı ortamda travma",
    "chapter": "travma",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "Çocuk küçük erişkin değildir: hipotansiyon geç ve ani gelir; taşikardi ve kapiller dolum erken uyarır.",
+   "updatedAt": "2026-12-10",
+   "minutes": 26,
+   "summary": "Savaş, afet (deprem) ve kırsal ortamda ATLS ilkeleri geçerlidir ama **kaynağa ve güvenliğe göre uyarlanır.**",
    "kind": "topic"
   },
   {
@@ -4967,6 +5121,237 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-10-savas-ve-kisitli-ortamda-travma-v1",
+   "date": "2026-12-10",
+   "topicId": "savas-ve-kisitli-ortamda-travma",
+   "title": "Savaş ve kısıtlı ortamda travma eklendi",
+   "note": "ATLS 11 bölüm 24 temelinde yeni konu: ortam karşılaştırması, patlama mekanizmaları, TCCC evreleri, turnike taşıma ve dönüştürme (2 saat), sahaya yakın kan, sıfır ve dördüncül bakı, THREAT."
+  },
+  {
+   "id": "2026-12-10-travmada-goz-yaralanmasi-v1",
+   "date": "2026-12-10",
+   "topicId": "travmada-goz-yaralanmasi",
+   "title": "Travmada göz: görmeyi kurtaran ilk saat eklendi",
+   "note": "ATLS 11 bölüm 23 temelinde yeni konu: gözün üç vital bulgusu, kimyasal yanıkta yıkama, lateral kantotomi ve kantolizis adımları, açık glob, hifema, kas sıkışması, sevk öncesi yapılacaklar."
+  },
+  {
+   "id": "2026-12-10-maksillofasiyal-travma-v2",
+   "date": "2026-12-10",
+   "topicId": "maksillofasiyal-travma",
+   "title": "Yüz ve maksillofasiyal travma güncellendi",
+   "note": "ATLS 11'e göre yeniden yazıldı ve adı 'Yüz ve maksillofasiyal travma' oldu: havayolu ve kanama, larinks yaralanması bulguları, kırık tablosu, BCVI taraması, septum ve kulak hematomu."
+  },
+  {
+   "id": "2026-12-10-penetran-boyun-yaralanmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "penetran-boyun-yaralanmasi",
+   "title": "Penetran boyun yaralanması güncellendi",
+   "note": "ATLS 11 bölüm 22'ye göre yeniden yazıldı: fizyolojiye dayalı karar, kesin ve yumuşak bulgular, bölge tablosu, balon tamponu, dinamik havayolu, boyunluk gerekmez."
+  },
+  {
+   "id": "2026-12-10-penetran-travma-v1",
+   "date": "2026-12-10",
+   "topicId": "penetran-travma",
+   "title": "Penetran travma: ateşli silah, bıçak ve saplı cisim eklendi",
+   "note": "ATLS 11 bölüm 22 temelinde yeni konu: yaraları sayma ve çift kuralı, kafa mermi yolları, penetran göğüs ve genişletilmiş kardiyak kutu, transmediastinal yaralanma, ekstremite kesin ve yumuşak bulgular, kısıtlı ortam."
+  },
+  {
+   "id": "2026-12-10-uriner-sistem-travmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "uriner-sistem-travmasi",
+   "title": "Genitoüriner travma güncellendi",
+   "note": "ATLS 11 bölüm 21'e göre yeniden yazıldı ve adı 'Genitoüriner travma' oldu: hematürisiz pedikül yaralanması, organ tablosu, retrograd üretrografi ve sistografi tekniği."
+  },
+  {
+   "id": "2026-12-10-pelvik-kirik-v2",
+   "date": "2026-12-10",
+   "topicId": "pelvik-kirik",
+   "title": "Pelvis kırığı ve kanama güncellendi",
+   "note": "ATLS 11 ve WSES'e göre yeniden yazıldı: mekanizma ve rotasyon, WSES sınıfları, kanamalı pelvis kırığı akışı, kuşak ve cilt, REBOA sınırı, erken sevk."
+  },
+  {
+   "id": "2026-12-10-abdominal-travma-ve-fast-v2",
+   "date": "2026-12-10",
+   "topicId": "abdominal-travma-ve-fast",
+   "title": "Karın travması: FAST, BT ve laparotomi kararı güncellendi",
+   "note": "ATLS 11 bölüm 21-22'ye göre yeniden yazıldı: bölgeler, mekanizmaya göre organ sıklığı, emniyet sistemi yaralanmaları, FAST-DPL-BT karşılaştırması, künt ve penetran laparotomi endikasyonları, WSES dalak ve karaciğer."
+  },
+  {
+   "id": "2026-12-10-aort-ozofagus-ve-mediasten-yaralanmasi-v1",
+   "date": "2026-12-10",
+   "topicId": "aort-ozofagus-ve-mediasten-yaralanmasi",
+   "title": "Künt aort, kalp, özofagus ve mediasten yaralanması eklendi",
+   "note": "ATLS 11 bölüm 21 ve EAST temelinde yeni konu: künt aort yaralanmasında grafi işaretleri, BT anjiyo, dereceler ve KB-nabız hedefi; künt kalp yaralanması taraması; pnömomediasten ve özofagus yaralanması."
+  },
+  {
+   "id": "2026-12-10-kotu-haber-verme-v1",
+   "date": "2026-12-10",
+   "topicId": "kotu-haber-verme",
+   "title": "Travmada kötü haber verme ve bakım hedefleri eklendi",
+   "note": "ATLS 11 bölüm 20 temelinde yeni konu: dört anahtar kavram, başlık = olgu + anlam, ABCDE aile görüşmesi, NURSE, ekip bilgilendirmesi ve özel gruplar."
+  },
+  {
+   "id": "2026-12-10-yaralanma-onleme-ve-travma-bilgili-bakim-v1",
+   "date": "2026-12-10",
+   "topicId": "yaralanma-onleme-ve-travma-bilgili-bakim",
+   "title": "Yaralanma önleme ve travma bilgili bakım eklendi",
+   "note": "ATLS 11 bölüm 18-19 temelinde yeni konu: Üç E, Haddon matrisi, önleme düzeyleri, HARK taraması, ruh sağlığı taraması, travma bilgili iletişim ve sağlık çalışanında travma."
+  },
+  {
+   "id": "2026-12-10-travma-sistemleri-ve-kitlesel-olay-v1",
+   "date": "2026-12-10",
+   "topicId": "travma-sistemleri-ve-kitlesel-olay",
+   "title": "Travma sistemleri, kitlesel olay ve afet eklendi",
+   "note": "ATLS 11 bölüm 16-17 temelinde yeni konu: travma sistemi bileşenleri, merkez düzeyleri, MCE-MCI-MEI, triyaj kategorileri, afet evreleri, Olay Komuta Sistemi ve güvenlik."
+  },
+  {
+   "id": "2026-12-10-definitif-bakima-transfer-v1",
+   "date": "2026-12-10",
+   "topicId": "definitif-bakima-transfer",
+   "title": "Definitif bakıma transfer eklendi",
+   "note": "ATLS 11 bölüm 15 temelinde yeni konu: transfer ölçütleri tablosu, S-xABCDE-BAR, ATLS transfer kontrol listesi, araç seçimi, gecikme ve bakım hedefleri."
+  },
+  {
+   "id": "2026-12-10-sekonder-baki-v1",
+   "date": "2026-12-10",
+   "topicId": "sekonder-baki",
+   "title": "Sekonder bakı eklendi",
+   "note": "ATLS 11 bölüm 14 temelinde yeni konu: AMPLE, mekanizma tablosu, bölge bölge muayene, ekler, tetanoz tablosu, yeniden değerlendirme."
+  },
+  {
+   "id": "2026-12-10-gebe-travmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "gebe-travmasi",
+   "title": "Gebede travma ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 13'e göre yeniden yazıldı: eş zamanlı kadın doğum çağrısı, diyafram üstü damar yolu ve humerus IO, vazopresörden kaçınma, fetal FAST, CODE öyküsü, dekolman izlem kuralları, anti-D ve resüsitatif sezaryen."
+  },
+  {
+   "id": "2026-12-10-geriatrik-travma-v2",
+   "date": "2026-12-10",
+   "topicId": "geriatrik-travma",
+   "title": "Yaşlı erişkinde travma ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 12'ye göre yeniden yazıldı ve adı 'Yaşlı erişkinde travma' oldu: sistolik < 110 eşiği, gizli şok göstergeleri, antikoagülan geri döndürme tablosu, kırılganlık ve bakım hedefleri, yaşlı istismarı."
+  },
+  {
+   "id": "2026-12-10-pediatrik-travma-v2",
+   "date": "2026-12-10",
+   "topicId": "pediatrik-travma",
+   "title": "Çocukta travma ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 11'e göre yeniden yazıldı: kaflı tüp, ilaç şeması, kan kaybı tablosu, kilo formülü (2 × yaş + 10), doğrudan kanla resüsitasyon, ameliyatsız izlem ve embolizasyon, omurga ve istismar bulguları."
+  },
+  {
+   "id": "2026-12-10-kompartman-sendromu-v2",
+   "date": "2026-12-10",
+   "topicId": "kompartman-sendromu",
+   "title": "Kompartman sendromu ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 10'a göre yeniden yazıldı: deri tek başına kısıtlayıcı olabilir, risk listesi, güvenilmez muayene, ölçüm eşikleri, blok uyarısı."
+  },
+  {
+   "id": "2026-12-10-ekstremite-vaskuler-yaralanmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "ekstremite-vaskuler-yaralanmasi",
+   "title": "Ekstremite damar yaralanması ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 10'a göre yeniden yazıldı: önce hizalama, Doppler sesinin yanıltıcılığı, turnike basıncı ve süresi, ampute parçanın saklanması."
+  },
+  {
+   "id": "2026-12-10-kas-iskelet-travmasi-v1",
+   "date": "2026-12-10",
+   "topicId": "kas-iskelet-travmasi",
+   "title": "Kas-iskelet sistemi travması eklendi",
+   "note": "ATLS 11 bölüm 10 temelinde yeni konu: kas-iskelet yaralanmalarında üç öncelik, açık kırık antibiyotik tablosu, sinir muayenesi, atel ilkeleri, ezilme sendromu."
+  },
+  {
+   "id": "2026-12-10-inhalasyon-hasari-v2",
+   "date": "2026-12-10",
+   "topicId": "inhalasyon-hasari",
+   "title": "İnhalasyon hasarı ATLS 11'e göre yenilendi",
+   "note": "ATLS 11'e göre yeniden yazıldı: entübasyon ölçütleri, COHb basamakları, ampirik siyanür ölçütleri, primer resüsitasyonda hiperbarik yok."
+  },
+  {
+   "id": "2026-12-10-yaniklar-ve-sivi-tedavisi-v2",
+   "date": "2026-12-10",
+   "topicId": "yaniklar-ve-sivi-tedavisi",
+   "title": "Yanıklar: ATLS 11 sıvı protokolüne güncellendi",
+   "note": "ATLS 11 bölüm 9'a göre yeniden yazıldı: ABA uyumlu yaşa göre başlangıç hızı, ÷ 16 düzeltilmiş hız, %10-30 titrasyon, kimyasal ve elektrik yanığı, istismar paternleri, ABA 2022 sevk ölçütleri."
+  },
+  {
+   "id": "2026-12-10-e-aciga-cikarma-ve-travma-hipotermisi-v1",
+   "date": "2026-12-10",
+   "topicId": "e-aciga-cikarma-ve-travma-hipotermisi",
+   "title": "E: Açığa çıkarma ve travmada hipotermi eklendi",
+   "note": "ATLS 11 bölüm 8 temelinde yeni konu: E adımı, travma hipotermisi evreleri, hipertermi ve donuk."
+  },
+  {
+   "id": "2026-12-10-spinal-kord-yaralanmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "spinal-kord-yaralanmasi",
+   "title": "D: Spinal kord ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 7'ye göre yeniden yazıldı: dermatomlar, kord sendromları, nörojenik şok ve vazopresör seçimi, erken cerrahi, çocuk ve penetran omurga."
+  },
+  {
+   "id": "2026-12-10-servikal-omurga-nexus-kanada-c-spine-v2",
+   "date": "2026-12-10",
+   "topicId": "servikal-omurga-nexus-kanada-c-spine",
+   "title": "D: Omurga ve servikal temizleme ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 7'ye göre yeniden yazıldı: spinal hareket kısıtlaması endikasyonları, penetranda boyunluk yok, klinik temizleme, iki ve üç kolon BT okuma."
+  },
+  {
+   "id": "2026-12-10-kafa-travmasi-ve-bt-kurallari-v2",
+   "date": "2026-12-10",
+   "topicId": "kafa-travmasi-ve-bt-kurallari",
+   "title": "D: Beyin hasarı ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 7'ye göre yeniden yazıldı: hedef değerler tablosu, ACEP 2023 BT ölçütleri, BCVI taraması, kritik kötüleşme basamakları, cerrahi endikasyonlar, nöbet profilaksisi."
+  },
+  {
+   "id": "2026-12-10-txa-v2",
+   "date": "2026-12-10",
+   "topicId": "txa",
+   "title": "TXA: ATLS 11 doz seçenekleri eklendi",
+   "note": "ATLS 11'e göre güncellendi: 2 g tek doz seçeneği, TBH'de kullanım, hastane öncesi çalışmalar (STAAMP, PATCH-Trauma)."
+  },
+  {
+   "id": "2026-12-10-hemorajik-sok-ve-masif-transfuzyon-v2",
+   "date": "2026-12-10",
+   "topicId": "hemorajik-sok-ve-masif-transfuzyon",
+   "title": "C: Dolaşım ve şok ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 6'ya göre yeniden yazıldı: ağırlık sürekliliği ve baz açığı, şok indeksi, 250-500 mL kristaloid, izinli hipotansiyon hedefleri, MTP, antikoagülan tersine çevirme, travmatik arrest."
+  },
+  {
+   "id": "2026-12-10-toraks-travmasi-v2",
+   "date": "2026-12-10",
+   "topicId": "toraks-travmasi",
+   "title": "B: Göğüs travması ATLS 11'e göre yenilendi",
+   "note": "ATLS 11 bölüm 5'e göre yeniden yazıldı: B adımı, iğne yerleri, 14 Fr kateter, gizli pnömotoraks, fizyolojiye dayalı hemotoraks kararı, kaburga analjezisi."
+  },
+  {
+   "id": "2026-12-10-travmada-havayolu-v1",
+   "date": "2026-12-10",
+   "topicId": "travmada-havayolu",
+   "title": "A: Travmada havayolu eklendi",
+   "note": "ATLS 11 bölüm 4 temelinde yeni konu: önce resüsitasyon, RSİ ilaçları ve vazopresörler, CICO ve krikotirotomi, DOPE."
+  },
+  {
+   "id": "2026-12-10-olumcul-dis-kanama-kontrolu-v1",
+   "date": "2026-12-10",
+   "topicId": "olumcul-dis-kanama-kontrolu",
+   "title": "x: Ölümcül dış kanama kontrolü eklendi",
+   "note": "ATLS 11 bölüm 3 temelinde yeni konu: x adımı, kademeli kanama kontrolü, turnike kuralları ve dönüşümü."
+  },
+  {
+   "id": "2026-12-10-travma-ekibi-ve-iletisim-v1",
+   "date": "2026-12-10",
+   "topicId": "travma-ekibi-ve-iletisim",
+   "title": "Travma ekibi ve iletişim eklendi",
+   "note": "ATLS 11 bölüm 2 temelinde yeni konu: roller, IMIST-AMBO, üç C, CUS, kontrol listesi, TAKE STOCK."
+  },
+  {
+   "id": "2026-12-10-primer-ve-sekonder-baki-v2",
+   "date": "2026-12-10",
+   "topicId": "primer-ve-sekonder-baki",
+   "title": "Primer bakı ATLS 11'e göre yenilendi",
+   "note": "ATLS 11'e göre yeniden yazıldı: xABCDE, saha triyajı 2021, primer bakı ekleri, özel gruplar."
+  },
   {
    "id": "2026-12-10-metabolik-asidoz-ve-anyon-acigi-v2",
    "date": "2026-12-10",

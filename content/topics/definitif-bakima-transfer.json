@@ -1,0 +1,372 @@
+{
+ "id": "definitif-bakima-transfer",
+ "title": "Definitif bakıma transfer",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 15",
+ "summary": [
+  "Sonuç, hastanın **zamanında doğru merkeze** ulaşmasına bağlıdır. Transfer planlı ve yapılandırılmış bir olaydır; travma merkezi içinde acilden ameliyathaneye geçiş de transferdir.",
+  "Hastanın gereksinimi merkezin olanağını aşınca **sevki hemen başlat;** resüsitasyon sürerken planla. Sevk için **BT ve ikincil görüntülemeyi bekleme.**",
+  "Primer bakıda girişim gereken hasta (havayolu tehdidi, tansiyon ya da açık pnömotoraks, şok, damar bozukluklu kırık, kanayan pelvis, hızlı bozulan fizyoloji ya da nörolojik tablo) **hızlandırılmış transfer** adayıdır.",
+  "İletişim aracı: **S-xABCDE-BAR** (durum + xABCDE, öykü, değerlendirme, öneri). Sevk bir yardım çağrısıdır.",
+  "Yola çıkmadan **ATLS transfer kontrol listesi:** havayolu riskliyse entübe et, büyüyebilecek pnömotoraksı boşalt, tüm tüp-hat-atelleri sabitle, ısıt, belgeleri ve görüntüleri hazırla.",
+  "Transfer hastanın **bakım hedefleriyle** uyumlu olmalı."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Transfer tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Erken tanı:** gereksinim > olanak = sevk; anlaşmalar önceden yapılmış olsun.",
+      "**Ölümcül sorunu sevkten önce** (olanak varsa) çöz.",
+      "**Görüntüleme için bekletme.**",
+      "**S-xABCDE-BAR** ile hekimden hekime.",
+      "**Kontrol listesi** ve uygun araç.",
+      "**Bakım hedefi** ve aile."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "endikasyon",
+   "title": "Kimi sevk etmeli",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Sık transfer ölçütleri (ATLS 11)"
+     ],
+     "rows": [
+      [
+       "Beyin-omurga",
+       "Açık kafatası kırığı, lateralizan bulgu, omurilik yaralanması"
+      ],
+      [
+       "Toraks",
+       "Büyük göğüs duvarı yaralanması, çoklu kot kırığı, künt aort yaralanması, kontrol edilemeyen göğüs kanaması"
+      ],
+      [
+       "Karın",
+       "Yüksek dereceli katı organ yaralanması, pankreas, ameliyathanesiz merkezde karın içi kanama, karın ya da pelvisi geçen ateşli silah yarası"
+      ],
+      [
+       "Ekstremite",
+       "Damar yaralanmalı kırık, açık ya da karmaşık uzun kemik kırığı, parçalanmış ekstremite, replantasyon adayı"
+      ],
+      [
+       "Pelvis",
+       "İnstabil pelvis halkası, süren kanamalı pelvis kırığı, deplase asetabulum kırığı"
+      ],
+      [
+       "Göz",
+       "Glob yaralanması, retrobulber hematom, kas sıkışmalı orbita kırığı"
+      ],
+      [
+       "Maksillofasiyal",
+       "İki taraflı ya da açık mandibula kırığı, panfasiyal kırık"
+      ],
+      [
+       "Özel gruplar",
+       "**> 24 hafta** yaşayabilir gebelikte gövde travması; **< 15 yaş** majör travma; yanık"
+      ],
+      [
+       "Yanık",
+       "Tam kalınlık; > %10 kısmi kalınlık; yüz, el, genital, ayak, eklem, perine; inhalasyon şüphesi; yanık + travma; > 1000 V elektrik ya da yıldırım"
+      ],
+      [
+       "Eşlik eden durum",
+       "İleri yaş, kalp ya da akciğer hastalığı, organ nakli sonrası"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sekonder bakıda **acil transfer** düşündürenler: göz yaralanması, karmaşık maksillofasiyal travma, boyunda hematom ya da krepitasyon, solunumu bozan yelken göğüs ya da çoklu kot kırığı, el yaralanması; baş, boyun ya da gövdeye yüksek enerji ya da penetran yaralanma.",
+      "Liste kesin değildir: belirleyici olan **merkezin olanağıdır.**",
+      "Resmî travma sisteminde: travma dışı → travma merkezi; alt düzey → üst düzey merkez. ABD'de I-V düzey merkezler; Türkiye'de sağlık hizmet basamakları ve bölgesel düzen farklıdır, bölgenizin sevk kurallarını bilin [T]."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iletisim",
+   "title": "S-xABCDE-BAR",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Harf",
+      "İçerik"
+     ],
+     "rows": [
+      [
+       "**S** (durum)",
+       "Sevk eden hekim ve kurum; ad, yaş, cinsiyet, mekanizma; sevk nedeni"
+      ],
+      [
+       "**x**",
+       "Ölümcül kanama için yapılanlar (bası, yara doldurma, turnike ve saati)"
+      ],
+      [
+       "**A, B, C, D, E**",
+       "Her biri için bulgu ve girişim"
+      ],
+      [
+       "**B** (arka plan)",
+       "AMPLE; sıvı ve kan gereksinimi; verilen ilaçlar (tarih, saat); görüntüler; redüksiyon ve atel"
+      ],
+      [
+       "**A** (değerlendirme)",
+       "Şimdiki fizyoloji, girişimlere yanıt, olası yaralanmalar"
+      ],
+      [
+       "**R** (öneri)",
+       "Araç türü ve yetkinliği, yolda gereken girişimler, diğer gerekenler"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Alıcı hekim soru sorar, yol parametrelerini konuşur, girişim ve görüntülerin belgelenmesini ister.",
+      "Sevk eden çoğu zaman ağır travmayı az görür ve kaygılıdır; alıcı da sevk edenin olanak sınırlarını bilmeyebilir: yapılandırılmış dil iki tarafın durum farkındalığını eşitler.",
+      "Ayrıntılı ekip iletişimi: Travma ekibi ve iletişim konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hazirlik",
+   "title": "Yola hazırlık: ATLS transfer kontrol listesi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Kontrol et"
+     ],
+     "rows": [
+      [
+       "**x**",
+       "Kanama, pansumanı geçen kan, turnike distalinde kanama; bası, turnike, hemostatik pansuman"
+      ],
+      [
+       "**A**",
+       "Havayolu riski (bilinç, yüz-boyun-göğüs travması); boyunluk; ileri havayolu yerinde ve çalışıyor mu; gerekirse **yola çıkmadan entübe et**"
+      ],
+      [
+       "**B**",
+       "Anlamlı pnömo ya da hemotoraks (FAST, grafi, klinik); göğüs tüpü yerinde ve çalışıyor mu; pulse oksimetre; tüpsüz izlenen pnömotoraksta solunum stabil mi (büyüyebilecekse boşalt)"
+      ],
+      [
+       "**C**",
+       "Geniş damar yolu çalışıyor mu; süren resüsitasyon (sıvı, kan) gerekiyor mu; iç kanamayı yeniden değerlendir; pelvis kuşağı doğru yerde ve sıkı mı; kırıklar atelli ve atel sabit mi"
+      ],
+      [
+       "**D**",
+       "GKS, pupiller; tüm ekstremitelerde nörovasküler durum; omurga hareket kısıtlaması"
+      ],
+      [
+       "**E**",
+       "Gizli yaralanma; hipotermi; ısıtma (battaniye, ısıtılmış sıvı)"
+      ],
+      [
+       "**Sekonder ve diğer**",
+       "Yaralanmaları gözden geçir, ilerlemeyi önle; **bakım hedefleri;** ağrı ve analjezi; tüm tüp ve hatlar; belgeler ve görüntüler paketlendi mi; plan hasta, aile, alıcı ekip ve uzmanlarla konuşuldu mu"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kesin kanama kontrolü yapılamıyorsa **hasar kontrol resüsitasyonu:** güvenilir damar yolu, kontrollü hacim, varsa kan ürünleri; hipotermiyi önle.",
+      "Yumuşak doku yaralanmasında hızlı yıkama, doldurma ve sarma; antibiyotik ve tetanoz **sevki geciktirmeden.**",
+      "Hastanın kendine ya da başkasına zarar riski: koruyucu önlem.",
+      "Belgeler ve görüntüler hastayla gider; gereksiz kâğıt kopyalamakla vakit harcama.",
+      "Transferler bölgesel kalite iyileştirme sürecinde (ambulans, sevk eden, alıcı) gözden geçirilmeli."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "arac",
+   "title": "Araç seçimi ve gecikme",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Seçim: aracın sağlayabileceği bakım düzeyi ile hastanın gereksinimi, coğrafya, hava durumu, mesafe ve **yerel kaynağa etkisi** (son ambulansın bölgeden çekilmesi).",
+      "**Kara:** geçilebilir yol. **Helikopter:** iniş alanı ve uygun hava. Uçak, tekne, tren de kullanılabilir.",
+      "**Temel yaşam desteği** ambulansı: girişimsel olmayan bakım, kısıtlı ilaç, entübasyon yok. **İleri yaşam desteği:** girişimler, tam kan, ES, plazma. **Özel bakım** (yoğun bakım, yanık) transferi en üst düzey.",
+      "**Merkez içi:** ekip vital bulguları ve girişimleri sürdürür; hat, tüp ve ateller hareketle çıkmasın. Kanaması süren hasta için protokol varsa **doğrudan ameliyathaneye.**",
+      "**Gecikme** (hava, yol, araç yok, kitlesel olay, yatak yok): hedef sevke hazırlıktan **sürekli resüsitasyon ve stabilizasyona** kayar; olanak varsa hasar kontrol cerrahisi.",
+      "Kitlesel olayda: kademeli kaynak kullanımı; ölümcül olmayan yaralanmalar (ekstremite penetran, gövde dışı ateşli silah, ortopedik, amputasyon) travma merkezi olmayan ama yetkin merkezlere."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hedef",
+   "title": "Bakım hedefleri",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Bakımevindeki hasta ya da transferin kaçınılmaz ölümü değiştirmeyeceği ağır yaralanmada **konfor bakımı** daha uygun olabilir.",
+      "Mümkünse hastayla yaralanmaları, transferin amacını ve yaşam sonu tercihlerini konuş; bilinci kapalıysa aile ya da vekile ulaş.",
+      "Ayrıntı: Kötü haber verme ve bakım hedefleri konusu."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ATLS 11 sevki 'bir yardım çağrısı' olarak tanımlıyor ve SBAR'ı xABCDE ile birleştirerek S-xABCDE-BAR adlı yeni bir iletişim aracı öneriyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sevk edilecek hastada BT çekmek çoğu zaman yalnız zaman kaybıdır: alıcı merkez görüntüyü ya tekrarlar ya da hasta zaten ameliyathaneye gider."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gereksinim > olanak = sevk.",
+      "Görüntüleme için bekletme.",
+      "S-xABCDE-BAR.",
+      "Yola çıkmadan entübe et, boşalt, sabitle, ısıt.",
+      "Belgeler ve turnike saati hastayla gider.",
+      "Bakım hedefini sor."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ATLS 11'de yaşayabilir gebelikte gövde travması için transfer eşiği > 24 hafta.",
+      "Çocukta majör travma transfer ölçütü < 15 yaş.",
+      "Sevk iletişiminde B: AMPLE, sıvı-kan, ilaçlar, görüntüler, atel.",
+      "Yüksek voltaj elektrik yanığı eşiği > 1000 V."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Sevk telefonu öncesinde S-xABCDE-BAR'ı bir kâğıda madde madde yaz; konuşma 2 dakikada biter.",
+      "Ambulansa binmeden göğüs tüpünü, tüp derinliğini ve kuşağı bir kez daha kontrol et; yolda yapılacak her şey daha zordur.",
+      "Görüntüleri CD ya da PACS bağlantısıyla gönder; alıcı merkez tekrar çekmek zorunda kalmasın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "İlçe hastanesi, beyin cerrahisi yok. Motosiklet kazası, GKS 11'den 8'e düştü, sağ pupil 5 mm, KB 150/90, nabız 58.",
+     "question": "Ne yaparsın?",
+     "answer": "Hemen sevk telefonu (S-xABCDE-BAR); beyin BT için bekletme (yalnız sevki geciktirmiyorsa). Yola çıkmadan RSI ile entübe et, normokapni, SpO2 ve KB hedefleri, kısa süreli hipertonik salin ya da mannitol (alıcı merkezle konuşarak), boyunluk, ısıtma. İleri yaşam desteği ambulansıyla, belgeler ve görüntülerle birlikte."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Overview of inter-facility transport of the critically ill patient",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=interfacility%20transport%20critically%20ill"
+  }
+ ]
+}

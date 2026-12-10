@@ -1,45 +1,161 @@
 {
  "id": "servikal-omurga-nexus-kanada-c-spine",
- "title": "Servikal omurga: NEXUS ve Kanada C-spine",
+ "title": "D: Omurga hareket kısıtlaması ve servikal omurga",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "NEXUS + Kanada C-spine kuralı + NICE NG232",
+ "mainGuideline": "ATLS 11 (2025), bölüm 7 + NEXUS + Kanada C-spine kuralı",
  "summary": [
-  "Uyanık ve stabil hastada görüntüleme ihtiyacını NEXUS veya Kanada C-spine kuralı belirler; Kanada kuralı daha duyarlı ve özgül.",
-  "Görüntüleme gerekiyorsa erişkinde ince kesit BT (grafi değil).",
-  "Bilinci kapalı hastada BT; BT normal ve klinik muayene yapılamıyorsa yaka çıkarılabilir (EAST) [T].",
-  "Sert boyunluk uzun süre kullanılmamalı: bası yarası, KİBAS, havayolu güçlüğü; hareket kısıtlaması (motion restriction) yeterli.",
-  "Nörolojik defisit varsa BT normal olsa da MR."
+  "ATLS 11 'immobilizasyon' yerine **spinal hareket kısıtlaması (SHK)** der: hiçbir yöntem tam immobilizasyon sağlamaz.",
+  "SHK **tüm omurgaya** uygulanır (komşu olmayan çoklu yaralanma riski); boyunluk + baş-boyun-gövde hizası. Sırt tahtası yalnız kısa transfer için. **Oturur pozisyonda SHK yapılmaz.**",
+  "**Penetran yaralanmada rutin SHK ve boyunluk yok;** yalnız muayene omurga yaralanması düşündürürse.",
+  "Uyanık, stabil hastada görüntüleme kararı **Kanada C-spine kuralı** ya da **NEXUS** ile; görüntüleme gerekiyorsa **ince kesit BT.** Bu kurallar çocukta ve yaşlıda kullanılmaz.",
+  "Kural görüntüleme gerektirmiyorsa ya da BT negatif ve muayene güvenilirse boyun **klinik olarak temizlenir:** palpasyon, ardından aktif fleksiyon, ekstansiyon ve 45° rotasyon.",
+  "Servikal kırık saptanırsa **boyun BT anjiyo** (künt serebrovasküler yaralanma)."
  ],
  "sections": [
   {
-   "key": "kurallar",
-   "title": "Kurallar",
+   "key": "tekbakis",
+   "title": "Omurga tek bakışta",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Kime SHK:** bilinç değişikliği, orta hat ağrı/hassasiyet, fokal nörolojik bulgu, deformite, güvenilir muayeneyi bozan durum.",
+      "**Nasıl:** doğru boyutta boyunluk, baş-boyun-gövde hizalı, log-roll; sert tahtada bekletme.",
+      "**Görüntüleme:** Kanada ya da NEXUS; gerekirse BT.",
+      "**Temizleme:** palpasyon ağrısız → aktif hareket ağrısız ve defisitsiz → boyunluğu çıkar."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "shk",
+   "title": "Spinal hareket kısıtlaması",
    "minutes": 3,
    "blocks": [
     {
+     "type": "table",
+     "headers": [
+      "Yüksek enerjili künt travmada SHK endikasyonu: erişkin",
+      "Çocuk (PECARN)"
+     ],
+     "rows": [
+      [
+       "Akut bilinç değişikliği (GKS < 15, olası intoksikasyon)",
+       "Boyun ağrısı yakınması"
+      ],
+      [
+       "Orta hat boyun ya da sırt ağrısı veya hassasiyeti",
+       "Tortikolis"
+      ],
+      [
+       "Fokal nörolojik bulgu",
+       "Nörolojik defisit"
+      ],
+      [
+       "Omurgada anatomik deformite",
+       "Bilinç değişikliği (GKS < 15, intoksikasyon, ajitasyon, apne, uykuya eğilim)"
+      ],
+      [
+       "Güvenilir muayeneyi bozan yaralanma ya da durum: uzun kemik kırığı, soyulma/ezilme, geniş yanık, duygusal sıkıntı, iletişim engeli",
+       "Araç kazası, yüksek etkili dalma, ciddi gövde yaralanması"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "pecarncs"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Araçlar: boyunluk, kısa süreli sırt tahtası, kepçe sedye, vakum atel, sedye üzerinde nötral hiza.",
+      "Yüzey değiştirirken (transfer) sırt tahtası, kepçe sedye ya da vakum yatak eksenel hareketi azaltır; sonra **hemen çıkarılır** (bası yarası, solunum kısıtlaması).",
+      "Çocukta vakum yatak tercih edilir; büyük baş nedeniyle sırta ek dolgu konarak boyun fleksiyonu önlenir.",
+      "Belirgin kifozlu yaşlı hasta standart boyunluğa uymayabilir: **rahat pozisyonda dolgu ile** desteklenir; düz yatmaya ya da boyunluğa uymaya zorlanmaz.",
+      "Havayolu girişiminde boyunluğun önü açılır, **manuel hat içi stabilizasyon** sürdürülür."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kurallar",
+   "title": "Görüntüleme kuralları",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Kanada C-spine kuralı (GKS 15, stabil, ≥ 16 yaş)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Uyanık, stabil travma hastası; servikal yaralanma endişesi"
+      },
+      {
+       "kind": "decision",
+       "text": "Yüksek risk: yaş > 65, tehlikeli mekanizma ya da ekstremitede parestezi?",
+       "yes": "Görüntüle (BT)",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Güvenli hareket muayenesine izin veren düşük risk faktörü var mı? (basit arkadan çarpma, acilde oturur, herhangi bir anda yürümüş, gecikmiş boyun ağrısı, orta hat hassasiyeti yok)",
+       "yes": "Aktif rotasyonu test et",
+       "no": "Görüntüle (BT)"
+      },
+      {
+       "kind": "decision",
+       "text": "Boynunu sağa ve sola 45° aktif çevirebiliyor mu?",
+       "yes": "Görüntüleme gerekmez",
+       "no": "Görüntüle (BT)"
+      }
+     ],
+     "refs": [
+      "ccsr",
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Tehlikeli mekanizma:** ≥ 1 m ya da 5 basamaktan düşme, başa aksiyel yük (dalma), yüksek hızlı (> 100 km/saat) kaza, devrilme, araçtan fırlama, motorlu eğlence aracı kazası, bisiklet çarpışması. Kanada kuralının dışlama ölçütleri: > 65 yaş, GKS < 15, anormal hemodinami, tehlikeli mekanizma.",
+     "refs": [
+      "ccsr",
+      "atls11"
+     ]
+    },
+    {
      "type": "calc",
      "id": "nexus",
-     "title": "NEXUS (5 ölçüt)",
+     "title": "NEXUS (5 düşük risk ölçütü)",
      "mode": "sum",
      "items": [
       {
-       "label": "Orta hat servikal hassasiyet var",
-       "points": 1
-      },
-      {
-       "label": "Fokal nörolojik defisit var",
-       "points": 1
-      },
-      {
-       "label": "Bilinç düzeyi değişik",
+       "label": "Orta hat arka servikal hassasiyet var",
        "points": 1
       },
       {
        "label": "İntoksikasyon kanıtı var",
+       "points": 1
+      },
+      {
+       "label": "Bilinç düzeyi değişik (GKS ≤ 14, dezoryantasyon, 5 dk'da 3 nesneyi hatırlayamama, gecikmiş yanıt)",
+       "points": 1
+      },
+      {
+       "label": "Fokal nörolojik yakınma ya da bulgu var",
        "points": 1
       },
       {
@@ -51,52 +167,99 @@
       {
        "min": 0,
        "max": 0,
-       "label": "Hiçbiri yok: görüntüleme gerekmez",
+       "label": "Beşi de yok: görüntüleme gerekmez",
        "level": "low"
       },
       {
        "min": 1,
-       "label": "En az biri var: görüntüle",
+       "label": "En az biri var: görüntüle (BT)",
        "level": "high"
       }
+     ],
+     "note": "Anımsatıcı N-E-X-U-S: Nörolojik defisit, Etanol/intoksikasyon, eXtrem dikkat dağıtıcı yaralanma, Uyanık değil (bilinç), Spinal (orta hat) hassasiyet."
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "NEXUS ve Kanada kuralı **çocuk ve yaşlıda** yeterince doğrulanmadı; bu gruplarda performans değişken ve zayıf. Çocukta PECARN önerileri kullanılır.",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "temizleme",
+   "title": "Klinik temizleme ve ileri görüntüleme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yardımcı manuel SHK'yi sürdürürken boyunluk gevşetilir (mümkünse takılı kalır).",
+      "Arka boyun palpe edilir; her vertebra ağrı yönünden yoklanır.",
+      "Ağrı ya da orta hat hassasiyeti yoksa boyunluk çıkarılır; hasta **yardımsız** fleksiyon, ekstansiyon ve iki yana **45° rotasyon** yapar.",
+      "Ağrı ya da nörolojik belirti yoksa SHK sonlandırılır. Tam hareket yapamıyorsa boyunluk sürer, ileri tetkik.",
+      "BT negatif ve muayene güvenilirse aynı yöntemle temizlenir."
+     ],
+     "ordered": true,
+     "refs": [
+      "atls11"
      ]
     },
     {
-     "type": "flow",
-     "title": "Kanada C-spine kuralı (GKS 15, stabil, ≥ 16 yaş)",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Uyanık, stabil travma hastası"
-      },
-      {
-       "kind": "decision",
-       "text": "Yüksek risk: yaş ≥ 65, tehlikeli mekanizma ya da ekstremitede parestezi?",
-       "yes": "Görüntüle (BT)",
-       "no": "Devam"
-      },
-      {
-       "kind": "decision",
-       "text": "Düşük risk faktörü var mı? (basit arkadan çarpma, acilde oturur pozisyon, herhangi bir anda yürüyebilmiş, gecikmiş boyun ağrısı, orta hat hassasiyeti yok)",
-       "yes": "Aktif rotasyonu test et",
-       "no": "Görüntüle (BT)"
-      },
-      {
-       "kind": "decision",
-       "text": "Boynunu sağa ve sola 45° çevirebiliyor mu?",
-       "yes": "Görüntüleme gerekmez",
-       "no": "Görüntüle (BT)"
-      }
+     "type": "table",
+     "headers": [
+      "Servikal BT değerlendirmesi: iki kolon",
+      "Bak"
+     ],
+     "rows": [
+      [
+       "Ön kolon",
+       "Ön vertebral çizgi, vertebra gövdeleri, disk aralıkları, prevertebral yumuşak doku"
+      ],
+      [
+       "Arka kolon",
+       "Arka vertebral çizgi, spinolaminar çizgi, pediküller, laminalar, fasetler, spinöz çıkıntılar"
+      ]
      ],
      "refs": [
-      "ccsr"
+      "atls11"
      ]
     },
     {
-     "type": "p",
-     "text": "Tehlikeli mekanizma: > 1 m veya 5 basamaktan düşme, başa aksiyel yük (dalma), yüksek hızlı veya devrilme/fırlama ile kaza, motorlu araç kazası, bisiklet çarpışması.",
+     "type": "table",
+     "headers": [
+      "Torakolomber BT: üç kolon",
+      "İçerik"
+     ],
+     "rows": [
+      [
+       "Ön",
+       "Ön longitudinal bağ, vertebra gövdesi ve diskin ön yarısı"
+      ],
+      [
+       "Orta",
+       "Gövde ve diskin arka yarısı, arka longitudinal bağ"
+      ],
+      [
+       "Arka",
+       "Pedikül, faset, lamina, spinöz çıkıntı ve bağlar"
+      ]
+     ],
      "refs": [
-      "ccsr"
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**MR:** bağ ve kord yaralanmasını, BT'de görünmeyen yaralanmayı gösterir; başlangıç değerlendirmesinde çekilmez, cerrah isteğiyle.",
+      "**Servikal kırık = boyun BT anjiyo** (BCVI).",
+      "Ankilozan spondilit ve DISH'te küçük travma bile instabil kırık yapar: düşük eşikle BT, gerekirse MR."
+     ],
+     "refs": [
+      "atls11"
      ]
     }
    ]
@@ -109,12 +272,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kanada C-spine kuralı, doğrudan karşılaştırmada NEXUS'a göre daha duyarlı (%99,4'e karşı %90,7) ve daha özgül bulundu (Stiell, NEJM 2003)."
+     "text": "Kanada C-spine kuralı doğrudan karşılaştırmada NEXUS'tan daha duyarlı (%99,4'e %90,7) ve daha özgül bulundu (Stiell, NEJM 2003)."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Sert boyunluk takılan hastalarda KİBAS artışı ve havayolu güçlüğü gösterildi; birçok sistem artık sert yaka yerine 'hareket kısıtlaması' öneriyor."
+     "text": "ATLS 11, 'immobilizasyon' sözcüğünü bıraktı: boyunluk ve sert tahta omurgayı gerçekten sabitlemiyor; amaç hareketi kısıtlamak ve hastaya zarar vermemek."
     }
    ]
   },
@@ -127,10 +290,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "NEXUS: hassasiyet, defisit, bilinç, intoksikasyon, dikkat dağıtıcı yaralanma.",
-      "Kanada: ≥ 65, tehlikeli mekanizma, parestezi = görüntüle.",
-      "Erişkinde BT, grafi değil.",
-      "Defisit = MR."
+      "SHK, immobilizasyon değil.",
+      "Tüm omurga.",
+      "Penetranda rutin boyunluk yok.",
+      "Kanada: > 65, tehlikeli mekanizma, parestezi = BT.",
+      "NEXUS: N-E-X-U-S.",
+      "Kırık varsa boyun BT anjiyo."
      ]
     }
    ]
@@ -147,6 +312,7 @@
       "Jefferson kırığı: C1 halkası (aksiyel yük).",
       "Hangman kırığı: C2 pedikülleri (hiperekstansiyon).",
       "Odontoid tip II en sık ve en instabil.",
+      "Kanada kuralında aktif rotasyon: iki yana 45°.",
       "SCIWORA: çocukta radyolojik bulgusuz spinal kord yaralanması."
      ]
     }
@@ -161,9 +327,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Kanada kuralını uygularken boyun rotasyonunu hasta kendisi yapmalı; sen çevirme.",
-      "Yaşlıda düşük enerjili düşme bile C2 kırığı yapabilir; ≥ 65 yaş tek başına görüntüleme nedeni.",
-      "Ankilozan spondilit ve DISH'te küçük travma ile instabil kırık: düşük eşikle BT ve gerekirse MR."
+      "Kanada kuralında rotasyonu hasta kendisi yapar; sen çevirmezsin.",
+      "Yaşlıda düşük enerjili düşme bile C2 kırığı yapabilir: > 65 yaş tek başına görüntüleme nedeni.",
+      "Boynundan bıçaklanan hastaya boyunluk takma: hematomu ve havayolunu gizler.",
+      "Sırt tahtasını acil kapısında çıkar; log-roll'u sırt muayenesiyle birleştir."
      ]
     }
    ]
@@ -178,12 +345,22 @@
      "title": "Kurgu vaka",
      "text": "32 yaşında kadın, düşük hızlı arkadan çarpma. Kazadan sonra yürümüş, acilde oturuyor, boyun ağrısı birkaç saat sonra başlamış, orta hat hassasiyeti yok, boynunu iki yana 45° çevirebiliyor.",
      "question": "Görüntüleme gerekir mi?",
-     "answer": "Hayır. Yüksek risk faktörü yok, düşük risk faktörleri var ve aktif rotasyon yapabiliyor: Kanada C-spine kuralına göre görüntüleme gerekmez."
+     "answer": "Hayır. Yüksek risk faktörü yok, düşük risk faktörleri var ve aktif rotasyon yapabiliyor: Kanada C-spine kuralına göre görüntüleme gerekmez, boyun klinik olarak temizlenir."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "nexus",
    "title": "Validity of a set of clinical criteria to rule out injury to the cervical spine (NEXUS)",
@@ -203,6 +380,16 @@
    "type": "cohort",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/11597285/"
+  },
+  {
+   "id": "pecarncs",
+   "title": "PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma: a multicentre prospective observational study",
+   "authors": "Leonard JC, et al.",
+   "journal": "Lancet Child Adolesc Health. 2024;8(7):482-490",
+   "year": 2024,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38843852/"
   },
   {
    "id": "niceng232",

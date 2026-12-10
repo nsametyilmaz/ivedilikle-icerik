@@ -1,0 +1,578 @@
+{
+ "id": "savas-ve-kisitli-ortamda-travma",
+ "title": "Savaş ve kısıtlı ortamda travma",
+ "chapter": "travma",
+ "version": 1,
+ "updatedAt": "2026-12-10",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ATLS 11 (2025), bölüm 24 + TCCC",
+ "summary": [
+  "Savaş, afet (deprem) ve kırsal ortamda ATLS ilkeleri geçerlidir ama **kaynağa ve güvenliğe göre uyarlanır.**",
+  "Savaş alanında önlenebilir ölümlerin büyük çoğunluğu (%90'a kadar) **kontrolsüz kanamadır;** ATLS 11'in xABCDE'si TCCC ile uyumludur.",
+  "TCCC üç evre: **ateş altında bakım** (yalnız turnike ya da hemostatik sargı), **taktik saha bakımı,** **taktik tahliye bakımı.**",
+  "'Yüksek ve sıkı' turnike, ilk fırsatta **yaranın 5-8 cm üstüne taşınır ya da sargıya dönüştürülür;** ideal olarak **2 saat içinde.** Derin şokta dönüştürme yapılmaz; travmatik amputasyonda cerrah görmeden çözülmez.",
+  "Sahaya yakın kan: düşük titreli O grubu tam kan, kurutulmuş plazma; yoksa önceden taranmış 'yürüyen kan bankası'.",
+  "ATLS-OE iki bakı ekler: **sıfır bakı** (hasta gelmeden kaynak, güvenlik, kapasite envanteri) ve **dördüncül bakı** (her nakilden önce hazırlık).",
+  "Aktif saldırgan ve kasıtlı kitlesel olayda **THREAT** ve **Stop the Bleed:** kanamayı ilk gelen durdurur."
+ ],
+ "sections": [
+  {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Önce güvenlik**, sonra kanama.",
+      "**Turnike:** ateş altında yüksek ve sıkı; 2 saat içinde taşı ya da dönüştür.",
+      "**Kan:** tam kan, plazma, TXA; yoksa yürüyen kan bankası.",
+      "**Sıfır bakı:** gelmeden önce kaynak sayımı.",
+      "**Dördüncül bakı:** her nakilden önce hazırlık.",
+      "**Patlama:** dört mekanizma; iç yaralanmaya karşı yüksek şüphe.",
+      "**THREAT, Stop the Bleed.**"
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
+   "key": "ortam",
+   "title": "Ortam ve yaralanma örüntüleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Etken",
+      "Kent (sivil)",
+      "Kırsal (sivil)",
+      "Savaş / afet"
+     ],
+     "rows": [
+      [
+       "Tehdit",
+       "Yok",
+       "Yok",
+       "**Yüksek**"
+      ],
+      [
+       "Kaynak",
+       "Hazır",
+       "Kısıtlı olabilir",
+       "**Ağır kısıtlı**"
+      ],
+      [
+       "Personel",
+       "Fazla",
+       "Kısıtlı ama artırılabilir",
+       "Sabit ve kısıtlı"
+      ],
+      [
+       "Malzeme",
+       "Tam, ikmal kolay",
+       "Yeterli, ikmal gecikebilir",
+       "Kısıtlı, ikmal çok gecikir"
+      ],
+      [
+       "Uzmanlık",
+       "Tüm yan dallar",
+       "Yerelde kısıtlı",
+       "Yan dal yok"
+      ],
+      [
+       "Sevk",
+       "Hemen",
+       "Var ama uzun sürer",
+       "Çok değişken, hiç olmayabilir"
+      ],
+      [
+       "Çoklu / kitlesel olay",
+       "Seyrek",
+       "Seyrek",
+       "**Sık**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Güvenlik: tesis erişimi, kimlik doğrulama, araç ve kişi araması; elektrik, aydınlatma ve iletişim yedekleri. Aynı planlar doğal afet, ayaklanma ve kasıtlı kitlesel olay için de geçerli.",
+      "İletişim sık kesilir: önceden **yedek plan.** Hasta nakli güvenlik, mesafe ve hava nedeniyle gecikir; küçük birimler uzun süre hasta tutmak zorunda kalır.",
+      "Özel gruplar: sivil halk, yerinden edilmiş kişiler, **çocuklar,** cinsel ve toplumsal cinsiyete dayalı şiddet; fiziksel ve ruhsal yaralanma."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Patlama mekanizması",
+      "Etki"
+     ],
+     "rows": [
+      [
+       "**Birincil**",
+       "Süpersonik basınç dalgası: akciğer (blast akciğeri), kulak zarı, barsak, glob, beyin"
+      ],
+      [
+       "**İkincil**",
+       "Parçalar (şarapnel): çoklu penetran yara, öngörülemeyen yollar"
+      ],
+      [
+       "**Üçüncül**",
+       "Savrulma ve çarpma: künt ve penetran"
+      ],
+      [
+       "**Dördüncül**",
+       "Yanık, ezilme, enfeksiyon, toksik maruziyet"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Savaşta patlama örüntüsü",
+      "Sık yaralanmalar",
+      "Başlıca ölüm nedeni"
+     ],
+     "rows": [
+      [
+       "Araç içinde (mounted)",
+       "Kapalı ekstremite ve omurga kırıkları, beyin hasarı",
+       "Beyin hasarı"
+      ],
+      [
+       "Yaya, düşük enerji",
+       "Açık ve kapalı kırıklar, amputasyonlar, çoklu açık yara, damar yaralanması",
+       "Kanama"
+      ],
+      [
+       "Yaya, yüksek enerji",
+       "Çoklu travmatik amputasyon, açık ve kapalı pelvis kırığı, omurga kırığı, beyin hasarı, ezilme",
+       "Beyin hasarı, kanama, geç yara komplikasyonları ve çoklu organ yetmezliği"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Yüksek hızlı tüfek mermisi doğrusal ve **kavitasyon** enerjisiyle mermi yolunun dışındaki dokuyu da öldürür.",
+      "Düşük enerjili patlayıcılar (boru, düdüklü tencere bombası) çoğunlukla ikincil parça yaralanması yapar; yakındakilerde birincil patlama, çoklu penetrasyon ve amputasyon.",
+      "İlk tedavi: **anında kanama kontrolü ve resüsitasyon,** sonra erken yara yıkama ve ölü doku debridmanı. Çok sayıda küçük yarada iç yaralanmaya (özellikle damar) karşı **yüksek şüphe;** görüntüleme ekleri gerekir.",
+      "Radyolojik ve kimyasal ajanlar: önce **tespit ve dekontaminasyon,** sonra travma bakımı (ayrıntı: KBRN)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tccc",
+   "title": "TCCC ve turnike",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "TCCC evresi",
+      "Ne yapılır"
+     ],
+     "rows": [
+      [
+       "**Ateş altında bakım**",
+       "Öncelik ateş üstünlüğü. Tek tıbbi girişim: **turnike ve/veya hemostatik sargı** (kendine, arkadaşa ya da sıhhiye)"
+      ],
+      [
+       "**Taktik saha bakımı**",
+       "Etkili ateş yok. xABCDE: kalan kanamalar (turnike, basılı sargı), **kan ürünleri ve TXA,** havayolu, tansiyon pnömotoraks dekompresyonu, ağrı, antibiyotik, nakle hazırlık"
+      ],
+      [
+       "**Taktik tahliye bakımı**",
+       "Tahliye aracında ve yolda: girişimleri sürdür, yeni hayat ya da uzuv tehditlerine bak, sıvı, ağrı, antibiyotik; gereksiz girişimden kaçın, hızla üst basamağa"
+      ]
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ateş altında kanamanın yeri tam bilinemediği için **'yüksek ve sıkı'** (omuz ya da kasık) turnike takılır.",
+      "Sonraki evrede ya da varılan tesiste: **yaranın 5-8 cm üstüne yeniden takma,** basılı sargıya **dönüştürme** ya da gereksizse çıkarma. Acilen takılan turnikelerin **yaklaşık yarısının** geriye bakınca gerekmediği görülmüştür.",
+      "Ukrayna deneyimi: uzun turnike süreleri gereksiz uzuv kaybı yaptı; turnike **2 saat içinde** taşınmalı ya da dönüştürülmeli. Uzun süreli turnikede çözme **turnike sonrası sendromu** (hipotansiyon, asidoz, akut böbrek hasarı) yapabilir."
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Turnike tuzağı",
+      "Önlem"
+     ],
+     "rows": [
+      [
+       "Kanayan yara için 'yüksek ve sıkı' turnikeyi yerinde bırakmak",
+       "İlk fırsatta (en geç sekonder bakıda) 5-8 cm üstüne taşı ya da dönüştür"
+      ],
+      [
+       "Derin şokta turnikeyi dönüştürmek",
+       "Önce kan ver, yeniden değerlendir; düzelince taşı ya da dönüştür"
+      ],
+      [
+       "Travmatik amputasyonda 'yüksek ve sıkı' turnike",
+       "Şok düzelince yeniden tak; **cerrah görmeden sargıya dönüştürme**"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kan",
+   "title": "Sahaya yakın kan",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Askerî ve sivil çalışmalar kanamalı hastada **erken hastane öncesi kanın** muhtemel ölüm yararını düşündürüyor.",
+      "Saha için: **düşük titreli O grubu soğuk saklanmış tam kan** (anti-A/anti-B titresi < 256), kurutulmuş plazma gibi bileşenler.",
+      "Hazır kan yoksa **acil kan toplama ('yürüyen kan bankası'):** bağışçılar görev öncesi kan grubu, kanla bulaşan enfeksiyonlar ve titre için taranır; düşük titreli O bağışçılar önceden bellidir.",
+      "Amaç hastayı hasar kontrol cerrahisi yapılabilecek yere canlı ulaştırmaktır (ayrıntı: C: Dolaşım, şok ve masif transfüzyon; TXA)."
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atlsoe",
+   "title": "ATLS-OE: sıfır ve dördüncül bakı",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ATLS-OE (operasyonel ortam), primer, sekonder ve üçüncül bakıya **sıfır bakı** ve **dördüncül bakıyı** ekler; primer bakı turnikeyi, sekonder bakı **turnike taşıma ve dönüştürmeyi** içerir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sıfır bakı (hasta gelmeden)",
+      "Sor"
+     ],
+     "rows": [
+      [
+       "Personel",
+       "Kaç kişi, hangi uzmanlık?"
+      ],
+      [
+       "Kan",
+       "Ne kadar, hangi ürün? Tam kan kampanyası gerekli mi?"
+      ],
+      [
+       "Malzeme",
+       "Kritik eksik ne? İkmal kısa sürede gelir mi?"
+      ],
+      [
+       "Oksijen",
+       "Kaynak ve miktar?"
+      ],
+      [
+       "İletişim",
+       "Üst basamakla doğrudan iletişim var mı?"
+      ],
+      [
+       "Güvenlik ve taktik durum",
+       "Güvenlik yeterli mi?"
+      ],
+      [
+       "Kapasite",
+       "Kaç hasta geliyor; yoğun bakım, cerrahi ve tutma kapasitesi; tahliye olanağı"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sıfır bakı triyajı belirler: hangi yaralanma örüntüsü yerel kapasiteyi aşıyor, hangi kaynak kıt. Durum değiştikçe öncelikler de değişir.",
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Dördüncül bakı (her nakilden önce)",
+      "Sor"
+     ],
+     "rows": [
+      [
+       "Hasta nakle hazır mı, üst basamak gerekli mi?",
+       "Kaynak ve tutma kapasitesi uzun resüsitasyona izin vermeyebilir: bazen hasta ideal hedeflere ulaşmadan yola çıkar"
+      ],
+      [
+       "Yolda neler sürecek?",
+       "Ventilatör, aspiratör, ilaç, sıvı, kan; arıza olasılığı"
+      ],
+      [
+       "Tahliye ekibi bu hastayı ve cihazları yönetebilir mi?",
+       ""
+      ],
+      [
+       "Süre, yöntem, gecikmeler",
+       "Hava koşulları, düşmanca eylem"
+      ],
+      [
+       "Koruma",
+       "Hipotermi, göz ve kulak (işitme) koruması"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kırsal Türkiye'de ve deprem bölgesinde de aynı soruları sormak işe yarar (ayrıntı: Travma sistemleri ve kitlesel olay; Çoklu yaralanma ve afet tıbbı).",
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "threat",
+   "title": "Aktif saldırgan ve kasıtlı kitlesel olay",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "THREAT",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "**T**",
+       "Tehdidin bastırılması (güvenlik güçleri)"
+      ],
+      [
+       "**H**",
+       "Kanama kontrolü (hemorrhage)"
+      ],
+      [
+       "**R E**",
+       "Hızlı kurtarma, güvenli bölgeye çıkarma (rapid extrication)"
+      ],
+      [
+       "**A**",
+       "Sağlık ekibince değerlendirme (assessment)"
+      ],
+      [
+       "**T**",
+       "Kesin bakıma taşıma (transport)"
+      ]
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hartford uzlaşısı: dış kanama kontrolü **olay yerine ilk ulaşan kişinin** sorumluluğu; polis turnike ve hemostatik sargıyla eğitilip donatılmalı.",
+      "Halk kanama kontrolünü KPR gibi öğrenmeli; **kanama kontrol kitleri** OED'ler gibi kamuya açık ve görünür yerlerde olmalı. **Stop the Bleed:** eğitim yetmez, tanığı harekete geçmeye cesaretlendir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Ateş altında ABC'ye başlamak: tek girişim turnike, önce güvenlik.",
+      "Hasta sevk edildi diye 'yüksek ve sıkı' turnikeyi saatlerce bırakmak.",
+      "Çok sayıda küçük şarapnel yarasını yüzeysel sanmak."
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Turnike saatini alnına ya da turnikeye yaz; dönüşüm zamanını herkes görsün.",
+      "Sıfır bakıyı hasta gelmeden yüksek sesle yap: kim, ne, ne kadar.",
+      "Afet bölgesinde kan grubu bilinen gönüllüleri önceden listele."
+     ],
+     "refs": [
+      "atls11",
+      "tccc"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Irak ve Afganistan savaşlarında yaralanma ağırlık skorları artmasına karşın ölüm oranı düştü; nedenleri koruyucu ekipman, sahada travma sistemi, turnike, hasar kontrol cerrahisi ve resüsitasyonu ile uzun mesafeli yoğun bakım nakliydi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "TCCC başlangıçta özel kuvvetler için geliştirildi; bugün tüm muharebe alanında standart ve ATLS 11'in 'x'i bu deneyimden doğdu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce güvenlik.",
+      "Ateş altında yalnız turnike.",
+      "2 saatte taşı ya da dönüştür.",
+      "Tam kan, plazma, TXA.",
+      "Sıfır bakı ve dördüncül bakı.",
+      "THREAT."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "TCCC evreleri: ateş altında bakım, taktik saha bakımı, taktik tahliye bakımı.",
+      "Savaş alanında önlenebilir ölümün en sık nedeni: kontrolsüz kanama.",
+      "Patlama yaralanması: birincil basınç, ikincil parça, üçüncül savrulma, dördüncül yanık ve diğerleri.",
+      "ATLS-OE'nin eklediği bakılar: sıfır ve dördüncül."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Afet sahasında turnikeyi taşırken önce yeni turnikeyi yaranın 5-8 cm üstüne tak, sonra eskisini yavaşça gevşet ve kanamayı izle.",
+      "Uzun süreli turnikeyi çözmeden önce potasyum ve asidoz için hazırlıklı ol (kalsiyum, bikarbonat, diyaliz olanağı).",
+      "Nakilden önce kontrol listesi: havayolu güvenli, tüpler sabit, turnike saatleri yazılı, kan ve ilaç yanında, hipotermi önlemi alındı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Deprem bölgesindeki sahra hastanesine, enkaz altından 3 saat önce çıkarılmış, sağ uyluğunda kasıktan 'yüksek ve sıkı' turnike olan hasta geliyor. KB 105/65, bacakta yaralanma diz altında.",
+     "question": "Ne yaparsın?",
+     "answer": "Turnike 2 saati aşmış: önce kan ve TXA (3 saat sınırına dikkat), sonra yaranın 5-8 cm üstüne yeni turnike ya da basılı sargıya dönüştürme; turnike sonrası sendrom ve ezilme (hiperkalemi, asidoz, böbrek hasarı) için hazırlık. Sıfır bakıya göre kapasite yetmiyorsa dördüncül bakıyla sevke hazırla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
+  {
+   "id": "tccc",
+   "title": "Tactical Combat Casualty Care (TCCC) Guidelines",
+   "authors": "Committee on TCCC, Joint Trauma System",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://deployedmedicine.com/market/31/content/40"
+  },
+  {
+   "id": "utd",
+   "title": "UpToDate: Blast injuries",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=blast%20injury"
+  }
+ ]
+}

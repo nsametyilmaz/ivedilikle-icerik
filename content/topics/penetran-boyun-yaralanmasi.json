@@ -2,23 +2,49 @@
  "id": "penetran-boyun-yaralanmasi",
  "title": "Penetran boyun yaralanması",
  "chapter": "travma",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "WTA 2013/2020 + EAST",
+ "mainGuideline": "ATLS 11 (2025), bölüm 22 + WTA",
  "summary": [
-  "Platizmayı geçen yaralanma ciddi kabul edilir; yarayı acilde derinlemesine keşfetme veya sonda ile yoklama.",
-  "Kesin bulgular (aktif kanama, büyüyen/pulsatil hematom, üfürüm, yaradan hava kabarcığı, havayolu tehlikesi, hemoptizi, şok, nörolojik defisit) = ameliyathane.",
-  "Kesin bulgu yoksa bölgeden bağımsız ('no-zone') yaklaşım: BT anjiyografi.",
-  "Havayolu: erken ve en deneyimli kişi tarafından; cerrahi havayolu hazır.",
-  "Venöz yaralanmada hava embolisi riski: Trendelenburg, yarayı kapat."
+  "**Platizmayı geçen** yaralanma ciddidir. Penetran boyun yaralanmalarında damar yaralanması sık (%40'a kadar), aerodigestif yaralanma da sık.",
+  "Yönetim artık **bölgeye değil fizyolojiye** dayanır: **kesin bulgu = acil cerrahi (ya da anjiyografi); yumuşak bulgu = BT anjiyo.** Bölgeler anatomik dil olarak kalır.",
+  "Havayolu değerlendirmesi **dinamiktir:** iyi görünen havayolu kanama ve ödemle dakikalar içinde kapanabilir. Normal anatomide orotrakeal, bozuk anatomide videolaringoskop; **cerrahi havayolu hazır.**",
+  "Penetran boyun (hatta penetran omurga) yaralanmasında **rutin boyunluk gerekmez:** yarayı gizler, bu yaralanmalar genellikle mekanik olarak stabildir.",
+  "Dar ağızlı kanayan yarada dış bası yetmezse **yaradan sonda sokup balonunu şişirerek tampon.**",
+  "Yarayı acilde **sondalama ya da keşfetme.**"
  ],
  "sections": [
   {
+   "key": "tekbakis",
+   "title": "Tek bakışta",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Platizma geçildi mi?** Evetse ciddi kabul et, cerrah çağır.",
+      "**Havayolu:** dinamik; erken ve deneyimli; cerrahi havayolu hazır.",
+      "**Kesin bulgu:** ameliyathane / anjiyografi.",
+      "**Yumuşak bulgu ya da bulgu yok ama platizma geçilmiş:** BT anjiyo.",
+      "**Kanama:** parmakla bası, paketleme, balon tamponu.",
+      "**Boyunluk yok** (penetran)."
+     ],
+     "refs": [
+      "atls11",
+      "wta"
+     ]
+    }
+   ],
+   "ozet": true
+  },
+  {
    "key": "yaklasim",
    "title": "Yaklaşım",
-   "minutes": 3,
+   "minutes": 4,
    "blocks": [
     {
      "type": "flow",
@@ -26,57 +52,189 @@
      "steps": [
       {
        "kind": "start",
-       "text": "Platizmayı geçen yaralanma"
+       "text": "Platizmayı geçen yara"
       },
       {
        "kind": "decision",
        "text": "Havayolu tehlikede mi?",
-       "yes": "Entübasyon (deneyimli kişi), cerrahi havayolu hazır",
-       "no": "Devam"
+       "yes": "Kesin havayolu: orotrakeal / video; anatomi bozuksa cerrahi havayolu; trakea kesikse yaradan doğrudan trakeaya tüp",
+       "no": "İzlemeye devam (dinamik)"
       },
       {
        "kind": "decision",
        "text": "Kesin bulgu var mı?",
-       "yes": "Doğrudan ameliyathane (parmakla bası, Foley balon tamponu)",
-       "no": "BT anjiyografi (boyun + toraks üst kısmı)"
+       "yes": "Acil cerrahi ya da anjiyografi (bası, paketleme, balon tamponu ile)",
+       "no": "BT anjiyo (boyun + üst toraks)"
       },
       {
-       "kind": "end",
-       "text": "BT normal ve asemptomatik: gözlem"
+       "kind": "decision",
+       "text": "BT anjiyo yaralanma gösteriyor mu?",
+       "yes": "Yaralanmaya göre cerrahi, endovasküler tedavi, endoskopi",
+       "no": "Gözlem, seri muayene"
       }
      ],
      "refs": [
+      "atls11",
       "wta"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "Bölge",
-      "Sınırlar"
+      "Kesin bulgular",
+      "Yumuşak bulgular"
      ],
      "rows": [
       [
-       "I",
-       "Klavikula ile krikoid arası (büyük damarlar, üst mediasten)"
+       "Aktif kanama, şok",
+       "Büyümeyen hematom"
       ],
       [
-       "II",
-       "Krikoid ile mandibula açısı arası (en sık)"
+       "Büyüyen ya da pulsatil hematom",
+       "Ses değişikliği, disfoni"
       ],
       [
-       "III",
-       "Mandibula açısının üstü, kafa tabanına kadar"
+       "Üfürüm ya da thrill",
+       "Yutma güçlüğü ya da ağrılı yutma"
+      ],
+      [
+       "Yaradan hava kaçağı (köpüren yara)",
+       "Cilt altı amfizem"
+      ],
+      [
+       "Havayolu tehlikesi, hemoptizi, hematemez",
+       "Küçük hemoptizi ya da hematemez"
+      ],
+      [
+       "Yeni nörolojik defisit (inme, Horner)",
+       "Yolu damar ya da aerodigestif yapılara yakın yara"
       ]
      ],
      "refs": [
-      "wta"
+      "wta",
+      "atls11"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bölge",
+      "Sınırlar",
+      "İçerik ve cerrahi erişim"
+     ],
+     "rows": [
+      [
+       "**I**",
+       "Klavikula ya da suprasternal çentik ile krikoid kıkırdak arası (toraks girişi dahil)",
+       "Büyük arter ve venler, trakea, özofagus, sinirler, alt tiroid ve paratiroid, timus. Erişim **torakotomi ya da sternotomi** gerektirebilir"
+      ],
+      [
+       "**II**",
+       "Krikoid ile mandibula açısı arası",
+       "İç ve dış karotis, juguler venler, farinks, larinks, özofagus, rekürren laringeal sinir, omurilik, trakea, üst tiroid. **Açık cerrahiyle erişilir**"
+      ],
+      [
+       "**III**",
+       "Mandibula açısı ile kafa tabanı arası",
+       "Kafa dışı karotis ve vertebral arterler, juguler venler, IX-XII. kraniyal sinirler, sempatik zincir. **Açık cerrahiyle erişimi zor**"
+      ]
+     ],
+     "refs": [
+      "atls11"
      ]
     },
     {
      "type": "p",
-     "text": "Bölgeler anatomik tanım için kullanılmaya devam ediyor ama yönetim kararı artık bölgeye değil klinik bulguya ve BT anjiyografiye dayanıyor.",
+     "text": "Bir bölgedeki yara başka bölgeye, hatta başka bir vücut boşluğuna (göğüs) uzanabilir. Bölgeler konuşma dili olarak kalır; karar fizyolojiye ve BT anjiyoya göre verilir.",
      "refs": [
+      "atls11",
+      "wta"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanama",
+   "title": "Kanama kontrolü ve havayolu",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Açık yara:** rulo gazlı bez ya da hemostatik gazlı bezle paketle, üstüne elastik ya da rulo bandajla sar. Kırık varsa redüksiyon kanamayı azaltır. Cerrahın önerisiyle dokular yaklaştırılarak tampon etkisi artırılabilir.",
+      "**Dar ağızlı (paketlenemeyen) yara:** dış bası yetmezse **idrar sondası** yaradan sokulur ve balonu şişirilerek tamponad sağlanır; resüsitasyon ve kesin plan bu sırada yapılır.",
+      "**Göz yaralanması** olan hastada yüze ya da göze basılı sargı uygulama.",
+      "Büyük venöz yaralanmada **hava embolisi** riski: yarayı kapat, baş aşağı pozisyon düşün."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Havayolu doğrudan yaralanma, hematom, ödem ya da basıyla kapanabilir: **sık yeniden değerlendir.**",
+      "Anatomi korunmuşsa **orotrakeal entübasyon;** anatomi bozuk ve zor havayolu bekleniyorsa (varsa) **videolaringoskop;** her durumda cerrahi havayolu becerisi hazır.",
+      "Ağır üst havayolu bozulması ya da ödem, kanama veya yapısal bozulma nedeniyle glottisin görülemediği ağır orta yüz travmasında **hemen cerrahi havayolu.**",
+      "Büyük boyun kesisinde **trakea kesikse** tüp yaradan doğrudan trakeaya yerleştirilir."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sekonder",
+   "title": "Sekonder bakıda boyun",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Hematomlar büyüyor mu; yara sayısı ve yeri; akıntıda **tükürük ya da BOS;** saplı cisim sabit mi; paketlenen ya da tamponlanan yerlerde kanama sürüyor mu.",
+      "Üfürüm dinle; trakeanın yeri; **krepitasyon;** yaradan hava üflemesi (zamanla belirebilir).",
+      "Uyanık hastada ses niteliği ve gücü; yutma güçlüğü ya da ağrılı yutma.",
+      "Kraniyal sinirler, motor ve duyu muayenesi; **Horner sendromu** (miyozis, pitoz, anhidroz). Bilinç değişikliği damar yaralanmasına bağlı beyin hipoperfüzyonunu gösterebilir.",
+      "Özofagus yaralanması kuşkusunda BT ve özofagoskopi (ayrıntı: Künt aort, kalp, özofagus ve mediasten yaralanması)."
+     ],
+     "refs": [
+      "atls11"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Hasta iyi görünüyor diye entübasyonu ertelemek: büyüyen hematom havayolunu dakikalar içinde kapatır.",
+      "Penetran boyun yaralısına alışkanlıkla boyunluk takmak: hematomu ve yarayı gizler.",
+      "Yarayı acilde klemple ya da parmakla derinlemesine yoklamak: pıhtıyı bozar, hava embolisi yapabilir.",
+      "Yalnız bölgeye bakıp karar vermek: yara bölgeler ve boşluklar arası ilerleyebilir."
+     ],
+     "refs": [
+      "atls11",
+      "wta"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Kesin bulgu yoksa BT anjiyo, bölgeden bağımsız olarak çoğu hastada gereksiz boyun keşfini önler.",
+      "Balonlu sonda tamponu ameliyathaneye kadar hayat kurtarır.",
+      "Krikotirotomi setini girişten önce aç."
+     ],
+     "refs": [
+      "atls11",
       "wta"
      ]
     }
@@ -90,12 +248,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kanayan boyun yarasına Foley sonda yerleştirip balonu şişirmek, ameliyathaneye kadar etkili bir geçici tampon sağlayabilir."
+     "text": "Boyun bölgeleri 1969'da tanımlandı; o dönem bölge II yaralanmalarında rutin keşif yapılıyordu. BT anjiyonun yaygınlaşmasıyla 'bölgesiz (no-zone)' yaklaşım gereksiz keşifleri büyük ölçüde azalttı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Boynun bölge sistemi 1969'da tanımlandı; BT anjiyografinin yaygınlaşmasıyla 'no-zone' yaklaşımı zorunlu boyun eksplorasyonunu büyük ölçüde azalttı."
+     "text": "Penetran boyun yaralanmasına bağlı omurga yaralanmaları çoğunlukla mekanik olarak stabildir; entübasyon sırasında baş hareketinin nörolojik hasar yapmadığı gösterilmiştir."
     }
    ]
   },
@@ -108,10 +266,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
+      "Platizma geçildi = ciddi.",
       "Kesin bulgu = ameliyathane.",
-      "Yoksa BT anjiyo.",
-      "Yarayı acilde yoklama.",
-      "Hava embolisi: Trendelenburg ve kapat."
+      "Yumuşak bulgu = BT anjiyo.",
+      "Havayolu dinamik; cerrahi havayolu hazır.",
+      "Balon tamponu.",
+      "Boyunluk rutin değil."
      ]
     }
    ]
@@ -125,9 +285,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
+      "Bölge II: krikoid ile mandibula açısı arası; açık cerrahiyle kolay erişilir.",
+      "Bölge III: mandibula açısının üstü; IX-XII. kraniyal sinirler, cerrahi erişim zor.",
       "Yaradan hava çıkması laringotrakeal yaralanmayı gösterir.",
-      "Özofagus yaralanması geç tanı alır; mediastinit riski.",
-      "Horner sendromu karotis yaralanmasını düşündürebilir."
+      "Horner sendromu karotis yaralanmasını düşündürür."
      ]
     }
    ]
@@ -141,9 +302,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Servikal yaka penetran boyun yaralanmasında rutin gerekmez ve hematomu gizleyebilir.",
-      "Entübasyonu 'hasta iyi görünüyor' diye erteleme: büyüyen hematom dakikalar içinde havayolunu kapatabilir.",
-      "Krikotirotomi setini açık tut; anatomi bozulduysa trakeostomi gerekebilir."
+      "Balonlu tampon için 16-18 Fr idrar sondası yeter; balonu direnç hissedilene dek şişir, sondanın ucunu klemple.",
+      "Entübasyona çift aspirasyon, videolaringoskop ve açık krikotirotomi setiyle başla.",
+      "Uyanık hastaya konuşturarak ses değişikliğini ilk dakikada kaydet; sonraki değişiklik böyle fark edilir."
      ]
     }
    ]
@@ -156,14 +317,24 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Boyun sol tarafından (bölge II) bıçaklanma. Büyüyen hematom, ses değişikliği başlıyor, KB 110/70.",
+     "text": "Boynun sol tarafından (bölge II) bıçaklanma. Büyüyen hematom, ses değişikliği başlıyor, KB 110/70.",
      "question": "Öncelik?",
-     "answer": "Kesin bulgu (büyüyen hematom) + havayolu tehlikede: deneyimli kişi tarafından erken entübasyon, cerrahi havayolu hazır, doğrudan ameliyathane."
+     "answer": "Kesin bulgu (büyüyen hematom) + havayolu tehlikede: deneyimli kişi tarafından erken entübasyon (videolaringoskop, cerrahi havayolu hazır), bası ve gerekirse balon tamponu, doğrudan ameliyathane."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "atls11",
+   "title": "Advanced Trauma Life Support (ATLS) Course Manual, 11th edition",
+   "authors": "American College of Surgeons Committee on Trauma",
+   "journal": "ACS, 2025",
+   "year": 2025,
+   "type": "textbook",
+   "license": "paid",
+   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
+  },
   {
    "id": "wta",
    "title": "Western Trauma Association critical decisions in trauma: penetrating neck trauma",
@@ -173,16 +344,6 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24256663/"
-  },
-  {
-   "id": "atls10",
-   "title": "Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition",
-   "authors": "American College of Surgeons",
-   "journal": "ACS, 2018",
-   "year": 2018,
-   "type": "textbook",
-   "license": "paid",
-   "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
   },
   {
    "id": "utd",
