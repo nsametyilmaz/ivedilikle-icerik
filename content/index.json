@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 55,
+ "contentVersion": 56,
  "updatedAt": "2026-12-10",
  "chapters": [
   {
@@ -1186,10 +1186,10 @@
    "title": "Üst GİS kanama",
    "chapter": "gastrointestinal",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "Resüsitasyon: iki geniş damar yolu, kısıtlayıcı transfüzyon (Hb < 7 g/dL; kardiyovasküler hastalıkta < 8).",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 47,
+   "summary": "**Önce resüsitasyon, sonra endoskopi.** İnstabil hastada 2 adet 16G damar yolu, 500-1000 mL kristaloid, gerekirse **1:1:1 masif transfüzyon**; Hb'yi bekleme.",
    "kind": "topic"
   },
   {
@@ -1197,10 +1197,10 @@
    "title": "Alt GİS kanama",
    "chapter": "gastrointestinal",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "En sık nedenler: divertikül, anjiyodisplazi, hemoroid, kolit (iskemik, enfeksiyöz, inflamatuvar), polipektomi sonrası, tümör.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 31,
+   "summary": "**%80-85'i kendiliğinden durur**, mortalite %2-4; ölümlerin çoğu eşlik eden hastalıktan.",
    "kind": "topic"
   },
   {
@@ -5121,6 +5121,20 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-10-alt-gis-kanama-v2",
+   "date": "2026-12-10",
+   "topicId": "alt-gis-kanama",
+   "title": "Alt GİS kanama yeniden yazıldı",
+   "note": "UpToDate'in alt GİS kanaması, alt GİS kanama nedenleri, gizli kanama ve ince barsak kanaması konuları ile ACG 2023 ve BSG 2019'a göre yeniden yazıldı: hematokezyada üst GİS ayrımı, Oakland + şok indeksi, ayrıntılı kolonoskopi zamanlaması ve barsak hazırlığı, BT anjiyo/embolizasyon sırası, antitrombotik yönetimi, kaynak bulunamazsa ince barsak yaklaşımı."
+  },
+  {
+   "id": "2026-12-10-ust-gis-kanama-v2",
+   "date": "2026-12-10",
+   "topicId": "ust-gis-kanama",
+   "title": "Üst GİS kanama yeniden yazıldı",
+   "note": "UpToDate'in üst GİS kanaması konusu ve ACG/ESGE/ICG/Baveno VII ile yeniden yazıldı: nazogastrik sonda, melena/hematokezya yorumu, ayrıntılı gastroskopi zamanlaması, transfüzyon eşikleri, antikoagülan geri döndürme, PPİ/vazoaktif/antibiyotik dozları. Yeni hesaplayıcılar: AIMS65, kaynak ipucu (BUN/kreatinin + şok indeksi), pantoprazol infüzyonu, terlipressin/oktreotid."
+  },
   {
    "id": "2026-12-10-savas-ve-kisitli-ortamda-travma-v1",
    "date": "2026-12-10",
