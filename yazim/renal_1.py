@@ -4,54 +4,7 @@ from kaynakca_renal import *
 
 CH = "renal-ve-uriner"
 
-# ---------------------------------------------------------------- AKI
-konu("akut-bobrek-hasari", "Akut böbrek hasarı", CH, "KDIGO 2012 AKI kılavuzu",
- ["Tanım (KDIGO): kreatininde 48 saatte ≥ 0,3 mg/dL artış, 7 günde bazalin ≥ 1,5 katı veya 6 saat süren idrar < 0,5 mL/kg/saat.",
-  "Prerenal, renal (ATN, glomerülonefrit, interstisyel nefrit) ve postrenal (tıkanıklık) nedenleri ayır; postrenali ultrasonla hızla dışla.",
-  "İlaçları gözden geçir: NSAİİ, ACEİ/ARB, diüretik, metformin, aminoglikozid, kontrast; dozları böbrek fonksiyonuna göre ayarla.",
-  "Hipovolemide sıvı ver, ama sıvı yüklenmesinden kaçın; dengeli kristaloid tercih.",
-  "Acil diyaliz endikasyonları (AEIOU): dirençli asidoz, elektrolit (K), intoksikasyon, sıvı yüklenmesi, üremi komplikasyonları."],
- [
-  B("tani", "Evreleme ve hesaplar", 4,
-    formul("kdigo", "KDIGO evresi ve eGFR (CKD-EPI 2021)",
-           [gir("cr", "Güncel kreatinin", "mg/dL", 2.4, 0.2, 20, 0.1), gir("baz", "Bazal kreatinin", "mg/dL", 1.0, 0.2, 15, 0.1),
-            gir("yas", "Yaş", "yıl", 65, 18, 110, 1), gir("kadin", "Kadın (1) / erkek (0)", "", 0, 0, 1, 1)],
-           [cik("Kreatinin oranı", "cr/baz", "kat", 1),
-            cik("KDIGO evresi (kreatinine göre)", "max(cr/baz >= 3 ? 3 : (cr/baz >= 2 ? 2 : (cr/baz >= 1.5 ? 1 : 0)), cr >= 4 ? 3 : 0)", "", 0),
-            cik("eGFR (kararlı durumda geçerli)", "142 * pow(min(cr/(kadin == 1 ? 0.7 : 0.9), 1), kadin == 1 ? -0.241 : -0.302) * pow(max(cr/(kadin == 1 ? 0.7 : 0.9), 1), -1.2) * pow(0.9938, yas) * (kadin == 1 ? 1.012 : 1)", "mL/dk/1,73 m²", 0)],
-           note="Evre 1: 1,5-1,9 kat veya ≥ 0,3 mg/dL artış; evre 2: 2-2,9 kat; evre 3: ≥ 3 kat, kreatinin ≥ 4 mg/dL veya diyaliz. İdrar ölçütleri ayrıca değerlendirilir. AKI'de kreatinin kararlı olmadığı için eGFR gerçek fonksiyonu olduğundan iyi gösterir."),
-    tb(["Grup", "İpucu", "Örnek"],
-       ["Prerenal", "Hipovolemi, BUN/kreatinin > 20, FENa < %1 (diüretik alıyorsa FEÜre < %35)", "Kusma-ishal, kanama, kalp yetmezliği, siroz, NSAİİ/ACEİ"],
-       ["Renal", "İdrar sedimentinde granüler silendir (ATN), eritrosit silendiri (GN), lökosit silendiri ve eozinofil (AİN)", "Sepsis, rabdomiyoliz, nefrotoksin, vaskülit"],
-       ["Postrenal", "Ultrasonda hidronefroz, mesanede yüksek rezidü", "BPH, taş, tümör, kateter tıkanıklığı"],
-       refs=["kdigoaki"])),
-  B("tedavi", "Tedavi", 2,
-    li("Hemodinamiyi optimize et (MAP ≥ 65), hipovolemiyi düzelt; dengeli kristaloid.",
-       "Nefrotoksinleri kes; kontrastlı tetkik gerekiyorsa tanısal yarar ağır basıyorsa yap (kontrast nefropati riski abartılmış olabilir).",
-       "Diüretik AKI'yi tedavi etmez; yalnız sıvı yüklenmesinde.",
-       "Potasyum, asidoz, sıvı dengesi ve idrar çıkışını izle; mesane sondası tıkanıklık şüphesinde.",
-       "Acil diyaliz: dirençli hiperkalemi, pH < 7,1-7,15, diüretiğe dirençli pulmoner ödem, üremik perikardit veya ensefalopati, diyalizle atılan zehirler (metanol, lityum, salisilat).",
-       refs=["kdigoaki"])),
-  enteresan(
-    "Kreatinin ancak böbrek fonksiyonunun yaklaşık yarısı kaybedildikten sonra belirgin yükselir ve 24-48 saat gecikmeli artar; bu yüzden erken AKI'de idrar çıkışı kreatininden daha hızlı uyarı verir."),
-  hatirlatma(
-    "0,3 mg/dL / 48 saat veya 1,5 kat.",
-    "Önce postrenali dışla.",
-    "Nefrotoksinleri kes, dozları ayarla.",
-    "AEIOU."),
-  sinav(
-    "FENa < %1 prerenal; > %2 ATN.",
-    "Çamur kahvesi renkli granüler silendirler ATN'yi gösterir.",
-    "Hiperkalemi + metabolik asidoz + üremi en sık acil diyaliz endikasyonlarıdır."),
-  pratik(
-    "Yaşlı erkekte AKI'de önce mesane ultrasonu yap; sonda takılınca 'AKI' düzelebilir.",
-    "Metformin kullanan AKI hastasında laktik asidozu kan gazıyla kontrol et."),
-  vakalar(
-    vaka("Kurgu vaka", "70 yaşında, 3 gündür ishal, NSAİİ ve ACEİ kullanıyor. Bazal kreatinin 1,0, şimdi 2,4. İdrar azalmış.",
-         "Evre ve yaklaşım?",
-         "Kreatinin 2,4 kat: KDIGO evre 2, prerenal (hipovolemi + NSAİİ + ACEİ). İlaçları kes, dengeli kristaloid, potasyum ve idrar izlemi, mesane ultrasonu.")),
- ],
- [KDIGO_AKI, CKDEPI21, UTD("Evaluation of acute kidney injury among hospitalized adult patients", "acute kidney injury evaluation")])
+# Akut böbrek hasarı: yazim/renal_aki.py
 
 # ---------------------------------------------------------------- Renal kolik
 konu("renal-kolik", "Renal kolik", CH, "EAU 2025 ürolitiyazis kılavuzu",

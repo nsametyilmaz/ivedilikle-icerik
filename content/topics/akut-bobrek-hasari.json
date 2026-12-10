@@ -2,24 +2,87 @@
  "id": "akut-bobrek-hasari",
  "title": "Akut böbrek hasarı",
  "chapter": "renal-ve-uriner",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "KDIGO 2012 AKI kılavuzu",
+ "mainGuideline": "KDIGO 2012 AKI kılavuzu (2026 güncelleme taslağı incelemede)",
  "summary": [
-  "Tanım (KDIGO): kreatininde 48 saatte ≥ 0,3 mg/dL artış, 7 günde bazalin ≥ 1,5 katı veya 6 saat süren idrar < 0,5 mL/kg/saat.",
-  "Prerenal, renal (ATN, glomerülonefrit, interstisyel nefrit) ve postrenal (tıkanıklık) nedenleri ayır; postrenali ultrasonla hızla dışla.",
-  "İlaçları gözden geçir: NSAİİ, ACEİ/ARB, diüretik, metformin, aminoglikozid, kontrast; dozları böbrek fonksiyonuna göre ayarla.",
-  "Hipovolemide sıvı ver, ama sıvı yüklenmesinden kaçın; dengeli kristaloid tercih.",
-  "Acil diyaliz endikasyonları (AEIOU): dirençli asidoz, elektrolit (K), intoksikasyon, sıvı yüklenmesi, üremi komplikasyonları."
+  "**Tanım (KDIGO):** kreatininde 48 saatte **≥ 0,3 mg/dL** artış, ya da 7 gün içinde bazalin **≥ 1,5 katı**, ya da **6 saat** boyunca idrar **< 0,5 mL/kg/saat**.",
+  "**Evre:** 1 = 1,5-1,9 kat; 2 = 2-2,9 kat; 3 = ≥ 3 kat, kreatinin ≥ 4 mg/dL ya da diyaliz. Kreatinin ve idrar ölçütünden **hangisi daha ağırsa** o evre.",
+  "**Acilde ilk soru:** acil diyaliz gerektiren bir tehdit var mı? Dirençli **K** (> 6,5 ya da EKG bulgusu), **pH < 7,1** + sıvı yüklenmesi, diüretiğe yanıtsız **akciğer ödemi**, **üremik** perikardit/ensefalopati/nöbet, diyalizle atılan **zehir**.",
+  "**Temel tedavi:** postrenali (sonda + POCUS) dışla, hipovolemide **1-3 L dengeli kristaloid** (belirsizse ≤ 1 L deneme), OAB ≥ 65, nefrotoksinleri ve ACEİ/ARB/SGLT2i'yi **kes**, ilaç dozlarını ayarla.",
+  "**Bikarbonat:** pH < 7,2 + KDIGO evre 2-3 AKI'de, hasta hipervolemik değilse **diyaliz ihtiyacını azaltır, mortaliteyi değiştirmez** (BICARICU-2). Hedef HCO3 20-22, pH > 7,2; açığın **yarısını 24 saatte** ver. Hesaplayıcı bu sayfada."
  ],
  "sections": [
   {
    "key": "tani",
-   "title": "Evreleme ve hesaplar",
+   "title": "Tanım ve KDIGO evrelemesi",
    "minutes": 4,
    "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "AKI bir **tanı değil, bulgudur**: evreyi koy, sonra **nedenini** bul.",
+      "Evrelemeden önce **hacmi düzelt ve tıkanıklığı dışla**; idrar ölçütünü tek başına kullanacaksan bu şart."
+     ],
+     "refs": [
+      "kdigoaki",
+      "utdtanim"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "AKI (KDIGO 2012)",
+     "items": [
+      "Kreatinin **48 saat** içinde **≥ 0,3 mg/dL** (≥ 26,5 µmol/L) artış, **ya da**",
+      "Kreatinin son **7 günde** oluştuğu bilinen ya da varsayılan **≥ 1,5 kat** artış, **ya da**",
+      "İdrar **< 0,5 mL/kg/saat**, **6 saat** boyunca."
+     ],
+     "refs": [
+      "kdigoaki",
+      "utdtanim"
+     ],
+     "tone": "mavi",
+     "tag": "Üç ölçütten biri yeter"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Evre 1",
+     "text": "Kreatinin bazalin **1,5-1,9 katı** ya da **≥ 0,3 mg/dL** artış; ya da idrar < 0,5 mL/kg/saat **6-12 saat**.",
+     "refs": [
+      "kdigoaki",
+      "utdtanim"
+     ],
+     "tone": "sari"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Evre 2",
+     "text": "Kreatinin bazalin **2,0-2,9 katı**; ya da idrar < 0,5 mL/kg/saat **≥ 12 saat**.",
+     "refs": [
+      "kdigoaki",
+      "utdtanim"
+     ],
+     "tone": "turuncu"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Evre 3",
+     "text": "Kreatinin bazalin **≥ 3 katı**, ya da kreatinin **≥ 4,0 mg/dL**, ya da **diyaliz başlanması**; ya da idrar < 0,3 mL/kg/saat **≥ 24 saat** ya da **≥ 12 saat anüri**. (< 18 yaşta eGFR < 35 de evre 3.)",
+     "refs": [
+      "kdigoaki",
+      "utdtanim"
+     ],
+     "tone": "kirmizi",
+     "tag": "Evre arttıkça mortalite ve yatış süresi artar"
+    },
     {
      "type": "calc",
      "id": "kdigo",
@@ -71,66 +134,1200 @@
        "decimals": 1
       },
       {
+       "label": "Mutlak artış",
+       "expr": "cr-baz",
+       "unit": "mg/dL",
+       "decimals": 1
+      },
+      {
        "label": "KDIGO evresi (kreatinine göre)",
-       "expr": "max(cr/baz >= 3 ? 3 : (cr/baz >= 2 ? 2 : (cr/baz >= 1.5 ? 1 : 0)), cr >= 4 ? 3 : 0)",
+       "expr": "max(cr/baz >= 3 ? 3 : (cr/baz >= 2 ? 2 : (cr/baz >= 1.5 ? 1 : (cr-baz >= 0.3 ? 1 : 0))), cr >= 4 ? 3 : 0)",
        "unit": "",
        "decimals": 0
       },
       {
-       "label": "eGFR (kararlı durumda geçerli)",
+       "label": "eGFR (yalnız kararlı durumda geçerli)",
        "expr": "142 * pow(min(cr/(kadin == 1 ? 0.7 : 0.9), 1), kadin == 1 ? -0.241 : -0.302) * pow(max(cr/(kadin == 1 ? 0.7 : 0.9), 1), -1.2) * pow(0.9938, yas) * (kadin == 1 ? 1.012 : 1)",
        "unit": "mL/dk/1,73 m²",
        "decimals": 0
       }
      ],
-     "note": "Evre 1: 1,5-1,9 kat veya ≥ 0,3 mg/dL artış; evre 2: 2-2,9 kat; evre 3: ≥ 3 kat, kreatinin ≥ 4 mg/dL veya diyaliz. İdrar ölçütleri ayrıca değerlendirilir. AKI'de kreatinin kararlı olmadığı için eGFR gerçek fonksiyonu olduğundan iyi gösterir."
+     "note": "≥ 0,3 mg/dL artışı evre 1 sayar, ama 48 saat içinde olmalı; 1,5 kat ölçütü 7 gün içindir. İdrar ölçütünü aşağıdaki hesaplayıcıyla ayrıca değerlendir ve daha ağır olanı seç. AKI'de kreatinin kararlı değildir: kreatinin yükselirken eGFR gerçek fonksiyonu olduğundan iyi gösterir, ilaç dozunda kullanma."
+    },
+    {
+     "type": "calc",
+     "id": "aki-idrar",
+     "title": "İdrar çıkışı (mL/kg/saat)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "idrar",
+       "label": "Toplam idrar",
+       "unit": "mL",
+       "default": 150,
+       "min": 0,
+       "max": 5000,
+       "step": 10
+      },
+      {
+       "id": "saat",
+       "label": "Süre",
+       "unit": "saat",
+       "default": 6,
+       "min": 1,
+       "max": 48,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İdrar çıkışı",
+       "expr": "idrar/saat/kg",
+       "unit": "mL/kg/saat",
+       "decimals": 2
+      },
+      {
+       "label": "Saatlik idrar",
+       "expr": "idrar/saat",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "KDIGO idrar evresi (süreyi kontrol et)",
+       "expr": "idrar == 0 ? (saat >= 12 ? 3 : (saat >= 6 ? 2 : 0)) : (idrar/saat/kg < 0.3 ? (saat >= 24 ? 3 : (saat >= 12 ? 2 : (saat >= 6 ? 1 : 0))) : (idrar/saat/kg < 0.5 ? (saat >= 12 ? 2 : (saat >= 6 ? 1 : 0)) : 0))",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "< 0,5 mL/kg/saat: 6-12 saat evre 1, ≥ 12 saat evre 2. < 0,3 mL/kg/saat ≥ 24 saat ya da ≥ 12 saat anüri evre 3. Oligüri ≈ < 400-500 mL/gün; anüri < 50-100 mL/gün. Doğru ölçüm için sonda gerekebilir."
+    },
+    {
+     "type": "fold",
+     "title": "Bazal kreatinin yoksa?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hastanede **ilk ölçülen kreatinin** bazal kabul edilebilir (ERBP), ama hasar hastane öncesinde başladıysa zaten yüksektir; ardından gelen düşüş de 'AKI'nin düzelmesi' olarak görülür.",
+        "Mümkünse son **7-365 gün** içindeki ayaktan kreatinin değerlerinin ortalamasını kullan (e-Nabız, eski tetkikler).",
+        "'eGFR 75 kabul edip geriye doğru kreatinin hesaplama' (MDRD) yöntemi ciddi yanlış sınıflama yapar; kullanma.",
+        "Bazal kreatinin ≥ 1,5 mg/dL olan KBH hastasında küçük artışlar (0,3) laboratuvar oynaklığı olabilir; eğilime bak."
+       ],
+       "refs": [
+        "utdtanim"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Acilde en sık karşılaşılan sorun"
+    },
+    {
+     "type": "fold",
+     "title": "Kreatinin neden geç ve yanıltıcı?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kreatinin birikmek için zamana ihtiyaç duyar: hasarın **ilk 24-48 saatinde normal** görünebilir.",
+        "Büyük hacimli sıvı verilen hastada kreatinin **seyrelir**; hasar olduğundan hafif görünür.",
+        "Sepsis ve kas kaybında kreatinin üretimi azalır: kreatinin düşük, böbrek kötü olabilir.",
+        "AKI'de **eGFR formülleri geçersizdir** (kararlı durum varsayımı). Kreatinin hızla yükseliyorsa ya da tek ölçüm varsa ilaç dozunu **GFR < 10 mL/dk** kabul ederek ayarla."
+       ],
+       "refs": [
+        "utddeg",
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kararlı durum yoksa eGFR yok"
+    },
+    {
+     "type": "fold",
+     "title": "RIFLE, AKIN, KDIGO farkı",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Ölçüt",
+        "Zaman penceresi",
+        "Not"
+       ],
+       "rows": [
+        [
+         "RIFLE (2004)",
+         "7 gün",
+         "Risk, Injury, Failure + Loss, ESKD; GFR düşüşünü de kullanır"
+        ],
+        [
+         "AKIN (2007)",
+         "48 saat",
+         "≥ 0,3 mg/dL artışı ekledi; önce hacmi düzelt dedi"
+        ],
+        [
+         "KDIGO (2012)",
+         "0,3 için 48 saat, 1,5 kat için 7 gün",
+         "İkisini birleştirdi; bugün tercih edilen"
+        ]
+       ],
+       "refs": [
+        "kdigoaki",
+        "utdtanim"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "KDIGO 2012 hâlâ geçerli kılavuz. 2026'da kamuya açık incelemeye sunulan güncelleme taslağı AKI ve akut böbrek hastalığını (AKD) tek süreç olarak ele alıyor ve tanıma yapısal biyobelirteçleri eklemeyi öneriyor; son metin yayımlanınca bu bölüm güncellenecek.",
+       "refs": [
+        "kdigo26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sınav için"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Kreatinin normal = böbrek normal değil: erken AKI ve büyük hacim sıvı sonrası kreatinin yanıltır.",
+      "Kısa süreli oligüri yalnızca yetersiz sıvı olabilir; idrar ölçütü tek başına daha az güvenilir.",
+      "KDIGO evresi nedeni söylemez: prerenal ile ATN aynı evrede olabilir ama tedavisi farklıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "acil",
+   "title": "Acilde ilk 15 dakika: hayatı tehdit edenler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Önce **öldürecek olanı** ara: **K**, **pH**, **akciğer ödemi**, **üremi**, **zehir**.",
+      "Sonra **tıkanıklık** (mesane, hidronefroz) ve **hipoperfüzyon**."
+     ],
+     "refs": [
+      "utdyon"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "AKI ile gelen hasta",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kreatinin yüksek ya da idrar azalmış"
+      },
+      {
+       "kind": "step",
+       "text": "ABC, monitör, **12 derivasyonlu EKG**, venöz/arteriyel kan gazı (K, pH, HCO3, laktat), glukoz"
+      },
+      {
+       "kind": "decision",
+       "text": "Hayatı tehdit eden bulgu? (K > 6,5 ya da EKG değişikliği, pH < 7,1 + hipervolemi, diüretiğe yanıtsız akciğer ödemi, üremik perikardit/ensefalopati/nöbet, diyalizlik zehir)",
+       "yes": "Köprü tedaviyi başlat (kalsiyum, insülin-dekstroz, diüretik, bikarbonat), nefroloji ile **acil diyaliz** planla, kateter yolu hazırla",
+       "no": "Neden araştırmasına geç"
+      },
+      {
+       "kind": "step",
+       "text": "Mesane POCUS / sonda: retansiyon var mı? Böbrek USG: hidronefroz?"
+      },
+      {
+       "kind": "step",
+       "text": "Hacim değerlendirmesi: öykü, muayene, VCİ ve akciğer POCUS"
+      },
+      {
+       "kind": "step",
+       "text": "İlaç listesi: NSAİİ, ACEİ/ARB, SGLT2i, diüretik, metformin, aminoglikozid, vankomisin, kontrast"
+      },
+      {
+       "kind": "end",
+       "text": "Nedene yönelik tedavi + evre + yatış kararı"
+      }
+     ],
+     "refs": [
+      "utdyon",
+      "utddeg"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tehdit",
+      "Eşik (UpToDate / KDIGO yaklaşımı)",
+      "Diyaliz gelene kadar"
+     ],
+     "rows": [
+      [
+       "Hiperkalemi",
+       "K > 6,5 mEq/L, ya da EKG/kas güçsüzlüğü; süren doku yıkımı (rabdomiyoliz) ya da GİS kanamasında K > 5,5",
+       "Kalsiyum, insülin + dekstroz, salbutamol, K bağlayıcı; bkz. Hiperkalemi"
+      ],
+      [
+       "Metabolik asidoz",
+       "pH < 7,1 + hipervolemi/oligüri (neden hızla düzelmiyorsa; DKA'da değil)",
+       "Hipervolemik değilse bikarbonat (aşağıda)"
+      ],
+      [
+       "Sıvı yüklenmesi",
+       "Hipoksik akciğer ödemi, diüretiğe yanıtsız",
+       "Oturt, NIV, nitrat, furosemid 80 → 200 mg IV"
+      ],
+      [
+       "Üremi",
+       "Perikardit/tamponad, nöbet, açıklanamayan bilinç bozukluğu",
+       "Desmopressin (kanama), destek"
+      ],
+      [
+       "Zehir",
+       "Diyalizle atılan: metanol, etilen glikol, lityum, salisilat, metformin, valproat, teofilin",
+       "Antidot, alkalinizasyon; bkz. ilgili konu"
+      ]
+     ],
+     "refs": [
+      "utdyon"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Yaşlı erkekte 'AKI' + suprapubik dolgunluk = önce sonda. Hem tanı hem tedavi.",
+      "Anüri (< 50 mL/gün) AKI'de nadirdir: önce **tıkanıklık** (sonda tıkalı mı?), sonra **iki taraflı renal arter** (aort diseksiyonu), ağır şok-ATN ve kortikal nekroz düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Neden: hemodinamik, renal, postrenal",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Klasik üçlü sınıflama hâlâ en kullanışlısı. Ancak 'prerenal' kelimesi otomatik olarak **sıvı ver** diye okunmamalı: kalp yetmezliği, siroz ve venöz konjesyonda da böbrek perfüzyonu azalır ve bu hastalara sıvı zarar verir. Bu yüzden bazı yazarlar **'hemodinamik AKI'** demeyi tercih ediyor.",
+     "refs": [
+      "utddeg"
+     ]
     },
     {
      "type": "table",
      "headers": [
       "Grup",
-      "İpucu",
-      "Örnek"
+      "Mekanizma ve örnek",
+      "İpucu"
      ],
      "rows": [
       [
-       "Prerenal",
-       "Hipovolemi, BUN/kreatinin > 20, FENa < %1 (diüretik alıyorsa FEÜre < %35)",
-       "Kusma-ishal, kanama, kalp yetmezliği, siroz, NSAİİ/ACEİ"
+       "Hemodinamik (prerenal)",
+       "Hipovolemi (kusma, ishal, kanama, diüretik), şok (sepsis, anafilaksi), düşük efektif hacim (KY, siroz/HRS), **venöz konjesyon** (sağ KY, abdominal kompartman), NSAİİ, ACEİ/ARB, SGLT2i",
+       "Sediment sakin, BUN/kreatinin > 20, FENa < %1; sıvıyla (ya da KY tedavisiyle) hızla düzelir"
       ],
       [
-       "Renal",
-       "İdrar sedimentinde granüler silendir (ATN), eritrosit silendiri (GN), lökosit silendiri ve eozinofil (AİN)",
-       "Sepsis, rabdomiyoliz, nefrotoksin, vaskülit"
+       "Renal: ATN",
+       "Uzamış şok, sepsis, büyük cerrahi, rabdomiyoliz, hemoliz, nefrotoksin (aminoglikozid, amfoterisin, sisplatin, kontrast)",
+       "Çamur kahvesi granüler silendir, tübül hücreleri; FENa > %2; sıvıya yanıt yok"
+      ],
+      [
+       "Renal: interstisyel nefrit (AİN)",
+       "İlaç (beta-laktam, NSAİİ, PPİ, immün kontrol noktası inhibitörü), enfeksiyon",
+       "Steril piyüri, lökosit silendiri, döküntü; ateş-döküntü-eozinofili üçlüsü nadiren tam"
+      ],
+      [
+       "Renal: glomerüler/damar",
+       "RPGN, vaskülit, TMA (TTP/HÜS), malign HT, skleroderma krizi, ateroemboli, renal infarkt",
+       "Hematüri + proteinüri + eritrosit silendiri; anemi + trombositopeni = TMA'yı ara"
       ],
       [
        "Postrenal",
-       "Ultrasonda hidronefroz, mesanede yüksek rezidü",
-       "BPH, taş, tümör, kateter tıkanıklığı"
+       "BPH, prostat/mesane/jinekolojik kanser, iki taraflı taş, tıkalı sonda, retroperitoneal fibroz",
+       "Mesanede rezidü, hidronefroz; anüri ya da dalgalı idrar"
       ]
      ],
      "refs": [
-      "kdigoaki"
+      "utddeg"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hastanede AKI nedeni",
+      "Sıklık (yaklaşık)"
+     ],
+     "rows": [
+      [
+       "ATN",
+       "%45"
+      ],
+      [
+       "Hemodinamik (prerenal)",
+       "%21"
+      ],
+      [
+       "KBH üzerine AKI",
+       "%13"
+      ],
+      [
+       "Tıkanıklık",
+       "%10"
+      ],
+      [
+       "GN / vaskülit",
+       "%4"
+      ],
+      [
+       "AİN",
+       "%2 (biyopsi serilerinde ~%13 ve artıyor)"
+      ],
+      [
+       "Ateroemboli",
+       "%1"
+      ]
+     ],
+     "refs": [
+      "utddeg"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Öykü ve muayene: ipuçları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Zamanlama:** kreatinin 5. günde yükseliyorsa 3.-4. günde ne oldu? (cerrahi, hipotansiyon, kontrast). Ateroemboli anjiyografiden **günler-haftalar** sonra, ilaç AİN'i **3-5 günden haftalara** kadar sürede çıkar.",
+        "**Eşlik eden hastalık:** sepsis/kanama → ATN; ezilme/kompartman → pigment nefropatisi; yüksek tümör yükü + kemoterapi → tümör lizis.",
+        "**İlaç listesi** en verimli adımdır: yeni NSAİİ, antibiyotik, PPİ; zemin hazırlayan ACEİ/ARB, SGLT2i, diüretik.",
+        "**Muayene:** dehidratasyon; ödem + juguler dolgunluk (kardiyorenal); asit + sarılık (HRS); döküntü (AİN); **mavi parmak, livedo** (kolesterol embolisi)."
+       ],
+       "refs": [
+        "utddeg"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Adım atlama: çoğu AKI çok nedenlidir"
+    },
+    {
+     "type": "fold",
+     "title": "Laboratuvar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kan:** kreatinin, BUN, Na, K, Cl, HCO3, glukoz, **Ca, P, Mg**, tam kan + yayma (anemi, trombositopeni, eozinofili, şistosit), CK (rabdomiyoliz şüphesi), kan gazı, laktat.",
+        "**İdrar tetkiki ve mikroskopi** en değerli testtir. Dipstikte **hem pozitif ama mikroskopide eritrosit yok** = miyoglobin ya da hemoglobin (rabdomiyoliz/hemoliz).",
+        "**Spot idrar protein/kreatinin** oranı (AKI'de olduğundan yüksek çıkabilir).",
+        "**> 40 yaş + açıklanamayan AKI** (özellikle hiperkalsemi, anemi): miyelom için serum/idrar protein elektroforezi ve serbest hafif zincir.",
+        "**Tümör lizis riski:** ürik asit ve fosfor. **Anemi + trombositopeni:** LDH, haptoglobin, indirekt bilirubin (TMA)."
+       ],
+       "refs": [
+        "utddeg"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İdrar mikroskopisi en çok bilgi veren test"
+    },
+    {
+     "type": "calc",
+     "id": "fena",
+     "title": "FENa ve FEÜre",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "una",
+       "label": "İdrar Na",
+       "unit": "mEq/L",
+       "default": 15,
+       "min": 1,
+       "max": 300,
+       "step": 1
+      },
+      {
+       "id": "pna",
+       "label": "Serum Na",
+       "unit": "mEq/L",
+       "default": 138,
+       "min": 100,
+       "max": 180,
+       "step": 1
+      },
+      {
+       "id": "ucr",
+       "label": "İdrar kreatinin",
+       "unit": "mg/dL",
+       "default": 120,
+       "min": 1,
+       "max": 500,
+       "step": 1
+      },
+      {
+       "id": "pcr",
+       "label": "Serum kreatinin",
+       "unit": "mg/dL",
+       "default": 2.4,
+       "min": 0.2,
+       "max": 20,
+       "step": 0.1
+      },
+      {
+       "id": "uure",
+       "label": "İdrar üre (ya da BUN)",
+       "unit": "mg/dL",
+       "default": 900,
+       "min": 1,
+       "max": 3000,
+       "step": 10
+      },
+      {
+       "id": "pure",
+       "label": "Serum üre (ya da BUN)",
+       "unit": "mg/dL",
+       "default": 90,
+       "min": 1,
+       "max": 500,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "FENa",
+       "expr": "100 * (una * pcr) / (pna * ucr)",
+       "unit": "%",
+       "decimals": 2
+      },
+      {
+       "label": "FEÜre",
+       "expr": "100 * (uure * pcr) / (pure * ucr)",
+       "unit": "%",
+       "decimals": 1
+      },
+      {
+       "label": "BUN/kreatinin (serum değerini BUN girdiysen)",
+       "expr": "pure / pcr",
+       "unit": "",
+       "decimals": 0
+      }
+     ],
+     "note": "FENa < %1: hemodinamik (prerenal); > %2: ATN. Diüretik almışsa FEÜre kullan: < %35 prerenal, > %50 ATN. FENa yalnız oligürik, KBH'si olmayan, hacim durumu belirsiz hastada yardımcıdır; kontrast, rabdomiyoliz, sepsis ve erken tıkanıklıkta ATN'de bile < %1 çıkabilir. Üre ve BUN'u karıştırma: ikisini de aynı birimden gir."
+    },
+    {
+     "type": "fold",
+     "title": "Görüntüleme",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Neden açık değilse görüntüle; asıl amaç **tıkanıklığı** dışlamaktır.",
+        "**Yatak başı mesane POCUS** yaşlı erkekte ilk adım; ama mesane boş diye **üst üriner sistem tıkanıklığı dışlanmaz**: böbrekleri de bak.",
+        "**Böbrek USG** güvenli ve tıkanıklığa duyarlı. Küçük ve ekojen böbrekler kronik hastalığı düşündürür.",
+        "Taş şüphesinde (yan ağrısı + hematüri) **kontrastsız BT**.",
+        "Septik şok + çamur kahvesi silendir gibi nedeni açık hastada rutin görüntüleme gerekmez."
+       ],
+       "refs": [
+        "utddeg"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "POCUS: mesane + iki böbrek"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Diüretik almış hastada FENa yüksek çıkar; prerenal durumu kaçırırsın, FEÜre'ye bak.",
+      "Mesane boş diye tıkanıklık dışlanmaz: iki taraflı üreter tıkanıklığı ya da tek böbrekte tıkanıklık olabilir.",
+      "Sakin idrar sedimenti ATN'yi dışlamaz."
      ]
     }
    ]
   },
   {
    "key": "tedavi",
-   "title": "Tedavi",
+   "title": "Acilde temel tedavi",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Tıkanıklığı aç**, **perfüzyonu düzelt**, **nefrotoksini kes**, **dozu ayarla**, **komplikasyonu yakala**.",
+      "AKI'yi doğrudan düzelten bir ilaç yok: diüretik, düşük doz dopamin, fenoldopam ya da ANP böbreği korumaz."
+     ],
+     "refs": [
+      "kdigoaki",
+      "utdyon"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "1. Sıvı: kime, ne kadar?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kime:** sıvı kaybı öyküsü (kusma, ishal), hipovolemi bulgusu (hipotansiyon, taşikardi) ya da oligüri. **Kime değil:** akciğer ödemi ya da kesin anüri.",
+        "**Hipovolemi açıksa:** **1-3 L** kristaloid, tercihen **dengeli** (Ringer laktat, Plasma-Lyte); her bolustan sonra yeniden değerlendir.",
+        "**Hacim belirsizse** (yaşlı, KY, siroz): en fazla **1 L** izotonik **deneme**; idrar artmıyor ya da kreatinin düşmüyorsa sıvıyı **durdur**. Yanıtsızlık ATN, RPGN ya da AİN lehinedir.",
+        "Yanıt veren ve kaybı süren hastada idame ≥ 75 mL/saat izotonik sıvı (kayba göre).",
+        "**Koloid** (HES, jelatin) kullanma; HES AKI'yi artırır (KDIGO).",
+        "**Rabdomiyoliz, tümör lizis ve pankreatitte** daha cömert sıvı gerekir; ilgili konulara bak.",
+        "Az miktarda sıvı yüklenmesi bile mortaliteyle ilişkili: **net dengeyi** takip et."
+       ],
+       "refs": [
+        "utdyon",
+        "kdigoaki",
+        "smart"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1-3 L dengeli kristaloid, belirsizse ≤ 1 L deneme"
+    },
+    {
+     "type": "fold",
+     "title": "2. Hemodinami",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hipotansiyon her nedenle AKI'yi başlatır ve ağırlaştırır: OAB **≥ 65 mmHg** hedefle (kronik hipertansiyonluda daha yüksek gerekebilir).",
+        "Vazodilatör şokta (sepsis) sıvı ile birlikte **noradrenalin**; sıvıya yanıtsız hastaya sıvı yüklemeye devam etme.",
+        "Siroz veya nefrotik sendromda hasta ödemli görünse de **efektif dolaşan hacim düşük** olabilir; HRS'de albümin + vazokonstriktör (bkz. siroz konusu)."
+       ],
+       "refs": [
+        "utdyon",
+        "kdigoaki"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "OAB ≥ 65"
+    },
+    {
+     "type": "fold",
+     "title": "3. İlaçlar: kes, tut, ayarla",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Ne yap",
+        "İlaç"
+       ],
+       "rows": [
+        [
+         "**Kes** (nefrotoksin)",
+         "NSAİİ, aminoglikozid, amfoterisin, tenofovir, nefrotoksik kemoterapi (hayatı tehdit eden durumu tedavi ediyorsa tartış)"
+        ],
+        [
+         "**Tut** (akut dönemde)",
+         "ACEİ, ARB, SGLT2 inhibitörü, diüretik (hipovolemide); istisna: **skleroderma renal krizi**nde ACEİ sürer"
+        ],
+        [
+         "**Kes ya da doz azalt** (birikip zarar veren)",
+         "Metformin (laktik asidoz), gabapentin/pregabalin, sefepim (nörotoksisite), morfin (aktif metabolit), enoksaparin, digoksin, lityum, kolşisin"
+        ],
+        [
+         "**Düzey takibi**",
+         "Vankomisin, aminoglikozid, lityum, digoksin"
+        ]
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Doz hesabı:** kreatinin hızla yükseliyorsa ya da tek ölçüm varsa GFR'yi **< 10 mL/dk** kabul et. Kreatinin düşüyorsa eGFR gerçeğin altındadır; daha yüksek GFR'ye göre ver ve her gün yeniden bak. Kreatinin birkaç gün sabitse eGFR kullanılabilir.",
+        "Etkisi gözle görülen ilaçları (vazopresör, insülin, sedatif) **klinik hedefe göre** titre et.",
+        "ACEİ/ARB'yi AKI'nin ilk 2 gününde kesenlerde 30 günlük mortalite daha düşük bulunmuş (gözlemsel)."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hastanın ilaç listesi = tanının yarısı"
+    },
+    {
+     "type": "fold",
+     "title": "4. Kontrast",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "AKI varken iyotlu kontrastı **ancak hayati gerekliyse** ver (STEMI'de anjiyografi, aort diseksiyonu şüphesinde BT); en düşük dozu kullan ve hacmi koru.",
+        "Hayat kurtaracak tetkiki kontrast korkusuyla **geciktirme**; kontrastla ilişkili AKI riski eskiden sanıldığından düşük.",
+        "Kontrastı 'temizlemek' için **profilaktik diyaliz yapılmaz**."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hayati tetkik gecikmesin"
+    },
+    {
+     "type": "fold",
+     "title": "5. Sıvı yüklenmesi ve diüretik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Diüretik yalnızca **hipervolemiyi** tedavi eder; AKI'nin seyrini değiştirmez (KDIGO: önleme ya da tedavi için kullanma).",
+        "Diüretik görmemiş hasta: **furosemid 80 mg IV**. Önceden kullanıyorsa evdeki dozun **en az 2 katı** IV.",
+        "**2 saat** içinde belirgin idrar artışı (≈ **> 200 mL**) yoksa dozu ikiye katla (tek dozda en fazla **200 mg** furosemid ya da eşdeğeri). Tiazid eklemek (ör. klorotiyazid) idrarı artırabilir.",
+        "**200 mg'a yanıtsızlık** = diyaliz/ultrafiltrasyona hazırlan. Diüretiğe ihtiyaç ve yanıtsızlık ağır AKI'nin göstergesidir.",
+        "Yüksek dozda **ototoksisite** riskini akılda tut; yanıt yoksa dozu tekrarlayıp durma.",
+        "Anürik hastada diüretik denemesi zaman kaybıdır."
+       ],
+       "refs": [
+        "utdyon",
+        "kdigoaki"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Furosemid 80 → 200 mg IV, 2 saatte yanıtı ölç"
+    },
+    {
+     "type": "fold",
+     "title": "6. İzlem ve sonda",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Sonda: tıkanıklık şüphesi, saatlik idrar takibi gereken kritik hasta, bilinci kapalı ve idrar ölçülemeyen hasta. Enfeksiyon riski nedeniyle gereksiz yere takma.",
+        "Stabil hastada her gün kreatinin, elektrolit, Ca (iyonize), P, ağırlık, aldığı-çıkardığı. Oligürik, instabil ya da başvuruda K yüksek hastada K'yı daha sık; **bikarbonat ya da kalsiyum alıyorsa iyonize Ca günde 2 kez**.",
+        "Diyalize yaklaşan ve hipovolemik olmayan hastada sıvı kısıtlaması 1-1,5 L/gün; K, P ve Na kısıtlı diyet."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Günlük kreatinin, K, Ca, P, sıvı dengesi"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "'Prerenal' tanısı koyup KY ya da sirozlu hastaya litrelerce sıvı vermek ödemi artırır, böbreği düzeltmez.",
+      "Furosemidle idrar artınca 'AKI düzeliyor' sanma; kreatinin ve klinik eğilime bak.",
+      "SF'nin fazla klorü hiperkloremik asidoz yapar ve böbrek damarlarını daraltır; büyük hacimde dengeli kristaloid tercih et."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elektrolit",
+   "title": "Elektrolit bozuklukları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Hiperkalemi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Acil diyaliz:** K > 6,5 ya da EKG/kas güçsüzlüğü; süren K salınımı (rabdomiyoliz, kompartman sendromu, tümör lizis) ya da GİS kanaması varsa **K > 5,5**.",
+        "**Diyaliz gelene kadar:** kalsiyum glukonat %10 (membran stabilizasyonu), 10 Ü kısa etkili insülin + 25 g dekstroz, nebül salbutamol; K bağlayıcılar yardımcıdır ama diyalizin yerine geçmez.",
+        "Hafif hiperkalemi + hızla geri dönen neden (hipovolemi, ACEİ/ARB): ilacı kes, sıvı ver, K kısıtla, 24-48 saatte yeniden ölç; diyaliz gerekmez.",
+        "Geri dönmesi zaman alan neden (ATN) ve oligüri varsa hiperkalemi **tekrarlar**: tıbbi tedaviye yanıt verse bile diyaliz kateteri için erken nefroloji.",
+        "K içeren ilaç ve ek infüzyonlardan kaçın, diyette K < 2 g/gün. Dengeli kristaloidin içindeki az miktarda K (4-5 mEq/L) hiperkalemiyi kötüleştirmez; SF'nin yaptığı asidoz K'yı daha çok yükseltebilir."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "> 6,5 ya da EKG bulgusu = diyaliz hazırlığı"
+    },
+    {
+     "type": "fold",
+     "title": "Fosfor, kalsiyum, magnezyum, ürik asit",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Hiperfosfatemi:** P > 5,5 mg/dL, beslenen ve AKI'si uzayacak hastada fosfat bağlayıcı; hafif yüksekliği (4,5-5,5) tedavi etme.",
+        "**Hipokalsemi:** fosfor yüksekken kalsiyumu yalnızca **semptomu gidermek** için ver (normal düzeye çıkarmaya çalışma: Ca × P çökelmesi). Total Ca yerine **iyonize Ca** ölç; bikarbonat iyonize Ca'yı düşürür.",
+        "**Magnezyum:** düşükse küçük dozlarla ve sık ölçerek yerine koy; böbrek yetmezliğinde kolay yükselir (preeklampside Mg infüzyonu).",
+        "**Ürik asit:** tümör lizis sendromunda AKI nedeni olabilir (bkz. tümör lizis); diğer AKI'lerde hafif yükseklik sık ve tedavi rolü belirsiz."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hipokalsemide aşırı düzeltme yapma"
+    },
+    {
+     "type": "fold",
+     "title": "Metabolik alkaloz",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "AKI'de azınlıkta görülür: şiddetli kusma, nazogastrik aspirasyon, süt-alkali sendromu. Çoğu hipovolemiktir ve **IV SF'ye** yanıt verir."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "diyaliz",
+   "title": "Diyaliz (KRT) endikasyonları",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Acil diyaliz endikasyonu **'bir sayı'** değil, **tıbbi tedaviye rağmen süren hayati tehdit**tir. Diyaliz hemen başlayamayacağı için köprü tedaviyi acilde sen başlatırsın.",
+     "refs": [
+      "utdyon",
+      "kdigoaki"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "AEIOU",
+      "Acil endikasyon",
+      "Pratik eşik"
+     ],
+     "rows": [
+      [
+       "**A**sidoz",
+       "Ağır metabolik asidoz + hipervolemi/oligüri",
+       "pH < 7,1; neden (ör. DKA) hızla düzelmiyorsa"
+      ],
+      [
+       "**E**lektrolit",
+       "Hiperkalemi",
+       "K > 6,5 ya da EKG/semptom; doku yıkımında > 5,5"
+      ],
+      [
+       "**I**ntoksikasyon",
+       "Diyalizle atılan zehir",
+       "Metanol, etilen glikol, lityum, salisilat, metformin (laktik asidoz), valproat, teofilin, barbitürat"
+      ],
+      [
+       "**O**verload (sıvı)",
+       "Hipoksik akciğer ödemi",
+       "Furosemid 200 mg'a yanıtsız, > 24 saat anüri ya da zorunlu sıvı alımını karşılayamayan idrar"
+      ],
+      [
+       "**U**remi",
+       "Perikardit, efüzyon/tamponad, nöbet, açıklanamayan ensefalopati, üremik kanama",
+       "Perikard frotmanı ya da efüzyon güçlü endikasyondur"
+      ]
+     ],
+     "refs": [
+      "utdyon",
+      "kdigoaki"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Ne zaman başlamalı? Erken mi, bekle-gör mü?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**AKIKI (2016):** hayati endikasyonu olmayan evre 3 AKI'de bekleyen stratejide hastaların **~%49'u hiç diyalize girmedi**; mortalite farkı yok.",
+        "**STARRT-AKI (2020, n ≈ 3000):** hızlandırılmış başlatma 90 günlük mortaliteyi azaltmadı (≈ %44'e %44), ama 90. günde **diyalize bağımlılığı artırdı** ve daha çok yan etki oldu. Standart kolda hastaların ~%38'i hiç diyalize girmedi.",
+        "**AKIKI2 (2021):** bekle-gör stratejisini daha da uzatmak (BUN > 112 mg/dL ya da 72 saatten uzun oligüriye rağmen beklemek) yarar sağlamadı, zarar işareti verdi.",
+        "Sonuç: **endikasyon yoksa 'erken' diyaliz yarar sağlamıyor**; endikasyon oluşunca beklemeden başla. Acilde işin: endikasyonu tanımak ve nefrolojiyi erken aramak."
+       ],
+       "refs": [
+        "akiki",
+        "starrtaki",
+        "akiki2"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Erken başlamak yarar sağlamıyor"
+    },
+    {
+     "type": "fold",
+     "title": "Acil olmayan ama yaklaşan diyaliz",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "AKI uzarken iştahsızlık, bulantı, metalik tat, konfüzyon, asteriksis gibi **üremik belirtiler**; başka nedenler dışlandıktan sonra diyaliz düşünülür.",
+        "Oligürik ATN'de tıbbi tedaviyle kontrol edilen hiperkalemi tekrarlayabilir: mesai saati, personel ve kateter planı için erken nefroloji.",
+        "Diyaliz hastası olmayan ama yaklaşan hastada damar yolunu koru (ön kol damarları)."
+       ],
+       "refs": [
+        "utdyon"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Diyalizlik zehirde kreatinin normal olabilir: endikasyon böbrek değil zehirdir (EXTRIP ölçütleri).",
+      "Hiperkalemide insülin-dekstroz ve salbutamol K'yı yalnızca hücre içine iter; 2-4 saat sonra geri döner. Diyaliz planı bu sürede yapılmalı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bikarbonat",
+   "title": "Bikarbonat: ne zaman, ne kadar, ne hızda?",
+   "minutes": 6,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "**Kime:** pH **< 7,2** + KDIGO **evre 2-3** AKI, **hipervolemik olmayan** ve hemen diyalize girmeyecek hasta.",
+      "**Ne kazandırır:** diyaliz ihtiyacını azaltır (%50 → %35), **mortaliteyi azaltmaz** (BICARICU-2, 2025).",
+      "**Hedef:** HCO3 **20-22 mEq/L**, pH **> 7,2** (çalışmalarda ≥ 7,30). Açığın **yarısını 24 saatte** ver."
+     ],
+     "refs": [
+      "utdyon",
+      "bicaricu2"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Bikarbonat düşün",
+     "items": [
+      "pH < 7,2 (özellikle < 7,1) + **evre 2-3 AKI**, hasta hipervolemik değil ve acil diyaliz endikasyonu yok ya da diyaliz gecikecek.",
+      "Diyalize köprü: hemodinamik instabilite ve pH < 7,1 (asidoz kontraktiliteyi ve vazopresör yanıtını bozar).",
+      "**Normal anyon açıklı** asidoz (bikarbonat kaybı: ishal, RTA).",
+      "Asidozla birlikte **hiperkalemi** (yardımcı; tek başına etkisi sınırlı).",
+      "Hafif asidozda (HCO3 > 18) ağızdan alabilen hastada **oral** sodyum bikarbonat ya da sitrat."
+     ],
+     "refs": [
+      "utdyon",
+      "bicaricu",
+      "bicaricu2"
+     ],
+     "tone": "yesil",
+     "tag": "Endike"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Bikarbonat verme ya da çok dikkatli ver",
+     "items": [
+      "**Hipervolemik + oligürik** hasta: bikarbonat büyük **sodyum yükü** demektir (1 mEq HCO3 = 1 mEq Na), akciğer ödemini artırır. Burada **diyaliz** tercih edilir.",
+      "Hipervolemik olmayan ama oligürik/anürik hasta: sıvı yüklenmesi riski, yavaş ve küçük miktarlarda.",
+      "**Ventilasyonu sınırlı** hasta: bikarbonat CO2'ye dönüşür; atılamazsa hücre içi asidoz derinleşir. Entübe hastada dakika ventilasyonunu artır.",
+      "**Hipokalsemi** (iyonize Ca daha da düşer, tetani), **hipokalemi** (K hücre içine girer), **hipernatremi**.",
+      "Nedeni hızla düzelen asidoz: **DKA** (beyin ödemi riski; ancak pH < 6,9-7,0 gibi ağır durumlarda), hipoperfüzyonla giden **laktik asidoz** (önce perfüzyon)."
+     ],
+     "refs": [
+      "utdyon"
+     ],
+     "tone": "kirmizi",
+     "tag": "Endike değil / dikkat"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Hasta",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "BICAR-ICU (2018, n = 389)",
+       "YBÜ, pH ≤ 7,20, HCO3 ≤ 20, PaCO2 ≤ 45",
+       "Genel grupta 28. gün mortalite farkı yok. Önceden tanımlı **AKIN 2-3** alt grubunda mortalite ve diyaliz ihtiyacı daha az."
+      ],
+      [
+       "BICARICU-2 (2025, n = 627)",
+       "43 YBÜ, pH ≤ 7,20 + **orta-ağır AKI**",
+       "90. gün mortalite **%62,1'e %61,7** (fark yok). **Diyaliz %35'e %50** (mutlak −15,5 puan). Yan etki farkı yok; bikarbonat kolu 48 saatte ~750 mL daha fazla sıvı aldı."
+      ]
+     ],
+     "refs": [
+      "bicaricu",
+      "bicaricu2"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Yorum:** BICARICU-2, BICAR-ICU alt grubundaki mortalite yararını doğrulamadı. Bugün bikarbonat bu hastalarda **'diyalizden kaçınma ya da diyalizi geciktirme'** aracıdır, sağkalım aracı değil. Çalışmalar açık etiketliydi; diyaliz kararı bu yüzden etkilenmiş olabilir.",
+     "refs": [
+      "bicaricu2"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Bikarbonat açığı nasıl hesaplanır?",
+     "blocks": [
+      {
+       "type": "callout",
+       "kind": "def",
+       "title": "Klasik formül",
+       "text": "**Bikarbonat açığı (mEq) = dağılım alanı × ağırlık (kg) × (hedef HCO3 − ölçülen HCO3)**. Dağılım alanı genellikle **0,5** alınır (bazı kaynaklar 0,4-0,6).",
+       "refs": [
+        "utdyon"
+       ],
+       "tone": "mavi"
+      },
+      {
+       "type": "callout",
+       "kind": "def",
+       "title": "Asidoz derinleştikçe alan büyür (Fernandez)",
+       "text": "Hücre içi ve kemik tamponları devreye girdiği için ağır asidozda bikarbonatın **görünür dağılım alanı** büyür: **alan ≈ 0,4 + (2,6 ÷ HCO3)**. HCO3 10 iken ≈ 0,66; HCO3 5 iken ≈ 0,92. Yani çok ağır asidozda klasik formül ihtiyacı **olduğundan az** gösterir.",
+       "refs": [
+        "fernandez89"
+       ],
+       "tone": "mor"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Hesap yalnızca **kaba bir tahmindir**: süren asit üretimi (laktat, keton) ve böbreğin asit atamaması ihtiyacı artırır; organik anyonların (laktat, keton) metabolize olması ise bikarbonatı geri kazandırır.",
+        "Bu yüzden toplamın tamamını vermezsin: **ilk 24 saatte açığın yaklaşık %50'si**, sonra kan gazına göre devam."
+       ],
+       "refs": [
+        "utdyon",
+        "fernandez89"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Açık = 0,5 × kg × (hedef − ölçülen)"
+    },
+    {
+     "type": "calc",
+     "id": "bikarbonat-acigi",
+     "title": "Bikarbonat açığı ve infüzyon planı",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "hco3",
+       "label": "Ölçülen HCO3",
+       "unit": "mEq/L",
+       "default": 10,
+       "min": 1,
+       "max": 24,
+       "step": 1
+      },
+      {
+       "id": "hedef",
+       "label": "Hedef HCO3",
+       "unit": "mEq/L",
+       "default": 22,
+       "min": 10,
+       "max": 26,
+       "step": 1
+      },
+      {
+       "id": "sure",
+       "label": "İlk yarıyı verme süresi",
+       "unit": "saat",
+       "default": 24,
+       "min": 4,
+       "max": 48,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Bikarbonat açığı (klasik, 0,5 × kg)",
+       "expr": "0.5 * kg * max(0, hedef - hco3)",
+       "unit": "mEq",
+       "decimals": 0
+      },
+      {
+       "label": "Bikarbonat açığı (Fernandez, ağır asidoz)",
+       "expr": "(0.4 + 2.6 / hco3) * kg * max(0, hedef - hco3)",
+       "unit": "mEq",
+       "decimals": 0
+      },
+      {
+       "label": "Seçilen sürede verilecek (klasik açığın %50'si)",
+       "expr": "0.25 * kg * max(0, hedef - hco3)",
+       "unit": "mEq",
+       "decimals": 0
+      },
+      {
+       "label": "%8,4 NaHCO3 hacmi (1 mEq/mL)",
+       "expr": "0.25 * kg * max(0, hedef - hco3)",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "%4,2 NaHCO3 hacmi (0,5 mEq/mL)",
+       "expr": "0.5 * kg * max(0, hedef - hco3)",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İzotonik karışım hacmi (150 mEq/L)",
+       "expr": "0.25 * kg * max(0, hedef - hco3) / 150 * 1000",
+       "unit": "mL",
+       "decimals": 0
+      },
+      {
+       "label": "İzotonik karışım hızı",
+       "expr": "0.25 * kg * max(0, hedef - hco3) / 150 * 1000 / sure",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Getireceği sodyum yükü",
+       "expr": "0.25 * kg * max(0, hedef - hco3)",
+       "unit": "mEq Na",
+       "decimals": 0
+      }
+     ],
+     "note": "İzotonik karışım: 1 L %5 dekstrozdan 150 mL çek, yerine 150 mL %8,4 NaHCO3 (150 mEq) koy; ≈ 150 mEq/L, plazmaya yakın tonisitede, periferik yoldan verilebilir. Hipertonik %8,4'ü periferden hızlı verme (ekstravazasyon nekrozu). Ampul ve flakon boyutu firmaya göre değişir (ör. 10 mL = 10 mEq, 50 mL = 50 mEq); kutudaki mEq'i kontrol et. Kan gazını 1-2 saatte bir (bolus sonrası 30-60 dk), sonra 4-6 saatte bir tekrarla; hedefe ulaşınca durdur."
+    },
+    {
+     "type": "fold",
+     "title": "Ne hızda verilir?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Hız",
+        "Not"
+       ],
+       "rows": [
+        [
+         "pH < 7,1 + hemodinamik instabilite (diyalize köprü)",
+         "BICAR-ICU tarzı: **%4,2 NaHCO3 125-250 mL (≈ 60-125 mEq) 30 dakikada**; pH ≥ 7,30 olana dek tekrarlanabilir (çalışmada en fazla 1000 mL/24 saat)",
+         "Her dozdan 30-60 dk sonra kan gazı; ventilasyonu artır, iyonize Ca'yı izle"
+        ],
+        [
+         "Stabil, ağır asidoz (pH 7,1-7,2), hipervolemi yok",
+         "Açığın **%50'si 24 saatte**, izotonik karışım (150 mEq/L) olarak; hız hastanın sıvı toleransına göre",
+         "4-6 saatte bir kan gazı, Na, K, iyonize Ca"
+        ],
+        [
+         "Hafif asidoz (HCO3 > 18), ağızdan alabiliyor",
+         "Oral sodyum bikarbonat tablet ya da sodyum sitrat",
+         "Kronik asidozda da tercih"
+        ],
+        [
+         "Hipervolemi + oligüri",
+         "Bikarbonat değil, **diyaliz**",
+         "Sodyum ve sıvı yükü ödemi artırır"
+        ]
+       ],
+       "refs": [
+        "utdyon",
+        "bicaricu",
+        "bicaricu2"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "70 kg, KDIGO evre 3 AKI, idrar 30 mL/saat, akciğer ödemi yok. pH 7,12, HCO3 10 mEq/L, PaCO2 30. Hemodinami stabil. Hedef HCO3 22.",
+     "steps": [
+      "Açık (klasik) = 0,5 × 70 × (22 − 10) = **420 mEq**",
+      "Fernandez ile alan = 0,4 + 2,6/10 = 0,66 → açık ≈ 554 mEq (ağır asidozda gerçek ihtiyaç daha yüksek olabilir)",
+      "İlk 24 saatte verilecek = 420 × 0,5 = **210 mEq**",
+      "%8,4 NaHCO3 ile 210 mL ≈ 1,4 L izotonik karışım (150 mEq/L)",
+      "Hız = 1400 mL ÷ 24 saat ≈ **58 mL/saat**",
+      "Sodyum yükü 210 mEq: akciğer sesleri, SpO2, ağırlık izle; 4-6 saatte bir kan gazı, K ve iyonize Ca"
+     ],
+     "result": "≈ 1,4 L izotonik bikarbonat 58 mL/saat ile 24 saatte; hedef HCO3 20-22, pH > 7,2. Yanıt yoksa ya da hipervolemi gelişirse diyaliz."
+    },
+    {
+     "type": "example",
+     "title": "Örnek: diyalize köprü",
+     "text": "80 kg, septik şok + AKI, noradrenalin 0,3 µg/kg/dk, pH 7,05, HCO3 8, PaCO2 30 (entübe). Diyaliz 4-6 saat sonra başlayabilecek.",
+     "steps": [
+      "Köprü olarak %4,2 NaHCO3 250 mL (125 mEq) 30 dakikada",
+      "Ventilatörde dakika ventilasyonunu artır (CO2 yükünü at)",
+      "30-60 dakika sonra kan gazı: pH < 7,30 ise ikinci doz",
+      "İyonize Ca düşerse kalsiyum (ayrı damar yolundan)"
+     ],
+     "result": "Bikarbonat diyalize kadar zaman kazandırır; şokun ve asidozun nedenini (kaynak kontrolü, perfüzyon) tedavi etmeyi unutma."
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Bikarbonat açığının tamamını hızla vermek: aşırı düzeltme, hipernatremi, hipokalemi, iyonize hipokalsemi, sıvı yüklenmesi.",
+      "Kalsiyumla aynı yoldan vermek çökelme yapar; katekolaminler alkali ortamda inaktive olur.",
+      "BICAR-ICU'ya bakıp 'bikarbonat AKI'de mortaliteyi azaltır' demek: BICARICU-2 bunu doğrulamadı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yatis",
+   "title": "Yatış, konsültasyon ve taburculuk",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "Hemodinamiyi optimize et (MAP ≥ 65), hipovolemiyi düzelt; dengeli kristaloid.",
-      "Nefrotoksinleri kes; kontrastlı tetkik gerekiyorsa tanısal yarar ağır basıyorsa yap (kontrast nefropati riski abartılmış olabilir).",
-      "Diüretik AKI'yi tedavi etmez; yalnız sıvı yüklenmesinde.",
-      "Potasyum, asidoz, sıvı dengesi ve idrar çıkışını izle; mesane sondası tıkanıklık şüphesinde.",
-      "Acil diyaliz: dirençli hiperkalemi, pH < 7,1-7,15, diüretiğe dirençli pulmoner ödem, üremik perikardit veya ensefalopati, diyalizle atılan zehirler (metanol, lityum, salisilat)."
+      "**Acilde yatır ya da ileri değerlendir:** KDIGO **evre 2-3**; evre 1 ama nedeni belirsiz, süresi bilinmiyor ya da basit müdahaleyle hızla düzelmeyecek gibi; eşlik eden kontrolsüz hastalık (KY alevlenmesi, DKA, sepsis, çoklu organ yetmezliği); ayakta USG ya da IV sıvı yapılamıyorsa.",
+      "**Acil nefroloji:** acil diyaliz endikasyonu; **GN şüphesi** (AKI + hematüri + proteinüri: 1-2 gün içinde nefrolog); vaskülit/TMA bulgusu; açıklanamayan, hızla kötüleşen AKI.",
+      "**Üroloji:** tıkanıklık; ateş + tıkalı böbrek (acil drenaj).",
+      "**Taburculuk** (yalnız evre 1, nedeni belli ve geri dönen): nefrotoksinleri kesme talimatı, 24-72 saat içinde kreatinin ve K kontrolü, ilaç dozlarının düzeltilmesi.",
+      "Orta-ağır AKI geçirenlerde tekrarlayan AKI, KBH ve kardiyovasküler olay riski artar: taburculuk sonrası nefroloji (yoksa aile hekimi) izlemi."
      ],
      "refs": [
-      "kdigoaki"
+      "utdyon"
      ]
     }
    ]
@@ -143,7 +1340,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Kreatinin ancak böbrek fonksiyonunun yaklaşık yarısı kaybedildikten sonra belirgin yükselir ve 24-48 saat gecikmeli artar; bu yüzden erken AKI'de idrar çıkışı kreatininden daha hızlı uyarı verir."
+     "text": "AKI tanımlarındaki 'idrar < 0,5 mL/kg/saat' eşiği güçlü kanıta dayanmaz: bazı çalışmalarda yalnızca kreatinin ölçütü mortaliteyi öngördü, kısa oligüri ise sadece yetersiz sıvıyı yansıtıyordu. En kötü sonuç, kreatinin ve idrar ölçütlerinin ikisini birden karşılayan hastalarda görülüyor."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Diyalizi 'bekle-gör' stratejisiyle izlenen ağır AKI hastalarının üçte biri ile yarısı hiç diyalize girmeden iyileşiyor (AKIKI, STARRT-AKI). Acil diyaliz endikasyonu yoksa erken kateter takmak böbreğe zaman tanımayı engelleyebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bikarbonat açığı formülündeki 'dağılım alanı' sabit değildir: asidoz ağırlaştıkça hücre içi proteinler ve kemik tamponladığı için alan vücut ağırlığının %50'sinden %90'ına kadar çıkabilir."
     }
    ]
   },
@@ -156,10 +1363,15 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "0,3 mg/dL / 48 saat veya 1,5 kat.",
-      "Önce postrenali dışla.",
-      "Nefrotoksinleri kes, dozları ayarla.",
-      "AEIOU."
+      "0,3 mg/dL / 48 saat; 1,5 kat / 7 gün; < 0,5 mL/kg/saat / 6 saat.",
+      "Evre: 1,5 / 2 / 3 kat; kreatinin ≥ 4 ya da diyaliz = evre 3.",
+      "Önce K, pH, akciğer ödemi, üremi, zehir.",
+      "Sonda + POCUS: tıkanıklığı dışla.",
+      "1-3 L dengeli kristaloid; belirsizse ≤ 1 L deneme.",
+      "NSAİİ, ACEİ/ARB, SGLT2i, metformin: kes.",
+      "Furosemid 80 → 200 mg IV; 2 saatte > 200 mL idrar.",
+      "Bikarbonat: pH < 7,2 + evre 2-3, hipervolemi yok; açığın yarısı 24 saatte.",
+      "Açık = 0,5 × kg × (hedef − ölçülen HCO3)."
      ]
     }
    ]
@@ -173,9 +1385,15 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "FENa < %1 prerenal; > %2 ATN.",
-      "Çamur kahvesi renkli granüler silendirler ATN'yi gösterir.",
-      "Hiperkalemi + metabolik asidoz + üremi en sık acil diyaliz endikasyonlarıdır."
+      "KDIGO evre 3: kreatinin ≥ 3 kat ya da ≥ 4 mg/dL ya da diyaliz; idrar < 0,3 mL/kg/saat ≥ 24 saat ya da ≥ 12 saat anüri.",
+      "FENa < %1 prerenal, > %2 ATN; diüretik alanda FEÜre < %35 prerenal.",
+      "Çamur kahvesi granüler silendir: ATN. Eritrosit silendiri: GN. Lökosit silendiri ve steril piyüri: AİN.",
+      "Hem pozitif dipstik + mikroskopide eritrosit yok: miyoglobinüri (rabdomiyoliz) ya da hemoglobinüri.",
+      "Mavi parmak + livedo + anjiyografiden haftalar sonra AKI: kolesterol embolisi (eozinofili, düşük kompleman).",
+      "Hastanede en sık AKI nedeni ATN, ikinci hemodinamik (prerenal).",
+      "STARRT-AKI: hızlandırılmış diyaliz mortaliteyi azaltmadı, diyaliz bağımlılığını artırdı.",
+      "BICARICU-2: pH ≤ 7,20 + orta-ağır AKI'de bikarbonat 90 günlük mortaliteyi değiştirmedi, diyaliz ihtiyacını azalttı.",
+      "Skleroderma renal krizinde ACEİ kesilmez, tedavinin kendisidir."
      ]
     }
    ]
@@ -189,8 +1407,12 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Yaşlı erkekte AKI'de önce mesane ultrasonu yap; sonda takılınca 'AKI' düzelebilir.",
-      "Metformin kullanan AKI hastasında laktik asidozu kan gazıyla kontrol et."
+      "AKI'li her hastaya mesane POCUS yap; yaşlı erkekte sonda takmak 'AKI'yi saatler içinde düzeltebilir.",
+      "Kreatinin yükselirken ilaç dozunu eGFR'ye göre değil GFR < 10 kabul ederek ayarla; antibiyotiğin ilk (yükleme) dozunu ise azaltma.",
+      "Bikarbonat vermeden önce kendine sor: hasta hipervolemik mi? Evetse nefroloji ile diyaliz konuş.",
+      "Bikarbonat başladıysan iyonize kalsiyumu ve potasyumu da izle; tetani ve aritmi bu iki değerden gelir.",
+      "Metformin kullanan AKI hastasında laktat ve pH'ya bak; pH < 7,0 ya da laktat > 20 mmol/L ise diyaliz için ara.",
+      "Nefroloji konsültasyonunda şunları hazır tut: bazal kreatinin, idrar çıkışı, K, pH/HCO3, hacim durumu, ilaç listesi, POCUS bulgusu."
      ]
     }
    ]
@@ -202,10 +1424,17 @@
    "blocks": [
     {
      "type": "case",
-     "title": "Kurgu vaka",
-     "text": "70 yaşında, 3 gündür ishal, NSAİİ ve ACEİ kullanıyor. Bazal kreatinin 1,0, şimdi 2,4. İdrar azalmış.",
-     "question": "Evre ve yaklaşım?",
-     "answer": "Kreatinin 2,4 kat: KDIGO evre 2, prerenal (hipovolemi + NSAİİ + ACEİ). İlaçları kes, dengeli kristaloid, potasyum ve idrar izlemi, mesane ultrasonu."
+     "title": "Kurgu vaka: ishal + NSAİİ + ACEİ",
+     "text": "70 yaşında kadın, 3 gündür ishal; ramipril ve naproksen kullanıyor. KB 95/60, nabız 108. Bazal kreatinin 1,0, şimdi 2,4; K 5,9, pH 7,28, HCO3 17. İdrar son 6 saatte 150 mL (65 kg). EKG normal. Mesane boş, hidronefroz yok.",
+     "question": "Evre ve ilk yaklaşım?",
+     "answer": "Kreatinin 2,4 kat: KDIGO evre 2 (idrar 0,38 mL/kg/saat × 6 saat da evre 1). Hemodinamik (prerenal) AKI + NSAİİ + ACEİ. Ramipril ve naproksen kes; 1 L dengeli kristaloid bolus, yanıta göre 1-2 L daha; K kısıtla ve 4-6 saatte yeniden ölç (EKG normal, K < 6,5: acil diyaliz gerekmez). pH > 7,2 ve hipovolemi düzelince asidoz da düzelir; bikarbonat endike değil. Yatış ve günlük kreatinin."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: ağır asidoz",
+     "text": "58 yaşında erkek, sepsis kaynaklı ATN, 2. gün. Kreatinin 4,8 (bazal 1,1), idrar 20 mL/saat, akciğerler temiz, VCİ normal. pH 7,13, HCO3 9, PaCO2 28, K 5,6. Ağırlık 80 kg. Diyaliz ünitesi ertesi sabah uygun.",
+     "question": "Bikarbonat endike mi, ne kadar ve ne hızda?",
+     "answer": "Evet: pH < 7,2 + evre 3 AKI + hipervolemi yok. Açık = 0,5 × 80 × (22 − 9) = 520 mEq; ilk 24 saatte yarısı ≈ 260 mEq = 260 mL %8,4 ≈ 1,7 L izotonik karışım (150 mEq/L), ≈ 72 mL/saat. 4-6 saatte bir kan gazı, K, Na, iyonize Ca; hipervolemi gelişirse durdur. Bikarbonat diyaliz ihtiyacını azaltabilir ama mortaliteyi değiştirmez; nefroloji ile diyaliz endikasyonlarını (K, sıvı, üremi) birlikte izle."
     }
    ]
   }
@@ -222,6 +1451,116 @@
    "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
   },
   {
+   "id": "utdtanim",
+   "title": "UpToDate: Definition and staging criteria of acute kidney injury in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Definition%20and%20staging%20criteria%20of%20acute%20kidney%20injury%20in%20adults"
+  },
+  {
+   "id": "utddeg",
+   "title": "UpToDate: Evaluation of acute kidney injury among hospitalized adult patients",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Evaluation%20of%20acute%20kidney%20injury%20among%20hospitalized%20adult%20patients"
+  },
+  {
+   "id": "utdyon",
+   "title": "UpToDate: Overview of the management of acute kidney injury (AKI) in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Overview%20of%20the%20management%20of%20acute%20kidney%20injury%20%28AKI%29%20in%20adults"
+  },
+  {
+   "id": "kdigo26",
+   "title": "KDIGO Clinical Practice Guideline for AKI and AKD (güncelleme taslağı, kamuya açık inceleme 2026)",
+   "authors": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+   "journal": "KDIGO, taslak",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+  },
+  {
+   "id": "bicaricu",
+   "title": "Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU)",
+   "authors": "Jaber S, Paugam C, Futier E, et al.",
+   "journal": "Lancet. 2018;392(10141):31-40",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29910040/"
+  },
+  {
+   "id": "bicaricu2",
+   "title": "Sodium Bicarbonate for Severe Metabolic Acidemia and Acute Kidney Injury: The BICARICU-2 Randomized Clinical Trial",
+   "authors": "Jaber S, et al.",
+   "journal": "JAMA. 2025;334(22):2000-2010",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41159812/"
+  },
+  {
+   "id": "starrtaki",
+   "title": "Timing of Initiation of Renal-Replacement Therapy in Acute Kidney Injury (STARRT-AKI)",
+   "authors": "STARRT-AKI Investigators",
+   "journal": "N Engl J Med. 2020;383(3):240-251",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=STARRT-AKI+timing+initiation+renal-replacement+therapy+acute+kidney+injury+2020"
+  },
+  {
+   "id": "akiki",
+   "title": "Initiation Strategies for Renal-Replacement Therapy in the Intensive Care Unit (AKIKI)",
+   "authors": "Gaudry S, Hajage D, Schortgen F, et al.",
+   "journal": "N Engl J Med. 2016;375(2):122-133",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gaudry+initiation+strategies+renal-replacement+therapy+intensive+care+unit+AKIKI"
+  },
+  {
+   "id": "akiki2",
+   "title": "Comparison of two delayed strategies for renal replacement therapy initiation for severe acute kidney injury (AKIKI 2)",
+   "authors": "Gaudry S, Hajage D, Martin-Lefevre L, et al.",
+   "journal": "Lancet. 2021;397(10281):1293-1300",
+   "year": 2021,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AKIKI+2+two+delayed+strategies+renal+replacement+therapy+initiation+Gaudry+Lancet+2021"
+  },
+  {
+   "id": "smart",
+   "title": "Balanced Crystalloids versus Saline in Critically Ill Adults (SMART)",
+   "authors": "Semler MW, Self WH, Wanderer JP, et al.",
+   "journal": "N Engl J Med. 2018;378(9):829-839",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Semler+balanced+crystalloids+versus+saline+critically+ill+adults+SMART"
+  },
+  {
+   "id": "fernandez89",
+   "title": "The concept of bicarbonate distribution space: the crucial role of body buffers",
+   "authors": "Fernandez PC, Cohen RM, Feldman GM.",
+   "journal": "Kidney Int. 1989;36(5):747-752",
+   "year": 1989,
+   "type": "physiology",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Fernandez+concept+of+bicarbonate+distribution+space+body+buffers+Kidney+Int+1989"
+  },
+  {
    "id": "ckdepi21",
    "title": "New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021)",
    "authors": "Inker LA, et al.",
@@ -230,16 +1569,6 @@
    "type": "cohort",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Inker+new+creatinine+cystatin+C+based+equations+estimate+GFR+without+race+2021"
-  },
-  {
-   "id": "utd",
-   "title": "UpToDate: Evaluation of acute kidney injury among hospitalized adult patients",
-   "authors": "UpToDate",
-   "journal": "",
-   "year": 2026,
-   "type": "reference",
-   "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=acute%20kidney%20injury%20evaluation"
   }
  ]
 }

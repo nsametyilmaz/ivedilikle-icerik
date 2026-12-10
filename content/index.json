@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 52,
- "updatedAt": "2026-12-09",
+ "contentVersion": 53,
+ "updatedAt": "2026-12-10",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -1362,10 +1362,10 @@
    "title": "Akut böbrek hasarı",
    "chapter": "renal-ve-uriner",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "Tanım (KDIGO): kreatininde 48 saatte ≥ 0,3 mg/dL artış, 7 günde bazalin ≥ 1,5 katı veya 6 saat süren idrar < 0,5 mL/kg/saat.",
+   "version": 2,
+   "updatedAt": "2026-12-10",
+   "minutes": 39,
+   "summary": "**Tanım (KDIGO):** kreatininde 48 saatte **≥ 0,3 mg/dL** artış, ya da 7 gün içinde bazalin **≥ 1,5 katı**, ya da **6 saat** boyunca idrar **< 0,5 mL/kg/saat**.",
    "kind": "topic"
   },
   {
@@ -4967,6 +4967,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-10-akut-bobrek-hasari-v2",
+   "date": "2026-12-10",
+   "topicId": "akut-bobrek-hasari",
+   "title": "Akut böbrek hasarı yeniden yazıldı",
+   "note": "Yeniden yazıldı: KDIGO evrelemesi, acilde ilk 15 dakika, neden araştırması, temel tedavi, diyaliz endikasyonları, bikarbonat (BICARICU-2) ve bikarbonat açığı hesaplayıcısı."
+  },
   {
    "id": "2026-12-09-ilac-noradrenalin-v3",
    "date": "2026-12-09",
