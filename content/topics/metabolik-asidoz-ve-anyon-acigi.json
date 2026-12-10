@@ -2,17 +2,17 @@
  "id": "metabolik-asidoz-ve-anyon-acigi",
  "title": "Metabolik asidoz ve anyon açığı",
  "chapter": "sivi-elektrolit-asit-baz",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Berend 2014 + BICAR-ICU",
+ "mainGuideline": "Berend 2014 + BICAR-ICU + BICARICU-2",
  "summary": [
   "Anyon açığı yüksek asidoz: laktik asidoz, ketoasidoz (diyabetik, alkolik, açlık), böbrek yetmezliği, toksik alkoller, salisilat, 5-oksoprolin (parasetamol).",
   "Anyon açığı normal (hiperkloremik) asidoz: ishal, renal tübüler asidoz, büyük hacimli SF, üreterosigmoidostomi, asetazolamid.",
   "Laktat yüksekliği her zaman hipoperfüzyon değildir: metformin, beta agonist (salbutamol), adrenalin, karaciğer yetmezliği, nöbet, tiamin eksikliği.",
   "Tedavi altta yatan nedene yöneliktir.",
-  "Sodyum bikarbonat: pH ≤ 7,2 ve orta-ağır AKI'de (BICAR-ICU) diyaliz ihtiyacını azaltıp sağkalımı artırabilir; diğer durumlarda rutin değil."
+  "Sodyum bikarbonat: pH ≤ 7,2 + orta-ağır AKI'de **diyaliz ihtiyacını azaltır, mortaliteyi azaltmaz** (BICARICU-2, 2025). Hipervolemik-oligürik hastada diyaliz tercih edilir; diğer durumlarda rutin değil."
  ],
  "sections": [
   {
@@ -86,12 +86,16 @@
      "type": "list",
      "items": [
       "Nedene yönelik: perfüzyonu düzelt, DKA'da insülin ve sıvı, toksik alkolde fomepizol ve diyaliz, salisilatta alkalinizasyon ve diyaliz.",
-      "Bikarbonat düşün: pH ≤ 7,2 + KDIGO evre 2-3 AKI; hiperkalemi; trisiklik veya sodyum kanal bloker zehirlenmesi; normal AA asidozda bikarbonat kaybı.",
+      "Bikarbonat düşün: pH ≤ 7,2 + KDIGO evre 2-3 AKI (hasta hipervolemik değilse; amaç diyalizden kaçınmak); hiperkalemi; trisiklik veya sodyum kanal bloker zehirlenmesi; salisilat; normal AA asidozda bikarbonat kaybı.",
+      "Kanıt: BICAR-ICU (2018) genel grupta mortaliteyi değiştirmedi, AKI alt grubunda yarar işareti verdi. Bunu test eden BICARICU-2 (2025, n = 627, pH ≤ 7,20 + orta-ağır AKI): 90. gün mortalite %62,1'e %61,7 (fark yok), diyaliz %35'e %50 (azaldı).",
+      "Laktik asidoz (şok) ve DKA'da bikarbonat sonucu iyileştirmez; önce nedeni tedavi et (DKA'da yalnız çok ağır asidozda, pH < 6,9-7,0).",
+      "Hedef HCO3 20-22, pH > 7,2; açık ≈ 0,5 × kg × (hedef − ölçülen HCO3), ilk 24 saatte yarısı. Hesaplayıcı ve hız tablosu: 'Akut böbrek hasarı' konusu, bikarbonat bölümü.",
       "Bikarbonat yan etkileri: hipernatremi, sıvı yüklenmesi, hipokalsemi, hücre içi asidoz (ventilasyon artırılmazsa).",
       "Entübe ediyorsan dakika ventilasyonunu hastanın önceki düzeyine yakın tut."
      ],
      "refs": [
-      "bicaricu"
+      "bicaricu",
+      "bicaricu2"
      ]
     }
    ]
@@ -136,7 +140,8 @@
      "items": [
       "Tip 1 RTA (distal): idrar pH > 5,5, hipokalemi, taş. Tip 4 RTA: hiperkalemi (hipoaldosteronizm).",
       "Alkolik ketoasidozda beta-hidroksibütirat baskındır; idrar dipstik ketonu düşük çıkabilir.",
-      "D-laktat standart laktat testinde ölçülmez."
+      "D-laktat standart laktat testinde ölçülmez.",
+      "BICARICU-2: ağır asidoz + orta-ağır AKI'de bikarbonat mortaliteyi değiştirmedi, diyaliz ihtiyacını azalttı."
      ]
     }
    ]
@@ -151,7 +156,7 @@
      "kind": "practice",
      "items": [
       "Astımlı hastada yüksek laktatı salbutamol etkisi olarak düşün ama hipoperfüzyonu da dışla.",
-      "Metformin kullanan AKI'li hastada laktat > 5 ve pH < 7,2 ise diyalizi tartış."
+      "Metformin kullanan AKI'li hastada laktat > 20 mmol/L ya da pH ≤ 7,0 ise diyaliz (EXTRIP); laktat 15-20 ya da pH 7,0-7,1 ise diyalizi tartış."
      ]
     }
    ]
@@ -191,6 +196,16 @@
    "type": "rct",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jaber+sodium+bicarbonate+severe+metabolic+acidaemia+intensive+care+BICAR-ICU"
+  },
+  {
+   "id": "bicaricu2",
+   "title": "Sodium Bicarbonate for Severe Metabolic Acidemia and Acute Kidney Injury: The BICARICU-2 Randomized Clinical Trial",
+   "authors": "Jaber S, et al.",
+   "journal": "JAMA. 2025;334(22):2000-2010",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41159812/"
   },
   {
    "id": "litflab",

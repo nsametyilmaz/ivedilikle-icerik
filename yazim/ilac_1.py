@@ -5,6 +5,7 @@ from kaynakca_sok import SSC26
 from kaynakca_solunum import GINA
 from kaynakca_toks import LITFL
 from kaynakca_ilac import DM, TITCK, infuzyon, kgdoz
+from kaynakca_elektrolit import BICAR, BICAR2
 
 CH = "ilac-resusitasyon-vazoaktif"
 
@@ -250,21 +251,21 @@ ilac("ilac-sodyum-bikarbonat", "Sodyum bikarbonat", CH, "AHA 2025 + LITFL",
   "Sodyum kanal blokeri zehirlenmesinde (TCA, QRS > 100 ms) 1-2 mEq/kg bolus.",
   "Salisilat zehirlenmesinde idrar ve serum alkalileştirme.",
   "Arrestte rutin önerilmez; hiperkalemi, sodyum kanal blokeri zehirlenmesi veya önceden ağır metabolik asidozda düşünülür.",
-  "Ağır metabolik asidozda (pH < 7,20) ve akut böbrek hasarında yarar sağlayabilir."],
- [AHA_ALS, LITFL, DM("Sodium bicarbonate injection"), TITCK],
+  "Ağır metabolik asidoz (pH ≤ 7,20) + orta-ağır AKI: **diyaliz ihtiyacını azaltır, mortaliteyi azaltmaz** (BICARICU-2, 2025). Hipervolemik-oligürik hastada diyaliz tercih edilir."],
+ [AHA_ALS, LITFL, BICAR, BICAR2, DM("Sodium bicarbonate injection"), TITCK],
  [("TCA ve sodyum kanal blokeri (QRS > 100 ms)", "1-2 mEq/kg IV bolus, QRS daralana kadar tekrar; hedef pH 7,50-7,55", "1-2 mEq/kg (%4,2)"),
   ("Salisilat zehirlenmesi", "1-2 mEq/kg bolus, sonra 150 mEq/1 L %5 dekstroz 150-250 mL/saat; hedef idrar pH 7,5-8", "Uzman [T]"),
   ("Hiperkalemi + metabolik asidoz", "50-100 mEq IV [T]; tek başına etkisi sınırlı", "1 mEq/kg [T]"),
-  ("Ağır metabolik asidoz (pH < 7,20) + AKI", "%4,2 125-250 mL 30 dakikada, hedef pH ≥ 7,30 [T]", "Uzman"),
+  ("Ağır metabolik asidoz (pH ≤ 7,20) + evre 2-3 AKI, hipervolemi yok", "Köprü: %4,2 125-250 mL 30 dakikada, hedef pH ≥ 7,30 (BICAR-ICU protokolü). Stabil hastada açığın yarısı 24 saatte izotonik karışımla (150 mEq/L): açık ≈ 0,5 × kg × (hedef − ölçülen HCO3); hesaplayıcı 'Akut böbrek hasarı' konusunda", "Uzman"),
   ("Kardiyak arrest", "Rutin değil; seçilmiş durumlarda 50 mEq (1 mEq/kg)", "Rutin değil")],
- refs=["aha25als", "litfltox"],
+ refs=["aha25als", "litfltox", "bicaricu", "bicaricu2"],
  hesap=[kgdoz("bikarb-doz", "Bolus (1 mEq/kg)", 1, None, kg=70, birim="mEq", konsantrasyon=1, kons_birim="mEq/mL (%8,4)", not_="%4,2 kullanırsan hacmi iki katına çıkar. Ekstravazasyon nekroz yapar.")],
- kontr=["Metabolik veya solunumsal alkaloz.", "Hipokalsemi (tetani riski), hipokalemi.", "Ventilasyonu yetersiz hastada (CO2 artar, hücre içi asidoz)."],
+ kontr=["Metabolik veya solunumsal alkaloz.", "Hipokalsemi (tetani riski), hipokalemi.", "Hipervolemik ve oligürik hasta: büyük sodyum yükü (1 mEq HCO3 = 1 mEq Na); burada diyaliz tercih edilir.", "Ventilasyonu yetersiz hastada (CO2 artar, hücre içi asidoz)."],
  yan=["Hipernatremi, hiperosmolarite, sıvı yüklenmesi.", "Hipokalemi, iyonize hipokalsemi.", "CO2 üretimi; ventilasyon artırılmazsa paradoksal hücre içi asidoz.", "Ekstravazasyonda doku nekrozu."],
  etk=[("Kalsiyum tuzları", "Aynı yolda çökelme"), ("Katekolaminler", "Alkali ortamda inaktive olur; aynı yoldan verme")],
  ent=["TCA zehirlenmesinde bikarbonatın etkisinin bir kısmı alkalemiden, bir kısmı da yüksek sodyum yükünden kaynaklanır; hipertonik salin de QRS'yi daraltabilir."],
  hat=["%8,4 = 1 mEq/mL.", "TCA: 1-2 mEq/kg.", "Arrestte rutin değil.", "Kalsiyumla aynı yoldan verme."],
- sin=["BICAR-ICU çalışmasında ağır metabolik asidozlu ve akut böbrek hasarlı yoğun bakım hastalarında bikarbonat mortaliteyi azalttı.",
+ sin=["BICAR-ICU (2018) genel grupta mortaliteyi değiştirmedi; AKI alt grubundaki yarar işaretini test eden BICARICU-2 (2025) mortalite farkı bulmadı (%62,1'e %61,7), diyaliz ihtiyacını azalttı (%35'e %50).",
       "Bikarbonat CO2 üretir; ventilasyonu artırılmayan hastada hücre içi asidoz derinleşir."],
  pra=["Entübe hastada bikarbonat verirken solunum sayısını artır.", "Bolus sonrası 12 derivasyonlu EKG tekrarla."],
  vk=("Kurgu vaka", "Amitriptilin zehirlenmesi, QRS 140 ms, KB 85/50, 70 kg.", "Doz?",

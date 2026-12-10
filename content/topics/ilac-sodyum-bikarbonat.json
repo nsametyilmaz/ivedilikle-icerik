@@ -3,8 +3,8 @@
  "title": "Sodyum bikarbonat",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA 2025 + LITFL",
@@ -13,7 +13,7 @@
   "Sodyum kanal blokeri zehirlenmesinde (TCA, QRS > 100 ms) 1-2 mEq/kg bolus.",
   "Salisilat zehirlenmesinde idrar ve serum alkalileştirme.",
   "Arrestte rutin önerilmez; hiperkalemi, sodyum kanal blokeri zehirlenmesi veya önceden ağır metabolik asidozda düşünülür.",
-  "Ağır metabolik asidozda (pH < 7,20) ve akut böbrek hasarında yarar sağlayabilir."
+  "Ağır metabolik asidoz (pH ≤ 7,20) + orta-ağır AKI: **diyaliz ihtiyacını azaltır, mortaliteyi azaltmaz** (BICARICU-2, 2025). Hipervolemik-oligürik hastada diyaliz tercih edilir."
  ],
  "sections": [
   {
@@ -45,8 +45,8 @@
        "1 mEq/kg [T]"
       ],
       [
-       "Ağır metabolik asidoz (pH < 7,20) + AKI",
-       "%4,2 125-250 mL 30 dakikada, hedef pH ≥ 7,30 [T]",
+       "Ağır metabolik asidoz (pH ≤ 7,20) + evre 2-3 AKI, hipervolemi yok",
+       "Köprü: %4,2 125-250 mL 30 dakikada, hedef pH ≥ 7,30 (BICAR-ICU protokolü). Stabil hastada açığın yarısı 24 saatte izotonik karışımla (150 mEq/L): açık ≈ 0,5 × kg × (hedef − ölçülen HCO3); hesaplayıcı 'Akut böbrek hasarı' konusunda",
        "Uzman"
       ],
       [
@@ -57,7 +57,9 @@
      ],
      "refs": [
       "aha25als",
-      "litfltox"
+      "litfltox",
+      "bicaricu",
+      "bicaricu2"
      ]
     },
     {
@@ -104,11 +106,14 @@
      "items": [
       "Metabolik veya solunumsal alkaloz.",
       "Hipokalsemi (tetani riski), hipokalemi.",
+      "Hipervolemik ve oligürik hasta: büyük sodyum yükü (1 mEq HCO3 = 1 mEq Na); burada diyaliz tercih edilir.",
       "Ventilasyonu yetersiz hastada (CO2 artar, hücre içi asidoz)."
      ],
      "refs": [
       "aha25als",
-      "litfltox"
+      "litfltox",
+      "bicaricu",
+      "bicaricu2"
      ]
     }
    ]
@@ -128,7 +133,9 @@
      ],
      "refs": [
       "aha25als",
-      "litfltox"
+      "litfltox",
+      "bicaricu",
+      "bicaricu2"
      ]
     }
    ]
@@ -156,7 +163,9 @@
      ],
      "refs": [
       "aha25als",
-      "litfltox"
+      "litfltox",
+      "bicaricu",
+      "bicaricu2"
      ]
     }
    ]
@@ -199,7 +208,7 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "BICAR-ICU çalışmasında ağır metabolik asidozlu ve akut böbrek hasarlı yoğun bakım hastalarında bikarbonat mortaliteyi azalttı.",
+      "BICAR-ICU (2018) genel grupta mortaliteyi değiştirmedi; AKI alt grubundaki yarar işaretini test eden BICARICU-2 (2025) mortalite farkı bulmadı (%62,1'e %61,7), diyaliz ihtiyacını azalttı (%35'e %50).",
       "Bikarbonat CO2 üretir; ventilasyonu artırılmayan hastada hücre içi asidoz derinleşir."
      ]
     }
@@ -255,6 +264,26 @@
    "type": "reference",
    "license": "open-nc",
    "url": "https://litfl.com/tox-library/"
+  },
+  {
+   "id": "bicaricu",
+   "title": "Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU)",
+   "authors": "Jaber S, et al.",
+   "journal": "Lancet. 2018;392(10141):31-40",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jaber+sodium+bicarbonate+severe+metabolic+acidaemia+intensive+care+BICAR-ICU"
+  },
+  {
+   "id": "bicaricu2",
+   "title": "Sodium Bicarbonate for Severe Metabolic Acidemia and Acute Kidney Injury: The BICARICU-2 Randomized Clinical Trial",
+   "authors": "Jaber S, et al.",
+   "journal": "JAMA. 2025;334(22):2000-2010",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41159812/"
   },
   {
    "id": "dm-sodium-bicarbonate-injection",
