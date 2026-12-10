@@ -2,22 +2,199 @@
  "id": "alt-gis-kanama",
  "title": "Alt GİS kanama",
  "chapter": "gastrointestinal",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-10",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ACG 2023 alt GİS kanaması kılavuzu",
+ "mainGuideline": "ACG 2023 + BSG 2019 alt GİS kanaması kılavuzları (UpToDate 2026 ile karşılaştırıldı)",
  "summary": [
-  "En sık nedenler: divertikül, anjiyodisplazi, hemoroid, kolit (iskemik, enfeksiyöz, inflamatuvar), polipektomi sonrası, tümör.",
-  "Hematokezi + hemodinamik instabilite: üst GİS kaynağını (yaklaşık %10-15) dışla.",
-  "Oakland skoru ≤ 8 olan hasta güvenle taburcu edilip ayaktan kolonoskopiye yönlendirilebilir.",
-  "Aktif kanama + instabilite: BT anjiyografi, ardından transkateter embolizasyon.",
-  "Acil (24 saat içinde) kolonoskopinin rutin yararı gösterilmedi."
+  "**%80-85'i kendiliğinden durur**, mortalite %2-4; ölümlerin çoğu eşlik eden hastalıktan.",
+  "**Hematokezya + instabilite: önce üst GİS'i düşün** (%10-15). BUN/kreatinin yüksekliği, ülser öyküsü ipucu; pıhtı alt kaynağı destekler.",
+  "**Şok indeksi > 1 → BT anjiyo**; ekstravazasyon varsa **hemen (ideali ≤ 60-90 dk) anjiyografi + embolizasyon**. BT anjiyo negatifse ve üst GİS dışlanmadıysa gastroskopi.",
+  "**Stabil hasta:** yatışta, **barsak hazırlığından sonra ilk uygun listede kolonoskopi**. < 24 saat acil kolonoskopi rutin yarar sağlamaz.",
+  "**Oakland ≤ 8** ve başka yatış nedeni yoksa güvenle taburcu, ayaktan kolonoskopi. TXA verme; aspirin (sekonder koruma) çoğunlukla sürdürülür."
  ],
  "sections": [
   {
+   "key": "ilk",
+   "title": "İlk değerlendirme ve triyaj",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Erişkinde görülen **her rektal kanama değerlendirilmelidir**; aciliyeti hemodinamik ve eşlik eden hastalık belirler.",
+      "Değerlendirme ve resüsitasyon **eş zamanlı** yürür: önce stabilite, sonra kaynak."
+     ],
+     "refs": [
+      "utdalt"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Yüksek risk özellikleri",
+     "items": [
+      "Hemodinamik instabilite: hipotansiyon, taşikardi, ortostaz, **senkop**; şok indeksi > 1",
+      "Süren kanama; hastanede başka nedenle yatarken başlayan kanama",
+      "İleri yaş, ağır eşlik eden hastalık, aspirin/antitrombotik kullanımı",
+      "Daha önce divertikül/anjiyodisplazi kanaması",
+      "Uzamış PT, hipoalbüminemi, anemi, yüksek BUN, anormal lökosit",
+      "**Hassasiyeti olmayan karın** ve **ishal olmaması** (kolitten çok divertikül/anjiyodisplazi gibi büyük hacimli kanamayı düşündürür)"
+     ],
+     "refs": [
+      "utdalt"
+     ],
+     "tone": "kirmizi",
+     "tag": "Sayı arttıkça kötü sonuç olasılığı artar"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yer"
+     ],
+     "rows": [
+      [
+       "İnstabilite, süren kanama, ağır eşlik eden hastalık",
+       "**Yoğun bakım** / monitörlü resüsitasyon"
+      ],
+      [
+       "Stabil, büyük kanama (Oakland > 8)",
+       "Servis (EKG monitörü), kolonoskopi planı"
+      ],
+      [
+       "Genç, sağlıklı, küçük ve kendini sınırlayan kanama, Oakland ≤ 8",
+       "**Taburcu**, ayaktan kolonoskopi/ileri tetkik"
+      ]
+     ],
+     "refs": [
+      "utdalt",
+      "acglgib23",
+      "bsglgib19"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Hipovolemi derecesi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yalnız istirahat taşikardisi: **hafif-orta** hipovolemi.",
+        "Ortostatik hipotansiyon (sistolikte > 20, diyastolikte > 10 mmHg düşüş): en az **%15** kan hacmi kaybı.",
+        "Yatarken hipotansiyon: en az **%40** kan hacmi kaybı."
+       ],
+       "refs": [
+        "utdalt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Vital bulgular ne söyler?"
+    },
+    {
+     "type": "fold",
+     "title": "Laboratuvar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Tam kan, biyokimya (üre, kreatinin), KC testleri, PT/INR, kan grubu ve çapraz karşılaştırma.",
+        "Akut alt GİS kanamasında ilk Hb **bazaldedir**; düşüş genellikle **24 saat ve sonrasında** belirginleşir. Fazla sıvı, Hb'yi yalancı düşük gösterir.",
+        "Mikrositoz/demir eksikliği **kronik** kanamayı gösterir. Normal böbrek perfüzyonunda BUN/kreatinin **< 20**."
+       ],
+       "refs": [
+        "utdalt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hb geç düşer"
+    }
+   ]
+  },
+  {
+   "key": "ust",
+   "title": "Hematokezya: kaynak gerçekten alt GİS mi?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Hematokezyanın ayırıcı tanısında **ilk soru üst GİS'tir**: ağır hematokezyalı hastaların **%10-15'inde** kaynak üstte.",
+      "Şüphe yüksekse **resüsitasyondan sonra önce gastroskopi**."
+     ],
+     "refs": [
+      "utdalt"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Üst GİS lehine",
+      "Alt GİS lehine"
+     ],
+     "rows": [
+      [
+       "Hemodinamik instabilite, ortostaz",
+       "Dışkıda **pıhtı** (üst GİS olasılığını çok düşürür)"
+      ],
+      [
+       "BUN/kreatinin **> 20-30** (üre/kreatinin mg/dL ile > 43-64)",
+       "Normal BUN/kreatinin"
+      ],
+      [
+       "Peptik ülser öyküsü, NSAİİ, siroz",
+       "Divertikül, hemoroid, kolit, polipektomi öyküsü"
+      ],
+      [
+       "Melena ile karışık bordo kan",
+       "Parlak kırmızı kan, dışkının üstünde"
+      ]
+     ],
+     "refs": [
+      "utdalt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Nazogastrik aspirat hematokezyada işe yarar mı?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kanlı ya da kahve telvesi aspirat **üst kaynağı destekler**.",
+        "Safralı, kansız aspirat olasılığı **azaltır ama dışlamaz** (pilor kapalı duodenal ülser).",
+        "Kılavuzlar tanı amaçlı rutin NG lavajı önermez; karar yine gastroskopi ya da BT anjiyoyla verilir. Ayrıntı: Üst GİS kanama konusu, 'Nazogastrik sonda' bölümü."
+       ],
+       "refs": [
+        "utdust",
+        "acglgib23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Negatif aspirat güvence değil"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Bordo kanlı, taşikardik yaşlıyı doğrudan kolonoskopiye yönlendirmek: duodenal ülser kaçar. Önce şüpheyi değerlendir, gerekiyorsa gastroskopi.",
+      "Sağ kolon kanaması nadiren **melena** yapabilir; melena her zaman üst GİS değildir."
+     ]
+    }
+   ]
+  },
+  {
    "key": "risk",
-   "title": "Risk değerlendirme",
+   "title": "Risk skorları: Oakland ve şok indeksi",
    "minutes": 3,
    "blocks": [
     {
@@ -46,7 +223,7 @@
       },
       {
        "id": "onc",
-       "label": "Önceki alt GİS kanaması (1/0)",
+       "label": "Önceki alt GİS kanaması nedeniyle yatış (1/0)",
        "unit": "",
        "default": 0,
        "min": 0,
@@ -96,39 +273,520 @@
        "expr": "(yas >= 70 ? 2 : (yas >= 40 ? 1 : 0)) + cins + onc + rt + (nb >= 110 ? 3 : (nb >= 90 ? 2 : (nb >= 70 ? 1 : 0))) + (skb >= 160 ? 0 : (skb >= 130 ? 2 : (skb >= 120 ? 3 : (skb >= 90 ? 4 : 5)))) + (hb >= 16 ? 0 : (hb >= 13 ? 4 : (hb >= 11 ? 8 : (hb >= 9 ? 13 : (hb >= 7 ? 17 : 22)))))",
        "unit": "puan",
        "decimals": 0
+      },
+      {
+       "label": "Şok indeksi (nabız / sistolik KB)",
+       "expr": "nb/skb",
+       "unit": "",
+       "decimals": 2
       }
      ],
-     "note": "≤ 8: güvenli taburculuk olasılığı yüksek (ACG 2023). Yüksek skor: yatış ve kolonoskopi."
+     "note": "Oakland ≤ 8: güvenli taburculuk olasılığı yaklaşık %95; başka yatış nedeni yoksa taburcu ve ayaktan kolonoskopi (BSG 2019, ACG 2023). Doğrulama çalışmasında ≤ 8 eşiğinin güvenli taburculuk için duyarlılığı %98, özgüllüğü %16: kaçırmaz ama çok az hastayı eve gönderir. Puanlar: yaş 40-69 = 1, ≥ 70 = 2; erkek 1; önceki yatış 1; tuşede kan 1; nabız 70-89 = 1, 90-109 = 2, ≥ 110 = 3; sistolik 130-159 = 2, 120-129 = 3, 90-119 = 4, < 90 = 5; Hb 13-15,9 = 4, 11-12,9 = 8, 9-10,9 = 13, 7-8,9 = 17, < 7 = 22. Şok indeksi > 1: BT anjiyo."
     },
     {
-     "type": "list",
-     "items": [
-      "Şok indeksi (nabız / sistolik KB) > 1 aktif kanamayı düşündürür; BT anjiyografi endikasyonu."
+     "type": "flow",
+     "title": "BSG 2019 algoritması (özet)",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Akut alt GİS kanaması"
+      },
+      {
+       "kind": "decision",
+       "text": "Şok indeksi > 1 (instabil)?",
+       "yes": "**BT anjiyo** → ekstravazasyon varsa **kateter anjiyografi + embolizasyon** (instabilde 60 dk içinde); BT anjiyo negatifse ve üst GİS dışlanmadıysa **gastroskopi**",
+       "no": "Oakland skorunu hesapla"
+      },
+      {
+       "kind": "decision",
+       "text": "Oakland > 8 (büyük kanama)?",
+       "yes": "Yatış; **ilk uygun listede kolonoskopi**",
+       "no": "Başka yatış nedeni yoksa **taburcu**; ayaktan ileri tetkik"
+      },
+      {
+       "kind": "end",
+       "text": "Transfüzyon: Hb < 7 (hedef 7-9); KVH'de < 8 (hedef 10)"
+      }
      ],
      "refs": [
-      "acglgib23",
-      "oakland"
+      "bsglgib19"
      ]
     }
    ]
   },
   {
-   "key": "tedavi",
-   "title": "Tedavi",
-   "minutes": 2,
+   "key": "resus",
+   "title": "Sıvı, transfüzyon ve antitrombotikler",
+   "minutes": 3,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "Kısıtlayıcı transfüzyon: Hb < 7 g/dL (kardiyovasküler hastalıkta < 8).",
-      "Antikoagülanı kanama şiddetine göre beklet veya geri döndür; aspirin sekonder korumada genellikle sürdürülür.",
-      "Aktif kanama ve instabilite: BT anjiyo, pozitifse embolizasyon; negatifse ve kanama sürüyorsa üst endoskopi.",
-      "Kolonoskopi yatış süresinde, uygun barsak hazırlığından sonra.",
-      "Cerrahi: tüm yöntemlerin başarısız olduğu ve lokalize edilmiş kanamada."
+      "O2, ağızdan bir şey verme, **2 adet ≥ 18G** periferik damar yolu (ya da santral kılıf).",
+      "Aktif kanamada **500 mL** kristaloid 30 dk'da, sonra yeniden değerlendir; yanıt yoksa sıvıyı artır ve **acil girişimi** (anjiyografi) düşün. Kalp yetmezliği ve kapak hastalığında yakın izlem."
      ],
      "refs": [
-      "acglgib23"
+      "utdalt"
      ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Eritrosit (stabil, KVH yok)",
+       "**Hb < 7** g/dL, hedef 7-9"
+      ],
+      [
+       "Eritrosit (KVH, yaşlı, ağır komorbidite)",
+       "**Hb < 8**; bazı hastalarda hedef **9-10** (UpToDate yaş sınırı vermez, komorbiditeye bakar)"
+      ],
+      [
+       "Aktif kanama + hipovolemi",
+       "Hb normal olsa da transfüzyon gerekebilir"
+      ],
+      [
+       "Trombosit",
+       "Ağır kanamada **> 30.000**, endoskopik girişim gerekiyorsa **> 50.000**; trombositi normal antiagregan kullanana **verme**"
+      ],
+      [
+       "Masif transfüzyon (> 3 ünite/saat)",
+       "Plazma ve trombosit ekle"
+      ],
+      [
+       "**Varfarin**, hayatı tehdit eden kanama, INR > 2,5",
+       "**4F-PCC** (+ K vitamini); PCC yoksa TDP. INR 1,5-2,5'te endoskopik hemostaz geri döndürmeyle **eş zamanlı**, > 2,5'te genellikle **önce geri döndür**"
+      ],
+      [
+       "**DOAK**",
+       "Kes. Geri döndürücü yalnız **resüsitasyon ve kesmeye yanıt vermeyen**, hayatı tehdit eden kanamada (dabigatranda idarusizumab)"
+      ],
+      [
+       "**Aspirin (sekonder koruma)**",
+       "Çoğunlukla **sürdür**; primer korumadaysa kes"
+      ],
+      [
+       "**DAPT**",
+       "ACS < 90 gün, BMS < 6 hafta, DES < 6 ay: kardiyoloji olmadan **kesme**"
+      ],
+      [
+       "Kesilen antiagregan",
+       "Hemostaz sağlanınca, tercihen **5 gün içinde** yeniden başla"
+      ],
+      [
+       "**Traneksamik asit**",
+       "**Önerilmez** (HALT-IT; UpToDate)"
+      ]
+     ],
+     "refs": [
+      "utdalt",
+      "acglgib23",
+      "bsglgib19",
+      "haltit"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Antiagregan kullanan hastaya 'trombositler çalışmıyor' diye trombosit vermek: yararı yok, zarar verebilir.",
+      "Divertikül kanaması diye aspirini sekonder korumadaki hastada kalıcı kesmek: kardiyovasküler ölüm artar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kolonoskopi",
+   "title": "Kolonoskopi ne zaman? Görüntülemenin sırası",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Stabil hastada ilk tetkik **kolonoskopi**: yatış süresince, **barsak hazırlığından sonra, ilk uygun listede**.",
+      "**Acil (< 24 saat) kolonoskopi** yeniden kanama, transfüzyon, cerrahi ve mortaliteyi **değiştirmez**.",
+      "Hazırlıksız kolonoskopi yalnız **anorektal/distal** kaynak güçlü şüphede."
+     ],
+     "refs": [
+      "utdalt",
+      "acglgib23",
+      "bsglgib19",
+      "niikura20"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Senaryo",
+      "Ne zaman, hangi tetkik",
+      "Dayanak"
+     ],
+     "rows": [
+      [
+       "**İnstabil, şok indeksi > 1**, süren ağır hematokezya",
+       "Hemen **BT anjiyo**; pozitifse **anjiyografi + embolizasyon** gecikmeden (ideali ≤ 60-90 dk)",
+       "BSG 2019, ACG 2023, UpToDate"
+      ],
+      [
+       "Çok instabil, BT'ye gidemiyor",
+       "Doğrudan **kateter anjiyografi** (önce SMA) ya da cerrahi; üst GİS şüphesi varsa gastroskopi",
+       "UpToDate"
+      ],
+      [
+       "Hematokezya + şüpheli üst GİS",
+       "Resüsitasyondan sonra **önce gastroskopi**",
+       "ACG 2023, UpToDate"
+      ],
+      [
+       "**Stabil**, büyük kanama (Oakland > 8)",
+       "Yatışta, hazırlıktan sonra **ilk uygun listede** (pratikte çoğunlukla 24-96 saat)",
+       "ACG 2023, BSG 2019"
+      ],
+      [
+       "Stabil, küçük kanama (Oakland ≤ 8)",
+       "**Ayaktan** kolonoskopi",
+       "BSG 2019"
+      ],
+      [
+       "Yakın zamanda (≤ 12 ay) **iyi hazırlıklı tam kolonoskopisi** olan, bilinen divertikül kanaması, kendiliğinden duran küçük kanama",
+       "Tekrar kolonoskopi **gerekmeyebilir**",
+       "ACG 2023"
+      ],
+      [
+       "Hastanede **erken yeniden kanama**",
+       "**Tekrar kolonoskopi** ve endoskopik hemostaz",
+       "UpToDate"
+      ],
+      [
+       "Kanama durmuş, kaynak bulunamamış",
+       "24-48 saat gözlem; yeniden kanarsa acil **BT anjiyo**",
+       "UpToDate"
+      ]
+     ],
+     "refs": [
+      "utdalt",
+      "acglgib23",
+      "bsglgib19"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kanıt: acil mi, erken mi?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Japonya'da 15 merkezli RCT (**159 hasta**): **< 24 saat** ile **24-96 saat** arasında kolonoskopi; yakın kanama damgasını görme, yeniden kanama ve transfüzyon **farksız** (Niikura 2020).",
+        "Üç küçük tek merkezli RCT: transfüzyon, yatış süresi, cerrahi ve mortalitede **fark yok**; birinde acil kolonoskopi kaynağı daha sık buldu.",
+        "Sonuç: kaynağı bulma oranı biraz artabilir ama **klinik sonuç değişmiyor**; hazırlık kalitesinden ödün verme."
+       ],
+       "refs": [
+        "niikura20",
+        "utdalt",
+        "acglgib23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Acil kolonoskopi rutin değil"
+    },
+    {
+     "type": "fold",
+     "title": "Barsak hazırlığı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kolon dışkı ve kandan temizlenmeli. UpToDate yaklaşımı: **4-6 L polietilen glikol**, **3-4 saatte**, rektal çıkış berrak olana dek. Bölünmüş doz ya da düşük hacimli preparatlar da kullanılabilir; yetersizse ek doz.",
+        "Hazırlık sırasında kanama artmış gibi görünür (kolon hızla boşalır); hazırlığın kanamayı **yeniden başlattığına dair kanıt yok**.",
+        "**Aspirasyon ve sıvı yüklenmesi** riski olan hastada dikkat. Obstrüksiyon ya da perforasyon şüphesinde hazırlıktan **önce görüntüleme**.",
+        "Hazırlıksız kolonoskopide çekuma ulaşma düşük, kan ve dışkı kaynağı gizler."
+       ],
+       "refs": [
+        "utdalt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hazırlık kaynağı bulmanın yarısı"
+    },
+    {
+     "type": "fold",
+     "title": "Görüntüleme: hangi tetkik ne kadar kanamayı görür?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Tetkik",
+        "Gördüğü kanama hızı",
+        "Artı",
+        "Eksi"
+       ],
+       "rows": [
+        [
+         "**BT anjiyo**",
+         "**0,3-0,5 mL/dk**",
+         "Hızlı, yaygın, anatomiyi gösterir; meta-analizde duyarlılık **%85**, özgüllük **%92**",
+         "Tedavi edemez; kontrast, radyasyon; kanama o anda sürmeli"
+        ],
+        [
+         "Kateter anjiyografi",
+         "0,5-1 mL/dk",
+         "**Tedavi**: süperselektif embolizasyon (%98 yapılabilir, komplikasyon %4,6: barsak iskemisi/ülser)",
+         "İnvaziv; başarı %25-70"
+        ],
+        [
+         "Eritrosit sintigrafisi",
+         "0,1-0,5 mL/dk (en duyarlı)",
+         "Aralıklı kanamada",
+         "Yeri kötü gösterir (%24-91), zaman kaybettirir; UpToDate akut alt GİS kanamasında kullanmaz"
+        ],
+        [
+         "Kolonoskopi",
+         "Hıza bağlı değil",
+         "Tanı + tedavi + biyopsi; %45-90 kaynak bulur",
+         "Hazırlık, sedasyon"
+        ]
+       ],
+       "refs": [
+        "utdalt"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "BT anjiyo pozitifse anjiyografi **hemen** yapılmalı: beklerken kanama durursa embolizasyon fırsatı kaçar (90 dk içindeki anjiyografi daha sık pozitif).",
+        "Önceden lokalizasyon yoksa anjiyografide önce **SMA**, sonra IMA ve çölyak trunkus incelenir.",
+        "Cerrahi: lokalize edilmiş ve diğer yöntemlere dirençli kanamada; lokalizasyonsuz kolektominin morbidite ve mortalitesi yüksek."
+       ],
+       "refs": [
+        "utdalt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "BT anjiyo pozitifse saat işliyor"
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Nedenler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "Sıklık (akut hematokezya)",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "**Divertikülozis**",
+       "%5-42 (en sık)",
+       "**Ağrısız**, ani, büyük hacimli; **arteriyel**; %70-80 kendiliğinden durur, uzun dönem tekrar ~ %40. Divertiküllerin çoğu solda ama kanama **%50-90 sağ kolondan**"
+      ],
+      [
+       "İskemik kolit",
+       "%6-18",
+       "Yaşlı, KY, aritmi, hipotansiyon; kramp tarzı ağrı + kanlı ishal; sol kolon (dalak köşesi), rektum korunur; %85-90 destekle düzelir"
+      ],
+      [
+       "Anorektal (hemoroid, fissür, rektal ülser)",
+       "%6-16",
+       "< 50 yaşta rektal kanamanın en sık nedeni hemoroid: dışkılama sonunda parlak kırmızı, ağrısız; fissür ağrılı"
+      ],
+      [
+       "Neoplazi (polip, kanser)",
+       "%3-11",
+       "Düşük hacimli, tekrarlayan; > 60 yaşta alt GİS kanamalarının ~ %7,5'i"
+      ],
+      [
+       "Polipektomi sonrası",
+       "%0-13",
+       "Hemen ya da **3 haftaya kadar** gecikmiş (eskar düşmesi)"
+      ],
+      [
+       "Diğer kolitler (enfeksiyöz, ilaç)",
+       "%3-29",
+       "Ateş, ishal, karın ağrısı; dışkı kültürü"
+      ],
+      [
+       "İnflamatuvar barsak hastalığı",
+       "%2-4",
+       "Daha çok ülseratif kolit; iskemik ve enfeksiyöz kolitle karıştırma"
+      ],
+      [
+       "Anjiyodisplazi",
+       "%0-3",
+       "Yaşlı, **venöz**, aralıklı; çekum/çıkan kolon; aort stenozu (Heyde), von Willebrand, KBH ile ilişkili"
+      ],
+      [
+       "Radyasyon proktiti",
+       "%1-3",
+       "Pelvik radyoterapiden aylar-yıllar sonra (çoğu 9-14 ay)"
+      ],
+      [
+       "İnce barsak / üst GİS",
+       "%3-13",
+       "Melena, bordo kan, yüksek BUN"
+      ]
+     ],
+     "refs": [
+      "utdaltneden"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Ağrısız büyük kanama = divertikül ya da anjiyodisplazi; ağrı + ishal + kan = kolit.",
+      "Hemoroid tanısını koymadan önce erişkinde, özellikle anemi ya da > 50 yaşta, kolonoskopi planla: hemoroid kanseri dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ince",
+   "title": "Kaynak bulunamazsa: ince barsak ve gizli kanama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Gastroskopi ve kolonoskopiden sonra GİS kanamalarının **%5-10'unda** kaynak bulunamaz; bunların yaklaşık **%75'inde** kaynak **ince barsaktadır** (eski adıyla 'nedeni bilinmeyen' GİS kanaması). Melena burundan sağ kolona kadar her yerden gelebileceği için yerelleştirmede değeri sınırlıdır.",
+     "refs": [
+      "utdince",
+      "acgsb15"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Gizli (okült) kanama",
+     "text": "Görünür kan yok; **gaitada gizli kan pozitifliği** ve/veya **demir eksikliği anemisi**.",
+     "refs": [
+      "utdgizli"
+     ],
+     "tone": "sari"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Aşikâr (overt) kanama",
+     "text": "Hasta ya da hekim kanı görür: hematemez, melena, hematokezya.",
+     "refs": [
+      "utdgizli"
+     ],
+     "tone": "kirmizi"
+    },
+    {
+     "type": "flow",
+     "title": "Gastroskopi + kolonoskopi negatif, kanama aşikâr",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "İnce barsak kanaması şüphesi"
+      },
+      {
+       "kind": "decision",
+       "text": "Transfüzyon ve sıvıya rağmen instabil?",
+       "yes": "Doğrudan **kateter anjiyografi** (BT anjiyo hemen çekilebiliyorsa önce o)",
+       "no": "Sonraki soruya geç"
+      },
+      {
+       "kind": "decision",
+       "text": "Stabilize ama 24 saatte > 3 ünite eritrosit?",
+       "yes": "**BT anjiyo**",
+       "no": "Aynı gün **kapsül endoskopi** (tutulma riski yoksa); yapılamıyorsa BT anjiyo"
+      },
+      {
+       "kind": "step",
+       "text": "Bulunan lezyon: enteroskopi (balonlu/cihaz destekli) ya da anjiyografiyle tedavi"
+      },
+      {
+       "kind": "end",
+       "text": "Hepsi negatif ve kanama sürüyor: enteroskopi, < 50 yaşta **Meckel sintigrafisi**, son çare intraoperatif enteroskopi"
+      }
+     ],
+     "refs": [
+      "utdince",
+      "acgsb15",
+      "esgesb22"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Yaşa göre ince barsak nedenleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "< 40 yaş",
+        "> 40 yaş"
+       ],
+       "rows": [
+        [
+         "İnflamatuvar barsak hastalığı (Crohn)",
+         "**Vasküler lezyonlar (anjiyoektazi)**"
+        ],
+        [
+         "**Meckel divertikülü**",
+         "NSAİİ erozyon ve ülserleri"
+        ],
+        [
+         "Dieulafoy lezyonu",
+         "Tümörler (daha az oranda)"
+        ],
+        [
+         "Tümör: GİST, lenfoma, nöroendokrin, adenokarsinom",
+         ""
+        ]
+       ],
+       "refs": [
+        "utdince"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "İpuçları: aort stenozu (Heyde), **LVAD** (anjiyoektazi kanaması sık), dudak/ağız telenjiektazileri (HHT), melanom öyküsü (ince barsak metastazı), dermatitis herpetiformis (çölyak), aort onarımı (aortoenterik fistül → BT anjiyo)."
+       ],
+       "refs": [
+        "utdince"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Genç hastada Meckel ve tümör"
+    },
+    {
+     "type": "fold",
+     "title": "Acilde gizli kanama ve demir eksikliği",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Gaitada gizli kan testi **akut** kanama değerlendirmesinde kullanılmaz; demir eksikliği anemisinde endoskopi kararını da belirlemez.",
+        "Açıklanamayan **demir eksikliği anemisi**: aynı seansta **gastroskopi + kolonoskopi** için gastroenterolojiye yönlendir (belirgin başka kayıp, örneğin ağır menstrüasyon, varsa bile şüphede tetkik).",
+        "İkisi negatifse: hastanede yatan akut/akut-kronik anemide ya da antitrombotik kararını etkileyecekse **kapsül endoskopi**; diğerlerinde demir tedavisi ve **4 hafta** sonra Hb ≥ 1 g/dL artmadıysa ince barsak tetkiki.",
+        "Anemi semptomları (halsizlik, presenkop, nefes darlığı, göğüs ağrısı) ile gelen hastada GİS dışı kayıpları (menstrüasyon) ve hemolizi de düşün."
+       ],
+       "refs": [
+        "utdgizli",
+        "utdust"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Acilden doğru yönlendirme"
     }
    ]
   },
@@ -140,7 +798,17 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Divertiküler kanama çoğunlukla sağ kolondan gelir, divertikülit ise çoğunlukla sol kolonda görülür; iki hastalığın yer tercihi farklıdır."
+     "text": "Divertiküllerin çoğu sol kolondadır ama divertikül kanaması %50-90 oranında sağ kolondan gelir: sağdaki divertiküllerin boynu ve kubbesi daha geniştir, vasa recta daha uzun mesafede açıkta kalır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Eritrosit sintigrafisi en düşük hızdaki kanamayı (0,1 mL/dk) görebilen tetkiktir ama kan ileri-geri hareket ettiği için yeri yanıltır: bir çalışmada pozitif taramaların dörtte biri yanlış yeri gösterdi ve 8 hasta gereksiz ameliyat oldu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Anjiyodisplazi kanaması venözdür, divertikül kanaması arteriyeldir: bu yüzden divertikül kanaması daha masif olur."
     }
    ]
   },
@@ -153,10 +821,12 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Hematokezi + şok: üst GİS'i dışla.",
+      "Hematokezya + şok: önce üst GİS'i düşün.",
+      "Şok indeksi > 1: BT anjiyo → embolizasyon.",
       "Oakland ≤ 8: taburcu.",
-      "İnstabilite: BT anjiyo.",
-      "Acil kolonoskopi rutin değil."
+      "Kolonoskopi hazırlıktan sonra, ilk uygun listede; acil kolonoskopi rutin değil.",
+      "Hb < 7 (KVH < 8).",
+      "TXA yok; sekonder korumada aspirin devam."
      ]
     }
    ]
@@ -170,9 +840,12 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Divertiküler kanama ağrısızdır ve çoğu kendiliğinden durur.",
-      "İskemik kolit: yaşlıda ani kramp tarzı ağrı ve ardından kanlı ishal; sol kolon (dalak köşesi) sık.",
-      "Meckel divertikülü: çocukta ağrısız masif rektal kanama, teknesyum taraması."
+      "Akut alt GİS kanamalarının %80-85'i kendiliğinden durur; mortalite %2-4.",
+      "En sık neden divertikülozis; < 50 yaşta rektal kanamanın en sık nedeni hemoroid.",
+      "BT anjiyo 0,3-0,5 mL/dk, anjiyografi 0,5-1 mL/dk, sintigrafi 0,1-0,5 mL/dk kanamayı gösterir.",
+      "İskemik kolit: dalak köşesi ve rektosigmoid bileşke (sulama sınır bölgeleri), rektum korunur.",
+      "Heyde sendromu: aort stenozu + anjiyodisplazi kanaması (edinsel von Willebrand).",
+      "Meckel divertikülü: ince barsak kanamasında < 50 yaşta Meckel (teknesyum perteknetat) sintigrafisi."
      ]
     }
    ]
@@ -186,8 +859,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Hemoroid kanaması tanısını koymadan önce yaşlıda veya anemisi olan hastada kolonoskopi planla.",
-      "Kanama miktarını yatak çarşafı veya klozet tarifinden tahmin etmek güvenilmez; hemodinamiye ve Hb'ye güven."
+      "Rektal tuşe yap: kan, melena, kitle ve hemoroidi aynı anda değerlendirirsin; Oakland skoru da tuşeyi ister.",
+      "Kanama miktarını çarşaf ya da klozet tarifinden tahmin etme; vital bulgulara ve şok indeksine güven.",
+      "BT anjiyo çekeceksen girişimsel radyoloğu çekimden önce ara: pozitifse dakikalar önemli.",
+      "Taburcu ettiğin düşük riskli hastaya kolonoskopi randevusu ve geri dönme ölçütlerini (yeniden kanama, baş dönmesi, senkop) yazılı ver."
      ]
     }
    ]
@@ -199,15 +874,72 @@
    "blocks": [
     {
      "type": "case",
-     "title": "Kurgu vaka",
+     "title": "Kurgu vaka: taburculuk",
      "text": "45 yaşında kadın, bir kez parlak kırmızı rektal kanama. Nabız 76, KB 135/80, Hb 13,6, rektal tuşede kan izi, önceki kanama yok.",
-     "question": "Yaklaşım?",
-     "answer": "Oakland: yaş 1 + kadın 0 + rektal kan 1 + nabız 1 + KB 2 + Hb 4 = 9; eşiğin hemen üstünde, kısa gözlem ve yatış değerlendirmesi; stabil kalırsa erken ayaktan kolonoskopi."
+     "question": "Oakland kaç, yaklaşım ne?",
+     "answer": "Yaş 1 + kadın 0 + önceki yatış 0 + tuşede kan 1 + nabız 1 + KB 2 + Hb 4 = **9**. Eşiğin (≤ 8) hemen üstünde: kısa gözlem ve yatış değerlendirmesi; stabil kalır ve Hb düşmezse erken ayaktan kolonoskopi makul bir klinik karar olabilir ama kılavuz eşiğine göre 'büyük kanama' grubunda."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: instabil divertikül",
+     "text": "78 yaşında erkek, apiksaban kullanıyor, son 2 saatte 3 kez bol bordo-kırmızı kanama, pıhtılar var. Nabız 112, KB 96/60 (şok indeksi 1,17), üre 48, kreatinin 1,1.",
+     "question": "Sıralama?",
+     "answer": "2 geniş damar yolu, 500 mL kristaloid, kan hazırla; apiksabanı kes. BUN/kreatinin ≈ 20 ve pıhtı alt kaynağı destekler. Şok indeksi > 1: **BT anjiyo** ve girişimsel radyolojiyi önceden ara; ekstravazasyon varsa hemen embolizasyon. Resüsitasyona ve kesmeye yanıtsız hayatı tehdit eden kanamada 4F-PCC. TXA verme. BT anjiyo negatif ve stabilize olursa hazırlıktan sonra kolonoskopi."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "utdalt",
+   "title": "UpToDate: Approach to acute lower gastrointestinal bleeding in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Approach%20to%20acute%20lower%20gastrointestinal%20bleeding%20in%20adults"
+  },
+  {
+   "id": "utdaltneden",
+   "title": "UpToDate: Etiology of lower gastrointestinal bleeding in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Etiology%20of%20lower%20gastrointestinal%20bleeding%20in%20adults"
+  },
+  {
+   "id": "utdgizli",
+   "title": "UpToDate: Evaluation of occult gastrointestinal bleeding",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Evaluation%20of%20occult%20gastrointestinal%20bleeding"
+  },
+  {
+   "id": "utdince",
+   "title": "UpToDate: Evaluation of suspected small bowel bleeding (formerly obscure gastrointestinal bleeding)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Evaluation%20of%20suspected%20small%20bowel%20bleeding%20%28formerly%20obscure%20gastrointestinal%20bleeding%29"
+  },
+  {
+   "id": "utdust",
+   "title": "UpToDate: Approach to acute upper gastrointestinal bleeding in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Approach%20to%20acute%20upper%20gastrointestinal%20bleeding%20in%20adults"
+  },
   {
    "id": "acglgib23",
    "title": "ACG clinical guideline: management of acute lower gastrointestinal bleeding",
@@ -217,6 +949,16 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sengupta+ACG+clinical+guideline+acute+lower+gastrointestinal+bleeding+2023"
+  },
+  {
+   "id": "bsglgib19",
+   "title": "Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology",
+   "authors": "Oakland K, Chadwick G, East JE, et al.",
+   "journal": "Gut. 2019;68(5):776-789",
+   "year": 2019,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://www.bsg.org.uk/getattachment/6d80aa64-9d11-4923-8789-a2e9b08502ef/gutjnl-2018-317807.pdf?lang=en-US"
   },
   {
    "id": "oakland",
@@ -229,14 +971,44 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Oakland+risk+score+safe+discharge+acute+lower+gastrointestinal+bleeding+2017"
   },
   {
-   "id": "utd",
-   "title": "UpToDate: Approach to acute lower gastrointestinal bleeding in adults",
-   "authors": "UpToDate",
-   "journal": "",
-   "year": 2026,
-   "type": "reference",
+   "id": "niikura20",
+   "title": "Efficacy and safety of early vs elective colonoscopy for acute lower gastrointestinal bleeding",
+   "authors": "Niikura R, Nagata N, Yamada A, et al.",
+   "journal": "Gastroenterology. 2020;158(1):168-175",
+   "year": 2020,
+   "type": "rct",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=lower%20gastrointestinal%20bleeding%20adults"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Niikura+early+versus+elective+colonoscopy+acute+lower+gastrointestinal+bleeding+2020"
+  },
+  {
+   "id": "haltit",
+   "title": "Effects of a high-dose 24-h infusion of tranexamic acid on death and thromboembolic events in patients with acute gastrointestinal bleeding (HALT-IT)",
+   "authors": "HALT-IT Trial Collaborators",
+   "journal": "Lancet. 2020;395(10241):1927-1936",
+   "year": 2020,
+   "type": "rct",
+   "license": "open-commercial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=HALT-IT+tranexamic+acid+acute+gastrointestinal+bleeding+2020"
+  },
+  {
+   "id": "acgsb15",
+   "title": "ACG clinical guideline: diagnosis and management of small bowel bleeding",
+   "authors": "Gerson LB, Fidler JL, Cave DR, Leighton JA.",
+   "journal": "Am J Gastroenterol. 2015;110(9):1265-1287",
+   "year": 2015,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gerson+ACG+clinical+guideline+diagnosis+management+small+bowel+bleeding+2015"
+  },
+  {
+   "id": "esgesb22",
+   "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline - Update 2022",
+   "authors": "Pennazio M, Rondonotti E, Despott EJ, et al.",
+   "journal": "Endoscopy. 2023;55(1):58-95",
+   "year": 2023,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Pennazio+small-bowel+capsule+endoscopy+device-assisted+enteroscopy+ESGE+guideline+update+2022"
   }
  ]
 }
