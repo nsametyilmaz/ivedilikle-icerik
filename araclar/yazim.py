@@ -5,13 +5,13 @@ NOT_TASLAK = "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanma
 
 
 def konu(id, title, chapter, ana, ozet, bolumler, kaynaklar, notu="İlk sürüm (taslak).",
-         kind="topic", status="draft", reviewNote=NOT_TASLAK, baslik=None):
+         kind="topic", status="draft", reviewNote=NOT_TASLAK, baslik=None, serbest=False):
     t = {"id": id, "title": title}
     if kind != "topic":
         t["kind"] = kind
     t.update({"chapter": chapter, "status": status, "reviewNote": reviewNote, "mainGuideline": ana,
               "summary": list(ozet), "sections": [s for s in bolumler if s], "sources": list(kaynaklar)})
-    TOPICS.append({"topic": t, "note": notu, "title": baslik})
+    TOPICS.append({"topic": t, "note": notu, "title": baslik, "serbest": serbest})
     return t
 
 

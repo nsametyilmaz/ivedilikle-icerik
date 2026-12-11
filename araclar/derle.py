@@ -29,7 +29,7 @@ for e in yazim.TOPICS:
         for b in bloklar(s['blocks']):
             for r in b.get('refs', []):
                 assert r in srcids, (t['id'], r)
-    for k in ('enteresan', 'hatirlatma', 'sinav', 'pratik'):
+    for k in () if e.get('serbest') else ('enteresan', 'hatirlatma', 'sinav', 'pratik'):
         assert any(s['key'] == k for s in t['sections']), (t['id'], 'eksik bölüm', k)
     path = os.path.join(ROOT, 'content', 'topics', t['id'] + '.json')
     old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else None

@@ -1,0 +1,814 @@
+{
+ "id": "tukmos-girisimsel-yeterlilikler",
+ "title": "TÜKMOS girişimsel yeterlilikler",
+ "chapter": "analjezi-sedasyon-girisimler",
+ "version": 1,
+ "updatedAt": "2026-12-11",
+ "status": "draft",
+ "reviewNote": "Kaynaktan olduğu gibi aktarıldı: TUKMOS Acil Tıp Çekirdek Müfredatı v2.3. Kesin düzey için asıl belgeye bak.",
+ "mainGuideline": "TUKMOS Acil Tıp Çekirdek Müfredatı v2.3 (2017)",
+ "summary": [
+  "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
+  "Düzey 1: bilir ve açıklar; 2: acil durumda kılavuz eşliğinde ya da gözetimle yapar; 3: karmaşık olmayan tipik olguda yapar; 4: her olguda yapar.",
+  "Tablo müfredattan olduğu gibi aktarıldı; teorik konular bu sayfada yok."
+ ],
+ "sections": [
+  {
+   "key": "duzeyler",
+   "title": "Düzey tanımları",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Düzey",
+      "Tanım"
+     ],
+     "rows": [
+      [
+       "**1**",
+       "Girişimin nasıl yapıldığı konusunda bilgi sahibi olma ve bu konuda gerektiğinde açıklama yapabilme."
+      ],
+      [
+       "**2**",
+       "Acil bir durumda, kılavuz veya yönerge eşliğinde veya gözetim ve denetim altında bu girişimi yapabilme."
+      ],
+      [
+       "**3**",
+       "Karmaşık olmayan, sık görülen tipik olgularda girişimi uygulayabilme."
+      ],
+      [
+       "**4**",
+       "Karmaşık olsun veya olmasın her tür olguda girişimi uygulayabilme."
+      ]
+     ],
+     "refs": [
+      "tukmos23"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kaynak: TUKMOS Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.3 (12.10.2017'den itibaren geçerli), girişimsel yetkinlikler tablosu. Asıl belgede her satırda öğrenme yöntemi (YE: yapılandırılmış eğitim, UE: uygulamalı eğitim, BE: bağımsız öğrenme) de yazar; burada yalnız düzeyler var.",
+     "refs": [
+      "tukmos23"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tablo",
+   "title": "Girişimsel yetkinlikler",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "fold",
+     "title": "Kardiyopulmoner resüsitasyon",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Yetişkin ve çocuklarda kardiyopulmoner resüsitasyon (KPR)",
+         "**4** · her olguda yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Acil hava yolu",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Temel ve ileri hava yolu yönetimi",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Alternatif hava yolu yönetimi",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Zor hava yolu yönetimi",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "3 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Kritik hasta yönetimi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Kritik hasta monitörizasyonu",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Hızlı ardışık entübasyon",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Girişimsel sedasyon ve analjezi",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "İnvaziv ve non-invaziv mekanik ventilasyon",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Rejyonal anestezi teknikleri",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Lokal, topikal anestezi",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "EKG değerlendirme",
+         "**4** · her olguda yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "7 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Solunum ve ventilasyonun değerlendirilmesi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Oksijen tedavisi",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Kan gazı analizi, pulse oksimetre ve kapnografi kullanımı",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Torasentez",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Göğüs tüpü uygulama, sualtı drenaj takibi",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Weaning",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "5 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Dolaşım",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Defibrilasyon, kardiyoversiyon",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Transkutanöz pacing",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Acil perikardiyosentez",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "İnvaziv hemodinamik monitörizasyon",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Vasküler yol",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Santral venöz kateterizasyon",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "İntraosseöz yol uygulama",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "2 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "KBB girişimleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Nazal tampon uygulaması",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Yabancı cisim çıkarılması",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Krikotirotomi yapılması",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Trakeostomi yapılması",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Gastrointestinal girişimler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Nazogastrik sonda yerleştirme",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Herni redüksiyonu",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Gastrik lavaj",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Abdominal parasentez",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Özofagus varisinde balon tamponad",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Yabancı cisim çıkarılması",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "6 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Genitoüriner girişimler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Mesane kateterizasyonu",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Suprapubik sistostomi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Testiküler torsiyon redüksiyonu",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Yabancı cisim çıkarılması",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Hijyenik girişim ve beceriler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Kimyasal, biyolojik, radyolojik ve nükleer dekontaminasyon",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Kas-iskelet sistemi girişimleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Eklem aspirasyonu",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Fraktür immobilizasyonu",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Eklem dislokasyon redüksiyonu",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Omurga tahtası ve spinal immobilizasyon",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Splint uygulama (alçı, flaster, bandaj)",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Kompartman sendromu yönetimi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Fasiotomi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Eskarotomi",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "8 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Nörolojik girişim ve beceriler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Lomber ponksiyon",
+         "**3** · tipik olguda yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Obstetrik ve jinekolojik girişimler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Acil doğum",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Perimortem sezaryen",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Spekulumla vajinal muayene",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Cinsel istismar olgusunun değerlendirilmesi",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Oftalmik girişim ve beceriler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Yabancı cisim çıkarılması",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Slit lamp",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Lateral kantotomi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Göz içi basınç ölçümü",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Ateş kontrol girişimleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Isıtma ve soğutma tekniklerini uygulama",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Alternatif ölçüm yöntemleri",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "2 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Kritik hastanın transportu",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Telekomünikasyon ve telemedisin uygulamaları",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Hastane öncesi ve hastane içi hasta transportu",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "2 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Yara bakımı",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Apse insizyon ve drenajı",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Yumuşak doku yaralanmaları ve laserasyonların tedavisi",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Yara irrigasyonu ve yara bakımı",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Yara kapatma teknikleri (sütür, stapler, doku yapıştırıcısı)",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Yabancı cisim çıkarılması",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "5 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Adli durumlar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Uygun adli bildirimleri yapma",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Adli kayıtların yazılması ve korunması",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Uygun örnek alma",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "3 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Acilde görüntüleme yöntemleri",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Yatak başı acil USG kullanımı",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Tomografi yorumlama",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "MR yorumlama",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Direkt grafi yorumlama",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Retrograd sistoüretrogram",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Yatak başı ekokardiyografi değerlendirme",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "6 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Afet tıbbı",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Afete hazırlık",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Hastane afet planı düzenlemesi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Kitlesel yaralanmalı olay yönetimi",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "3 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Akademik beceriler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Bilimsel sunum hazırlama",
+         "**4** · her olguda yapar"
+        ],
+        [
+         "Sözlü bildiri hazırlama",
+         "**3** · tipik olguda yapar"
+        ],
+        [
+         "Bilimsel makale hazırlama",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Bilimsel çalışma planlama ve uygulama",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "4 işlem"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "tukmos23",
+   "title": "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.3 (girişimsel yetkinlikler, s. 13-15)",
+   "authors": "TUKMOS (T.C. Sağlık Bakanlığı Tıpta Uzmanlık Kurulu)",
+   "journal": "12.10.2017'den itibaren geçerli",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://shgmtescil.saglik.gov.tr/Eklenti/29636/0/aciltipmufredatv23pdf.pdf"
+  }
+ ]
+}
