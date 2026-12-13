@@ -10,6 +10,7 @@ const store = {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s, r = document) => r.querySelector(s);
 
+const THEME = 't-sepya'; // t-sepya | t-monitor | t-beyaz
 const MAXLOG = 20; // geçmişte tutulan arrest sayısı; 21. gelince en eskisi silinir
 const CYCLE = 120000, PRE = 15000, ADR_EVERY = 240000, BPM = 110, COACH_AT = 25000;
 const H5 = [['hipoksi', 'Hipoksi'], ['hipovolemi', 'Hipovolemi'], ['asidoz', 'Hidrojen iyonu (asidoz)'], ['kalemi', 'Hipo/Hiperkalemi'], ['hipotermi', 'Hipotermi']];
@@ -195,9 +196,9 @@ function paint(top) {
   const h = host(), keep = h.scrollTop;
   document.body.classList.toggle('arrest-on', !!view || !!modal);
   const tb = document.querySelector('.arrest-tab'); if (tb) tb.classList.toggle('live', !!(st && st.on));
-  if (!view) { h.innerHTML = modal ? modalHtml() : ''; h.className = modal ? 'shown only-modal' : ''; if (window.App && App.applyTheme) App.applyTheme(); return; }
-  h.className = 'shown';
-  try { if (A && A.setBars) A.setBars(view === 'run' && st && st.rosc ? '#17A34A' : view === 'run' ? '#E10600' : '#EFE3DF', view === 'run'); } catch (e) { }
+  if (!view) { h.innerHTML = modal ? modalHtml() : ''; h.className = modal ? 'shown only-modal ' + THEME : ''; if (window.App && App.applyTheme) App.applyTheme(); return; }
+  h.className = 'shown ' + THEME;
+  try { if (A && A.setBars) { const c = getComputedStyle(h), col = (view === 'run' ? c.getPropertyValue(st && st.rosc ? '--a-head-rosc' : '--a-head') : c.getPropertyValue('--a-bg')).trim() || '#F6F2E9'; A.setBars(col, THEME === 't-monitor' || (view === 'run' && THEME === 't-sepya')); } } catch (e) { }
   h.innerHTML = (view === 'run' ? runHtml() : view === 'history' ? histHtml() : reportHtml()) + (modal ? modalHtml() : '') + '<div id="ar-toast"></div>';
   h.scrollTop = top ? 0 : keep;
   tick();
@@ -215,9 +216,9 @@ function runHtml() {
     '<div class="ar-pm"><button data-ar="minus" data-k="' + kind + '" aria-label="azalt">−</button><button data-ar="plus" data-k="' + kind + '" class="plus" aria-label="artır">+</button></div></div>';
   const head = '<div class="ar-head">' +
     '<div class="ar-b1 ' + (st.rosc ? 'rosc' : '') + '"><button class="ar-times" data-ar="editt">' +
-      '<span>Toplam <b id="ar-t">00:00</b> ✎</span><span>Arrest <b id="ar-ta">00:00</b></span><span>ROSC <b id="ar-tr">00:00</b> · <b>' + st.roscs.length + '</b> kez</span></button>' +
-    (st.rosc ? '<button class="ar-sw2 arr" data-ar="rearrest">ARREST</button>' : '<button class="ar-sw2" data-ar="rosc">ROSC</button>') +
-    '<button class="ar-end" data-ar="endask">Sonlandır</button></div>' +
+      '<span><i>Toplam</i><b id="ar-t">00:00</b><em>✎</em></span><span><i>Arrest</i><b id="ar-ta">00:00</b></span><span><i>ROSC</i><b id="ar-tr">00:00</b><em>' + st.roscs.length + ' kez</em></span></button>' +
+    '<div class="ar-b1btn">' + (st.rosc ? '<button class="ar-sw2 arr" data-ar="rearrest">ARREST</button>' : '<button class="ar-sw2" data-ar="rosc">ROSC</button>') +
+    '<button class="ar-end" data-ar="endask">Sonlandır</button></div></div>' +
     '<div class="ar-b2"><div class="ar-cnts">' + cnt('shocks', 'Şok') + cnt('adr', 'Adrenalin') + cnt('aa', '<span data-ar="aadrug" class="ar-sw">' + (st.aaDrug === 'amio' ? 'Amiodaron' : 'Lidokain') + '</span>') + '</div>' +
     '<div class="ar-tgls">' + toggle('auto', 'Oto. artır') + toggle('metro', 'Metronom') + toggle('voice', 'Sesli') + '</div></div>' +
     '<div class="ar-b3" id="ar-b3"><span class="ar-plbl" id="ar-plbl">Nabız</span>' +
