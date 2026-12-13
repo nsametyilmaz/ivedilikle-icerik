@@ -10,7 +10,7 @@ const store = {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s, r = document) => r.querySelector(s);
 
-const THEME = 't-sepya'; // t-sepya | t-monitor | t-beyaz
+const THEME = 't-beyaz'; // t-sepya | t-monitor | t-beyaz
 const MAXLOG = 20; // geçmişte tutulan arrest sayısı; 21. gelince en eskisi silinir
 const CYCLE = 120000, PRE = 15000, ADR_EVERY = 240000, BPM = 110, COACH_AT = 25000;
 const H5 = [['hipoksi', 'Hipoksi'], ['hipovolemi', 'Hipovolemi'], ['asidoz', 'Hidrojen iyonu (asidoz)'], ['kalemi', 'Hipo/Hiperkalemi'], ['hipotermi', 'Hipotermi']];
