@@ -190,8 +190,9 @@ function examCard() {
   const cloze = ci > 2 && ci < 70;
   const q = cloze ? plain.slice(0, ci) + ' nedir?' : 'Bu konuda sınavda en çok sorulan nokta ne? Önce düşün, sonra aç.';
   const a = cloze ? plain.slice(ci + 2) : plain;
-  return '<div class="sech"><span>Sınavda çıkar</span><i></i><button class="btn ghost" data-act="more" data-k="exam">Başka ↻</button></div>' +
-    '<div class="card hq"><div class="small muted">Günün sorusu · ' + esc(p.m.title) + '</div><div class="qq">' + rich(q, '') + '</div>' +
+  const sk = quizStreak();
+  return '<div class="sech"><span>Günün sorusu</span><i></i><button class="btn ghost" data-act="more" data-k="exam">Başka ↻</button></div>' +
+    '<div class="card hq"><div class="small muted qh"><span>Sınavda çıkar · ' + esc(p.m.title) + '</span>' + (sk ? '<b class="streak">🔥 ' + sk + ' gün</b>' : '') + '</div><div class="qq">' + rich(q, '') + '</div>' +
     '<button class="btn tonal full" data-reveal>Cevabı göster</button><div class="qa" style="display:none"><div>' + rich(cloze ? a : p.text, '') + '</div>' +
     '<button class="btn ghost" data-goto="' + esc(p.m.id) + '" data-page="' + p.page + '" data-block="' + p.bi + '">Konuda aç ›</button></div></div>';
 }
@@ -230,17 +231,105 @@ function taptazeStrip() {
       '<div class="small muted">' + (it.date > today ? '<b class="soon">YAKINDA</b> ' : k < 3 ? '<b class="fresh">YENİ</b> ' : '') + esc(it.date) + ' · ' + esc(it.source || '') + '</div>' +
       '<div class="st">' + esc(it.title) + '</div>' + (it.summary ? '<div class="small ss">' + rich(it.summary, '') + '</div>' : '') + '</div>').join('') + '</div>';
 }
+// ---------- Canlı ana sayfa (taslak): manşet, gündem, son güncellenenler, galeriden, seri ----------
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const GUNLER = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+// Mevsime göre acilde artan tablolar (ay -> [konu id, neden])
+const GUNDEM = {
+  kis: [['karbon-monoksit', 'Sobalar yandı, CO zehirlenmesi sezonu'], ['hipotermi', 'Soğuk gecelerde kaza ve sokakta kalan hasta'], ['solunum-yolu-viral-enfeksiyonlari', 'Grip ve RSV pik yapıyor'], ['bronsiyolit', 'Çocuk acilinin kış yükü'], ['donma', 'Kar ve ayaz'], ['inhalasyon-hasari', 'Ev yangınları artar']],
+  ilk: [['astim-atagi', 'Polen mevsimi'], ['anafilaksi', 'Arı ve polen'], ['ari-sokmasi', 'Bahar geldi'], ['mantar-zehirlenmesi', 'Yağmur sonrası mantar toplama'], ['kkka-ve-zoonozlar', 'Kene mevsimi başlıyor']],
+  yaz: [['sicak-carpmasi', 'Sıcak hava dalgası'], ['bogulma', 'Deniz ve havuz'], ['yilan-ve-akrep-sokmasi', 'Kırsal ve tarla'], ['kkka-ve-zoonozlar', 'KKKA zirvede'], ['gastroenterit', 'Yaz ishalleri'], ['ari-sokmasi', 'Bahçe ve piknik']],
+  son: [['mantar-zehirlenmesi', 'Sonbahar yağmurları, mantar zamanı'], ['solunum-yolu-viral-enfeksiyonlari', 'Okullar açıldı, viral sezon'], ['pnomoni-tkp', 'TKP artışta'], ['karbon-monoksit', 'İlk sobalar yanıyor'], ['bronsiyolit', 'RSV sezonu başlıyor']]
+};
+function mevsim(m) { return m === 11 || m <= 1 ? 'kis' : m <= 4 ? 'ilk' : m <= 7 ? 'yaz' : 'son'; }
+function gundemList() { return GUNDEM[mevsim(new Date().getMonth())].filter(([id]) => ready(meta(id))); }
+function ago(dateStr) {
+  const d = Math.round((new Date(new Date().toISOString().slice(0, 10)) - new Date(dateStr)) / 864e5);
+  return d <= 0 ? 'bugün' : d === 1 ? 'dün' : d < 7 ? d + ' gün önce' : d < 30 ? Math.floor(d / 7) + ' hafta önce' : dateStr;
+}
+function topicImage(id) { const t = topic(id); let r = null; if (t) eachBlock(t, (b, bi, sec, si) => { if (!r && b.type === 'image') r = { b, page: pageOf(t, si), bi }; }); return r; }
+function recentChanges(n) { return S.index.changelog.filter((c) => ready(meta(c.topicId))).slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).slice(0, n); }
+function greet() {
+  const d = new Date(), h = d.getHours();
+  const g = h < 5 ? 'İyi nöbetler' : h < 11 ? 'Günaydın' : h < 17 ? 'İyi çalışmalar' : h < 22 ? 'İyi akşamlar' : 'İyi nöbetler';
+  const last = recentChanges(1)[0];
+  return '<div class="greet"><div><b>' + g + '</b><span>' + GUNLER[d.getDay()] + ', ' + d.getDate() + ' ' + AYLAR[d.getMonth()] + '</span></div>' +
+    (last ? '<div class="live" data-act="updates"><i></i>Son güncelleme ' + ago(last.date) + '</div>' : '') + '</div>';
+}
+// Manşet: kendiliğinden dönen büyük kartlar
+function heroSlides() {
+  const out = [], imgs = S.allImgs || [];
+  const day = dayNo();
+  if (imgs.length) { const x = imgs[(day * 37) % imgs.length]; out.push({ k: 'GÜNÜN GÖRSELİ', t: x.b.title || x.m.title, s: x.m.title, img: x.b, go: [x.m.id, x.page, x.bi] }); }
+  const ch = recentChanges(3);
+  ch.slice(0, 2).forEach((c) => { const im = topicImage(c.topicId); out.push({ k: /eklendi/i.test(c.title) ? 'YENİ KONU' : 'GÜNCELLENDİ', t: c.title, s: c.note, d: ago(c.date), img: im && im.b, go: [c.topicId, 0, -1] }); });
+  const tz = tzSorted(taptaze())[0]; if (tz) out.push({ tone: 'teal', k: 'TAPTAZE · ' + (tz.source || ''), t: tz.title, s: tz.summary, d: ago(tz.date), act: 'taptaze' });
+  const gl = gundemList(); if (gl.length) { const [id, why] = gl[day % gl.length], im = topicImage(id); out.push({ tone: 'night', k: 'GÜNDEM · ' + AYLAR[new Date().getMonth()].toUpperCase(), t: meta(id).title, s: why, img: im && im.b, go: [id, 0, -1] }); }
+  if (imgs.length > 1) { const x = imgs[(day * 53 + 11) % imgs.length]; out.push({ k: 'GALERİDEN', t: x.b.title || x.m.title, s: x.m.title, img: x.b, go: [x.m.id, x.page, x.bi] }); }
+  return out;
+}
+function heroHtml() {
+  const sl = heroSlides(); if (!sl.length) return '';
+  return '<div class="hero"><div class="htrack" id="htrack">' + sl.map((x, i) => {
+    const tgt = x.go ? 'data-goto="' + esc(x.go[0]) + '" data-page="' + x.go[1] + '" data-block="' + x.go[2] + '"' : 'data-act="' + x.act + '"';
+    return '<div class="hs' + (x.img ? '' : ' noimg ' + (x.tone || '')) + '" ' + tgt + '>' +
+      (x.img ? '<div class="himg"><img src="' + esc(imgSrc(x.img)) + '" alt="" loading="' + (i ? 'lazy' : 'eager') + '"></div>' : '') +
+      '<div class="htx"><div class="hk">' + esc(x.k) + (x.d ? ' <span>· ' + esc(x.d) + '</span>' : '') + '</div><div class="ht">' + rich(x.t, '') + '</div>' +
+      (x.s ? '<div class="hsub">' + rich(String(x.s).replace(/\*\*/g, ''), '') + '</div>' : '') + '</div></div>';
+  }).join('') + '</div><div class="hdots">' + sl.map((x, k) => '<i class="' + (k ? '' : 'on') + '"></i>').join('') + '</div></div>';
+}
+let heroTimer = null;
+function heroStart() {
+  clearInterval(heroTimer);
+  const tr = $('#htrack'); if (!tr) return;
+  let hold = 0;
+  const dots = () => { const k = Math.round(tr.scrollLeft / tr.clientWidth); tr.parentElement.querySelectorAll('.hdots i').forEach((d, i) => d.classList.toggle('on', i === k)); return k; };
+  tr.addEventListener('scroll', dots, { passive: true });
+  tr.addEventListener('touchstart', () => { hold = Date.now(); }, { passive: true });
+  heroTimer = setInterval(() => {
+    if (!document.body.contains(tr)) return clearInterval(heroTimer);
+    if (Date.now() - hold < 9000) return;
+    const n = tr.children.length, k = (dots() + 1) % n;
+    tr.scrollTo({ left: tr.children[k].offsetLeft - tr.children[0].offsetLeft, behavior: 'smooth' });
+  }, 6000);
+}
+function shortcuts() {
+  const cnt = (k) => S.index.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
+  const it = (a, ic, b, n) => '<button class="sc" ' + a + '><span class="ti">' + icon(ic) + '</span><b>' + b + '</b><span>' + n + '</span></button>';
+  return '<div class="scs">' + it('data-tab="topics"', 'book', 'Konular', cnt('topic')) + it('data-tab="drugs"', 'pill', 'İlaçlar', cnt('drug')) +
+    it('data-tab="calcs"', 'calc', 'Hesapla', calcCount()) + it('data-act="galeri"', 'image', 'Galeri', '<span id="imgcnt">' + (S.allImgs ? S.allImgs.length : '…') + '</span>') + '</div>';
+}
+function gundemStrip() {
+  const gl = gundemList(); if (!gl.length) return '';
+  return '<div class="sech"><span>Gündem · ' + AYLAR[new Date().getMonth()] + '</span><i></i></div><div class="strip gdm">' +
+    gl.map(([id, why]) => '<div class="scard" data-open="' + esc(id) + '"><div class="small muted">' + esc(why) + '</div><div class="st">' + esc(meta(id).title) + '</div></div>').join('') + '</div>';
+}
+function recentFeed() {
+  const L = recentChanges(5); if (!L.length) return '';
+  return '<div class="sech"><span>Son güncellenenler</span><i></i><button class="btn ghost" data-act="updates">Tümü ›</button></div><div class="card feed">' +
+    L.map((c) => { const m = meta(c.topicId), ch = chapter(m.chapter); return '<div class="fi" data-open="' + esc(c.topicId) + '"><div class="fm"><span class="ftag">' + esc(ch ? ch.title : '') + '</span>' + esc(ago(c.date)) + '</div>' +
+      '<div class="ft">' + esc(c.title) + '</div><div class="small muted fn">' + esc(c.note || '') + '</div></div>'; }).join('') + '</div>';
+}
+function galleryStrip() {
+  const imgs = S.allImgs || []; if (!imgs.length) return '';
+  const day = dayNo(), pick = [];
+  for (let k = 0; k < 8 && k < imgs.length; k++) pick.push(imgs[(day * 61 + k * 97) % imgs.length]);
+  return '<div class="sech"><span>Galeriden</span><i></i><button class="btn ghost" data-act="galeri">Tümü ›</button></div><div class="strip gst">' +
+    pick.map((x) => { const n = G.length; G.push({ b: x.b, go: { id: x.m.id, page: x.page, block: x.bi }, topic: x.m.title });
+      return '<div class="gth" data-zoom="' + n + '"><img loading="lazy" src="' + esc(imgSrc(x.b)) + '" alt=""><div>' + esc(x.b.title || x.m.title) + '</div></div>'; }).join('') + '</div>';
+}
+// Günün sorusu serisi: cevabı açtığın günler
+function quizStreak() {
+  const L = pref('quizDays', []), s = new Set(L); let d = dayNo(); if (!s.has(d)) d--; let n = 0; while (s.has(d)) { n++; d--; } return n;
+}
+function markQuiz() { const L = pref('quizDays', []), d = dayNo(); if (!L.includes(d)) { L.push(d); setPref('quizDays', L.slice(-60)); } }
 function vHome() {
-  const idx = S.index;
   let h = homeHeader();
+  h += greet();
   h += '<div class="searchbox" data-act="search">' + icon('search') + '<span>Konu, ilaç, bulgu, görsel ara</span></div>';
   h += updateBanner();
-  const cnt = (k) => idx.topics.filter((t) => (t.kind || 'topic') === k && ready(t)).length;
-  h += '<div class="tiles">' +
-    '<button class="tile" data-tab="topics"><span class="ti">' + icon('book') + '</span><b>Konular</b><span>' + cnt('topic') + '</span></button>' +
-    '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + '</span></button>' +
-    '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + '</span></button>' +
-    '<button class="tile" data-act="galeri"><span class="ti">' + icon('image') + '</span><b>Galeri</b><span id="imgcnt">' + (S.allImgs ? S.allImgs.length : 'görseller') + '</span></button></div>';
+  h += '<div id="herobox">' + (S.allImgs ? heroHtml() : '') + '</div>';
+  h += shortcuts();
   const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
   if (ready(lm)) {
     const t = topic(lastId);
@@ -253,9 +342,13 @@ function vHome() {
         '<span class="go">' + icon('chev') + '</span></div>';
     }
   }
+  h += gundemStrip();
+  h += recentFeed();
+  h += examCard();
   h += taptazeStrip();
   h += '<div id="chgbox">' + (S.changes ? changeCard() : '') + '</div>';
   h += interestingCard();
+  h += '<div id="galbox">' + galleryStrip() + '</div>';
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
 }
@@ -813,7 +906,10 @@ function render(fresh) {
     q.addEventListener('input', () => { S.gq = q.value; renderGallery(); });
   }
   if (c.v === 'home' && !S.changes) setTimeout(() => { allChanges(); const el = $('#chgbox'); if (el) el.innerHTML = changeCard(); }, 250);
-  if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; }, 400);
+  if (c.v === 'home') {
+    if (S.allImgs) heroStart();
+    else setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; const hb = $('#herobox'); if (hb) { hb.innerHTML = heroHtml(); heroStart(); } const gb = $('#galbox'); if (gb) gb.innerHTML = galleryStrip(); }, 150);
+  }
   if (c.v === 'search') {
     renderResults();
     const q = $('#q'); if (fresh) setTimeout(() => q.focus(), 50);
@@ -868,7 +964,7 @@ document.addEventListener('click', (ev) => {
   if (d.url) { ev.stopPropagation(); return A.openUrl(d.url); }
   if (d.open) return openTopic(d.open);
   if (d.goto) return openTopic(d.goto, +d.page, +d.block, d.q || '');
-  if ('reveal' in d) { el.style.display = 'none'; el.nextElementSibling.style.display = ''; return; }
+  if ('reveal' in d) { if (c.v === 'home') markQuiz(); el.style.display = 'none'; el.nextElementSibling.style.display = ''; return; }
   if (d.step) {
     const calc = el.closest('[data-calc]'), b = findCalc(calc.dataset.calc), inp = (b.inputs || []).find((x) => x.id === d.in);
     const st = calcState[calc.dataset.calc];
