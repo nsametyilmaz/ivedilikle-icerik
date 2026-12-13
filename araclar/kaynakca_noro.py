@@ -72,3 +72,15 @@ BANT = K("bant", "Effect of oral nimodipine on cerebral infarction and outcome a
          "BMJ. 1989;298(6674):636-642", 1989, "rct", "free-copyright", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1835889/")
 KAMEL = K("kamel11", "Hypertonic saline versus mannitol for the treatment of elevated intracranial pressure: a meta-analysis of randomized clinical trials", "Kamel H, et al.",
           "Crit Care Med. 2011;39(3):554-559", 2011, "meta-analysis", "paid", "https://pubmed.ncbi.nlm.nih.gov/21242790/")
+TIA_DEF = ARA("tiadef09", "Definition and evaluation of transient ischemic attack: a scientific statement from the AHA/ASA", "Easton JD, et al.",
+              "Stroke. 2009;40(6):2276-2293", 2009, "guideline", "free-copyright", "Easton definition evaluation transient ischemic attack scientific statement 2009")
+ABCD2 = ARA("abcd2", "Validation and refinement of scores to predict very early stroke risk after transient ischaemic attack (ABCD2)", "Johnston SC, et al.",
+            "Lancet. 2007;369(9558):283-292", 2007, "cohort", "paid", "Johnston validation refinement scores predict very early stroke risk transient ischaemic attack ABCD2")
+CHANCE = ARA("chance", "Clopidogrel with aspirin in acute minor stroke or transient ischemic attack (CHANCE)", "Wang Y, et al.",
+             "N Engl J Med. 2013;369(1):11-19", 2013, "rct", "paid", "Wang clopidogrel aspirin acute minor stroke transient ischemic attack CHANCE 2013")
+POINT = ARA("point", "Clopidogrel and aspirin in acute ischemic stroke and high-risk TIA (POINT)", "Johnston SC, et al.",
+            "N Engl J Med. 2018;379(3):215-225", 2018, "rct", "paid", "Johnston clopidogrel aspirin acute ischemic stroke high-risk TIA POINT 2018")
+INSPIRES = ARA("inspires", "Dual antiplatelet treatment up to 72 hours after ischemic stroke (INSPIRES)", "Gao Y, et al.",
+               "N Engl J Med. 2023;389(26):2413-2424", 2023, "rct", "paid", "Gao dual antiplatelet treatment up to 72 hours after ischemic stroke INSPIRES")
+PRISMS = ARA("prisms", "Effect of alteplase vs aspirin on functional outcome for patients with acute ischemic stroke and minor nondisabling neurologic deficits (PRISMS)", "Khatri P, et al.",
+             "JAMA. 2018;320(2):156-166", 2018, "rct", "paid", "Khatri alteplase vs aspirin minor nondisabling neurologic deficits PRISMS")

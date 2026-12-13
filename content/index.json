@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 57,
+ "contentVersion": 58,
  "updatedAt": "2026-12-13",
  "chapters": [
   {
@@ -988,10 +988,10 @@
    "title": "TİA",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "TİA: kalıcı enfarkt olmadan geçici fokal iskemik nörolojik defisit (doku tabanlı tanım; MR'da enfarkt varsa inmedir).",
+   "version": 2,
+   "updatedAt": "2026-12-13",
+   "minutes": 18,
+   "summary": "TİA: kalıcı enfarkt olmadan geçici fokal iskemik nörolojik defisit (doku tabanlı tanım; DWI-MR'da akut enfarkt varsa, belirtiler geçmiş olsa da inmedir).",
    "kind": "topic"
   },
   {
@@ -5132,6 +5132,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-13-tia-v2",
+   "date": "2026-12-13",
+   "topicId": "tia",
+   "title": "TİA: Kanada TİA skoru, ABCD2 açılımı ve hafif inme eklendi",
+   "note": "Kanada TİA skoru (tablo + hesaplayıcı), ABCD2'nin harf harf açılımı (seçmeli hesaplayıcı), 'TİA mı, hafif inme mi?' bölümü (doku tabanlı tanım, NIHSS eşikleri, engelleyici ayrımı) ve iki yeni vaka eklendi."
+  },
   {
    "id": "2026-12-13-tukmos-girisimsel-yeterlilikler-v1",
    "date": "2026-12-13",
