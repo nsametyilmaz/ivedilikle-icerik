@@ -10,6 +10,7 @@ const store = {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s, r = document) => r.querySelector(s);
 
+const MAXLOG = 20; // geçmişte tutulan arrest sayısı; 21. gelince en eskisi silinir
 const CYCLE = 120000, PRE = 15000, ADR_EVERY = 240000, BPM = 110, COACH_AT = 25000;
 const H5 = [['hipoksi', 'Hipoksi'], ['hipovolemi', 'Hipovolemi'], ['asidoz', 'Hidrojen iyonu (asidoz)'], ['kalemi', 'Hipo/Hiperkalemi'], ['hipotermi', 'Hipotermi']];
 const T5 = [['tansiyon', 'Tansiyon pnömotoraks'], ['tamponad', 'Tamponad'], ['toksin', 'Toksinler'], ['te', 'Tromboz (pulmoner)'], ['koroner', 'Tromboz (koroner)']];
@@ -60,7 +61,7 @@ const AA = { amio: { name: 'Amiodaron', d1: '300 mg', d2: '150 mg', say: ['Amiod
 
 let st = store.get('arrest');
 let view = st && st.on ? 'run' : null;   // null | 'run' | 'report'
-let modal = null, toast = null, toastT = 0, ac = null, report = null, edit = 0;
+let fromHist = false, modal = null, toast = null, toastT = 0, ac = null, report = null, edit = 0;
 let alarm = { pre: -1, due: -1, coach: -1 };
 
 const now = () => Date.now();
@@ -183,8 +184,8 @@ function finish(outcome) {
   const t = now();
   log('Resüsitasyon sonlandırıldı · ' + outcome, t);
   st.on = false; st.end = t; st.outcome = outcome; save();
-  const hist = store.get('arrestLog') || []; hist.unshift(st); store.set('arrestLog', hist.slice(0, 10));
-  report = st; store.set('arrest', null); st = null; view = 'report'; modal = null; metro(false); awake(false); paint(true);
+  const hist = store.get('arrestLog') || []; hist.unshift(st); store.set('arrestLog', hist.slice(0, MAXLOG));
+  report = st; fromHist = false; store.set('arrest', null); st = null; view = 'report'; modal = null; metro(false); awake(false); paint(true);
 }
 function flash(msg, undo) { toast = { msg, undo }; toastT = now() + 6000; }
 
@@ -196,7 +197,7 @@ function paint(top) {
   const tb = document.querySelector('.arrest-tab'); if (tb) tb.classList.toggle('live', !!(st && st.on));
   if (!view) { h.innerHTML = modal ? modalHtml() : ''; h.className = modal ? 'shown only-modal' : ''; return; }
   h.className = 'shown';
-  h.innerHTML = (view === 'run' ? runHtml() : reportHtml()) + (modal ? modalHtml() : '') + '<div id="ar-toast"></div>';
+  h.innerHTML = (view === 'run' ? runHtml() : view === 'history' ? histHtml() : reportHtml()) + (modal ? modalHtml() : '') + '<div id="ar-toast"></div>';
   h.scrollTop = top ? 0 : keep;
   tick();
 }
@@ -300,15 +301,25 @@ function reportHtml() {
     '<section class="ar-card"><h3>POCUS</h3>' + line('Var', s.pvar.join(', '), 'v') + line('Yok', s.pyok.join(', ')) + line('Değerlendirilmedi', s.pyd.join(', '), 'm') + '</section>' +
     '<section class="ar-card"><h3>Ritim ve girişimler</h3>' + line('Ritimler', s.rh.join(' → ')) + line('Girişimler', s.acts.join(', ')) + '</section>' +
     '<section class="ar-card"><h3>Olay kaydı</h3><ol class="ar-log">' + r.ev.map((e) => '<li><time>' + fmt(e.t - r.t0) + '</time><span>' + esc(e.txt) + '</span></li>').join('') + '</ol></section>' +
-    '<div class="ar-actions"><button data-ar="close" class="ar-btn">Kapat</button></div></div>';
+    '<div class="ar-actions"><button data-ar="delask" class="ar-btn ghost">Kaydı sil</button><button data-ar="close" class="ar-btn">Kapat</button></div>' +
+    '<p class="ar-foot">Bu döküm yalnız bu telefonda saklanır. Son ' + MAXLOG + ' arrest tutulur, yenisi gelince en eskisi silinir.</p></div>';
+}
+function histHtml() {
+  const h = store.get('arrestLog') || [];
+  return '<div class="ar-rep"><div class="ar-rhead"><button data-ar="close" class="ar-x" aria-label="kapat">✕</button><div><h2>Geçmiş arrestler</h2><span>' + h.length + ' / ' + MAXLOG + ' kayıt · yalnız bu telefonda</span></div></div>' +
+    h.map((r) => { const pt = phaseTimes(r, r.end); return '<button class="ar-hrow" data-ar="openrep" data-v="' + r.t0 + '"><span class="d">' +
+      new Date(r.t0).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' }) + '<b>' + clock(r.t0) + '</b></span><span class="m"><b class="' + (/Post|ROSC/.test(r.outcome) ? 'ok' : '') + '">' + esc(r.outcome) + '</b>' +
+      fmt(r.end - r.t0) + ' · ' + r.shocks.length + ' şok · ' + r.adr.length + ' mg adr.' + (r.roscs.length ? ' · ROSC ' + fmt(pt.rosc) : '') + '</span><span class="c">›</span></button>'; }).join('') +
+    '<p class="ar-foot">' + MAXLOG + ' kayıttan sonra her yeni arrestte en eski kayıt silinir.</p></div>';
 }
 function modalHtml() {
+  if (modal === 'del') return '<div class="ar-modal"><div class="ar-mi"><h2>Bu kayıt silinsin mi?</h2><p>Geri alınamaz.</p><button class="ar-go" data-ar="del">SİL</button><button class="ar-btn" data-ar="cancel">Vazgeç</button></div></div>';
   if (modal === 'start') {
     const last = (store.get('arrestLog') || [])[0];
     return '<div class="ar-modal"><div class="ar-mi"><div class="ar-heart">' + HEART + '</div><h2>Arrest başlatılsın mı?</h2>' +
       '<p>Süre hemen başlar. Her 2 dakikada nabız kontrolü için uyarır.</p>' +
       '<button class="ar-go" data-ar="start">BAŞLAT</button><button class="ar-btn" data-ar="cancel">Vazgeç</button>' +
-      (last ? '<button class="ar-link" data-ar="lastrep">Son döküm: ' + new Date(last.t0).toLocaleDateString('tr-TR') + ' ' + clock(last.t0) + '</button>' : '') + '</div></div>';
+      (last ? '<button class="ar-link" data-ar="hist">Geçmiş arrestler (' + (store.get('arrestLog') || []).length + ')</button>' : '') + '</div></div>';
   }
   if (modal === 'end') {
     return '<div class="ar-modal"><div class="ar-mi"><h2>Resüsitasyon sonlandırılsın mı?</h2>' +
@@ -370,10 +381,13 @@ document.addEventListener('click', (ev) => {
   switch (d.ar) {
     case 'start': return start();
     case 'cancel': modal = null; edit = 0; return paint();
-    case 'lastrep': report = (store.get('arrestLog') || [])[0]; modal = null; view = 'report'; return paint(true);
+    case 'hist': modal = null; view = 'history'; report = null; return paint(true);
+    case 'openrep': report = (store.get('arrestLog') || []).find((x) => String(x.t0) === d.v); fromHist = true; view = 'report'; return paint(true);
+    case 'delask': modal = 'del'; return paint();
+    case 'del': { const h = (store.get('arrestLog') || []).filter((x) => x.t0 !== report.t0); store.set('arrestLog', h); modal = null; report = null; view = h.length ? 'history' : null; flash('Kayıt silindi'); return paint(true); }
     case 'endask': modal = 'end'; return paint();
     case 'end': return finish(d.v);
-    case 'close': view = null; report = null; return paint();
+    case 'close': if (view === 'report' && fromHist) { view = 'history'; report = null; fromHist = false; return paint(true); } view = null; report = null; fromHist = false; return paint();
     case 'plus': return count(d.k, 1);
     case 'minus': return count(d.k, -1);
     case 'undo': toast = null; return count(d.k, -1);
@@ -411,7 +425,8 @@ window.Arrest = {
   isOpen() { return !!view || !!modal; },
   back() {
     if (modal) { modal = null; edit = 0; paint(); return true; }
-    if (view === 'report') { view = null; report = null; paint(); return true; }
+    if (view === 'report' && fromHist) { view = 'history'; report = null; fromHist = false; paint(true); return true; }
+    if (view === 'report' || view === 'history') { view = null; report = null; paint(); return true; }
     if (view === 'run') { flash('Arrest sürüyor · bitirmek için Sonlandır'); paint(); return true; }
     return false;
   },
