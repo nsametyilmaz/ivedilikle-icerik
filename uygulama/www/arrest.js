@@ -49,7 +49,12 @@ const COACH_PO = [
   ['p:pelvis', 'Pelviste sıvı var mı?', 'Mesane arkası'],
   ['p:aort', 'Abdominal aort anevrizması var mı?', 'Çap 3 cm ve üstü'],
 ];
-const RHY = [['vf', 'VF / nVT', 1], ['pea', 'PEA', 0], ['asistoli', 'Asistoli', 0]];
+// arrest ritimleri (3. alan: şoklanabilir mi) ve nabızlı ritimler (3. alan: -1)
+const RHY = [['vf', 'VF', 1], ['nvt', 'Nabızsız VT', 1], ['pea', 'PEA', 0], ['asistoli', 'Asistoli', 0]];
+const RHY_P = [['sinus', 'Sinüs ritmi', -1], ['nodal', 'Nodal ritim', -1], ['vt', 'Nabızlı VT', -1], ['af', 'AF / flatter', -1], ['bradi', 'Bradikardi / AV blok', -1], ['svt', 'SVT', -1]];
+const RHY_ALL = [...RHY, ...RHY_P];
+const RHY_NOTE = { 1: 'Şoklanabilir: şok, hemen KPR. Adrenalin ve amiodaron 3. şoktan sonra.', 0: 'Şoklanamaz: adrenalin hemen, sonra 3–5 dakikada bir.',
+  vt: 'Nabızlı VT: stabil değilse senkronize kardiyoversiyon.', bradi: 'Bradikardi: atropin, adrenalin infüzyonu ya da pacing.' };
 const ACTS = [['iv', 'İV / İO yol'], ['havayolu', 'İleri havayolu'], ['etco2', 'EtCO₂ takıldı'], ['mekanik', 'Mekanik KPR']];
 const AA = { amio: { name: 'Amiodaron', d1: '300 mg', d2: '150 mg', say: ['Amiodaron üç yüz miligram', 'Amiodaron yüz elli miligram'] }, lido: { name: 'Lidokain', d1: '1 mg/kg', d2: '0,5 mg/kg', say: ['Lidokain bir miligram kilogram', 'Lidokain yarım miligram kilogram'] } };
 
@@ -98,7 +103,7 @@ function start() {
     h: {}, po: {}, chk: {}, skip: [], acts: {}, rhythm: [], ev: [], rosc: false, roscs: [], ph: [{ k: 'arrest', t }] };
   log('Arrest koçu başlatıldı · KPR', t);
   alarm = { pre: -1, due: -1, coach: -1 };
-  save(); view = 'run'; modal = null; awake(true); audio(); beep(1, 660); paint(true);
+  save(); view = 'run'; modal = 'rhy'; awake(true); audio(); beep(1, 660); paint(true);
 }
 function newRound(t) { st.round++; st.cyc0 = t; st.skip = []; }
 function pulse(has) {
@@ -107,7 +112,7 @@ function pulse(has) {
     log('Tur ' + st.round + ' sonu · nabız var', t); return rosc();
   } else {
     log('Tur ' + st.round + ' sonu · nabız yok → Tur ' + (st.round + 1), t);
-    newRound(t); flash('Tur ' + st.round + ' · KPR devam'); say('Tur ' + st.round + '. Kompresyona devam.');
+    newRound(t); flash('Tur ' + st.round + ' · KPR devam'); say('Tur ' + st.round + '. Kompresyona devam.'); modal = 'rhy';
   }
   save(); paint(true);
 }
@@ -115,14 +120,14 @@ function rosc() {
   const t = now(), a = phaseTimes(st, t);
   st.rosc = true; st.roscs.push(t); st.ph.push({ k: 'rosc', t });
   log('ROSC · arrest süresi ' + fmt(a.arrest), t);
-  flash('ROSC kaydedildi · süre devam ediyor'); beep(1, 520); say('ROSC.'); save(); paint(true);
+  flash('ROSC kaydedildi · süre devam ediyor'); beep(1, 520); say('ROSC.'); modal = 'rhy'; save(); paint(true);
 }
 function phaseTimes(r, end) {
   const out = { arrest: 0, rosc: 0 }, ph = r.ph || [{ k: 'arrest', t: r.t0 }];
   ph.forEach((p, i) => { out[p.k] += (i + 1 < ph.length ? ph[i + 1].t : end) - p.t; });
   return out;
 }
-function rearrest() { const t = now(); st.rosc = false; st.ph.push({ k: 'arrest', t }); newRound(t); log('Yeniden arrest · Tur ' + st.round, t); save(); beep(2, 660); say('Arrest tekrarladı. Tur ' + st.round + '.'); paint(true); }
+function rearrest() { const t = now(); st.rosc = false; st.ph.push({ k: 'arrest', t }); newRound(t); log('Yeniden arrest · Tur ' + st.round, t); modal = 'rhy'; save(); beep(2, 660); say('Arrest tekrarladı. Tur ' + st.round + '.'); paint(true); }
 function count(kind, d) {
   const arr = st[kind], aa = AA[st.aaDrug];
   if (d > 0) {
@@ -243,10 +248,10 @@ function runHtml() {
       return hd + '<div class="ar-po"><b>' + l + '</b>' + seg('po', k, st.po[k], [['Var', 'var', 'var'], ['Yok', 'yok', 'yok'], ['Değerlendirilmedi', 'yd', 'yd']]) + '</div>'; }).join('') +
     '<p class="ar-note">Tamponad, pnömotoraks ve sıvı "var" işaretlenince 5H 5T\'ye de yazılır.</p></section>';
   // ritim
-  const lastR = st.rhythm.length ? st.rhythm[st.rhythm.length - 1] : null;
-  b += '<section class="ar-card"><h3>Ritim' + (lastR ? ' <span class="ar-badge">' + esc(lastR.txt) + ' · ' + at(lastR.t) + '</span>' : '') + '</h3><div class="ar-chips">' +
-    RHY.map(([k, l]) => '<button data-ar="rhy" data-v="' + k + '" class="' + (lastR && lastR.k === k ? 'on' : '') + '">' + l + '</button>').join('') + '</div>' +
-    (lastR ? '<p class="ar-note">' + (lastR.sh ? 'Şoklanabilir: şok, hemen KPR. Adrenalin ve ' + aa.name.toLowerCase() + ' 3. şoktan sonra.' : 'Şoklanamaz: adrenalin hemen, sonra 3–5 dakikada bir.') + '</p>' : '') + '</section>';
+  const lastR = st.rhythm.length ? st.rhythm[st.rhythm.length - 1] : null, note = lastR && (RHY_NOTE[lastR.k] || RHY_NOTE[lastR.sh]);
+  b += '<section class="ar-card"><h3>' + (st.rosc ? 'Nabızlı ritim' : 'Ritim') + (lastR ? ' <span class="ar-badge">' + esc(lastR.txt) + ' · ' + at(lastR.t) + '</span>' : '') + '</h3><div class="ar-chips">' +
+    (st.rosc ? RHY_P : RHY).map(([k, l]) => '<button data-ar="rhy" data-v="' + k + '" class="' + (lastR && lastR.k === k ? 'on' : '') + '">' + l + '</button>').join('') + '</div>' +
+    (note ? '<p class="ar-note">' + note.replace('amiodaron', aa.name.toLowerCase()) + '</p>' : '') + '</section>';
   // girişimler
   b += '<section class="ar-card"><h3>Girişimler</h3><div class="ar-chips">' +
     ACTS.map(([k, l]) => '<button data-ar="act" data-k="' + k + '" class="' + (st.acts[k] ? 'on' : '') + '">' + l + (st.acts[k] ? ' · ' + at(st.acts[k]) : '') + '</button>').join('') + '</div></section>';
@@ -310,6 +315,12 @@ function modalHtml() {
       '<button class="ar-btn green" data-ar="end" data-v="Post-arrest bakım">Post-arrest bakım</button>' +
       '<button class="ar-btn" data-ar="end" data-v="Eksitus">Eksitus</button>' +
       '<button class="ar-btn ghost" data-ar="cancel">Vazgeç, devam et</button></div></div>';
+  }
+  if (modal === 'rhy') {
+    const list = st.rosc ? RHY_P : RHY;
+    return '<div class="ar-modal"><div class="ar-mi"><h2>' + (st.rosc ? 'Nabız var · ritim ne?' : 'Ritim ne?') + '</h2>' +
+      '<div class="ar-rgrid">' + list.map(([k, l, sh]) => '<button data-ar="rhy" data-v="' + k + '" class="' + (sh === 1 ? 'sh' : sh === -1 ? 'pl' : '') + '">' + l + '</button>').join('') + '</div>' +
+      '<button class="ar-btn ghost" data-ar="rhyskip">Geç</button></div></div>';
   }
   if (modal === 'time') {
     return '<div class="ar-modal"><div class="ar-mi"><h2>Süreyi düzelt</h2><p>Arrest daha önce başladıysa süreyi ileri al. Sayaçlar ve tur değişmez.</p>' +
@@ -381,7 +392,8 @@ document.addEventListener('click', (ev) => {
     case 'coach': if (d.v === 'later') { st.skip.push(d.k); } else answer(d.k, d.v); save(); return paint();
     case 'h': setH(d.k, st.h[d.k] === d.v ? null : d.v); save(); return paint();
     case 'po': setPo(d.k, d.v); save(); return paint();
-    case 'rhy': { const r = RHY.find((x) => x[0] === d.v); st.rhythm.push({ k: r[0], txt: r[1], sh: r[2], t: now() }); log('Ritim: ' + r[1]); save(); return paint(); }
+    case 'rhy': { const r = RHY_ALL.find((x) => x[0] === d.v); st.rhythm.push({ k: r[0], txt: r[1], sh: r[2], t: now() }); log('Ritim: ' + r[1]); if (modal === 'rhy') modal = null; save(); return paint(); }
+    case 'rhyskip': modal = null; return paint();
     case 'act': { if (st.acts[d.k]) return; st.acts[d.k] = now(); if (d.k === 'iv') st.chk.damar = 'ok'; log(ACTS.find((x) => x[0] === d.k)[1]); save(); return paint(); }
     case 'editt': modal = 'time'; edit = 0; return paint();
     case 'tstep': edit = Math.max(-Math.floor((now() - st.t0) / 1000), edit + +d.v); return tick();

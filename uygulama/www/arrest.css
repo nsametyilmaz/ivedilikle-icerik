@@ -171,3 +171,8 @@ body.arrest-on { overflow: hidden; }
 .ar-cbtn.po button.n { flex: 1 1 60%; background: #6B7280; border-color: #6B7280; color: #F8F0EC; }
 .ar-cbtn.po button.later { flex: 1 1 30%; }
 .ar-coach.done .ar-cq { color: #0F6B31; }
+
+.ar-rgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 6px 0 10px; }
+.ar-rgrid button { min-height: 70px; border-radius: 16px; border: 2px solid #F7B8B1; background: #F8F0EC; color: #2A0F10; font-weight: 800 !important; font-size: 20px !important; padding: 4px 6px; }
+.ar-rgrid button.sh { background: #E10600; border-color: #E10600; color: #F8F0EC; }
+.ar-rgrid button.pl { border-color: #9BD3AE; background: #E6F2EA; color: #0F6B31; }
