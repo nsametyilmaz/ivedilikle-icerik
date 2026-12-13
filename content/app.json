@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "1.9.2",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.2.apk",
- "notes": "Arrest koçu yeni görünümde: beyaz, gölgeli kartlar; durum üstteki ince kırmızı/yeşil çizgiden okunur. Sonlandır düğmesi artık ekrana sığıyor (ROSC düğmesinin altında). Yeşil tonlar yumuşatıldı."
+ "versionCode": 17,
+ "versionName": "1.9.3",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.3.apk",
+ "notes": "Arrest koçu: her nabız YOK kontrolünde ve yeniden arrestte ritim soruluyor. VF veya nabızsız VT seçilince \"Şok verildi mi?\" çıkıyor; \"Şok verildi\" şok sayacını artırıyor, \"Verilmedi\" olay kaydına yazılıyor."
 }
