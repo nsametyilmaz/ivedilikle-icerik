@@ -230,6 +230,16 @@ function taptazeStrip() {
       '<div class="small muted">' + (it.date > today ? '<b class="soon">YAKINDA</b> ' : k < 3 ? '<b class="fresh">YENİ</b> ' : '') + esc(it.date) + ' · ' + esc(it.source || '') + '</div>' +
       '<div class="st">' + esc(it.title) + '</div>' + (it.summary ? '<div class="small ss">' + rich(it.summary, '') + '</div>' : '') + '</div>').join('') + '</div>';
 }
+// Ana sayfa "Galeriden" şeridi: her gün değişen 8 görsel, dokununca tam ekran (oradan konuya geçilir)
+function galleryStrip() {
+  const imgs = S.allImgs || []; if (!imgs.length) return '';
+  G = []; // ana sayfada büyütülen tek grup bu şerit
+  const day = dayNo(), pick = [];
+  for (let k = 0; k < 8 && k < imgs.length; k++) pick.push(imgs[(day * 61 + k * 97) % imgs.length]);
+  return '<div class="sech"><span>Galeriden</span><i></i><button class="btn ghost" data-act="galeri">Tümü ›</button></div><div class="strip gst">' +
+    pick.map((x) => { const n = G.length; G.push({ b: x.b, go: { id: x.m.id, page: x.page, block: x.bi }, topic: x.m.title });
+      return '<div class="gth" data-zoom="' + n + '"><img loading="lazy" src="' + esc(imgSrc(x.b)) + '" alt=""><div>' + esc(x.b.title || x.m.title) + '</div></div>'; }).join('') + '</div>';
+}
 function vHome() {
   const idx = S.index;
   let h = homeHeader();
@@ -256,6 +266,7 @@ function vHome() {
   h += taptazeStrip();
   h += '<div id="chgbox">' + (S.changes ? changeCard() : '') + '</div>';
   h += interestingCard();
+  h += '<div id="galbox">' + galleryStrip() + '</div>';
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
 }
@@ -813,7 +824,7 @@ function render(fresh) {
     q.addEventListener('input', () => { S.gq = q.value; renderGallery(); });
   }
   if (c.v === 'home' && !S.changes) setTimeout(() => { allChanges(); const el = $('#chgbox'); if (el) el.innerHTML = changeCard(); }, 250);
-  if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; }, 400);
+  if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; const gb = $('#galbox'); if (gb) gb.innerHTML = galleryStrip(); }, 400);
   if (c.v === 'search') {
     renderResults();
     const q = $('#q'); if (fresh) setTimeout(() => q.focus(), 50);

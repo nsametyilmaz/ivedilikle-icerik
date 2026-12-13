@@ -336,3 +336,8 @@ body.gece { --brand: #FF2D45; }
 .icon.bell { position: relative; }
 .icon.bell .badge { position: absolute; top: 4px; right: 2px; background: var(--high); color: #fff; font-size: .65rem; min-width: 18px; height: 18px; border-radius: 9px; display: grid; place-items: center; padding: 0 4px; font-weight: 600; }
 .hchg .chg { margin: 8px 0 10px; }
+
+/* Ana sayfa "Galeriden" şeridi */
+.gst .gth { flex: 0 0 42%; scroll-snap-align: start; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: zoom-in; font-size: .76rem; line-height: 1.3; }
+.gth img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: #14181C; }
+.gth div { padding: 6px 8px 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
