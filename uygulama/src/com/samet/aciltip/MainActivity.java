@@ -26,6 +26,8 @@ public class MainActivity extends Activity {
     private Content content;
     private boolean pageReady = false;
     private Intent pendingIntent;
+    private android.speech.tts.TextToSpeech tts; // Arrest koçu sesli uyarı (ilk kullanımda açılır)
+    private boolean ttsReady = false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -153,6 +155,22 @@ public class MainActivity extends Activity {
             try { android.os.Vibrator v = (android.os.Vibrator) getSystemService(VIBRATOR_SERVICE); if (v == null) return;
                 if (Build.VERSION.SDK_INT >= 26) v.vibrate(android.os.VibrationEffect.createOneShot(ms, android.os.VibrationEffect.DEFAULT_AMPLITUDE)); else v.vibrate(ms); } catch (Exception ignored) { }
         }
+        @JavascriptInterface public void speak(String text) {
+            runOnUiThread(() -> {
+                if (tts == null) {
+                    tts = new android.speech.tts.TextToSpeech(MainActivity.this, st -> {
+                        ttsReady = st == android.speech.tts.TextToSpeech.SUCCESS;
+                        if (ttsReady) { tts.setLanguage(new java.util.Locale("tr", "TR")); tts.speak(text, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "ar"); }
+                    });
+                } else if (ttsReady) tts.speak(text, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "ar");
+            });
+        }
+        @JavascriptInterface public void shareText(String text) {
+            runOnUiThread(() -> {
+                Intent i = new Intent(Intent.ACTION_SEND); i.setType("text/plain"); i.putExtra(Intent.EXTRA_TEXT, text);
+                startActivity(Intent.createChooser(i, "Dökümü paylaş"));
+            });
+        }
         @JavascriptInterface public String version() { return Config.VERSION_NAME; }
         @JavascriptInterface public void openUrl(String url) { openExternal(url); }
         @JavascriptInterface public void setBars(String color, boolean darkTheme) {
@@ -200,5 +218,11 @@ public class MainActivity extends Activity {
                 js("window.App && App.onSync(" + r.toString() + ")");
             }).start();
         }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (tts != null) tts.shutdown();
+        super.onDestroy();
     }
 }
