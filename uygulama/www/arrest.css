@@ -161,3 +161,13 @@ body.arrest-on { overflow: hidden; }
 .ar-phase.rosc b { color: #0F6B31; }
 .ar-phase span { flex: 1; font-family: "Roboto Mono", ui-monospace, monospace; }
 .ar-phase em { font-style: normal; font-weight: 800; font-family: "Roboto Mono", ui-monospace, monospace; }
+
+.ar-ctabs { display: flex; gap: 6px; margin: 8px 0 6px; }
+.ar-ctabs button { flex: 1; height: 44px; border-radius: 12px; border: 2px solid #F7B8B1; background: #F8F0EC; color: #8A2A26; font-weight: 800 !important; font-size: 17px !important; }
+.ar-ctabs button span { font-weight: 600; opacity: .8; }
+.ar-ctabs button.on { background: #2A0F10; border-color: #2A0F10; color: #F8F0EC; }
+.ar-cbtn.po { flex-wrap: wrap; }
+.ar-cbtn.po button { flex: 1 1 28%; }
+.ar-cbtn.po button.n { flex: 1 1 60%; background: #6B7280; border-color: #6B7280; color: #F8F0EC; }
+.ar-cbtn.po button.later { flex: 1 1 30%; }
+.ar-coach.done .ar-cq { color: #0F6B31; }

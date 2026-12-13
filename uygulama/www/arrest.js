@@ -38,6 +38,17 @@ const COACH = [
   ['h:te', 'Pulmoner emboli olabilir mi?', 'Sağ ventrikül geniş mi, DVT bulgusu?'],
   ['h:koroner', 'Koroner tromboz olabilir mi?', 'Arrest öncesi göğüs ağrısı, EKG'],
 ];
+// POCUS koç kartları: PO anahtarlarıyla aynı
+const COACH_PO = [
+  ['p:aktivite', 'Kardiyak aktivite var mı?', 'Subksifoid ya da parasternal, nabız kontrolünde en çok 10 sn'],
+  ['p:tamponad', 'Perikardiyal sıvı ya da tamponad var mı?', 'Sağ ventrikül diyastolik kollapsı?'],
+  ['p:sagv', 'Sağ ventrikül geniş mi?', 'Sağ ventrikül sol ventrikülden büyükse pulmoner emboli?'],
+  ['p:ptx', 'Pnömotoraks var mı?', 'Akciğer kayması yok, M-modda barkod'],
+  ['p:morrison', 'Morrison poşunda sıvı var mı?', 'Sağ üst kadran'],
+  ['p:splenorenal', 'Dalak çevresinde sıvı var mı?', 'Sol üst kadran'],
+  ['p:pelvis', 'Pelviste sıvı var mı?', 'Mesane arkası'],
+  ['p:aort', 'Abdominal aort anevrizması var mı?', 'Çap 3 cm ve üstü'],
+];
 const RHY = [['vf', 'VF / nVT', 1], ['pea', 'PEA', 0], ['asistoli', 'Asistoli', 0]];
 const ACTS = [['iv', 'İV / İO yol'], ['havayolu', 'İleri havayolu'], ['etco2', 'EtCO₂ takıldı'], ['mekanik', 'Mekanik KPR']];
 const AA = { amio: { name: 'Amiodaron', d1: '300 mg', d2: '150 mg', say: ['Amiodaron üç yüz miligram', 'Amiodaron yüz elli miligram'] }, lido: { name: 'Lidokain', d1: '1 mg/kg', d2: '0,5 mg/kg', say: ['Lidokain bir miligram kilogram', 'Lidokain yarım miligram kilogram'] } };
@@ -144,6 +155,7 @@ function tickAuto() {
 }
 function answer(k, v) {
   if (k.startsWith('h:')) { setH(k.slice(2), v); return; }
+  if (k.startsWith('p:')) { if (st.po[k.slice(2)] !== v) setPo(k.slice(2), v); return; }
   if (v === 'skip') { st.skip.push(k); log(COACH.find((x) => x[0] === k)[1] + ' → henüz değil'); return; }
   st.chk[k] = v;
   if (k === 'havayolu') { log('Havayolu kontrolü: ' + (v === 'ok' ? 'tamam' : 'SORUN VAR')); if (v === 'sorun') setH('hipoksi', 'var'); }
@@ -157,9 +169,10 @@ function setPo(k, v) {
   if (p[3] && v === 'var') setH(p[3], 'var', 'POCUS');
   if (p[3] && p[4] && v === 'yok' && !st.h[p[3]]) setH(p[3], 'yok', 'POCUS');
 }
-function coachNext() {
-  const open = COACH.filter(([k]) => (k.startsWith('h:') ? !st.h[k.slice(2)] : !st.chk[k]));
-  return { q: open.find(([k]) => !st.skip.includes(k)), left: open.length };
+function coachNext(tab) {
+  const list = tab === 'po' ? COACH_PO : COACH;
+  const open = list.filter(([k]) => (k.startsWith('h:') ? !st.h[k.slice(2)] : k.startsWith('p:') ? !st.po[k.slice(2)] : !st.chk[k]));
+  return { q: open.find(([k]) => !st.skip.includes(k)), left: open.length, n: list.length };
 }
 function finish(outcome) {
   const t = now();
@@ -205,17 +218,18 @@ function runHtml() {
   if (st.rosc) b += '<section class="ar-card ar-post"><h3>ROSC sonrası</h3><ul>' +
     ['SpO₂ %94–98', 'EtCO₂ 35–45 mmHg', 'Sistolik KB > 100, OAB > 65', '12 derivasyonlu EKG', 'Glukoz, kan gazı, K⁺', 'Ateşi önle', 'Nedeni ara: 5H 5T']
       .map((x) => '<li>' + x + '</li>').join('') + '</ul></section>';
-  // koç
-  const cn = coachNext();
+  // koç: iki sekme (5H 5T · POCUS)
+  const tab = st.ctab || 'h', cn = coachNext(tab), ch = coachNext('h'), cp = coachNext('po');
+  const tabs = '<div class="ar-ctabs">' + [['h', '5H 5T', ch], ['po', 'POCUS', cp]].map(([v, l, x]) => '<button data-ar="ctab" data-v="' + v + '" class="' + (tab === v ? 'on' : '') + '">' + l + ' <span>' + (x.n - x.left) + '/' + x.n + '</span></button>').join('') + '</div>';
   if (cn.q) {
-    const [k, q, sub, opts] = cn.q, ht = k.startsWith('h:');
-    b += '<section class="ar-coach" id="ar-coach"><div class="ar-ck">KOÇ SORUYOR <span>' + (COACH.length - cn.left + 1) + ' / ' + COACH.length + '</span></div>' +
-      '<div class="ar-cq">' + esc(q) + '</div><div class="ar-csub">' + esc(sub) + '</div><div class="ar-cbtn">' +
-      (opts || [['Var', 'var', 'r'], ['Yok', 'yok', 'g']]).map(([l, v, c]) => '<button data-ar="coach" data-k="' + k + '" data-v="' + v + '" class="' + c + '">' + l + '</button>').join('') +
-      (ht || !opts ? '<button data-ar="coach" data-k="' + k + '" data-v="later" class="later">Sonra sor</button>' : '') + '</div></section>';
-  } else if (cn.left) {
-    b += '<section class="ar-coach done"><div class="ar-cq">Bu tur için soru kalmadı</div><div class="ar-csub">Ertelenen ' + cn.left + ' soru yeni turda tekrar gelecek.</div></section>';
-  } else b += '<section class="ar-coach done"><div class="ar-cq">✓ Tüm kontroller yapıldı</div></section>';
+    const [k, q, sub, opts] = cn.q, po = k.startsWith('p:');
+    const bt = opts || (po ? [['Var', 'var', 'r'], ['Yok', 'yok', 'g'], ['Değerlendirilmedi', 'yd', 'n']] : [['Var', 'var', 'r'], ['Yok', 'yok', 'g']]);
+    b += '<section class="ar-coach" id="ar-coach"><div class="ar-ck">KOÇ SORUYOR</div>' + tabs +
+      '<div class="ar-cq">' + esc(q) + '</div><div class="ar-csub">' + esc(sub) + '</div><div class="ar-cbtn' + (po ? ' po' : '') + '">' +
+      bt.map(([l, v, c]) => '<button data-ar="coach" data-k="' + k + '" data-v="' + v + '" class="' + c + '">' + l + '</button>').join('') +
+      (!opts ? '<button data-ar="coach" data-k="' + k + '" data-v="later" class="later">Sonra sor</button>' : '') + '</div></section>';
+  } else b += '<section class="ar-coach done" id="ar-coach"><div class="ar-ck">KOÇ SORUYOR</div>' + tabs + '<div class="ar-cq">' +
+    (cn.left ? 'Bu tur için soru kalmadı</div><div class="ar-csub">Ertelenen ' + cn.left + ' soru yeni turda tekrar gelecek.</div>' : '✓ ' + (tab === 'po' ? 'POCUS' : '5H 5T') + ' tamam</div>') + '</section>';
   // 5H 5T
   const marked = Object.keys(st.h).length, varH = HT.filter(([k]) => st.h[k] === 'var').map(([, l]) => l);
   const row = ([k, l]) => '<div class="ar-h ' + (st.h[k] || '') + '"><b>' + l + '</b>' + seg('h', k, st.h[k], [['Var', 'var', 'var'], ['Yok', 'yok', 'yok']]) + '</div>';
@@ -332,7 +346,7 @@ function tick() {
   if (pre && alarm.pre !== st.round) { alarm.pre = st.round; beep(1, 660); buzz(150); say('On beş saniye sonra nabız kontrolü. Şarj et.'); }
   if (due && alarm.due !== st.round) { alarm.due = st.round; beep(3, 988); buzz(800); say('Nabız kontrolü. Tur ' + st.round + ' bitti.'); }
   if (!st.rosc && c >= COACH_AT && c < CYCLE - PRE && alarm.coach !== st.round) {
-    alarm.coach = st.round; const q = coachNext().q;
+    alarm.coach = st.round; const q = coachNext(st.ctab || 'h').q;
     if (q) { const box = $('#ar-coach'); if (box) { box.classList.remove('ping'); void box.offsetWidth; box.classList.add('ping'); } say(q[1]); }
   }
 }
@@ -363,6 +377,7 @@ document.addEventListener('click', (ev) => {
     case 'pulse': if (b.disabled) return; return pulse(d.v === '1');
     case 'rearrest': return rearrest();
     case 'rosc': return rosc();
+    case 'ctab': st.ctab = d.v; save(); return paint();
     case 'coach': if (d.v === 'later') { st.skip.push(d.k); } else answer(d.k, d.v); save(); return paint();
     case 'h': setH(d.k, st.h[d.k] === d.v ? null : d.v); save(); return paint();
     case 'po': setPo(d.k, d.v); save(); return paint();
