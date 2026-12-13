@@ -2,19 +2,606 @@
  "id": "status-epileptikus",
  "title": "Status epileptikus",
  "chapter": "noroloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-13",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AES 2016 + ESETT + ACEP",
+ "mainGuideline": "ILAE 2015 tanımı + AES 2016 / NCS 2012 kılavuzları + ESETT",
  "summary": [
-  "Konvülzif status: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler.",
-  "5. dakikada benzodiazepin: midazolam 10 mg IM (≥ 40 kg) veya lorazepam 0,1 mg/kg IV (en çok 4 mg) veya diazepam 0,15-0,2 mg/kg IV (en çok 10 mg).",
-  "Benzodiazepin dozunu düşük tutma; yetersiz doz en sık hatadır. Bir kez tekrarlanabilir.",
-  "20. dakikada ikinci basamak: levetirasetam 60 mg/kg (en çok 4500 mg), fosfenitoin 20 mg FE/kg veya valproat 40 mg/kg; üçü eşit etkili (ESETT).",
-  "40. dakikada dirençli status: entübasyon ve anestezik infüzyon (midazolam, propofol, ketamin), EEG."
+  "Konvülzif status: 5 dakikayı geçen nöbet ya da arada bilinç düzelmeden tekrarlayan nöbetler. Tanı kliniktir; tedavi için EEG veya BT bekleme.",
+  "Destek ve ilaç aynı anda: ABC, monitör, iki damar yolu, parmak ucu glukoz. Damar yolu için benzodiazepini geciktirme.",
+  "Birinci basamak benzodiazepin, tam dozda: lorazepam 0,1 mg/kg IV (2 mg/dk; ya da 4 mg) veya diazepam 0,15 mg/kg IV (en çok 10 mg). Damar yolu yoksa midazolam 10 mg IM, burun içi veya bukkal (> 40 kg).",
+  "Nöbet dursa da ardından uzun etkili ilaç yükle: levetirasetam 60 mg/kg (en çok 4500 mg), fosfenitoin 20 mg FE/kg (fenitoin 20 mg/kg) veya valproat 40 mg/kg (en çok 3000 mg). ESETT: üçü eşit (~%45-47).",
+  "İki uygun ilaca rağmen süren nöbet = dirençli status (süre değil yanıt tanımlar). Entübasyon, midazolam (önerilen ilk seçim), propofol veya pentobarbital infüzyonu, sürekli EEG, yoğun bakım.",
+  "Konvülziyon bittikten 10-20 dakika sonra uyanmıyorsa nonkonvülzif statusu dışlamak için EEG; flumazenil verme."
  ],
  "sections": [
+  {
+   "key": "tanim",
+   "title": "Tanım ve sınıflama",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "t1 = tedaviye başlanacak an: jeneralize konvülzif statusta 5 dakika.",
+      "t2 = kalıcı nöron hasarı riskinin başladığı an: jeneralize konvülzif statusta 30 dakika.",
+      "Eski '30 dakika' tanımı terk edildi: birkaç dakikayı geçen konvülziyon kendiliğinden durmaya meyilli değildir ve geçtikçe ilaca direnç artar."
+     ],
+     "refs": [
+      "ilae15",
+      "utdsedx"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Status tipi",
+      "t1 (tedaviye başla)",
+      "t2 (kalıcı hasar riski)"
+     ],
+     "rows": [
+      [
+       "Jeneralize tonik-klonik (konvülzif)",
+       "5 dakika",
+       "30 dakika"
+      ],
+      [
+       "Bilinç bozukluğuyla giden fokal",
+       "10 dakika",
+       "> 60 dakika"
+      ],
+      [
+       "Absans",
+       "10-15 dakika",
+       "Veri yok"
+      ],
+      [
+       "Fokal motor, miyoklonik, tonik",
+       "Belirlenmedi",
+       "Belirlenmedi"
+      ]
+     ],
+     "refs": [
+      "ilae15",
+      "utdsedx"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Elektrografik status",
+     "items": [
+      "EEG'de kesintisiz ≥ 10 dakika süren nöbet ya da 60 dakikalık kaydın ≥ %20'sini kaplayan nöbet aktivitesi.",
+      "Yoğun bakımda bilinci bozuk hastada en sık konulan status tanısı budur: klinik olarak görünmez."
+     ],
+     "refs": [
+      "acns21",
+      "utdsedx"
+     ],
+     "tone": "mor",
+     "tag": "EEG ile konur"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Dirençli status (RSE)",
+     "items": [
+      "Uygun seçilmiş ve yeterli dozda verilmiş iki ilaca (genellikle IV benzodiazepin + bir uzun etkili antinöbet ilacı) rağmen süren status.",
+      "Süreyle değil tedaviye yanıtsızlıkla tanımlanır. Statusların yaklaşık beşte biri ile dörtte biri dirençli olur."
+     ],
+     "refs": [
+      "utdrse"
+     ],
+     "tone": "turuncu",
+     "tag": "Süre değil yanıt"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Süper dirençli status (SRSE)",
+     "items": [
+      "Anestezik düzeyde sedatif infüzyonun (midazolam, propofol, pentobarbital) 24. saatinde süren ya da ilaç azaltılırken geri dönen status."
+     ],
+     "refs": [
+      "utdrse"
+     ],
+     "tone": "kirmizi"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "NORSE ve FIRES",
+     "items": [
+      "NORSE (yeni başlangıçlı dirençli status): daha önce epilepsisi olmayan kişide, ilk 72 saatte belirgin yapısal, toksik veya metabolik neden bulunamayan dirençli status. Bir tanı değil, bir klinik tablodur.",
+      "FIRES: NORSE'un alt grubu; status başlamadan 2 hafta ile 24 saat önce ateşli enfeksiyon öyküsü. Çocukta daha sık.",
+      "Olguların yaklaşık yarısında sonradan neden bulunur; en sık otoimmün veya paraneoplastik ensefalit (NMDA reseptör, LGI1)."
+     ],
+     "refs": [
+      "norse18",
+      "utdrse"
+     ],
+     "tone": "mavi",
+     "tag": "Nedeni bulunamayan"
+    },
+    {
+     "type": "fold",
+     "title": "ILAE sınıflaması: önce motor bulguya bak",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ILAE 2015 sınıflamasının ilk sorusu: belirgin motor bulgu var mı? Sınıflama önemlidir; çünkü statusun tipi morbiditeyi ve dolayısıyla tedavinin ne kadar agresif olacağını belirler.",
+       "refs": [
+        "ilae15",
+        "utdsedx"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Belirgin motor bulgu var",
+        "Belirgin motor bulgu yok (nonkonvülzif)"
+       ],
+       "rows": [
+        [
+         "Jeneralize konvülzif (primer jeneralize veya fokalden bilateral tonik-klonik)",
+         "Komada nonkonvülzif status (subtle status dahil)"
+        ],
+        [
+         "Fokal motor (Jackson yürüyüşü, epilepsia parsiyalis kontinua dahil)",
+         "Komasız: absans, bilinç bozukluğuyla giden fokal, bilinç korunmuş fokal (aura kontinua)"
+        ],
+        [
+         "Miyoklonik (koma ile veya komasız)",
+         ""
+        ],
+        [
+         "Tonik, hiperkinetik",
+         ""
+        ]
+       ],
+       "refs": [
+        "ilae15"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Nedenler ve epidemiyoloji",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Erişkinde statusların yaklaşık yarısı akut semptomatiktir (son 1-2 haftada başlayan bir neden). Sonra eski beyin hasarı ve bilinen epilepsi hastasında düşük ilaç düzeyi gelir. Yaşlıda en sık neden inmedir.",
+     "refs": [
+      "utdsedx"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Grup",
+      "Örnekler"
+     ],
+     "rows": [
+      [
+       "Akut yapısal beyin hasarı",
+       "İnme (en sık, özellikle yaşlıda), kafa travması, SAK, anoksi-hipoksi, tümör"
+      ],
+      [
+       "SSS enfeksiyonu",
+       "Ensefalit, menenjit, apse"
+      ],
+      [
+       "Eski yapısal hasar",
+       "Eski travma veya cerrahi, perinatal iskemi, kortikal malformasyon, AVM, düşük dereceli tümör"
+      ],
+      [
+       "İlaç uyumsuzluğu",
+       "Antinöbet ilacını bırakma, doz atlama, ilaç değişikliği"
+      ],
+      [
+       "Yoksunluk",
+       "Alkol, benzodiazepin, barbitürat ve diğer sedatifler"
+      ],
+      [
+       "Metabolik ve sistemik",
+       "Hipoglisemi, hiponatremi, hipokalsemi, hipomagnezemi, hiperglisemi, üremi, hepatik ensefalopati, sepsis"
+      ],
+      [
+       "Eşiği düşüren ilaçlar",
+       "Teofilin, karbapenem (imipenem), yüksek doz penisilin G, sefepim, kinolon, metronidazol, izoniazid, TCA, bupropiyon, lityum, klozapin, flumazenil, siklosporin, lidokain, bupivakain; daha az fenotiyazinler"
+      ],
+      [
+       "Otoimmün ve inflamatuvar",
+       "NMDA reseptör, LGI1, AMPA, GABA-B antikorları (bazen paraneoplastik); MS, erişkin Rasmussen, lupus vasküliti"
+      ],
+      [
+       "Gebelik",
+       "Eklampsi: 20. haftadan sonra veya lohusalıkta (muayenede gebe uterus ipucudur)"
+      ]
+     ],
+     "refs": [
+      "utdsedx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Dirençli statusun nedenleri (uluslararası kayıt, 776 hasta)",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Neden",
+        "Oran"
+       ],
+       "rows": [
+        [
+         "Kriptojenik (bulunamadı)",
+         "%26"
+        ],
+        [
+         "Enfeksiyon (ensefalit, menenjit)",
+         "%20"
+        ],
+        [
+         "Vasküler (inme dahil)",
+         "%15"
+        ],
+        [
+         "Anoksik",
+         "%11"
+        ],
+        [
+         "Antinöbet ilacının azaltılması veya kesilmesi",
+         "%7"
+        ],
+        [
+         "Beyin tümörü",
+         "%6"
+        ],
+        [
+         "Travma",
+         "%6"
+        ]
+       ],
+       "refs": [
+        "utdrse"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Otoimmün ve paraneoplastik nedenler tüm konvülzif statusların %2-6'sını oluşturur; oran dirençli statusta yükselir ve bu hastalar çoğunlukla immünoterapiye yanıt verir.",
+       "refs": [
+        "utdrse",
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Ne sıklıkta?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Görülme sıklığı U şeklinde: 1 yaş altında ve 60 yaş üstünde yüksek.",
+        "Epilepsili erişkinlerin %10'una kadarı, çocukların %20'sine kadarı hayatı boyunca en az bir kez status geçirir.",
+        "5 dakika tanımıyla erişkinde konvülzif status yılda 100.000'de yaklaşık 16 (anoksi hariç). Eski 30 dakika tanımı vakaların bir kısmını kaçırıyordu."
+       ],
+       "refs": [
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "klinik",
+   "title": "Klinik, ayırıcı tanı ve EEG",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Jeneralize konvülzif status: bilinç her zaman kapalı; önce iki taraflı tonik kasılma (fark edilmeyebilir), sonra ritmik ve çoğunlukla simetrik klonik atımlar, giderek yavaşlar. Ardından horlamalı derin solunum ve yanıtsızlık, dakikalar içinde yavaş düzelme.",
+      "Fokal başlangıç ipuçları: aura, asimetrik motor bulgu, göz veya baş deviasyonu, nöbet sonrası tek taraflı güçsüzlük (Todd). Erişkindeki jeneralize statusların çoğunda fokal başlangıç ya da fokal lezyon kanıtı vardır.",
+      "Fokal başlangıçta mutlaka yapısal neden ara. Primer jeneralize epilepside (ör. JME) fenitoin, karbamazepin, okskarbazepin gibi sodyum kanal blokerleri nöbeti kötüleştirebilir.",
+      "Muayenede kafa travması, ense sertliği, anizokori, sepsis bulgusu, gebe uterus ara."
+     ],
+     "refs": [
+      "utdsedx",
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Ayırıcı tanı: status olmayan şey",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Ayırt ettiren"
+       ],
+       "rows": [
+        [
+         "Fonksiyonel (psikojenik) nöbet",
+         "Seyirci varken artar; olay sırasında gözler kapalı ve açılmaya direnir; hareketler dalgalanır, yön ve bölge değiştirir, durup başlar; süre tipik epileptik nöbetten uzun. Tek bulgu tanı koydurmaz; kesin tanı video-EEG ile"
+        ],
+        [
+         "Ensefalopati (hiperkapni, metabolik, ilaç)",
+         "Düzensiz miyoklonus, asteriksis, uyarılabilir klonus, titreme; EEG'de yavaş ve dağınık zemin, epileptiform deşarj yok"
+        ],
+        [
+         "Hareket bozukluğu (tremor, distoni)",
+         "Genellikle bilinç korunur; fokal motor statusu taklit eder"
+        ],
+        [
+         "Paroksismal sempatik hiperaktivite",
+         "Beyin hasarı sonrası taşikardi, ateş, terleme ile birlikte postür ve titreme"
+        ],
+        [
+         "Baziler arter iskemisi",
+         "Nöbet benzeri hareketlere göz bulguları eşlik eder (nistagmus, dikey bakış kısıtlılığı, oküler bobbing, miyozis veya tek taraflı midriyazis); MR ile doğrula"
+        ],
+        [
+         "KİBAS veya beyin sapı basısında postür",
+         "Dekortike veya deserebre spazmlar: sürekli ve ritmik olmayan, ağrılı uyaranla artan hareket, EEG'de nöbet yok. İKK, ağır TBH, hepatik ödem, şant disfonksiyonu"
+        ]
+       ],
+       "refs": [
+        "utdsedx"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Fonksiyonel nöbeti status sanıp entübe etmek veya yüksek doz benzodiazepin vermek gerçek iatrojenik zarar yaratır.",
+        "Tersi de olur: bazı frontal lob nöbetleri çok gürültülü iki taraflı hareketlerle gider ve fonksiyonel sanılır; bazıları yüzey EEG'sinde hiç görünmez.",
+        "Aynı hastada hem epileptik hem fonksiyonel nöbet olabilir."
+       ],
+       "refs": [
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "EEG: ne zaman, neden?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Bariz konvülzif statusta tedavi için EEG bekleme.",
+        "Konvülziyon sonrası dakikalar içinde bilinç düzelmiyorsa: nöbet nonkonvülzif olarak sürüyor olabilir; EEG şart.",
+        "Bilinen epilepsi hastası beklendiği gibi hızla uyanıyorsa EEG gerekmeyebilir.",
+        "Kas gevşetici verilmiş hastada motor bulgu kaybolur, nöbet sürebilir: EEG olmadan 'nöbet durdu' denemez.",
+        "Tam EEG yoksa birkaç elektrotlu taşınabilir 'bant' EEG ve uzaktan yorum yardımcı olabilir; artefakt fazladır, yapay zekâ yorumunun güvenilirliği tartışmalıdır.",
+        "Lateralize periyodik deşarjlar (LPD) tek başına nöbet sayılmaz ama yakın nöbet riskini gösterir; evrim göstermeyen LPD'yi agresif tedavi etme."
+       ],
+       "refs": [
+        "utdsedx",
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "destek",
+   "title": "İlk dakikalar: destek ve tetkik",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Destek tedavisi ile ilaç tedavisi sırayla değil aynı anda yapılır.",
+      "Hedef üç: havayolu-solunum-dolaşım, nöbeti durdurmak, hayatı tehdit eden nedeni (travma, sepsis, menenjit-ensefalit, yapısal lezyon) bulup tedavi etmek."
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kısa öykü ve hızlı muayene",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yakınından: hastane öncesi verilen benzodiazepin ve dozu, bilinen epilepsi, kullandığı ilaçlar (son değişiklik, atlanan doz), daha önce status geçirdiyse neye yanıt verdiği.",
+        "Tetikleyici: ateş, akut hastalık, zehirlenme olasılığı, travma, yoğun alkol alımı veya alkolü bırakma.",
+        "Muayene: ABC, kafa travması, sepsis, anizokori, menenjit bulgusu; status tipini ve olası nedeni belirleyecek hızlı nörolojik muayene."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Havayolu ve entübasyon",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Pozisyon ve %100 oksijen. Çene kenetliyse oral havayolu hem hastanın ağzını hem senin parmağını yaralar: nazofaringeal havayolu tercih et.",
+        "Geçici apne veya hipoksemide kısa süre balon-maske yeterli olabilir."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "def",
+       "title": "Hızlı ardışık entübasyon endikasyonları",
+       "items": [
+        "Korunamayan havayolu",
+        "Apne veya yetersiz solunum",
+        "Hipoksemi",
+        "Acil görüntüleme için havayolu güvenliği (travma, baziler inme şüphesi)",
+        "Yaklaşık 10 dakikayı geçen status"
+       ],
+       "refs": [
+        "utdsetx"
+       ],
+       "tone": "kirmizi"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Seçim",
+        "Not"
+       ],
+       "rows": [
+        [
+         "İndüksiyon: propofol",
+         "Antinöbet etkisi var; deneyimliysen ilk seçim. Hipotansiyona dikkat"
+        ],
+        [
+         "Alternatif: etomidat veya midazolam",
+         "Etomidat nöbet riskini hafifçe artırır ama havayolunu güvenle almak öncelikli"
+        ],
+        [
+         "Kas gevşetici: süksinilkolin",
+         "Kısa etki (4-6 dk), nöbet kısa sürede yeniden görülür. Hiperkalemi riski, bradikardi, malign hipertermi öyküsünde verme"
+        ],
+        [
+         "Kas gevşetici: roküronyum",
+         "Bu yan etkiler yok ama 30-40 dk nöbeti maskeler; gerekirse sugammadeksle hızla geri döner"
+        ]
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pitfall",
+       "title": "⚠️ Yanıltır",
+       "items": [
+        "Kan gazına bakıp entübasyon kararı verme: metabolik ve solunumsal asidoz birlikte olduğu için solunum yetmezliği olduğundan ağır görünür. Kararı klinik verir.",
+        "Kas gevşetici nöbeti değil kasılmayı durdurur. Uzun etkili gevşetici verip EEG bağlamadıysan nöbetin durup durmadığını bilemezsin (ör. BT veya LP için ikinci doz verirken)."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Damar yolu ve dolaşım",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hemen iki periferik damar yolu. İlk 5 dakikada IV açılamıyorsa benzodiazepini IM, burun içi veya bukkal ver; damar yolu için bekleme.",
+        "IV gecikirse IO: tüm benzodiazepinler, fenitoin ve levetirasetam IO verilebilir (erişkinde IO verisi az).",
+        "Status, en azından erken dönemde, tek başına hipotansiyon yapmaz. Hipotansif hastada altta yatan sistemik, kardiyak, travmatik kanama veya sepsis ara. Benzodiazepin, barbitürat ve anestezikler de hipotansiyon yapar.",
+        "Şokta 500-1000 mL kristaloid bolus, yanıt yoksa vazopressör. Sepsis şüphesinde kültür ve geniş spektrumlu antibiyotik."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Tetkik ve hızlı düzeltmeler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Tetkik",
+        "Neden"
+       ],
+       "rows": [
+        [
+         "Parmak ucu glukoz",
+         "İlk dakikada; hipoglisemi tek başına status yapar"
+        ],
+        [
+         "Elektrolit, Ca, P, Mg",
+         "Ağır hiponatremi ve hipokalsemi ilaca dirençli status yapar"
+        ],
+        [
+         "Karaciğer testleri, tam kan",
+         "Neden, ilaç seçimi (valproat)"
+        ],
+        [
+         "Antinöbet ilaç düzeyi",
+         "Kullanıyorsa; düşük düzey sık neden"
+        ],
+        [
+         "İdrar ve kan toksikoloji",
+         "Zehirlenme ve yoksunluk"
+        ],
+        [
+         "Gebelik testi",
+         "Doğurganlık çağındaki kadında"
+        ],
+        [
+         "Kan gazı, laktat",
+         "Laktat yükselir; hipoperfüzyon veya enfeksiyon ipucu olabilir"
+        ],
+        [
+         "Kan kültürü",
+         "Enfeksiyon şüphesinde"
+        ],
+        [
+         "Troponin, piridoksin düzeyi (düşün)",
+         "Dirençli statusta kalp hasarı gözden kaçabilir; nedeni belirsiz statusta düşük piridoksin sık"
+        ]
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Hipoglisemi: tiamin 100 mg + %50 dekstroz 50 mL IV. Damar yolu yoksa glukagon IM veya %50 dekstroz IO.",
+        "Ağır hiponatremi veya hipokalsemi: zamanında düzelt; ilaçla durmaz.",
+        "Metabolik asidoz sıktır ve ağır görünebilir; nöbet durunca genellikle kendiliğinden düzelir, bikarbonat gerekmez.",
+        "İzoniazid: hasta veya ev halkı İNH kullanıyorsa, tüberkülozun sık olduğu bir bölgeden geldiyse ya da nöbet yeterli benzodiazepine yanıt vermiyorsa piridoksin ver (her dirençli statusta düşün)."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
   {
    "key": "akis",
    "title": "Zamana göre tedavi",
@@ -22,44 +609,102 @@
    "blocks": [
     {
      "type": "flow",
-     "title": "Konvülzif status",
+     "title": "Konvülzif status (erişkin)",
      "steps": [
       {
        "kind": "start",
-       "text": "0-5 dk: ABC, oksijen, monitör, damar yolu, glukoz"
+       "text": "0-5 dk: ABC, O2, monitör, iki damar yolu, glukoz; kısa öykü"
       },
       {
        "kind": "step",
-       "text": "Glukoz < 60 mg/dL: dekstroz (alkolik veya malnütrisyonda önce tiamin 200-500 mg)"
+       "text": "Glukoz < 60 mg/dL: tiamin 100 mg + %50 dekstroz 50 mL"
       },
       {
        "kind": "step",
-       "text": "5-20 dk: benzodiazepin (IV yoksa IM midazolam); 5 dakika sonra bir kez tekrar"
+       "text": "5 dk: benzodiazepin. IV varsa lorazepam 0,1 mg/kg (2 mg/dk) veya diazepam 0,15 mg/kg (en çok 10 mg). IV yoksa midazolam 10 mg IM, burun içi veya bukkal"
       },
       {
        "kind": "step",
-       "text": "20-40 dk: levetirasetam 60 mg/kg veya valproat 40 mg/kg veya fosfenitoin 20 mg FE/kg (10 dakikada)"
+       "text": "3-5 dk bekle, sürüyorsa benzodiazepini bir kez daha ver"
+      },
+      {
+       "kind": "step",
+       "text": "Nöbet dursa da dursun durmasın: levetirasetam 60 mg/kg (en çok 4500 mg) veya fosfenitoin 20 mg FE/kg veya valproat 40 mg/kg (en çok 3000 mg). İdeal: tüm bu adımlar 10-20 dakikada biter"
       },
       {
        "kind": "decision",
-       "text": "Nöbet sürüyor mu?",
-       "yes": "40 dk+: entübasyon, midazolam/propofol/ketamin infüzyonu, sürekli EEG, yoğun bakım",
-       "no": "Nedeni araştır ve tedavi et"
+       "text": "30. dakikada nöbet sürüyor mu?",
+       "yes": "Dirençli status: entübasyon, midazolam (veya propofol, pentobarbital) infüzyonu, nöroloji, sürekli EEG, yoğun bakım",
+       "no": "Nedeni araştır; 10-20 dk içinde uyanmıyorsa EEG"
       },
       {
        "kind": "end",
-       "text": "Bilinç açılmıyorsa nonkonvülzif status için EEG"
+       "text": "Nöbet durdu ama bilinç açılmıyor: nonkonvülzif status olabilir, EEG"
       }
      ],
      "refs": [
+      "utdsetx",
       "aes16",
-      "esett"
+      "ncs12"
      ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yol",
+      "Tercih edilen",
+      "Erişkin doz"
+     ],
+     "rows": [
+      [
+       "IV (damar yolu hazır)",
+       "Lorazepam",
+       "0,1 mg/kg, en çok 2 mg/dk (ya da sabit 4 mg); 3-5 dk sonra yineleyebilirsin. Kesin üst sınır yok: klinik yanıt ve KB belirler"
+      ],
+      [
+       "IV (lorazepam yoksa)",
+       "Diazepam",
+       "0,15 mg/kg, doz başına en çok 10 mg"
+      ],
+      [
+       "IM",
+       "Midazolam",
+       "> 40 kg: 10 mg; 13-40 kg: 5 mg"
+      ],
+      [
+       "Burun içi",
+       "Midazolam",
+       "10 mg (5 mg sprey her burun deliğine). Sprey yoksa 5 mg/mL ampulden atomizerle"
+      ],
+      [
+       "Bukkal",
+       "Midazolam",
+       "0,2 mg/kg, erişkinde 10 mg (gerekirse 15-20 mg iyi tolere edildi)"
+      ],
+      [
+       "Rektal",
+       "Diazepam",
+       "0,2 mg/kg, en çok 20 mg"
+      ],
+      [
+       "IV (Avrupa)",
+       "Klonazepam",
+       "0,015 mg/kg (erişkinde 1 mg), 5 dk sonra yinelenebilir"
+      ]
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Ülkemizde IV lorazepam ve fosfenitoin çoğu merkezde bulunmaz. Pratikte IV diazepam veya IV/IM midazolam, ikinci basamakta levetirasetam, valproat ya da fenitoin kullanılır. Kurum eczanenle kontrol et."
     },
     {
      "type": "calc",
      "id": "status",
-     "title": "Status ilaç dozları",
+     "title": "Status ilaç dozları (erişkin)",
      "mode": "formula",
      "inputs": [
       {
@@ -74,13 +719,13 @@
      ],
      "outputs": [
       {
-       "label": "Midazolam IM (≥ 40 kg: 10 mg; 13-40 kg: 5 mg)",
+       "label": "Midazolam IM / burun / bukkal (≥ 40 kg: 10 mg; 13-40 kg: 5 mg)",
        "expr": "kg >= 40 ? 10 : (kg >= 13 ? 5 : 0.2*kg)",
        "unit": "mg",
        "decimals": 1
       },
       {
-       "label": "Lorazepam IV (0,1 mg/kg, en çok 4 mg)",
+       "label": "Lorazepam IV (0,1 mg/kg; çoğu protokolde tek doz en çok 4 mg)",
        "expr": "min(0.1*kg, 4)",
        "unit": "mg",
        "decimals": 1
@@ -92,25 +737,900 @@
        "decimals": 1
       },
       {
-       "label": "Levetirasetam (60 mg/kg, en çok 4500 mg)",
+       "label": "Levetirasetam (60 mg/kg, en çok 4500 mg; 5-15 dk)",
        "expr": "min(60*kg, 4500)",
        "unit": "mg",
        "decimals": 0
       },
       {
-       "label": "Valproat (40 mg/kg, en çok 3000 mg)",
+       "label": "Fosfenitoin (20 mg FE/kg; ≤ 150 mg FE/dk)",
+       "expr": "20*kg",
+       "unit": "mg FE",
+       "decimals": 0
+      },
+      {
+       "label": "Fenitoin (20 mg/kg; ≤ 50 mg/dk)",
+       "expr": "20*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Fenitoin en kısa infüzyon süresi",
+       "expr": "20*kg/50",
+       "unit": "dakika",
+       "decimals": 0
+      },
+      {
+       "label": "Valproat (40 mg/kg, en çok 3000 mg; 10 mg/kg/dk)",
        "expr": "min(40*kg, 3000)",
        "unit": "mg",
        "decimals": 0
       },
       {
-       "label": "Fosfenitoin (20 mg FE/kg, en çok 1500 mg FE)",
-       "expr": "min(20*kg, 1500)",
-       "unit": "mg FE",
+       "label": "Fenobarbital (20 mg/kg; 30-50 mg/dk)",
+       "expr": "20*kg",
+       "unit": "mg",
        "decimals": 0
       }
      ],
-     "note": "13 kg altında midazolam IM 0,2 mg/kg [T]. Valproat gebelikte, karaciğer hastalığında ve mitokondriyal hastalıkta kaçınılır. Fenitoin hipotansiyon ve aritmi yapabilir."
+     "note": "13 kg altında midazolam 0,2 mg/kg [T]. Fenitoin/fosfenitoin ek doz: 10 dk sonra 5-10 mg/kg, toplam 30 mg/kg'a kadar. Lorazepamda 4 mg sabit doz da kabul edilir. Valproat gebelikte, karaciğer ve mitokondriyal hastalıkta verilmez."
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "En sık hata düşük doz benzodiazepin: 'yavaş yavaş 2'şer mg' statusu uzatır, dirençli statusa iter.",
+      "Fenitoini 'standart 1 gram' verme: 50 kg üstündeki hemen herkes için yetersizdir.",
+      "Benzodiazepinle nöbet durdu diye ikinci ilacı atlama: tek başına benzodiazepinle tekrar oranı kabul edilemez kadar yüksek. İstisna: lorazepamla duran ve nedeni kesin düzeltilmiş status (ör. ağır hipoglisemi)."
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Benzodiazepin kanıtları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Çalışma",
+        "Ne buldu?"
+       ],
+       "rows": [
+        [
+         "Hastane öncesi IV benzodiazepin, plasebo kontrollü (205 hasta)",
+         "Acile varışta nöbet durmuş: lorazepam %59, diazepam %43, plasebo %21. Solunum-dolaşım komplikasyonu benzodiazepinlerde daha az (%10'a %23): asıl tehlike nöbetin kendisi"
+        ],
+        [
+         "VA kooperatif çalışması (570 hasta)",
+         "Bariz konvülzif statusta 20 dakikada durdurma: lorazepam %65, fenobarbital %58, diazepam + fenitoin %56, fenitoin tek başına %44 (anlamlı fark yalnız lorazepam ile fenitoin arasında). İlk ilaç başarısızsa ikinci ilaçla yanıt yalnız %7; 'subtle' statusta başarı çok düşük"
+        ],
+        [
+         "RAMPART (hastane öncesi, 898 hasta)",
+         "Midazolam 10 mg IM, lorazepam 4 mg IV'den üstün: varışta nöbet kontrolü %73'e %63. İlaç IV daha hızlı etkiledi (1,6'ya 3,3 dk) ama IM ilaç çok daha erken verildi (1,2'ye 4,8 dk). Yan etkiler benzer"
+        ],
+        [
+         "SAMUKeppra (hastane öncesi, 107 hasta)",
+         "Klonazepama 2,5 g IV levetirasetam eklemek 15. dakikada nöbet durmasını artırmadı (%74'e %84)"
+        ],
+        [
+         "Gözlemsel (klonazepam - lorazepam)",
+         "Klonazepamla dirençli status daha az; ancak lorazepam grubunda düşük doz daha sıktı"
+        ]
+       ],
+       "refs": [
+        "phtse",
+        "va98",
+        "rampart",
+        "samukeppra",
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "İlaç",
+        "Farmakoloji",
+        "Pratik sonuç"
+       ],
+       "rows": [
+        [
+         "Lorazepam",
+         "Yağa daha az dağılır; antinöbet etkisi 4-12 saat; tepe etki ~2 dk",
+         "IV ilk tercih (oda ısısında kararsız, soğuk zincir ister)"
+        ],
+        [
+         "Diazepam",
+         "Çok lipofilik: 10-20 saniyede etki; yağa dağıldığı için etkisi < 20 dk; tek başına verilirse 2 saatte %50 tekrar",
+         "Mutlaka arkasından uzun etkili ilaç. Oda ısısında dayanıklı, acil setlerinde hazır"
+        ],
+        [
+         "Midazolam",
+         "Suda çözünür, IM iyi emilir; < 1 dk'da etki, SSS'de kısa yarı ömür; ambulans ısısında dayanıklı",
+         "Damar yolu yoksa ilk seçim; burun ve bukkal emilim IM'den hızlı"
+        ]
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "ikinci",
+   "title": "İkinci basamak: uzun etkili ilaç",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Levetirasetam, fosfenitoin/fenitoin ve valproat eşit etkili (ESETT); seçimi hasta özellikleri, yan etki, eldeki ilaç ve deneyim belirler.",
+      "Doz kiloya göre hesaplanır; eksik doz verme."
+     ],
+     "refs": [
+      "esett",
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Yükleme",
+      "Hız",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Levetirasetam",
+       "60 mg/kg, en çok 4500 mg",
+       "5-15 dk (4500 mg 5 dk'da güvenli bulundu)",
+       "Etkileşim yok, iyi tolere edilir; karaciğer yetmezliğinde ve zaten levetirasetam kullananda tercih. Böbrek yetmezliğinde idame azaltılır"
+      ],
+      [
+       "Fosfenitoin",
+       "20 mg FE/kg",
+       "100-150 mg FE/dk",
+       "Ön ilaç, 15 dk'da fenitoine döner: infüzyondan sonra en az 15 dk monitör. IM verilebilir ama statusta kullanma"
+      ],
+      [
+       "Fenitoin",
+       "20 mg/kg",
+       "≤ 50 mg/dk (yaşlı ve kalp hastasında daha yavaş)",
+       "Hipotansiyon, aritmi: EKG monitörü şart. Benzodiazepin ve glukozlu sıvıyla aynı hattan verme (çöker). Ekstravazasyon, mor eldiven sendromu"
+      ],
+      [
+       "Valproat",
+       "40 mg/kg, en çok 3000 mg",
+       "10 mg/kg/dk (tüm doz ~4 dk)",
+       "KB ve nabzı etkilemez, sedasyon yapmaz. Gebelik, karaciğer hastalığı, mitokondriyal hastalık, aktif kanama, yeni nöroşirürji: verme. Hiperamonyemik ensefalopati"
+      ],
+      [
+       "Lakozamid (alternatif)",
+       "200-400 mg",
+       "15 dk",
+       "PR uzaması, 2-3. derece AV blok: önce EKG. Bilinci korumak istediğinde iyi seçenek"
+      ],
+      [
+       "Fenobarbital (alternatif)",
+       "20 mg/kg",
+       "30-50 mg/dk (yaşlıda daha yavaş)",
+       "Çok etkili ama uzun sedasyon (yarı ömür 87-100 sa), solunum depresyonu, hipotansiyon; benzodiazepin sonrası çoğu zaman entübasyon gerekir"
+      ]
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Hangisini seçeyim?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Seçim"
+       ],
+       "rows": [
+        [
+         "Fenitoin kullanıyor, düzeyi yakın zamanda terapötik",
+         "Valproat veya levetirasetam"
+        ],
+        [
+         "Valproat kullanıyor, düzeyi terapötik",
+         "Fenitoin/fosfenitoin veya levetirasetam"
+        ],
+        [
+         "Fenitoin veya valproat kullanıyor, düzeyi düşük sanılıyor",
+         "Aynı ilaçtan düzeyi tamamlayacak orantılı ek yükleme"
+        ],
+        [
+         "Levetirasetam kullanıyor, düzey bilinmiyor",
+         "Fenitoin veya valproat; ya da levetirasetamı yeniden yükle (kısa süreli yüksek düzey zararsız)"
+        ],
+        [
+         "Karaciğer yetmezliği",
+         "Levetirasetam"
+        ],
+        [
+         "Primer jeneralize epilepsi (JME vb.)",
+         "Valproat (sodyum kanal blokerlerinden kaçın)"
+        ],
+        [
+         "Fokal veya miyoklonik status, sedasyon istenmiyor",
+         "Valproat; lakozamid"
+        ],
+        [
+         "Kokain, lokal anestezik, teofilin, lindan nöbeti",
+         "Fenitoin verme: nöbeti kötüleştirebilir"
+        ],
+        [
+         "Gebe veya gebelik olasılığı",
+         "Valproattan kaçın; eklampside magnezyum"
+        ]
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "ESETT: üç ilaç yarışıyor",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Benzodiazepine dirençli konvülzif statuslu 384 çocuk ve erişkin; levetirasetam, fosfenitoin veya valproat. Yarar yokluğu nedeniyle erken durduruldu.",
+        "60. dakikada nöbetin durması + bilincin düzelmesi: levetirasetam %47, fosfenitoin %45, valproat %46.",
+        "Anlamlı olmayan farklar: fosfenitoinde biraz daha fazla hipotansiyon ve entübasyon, levetirasetamda biraz daha fazla ölüm.",
+        "Sınırlılıklar: körleme yaklaşık yarı hastada açıldı; hastaların ~%10'u aslında fonksiyonel nöbetti; doz 75 kg'da sınırlandı (ağır hastalar daha düşük mg/kg aldı); EEG doğrulaması yoktu."
+       ],
+       "refs": [
+        "esett",
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Önceki gözlemsel çalışmalar ve küçük RCT'ler de fenitoin, valproat ve levetirasetamın benzer olduğunu düşündürüyordu; ancak fenitoin verileri tutarsızdı. Levetirasetam etkileşimsizliği ve kolay idame geçişi nedeniyle giderek daha sık ilk ikinci basamak ilacı oluyor.",
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "İnatçı noktalar: fenitoin, fosfenitoin, valproat",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Fosfenitoin suda çözünür, propilen glikol içermez: damara daha az zarar, daha hızlı infüzyon. Hipotansiyon sıklığı yine de fenitoine benzer bulundu.",
+        "Fenitoinin hız ilişkili hipotansiyon ve aritmisi kısmen çözücüsü propilen glikolden; yan etki görürsen hızı düşür.",
+        "Valproat ile fenitoin birlikte verilirse proteinden birbirini ayırır: serbest fenitoin düzeyi belirgin artar.",
+        "Enzim indükleyici (karbamazepin, okskarbazepin, fenobarbital, fenitoin, topiramat) kullananda valproat idamesi daha yüksek doz veya sık aralık ister.",
+        "Valproatın karaciğer toksisitesi ve hiperamonyemik ensefalopatisi nöbet sonrası uyanmama ile karışır."
+       ],
+       "refs": [
+        "utdsetx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "direncli",
+   "title": "Dirençli ve süper dirençli status",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Benzodiazepin ve bir ikinci basamak ilaca rağmen 30. dakikada nöbet sürüyorsa infüzyon hazırlığına başla: entübasyon, mekanik ventilasyon, nöroloji konsültasyonu, sürekli EEG olan yoğun bakım.",
+      "İnfüzyon ilacı olarak önce midazolam önerilir (yüksek dozda daha güvenli); propofol ve pentobarbital makul alternatif.",
+      "İnfüzyon sırasında en az bir uzun etkili antinöbet ilacını yüksek terapötik düzeyde tut; yoksa azaltırken nöbet geri döner."
+     ],
+     "refs": [
+      "utdrse",
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Arter kateteri ile sürekli KB, sürekli SpO2; vazopressör yatak başında hazır.",
+      "Sürekli EEG mümkün olan en kısa sürede; yoğun bakıma geçiş gecikecekse acilde taşınabilir EEG.",
+      "Fokal motor dirençli status: daha sakin yaklaş. Entübe değilse anestezik infüzyondan önce en az iki sedasyon yapmayan IV ilaç dene."
+     ],
+     "refs": [
+      "utdrse"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Yükleme",
+      "İnfüzyon",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Midazolam (ilk seçim)",
+       "0,2 mg/kg, 2 mg/dk; 5 dk'da bir yinele (toplam en çok 2 mg/kg)",
+       "0,1 mg/kg/sa ile başla, gerekirse 2-3 mg/kg/sa'e kadar artır",
+       "Yüksek dozda hipotansiyon; taşifilaksi; günler içinde yarı ömrü uzar; birden kesilirse nöbet geri döner. 45-60 dk'da başarısızsa propofol veya pentobarbital"
+      ],
+      [
+       "Propofol",
+       "1-2 mg/kg 5 dk'da; nöbet durana kadar 0,5-2 mg/kg (toplam en çok 10 mg/kg)",
+       "20 µg/kg/dk (1,2 mg/kg/sa) ile başla; 5 dk'da bir 5-10 µg/kg/dk artır",
+       "Hipotansiyon (hipovolemik ve yaşlıda kötü tolere edilir). Propofol infüzyon sendromu: > 5 mg/kg/sa ve > 48 saatte risk. ~60 dk'da başarısızsa midazolam veya barbitürat"
+      ],
+      [
+       "Pentobarbital (bazı ülkelerde tiyopental)",
+       "5 mg/kg 10 dk'da (≤ 50 mg/dk); gerekirse 5 mg/kg daha",
+       "1 mg/kg/sa; 12 saatte bir 0,5-1 mg/kg/sa artırarak en çok 5 mg/kg/sa",
+       "Hipotansiyon sık, vazopressör gerekir; ~%30 pnömoni, ileus, karaciğer toksisitesi, immün baskı. Yarı ömür 15-60 sa: uzun sedasyon, muayene edemezsin. Nöbet kontrolü daha kalıcı"
+      ],
+      [
+       "Ketamin",
+       "2 mg/kg (optimal doz belirsiz)",
+       "1,5-10 mg/kg/sa, EEG'de nöbet bastırılana kadar",
+       "NMDA antagonisti: GABA ilaçlarının etkisini yitirdiği geç dönemde mantıklı. Kalbi baskılamaz, hipotansif hastada avantaj"
+      ]
+     ],
+     "refs": [
+      "utdrse"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "rse",
+     "title": "Dirençli status infüzyon dozları",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Midazolam yükleme (0,2 mg/kg)",
+       "expr": "0.2*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Midazolam başlangıç infüzyonu (0,1 mg/kg/sa)",
+       "expr": "0.1*kg",
+       "unit": "mg/sa",
+       "decimals": 1
+      },
+      {
+       "label": "Propofol yükleme (1-2 mg/kg; alt sınır)",
+       "expr": "1*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Propofol yükleme (üst sınır)",
+       "expr": "2*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Propofol başlangıç infüzyonu (20 µg/kg/dk)",
+       "expr": "1.2*kg",
+       "unit": "mg/sa",
+       "decimals": 0
+      },
+      {
+       "label": "Propofol PRIS eşiği (5 mg/kg/sa)",
+       "expr": "5*kg",
+       "unit": "mg/sa",
+       "decimals": 0
+      },
+      {
+       "label": "Pentobarbital yükleme (5 mg/kg)",
+       "expr": "5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Pentobarbital başlangıç infüzyonu (1 mg/kg/sa)",
+       "expr": "1*kg",
+       "unit": "mg/sa",
+       "decimals": 0
+      },
+      {
+       "label": "Ketamin yükleme (2 mg/kg)",
+       "expr": "2*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Kaynak: UpToDate dirençli status konusundaki doz şeması; kendi protokolünle karşılaştır [T]. Propofol %1 = 10 mg/mL: mg/sa ÷ 10 = mL/sa."
+    },
+    {
+     "type": "fold",
+     "title": "Hedef ne? Ne kadar sürdür?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hedef: klinik ve EEG'de nöbetin tamamen durması. Patlama-baskılanmanın (burst suppression) şart olduğu kanıtlanmadı; daha derin baskılama daha uzun sedasyon ve yoğun bakım demek.",
+        "2002 sistematik derlemesi (193 hasta): EEG zemini baskılanana kadar (çoğu pentobarbital) tedavi edilenlerde kırılma nöbeti daha az (%4'e %53), hipotansiyon daha fazla (%76'ya %29); mortalite iki grupta da %48, fark yok.",
+        "Pentobarbital çalışmalarının çoğu 1995 öncesi, aralıklı EEG ve derin baskılama hedefiyle; midazolam ve propofol çalışmaları sürekli EEG ve nöbet baskılama hedefiyle yapıldı: eşdeğer dozlar karşılaştırılmadı. Hiçbir ilaç mortaliteyi değiştirmedi.",
+        "Süre: klinik ve EEG'de 24 saat nöbetsizlik, sonra 12-24 saatte azaltarak kes. Propofolde etkili hızı 24 saat sürdür, saatte %5 azalt."
+       ],
+       "refs": [
+        "utdrse",
+        "rse02"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "def",
+       "title": "Kırılma (breakthrough) nöbeti",
+       "items": [
+        "EEG'de nöbetin geri dönmesi masum değildir: klinik nöbet ve statusun geri döneceğini haber verir. İnfüzyonu artır veya daha uzun sürdür, bir sonraki azaltmadan önce ek ilaç ya da daha yüksek düzey sağla.",
+        "Tek tük epileptiform deşarj ek tedavi gerektirmez.",
+        "Seyrek, kısa, fokal ve klinik karşılığı olmayan birkaç nöbete, yoğun bakım süresini uzatmamak için katlanmak gerekebilir."
+       ],
+       "refs": [
+        "utdrse"
+       ],
+       "tone": "turuncu"
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Diğer ilaçlar ve tedaviler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Seçenek",
+        "Not"
+       ],
+       "rows": [
+        [
+         "Topiramat (NG sonda, ≤ 1600 mg/gün)",
+         "Olgu serilerinde etkili; metabolik asidoz yapar, propofolle birlikte dikkat"
+        ],
+        [
+         "Klobazam (NG, 10-60 mg/gün)",
+         "Olguların yaklaşık yarısında nöbet durmasına katkı; uzun sedasyon"
+        ],
+        [
+         "Perampanel (oral)",
+         "AMPA antagonisti, farklı mekanizma; dirençli statusta yanıt ~%33-37"
+        ],
+        [
+         "Brivarasetam (IV 50-300 mg)",
+         "Geriye dönük 56 hastada %57 nöbet durması"
+        ],
+        [
+         "Senobamat",
+         "Statusta deneyim çok sınırlı"
+        ],
+        [
+         "İnhalasyon anestezikleri (izofluran, desfluran)",
+         "Bazı çok dirençli olgularda etkili; hipotansiyon ve kesince nüks sık"
+        ],
+        [
+         "Ketojenik diyet",
+         "Süper dirençli NORSE'da çocukta 1 hafta içinde başla, erişkine öner"
+        ],
+        [
+         "Vagus/TMS/EKT, cerrahi rezeksiyon",
+         "Olgu bildirimleri; net odak varsa cerrahi"
+        ],
+        [
+         "Terapötik hipotermi",
+         "HYBERNATUS RCT'sinde konvülzif statusa ek yarar yok"
+        ]
+       ],
+       "refs": [
+        "utdrse",
+        "hybernatus"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "NORSE ve immünoterapi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kapsamlı ilk değerlendirmede neden bulunamayan yeni başlangıçlı dirençli statusta otoimmün ensefaliti düşün: erken immünoterapi sonucu iyileştirebilir.",
+        "Statusun ilk 24-72 saatinde birinci basamak immünoterapi: IV metilprednizolon 20-30 mg/kg/gün (en çok 1 g) 3-5 gün, IVIG 2 g/kg 2-5 günde veya plazmaferez.",
+        "Yanıt yoksa ikinci basamak: rituksimab (patojenik antikor bulunduysa tercih), tosilizumab (IL-6 reseptör inhibitörü, erişkinde daha sık) veya anakinra (çocukta FIRES'te daha sık). Biri diğerinden üstün gösterilmedi.",
+        "NORSE'da IL-6 ve TNF-alfa yüksekliği gibi doğal bağışıklık aktivasyonu nöbetten önce gelebilir."
+       ],
+       "refs": [
+        "utdrse",
+        "norse22"
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "pearl",
+       "title": "✅ Yanıtlar",
+       "items": [
+        "Sonuç kötü olsa da genç hastada ve yıkıcı bir neden bulunmadıysa tedaviyi erken bırakma: haftalar-aylar süren dirençli statustan iyi düzelen hastalar bildirilmiştir. Belirli bir süre ya da başarısız ilaç sayısından sonra 'artık boşuna' denemez."
+       ],
+       "refs": [
+        "utdrse"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Diğer motor status tipleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Fokal motor status",
+     "items": [
+      "Aynı ilaçlarla tedavi edilir ama aciliyet daha az; aşırı sedasyon ve entübasyondan kaçınmak önceliklidir.",
+      "Hemen hepsinde fokal lezyon vardır (görüntülemede her zaman görünmez): inme, enfeksiyon, tümör, heterotopi.",
+      "Yüzey EEG'si nöbeti gösteremeyebilir: epilepsia parsiyalis kontinuanın yarısına kadarında EEG normal."
+     ],
+     "refs": [
+      "utdsedx",
+      "utdsetx"
+     ],
+     "tone": "mavi"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Epilepsia parsiyalis kontinua (EPK)",
+     "items": [
+      "Bilinç korunur; tek bir vücut bölgesinde yayılmayan, saniyede bir-iki kez tekrarlayan ritmik atımlar. Tanı için çoğunlukla en az 1 saat aranır; günler, haftalar, yıllarca sürebilir.",
+      "Nedenler: inme, kortikal malformasyon, mitokondriyal hastalık, enfeksiyon (tüberküloz, sifiliz, toksoplazma), tümör, Rasmussen ensefaliti, hiperosmolar hiperglisemik durum.",
+      "İlaç bilateral tonik-klonik nöbeti önler ama atımları çoğu zaman durdurmaz."
+     ],
+     "refs": [
+      "utdsedx",
+      "utdsetx"
+     ],
+     "tone": "mor"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Ketotik olmayan hiperglisemi (HHS)",
+     "items": [
+      "Fokal motor status veya EPK yapabilir; glukoz sıklıkla > 1000 mg/dL.",
+      "Metabolik bozukluk düzelince nöbet genellikle durur; gerekirse benzodiazepin. Akut dönem sonrası antinöbet ilaç çoğu zaman gerekmez."
+     ],
+     "refs": [
+      "utdsedx",
+      "utdsetx"
+     ],
+     "tone": "sari",
+     "tag": "Sıvı ve insülin tedavisi"
+    },
+    {
+     "type": "fold",
+     "title": "Miyoklonik status",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Tip",
+        "Özellik",
+        "Tedavi ve gidiş"
+       ],
+       "rows": [
+        [
+         "Primer jeneralize epilepsi (JME)",
+         "Bilinç çoğunlukla korunur; uyanınca kollarda atımlar; EEG'de 3-4 Hz polispike-dalga, normal zemin. Tetikleyici: ilaç bırakma ya da yanlış ilaç",
+         "Benzodiazepin, valproat, levetirasetam. Fenitoin, karbamazepin, okskarbazepin, lakozamid kötüleştirir. Sekelsiz düzelir"
+        ],
+        [
+         "Epileptik ensefalopatiler (Dravet, Lennox-Gastaut), progresif miyoklonik epilepsiler",
+         "Bilişsel bozukluk zeminde; nöbetin bittiğini anlamak zor",
+         "Jeneralize statustaki ilaçlar; sürekli EEG. Ensefalopati ilerleyebilir"
+        ],
+        [
+         "Sistemik hastalık (üremi + sepsis, hepatik, hiperkapni, ilaç: pregabalin, baklofen)",
+         "EEG'de çok yavaş zemin, düzensiz multifokal deşarj",
+         "Aynı ilaçlar; sonucu altta yatan hastalığın tedavisi belirler"
+        ],
+        [
+         "Anoksik (kardiyak arrest sonrası)",
+         "Komada yaygın atımlar; EEG'de düz veya çok düşük voltaj, patlama-baskılanma",
+         "Benzodiazepin, valproat, levetirasetam atımları azaltır; prognozu anoksi belirler: 134 olguda %89 ölüm, yalnız 2 hasta iyi düzeldi"
+        ]
+       ],
+       "refs": [
+        "utdsedx",
+        "utdsetx"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Her uzun süren miyoklonus epileptik değildir: büyük genlikli, ritmik olmayan, EEG'de deşarjla zaman uyumu olmayan 'status miyoklonikus' çoğunlukla ağır anoksik veya metabolik ensefalopatinin bulgusudur. Ayrımı EEG yapar.",
+       "refs": [
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Tonik status",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Saniyeler-dakikalar süren yavaş ve sürekli kasılmalar, postür alma; aksiyel kaslar tutulursa düşme. Erişkinde Lennox-Gastaut öyküsü yoksa son derece nadir; uzun tek nöbetten çok sık tekrarlayan kısa tonik nöbetler şeklindedir ve bilinç korunabilir.",
+       "refs": [
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "sonrasi",
+   "title": "Nöbet bitti, hasta uyanmıyor",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Çoğu hasta konvülziyon bittikten 10-20 dakika sonra yanıt vermeye başlar.",
+      "Uyanmamanın en sık iki nedeni ilaç sedasyonu ve süren nonkonvülzif nöbettir; klinik olarak ayırt edilemez: EEG gerekir."
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Konvülziyon kontrolünden sonra EEG'de"
+     ],
+     "rows": [
+      [
+       "Prospektif seri (164 hasta, EEG ilk 30 dk içinde)",
+       "%62 nöbet yok (mortalite %13); %34 aralıklı elektrografik nöbet (mortalite %32); %14 nonkonvülzif status, hepsi komada (mortalite %51)"
+      ],
+      [
+       "ESETT ikincil analizi (ilk 24 sa EEG)",
+       "Entübe hastalarda %15, 60. dakikada düzelmiş görünen hastalarda da %13 elektrografik nöbet"
+      ]
+     ],
+     "refs": [
+      "delor98",
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tedaviye 'yanıt vermiş' görünen hastada da elektrografik nöbet aynı sıklıkta: bilinç tam düzelmekte geciktiyse acilde erken EEG.",
+      "İlk kez status geçiren herkese, nöbet bitince zemin aktivitesi için EEG.",
+      "Flumazenil verme: benzodiazepini geri döndürmek nöbeti yeniden başlatabilir.",
+      "Nöbet sonrası nörolojik muayeneyi tekrarla: asimetri ve fokal bulgu nedene götürür."
+     ],
+     "refs": [
+      "utdsetx"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Görüntüleme ve LP",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "BT veya MR: ilk kez status geçirende, fokal başlangıç şüphesinde, beklendiği gibi düzelmeyende; nöbet kontrol altına alındıktan sonra. Bazı uzmanlar herkese çeker.",
+        "Acilde kontrastsız BT kanama ve büyük yapısal lezyona bakar; nedeni bulmada MR üstündür.",
+        "Peri-iktal MR değişiklikleri: FLAIR/T2/difüzyonda sinyal artışı, yamalı kontrastlanma, perfüzyon artışı (en sık hipokampus, korteks, pulvinar). Çoğu bir haftada geriler ama uzun statusta fokal atrofi ve skleroza dönüşebilir; altta yatan lezyonla karışabilir, gerekirse tekrar görüntüle.",
+        "LP: SSS enfeksiyonu şüphesi veya kanser öyküsünde leptomeningeal yayılım şüphesi varsa, görüntülemeden sonra. Uzun nöbet hafif BOS pleositozu yapabilir: yanıltabilir."
+       ],
+       "refs": [
+        "utdsetx",
+        "utdsedx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "prognoz",
+   "title": "Prognoz ve STESS",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sonuç",
+      "Ne kadar?"
+     ],
+     "rows": [
+      [
+       "İlk jeneralize konvülzif status, kısa dönem ölüm",
+       "%10-20"
+      ],
+      [
+       "Dirençli status",
+       "%19-60 (çoğu seride %25-38)"
+      ],
+      [
+       "Anoksi sonrası status",
+       "%69-81"
+      ],
+      [
+       "Süper dirençli status (1200 hasta)",
+       "Ortalama 36 gün sürdü; %81'inde durduruldu ama hastane ölümü %24, iyi işlevsel sonuç yalnız %27"
+      ],
+      [
+       "NORSE",
+       "Ölüm %10-40; dörtte birden azı eski durumuna döner"
+      ],
+      [
+       "5-10 yıl sonra ölüm",
+       "%50-60 (çoğu altta yatan neden, özellikle kardiyovasküler)"
+      ],
+      [
+       "Sonradan epilepsi",
+       "İlk statustan sonra ~%40 (çoğu ilk yıl); dirençli statustan sonra ~%90"
+      ],
+      [
+       "10 yılda status tekrarı",
+       "Yaklaşık üçte bir"
+      ]
+     ],
+     "refs": [
+      "utdsedx",
+      "utdrse"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "En güçlü belirleyici altta yatan neden: ölümlerin büyük çoğunluğu nedenden kaynaklanır; akut semptomatik status kronik epilepsiden doğan statusa göre yaklaşık 6 kat ölümcül.",
+      "Diğerleri: ileri yaş, ek hastalık, yüksek APACHE II, uzun nöbet süresi, komada nonkonvülzif status. Daha önce status geçirip atlatanlarda ölüm daha düşük.",
+      "Sistemik komplikasyonlar: aritmi, hipoventilasyon, aspirasyon, nörojenik akciğer ödemi, ateş, lökositoz, rabdomiyoliz, katekolamin aracılı kalp hasarı, posterior omuz çıkığı, kırık."
+     ],
+     "refs": [
+      "utdsedx"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "stess",
+     "title": "STESS (Status Epileptikus Ağırlık Skoru)",
+     "mode": "pick",
+     "bands": [
+      {
+       "min": 0,
+       "max": 2,
+       "label": "Olumlu (0-2)",
+       "level": "low",
+       "note": "Hastane içi ölüm olasılığı düşük; negatif öngörü değeri yüksek"
+      },
+      {
+       "min": 3,
+       "label": "Olumsuz (≥ 3)",
+       "level": "high",
+       "note": "Hastane içi ölüm riski yüksek"
+      }
+     ],
+     "note": "Kohortlarda hastane içi ölümü öngörmek için geliştirildi; tek hastada işlevsel sonucu veya tedavi kararını belirlemek için uygun değil. Daha ayrıntılı alternatif: EMSE.",
+     "groups": [
+      {
+       "label": "Bilinç (en kötü)",
+       "options": [
+        {
+         "label": "Uyanık veya uykulu/konfüze",
+         "points": 0
+        },
+        {
+         "label": "Stupor veya koma",
+         "points": 1
+        }
+       ]
+      },
+      {
+       "label": "En kötü nöbet tipi",
+       "options": [
+        {
+         "label": "Basit/kompleks parsiyel, absans, miyoklonik (JME)",
+         "points": 0
+        },
+        {
+         "label": "Jeneralize konvülzif",
+         "points": 1
+        },
+        {
+         "label": "Komada nonkonvülzif status",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "Yaş",
+       "options": [
+        {
+         "label": "< 65",
+         "points": 0
+        },
+        {
+         "label": "≥ 65",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "Önceden nöbet öyküsü",
+       "options": [
+        {
+         "label": "Var",
+         "points": 0
+        },
+        {
+         "label": "Yok veya bilinmiyor",
+         "points": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "STESS dört madde: bilinç, en kötü nöbet tipi, yaş (≥ 65 = 2 puan), önceki nöbet öyküsü (yoksa 1 puan); toplam 0-6.",
+     "refs": [
+      "stess"
+     ]
     }
    ]
   },
@@ -128,27 +1648,40 @@
      "rows": [
       [
        "Eklampsi (gebelik > 20 hafta veya lohusa)",
-       "Magnezyum sülfat 4-6 g IV 15-20 dakikada, sonra 1-2 g/saat"
+       "Magnezyum sülfat 4-6 g IV 15-20 dakikada, sonra 1-2 g/saat; ardından doğum planı"
       ],
       [
        "İzoniazid zehirlenmesi",
-       "Piridoksin (alınan INH kadar gram veya 5 g IV)"
+       "Piridoksin: alınan İNH kadar gram; miktar bilinmiyorsa 5 g IV. Benzodiazepinle birlikte"
       ],
       [
-       "Hiponatremi (Na < 120)",
-       "%3 NaCl 100-150 mL bolus (tekrarlanabilir)"
+       "Hiponatremi (Na < 120, nöbet)",
+       "%3 NaCl 100-150 mL bolus 10 dakikada, gerekirse tekrarla"
+      ],
+      [
+       "Hipokalsemi",
+       "Kalsiyum glukonat IV"
       ],
       [
        "Alkol yoksunluğu",
-       "Benzodiazepin; fenitoin etkisiz"
+       "Benzodiazepin; fenitoin etkisiz. Tiamin"
       ],
       [
        "Hipoglisemi",
-       "Dekstroz"
+       "Tiamin 100 mg + %50 dekstroz 50 mL"
+      ],
+      [
+       "Kokain, lokal anestezik, teofilin",
+       "Benzodiazepin; fenitoin nöbeti kötüleştirebilir. Teofilinde hemodiyaliz düşün"
+      ],
+      [
+       "Trisiklik antidepresan",
+       "Benzodiazepin, QRS genişse sodyum bikarbonat; fenitoinden kaçın"
       ]
      ],
      "refs": [
-      "aes16"
+      "aes16",
+      "utdsetx"
      ]
     }
    ]
@@ -161,12 +1694,22 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "ESETT çalışmasında levetirasetam, fosfenitoin ve valproat benzodiazepine dirençli statusta yaklaşık %50 oranında nöbeti durdurdu; aralarında fark çıkmadı. Seçim yan etki profiline göre yapılır."
+     "text": "RAMPART'ta IM midazolam, ilacın kendisi daha yavaş etki ettiği halde IV lorazepamdan üstün çıktı: fark ilaçtan değil, damar yolu açmak için harcanan 3-4 dakikadan geldi."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "RAMPART çalışmasında hastane öncesinde IM midazolam IV lorazepam kadar etkili, hatta daha hızlıydı; çünkü damar yolu açmak zaman alıyor."
+     "text": "Hastane öncesi benzodiazepin çalışmasında solunum-dolaşım komplikasyonu plasebo grubunda ilaç gruplarının iki katıydı: benzodiazepinden değil, durmayan nöbetten kork."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "VA çalışmasında ilk ilacı başarısız olan hastaların yalnız %7'si ikinci ilaca yanıt verdi: zaman geçtikçe GABA-A reseptörleri hücre içine çekilir, benzodiazepin hedefini kaybeder. Ketaminin geç dönemde mantıklı olmasının nedeni bu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nöbet sonrası EEG çekilen konvülzif statuslu hastaların yaklaşık yedide birinde nöbet sessizce sürüyordu ve bu grubun yarısı öldü."
     }
    ]
   },
@@ -179,11 +1722,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "5 dakika = status.",
-      "Benzodiazepini yeterli dozda ver.",
-      "İkinci basamak 20. dakikada.",
-      "Glukozu ilk dakikada ölç.",
-      "Uyanmıyorsa EEG."
+      "5 dakika = status, 30 dakika = kalıcı hasar.",
+      "Benzodiazepin tam dozda, 3-5 dakikada değerlendir, gerekirse bir kez tekrar.",
+      "Nöbet dursa da ikinci ilacı yükle.",
+      "Levetirasetam 60, fenitoin 20, valproat 40 mg/kg.",
+      "Dirençli = iki ilaca yanıtsız; ilk infüzyon midazolam.",
+      "Kas gevşetici nöbeti gizler: EEG.",
+      "10-20 dakikada uyanmıyorsa EEG; flumazenil yok."
      ]
     }
    ]
@@ -197,10 +1742,15 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Statusta ilk ilaç benzodiazepin; IV yoksa IM midazolam.",
-      "İNH zehirlenmesinde nöbet piridoksinle durur.",
-      "Fenitoin glukozlu sıvıyla karıştırılmaz (çöker).",
-      "Nonkonvülzif status: nöbet sonrası beklenenden uzun süren bilinç bulanıklığı."
+      "Status tanımı: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler (ILAE t1). t2 = 30 dakika.",
+      "Dirençli status süreyle değil, iki uygun ilaca yanıtsızlıkla tanımlanır; süper dirençli: anestezik infüzyonun 24. saatinde süren veya azaltırken dönen.",
+      "RAMPART: hastane öncesinde 10 mg IM midazolam, 4 mg IV lorazepama üstün.",
+      "ESETT: levetirasetam, fosfenitoin, valproat eşit (~%47, %45, %46).",
+      "Fenitoin glukozlu sıvı ve benzodiazepinle aynı hattan verilmez (çöker); fosfenitoin verilebilir.",
+      "JME'de fenitoin, karbamazepin, okskarbazepin miyoklonik nöbeti kötüleştirir.",
+      "İNH nöbeti piridoksinle durur; kokain ve teofilin nöbetinde fenitoin kötüleştirir.",
+      "NORSE: önceden epilepsisi olmayan, nedeni 72 saatte bulunamayan dirençli status; en sık bulunan neden otoimmün ensefalit.",
+      "Propofol infüzyon sendromu: rabdomiyoliz, ağır metabolik asidoz, kalp ve böbrek yetmezliği (> 5 mg/kg/sa, > 48 sa)."
      ]
     }
    ]
@@ -214,9 +1764,13 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Nöbet saatini birine yazdır; 'ne kadar sürdü' sorusu tedavi basamağını belirler.",
-      "Benzodiazepin sonrası solunum depresyonuna hazır ol ama nöbetin kendisinin de hipoksi yaptığını unutma.",
-      "Entübe ettiğin hastada kas gevşetici nöbeti gizler; uzun etkili gevşetici yerine kısa etkili kullan ve EEG iste."
+      "Nöbetin başlama saatini birine yazdır; her karar 'kaçıncı dakikadayız' sorusuna bağlı.",
+      "Damar yolu ilk denemede yoksa beklemeden midazolam 10 mg IM yap; IV'yi sonra aç.",
+      "Diazepam ya da midazolamla nöbet durduysa rahatlama: etkisi kısa, ikinci basamak ilacı hemen yükle.",
+      "Entübasyonda propofol + mümkünse kısa etkili gevşetici; roküronyum verdiysen sugammadeksin yerini bil ve EEG iste.",
+      "Kan gazındaki derin laktik asidoza bikarbonatla saldırma; nöbet durunca düzelir.",
+      "Kilo 75 kg'ın üstündeyse levetirasetam dozu tavana (4500 mg) yaklaşır; 'yuvarlak 1 gram' verme.",
+      "Uyanmayan hastayı 'postiktal' diye servise yollamadan önce EEG düşün."
      ]
     }
    ]
@@ -229,14 +1783,68 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "35 yaşında, 80 kg, epilepsi hastası, 12 dakikadır jeneralize nöbet. Ambulansta 10 mg IM midazolam yapılmış, nöbet sürüyor. Glukoz 110.",
+     "text": "35 yaşında, 80 kg, epilepsi hastası, 12 dakikadır jeneralize nöbet. Ambulansta 10 mg IM midazolam yapılmış, nöbet sürüyor. Glukoz 110. Yakını levetirasetamını son iki gündür almadığını söylüyor.",
      "question": "Sonraki adım?",
-     "answer": "Diazepam 10 mg IV (veya lorazepam 4 mg) bir kez daha; ardından levetirasetam 4500 mg IV (60 mg/kg = 4800, en çok 4500) 10-15 dakikada; sürerse entübasyon ve infüzyon."
+     "answer": "IV benzodiazepini bir kez daha ver (diazepam 10 mg ya da lorazepam 4 mg). Ardından hemen ikinci basamak: düşük düzey sanıldığı için levetirasetamı yeniden yükle (60 mg/kg = 4800, tavan 4500 mg, 5-15 dakikada) ya da valproat 3000 mg. 30. dakikada sürerse entübasyon (propofol) ve midazolam infüzyonu, sürekli EEG."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "62 yaşında, ilk kez nöbet; acilde lorazepam ve levetirasetam sonrası kasılmalar 15 dakikadır yok, ancak hasta hâlâ yalnız ağrılı uyarana inliyor. Sağ gözünde ara ara küçük seğirmeler var.",
+     "question": "Ne düşünürsün, ne yaparsın?",
+     "answer": "Nonkonvülzif (subtle) status: konvülziyon bitti ama elektriksel nöbet sürüyor olabilir. Acil EEG iste, beklerken ikinci bir uzun etkili ilaç (valproat veya fenitoin) düşün. İlk statusu olduğu için nöbet kontrolünden sonra BT (ardından MR) çek; fokal bulgu yapısal nedeni düşündürür."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında kadın, bir hafta önce ateş ve baş ağrısı; şimdi epilepsi öyküsü olmadan tekrarlayan jeneralize nöbetler. Benzodiazepin, levetirasetam ve valproata yanıt yok; entübe edildi, midazolam infüzyonunda. BT, BOS hücre sayısı ve toksikoloji olağan.",
+     "question": "Akla ne gelmeli?",
+     "answer": "NORSE: önce otoimmün ensefalit (NMDA reseptör; overde teratom ara). Antikor panelini gönder, sonuç beklemeden ilk 24-72 saatte metilprednizolon 1 g/gün ve/veya IVIG 2 g/kg başla; yanıt yoksa rituksimab veya tosilizumab. Tedaviyi erken bırakma: haftalar sonra bile iyi düzelme olabilir."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "utdsetx",
+   "title": "UpToDate: Convulsive status epilepticus in adults: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Convulsive%20status%20epilepticus%20in%20adults%3A%20Management"
+  },
+  {
+   "id": "utdsedx",
+   "title": "UpToDate: Convulsive status epilepticus in adults: Clinical features and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Convulsive%20status%20epilepticus%20in%20adults%3A%20Clinical%20features%20and%20diagnosis"
+  },
+  {
+   "id": "utdrse",
+   "title": "UpToDate: Refractory status epilepticus in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Refractory%20status%20epilepticus%20in%20adults"
+  },
+  {
+   "id": "ilae15",
+   "title": "A definition and classification of status epilepticus: Report of the ILAE Task Force on Classification of Status Epilepticus",
+   "authors": "Trinka E, et al.",
+   "journal": "Epilepsia. 2015;56(10):1515-1523",
+   "year": 2015,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Trinka+definition+classification+status+epilepticus+ILAE+task+force+2015"
+  },
   {
    "id": "aes16",
    "title": "Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society)",
@@ -248,14 +1856,14 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Glauser+evidence-based+guideline+treatment+convulsive+status+epilepticus+American+Epilepsy+Society+2016"
   },
   {
-   "id": "esett",
-   "title": "Randomized trial of three anticonvulsant medications for status epilepticus (ESETT)",
-   "authors": "Kapur J, et al.",
-   "journal": "N Engl J Med. 2019;381(22):2103-2113",
-   "year": 2019,
-   "type": "rct",
+   "id": "ncs12",
+   "title": "Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society)",
+   "authors": "Brophy GM, et al.",
+   "journal": "Neurocrit Care. 2012;17(1):3-23",
+   "year": 2012,
+   "type": "guideline",
    "license": "paid",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kapur+randomized+trial+three+anticonvulsant+medications+status+epilepticus+ESETT"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Brophy+guidelines+evaluation+management+status+epilepticus+Neurocritical+Care+2012"
   },
   {
    "id": "acepsz24",
@@ -268,14 +1876,124 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACEP+clinical+policy+seizures+adult+emergency+department+2024"
   },
   {
-   "id": "utd",
-   "title": "UpToDate: Convulsive status epilepticus in adults: Management",
-   "authors": "UpToDate",
-   "journal": "",
-   "year": 2026,
-   "type": "reference",
+   "id": "esett",
+   "title": "Randomized trial of three anticonvulsant medications for status epilepticus (ESETT)",
+   "authors": "Kapur J, et al.",
+   "journal": "N Engl J Med. 2019;381(22):2103-2113",
+   "year": 2019,
+   "type": "rct",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=status%20epilepticus%20management%20adults"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kapur+randomized+trial+three+anticonvulsant+medications+status+epilepticus+ESETT"
+  },
+  {
+   "id": "va98",
+   "title": "A comparison of four treatments for generalized convulsive status epilepticus (VA Cooperative Study)",
+   "authors": "Treiman DM, et al.",
+   "journal": "N Engl J Med. 1998;339(12):792-798",
+   "year": 1998,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Treiman+comparison+four+treatments+generalized+convulsive+status+epilepticus+1998"
+  },
+  {
+   "id": "phtse",
+   "title": "A comparison of lorazepam, diazepam, and placebo for the treatment of out-of-hospital status epilepticus",
+   "authors": "Alldredge BK, et al.",
+   "journal": "N Engl J Med. 2001;345(9):631-637",
+   "year": 2001,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Alldredge+lorazepam+diazepam+placebo+out-of-hospital+status+epilepticus"
+  },
+  {
+   "id": "rampart",
+   "title": "Intramuscular versus intravenous therapy for prehospital status epilepticus (RAMPART)",
+   "authors": "Silbergleit R, et al.",
+   "journal": "N Engl J Med. 2012;366(7):591-600",
+   "year": 2012,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Silbergleit+intramuscular+versus+intravenous+therapy+prehospital+status+epilepticus+RAMPART"
+  },
+  {
+   "id": "samukeppra",
+   "title": "Prehospital clonazepam plus levetiracetam versus clonazepam alone in convulsive status epilepticus (SAMUKeppra)",
+   "authors": "Navarro V, et al.",
+   "journal": "Lancet Neurol. 2016;15(1):47-55",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Navarro+levetiracetam+clonazepam+prehospital+status+epilepticus+SAMUKeppra"
+  },
+  {
+   "id": "delor98",
+   "title": "Persistent nonconvulsive status epilepticus after the control of convulsive status epilepticus",
+   "authors": "DeLorenzo RJ, et al.",
+   "journal": "Epilepsia. 1998;39(8):833-840",
+   "year": 1998,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=DeLorenzo+persistent+nonconvulsive+status+epilepticus+after+control+convulsive"
+  },
+  {
+   "id": "stess",
+   "title": "A clinical score for prognosis of status epilepticus in adults (STESS)",
+   "authors": "Rossetti AO, et al.",
+   "journal": "Neurology. 2006;66(11):1736-1738",
+   "year": 2006,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rossetti+clinical+score+prognosis+status+epilepticus+adults+STESS"
+  },
+  {
+   "id": "norse18",
+   "title": "Proposed consensus definitions for new-onset refractory status epilepticus (NORSE), FIRES, and related conditions",
+   "authors": "Hirsch LJ, et al.",
+   "journal": "Epilepsia. 2018;59(4):739-744",
+   "year": 2018,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hirsch+proposed+consensus+definitions+new-onset+refractory+status+epilepticus+NORSE+FIRES"
+  },
+  {
+   "id": "norse22",
+   "title": "International consensus recommendations for management of new onset refractory status epilepticus (NORSE) incl. FIRES",
+   "authors": "Wickstrom R, et al.",
+   "journal": "Epilepsia. 2022;63(11):2827-2839",
+   "year": 2022,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wickstrom+international+consensus+recommendations+management+NORSE+FIRES+2022"
+  },
+  {
+   "id": "hybernatus",
+   "title": "Hypothermia for neuroprotection in convulsive status epilepticus (HYBERNATUS)",
+   "authors": "Legriel S, et al.",
+   "journal": "N Engl J Med. 2016;375(25):2457-2467",
+   "year": 2016,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Legriel+hypothermia+neuroprotection+convulsive+status+epilepticus+HYBERNATUS"
+  },
+  {
+   "id": "acns21",
+   "title": "American Clinical Neurophysiology Society's Standardized Critical Care EEG Terminology: 2021 Version",
+   "authors": "Hirsch LJ, et al.",
+   "journal": "J Clin Neurophysiol. 2021;38(1):1-29",
+   "year": 2021,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hirsch+American+Clinical+Neurophysiology+Society+standardized+critical+care+EEG+terminology+2021"
+  },
+  {
+   "id": "rse02",
+   "title": "Treatment of refractory status epilepticus with pentobarbital, propofol, or midazolam: a systematic review",
+   "authors": "Claassen J, et al.",
+   "journal": "Epilepsia. 2002;43(2):146-153",
+   "year": 2002,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Claassen+treatment+refractory+status+epilepticus+pentobarbital+propofol+midazolam+systematic+review"
   }
  ]
 }

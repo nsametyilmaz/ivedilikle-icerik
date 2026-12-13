@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 61,
+ "contentVersion": 62,
  "updatedAt": "2026-12-13",
  "chapters": [
   {
@@ -1043,10 +1043,10 @@
    "title": "Status epileptikus",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "Konvülzif status: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler.",
+   "version": 2,
+   "updatedAt": "2026-12-13",
+   "minutes": 46,
+   "summary": "Konvülzif status: 5 dakikayı geçen nöbet ya da arada bilinç düzelmeden tekrarlayan nöbetler. Tanı kliniktir; tedavi için EEG veya BT bekleme.",
    "kind": "topic"
   },
   {
@@ -5132,6 +5132,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-13-status-epileptikus-v2",
+   "date": "2026-12-13",
+   "topicId": "status-epileptikus",
+   "title": "Status epileptikus baştan yazıldı",
+   "note": "Üç UpToDate konusuna göre baştan yazıldı: ILAE t1/t2 tanımları, dirençli ve süper dirençli status, NORSE; nedenler ve ayırıcı tanı; entübasyon ve ilk dakikalar; benzodiazepin yolları ve kanıtları (RAMPART, VA); ikinci basamak seçimi ve ESETT; dirençli status infüzyonları ve hesaplayıcısı; fokal, miyoklonik ve tonik status; nöbet sonrası EEG; prognoz ve STESS skoru."
+  },
   {
    "id": "2026-12-13-intraserebral-kanama-v4",
    "date": "2026-12-13",

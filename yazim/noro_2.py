@@ -109,65 +109,6 @@ konu("migren", "Migren", CH, "AHS 2016 acil servis parenteral tedavi değerlendi
  ],
  [AHS_ED, ACEP_HA, UTD("Acute treatment of migraine in adults", "acute treatment migraine adults")])
 
-# ---------------------------------------------------------------- Status epileptikus
-konu("status-epileptikus", "Status epileptikus", CH, "AES 2016 + ESETT + ACEP",
- ["Konvülzif status: ≥ 5 dakika süren nöbet veya arada bilinç düzelmeden tekrarlayan nöbetler.",
-  "5. dakikada benzodiazepin: midazolam 10 mg IM (≥ 40 kg) veya lorazepam 0,1 mg/kg IV (en çok 4 mg) veya diazepam 0,15-0,2 mg/kg IV (en çok 10 mg).",
-  "Benzodiazepin dozunu düşük tutma; yetersiz doz en sık hatadır. Bir kez tekrarlanabilir.",
-  "20. dakikada ikinci basamak: levetirasetam 60 mg/kg (en çok 4500 mg), fosfenitoin 20 mg FE/kg veya valproat 40 mg/kg; üçü eşit etkili (ESETT).",
-  "40. dakikada dirençli status: entübasyon ve anestezik infüzyon (midazolam, propofol, ketamin), EEG."],
- [
-  B("akis", "Zamana göre tedavi", 4,
-    akis("Konvülzif status",
-         bas("0-5 dk: ABC, oksijen, monitör, damar yolu, glukoz"),
-         adim("Glukoz < 60 mg/dL: dekstroz (alkolik veya malnütrisyonda önce tiamin 200-500 mg)"),
-         adim("5-20 dk: benzodiazepin (IV yoksa IM midazolam); 5 dakika sonra bir kez tekrar"),
-         adim("20-40 dk: levetirasetam 60 mg/kg veya valproat 40 mg/kg veya fosfenitoin 20 mg FE/kg (10 dakikada)"),
-         karar("Nöbet sürüyor mu?", "40 dk+: entübasyon, midazolam/propofol/ketamin infüzyonu, sürekli EEG, yoğun bakım", "Nedeni araştır ve tedavi et"),
-         son("Bilinç açılmıyorsa nonkonvülzif status için EEG"),
-         refs=["aes16", "esett"]),
-    formul("status", "Status ilaç dozları",
-           [gir("kg", "Ağırlık", "kg", 70, 3, 200, 1)],
-           [cik("Midazolam IM (≥ 40 kg: 10 mg; 13-40 kg: 5 mg)", "kg >= 40 ? 10 : (kg >= 13 ? 5 : 0.2*kg)", "mg", 1),
-            cik("Lorazepam IV (0,1 mg/kg, en çok 4 mg)", "min(0.1*kg, 4)", "mg", 1),
-            cik("Diazepam IV (0,15 mg/kg, en çok 10 mg)", "min(0.15*kg, 10)", "mg", 1),
-            cik("Levetirasetam (60 mg/kg, en çok 4500 mg)", "min(60*kg, 4500)", "mg", 0),
-            cik("Valproat (40 mg/kg, en çok 3000 mg)", "min(40*kg, 3000)", "mg", 0),
-            cik("Fosfenitoin (20 mg FE/kg, en çok 1500 mg FE)", "min(20*kg, 1500)", "mg FE", 0)],
-           note="13 kg altında midazolam IM 0,2 mg/kg [T]. Valproat gebelikte, karaciğer hastalığında ve mitokondriyal hastalıkta kaçınılır. Fenitoin hipotansiyon ve aritmi yapabilir.")),
-  B("ozel", "Özel durumlar", 2,
-    tb(["Durum", "Tedavi"],
-       ["Eklampsi (gebelik > 20 hafta veya lohusa)", "Magnezyum sülfat 4-6 g IV 15-20 dakikada, sonra 1-2 g/saat"],
-       ["İzoniazid zehirlenmesi", "Piridoksin (alınan INH kadar gram veya 5 g IV)"],
-       ["Hiponatremi (Na < 120)", "%3 NaCl 100-150 mL bolus (tekrarlanabilir)"],
-       ["Alkol yoksunluğu", "Benzodiazepin; fenitoin etkisiz"],
-       ["Hipoglisemi", "Dekstroz"],
-       refs=["aes16"])),
-  enteresan(
-    "ESETT çalışmasında levetirasetam, fosfenitoin ve valproat benzodiazepine dirençli statusta yaklaşık %50 oranında nöbeti durdurdu; aralarında fark çıkmadı. Seçim yan etki profiline göre yapılır.",
-    "RAMPART çalışmasında hastane öncesinde IM midazolam IV lorazepam kadar etkili, hatta daha hızlıydı; çünkü damar yolu açmak zaman alıyor."),
-  hatirlatma(
-    "5 dakika = status.",
-    "Benzodiazepini yeterli dozda ver.",
-    "İkinci basamak 20. dakikada.",
-    "Glukozu ilk dakikada ölç.",
-    "Uyanmıyorsa EEG."),
-  sinav(
-    "Statusta ilk ilaç benzodiazepin; IV yoksa IM midazolam.",
-    "İNH zehirlenmesinde nöbet piridoksinle durur.",
-    "Fenitoin glukozlu sıvıyla karıştırılmaz (çöker).",
-    "Nonkonvülzif status: nöbet sonrası beklenenden uzun süren bilinç bulanıklığı."),
-  pratik(
-    "Nöbet saatini birine yazdır; 'ne kadar sürdü' sorusu tedavi basamağını belirler.",
-    "Benzodiazepin sonrası solunum depresyonuna hazır ol ama nöbetin kendisinin de hipoksi yaptığını unutma.",
-    "Entübe ettiğin hastada kas gevşetici nöbeti gizler; uzun etkili gevşetici yerine kısa etkili kullan ve EEG iste."),
-  vakalar(
-    vaka("Kurgu vaka", "35 yaşında, 80 kg, epilepsi hastası, 12 dakikadır jeneralize nöbet. Ambulansta 10 mg IM midazolam yapılmış, nöbet sürüyor. Glukoz 110.",
-         "Sonraki adım?",
-         "Diazepam 10 mg IV (veya lorazepam 4 mg) bir kez daha; ardından levetirasetam 4500 mg IV (60 mg/kg = 4800, en çok 4500) 10-15 dakikada; sürerse entübasyon ve infüzyon.")),
- ],
- [AES16, ESETT, ACEP_SZ, UTD("Convulsive status epilepticus in adults: Management", "status epilepticus management adults")])
-
 # ---------------------------------------------------------------- İlk nöbet
 konu("ilk-nobet", "İlk nöbet", CH, "ACEP nöbet klinik politikası",
  ["Önce bunun gerçekten nöbet olup olmadığını belirle: senkop, psikojenik nöbet ve konvülzif senkop taklit eder.",
