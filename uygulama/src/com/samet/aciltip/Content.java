@@ -260,15 +260,20 @@ public class Content {
 
     private void downloadImages(String base, JSONObject topic) {
         JSONArray secs = topic.optJSONArray("sections");
-        for (int i = 0; secs != null && i < secs.length(); i++) {
-            JSONArray blocks = secs.optJSONObject(i).optJSONArray("blocks");
-            for (int j = 0; blocks != null && j < blocks.length(); j++) {
-                JSONObject b = blocks.optJSONObject(j);
-                if (b == null || !"image".equals(b.optString("type"))) continue;
-                String src = b.optString("src");
-                if (src.isEmpty() || src.startsWith("http") || src.contains("..") || new File(dir, src).exists()) continue;
-                try { writeAtomic(src, fetch(base + "/" + src, false)); } catch (Exception ignored) { }
-            }
+        for (int i = 0; secs != null && i < secs.length(); i++)
+            downloadBlockImages(base, secs.optJSONObject(i).optJSONArray("blocks"));
+    }
+
+    /** Açılır alt başlıkların (fold) içindekiler dahil bütün görselleri indirir. */
+    private void downloadBlockImages(String base, JSONArray blocks) {
+        for (int j = 0; blocks != null && j < blocks.length(); j++) {
+            JSONObject b = blocks.optJSONObject(j);
+            if (b == null) continue;
+            if (b.has("blocks")) downloadBlockImages(base, b.optJSONArray("blocks"));
+            if (!"image".equals(b.optString("type"))) continue;
+            String src = b.optString("src");
+            if (src.isEmpty() || src.startsWith("http") || src.contains("..") || new File(dir, src).exists()) continue;
+            try { writeAtomic(src, fetch(base + "/" + src, false)); } catch (Exception ignored) { }
         }
     }
 
