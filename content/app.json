@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "1.9.1",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.1.apk",
- "notes": "Arrest koçu sadeleşti: üst blok yarı boyda (Toplam, Arrest ve ROSC süreleri küçük), 5H 5T ve POCUS dokununca açılıp sırayla soruyor, olay kaydı en altta açılır bar. Girişimler, ritim şeridi ve ROSC sonrası kutusu kaldırıldı; ritim yalnız nabız varken soruluyor. Arrestte durum çubuğu kırmızı, ROSC'ta yeşil."
+ "versionCode": 16,
+ "versionName": "1.9.2",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.2.apk",
+ "notes": "Arrest koçu yeni görünümde: beyaz, gölgeli kartlar; durum üstteki ince kırmızı/yeşil çizgiden okunur. Sonlandır düğmesi artık ekrana sığıyor (ROSC düğmesinin altında). Yeşil tonlar yumuşatıldı."
 }
