@@ -225,9 +225,6 @@ function runHtml() {
       : '<button class="ar-p var" data-ar="pulse" data-v="1">VAR</button><button class="ar-p yok" data-ar="pulse" data-v="0">YOK</button>') + '</div></div>';
 
   let b = '<div class="ar-body">';
-  if (st.rosc) b += '<section class="ar-card ar-post"><h3>ROSC sonrası</h3><ul>' +
-    ['SpO₂ %94–98', 'EtCO₂ 35–45 mmHg', 'Sistolik KB > 100, OAB > 65', '12 derivasyonlu EKG', 'Glukoz, kan gazı, K⁺', 'Ateşi önle', 'Nedeni ara: 5H 5T']
-      .map((x) => '<li>' + x + '</li>').join('') + '</ul></section>';
   // 5H 5T ve POCUS: dokununca açılan, soruları sırayla soran barlar
   const bar = (tab, title) => {
     const x = coachNext(tab), open = st.open === tab, done = x.n - x.left;
