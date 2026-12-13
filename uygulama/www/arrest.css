@@ -16,7 +16,7 @@ body.arrest-on { overflow: hidden; }
 
 /* sabit üst blok */
 .ar-head { position: sticky; top: 0; z-index: 3; box-shadow: 0 4px 14px rgba(150, 20, 10, .18); }
-.ar-b1 { display: flex; align-items: center; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) 10px 8px 12px; background: #E10600; color: #fff; }
+.ar-b1 { display: flex; align-items: center; gap: 10px; padding: 8px 10px 8px 12px; background: #E10600; color: #fff; }
 .ar-time { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; border: 0; background: none; color: inherit; padding: 0; }
 .ar-lbl { font-size: 14px; font-weight: 700; letter-spacing: .12em; opacity: .9; }
 #ar-t { font-weight: 700; font-size: 52px; letter-spacing: -.03em; }
@@ -135,7 +135,7 @@ body.arrest-on { overflow: hidden; }
 .ar-tgrid button { height: 58px; border-radius: 14px; border: 2px solid #F7B8B1; background: #EFE3DF; color: #B50500; font-weight: 800 !important; font-size: 21px !important; }
 
 /* döküm */
-.ar-rhead { display: flex; align-items: center; gap: 12px; padding: env(safe-area-inset-top) 0 8px; }
+.ar-rhead { display: flex; align-items: center; gap: 12px; padding: 0 0 8px; }
 .ar-rhead h2 { margin: 0; font-size: 26px; }
 .ar-rhead span { font-size: 17px; color: #6B3A37; }
 .ar-x { width: 50px; height: 50px; flex: 0 0 50px; border-radius: 50%; border: 2px solid #F7B8B1; background: #F8F0EC; color: #B50500; font-size: 22px !important; }
@@ -184,3 +184,41 @@ body.arrest-on { overflow: hidden; }
 .ar-hrow .m b { font-size: 19px; color: #C20500; }
 .ar-hrow .m b.ok { color: #0F6B31; }
 .ar-hrow .c { font-size: 28px; color: #C9A3A0; }
+
+/* ---- kompakt üst blok (1.9.x telefondan gelen düzeltme: yarı yükseklik) ---- */
+.ar-b1 { padding: 8px 8px 8px 12px; gap: 6px; align-items: stretch; }
+.ar-times { flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; border: 0; background: none; color: inherit; padding: 0; text-align: left; }
+.ar-times span { font-size: 17px; font-weight: 600; line-height: 1.25; white-space: nowrap; }
+.ar-times b { font-family: "Roboto Mono", ui-monospace, monospace; font-weight: 800; font-size: 18px; }
+.ar-b1 > .ar-sw2, .ar-b1 > .ar-end { width: 92px; height: auto; min-height: 64px; border-radius: 14px; font-weight: 800 !important; font-size: 17px !important; padding: 0 4px; }
+.ar-b2 { padding: 6px 6px 5px; }
+.ar-cnts { gap: 5px; }
+.ar-cnt { padding: 4px 5px 5px; border-radius: 12px; transition: background .2s; }
+.ar-cnt.hot { background: #FFD43B; border-color: #E0A800; }
+.ar-ctop { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; padding: 0 3px; }
+.ar-ctop .ar-cl { font-size: 15px; }
+.ar-ctop .ar-cn { font-size: 30px; line-height: 1.1; }
+.ar-pm { margin-top: 2px; }
+.ar-pm button { height: 40px; font-size: 24px !important; }
+.ar-tgls { margin-top: 5px; gap: 5px; }
+.ar-tgl { height: 34px; font-size: 15px !important; }
+.ar-b3 { padding: 5px 6px 5px 12px; }
+.ar-plbl { font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ar-p { width: 92px; height: 46px; font-size: 20px !important; }
+
+/* açılır barlar */
+.ar-bar { background: #F8F0EC; border: 1.5px solid #F7CFCA; border-radius: 16px; margin-bottom: 10px; overflow: hidden; }
+.ar-bar.open { border: 3px solid #E10600; }
+.ar-bar.ping { animation: ar-ping 1s 3; }
+.ar-bh { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 60px; padding: 8px 14px; border: 0; background: none; color: #B50500; text-align: left; }
+.ar-bh b { font-size: 22px; font-weight: 800; }
+.ar-bh .ar-badge { margin-left: auto; }
+.ar-var { background: #E10600; color: #F8F0EC; font-weight: 800; font-size: 15px; border-radius: 10px; padding: 3px 8px; }
+.ar-chev { font-size: 20px; color: #8A4A46; width: 18px; text-align: center; }
+.ar-vl { padding: 0 14px 10px; font-size: 17px; font-weight: 700; color: #C20500; }
+.ar-bin { padding: 4px 14px 14px; border-top: 1px solid #F7DEDA; }
+.ar-cq.ok { color: #0F6B31; font-size: 22px; }
+.ar-reset { margin-top: 10px; border: 0; background: none; color: #8A4A46; text-decoration: underline; font-size: 16px !important; padding: 4px 0; }
+.ar-bin .ar-log { margin-top: 4px; }
+.ar-times #ar-t { font-size: 18px; font-weight: 800; letter-spacing: 0; }
+.ar-b1 > .ar-sw2, .ar-b1 > .ar-end { flex: 0 0 104px; width: 104px; }

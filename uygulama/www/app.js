@@ -948,6 +948,7 @@ function doSync() {
 
 // ---------- dışa açık ----------
 window.App = {
+  applyTheme,
   back() { if (window.Arrest && Arrest.isOpen()) return Arrest.back(); if (LB.open) { lbClose(); return true; } return back(); },
   tab,
   openFromNotification(id) { loadIndex(); S.stack = [{ v: 'home' }]; openTopic(id); },
