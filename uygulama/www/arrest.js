@@ -107,6 +107,7 @@ function start() {
   alarm = { pre: -1, due: -1, coach: -1 };
   save(); view = 'run'; modal = null; awake(true); audio(); beep(1, 660); paint(true);
 }
+let shockRhy = '';
 function newRound(t) { st.round++; st.cyc0 = t; st.skip = []; }
 function pulse(has) {
   const t = now();
@@ -114,7 +115,7 @@ function pulse(has) {
     log('Tur ' + st.round + ' sonu · nabız var', t); return rosc();
   } else {
     log('Tur ' + st.round + ' sonu · nabız yok → Tur ' + (st.round + 1), t);
-    newRound(t); flash('Tur ' + st.round + ' · KPR devam'); say('Tur ' + st.round + '. Kompresyona devam.');
+    newRound(t); flash('Tur ' + st.round + ' · KPR devam'); say('Tur ' + st.round + '. Kompresyona devam.'); modal = 'rhy';
   }
   save(); paint(true);
 }
@@ -129,7 +130,7 @@ function phaseTimes(r, end) {
   ph.forEach((p, i) => { out[p.k] += (i + 1 < ph.length ? ph[i + 1].t : end) - p.t; });
   return out;
 }
-function rearrest() { const t = now(); st.rosc = false; st.ph.push({ k: 'arrest', t }); newRound(t); log('Yeniden arrest · Tur ' + st.round, t); save(); beep(2, 660); say('Arrest tekrarladı. Tur ' + st.round + '.'); paint(true); }
+function rearrest() { const t = now(); st.rosc = false; st.ph.push({ k: 'arrest', t }); newRound(t); log('Yeniden arrest · Tur ' + st.round, t); modal = 'rhy'; save(); beep(2, 660); say('Arrest tekrarladı. Tur ' + st.round + '.'); paint(true); }
 function count(kind, d) {
   const arr = st[kind], aa = AA[st.aaDrug];
   if (d > 0) {
@@ -324,6 +325,10 @@ function modalHtml() {
       '<div class="ar-rgrid">' + list.map(([k, l, sh]) => '<button data-ar="rhy" data-v="' + k + '" class="' + (sh === 1 ? 'sh' : sh === -1 ? 'pl' : '') + '">' + l + '</button>').join('') + '</div>' +
       '<button class="ar-btn ghost" data-ar="rhyskip">Geç</button></div></div>';
   }
+  if (modal === 'shock') {
+    return '<div class="ar-modal"><div class="ar-mi"><h2>' + shockRhy + ' · şok verildi mi?</h2><p>Şoklanabilir ritim</p>' +
+      '<button class="ar-go" data-ar="shockyes">ŞOK VERİLDİ</button><button class="ar-btn" data-ar="shockno">Verilmedi</button></div></div>';
+  }
   if (modal === 'time') {
     return '<div class="ar-modal"><div class="ar-mi"><h2>Süreyi düzelt</h2><p>Arrest daha önce başladıysa süreyi ileri al. Sayaçlar ve tur değişmez.</p>' +
       '<div class="ar-tbig" id="ar-tedit">00:00</div><div class="ar-tgrid">' +
@@ -395,7 +400,9 @@ document.addEventListener('click', (ev) => {
     case 'coach': if (d.v === 'later') { st.skip.push(d.k); } else answer(d.k, d.v); save(); return paint();
     case 'h': setH(d.k, st.h[d.k] === d.v ? null : d.v); save(); return paint();
     case 'po': setPo(d.k, d.v); save(); return paint();
-    case 'rhy': { const r = RHY_ALL.find((x) => x[0] === d.v); st.rhythm.push({ k: r[0], txt: r[1], sh: r[2], t: now() }); log('Ritim: ' + r[1]); if (modal === 'rhy') modal = null; save(); return paint(); }
+    case 'rhy': { const r = RHY_ALL.find((x) => x[0] === d.v); st.rhythm.push({ k: r[0], txt: r[1], sh: r[2], t: now() }); log('Ritim: ' + r[1]); if (modal === 'rhy') { modal = (r[2] === 1 && !st.rosc) ? 'shock' : null; shockRhy = r[1]; } save(); return paint(); }
+    case 'shockyes': modal = null; count('shocks', 1); return paint();
+    case 'shockno': modal = null; log('Şok verilmedi (' + shockRhy + ')'); save(); return paint();
     case 'rhyskip': modal = null; return paint();
     case 'act': { if (st.acts[d.k]) return; st.acts[d.k] = now(); if (d.k === 'iv') st.chk.damar = 'ok'; log(ACTS.find((x) => x[0] === d.k)[1]); save(); return paint(); }
     case 'editt': modal = 'time'; edit = 0; return paint();
