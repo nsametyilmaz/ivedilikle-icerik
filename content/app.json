@@ -1,6 +1,6 @@
 {
- "versionCode": 14,
- "versionName": "1.9.0",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.0.apk",
- "notes": "Alt menünün ortasında ARREST butonu: arrest koçu (süre, şok/adrenalin/amiodaron sayaçları, 2 dakikada bir nabız kontrolü, ritim seçimi, ROSC/Arrest geçişi, 5H 5T ve POCUS koç soruları, isteğe bağlı metronom ve sesli uyarı, döküm paylaşma, son 20 arrest kaydı). Galeri sekmesi ana sayfadaki kutuya taşındı; ana sayfada her gün değişen \"Galeriden\" şeridi."
+ "versionCode": 15,
+ "versionName": "1.9.1",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.1.apk",
+ "notes": "Arrest koçu sadeleşti: üst blok yarı boyda (Toplam, Arrest ve ROSC süreleri küçük), 5H 5T ve POCUS dokununca açılıp sırayla soruyor, olay kaydı en altta açılır bar. Girişimler, ritim şeridi ve ROSC sonrası kutusu kaldırıldı; ritim yalnız nabız varken soruluyor. Arrestte durum çubuğu kırmızı, ROSC'ta yeşil."
 }
