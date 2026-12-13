@@ -18,3 +18,6 @@ import bt_sema, bt_gercek
 bt = os.path.join(HERE, '..', '..', 'content', 'images', 'bt')
 os.makedirs(bt, exist_ok=True)
 bt_sema.build(bt); bt_gercek.build(bt)
+# İntraserebral kanama: kontrastsız BT büyüme işaretleri -> content/images/noro
+import ich
+ich.build(noro)

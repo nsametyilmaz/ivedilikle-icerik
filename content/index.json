@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 59,
+ "contentVersion": 60,
  "updatedAt": "2026-12-13",
  "chapters": [
   {
@@ -999,7 +999,7 @@
    "title": "İntraserebral kanama",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 2,
+   "version": 3,
    "updatedAt": "2026-12-13",
    "minutes": 35,
    "summary": "Hematom çoğunlukla ilk 3 saatte büyür; büyüme kötüleşme ve ölümle ilişkili. Tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
@@ -5132,6 +5132,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-13-intraserebral-kanama-v3",
+   "date": "2026-12-13",
+   "topicId": "intraserebral-kanama",
+   "title": "İntraserebral kanama: BT büyüme işaretleri görselleri eklendi",
+   "note": "Kontrastsız BT büyüme işaretleri (düzensiz şekil, heterojen dansite, ada, karışım, kara delik, girdap) için 7 şematik görsel eklendi; galeride de görünür."
+  },
   {
    "id": "2026-12-13-intraserebral-kanama-v2",
    "date": "2026-12-13",

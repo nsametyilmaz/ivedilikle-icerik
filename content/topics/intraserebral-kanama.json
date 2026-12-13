@@ -2,7 +2,7 @@
  "id": "intraserebral-kanama",
  "title": "İntraserebral kanama",
  "chapter": "noroloji",
- "version": 2,
+ "version": 3,
  "updatedAt": "2026-12-13",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -583,6 +583,55 @@
         "utdichdx",
         "ncct20"
        ]
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-buyume-isaretleri.svg",
+       "title": "Kontrastsız BT büyüme işaretleri: özet",
+       "caption": "Altı işaret yan yana; yeşil çerçeveli düzgün, homojen hematom karşılaştırma içindir.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-duzensiz.svg",
+       "title": "Düzensiz şekil",
+       "caption": "Kenarı çok loblu, çentikli hematom.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-heterojen.svg",
+       "title": "Heterojen dansite",
+       "caption": "Hematom içinde 3 veya daha fazla hipodens odak.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-ada.svg",
+       "title": "Ada işareti",
+       "caption": "Ana hematomdan ayrı, etrafa saçılmış 3 veya daha fazla küçük hematom.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-blend.svg",
+       "title": "Karışım (blend) işareti",
+       "caption": "Hiperdens kısım ile > 18 HU daha düşük kısım yan yana, sınır keskin.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-karadelik.svg",
+       "title": "Kara delik işareti",
+       "caption": "Hematom içinde kenara değmeyen, > 28 HU daha düşük kapalı odak.",
+       "credit": "Özgün şema: İvedilikle"
+      },
+      {
+       "type": "image",
+       "src": "images/noro/ich-bt-swirl.svg",
+       "title": "Girdap (swirl) işareti",
+       "caption": "Hiperdens hematom içinde girdap gibi kıvrılan hipo-izodens alan.",
+       "credit": "Özgün şema: İvedilikle"
       },
       {
        "type": "callout",
