@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 58,
+ "contentVersion": 59,
  "updatedAt": "2026-12-13",
  "chapters": [
   {
@@ -999,10 +999,10 @@
    "title": "İntraserebral kanama",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 15,
-   "summary": "Hematom ilk saatlerde büyür: tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
+   "version": 2,
+   "updatedAt": "2026-12-13",
+   "minutes": 35,
+   "summary": "Hematom çoğunlukla ilk 3 saatte büyür; büyüme kötüleşme ve ölümle ilişkili. Tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
    "kind": "topic"
   },
   {
@@ -5132,6 +5132,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-13-intraserebral-kanama-v2",
+   "date": "2026-12-13",
+   "topicId": "intraserebral-kanama",
+   "title": "İntraserebral kanama: tanı, tedavi ve prognoz genişletildi",
+   "note": "İki UpToDate konusuna göre (yalnız bağlantı, kendi özetimiz) genişletildi: mekanizma, nedenler ve risk faktörleri; lokalizasyona göre klinik tablo; MR'da kanama evreleri, spot işareti ve kontrastsız BT büyüme işaretleri, ABC/2 örneği, kime ileri görüntüleme; kan basıncı (SKB > 220 dahil) ve ilaç dozları, tansiyon çalışmaları; geri döndürme tablosu, ANNEXA-I, PATCH, FAST/FASTEST/TICH-2; KİBAS önlemleri ve ozmotik dozlar; cerrahi (serebellar, ENRICH, STICH, SWITCH); nöbet ve tıbbi komplikasyonlar (seftriakson, VTE); prognoz, ICH ve FUNC skoru hesaplayıcıları, mRS. ESO/EANS 2025 kılavuzu eklendi."
+  },
   {
    "id": "2026-12-13-tia-v2",
    "date": "2026-12-13",
