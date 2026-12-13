@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "contentVersion": 57,
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-13",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -3739,7 +3739,7 @@
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-13",
    "minutes": 5,
    "summary": "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
    "kind": "topic"
@@ -5133,11 +5133,11 @@
  ],
  "changelog": [
   {
-   "id": "2026-12-11-tukmos-girisimsel-yeterlilikler-v1",
-   "date": "2026-12-11",
+   "id": "2026-12-13-tukmos-girisimsel-yeterlilikler-v1",
+   "date": "2026-12-13",
    "topicId": "tukmos-girisimsel-yeterlilikler",
    "title": "TÜKMOS girişimsel yeterlilikler eklendi",
-   "note": "Yeni: TÜKMOS çekirdek müfredatındaki girişimsel yetkinlikler ve beklenen düzeyler (tablo)."
+   "note": "Yeni: TÜKMOS Acil Tıp Çekirdek Müfredatı v2.4'teki girişimsel yetkinlikler, beklenen düzey ve kıdem (tablo)."
   },
   {
    "id": "2026-12-10-alt-gis-kanama-v2",

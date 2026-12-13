@@ -3,10 +3,10 @@
  "title": "TÜKMOS girişimsel yeterlilikler",
  "chapter": "analjezi-sedasyon-girisimler",
  "version": 1,
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-13",
  "status": "draft",
- "reviewNote": "Kaynaktan olduğu gibi aktarıldı: TUKMOS Acil Tıp Çekirdek Müfredatı v2.3. Kesin düzey için asıl belgeye bak.",
- "mainGuideline": "TUKMOS Acil Tıp Çekirdek Müfredatı v2.3 (2017)",
+ "reviewNote": "Kaynaktan olduğu gibi aktarıldı: TUKMOS Acil Tıp Çekirdek Müfredatı v2.4. Kesin düzey için asıl belgeye bak.",
+ "mainGuideline": "TUKMOS Acil Tıp Çekirdek Müfredatı v2.4 (2019)",
  "summary": [
   "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
   "Düzey 1: bilir ve açıklar; 2: acil durumda kılavuz eşliğinde ya da gözetimle yapar; 3: karmaşık olmayan tipik olguda yapar; 4: her olguda yapar.",
@@ -43,14 +43,14 @@
       ]
      ],
      "refs": [
-      "tukmos23"
+      "tukmos24"
      ]
     },
     {
      "type": "p",
-     "text": "Kaynak: TUKMOS Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.3 (12.10.2017'den itibaren geçerli), girişimsel yetkinlikler tablosu. Asıl belgede her satırda öğrenme yöntemi (YE: yapılandırılmış eğitim, UE: uygulamalı eğitim, BE: bağımsız öğrenme) de yazar; burada yalnız düzeyler var.",
+     "text": "Kaynak: TUKMOS Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (11.09.2019'dan itibaren geçerli), girişimsel yetkinlikler tablosu. Her satırda düzeyin yanında belgedeki **kıdem** (1 veya 2) de yazıyor: yetkinliğin müfredatta hangi kıdem grubunda yer aldığını gösterir. Belgeye göre nöbette ve ayaktan hastada sık gereken yetkinlikler 1. kıdemde sınıflanır. Asıl belgede her satırda öğrenme yöntemi (YE: yapılandırılmış eğitim, UE: uygulamalı eğitim, BE: bağımsız öğrenme) de yazar; tüm girişimlerde üçü birden geçiyor.",
      "refs": [
-      "tukmos23"
+      "tukmos24"
      ]
     }
    ]
@@ -73,11 +73,11 @@
        "rows": [
         [
          "Yetişkin ve çocuklarda kardiyopulmoner resüsitasyon (KPR)",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -97,19 +97,19 @@
        "rows": [
         [
          "Temel ve ileri hava yolu yönetimi",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Alternatif hava yolu yönetimi",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Zor hava yolu yönetimi",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -129,35 +129,35 @@
        "rows": [
         [
          "Kritik hasta monitörizasyonu",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Hızlı ardışık entübasyon",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Girişimsel sedasyon ve analjezi",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "İnvaziv ve non-invaziv mekanik ventilasyon",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Rejyonal anestezi teknikleri",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ],
         [
          "Lokal, topikal anestezi",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "EKG değerlendirme",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -177,27 +177,27 @@
        "rows": [
         [
          "Oksijen tedavisi",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Kan gazı analizi, pulse oksimetre ve kapnografi kullanımı",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Torasentez",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Göğüs tüpü uygulama, sualtı drenaj takibi",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Weaning",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -217,23 +217,23 @@
        "rows": [
         [
          "Defibrilasyon, kardiyoversiyon",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Transkutanöz pacing",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ],
         [
          "Acil perikardiyosentez",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "İnvaziv hemodinamik monitörizasyon",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -253,15 +253,15 @@
        "rows": [
         [
          "Santral venöz kateterizasyon",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "İntraosseöz yol uygulama",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -281,23 +281,23 @@
        "rows": [
         [
          "Nazal tampon uygulaması",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Yabancı cisim çıkarılması",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 2"
         ],
         [
          "Krikotirotomi yapılması",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Trakeostomi yapılması",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -317,31 +317,31 @@
        "rows": [
         [
          "Nazogastrik sonda yerleştirme",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Herni redüksiyonu",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 2"
         ],
         [
          "Gastrik lavaj",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Abdominal parasentez",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Özofagus varisinde balon tamponad",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Yabancı cisim çıkarılması",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -361,23 +361,23 @@
        "rows": [
         [
          "Mesane kateterizasyonu",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Suprapubik sistostomi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Testiküler torsiyon redüksiyonu",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Yabancı cisim çıkarılması",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -397,11 +397,11 @@
        "rows": [
         [
          "Kimyasal, biyolojik, radyolojik ve nükleer dekontaminasyon",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -421,39 +421,39 @@
        "rows": [
         [
          "Eklem aspirasyonu",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 2"
         ],
         [
          "Fraktür immobilizasyonu",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Eklem dislokasyon redüksiyonu",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Omurga tahtası ve spinal immobilizasyon",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Splint uygulama (alçı, flaster, bandaj)",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Kompartman sendromu yönetimi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Fasiotomi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Eskarotomi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -473,11 +473,11 @@
        "rows": [
         [
          "Lomber ponksiyon",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -486,7 +486,7 @@
     },
     {
      "type": "fold",
-     "title": "Obstetrik ve jinekolojik girişimler",
+     "title": "Obstetrik ve jinekolojik girişimler ve beceriler",
      "blocks": [
       {
        "type": "table",
@@ -497,23 +497,23 @@
        "rows": [
         [
          "Acil doğum",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Perimortem sezaryen",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Spekulumla vajinal muayene",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Cinsel istismar olgusunun değerlendirilmesi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -533,23 +533,23 @@
        "rows": [
         [
          "Yabancı cisim çıkarılması",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Slit lamp",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Lateral kantotomi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Göz içi basınç ölçümü",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -569,15 +569,15 @@
        "rows": [
         [
          "Isıtma ve soğutma tekniklerini uygulama",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Alternatif ölçüm yöntemleri",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -586,7 +586,7 @@
     },
     {
      "type": "fold",
-     "title": "Kritik hastanın transportu",
+     "title": "Kritik hastanın transportu becerileri",
      "blocks": [
       {
        "type": "table",
@@ -597,15 +597,15 @@
        "rows": [
         [
          "Telekomünikasyon ve telemedisin uygulamaları",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Hastane öncesi ve hastane içi hasta transportu",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -625,27 +625,27 @@
        "rows": [
         [
          "Apse insizyon ve drenajı",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Yumuşak doku yaralanmaları ve laserasyonların tedavisi",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Yara irrigasyonu ve yara bakımı",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Yara kapatma teknikleri (sütür, stapler, doku yapıştırıcısı)",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Yabancı cisim çıkarılması",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -665,19 +665,19 @@
        "rows": [
         [
          "Uygun adli bildirimleri yapma",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Adli kayıtların yazılması ve korunması",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Uygun örnek alma",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -697,31 +697,31 @@
        "rows": [
         [
          "Yatak başı acil USG kullanımı",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Tomografi yorumlama",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ],
         [
          "MR yorumlama",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ],
         [
          "Direkt grafi yorumlama",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Retrograd sistoüretrogram",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 2"
         ],
         [
          "Yatak başı ekokardiyografi değerlendirme",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -741,19 +741,19 @@
        "rows": [
         [
          "Afete hazırlık",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ],
         [
          "Hastane afet planı düzenlemesi",
-         "**1** · bilir, açıklar"
+         "**1** · bilir, açıklar · kıdem 1"
         ],
         [
          "Kitlesel yaralanmalı olay yönetimi",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -773,23 +773,23 @@
        "rows": [
         [
          "Bilimsel sunum hazırlama",
-         "**4** · her olguda yapar"
+         "**4** · her olguda yapar · kıdem 1"
         ],
         [
          "Sözlü bildiri hazırlama",
-         "**3** · tipik olguda yapar"
+         "**3** · tipik olguda yapar · kıdem 1"
         ],
         [
          "Bilimsel makale hazırlama",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ],
         [
          "Bilimsel çalışma planlama ve uygulama",
-         "**2** · gözetimle yapar"
+         "**2** · gözetimle yapar · kıdem 1"
         ]
        ],
        "refs": [
-        "tukmos23"
+        "tukmos24"
        ]
       }
      ],
@@ -801,14 +801,14 @@
  ],
  "sources": [
   {
-   "id": "tukmos23",
-   "title": "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.3 (girişimsel yetkinlikler, s. 13-15)",
+   "id": "tukmos24",
+   "title": "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (3.7.2 Girişimsel yetkinlikler, s. 13-16)",
    "authors": "TUKMOS (T.C. Sağlık Bakanlığı Tıpta Uzmanlık Kurulu)",
-   "journal": "12.10.2017'den itibaren geçerli",
-   "year": 2017,
+   "journal": "11.09.2019'dan itibaren geçerli",
+   "year": 2019,
    "type": "guideline",
    "license": "free-copyright",
-   "url": "https://shgmtescil.saglik.gov.tr/Eklenti/29636/0/aciltipmufredatv23pdf.pdf"
+   "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/content/belgeler/tukmos-acil-tip-mufredat-v2.4.pdf"
   }
  ]
 }
