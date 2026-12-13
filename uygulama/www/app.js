@@ -61,6 +61,7 @@ const IC = {
   plus: '<text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">A+</text>',
 };
 IC.image = '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9.5" r="1.7" fill="currentColor"/><path d="M4 17l5-4.5 4 3.5 3-2.5 4 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>';
+IC.arrest = '<path d="M12 20.5S3 15 3 8.8C3 5.9 5.3 3.8 7.8 3.8c1.8 0 3.3 1 4.2 2.4.9-1.4 2.4-2.4 4.2-2.4C18.7 3.8 21 5.9 21 8.8 21 15 12 20.5 12 20.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4.5 12h4l1.5-3 2.5 6 1.5-3h5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>';
 const icon = (n) => '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>';
 
 // ---------- durum ----------
@@ -834,9 +835,10 @@ function render(fresh) {
 }
 function renderTabs() {
   const root = S.stack[0].v;
-  const T = [['home', 'Ana sayfa', 'home'], ['topics', 'Konular', 'book'], ['drugs', 'İlaçlar', 'pill'], ['calcs', 'Hesapla', 'calc'], ['gallery', 'Galeri', 'image']];
-  $('#tabs').innerHTML = T.map(([v, l, ic]) => '<button data-tab="' + v + '" class="' + (root === v ? 'on' : '') + '"><span class="ic">' + icon(ic) + '</span>' + l +
-    '</button>').join('');
+  // Arrest koçu taslağı: ortada büyük yuvarlak Arrest butonu; Galeri ana sayfadaki kutudan açılır
+  const T = [['home', 'Ana sayfa', 'home'], ['topics', 'Konular', 'book'], null, ['drugs', 'İlaçlar', 'pill'], ['calcs', 'Hesapla', 'calc']];
+  $('#tabs').innerHTML = T.map((x) => x ? '<button data-tab="' + x[0] + '" class="' + (root === x[0] ? 'on' : '') + '"><span class="ic">' + icon(x[2]) + '</span>' + x[1] + '</button>'
+    : '<button data-act="arrest" class="arrest-tab' + (window.Arrest && Arrest.live() ? ' live' : '') + '" aria-label="Arrest"><span class="ic">' + icon('arrest') + '</span>ARREST</button>').join('');
   const bl = $('.bell'); if (bl) { const n = S.unread.size, bd = bl.querySelector('.badge'); if (n && !bd) bl.insertAdjacentHTML('beforeend', '<span class="badge">' + n + '</span>'); else if (bd) { if (n) bd.textContent = n; else bd.remove(); } }
 }
 
@@ -885,6 +887,7 @@ document.addEventListener('click', (ev) => {
     case 'settings': return go({ v: 'settings' });
     case 'taptaze': return go({ v: 'taptaze' });
     case 'galeri': return go({ v: 'gallery' });
+    case 'arrest': return window.Arrest && Arrest.open();
     case 'updates': return go({ v: 'updates' });
     case 'more': setPref('off_' + d.k, pref('off_' + d.k, 0) + 1); return render(false);
     case 'cleargq': S.gq = ''; $('#gq').value = ''; return renderGallery();
@@ -934,7 +937,7 @@ function doSync() {
 
 // ---------- dışa açık ----------
 window.App = {
-  back() { if (LB.open) { lbClose(); return true; } return back(); },
+  back() { if (window.Arrest && Arrest.isOpen()) return Arrest.back(); if (LB.open) { lbClose(); return true; } return back(); },
   tab,
   openFromNotification(id) { loadIndex(); S.stack = [{ v: 'home' }]; openTopic(id); },
   onUpdateProgress(state, pct, msg) { S.upd = { state, pct, msg }; refreshBanner(); },

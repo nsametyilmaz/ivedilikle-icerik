@@ -145,6 +145,14 @@ public class MainActivity extends Activity {
                 runOnUiThread(() -> requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 7));
         }
         @JavascriptInterface public String imageUrl(String src) { return content.imageUrl(src); }
+        // Arrest koçu: ekran açık kalsın + titreşim
+        @JavascriptInterface public void keepAwake(boolean on) {
+            runOnUiThread(() -> { if (on) getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); });
+        }
+        @JavascriptInterface public void vibrate(long ms) {
+            try { android.os.Vibrator v = (android.os.Vibrator) getSystemService(VIBRATOR_SERVICE); if (v == null) return;
+                if (Build.VERSION.SDK_INT >= 26) v.vibrate(android.os.VibrationEffect.createOneShot(ms, android.os.VibrationEffect.DEFAULT_AMPLITUDE)); else v.vibrate(ms); } catch (Exception ignored) { }
+        }
         @JavascriptInterface public String version() { return Config.VERSION_NAME; }
         @JavascriptInterface public void openUrl(String url) { openExternal(url); }
         @JavascriptInterface public void setBars(String color, boolean darkTheme) {
