@@ -8,6 +8,7 @@ Taptaze taramasında çıkan ve ilgili konu sayfasına henüz işlenmemiş kıla
 - **kardiyojenik-sok**: SCAI SHOCK 2026 güncellemesi (2026-11-06). A-E evreleri 2026 tanımlarıyla (hipoperfüzyon öncelikli, fenotip, seri değerlendirme, arrest değiştiricisi) yenilenecek.
 - **akut-kalp-yetmezligi**: ACVC/HFA/EUSEM acil serviste akut KY uzlaşısı (2026-11-03, Eur Heart J). İlk saatlerdeki fenotipe dayalı acil yaklaşım sayfayla karşılaştırılıp eklenecek.
 - **koah-alevlenmesi**: GOLD 2027 (2026-11-17). Ana kaynak GOLD 2026 → 2027 yapılacak; alevlenme sonrası kardiyovasküler risk ve taburculuk sonrası rehabilitasyon notu eklenecek (acil tedavide büyük değişiklik yok).
+- **hemorajik-sok-ve-masif-transfuzyon**: ACS TQP travmada transfüzyon en iyi uygulama kılavuzu (2026-11-16). Düşük titreli O grubu tam kan seçeneği, nakli geciktirmeyen hastane öncesi transfüzyon, hemostaz sonrası hasta grubuna göre Hb hedefleri, antiplatelet ilişkili kafa içi kanamada trombosit/DDAVP önerisi ve kaynak listesine ACS 2026 eklenecek.
 
 ## Tamam
 - **akut-kalp-yetmezligi**: ESC 2026 kalp yetmezliği kılavuzuna göre yenilendi (sürüm 2, "Ne değişti" bölümü eklendi). (2026-12-05)
