@@ -1,77 +1,450 @@
 {
  "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
- "title": "Akut iskemik inme ve tromboliz/trombektomi",
+ "title": "Akut iskemik inme: tromboliz (tPA) ve trombektomi",
  "chapter": "noroloji",
- "version": 2,
- "updatedAt": "2026-12-06",
+ "version": 3,
+ "updatedAt": "2026-12-17",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AHA/ASA 2026 akut iskemik inme kılavuzu",
+ "mainGuideline": "AHA/ASA 2026 akut iskemik inme kılavuzu + UpToDate (Kasım 2026)",
  "summary": [
-  "Son görülme sağlıklı zamanı (SGS) belirle: tromboliz ve trombektomi kararları buna bağlıdır.",
-  "Kapıdan iğneye hedef ≤ 60 dakika (ideal ≤ 45): glukozu ölç, BT/BT anjiyo, koagülasyonu bekleme (antikoagülan öyküsü yoksa).",
-  "Engelleyici defisitte ilk 4,5 saatte tenekteplaz (0,25 mg/kg, en çok 25 mg, tek bolus) veya alteplaz (0,9 mg/kg, en çok 90 mg) verilir.",
-  "Büyük damar tıkanıklığında trombektomi standarttır: ön dolaşımda 24 saate kadar seçilmiş hastada, baziler tıkanıklıkta NIHSS ≥ 10 ise 24 saate kadar.",
-  "Engelleyici olmayan hafif inmede tromboliz yerine ikili antiagregan tedavi (aspirin + klopidogrel, 21 gün)."
+  "Son görülme sağlıklı zamanı (SGS) her kararı belirler: IV tromboliz < 4,5 saat, trombektomi ≤ 24 saat. Saati tanıkla telefonda doğrula.",
+  "Tromboliz öncesi zorunlu tek kan testi glukozdur. Antikoagülan kullanmayan, kanama bozukluğu şüphesi olmayan hastada trombosit ve INR beklenmez.",
+  "Engelleyici defisitte (NIHSS kaç olursa olsun) < 4,5 saatte tenekteplaz 0,25 mg/kg (en çok 25 mg, tek bolus) veya alteplaz 0,9 mg/kg (en çok 90 mg; %10 bolus, kalanı 60 dakikada).",
+  "tPA kontrendikasyonları kesin ve göreceli diye ikiye ayrılır; tam tablo ve kontrol listesi 'tPA kontrendikasyonları' bölümünde.",
+  "KB tromboliz öncesi < 185/110, sonraki 24 saat < 180/105 mmHg. Reperfüzyon almayan hastada yalnız > 220/120 ise %15 düşür.",
+  "Büyük damar tıkanıklığında (ICA, M1, baziler) trombektomi standarttır; tromboliz trombektomiyi bekletmez, trombektomi trombolizin etkisini beklemez.",
+  "Tromboliz sonrası 24 saat antitrombotik verme. Hafif engelleyici olmayan inme veya yüksek riskli TİA'da tromboliz yerine aspirin + klopidogrel 21 gün."
  ],
  "sections": [
   {
    "key": "ilk",
-   "title": "İlk değerlendirme",
-   "minutes": 3,
+   "title": "İlk değerlendirme ve kod inme",
+   "minutes": 4,
    "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Zaman beyindir: tromboliz her 15 dakika erken başladığında bağımsız yürüyerek taburculuk ve eve dönüş artar, ölüm ve semptomatik kanama azalır.",
+      "Hedef kapıdan iğneye ≤ 45 dakika (en geç 60), kapıdan kasığa (trombektomi) ≤ 90 dakika."
+     ],
+     "refs": [
+      "utdrep",
+      "ais26"
+     ]
+    },
     {
      "type": "flow",
      "title": "Kod inme",
      "steps": [
       {
        "kind": "start",
-       "text": "Ani fokal nörolojik defisit (BE-FAST)"
+       "text": "Ani fokal nörolojik defisit (BE-FAST): ambulans ön bildirimiyle kod inme hemen açılır"
       },
       {
        "kind": "step",
-       "text": "ABC, glukoz (hipoglisemi taklitçidir), SGS saati, NIHSS"
+       "text": "ABC, SpO2 (yalnız < %94 ise O2), parmak ucu glukoz, SGS saati, doğru ağırlık, iki damar yolu, NIHSS"
       },
       {
        "kind": "step",
-       "text": "Kontrastsız BT + BT anjiyo (baş-boyun); gerekiyorsa perfüzyon veya MR"
+       "text": "Kontrastsız BT (veya MR) + baş-boyun BT anjiyo, ilk 20-25 dakikada; EKG BT'yi geciktirmez"
       },
       {
        "kind": "decision",
        "text": "Kanama var mı?",
-       "yes": "İntraserebral kanama veya SAK yolağı",
+       "yes": "İntraserebral kanama / SAK yolağı",
        "no": "İskemik inme"
       },
       {
        "kind": "decision",
-       "text": "SGS ≤ 4,5 saat ve engelleyici defisit?",
-       "yes": "Kontrendikasyon yoksa IV tromboliz",
-       "no": "Uzamış pencere: görüntülemeyle seçim (DWI-FLAIR veya perfüzyon uyumsuzluğu)"
+       "text": "< 4,5 saat ve engelleyici defisit?",
+       "yes": "tPA kontrendikasyon listesi → KB < 185/110 → tromboliz",
+       "no": "Uyanma inmesi veya 4,5-24 saat: ileri görüntülemeyle seçim"
       },
       {
        "kind": "decision",
-       "text": "Büyük damar tıkanıklığı?",
-       "yes": "Trombektomi merkezine (tromboliz gecikmeden, eş zamanlı)",
+       "text": "BT anjiyoda büyük damar tıkanıklığı?",
+       "yes": "Trombektomi (merkez yoksa tromboliz verip sevk)",
        "no": "İnme ünitesi"
       },
       {
        "kind": "end",
-       "text": "Yutma testi yapılana kadar ağızdan bir şey verme"
+       "text": "Yutma testi yapılana kadar ağızdan bir şey verme; tromboliz aldıysa 24 saat antitrombotik yok"
       }
      ],
      "refs": [
+      "utdrep",
+      "utdinit",
       "ais26"
      ]
     },
     {
-     "type": "list",
-     "items": [
-      "BE-FAST: denge (Balance), göz (Eyes), yüz (Face), kol (Arm), konuşma (Speech), zaman (Time).",
-      "Taklitçiler: hipoglisemi, nöbet sonrası Todd paralizisi, migren aurası, konversiyon, ensefalopati, tümör, subdural hematom.",
-      "Antikoagülan kullanmayan hastada trombosit ve INR sonucunu beklemek tromboliz gecikmesine yol açmamalıdır."
+     "type": "table",
+     "headers": [
+      "Hastane içi hedef süreler",
+      "Kapıdan itibaren"
+     ],
+     "rows": [
+      [
+       "Acil hekimi değerlendirmesi, kod inme",
+       "≤ 5 dakika"
+      ],
+      [
+       "İnme ekibi değerlendirmesi",
+       "≤ 10 dakika"
+      ],
+      [
+       "BT/MR başlaması (trombektomi adayında BT anjiyo ile)",
+       "≤ 20 dakika"
+      ],
+      [
+       "Görüntülemenin yorumlanması",
+       "≤ 35 dakika"
+      ],
+      [
+       "IV tromboliz başlaması",
+       "≤ 45 dakika"
+      ],
+      [
+       "Anjiyografi salonuna varış",
+       "≤ 60 dakika"
+      ],
+      [
+       "Trombektomi başlaması",
+       "≤ 90 dakika"
+      ]
      ],
      "refs": [
-      "ais26"
+      "utdrep"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Hangi tetkik ne zaman?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Tetkik",
+        "Ne zaman"
+       ],
+       "rows": [
+        [
+         "Kontrastsız beyin BT veya MR, parmak ucu glukoz, SpO2",
+         "Herkese, hemen"
+        ],
+        [
+         "Baş-boyun BT anjiyo (± perfüzyon) veya MR anjiyo",
+         "Trombektomi adayı olabilecek herkese"
+        ],
+        [
+         "DWI ve FLAIR içeren MR",
+         "Uyanma inmesi veya başlangıcı bilinmeyende uygun merkezde"
+        ],
+        [
+         "EKG, troponin, tam kan, PT/INR, aPTT",
+         "Hemen alınır ama tromboliz için beklenmez (antikoagülan kullanımı veya kanama şüphesi yoksa)"
+        ],
+        [
+         "Anti-Xa, trombin zamanı, ekarin pıhtılaşma zamanı",
+         "DOAK kullanan ve tromboliz adayı olan hastada"
+        ],
+        [
+         "Elektrolit, böbrek, karaciğer, toksikoloji, alkol, β-hCG, AKG, akciğer grafisi",
+         "Seçilmiş hastada; görüntülemeyi ve trombolizi geciktirmez"
+        ],
+        [
+         "Lomber ponksiyon",
+         "BT negatif SAK şüphesinde; yapılırsa 7 gün tromboliz göreceli kontrendikedir"
+        ]
+       ],
+       "refs": [
+        "utdinit"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "İlaç dozu hatalarını önlemek için ağırlık erkenden ve mümkünse tartılarak öğrenilir; trombolitik dozu kiloya göredir.",
+       "refs": [
+        "utdinit"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Hastane öncesi: büyük damar tıkanıklığı ölçekleri",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tanı ölçekleri (FAST, Cincinnati, LAPSS) inmeyi tanır; triyaj ölçekleri (RACE, LAMS, C-STAT) büyük damar tıkanıklığını (BDT) öngörür ve hastanın doğrudan trombektomi merkezine gitmesine yardım eder. AHA/ASA 2026: hastaneler arası sevk iyi işlemiyorsa en yakın trombektomi merkezine doğrudan götürmek düşünülebilir.",
+       "refs": [
+        "utdinit",
+        "ais26"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "race",
+       "title": "RACE ölçeği (hastane öncesi BDT tahmini)",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 4,
+         "label": "0-4: BDT olasılığı düşük",
+         "level": "low",
+         "note": "En yakın tromboliz yapabilen merkez."
+        },
+        {
+         "min": 5,
+         "max": 9,
+         "label": "≥ 5: BDT olasılığı yüksek",
+         "level": "high",
+         "note": "Trombektomi merkezine yönlendirmeyi düşün (yerel sevk protokolü)."
+        }
+       ],
+       "note": "Afazi maddesi yalnız sağ, agnozi maddesi yalnız sol hemiparezide puanlanır; toplam 0-9.",
+       "groups": [
+        {
+         "label": "Yüz felci",
+         "options": [
+          {
+           "label": "Yok",
+           "points": 0
+          },
+          {
+           "label": "Hafif",
+           "points": 1
+          },
+          {
+           "label": "Orta-ağır",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Kol motor",
+         "options": [
+          {
+           "label": "Normal-hafif",
+           "points": 0
+          },
+          {
+           "label": "Orta",
+           "points": 1
+          },
+          {
+           "label": "Ağır (yerçekimine karşı kaldıramıyor)",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Bacak motor",
+         "options": [
+          {
+           "label": "Normal-hafif",
+           "points": 0
+          },
+          {
+           "label": "Orta",
+           "points": 1
+          },
+          {
+           "label": "Ağır",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Baş ve bakış deviasyonu",
+         "options": [
+          {
+           "label": "Yok",
+           "points": 0
+          },
+          {
+           "label": "Var",
+           "points": 1
+          }
+         ]
+        },
+        {
+         "label": "Sağ hemiparezide afazi: 'gözünü kapat', 'yumruk yap'",
+         "options": [
+          {
+           "label": "İkisini de yapıyor",
+           "points": 0
+          },
+          {
+           "label": "Birini yapıyor",
+           "points": 1
+          },
+          {
+           "label": "Hiçbirini yapmıyor",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "Sol hemiparezide agnozi: 'bu kol kimin?', 'iki kolunu kaldırıp alkışla'",
+         "options": [
+          {
+           "label": "Kolunu ve kusurunu tanıyor",
+           "points": 0
+          },
+          {
+           "label": "Birini tanımıyor",
+           "points": 1
+          },
+          {
+           "label": "İkisini de tanımıyor",
+           "points": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "lams",
+       "title": "LAMS (Los Angeles motor ölçeği)",
+       "mode": "pick",
+       "bands": [
+        {
+         "min": 0,
+         "max": 3,
+         "label": "0-3: BDT olasılığı düşük",
+         "level": "low"
+        },
+        {
+         "min": 4,
+         "max": 5,
+         "label": "4-5: BDT olasılığı yüksek",
+         "level": "high"
+        }
+       ],
+       "groups": [
+        {
+         "label": "Yüz düşüklüğü",
+         "options": [
+          {
+           "label": "Yok",
+           "points": 0
+          },
+          {
+           "label": "Var",
+           "points": 1
+          }
+         ]
+        },
+        {
+         "label": "Kol düşmesi",
+         "options": [
+          {
+           "label": "Yok",
+           "points": 0
+          },
+          {
+           "label": "Aşağı kayıyor",
+           "points": 1
+          },
+          {
+           "label": "Hızla düşüyor",
+           "points": 2
+          }
+         ]
+        },
+        {
+         "label": "El kavrama gücü",
+         "options": [
+          {
+           "label": "Normal",
+           "points": 0
+          },
+          {
+           "label": "Zayıf",
+           "points": 1
+          },
+          {
+           "label": "Kavrama yok",
+           "points": 2
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "taklit",
+   "title": "Taklitçiler ve damar sendromları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "İnmeyi taklit edenler: hipoglisemi (ve > 400 mg/dL hiperglisemi), nöbet sonrası Todd paralizisi, migren aurası, senkop, periferik vestibüler bozukluk, ilaç zehirlenmesi, fonksiyonel (konversiyon) defisit, subdural hematom, tümör veya apse, ensefalit, Wernicke, PRES, RCVS, serebral venöz tromboz, MS, sistemik enfeksiyon, geçici global amnezi.",
+      "Antiamiloid tedavi alan Alzheimer hastasında ARIA (ödem veya hemosiderin) inmeyi taklit eder ve trombolizin kesin kontrendikasyonudur.",
+      "Baş ağrısı ve kusma kanamayı (ICH, SAK) düşündürür; ama klinikle ayırmak güvenilmez, görüntüleme şart.",
+      "Dil ısırığı nöbeti, ense sertliği SAK veya menenjiti, bacakta DVT antikoagülan kullanımını, deride peteşi ve ekimoz koagülopatiyi düşündürür. Düşme öyküsünde boyun korunur."
+     ],
+     "refs": [
+      "utdinit"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tutulan damar",
+      "Tipik bulgu"
+     ],
+     "rows": [
+      [
+       "Anterior serebral arter (ACA)",
+       "Bacakta kola ve yüze göre belirgin güçsüzlük ve duyu kaybı, yakalama refleksi, abuli, yürüme apraksisi"
+      ],
+      [
+       "Orta serebral arter (MCA), dominant",
+       "Afazi, yüz ve kolda bacaktan belirgin güçsüzlük ve duyu kaybı, homonim hemianopsi"
+      ],
+      [
+       "MCA, nondominant",
+       "İhmal, anozognozi, yüz-kol ağırlıklı güçsüzlük, homonim hemianopsi"
+      ],
+      [
+       "Posterior serebral arter (PCA)",
+       "Homonim hemianopsi, yazamadan okuyamama (aleksi), talamik duyu kaybı ve ağrı, 3. sinir felci"
+      ],
+      [
+       "Penetran arterler (lakün)",
+       "Saf motor, saf duyusal, duyu-motor, ataksik hemiparezi, dizartri-beceriksiz el"
+      ],
+      [
+       "Vertebrobaziler",
+       "Kraniyal sinir felçleri, çapraz duyu kaybı, diplopi, baş dönmesi, bulantı, dizartri, disfaji, hıçkırık, ataksi, koma; iki taraflı bulgu baziler tıkanıklığı düşündürür"
+      ],
+      [
+       "İç karotis arter (ICA)",
+       "Basamaklı veya dalgalanan MCA sendromu; kollateral yetersizse ACA da tutulur"
+      ]
+     ],
+     "refs": [
+      "utdinit"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Muayenede inme için en öngörücü üç bulgu: yüz felci, kolda düşme veya güçsüzlük ve konuşma bozukluğu.",
+     "refs": [
+      "utdinit"
      ]
     }
    ]
@@ -83,9 +456,10 @@
    "blocks": [
     {
      "type": "p",
-     "text": "**NIH İnme Skalası (NIHSS)** 11 maddeden oluşur, 0-42 puan. Maddeleri sırayla uygula ve hastanın **ilk denemede yaptığını** puanla; 'ne yapabilirdi' diye düzeltme. Puanlanamayan madde (ampütasyon, eklem füzyonu) toplam için 0 sayılır.",
+     "text": "**NIH İnme Skalası (NIHSS)** 11 maddeden oluşur, 0-42 puan. Maddeleri sırayla uygula ve hastanın **ilk denemede yaptığını** puanla; 'ne yapabilirdi' diye düzeltme. Kabaca ≤ 5 hafif, 6-10 orta, ≥ 11 ağır inme.",
      "refs": [
-      "nihss"
+      "nihss",
+      "utdinit"
      ]
     },
     {
@@ -445,20 +819,543 @@
       "Trombolizden sonra ilk 24 saatte düzenli tekrarla; **≥ 4 puan kötüleşme** semptomatik kanama açısından acil BT gerektirir."
      ],
      "refs": [
-      "nihss"
+      "nihss",
+      "utdrep"
      ]
     }
    ]
   },
   {
-   "key": "tromboliz",
-   "title": "IV tromboliz",
-   "minutes": 4,
+   "key": "tpa-kontrendikasyon",
+   "title": "tPA kontrendikasyonları (inmede tromboliz: kesin ve göreceli)",
+   "minutes": 5,
    "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Trombolitik kontrendikasyonları (tromboliz kontrendikasyonları, tPA veya rt-PA kontrendikasyonları; alteplaz ve tenekteplaz için aynı) kesin ve göreceli olarak ikiye ayrılır. Kesin kontrendikasyonda tromboliz verilmez; göreceli kontrendikasyonda yarar ve risk tartılarak verilebilir. Tromboliz öncesi zorunlu tek kan testi glukozdur.",
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA endikasyonu (iki koşul birlikte)",
+      "Açıklama"
+     ],
+     "rows": [
+      [
+       "Engelleyici nörolojik defisit yapan iskemik inme",
+       "NIHSS puanından bağımsız. Muayene sırasında düzelme olsa da defisit engelleyici kaldıkça tedavi edilir."
+      ],
+      [
+       "Başlangıçtan bu yana < 4,5 saat",
+       "Başlangıç bilinmiyorsa hastanın en son normal (veya bazal durumunda) görüldüğü saat (SGS) esas alınır."
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Engelleyici defisit nedir?",
+     "items": [
+      "Tam hemianopsi: NIHSS 3. madde ≥ 2.",
+      "Ağır afazi: NIHSS 9. madde ≥ 2.",
+      "Birden fazla duyuda ağır ihmal veya söndürme: NIHSS 11. madde ≥ 2.",
+      "Yerçekimine karşı sürekli çabayı kısıtlayan herhangi bir güçsüzlük: NIHSS 5 veya 6. madde ≥ 2.",
+      "Toplam NIHSS > 5 yapan her defisit.",
+      "Hasta, ailesi veya hekimin engelleyici saydığı her kalıcı defisit: yürüme ataksisi, disfaji, diplopi gibi NIHSS'in yakalamadığı bulgular; piyanistte ince motor kayıp, spikerde dizartri."
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ],
+     "tone": "turuncu",
+     "tag": "NIHSS 0-5 olsa da"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA kesin (mutlak) kontrendikasyonları",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "**Öykü**",
+       ""
+      ],
+      [
+       "Orta-ağır travmatik beyin hasarı",
+       "Son 14 gün içinde"
+      ],
+      [
+       "Beyin veya omurilik cerrahisi (intrakraniyal, intraspinal)",
+       "Son 14 gün içinde"
+      ],
+      [
+       "Omurilik yaralanması",
+       "Son 3 ay içinde"
+      ],
+      [
+       "İntraaksiyel intrakraniyal tümör",
+       "Beyin parankiminden köken alan (glioma, metastaz). Ekstraaksiyel tümör (menenjiyom) kontrendikasyon değildir"
+      ],
+      [
+       "**Klinik**",
+       ""
+      ],
+      [
+       "Düşürülemeyen kan basıncı",
+       "Sistolik ≥ 185 veya diyastolik ≥ 110 mmHg (IV tedaviyle altına inerse verilebilir)"
+      ],
+      [
+       "Aktif iç kanama",
+       "GİS, GÜS, retroperitoneal vb."
+      ],
+      [
+       "İnfektif endokardit düşündüren tablo",
+       "Ateş, üfürüm, embolik bulgular. Bu hastaya trombektomi yine yapılabilir"
+      ],
+      [
+       "Bilinen veya şüpheli arkus aorta diseksiyonu",
+       "Göğüs-sırt ağrısı, nabız veya tansiyon farkı, geniş mediasten"
+      ],
+      [
+       "Beyin MR'ında ARIA",
+       "Amiloid ilişkili görüntüleme anormalliği (lekanemab, donanemab, aducanumab kullanan Alzheimer hastası)"
+      ],
+      [
+       "Ağır koagülopati",
+       "Aşağıdaki hematolojik eşikler dahil"
+      ],
+      [
+       "**Hematolojik**",
+       ""
+      ],
+      [
+       "Trombosit < 100.000/mm³",
+       "Trombositopeni şüphesi yoksa sonucu bekleme; çıkarsa infüzyonu durdur"
+      ],
+      [
+       "Antikoagülan kullanırken INR > 1,7, PT > 15 sn veya aPTT > 40 sn",
+       "Antikoagülan kullanan veya kullanıp kullanmadığı bilinmeyen hastada sonuç beklenir"
+      ],
+      [
+       "**Beyin BT**",
+       ""
+      ],
+      [
+       "Kanama",
+       "İntraserebral kanama veya subaraknoid kanama"
+      ],
+      [
+       "Geri dönüşsüz hasarı gösteren geniş, belirgin hipodansite",
+       "Silik erken iskemik değişiklikler (hafif hipodansite, gri-beyaz cevher ayrımı kaybı, hiperdens arter) kontrendikasyon değildir"
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA göreceli kontrendikasyonları",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Serum glukozu < 50 mg/dL",
+       "Düzeltilir; defisit sürüyorsa tromboliz verilebilir"
+      ],
+      [
+       "İnme öncesi engellilik (demans dahil)",
+       "Ortak karar; gözlemsel veriler yarar görülebileceğini gösteriyor"
+      ],
+      [
+       "DOAK kullanımı",
+       "Son doz > 48 saat önce (böbrek işlevi normal) veya ilaca özgü test (anti-Xa, trombin zamanı, ekarin) normalse büyük olasılıkla güvenli"
+      ],
+      [
+       "Son 3 ayda iskemik inme",
+       ""
+      ],
+      [
+       "Geçirilmiş intraserebral kanama",
+       "Eski listelerde kesindi; 2026 listesinde göreceli"
+      ],
+      [
+       "Kafa dışı majör travma",
+       "14 gün ile 3 ay arasında"
+      ],
+      [
+       "Kafa dışı majör cerrahi",
+       "Son 10 gün içinde"
+      ],
+      [
+       "GİS veya GÜS kanaması",
+       "Son 21 gün içinde"
+      ],
+      [
+       "İntrakraniyal arter diseksiyonu",
+       "Servikal (kafa dışı) diseksiyon ise yarar genelde ağır basar"
+      ],
+      [
+       "Tedavi edilmemiş intrakraniyal vasküler malformasyon",
+       "AVM, kavernom"
+      ],
+      [
+       "Son 3 ayda STEMI",
+       "Yakın MI sonrası trombolizde perikardiyal kanama ve tamponad bildirildi"
+      ],
+      [
+       "Akut perikardit",
+       ""
+      ],
+      [
+       "Sol atriyum veya sol ventrikül trombüsü",
+       ""
+      ],
+      [
+       "Aktif sistemik malignite",
+       ""
+      ],
+      [
+       "Gebelik ve lohusalık",
+       "Orta-ağır inmede beklenen yarar uterus kanaması riskinden büyükse verilebilir"
+      ],
+      [
+       "Dural ponksiyon (LP, spinal anestezi)",
+       "Son 7 gün içinde"
+      ],
+      [
+       "Bası yapılamayan yerden arter ponksiyonu",
+       "Son 7 gün içinde"
+      ],
+      [
+       "Orta-ağır travmatik beyin hasarı",
+       "14 gün ile 3 ay arasında"
+      ],
+      [
+       "Beyin veya omurilik cerrahisi",
+       "14 gün ile 3 ay arasında"
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yararın genelde riske ağır bastığı durumlar (KE değil)",
+      ""
+     ],
+     "rows": [
+      [
+       "Kafa dışı servikal arter diseksiyonu",
+       ""
+      ],
+      [
+       "Ekstraaksiyel intrakraniyal tümör",
+       "Ör. menenjiyom"
+      ],
+      [
+       "Anjiyografi sırasında gelişen inme",
+       ""
+      ],
+      [
+       "Rüptüre olmamış intrakraniyal anevrizma",
+       ""
+      ],
+      [
+       "Uzak geçmişte GİS veya GÜS kanaması",
+       ""
+      ],
+      [
+       "Uzak geçmişte miyokard enfarktüsü",
+       ""
+      ],
+      [
+       "İnme mi taklitçi mi emin olamamak",
+       "Taklitçilerde tromboliz sonrası kanama yaklaşık %1"
+      ],
+      [
+       "Madde kullanımıyla ilişkili inme",
+       "Kokain, amfetamin"
+      ],
+      [
+       "Moyamoya hastalığında inme",
+       ""
+      ],
+      [
+       "Bilinen orak hücre hastalığında inme",
+       ""
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "tpa-ke-kontrol",
+     "title": "tPA kontrendikasyon kontrol listesi (inme)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "KESİN · Kafa BT'de kanama",
+       "points": 100
+      },
+      {
+       "label": "KESİN · BT'de geniş, belirgin hipodansite (geri dönüşsüz hasar)",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Düşürülemeyen KB ≥ 185/110 mmHg",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Aktif iç kanama",
+       "points": 100
+      },
+      {
+       "label": "KESİN · İnfektif endokardit şüphesi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Arkus aorta diseksiyonu şüphesi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Son 14 günde orta-ağır kafa travması veya beyin/omurilik cerrahisi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Son 3 ayda omurilik yaralanması",
+       "points": 100
+      },
+      {
+       "label": "KESİN · İntraaksiyel beyin tümörü",
+       "points": 100
+      },
+      {
+       "label": "KESİN · MR'da ARIA (anti-amiloid tedavi)",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Trombosit < 100.000 veya antikoagülanla INR > 1,7 / PT > 15 sn / aPTT > 40 sn",
+       "points": 100
+      },
+      {
+       "label": "Göreceli · Glukoz < 50 mg/dL (düzeltilince yeniden bak)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 48 saatte DOAK (test normal değil)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 3 ayda iskemik inme",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Geçirilmiş intraserebral kanama",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · 14 gün-3 ay arası orta-ağır kafa travması veya nöroşirürji",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Kafa dışı majör travma (14 gün-3 ay) veya cerrahi (son 10 gün)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 21 günde GİS veya GÜS kanaması",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 7 günde LP/dural ponksiyon veya bası yapılamayan arter ponksiyonu",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · İntrakraniyal arter diseksiyonu veya tedavisiz vasküler malformasyon",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 3 ayda STEMI, akut perikardit, sol kalp trombüsü",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Aktif sistemik malignite",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Gebelik veya lohusalık",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · İnme öncesi belirgin engellilik",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "İşaretli kontrendikasyon yok: diğer koşullar uygunsa tromboliz ver",
+       "level": "low",
+       "note": "Engelleyici defisit + < 4,5 saat + glukoz kontrol edildi + KB < 185/110."
+      },
+      {
+       "min": 1,
+       "max": 99,
+       "label": "Yalnız göreceli kontrendikasyon: yarar-risk tart",
+       "level": "mid",
+       "note": "Bir veya daha fazla göreceli kontrendikasyona rağmen verilebilir; inmenin ağırlığını ve trombektomi seçeneğini hesaba kat."
+      },
+      {
+       "min": 100,
+       "label": "En az bir KESİN kontrendikasyon: IV tromboliz verme",
+       "level": "high",
+       "note": "Büyük damar tıkanıklığı varsa trombektomi yine seçenek olabilir."
+      }
+     ],
+     "note": "Puanın kendisi anlamsız: kesin = 100, göreceli = 1. Sonuç satırına bak. Liste AHA/ASA 2026 temelli özettir; tam ayrıntı için üstteki tablolar."
+    },
+    {
+     "type": "fold",
+     "title": "Laboratuvar beklenir mi? Uygulama kuralları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Göreceli kontrendikasyon 'verme' demek değildir: yarar ve risk tartılarak bir veya daha fazla göreceli kontrendikasyona rağmen tromboliz verilebilir.",
+        "Tromboliz öncesi zorunlu tek kan testi glukozdur. Trombosit, INR, aPTT sonuçları yalnız şu üç durumda beklenir: kanama bozukluğu veya trombositopeni şüphesi, antikoagülan kullanımı (heparin, varfarin, DOAK), antikoagülan kullanımının bilinmemesi.",
+        "Sonuç beklenmeden başlanan hastada trombosit < 100.000, INR > 1,7, PT > 15 sn veya aPTT > 40 sn çıkarsa infüzyon durdurulur.",
+        "Hızlı tarama: 'Ağızdan antikoagülan alıyor mu? Heparin veya DMAH alıyor mu? Hemodiyaliz hastası mı?' Üçüne de 'hayır' cevabı (DOAK öncesi bir çalışmada) normal PT ve aPTT'yi %100 duyarlılıkla öngördü.",
+        "Terapötik dozda DMAH son 24 saatte yapıldıysa tromboliz önerilmez. Tromboliz öncesi antiagregan (tekli veya ikili) kullanımı kontrendikasyon değildir.",
+        "Hızla düzelen belirtiler yalnız kalan defisit engelleyici olmaktan çıktıysa tedaviyi engeller. Düzelmeyi izlemek için tedaviyi geciktirme."
+       ],
+       "refs": [
+        "ais26",
+        "utdrep"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Eski listelerden bugüne değişenler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Eski listelerde dışlama nedeniydi",
+        "Bugün"
+       ],
+       "rows": [
+        [
+         "Yaş > 80",
+         "Kontrendikasyon değil; yarar genç hastalarla benzer"
+        ],
+        [
+         "NIHSS > 25",
+         "Kontrendikasyon değil; kanama riski artar ama yarar korunur"
+        ],
+        [
+         "3-4,5 saatte: diyabet + eski inme, oral antikoagülan (INR ≤ 1,7)",
+         "ECASS-3'ün dışlama kriterleriydi; artık dışlanmıyor"
+        ],
+        [
+         "İnme başlangıcında nöbet",
+         "Defisitin inmeye bağlı olduğu düşünülüyorsa (ör. BT anjiyoda tıkanıklık) verilebilir"
+        ],
+        [
+         "Mikrokanama (MR'da SWI/GRE)",
+         "MR'a bakmak için tromboliz geciktirilmez; > 10 mikrokanamada risk artabilir"
+        ],
+        [
+         "Hemodiyaliz hastası",
+         "aPTT normalse verilebilir"
+        ],
+        [
+         "Hafif ama engelleyici inme (NIHSS 0-5)",
+         "Tromboliz adayı. Engelleyici olmayan hafif inmede ise tromboliz yerine ikili antiagregan"
+        ]
+       ],
+       "refs": [
+        "ais26",
+        "utdrep",
+        "utdivt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "tromboliz",
+   "title": "IV tromboliz: hazırlık, doz ve izlem",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tromboliz öncesi kontrol",
+      ""
+     ],
+     "rows": [
+      [
+       "Tanı",
+       "Akut iskemik inme; BT veya MR'da kanama ya da başka kontrendikasyon yok"
+      ],
+      [
+       "Zaman",
+       "SGS'den bu yana < 4,5 saat"
+      ],
+      [
+       "Defisit",
+       "Kalıcı, ölçülebilir ve engelleyici"
+      ],
+      [
+       "Glukoz",
+       "Bakıldı (hipoglisemi dışlandı)"
+      ],
+      [
+       "KB",
+       "< 185/110 mmHg"
+      ],
+      [
+       "Damar yolu",
+       "İki geniş damar yolu (alteplaz kendi hattından)"
+      ],
+      [
+       "Ağırlık",
+       "Doğru ağırlık"
+      ]
+     ],
+     "refs": [
+      "utdivt"
+     ]
+    },
     {
      "type": "calc",
      "id": "ivt",
-     "title": "Tromboliz dozu",
+     "title": "Tromboliz dozu (inme)",
      "mode": "formula",
      "inputs": [
       {
@@ -473,13 +1370,19 @@
      ],
      "outputs": [
       {
-       "label": "Tenekteplaz (0,25 mg/kg, en çok 25 mg), tek bolus",
+       "label": "Tenekteplaz: 0,25 mg/kg (en çok 25), 5 sn bolus",
        "expr": "min(0.25*kg, 25)",
        "unit": "mg",
        "decimals": 1
       },
       {
-       "label": "Alteplaz toplam (0,9 mg/kg, en çok 90 mg)",
+       "label": "Tenekteplaz hacmi (5 mg/mL)",
+       "expr": "min(0.25*kg, 25)/5",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "Alteplaz toplam: 0,9 mg/kg (en çok 90)",
        "expr": "min(0.9*kg, 90)",
        "unit": "mg",
        "decimals": 1
@@ -497,114 +1400,849 @@
        "decimals": 1
       }
      ],
-     "note": "Tenekteplazın inme dozu (0,25 mg/kg) miyokard enfarktüsündeki dozdan farklıdır; karıştırma."
+     "note": "Tenekteplazın inme dozu (0,25 mg/kg, en çok 25 mg) STEMI dozunun yaklaşık yarısıdır; karıştırma. 0,4 mg/kg zararlı olabilir (NOR-TEST 2). Prospektüs 10 kg'lık bantlar kullanır: < 60 kg 15 mg, 60-69 kg 17,5 mg, 70-79 kg 20 mg, 80-89 kg 22,5 mg, ≥ 90 kg 25 mg."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Alteplaz: fazla ilacı flakondan önceden çek ve at; pompa ayarı hatalı olsa bile fazla doz gitmez. Japonya'da onaylı 0,6 mg/kg doz ENCHANTED'de 0,9 mg/kg'a eşdeğer bulunmadı.",
+      "Tenekteplaz: tek bolus, 5 saniyede, ardından serum fizyolojik ile yıkama. Hazırlama ve sevk kolaylığı nedeniyle kapıdan iğneye süreyi kısaltır."
+     ],
+     "refs": [
+      "utdivt",
+      "utdrep",
+      "nortest2"
+     ]
     },
     {
      "type": "table",
      "headers": [
-      "Başlıca kontrendikasyonlar (özet)",
-      ""
+      "KB yönetimi",
+      "Hedef ve ilaç"
      ],
      "rows": [
       [
-       "Görüntüleme",
-       "İntrakraniyal kanama; geniş, belirgin hipodansite"
+       "Tromboliz öncesi KB > 185/110",
+       "Labetalol 10-20 mg IV 1-2 dakikada (bir kez tekrar) veya nikardipin 5 mg/saat, 5-15 dakikada bir 2,5 mg/saat artır (en çok 15) veya klevidipin 1-2 mg/saat, 2-5 dakikada bir ikiye katla (en çok 21). Hidralazin, enalaprilat da olur. < 185/110'a inmezse tromboliz verme"
       ],
       [
-       "Öykü",
-       "Son 3 ayda ağır kafa travması veya iskemik inme; geçirilmiş intrakraniyal kanama; intrakraniyal tümör (intraaksiyel); son 21 günde GİS kanaması"
+       "Tromboliz sırası ve sonrası 24 saat",
+       "< 180/105. Sistolik 180-230 veya diyastolik 105-120: labetalol 10 mg IV + 2-8 mg/dk infüzyon veya nikardipin veya klevidipin"
       ],
       [
-       "Koagülasyon",
-       "Trombosit < 100.000, INR > 1,7, son 48 saatte DOAK (düzey bilinmiyorsa), terapötik dozda DMAH son 24 saat"
+       "Kontrol edilemiyor veya diyastolik > 140",
+       "Nitroprusid düşün"
       ],
       [
-       "Tansiyon",
-       "Düşürülemeyen > 185/110 mmHg"
+       "Ölçüm sıklığı",
+       "İlk 2 saat 15 dakikada bir, sonraki 6 saat 30 dakikada bir, sonra 24. saate kadar saatte bir (KB ≥ 180/105 olursa sıklaştır)"
       ],
       [
-       "Diğer",
-       "Enfektif endokardit, aort diseksiyonu, glukoz < 50 mg/dL (düzeltildikten sonra yeniden değerlendir)"
+       "Yoğun düşürme",
+       "Hedef 130-140 (ENCHANTED) işlevsel sonucu değiştirmedi; aşırı düşürme penumbrayı riske atar"
       ]
      ],
      "refs": [
-      "ais26",
-      "esoivt21"
+      "utdivt",
+      "enchbp",
+      "ais26"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "İlk 24 saatte yapılacaklar ve yapılmayacaklar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Nörolojik muayene ve vital bulgular KB ile aynı sıklıkta. Yoğun bakım veya inme ünitesinde en az 24 saat kalp monitörü.",
+        "Heparin, varfarin, DOAK, antiagregan en az 24 saat verilmez (kesin gerekmedikçe). 24. saatte kontrol BT veya MR, kanama yoksa antitrombotik başlanır.",
+        "Mümkünse 24 saat arter kateteri, idrar sondası ve nazogastrik sonda takılmaz.",
+        "Ani nörolojik kötüleşme, bilinç düşmesi, yeni baş ağrısı, bulantı-kusma, ani KB yükselmesi: semptomatik kanama say ve aşağıdaki adımları başlat."
+       ],
+       "refs": [
+        "utdivt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Onam: ne ve nasıl anlatılır?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Alteplaz ve tenekteplaz onaylı tedavilerdir. Hasta veya yakını onam veremiyorsa, engelleyici inmesi olan uygun erişkine 'varsayılan onam' ilkesiyle acil tedavi olarak verilir. Yazılı onam beklemek tedaviyi geciktirmemelidir; sözlü onam yeterlidir.",
+       "refs": [
+        "utdrep"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Kısa anlatım örneği: 'Bu tedavi pıhtıyı eriten bir ilaç, damar yolundan verilir ve ilk 4,5 saatte verilmesi gerekir. Kalıcı sakat kalma riskinizi azaltır; tedaviyi alanlar daha sık engelsiz iyileşir. Her ilaç gibi riski var: ciddi kanama olabilir. Ne kadar erken verirsek iyi sonuç şansı o kadar yüksek.'",
+       "refs": [
+        "utdrep"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "komplikasyon",
+   "title": "Tromboliz komplikasyonları",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Trombolizden sonra her nörolojik kötüleşme, beyin görüntülemesi aksini gösterene kadar kanamadır: infüzyonu durdur, acil BT.",
+     "refs": [
+      "utdivt"
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "Tromboliz sonrası semptomatik kanama",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Kötüleşme, baş ağrısı, kusma, bilinç düşmesi, ani KB artışı"
+      },
+      {
+       "kind": "step",
+       "text": "Alteplaz infüzyonunu hemen durdur"
+      },
+      {
+       "kind": "step",
+       "text": "Acil kontrastsız BT veya MR; kan grubu ve çapraz karşılaştırma, tam kan, trombosit, PT/INR, aPTT, fibrinojen"
+      },
+      {
+       "kind": "decision",
+       "text": "Kanama doğrulandı mı?",
+       "yes": "Kriyopresipitat 10 ünite 10-30 dakikada; fibrinojen 150-200 mg/dL'nin üstüne çıkana kadar tekrarla (10 ünite fibrinojeni yaklaşık 50 mg/dL artırır)",
+       "no": "Başka neden ara (ödem, nöbet, reoklüzyon)"
+      },
+      {
+       "kind": "step",
+       "text": "Antifibrinolitik: traneksamik asit 1000 mg IV 10 dakikada (veya 10-15 mg/kg 10-20 dakikada) ya da aminokaproik asit 4-5 g ilk saatte, sonra 1 g/saat 8 saat"
+      },
+      {
+       "kind": "step",
+       "text": "Varfarin kullanıyorduysa K vitamini + PCC (yoksa TDP); trombosit < 100.000 ise 6-8 ünite trombosit; heparin aldıysa son 4 saatteki her 100 ünite için 1 mg protamin"
+      },
+      {
+       "kind": "end",
+       "text": "Beyin cerrahisi ve hematoloji konsültasyonu; KB, KİBAS, glukoz kontrolü; hematom boşaltılması düşünülebilir (etkinliği kanıtlanmadı)"
+      }
+     ],
+     "refs": [
+      "utdivt"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Orolingual anjiyoödem",
+     "items": [
+      "Alteplaz veya tenekteplaz alanların %1-8'inde; çoğu hafif, geçici ve iskemik hemisferin karşı tarafında, dilde asimetrik başlar.",
+      "Risk: ACE inhibitörü kullanımı, frontal ve insular kortekste iskemi (kadın cinsiyet de bildirildi). Mekanizma büyük ölçüde bradikinin.",
+      "Havayolunu değerlendir: dil ön kısmı ve dudakla sınırlıysa entübasyon gerekmeyebilir; larinks, damak, ağız tabanı veya orofarinks tutulumu ve 30 dakikada hızlı ilerleme yüksek risk.",
+      "Tercih uyanık fiberoptik entübasyon; nazotrakeal yol trombolizden sonra burun kanaması yapabilir; krikotirotomi nadiren gerekir ama hayat tehlikesinde ertelenmez.",
+      "Alteplaz infüzyonunu durdur, ACE inhibitörünü kes.",
+      "Bradikinin blokajı: ikatibant 30 mg SC karın bölgesine (yetersizse 6 saatte bir tekrar, en çok 90 mg/24 saat); yoksa C1 inhibitör konsantresi 20 Ü/kg IV.",
+      "Ürtiker veya anafilaksi eşlik ediyorsa: metilprednizolon 125 mg IV + difenhidramin 50 mg IV + famotidin 20 mg IV; ilerlerse adrenalin (%0,1) 0,3 mL SC veya 0,5 mL nebül (KB artışı ve kanama riski kuramsal)."
+     ],
+     "refs": [
+      "utdivt"
+     ],
+     "tone": "turuncu",
+     "tag": "ACE inhibitörü kullananlarda"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Hafif sistemik kanama (damar yolu yerinden sızma, tansiyon manşeti altında ekimoz, diş eti kanaması) tedaviyi kesmeyi gerektirmez; GİS ve GÜS kanamasında ağırlığa göre durdurulur.",
+      "Yakın zamanda MI geçirmiş hastada perikarda kanama ve tamponad olabilir: tromboliz sonrası hipotansiyonda acil ekokardiyografi.",
+      "Kolesterol embolisi (livedo retikülaris, mor parmak, böbrek yetmezliği) nadir ama ölümcül olabilir."
+     ],
+     "refs": [
+      "utdivt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Kanıt: zaman penceresi ve özel durumlar",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Başlangıçtan tedaviye",
+      "İyi sonuç (mRS 0-1), alteplaz ve kontrol",
+      "NNT"
+     ],
+     "rows": [
+      [
+       "< 3 saat",
+       "%33 ve %23",
+       "10"
+      ],
+      [
+       "3-4,5 saat",
+       "%35 ve %30",
+       "20"
+      ],
+      [
+       "> 4,5 saat",
+       "%33 ve %31 (anlamlı değil)",
+       "-"
+      ]
+     ],
+     "refs": [
+      "emberson14",
+      "utdrep"
      ]
     },
     {
      "type": "list",
      "items": [
-      "Tansiyon tromboliz öncesi < 185/110, sonraki 24 saat < 180/105 mmHg (labetalol, nikardipin veya klevidipin).",
-      "Tromboliz sonrası 24 saat antitrombotik verme; 24. saatte kontrol BT.",
-      "Ani nörolojik kötüleşme, baş ağrısı, kusma: infüzyonu durdur, acil BT, fibrinojen ve kan grubu; kriyopresipitat ve traneksamik asit.",
-      "Orolingual anjiyoödem (özellikle ACE inhibitörü kullananlarda): infüzyonu durdur, antihistaminik ve steroid, gerekirse adrenalin, havayolu.",
-      "Uzamış pencere (uyanma inmesi veya 4,5-9 saat): MR'da DWI-FLAIR uyumsuzluğu veya perfüzyonda kurtarılabilir doku varsa tromboliz düşünülebilir."
+      "Aynı meta-analizde (9 RCT, 6756 hasta) semptomatik kanama %6,8 ve %1,3 (zarar için NNT 18); yarar yaştan ve inme ağırlığından bağımsız. 90. gün ölüm 17,9 ve 16,5 (anlamlılık sınırında).",
+      "Semptomatik kanama oranı tanıma göre değişir: NINDS tanımıyla (her kötüleşme) %5-7, SITS-MOST tanımıyla (NIHSS ≥ 4 kötüleşme) %1,8. Ağır engellilik veya ölüme yol açan kanama için zarar NNT'si yaklaşık 126.",
+      "Sonucu bağımsız olarak değiştirdiği bilinen tek etken tedaviye kadar geçen zamandır. Büyük ve proksimal pıhtılar (ICA) trombolize dirençlidir."
      ],
      "refs": [
-      "ais26"
+      "emberson14",
+      "utdrep",
+      "ninds95",
+      "ecass3"
      ]
+    },
+    {
+     "type": "fold",
+     "title": "Tenekteplaz mı alteplaz mı?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "4,5 saat içinde 11 RCT'yi (yaklaşık 7500 hasta) birleştiren 2024 meta-analizinde tenekteplaz 0,25 mg/kg alteplaza en az eşdeğer: mükemmel sonuç %53,2 ve %50,4 (RR 1,05, sınırda üstün), semptomatik kanama %2,2 ve %2,0, ölüm benzer. BDT'li hastada trombektomi öncesi reperfüzyon tenekteplazla daha sık. FDA inme onayı Şubat 2025. AHA/ASA 2026 ikisini de önerir; tenekteplazın pratik üstünlükleri olabilir.",
+       "refs": [
+        "utdrep",
+        "act22",
+        "ais26"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "0,4 mg/kg tenekteplaz kullanılmaz: NOR-TEST 2 (orta-ağır inme) erken durduruldu; semptomatik kanama %6 ve %1, ölüm %16 ve %5.",
+       "refs": [
+        "nortest2",
+        "utdrep"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Uyanma inmesi ve geniş zaman penceresi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Uyanma inmesi veya başlangıcı bilinmeyen: MR'da DWI pozitif, FLAIR negatif lezyon (≈ 4,5 saatten yeni) ya da perfüzyonda kurtarılabilir doku varsa uzman merkezde tromboliz (WAKE-UP, EXTEND). AHA/ASA 2026: 4,5-9 saatte ileri görüntülemeyle seçilmiş hastada düşünülebilir.",
+        "14 RCT'lik 2026 meta-analizi (4,5 saat sonrası veya uyanma inmesi, > 4100 hasta): mükemmel sonuç %42 ve %34 (NNT ≈ 13), semptomatik kanama %3,0 ve %1,1, ölüm benzer.",
+        "Yalnız kontrastsız BT ile seçim (TWIST) uyanma inmesinde yarar göstermedi: ileri görüntüleme şart.",
+        "BDT, 4,5-24 saat, trombektomi yapılamıyorsa: perfüzyon veya DWI-FLAIR uyumsuzluğu olan hastada tenekteplaz bir seçenek (4 RCT; mRS 0-1 %35,1 ve %28,9). Trombektomi hemen yapılabiliyorsa ek yarar yok (TIMELESS, CHABLIS-T II).",
+        "Baziler tıkanıklık 4,5-24 saat: trombektomi merkezine doğrudan gelende tenekteplaz ek yarar sağlamadı (ATTENTION LATE). TRACE-5 (Çin) olumlu ama doğrulanmalı.",
+        "BDT olmayan, perfüzyonda kurtarılabilir doku olan hasta 4,5-24 saat (OPTION, Çin) ve hafif arka dolaşım inmesi (EXPECTS): yarar sinyali var, kanama artışı ve genellenebilirlik sorunlu; rutin değil.",
+        "24 saatten sonra tromboliz verilmez."
+       ],
+       "refs": [
+        "utdrep",
+        "wakeup",
+        "extend",
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Hafif inme: engelleyici mi?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Engelleyici (bkz. tanım): düzelme olsa da tromboliz ve/veya trombektomi.",
+        "Engelleyici olmayan (NIHSS ≤ 5, tek tek maddeler ≤ 1): tromboliz yararsız. ARAMIS'te ikili antiagregan (yaklaşık 12 gün) alteplaza eşdeğer (mRS 0-1 %93,8 ve %91,4); PRISMS'te alteplaz aspirinden üstün değildi. Bu hastaya aspirin + klopidogrel."
+       ],
+       "refs": [
+        "aramis",
+        "prisms",
+        "utdrep",
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Özel hastalar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Yaklaşım"
+       ],
+       "rows": [
+        [
+         "≥ 80 yaş",
+         "Ölüm daha sık ama yarar korunur; yaş kontrendikasyon değil (UpToDate 3-4,5 saatte > 80 yaşı göreceli sayar)"
+        ],
+        [
+         "İnme öncesi engellilik veya demans",
+         "Çalışmalarda yoktu; gözlemsel veriler yarar görülebileceğini gösteriyor; ortak karar"
+        ],
+        [
+         "Gebelik",
+         "Göreceli; orta-ağır inmede yarar uterus kanaması riskinden büyükse verilebilir"
+        ],
+        [
+         "Çocuk",
+         "Güvenlik verisi yok; ≥ 13 yaş ergende pediatrik inme merkezinde tromboliz ve trombektomi seçenek olabilir"
+        ],
+        [
+         "DOAK kullanan",
+         "Son doz > 48 saat (böbrek normal) veya ilaca özgü test normal: büyük olasılıkla güvenli. Dabigatranı idarusizumabla geri çevirip tromboliz gözlemsel verilerde güvenli görünüyor"
+        ],
+        [
+         "Varfarin, INR ≤ 1,7",
+         "Verilebilir"
+        ],
+        [
+         "Arka dolaşım inmesi",
+         "Ön dolaşımla aynı tromboliz kuralları"
+        ]
+       ],
+       "refs": [
+        "utdrep",
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Tromboliz + erken antitrombotik: deneysel",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Argatroban veya eptifibatid eklemek (MOST) yarar sağlamadı, ölümü artırdı: önerilmez.",
+        "IV aspirin trombolizden sonraki 90 dakikada (ARTIS): kanama arttı, erken durduruldu.",
+        "Tirofiban (ASSET-IT, INSTANT) ve aspirin + tikagrelor (TAPIS) Çin çalışmalarında olumlu sinyal; rutin uygulama değil."
+       ],
+       "refs": [
+        "utdrep",
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
     }
    ]
   },
   {
    "key": "trombektomi",
-   "title": "Mekanik trombektomi",
-   "minutes": 3,
+   "title": "Mekanik trombektomi (EVT)",
+   "minutes": 5,
    "blocks": [
     {
-     "type": "table",
-     "headers": [
-      "Durum",
-      "Yaklaşım (AHA/ASA 2026)"
-     ],
-     "rows": [
-      [
-       "İç karotis veya M1 tıkanıklığı, ilk 6 saat",
-       "Trombektomi (standart)"
-      ],
-      [
-       "6-24 saat",
-       "Görüntülemeyle seçilmiş hastada trombektomi"
-      ],
-      [
-       "Geniş enfarkt çekirdeği (düşük ASPECTS)",
-       "Görüntülemeye göre seçilmiş hastalarda yarar gösterildi"
-      ],
-      [
-       "Baziler arter tıkanıklığı, NIHSS ≥ 10, ≤ 24 saat",
-       "Trombektomi (güçlü öneri)"
-      ]
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "items": [
+      "Ön dolaşım BDT (intrakraniyal ICA veya M1), engelleyici defisit (çoğu kılavuzda NIHSS ≥ 6), ASPECTS ≥ 3, kasık ponksiyonu ≤ 24 saat: trombektomi (tromboliz alsa da almasa da).",
+      "Baziler (veya baziler arterle devam eden vertebral) tıkanıklık, NIHSS ≥ 10, pc-ASPECTS ≥ 6, ≤ 24 saat: trombektomi (güçlü öneri).",
+      "Hafif inmeye yol açan orta damar tıkanıklığında (MeVO) rutin trombektomi önerilmez."
      ],
      "refs": [
+      "utdevt",
       "ais26"
      ]
     },
     {
-     "type": "p",
-     "text": "Trombektomi adayı hastada tromboliz trombektomiyi bekletmez; trombektomi yapılamayan merkezde tromboliz başlatılır ve hasta 'drip and ship' ile sevk edilir.",
+     "type": "table",
+     "headers": [
+      "Kanıt",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "İlk 6 saat (HERMES, 5 RCT, 1287 hasta)",
+       "İşlevsel bağımsızlık (mRS 0-2) %46 ve %27; NNT 3-7,5. Semptomatik kanama ve ölüm farksız. ≥ 80 yaş ve tromboliz alamayanlarda da yararlı"
+      ],
+      [
+       "6-24 saat, klinik-görüntü uyumsuzluğu (DAWN)",
+       "mRS 0-2 %49 ve %13 (NNT 3)"
+      ],
+      [
+       "6-16 saat, perfüzyon uyumsuzluğu (DEFUSE 3)",
+       "mRS 0-2 %45 ve %17 (NNT 3,6)"
+      ],
+      [
+       "6-24 saat, BT anjiyoda kollateral (MR CLEAN-LATE)",
+       "Kayma analizinde yarar; perfüzyon artık zorunlu değil"
+      ],
+      [
+       "Geniş enfarkt çekirdeği (ASPECTS < 6; 6 RCT, ATLAS meta-analizi)",
+       "mRS 0-2 %19,5 ve %7,5 (NNT 8,6); ölüm %31 ve %37. Çekirdek ≥ 150 mL'de yarar yok"
+      ],
+      [
+       "Baziler (VERITAS, 4 RCT)",
+       "mRS 0-3 %45 ve %30; ölüm %36 ve %45; semptomatik kanama %5 ve %0,5"
+      ],
+      [
+       "Orta damar (ESCAPE-MeVO, DISTAL, DISCOUNT)",
+       "Yarar yok, ESCAPE-MeVO'da ölüm arttı. ORIENTAL-MeVO (NIHSS ortanca 10): yarar"
+      ]
+     ],
      "refs": [
-      "ais26"
+      "hermes",
+      "dawn",
+      "defuse3",
+      "select2",
+      "angelaspect",
+      "attention",
+      "baoche",
+      "escapemevo",
+      "distal",
+      "utdevt"
      ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kime trombektomi yapılmaz?",
+      ""
+     ],
+     "rows": [
+      [
+       "Belirgin, yerleşmiş geniş enfarkt",
+       "BT'de koyu geniş hipodansite veya FLAIR'de geniş hiperintensite"
+      ],
+      [
+       "Geniş çekirdek (ASPECTS 3-5 veya ≥ 50 mL) + ağır ek hastalık",
+       "İnme öncesi mRS 4-5 veya beklenen yaşam < 6 ay"
+      ],
+      [
+       "Çekirdek > 150 mL",
+       ""
+      ],
+      [
+       "Hafif inme (NIHSS < 6, UpToDate özetinde < 10) yapan orta damar tıkanıklığı",
+       "M1 sonrası MCA, A1 sonrası ACA, P1 sonrası PCA"
+      ]
+     ],
+     "refs": [
+      "utdevt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bireysel karar: ASPECTS 0-2, 24 saatten sonra uygun görüntülü BDT (LATE-MT), NIHSS ≤ 5 olan BDT (MILD-MT), NIHSS ≥ 10 olan MeVO.",
+      "İnme öncesi mRS 2-3 olan hastalar bağımsız hastalara benzer oranda eski düzeylerine dönebilir.",
+      "Endokardit gibi tromboliz kontrendikasyonu olan hasta trombektomi alabilir."
+     ],
+     "refs": [
+      "utdevt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "ASPECTS nasıl hesaplanır?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ASPECTS, MCA alanını iki kesitte 10 bölgeye ayırır: bazal ganglion düzeyinde kaudat, lentiform, iç kapsül, insula, M1, M2, M3; bunun hemen üstünde M4, M5, M6. Erken iskemik değişiklik (fokal şişme veya hipoatenüasyon) olan her bölge için 10'dan 1 puan düşülür. Normal BT = 10, tüm MCA alanı = 0. DWI'da da kullanılır.",
+       "refs": [
+        "aspects",
+        "utdevt"
+       ]
+      },
+      {
+       "type": "calc",
+       "id": "aspects",
+       "title": "ASPECTS (tutulan bölgeleri işaretle)",
+       "mode": "sum",
+       "items": [
+        {
+         "label": "Kaudat",
+         "points": 1
+        },
+        {
+         "label": "Lentiform çekirdek",
+         "points": 1
+        },
+        {
+         "label": "İç kapsül",
+         "points": 1
+        },
+        {
+         "label": "İnsula",
+         "points": 1
+        },
+        {
+         "label": "M1: ön MCA korteksi (bazal ganglion düzeyi)",
+         "points": 1
+        },
+        {
+         "label": "M2: lateral MCA korteksi (insulanın yanı)",
+         "points": 1
+        },
+        {
+         "label": "M3: arka MCA korteksi",
+         "points": 1
+        },
+        {
+         "label": "M4: ön MCA korteksi (üst kesit)",
+         "points": 1
+        },
+        {
+         "label": "M5: lateral MCA korteksi (üst kesit)",
+         "points": 1
+        },
+        {
+         "label": "M6: arka MCA korteksi (üst kesit)",
+         "points": 1
+        }
+       ],
+       "bands": [
+        {
+         "min": 0,
+         "max": 4,
+         "label": "ASPECTS 10-6: küçük-orta çekirdek",
+         "level": "low",
+         "note": "Klasik trombektomi çalışmalarının hastası (ASPECTS ≥ 6)."
+        },
+        {
+         "min": 5,
+         "max": 7,
+         "label": "ASPECTS 5-3: geniş çekirdek",
+         "level": "mid",
+         "note": "Trombektomi yine yararlı (SELECT2, ANGEL-ASPECT, ATLAS); ağır ek hastalık varsa bireysel karar."
+        },
+        {
+         "min": 8,
+         "max": 10,
+         "label": "ASPECTS 2-0: çok geniş çekirdek",
+         "level": "high",
+         "note": "Yarar belirsiz, bireysel karar; çekirdek > 150 mL'de yarar yok."
+        }
+       ],
+       "note": "Toplam = tutulan bölge sayısı; ASPECTS = 10 − toplam."
+      },
+      {
+       "type": "p",
+       "text": "pc-ASPECTS (arka dolaşım): 10'dan talamus, serebellum ve PCA alanının her biri (sağ-sol ayrı) için 1, mezensefalon ve pons için 2 puan düşülür. Baziler trombektomi için ≥ 6 aranır.",
+       "refs": [
+        "utdevt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Tromboliz + trombektomi (köprü tedavi)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "0-4,5 saatte trombektomi adayı da trombolize uygunsa gecikmeden tromboliz alır; trombektomi trombolizin yanıtını beklemeden başlar.",
+        "Doğrudan trombektomi (trombolizsiz) üstünlüğü kanıtlanmadı. IRIS meta-analizinde yarar eğilimi trombolizden yana ve zamana bağlı: tromboliz başlangıçtan 2 saat 20 dakika içinde başlarsa anlamlı.",
+        "BRIDGE-TNK: trombektomi öncesi tenekteplaz, mRS 0-2 %53 ve %44, kanama artışı yok.",
+        "4,5-24 saat arasında trombektomi planlanan ön dolaşım veya baziler BDT'de trombolizin ek yararı yok.",
+        "Trombektomi merkezi yoksa: tromboliz ver ve sevk et ('drip and ship'). Görüntüler bulut üzerinden paylaşılır."
+       ],
+       "refs": [
+        "utdrep",
+        "iris"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Trombektomide KB ve antitrombotik",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Reperfüzyon öncesi sistolik 140-180 (≥ 150 kollateral akımı korur). Tromboliz aldıysa 24 saat ≤ 180/105.",
+        "Başarılı reperfüzyon sonrası: sistolik < 140'a yoğun düşürme zararlı olabilir (ENCHANTED2/MT, OPTIMAL-BP); çoğu hastada otoregülasyona bırak, > 180 veya hipotansiyonu tedavi et.",
+        "İşlem sırasında rutin aspirin veya heparin kanamayı artırır (MR CLEAN-MED): yalnız stent veya distal emboli gibi özel durumda.",
+        "Trombektomi yöntemi: stent retriver veya aspirasyon kateteri (COMPASS'ta eşit). Başarı ölçütü eTICI 2b-3."
+       ],
+       "refs": [
+        "utdevt",
+        "ench2mt",
+        "mrcleanmed",
+        "ais26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
     }
    ]
   },
   {
    "key": "genel",
-   "title": "Genel bakım",
-   "minutes": 2,
+   "title": "Genel bakım: ilk 24-72 saat",
+   "minutes": 4,
    "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Konu",
+      "Yaklaşım"
+     ],
+     "rows": [
+      [
+       "KB, reperfüzyon almayan hasta",
+       "Yalnız > 220/120 ise (veya eşlik eden AKS, kalp yetmezliği, aort diseksiyonu, hipertansif ensefalopati, preeklampsi) ilk 24 saatte yaklaşık %15 düşür. 48-72 saat sonra nörolojik olarak stabilse > 140/90'da başla; semptomatik büyük arter darlığı dışlanmadan acele etme"
+      ],
+      [
+       "İlaç seçimi",
+       "IV labetalol, nikardipin, klevidipin; nitroprusid ikinci basamak. Dil altı nifedipin kullanılmaz"
+      ],
+      [
+       "Hipotansiyon, hipovolemi",
+       "Düzelt; ilaçla KB yükseltmenin yararı kanıtlanmadı"
+      ],
+      [
+       "Sıvı",
+       "İzotonik salin; hipotonik ve dekstrozlu sıvıdan kaçın"
+      ],
+      [
+       "Glukoz",
+       "< 60 mg/dL hemen düzelt; > 180'de tedavi, hedef 140-180. Yoğun kontrol (80-130) yararsız, hipoglisemi artar (SHINE)"
+      ],
+      [
+       "Oksijen",
+       "SpO2 > %94 olacak kadar; hipoksik olmayana rutin O2 verilmez"
+      ],
+      [
+       "Ateş",
+       "Kaynağı ara ve tedavi et, normotermi; indüklenmiş hipotermi önerilmez"
+      ],
+      [
+       "Yutma",
+       "Su yutma testi yapılmadan ağızdan ilaç ve gıda yok; aspirin rektal verilebilir"
+      ],
+      [
+       "Yatak başı",
+       "KİBAS, aspirasyon veya kalp-akciğer sorunu riski varsa baş nötral, 30°; yoksa en rahat pozisyon. Düz yatış ve 30° arasında fark yok (HeadPoST)"
+      ],
+      [
+       "Mobilizasyon",
+       "24 saat sonra; ilk 24 saatte yoğun mobilizasyon sonucu kötüleştirdi (AVERT)"
+      ],
+      [
+       "Mekanik ventilasyon",
+       "Entübasyondan sonraki 12 saatte tek doz seftriakson 2 g IV ventilatör ilişkili pnömoniyi azaltır"
+      ],
+      [
+       "Ritim",
+       "En az 24 saat monitör (AF ara); uzun süreli izlem gizli AF'yi daha çok yakalar"
+      ],
+      [
+       "Statin",
+       "Ağızdan ilaç alabildiği anda başla veya sürdür"
+      ],
+      [
+       "Fluoksetin",
+       "Motor iyileşme için rutin önerilmez (FOCUS, AFFINITY, EFFECTS)"
+      ]
+     ],
+     "refs": [
+      "utdinit",
+      "ais26",
+      "shine",
+      "avert",
+      "headpost"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İnme ünitesinde izlenen hastaların sonucu daha iyidir. Önlenmesi gereken komplikasyonlar: MI, kalp yetmezliği, aspirasyon pnömonisi, idrar yolu enfeksiyonu, DVT-PE, dehidratasyon, bası yarası, deliryum (yaklaşık %25).",
+     "refs": [
+      "utdinit"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antitrombotik",
+   "title": "Erken antitrombotik tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Tromboliz aldıysa 24 saat hiçbir antitrombotik yok. Almadıysa tanı konur konmaz (yutma testi sonrası) antiagregan başla; mekanizma araştırması bitmesini bekleme.",
+     "refs": [
+      "utdat"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Erken tedavi"
+     ],
+     "rows": [
+      [
+       "Orta-ağır inme (NIHSS > 5) veya düşük riskli TİA (ABCD2 < 4)",
+       "Aspirin 300-325 mg ilk gün, sonra 50-100 mg/gün"
+      ],
+      [
+       "Hafif inme (NIHSS ≤ 5) veya yüksek riskli TİA (ABCD2 ≥ 4), kardiyoembolik değil, ≤ 72 saat",
+       "21 gün ikili antiagregan: aspirin 160-325 mg yükleme + 50-100 mg/gün ve klopidogrel 300-600 mg yükleme + 75 mg/gün; sonra tek antiagregan"
+      ],
+      [
+       "Alternatif ikili tedavi",
+       "Aspirin + tikagrelor 180 mg yükleme, 90 mg günde iki kez (THALES; CYP2C19 kayıp alelinde CHANCE-2)"
+      ],
+      [
+       "İntrakraniyal büyük arterde %70-99 aterosklerotik darlık",
+       "İkili antiagregan 90 güne kadar"
+      ],
+      [
+       "Kardiyoembolik değil, NIHSS ≤ 15, lakün dışı enfarkt veya ateroskleroz; ya da çok yüksek riskli TİA (ABCD2 ≥ 6)",
+       "UpToDate (Kasım 2026): antiagregana ek asundeksian 50 mg/gün (FXIa inhibitörü, FDA onayı 9 Kasım 2026; OCEANIC-STROKE). Bulunduğu yerde; trombolizden sonra 24 saat verilmez"
+      ]
+     ],
+     "refs": [
+      "utdat",
+      "chance",
+      "point",
+      "thales",
+      "inspires"
+     ]
+    },
     {
      "type": "list",
      "items": [
-      "Tromboliz almayan hastada tansiyon ≤ 220/120 ise ilk 48-72 saatte düşürme (aort diseksiyonu, akut koroner sendrom veya kalp yetmezliği yoksa).",
-      "Reperfüzyon sonrası sistolik < 140 mmHg'ye yoğun düşürme önerilmez (zarar sinyali).",
-      "Glukoz 140-180 mg/dL; < 60 düzelt; yoğun glukoz kontrolü (80-130) önerilmez.",
-      "Ateşi düşür, normoksi (SpO2 > %94), yutma değerlendirmesi, erken mobilizasyon (ilk 24 saatte çok yoğun değil).",
-      "Tromboliz almayan hastada aspirin 160-325 mg ilk 24-48 saatte; hafif inme (NIHSS ≤ 3, engelleyici değil) veya yüksek riskli TİA'da aspirin + klopidogrel (yükleme 300-600 mg) 21 gün."
+      "İkili antiagreganın yararı ilk günlerde: tekrarlayan inme %6,3'ten %4,4'e iner (NNT ≈ 53), majör kanama biraz artar; 90 günden uzun ikili tedavi önerilmez (MATCH).",
+      "Aspirin (IST, CAST): 1000 hastada yaklaşık 9 inme veya ölüm önler. Bölünmemiş heparinle tam doz antikoagülan seçilmemiş hastada yararsız, kanamayı artırır; ilerleyen inmede de yararsız.",
+      "NIHSS ≤ 5 olsa da enfarkt büyükse (sağ hemisfer) hemorajik dönüşüm riski yüksek olabilir: tek antiagregan tercih edilebilir.",
+      "Asemptomatik peteşiyel hemorajik dönüşümde aspirin sürebilir; ikili antiagregan kullanılmaz. Semptomatik kanamada tüm antitrombotikler 1-2 hafta kesilir."
      ],
      "refs": [
-      "ais26"
+      "utdat",
+      "ist97",
+      "abcd2"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "AF ve antikoagülan zamanlaması",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Durum",
+        "Oral antikoagülan ne zaman?"
+       ],
+       "rows": [
+        [
+         "TİA",
+         "Hemen"
+        ],
+        [
+         "Küçük-orta enfarkt, stabil, kanama yok",
+         "24-96 saat (DOAK için 48-96 saat makul); erken DOAK güvenli (CATALYST: ≤ 4 gün başlamak 30 günde bileşik olayı azalttı, kanama artmadı)"
+        ],
+        [
+         "Geniş enfarkt, semptomatik hemorajik dönüşüm, kontrolsüz KB",
+         "4-7 gün beklenir (veriler sınırlı); başlamadan önce kontrol BT"
+        ],
+        [
+         "Antikoagülan 48 saatten fazla gecikecekse",
+         "Arada aspirin; antikoagülan başlayınca aspirin kesilir"
+        ]
+       ],
+       "refs": [
+        "utdat",
+        "catalyst"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Akut dönemde AF'li kardiyoembolik inmeye heparin: tekrarlayan inmeyi anlamlı azaltmaz, semptomatik kanamayı artırır (%2,5 ve %0,7). Bolus yapılmaz.",
+        "Sol ventrikül trombüsü veya mekanik ya da doğal kapak trombüsünde, küçük-orta enfarktta erken parenteral antikoagülan düşünülebilir (tartışmalı; tromboliz sonrası 24 saat bekle).",
+        "Antikoagülan kullanırken inme geçiren hasta: önce başka mekanizmayı dışla, uyumu ve etkileşimleri düzelt; varfarinden DOAK'a geçiş bir seçenek. Üçlü tedaviden (antikoagülan + ikili antiagregan) kaçın."
+       ],
+       "refs": [
+        "utdat"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "tuzak",
+   "title": "Yanıltır ve Yanıtlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "'Hafif inme, NIHSS 3, tromboliz gerekmez': tam hemianopsi veya ağır afazi NIHSS'te 2-3 puandır ama engelleyicidir.",
+      "'INR çıkmadan tPA veremem': antikoagülan kullanmayan, kanama bozukluğu şüphesi olmayan hastada yalnız glukoz zorunlu.",
+      "'Düzeliyor, bekleyelim': kalan defisit engelleyiciyse düzelme tedaviyi engellemez; izlemek için bekleme.",
+      "'Tenekteplaz dozu kiloya göre 30-50 mg': o STEMI dozu. İnmede 0,25 mg/kg, en çok 25 mg.",
+      "'Trombolizden sonra aspirin başlayalım': 24 saat ve kontrol BT öncesi antitrombotik yok.",
+      "'BT anjiyo böbreğe zarar verir, kreatinini bekleyelim': BDT şüphesinde kreatinin beklenmez."
+     ],
+     "refs": [
+      "utdrep",
+      "utdivt",
+      "utdinit"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Ekstraaksiyel tümör (menenjiyom), rüptüre olmamış anevrizma, servikal diseksiyon tromboliz engeli değildir.",
+      "Antiagregan (tekli veya ikili) kullanan hasta tromboliz alabilir.",
+      "Glukoz < 50 düzeltildikten sonra defisit sürüyorsa tromboliz verilebilir.",
+      "Endokardit trombolizin kesin kontrendikasyonudur ama trombektomiye engel değildir.",
+      "Taklitçiye tromboliz verildiğinde kanama riski yaklaşık %1: belirsizlik tek başına vazgeçme nedeni değil."
+     ],
+     "refs": [
+      "utdrep",
+      "utdevt"
      ]
     }
    ]
@@ -617,12 +2255,22 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Tenekteplaz tek bolus olduğu için infüzyon pompası, ikinci damar yolu ve 'bolus sonrası infüzyonun unutulması' sorunlarını ortadan kaldırır; trombektomi merkezine sevkte de pratiktir."
+     "text": "Tenekteplaz, alteplazdan üç amino asit değişikliğiyle ayrılır: daha fibrine özgü ve daha uzun etkilidir; bu yüzden tek bolus yeter."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Trombektomi çalışmalarında tedavi edilmesi gereken hasta sayısı yaklaşık 2,6 kişi; tıp tarihindeki en etkili tedavilerden biri."
+     "text": "NINDS çalışmasında tromboliz kaynaklı semptomatik kanama için ağır engellilik veya ölüm açısından zarar NNT'si 126; yarar NNT'si ise ilk 3 saatte 10."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Trombektomi çalışmaları erken durduruldu: MR CLEAN olumlu çıkınca ESCAPE, SWIFT PRIME, EXTEND-IA ve REVASCAT ara analizde kesildi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Japonya'da onaylı alteplaz dozu 0,6 mg/kg'dır; ENCHANTED bunun 0,9 mg/kg kadar etkili olduğunu gösteremedi."
     }
    ]
   },
@@ -635,11 +2283,13 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "SGS saati her şeyi belirler.",
-      "Kapıdan iğneye ≤ 60 dk.",
-      "Tenekteplaz 0,25 mg/kg (en çok 25), alteplaz 0,9 mg/kg (en çok 90).",
-      "Tromboliz öncesi < 185/110, sonra < 180/105.",
-      "LVO = trombektomi; baziler 24 saate kadar."
+      "SGS saati: tromboliz < 4,5 saat, trombektomi ≤ 24 saat.",
+      "Zorunlu tek kan testi: glukoz.",
+      "Tenekteplaz 0,25 mg/kg (en çok 25); alteplaz 0,9 mg/kg (en çok 90; %10 bolus).",
+      "KB: öncesi < 185/110, sonrası 24 saat < 180/105; reperfüzyonsuz hastada > 220/120.",
+      "Kesin KE: kanama, geniş hipodansite, KB ≥ 185/110, aktif kanama, endokardit, arkus diseksiyonu, 14 günde kafa travması/nöroşirürji, intraaksiyel tümör, ARIA, Plt < 100 bin, INR > 1,7.",
+      "Kötüleşme = infüzyonu durdur, BT, kriyopresipitat + traneksamik asit.",
+      "Tromboliz sonrası 24 saat antitrombotik yok."
      ]
     }
    ]
@@ -653,10 +2303,13 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Tromboliz öncesi zorunlu tek laboratuvar testi glukozdur (antikoagülan öyküsü yoksa).",
-      "Orolingual anjiyoödem ACE inhibitörü kullananlarda daha sık.",
-      "Engelleyici olmayan hafif inmede tromboliz yararsız; ikili antiagregan tercih edilir.",
-      "Tromboliz sonrası 24 saat antitrombotik verilmez."
+      "Tromboliz öncesi zorunlu tek laboratuvar testi: glukoz.",
+      "Engelleyici defisit tanımı: NIHSS 3, 9 veya 11. madde ≥ 2, kol veya bacak motor ≥ 2, toplam > 5.",
+      "Alteplaz bolusu toplam dozun %10'u, 1 dakikada; kalan %90 60 dakikada. En çok 90 mg.",
+      "Orolingual anjiyoödem ACE inhibitörü kullananlarda, iskemik hemisferin karşı tarafında; ilk ilaç ikatibant.",
+      "Trombolize bağlı kanamada fibrinojen hedefi ≥ 150 mg/dL: kriyopresipitat 10 ünite.",
+      "Trombektomi: ICA/M1, NIHSS ≥ 6, ASPECTS ≥ 3, ≤ 24 saat; baziler NIHSS ≥ 10, pc-ASPECTS ≥ 6.",
+      "Reperfüzyon almayan iskemik inmede KB > 220/120 değilse düşürülmez."
      ]
     }
    ]
@@ -670,9 +2323,12 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Engelleyici defisiti 'günlük yaşamı veya işini yapmasını engeller mi?' diye sor; NIHSS düşük olsa da afazi veya hemianopsi engelleyicidir.",
-      "Hastanın SGS saatini doğrulamak için tanıkla telefonla konuş ve son mesaj, arama saatini kontrol et.",
-      "Tromboliz kararını aileye zamanında, kısa ve net anlat; yazılı onam beklemek tedaviyi geciktirmemelidir."
+      "SGS'yi ambulans ekibinden tanığın telefonunu alarak doğrula; 'belirtiyi fark ettiği saat' ile 'en son normal görüldüğü saat' sık karışır.",
+      "Alteplazı karıştırılmamış hâlde hasta başında hazır tut; hastayı ambulans sedyesinden doğrudan BT masasına al.",
+      "Hesaplanan dozdan fazlasını flakondan çekip at; flakona hangi endikasyon için hazırlandığını yaz.",
+      "Engelleyici mi diye sor: 'Bu hâliyle evde yıkanabilir, yürüyebilir, işine dönebilir mi?'",
+      "Tromboliz sonrası ilk 24 saat NG sonda, idrar sondası ve arter kateterinden kaçın; kan almak gerekirse bası yapılabilen yer.",
+      "Trombektomi merkezi olmayan hastanede BT anjiyoyu tromboliz sürerken çek, sevki erkenden başlat."
      ]
     }
    ]
@@ -685,9 +2341,16 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "68 yaşında, 80 kg, 1 saat önce başlayan sağ hemiparezi ve afazi; NIHSS 14, KB 196/104, glukoz 132. BT'de kanama yok, BT anjiyoda sol M1 tıkanıklığı.",
+     "text": "68 yaşında, 80 kg, 1 saat önce başlayan sağ hemiparezi ve afazi; NIHSS 14, KB 196/104, glukoz 132. Varfarin veya DOAK kullanmıyor. BT'de kanama yok, ASPECTS 9; BT anjiyoda sol M1 tıkanıklığı. Hastanede trombektomi yok.",
      "question": "Tedavi?",
-     "answer": "Labetalol ile KB < 185/110; tenekteplaz 20 mg tek bolus (veya alteplaz 72 mg: 7,2 mg bolus + 64,8 mg 60 dakikada); tromboliz trombektomiyi geciktirmeden trombektomi merkezine."
+     "answer": "Labetalol 10-20 mg IV ile KB < 185/110; INR beklemeden tenekteplaz 20 mg tek bolus (veya alteplaz 72 mg: 7,2 mg bolus + 64,8 mg 60 dakikada). Tromboliz sırasında sevki başlat (drip and ship); trombektomi trombolizin yanıtını beklemez. 24 saat KB < 180/105, antitrombotik yok."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "74 yaşında, sabah 07:00'de sol kolda güçsüzlük ve dizartriyle uyanıyor; gece 23:00'te normal yatmış. NIHSS 7. Apiksaban kullanıyor, son doz dün akşam 20:00. KB 170/90.",
+     "question": "Tromboliz verilebilir mi?",
+     "answer": "SGS 23:00, yani 8 saat: standart pencere dışında. DOAK son dozdan bu yana < 48 saat, ilaca özgü anti-Xa testi yoksa tromboliz verilmez (göreceli KE ve pencere dışı). BT anjiyo ile BDT ara: varsa trombektomi (≤ 24 saat). BDT yoksa ve MR'da DWI-FLAIR uyumsuzluğu varsa, uzman merkezde ve DOAK etkisi dışlanabilirse tromboliz tartışılabilir."
     }
    ]
   }
@@ -704,6 +2367,56 @@
    "url": "https://doi.org/10.1161/STR.0000000000000513"
   },
   {
+   "id": "utdrep",
+   "title": "UpToDate: Approach to reperfusion therapy for acute ischemic stroke",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Approach%20to%20reperfusion%20therapy%20for%20acute%20ischemic%20stroke"
+  },
+  {
+   "id": "utdivt",
+   "title": "UpToDate: Intravenous thrombolytic therapy for acute ischemic stroke: Therapeutic use",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Intravenous%20thrombolytic%20therapy%20for%20acute%20ischemic%20stroke%3A%20Therapeutic%20use"
+  },
+  {
+   "id": "utdevt",
+   "title": "UpToDate: Endovascular (mechanical) thrombectomy (EVT) for acute ischemic stroke",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Endovascular%20%28mechanical%29%20thrombectomy%20%28EVT%29%20for%20acute%20ischemic%20stroke"
+  },
+  {
+   "id": "utdat",
+   "title": "UpToDate: Early antithrombotic treatment of acute ischemic stroke and transient ischemic attack",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Early%20antithrombotic%20treatment%20of%20acute%20ischemic%20stroke%20and%20transient%20ischemic%20attack"
+  },
+  {
+   "id": "utdinit",
+   "title": "UpToDate: Initial assessment and management of acute stroke",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Initial%20assessment%20and%20management%20of%20acute%20stroke"
+  },
+  {
    "id": "esoivt21",
    "title": "European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke",
    "authors": "Berge E, et al.",
@@ -714,6 +2427,356 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Berge+ESO+guidelines+intravenous+thrombolysis+acute+ischaemic+stroke+2021"
   },
   {
+   "id": "ninds95",
+   "title": "Tissue plasminogen activator for acute ischemic stroke (NINDS rt-PA Stroke Study)",
+   "authors": "NINDS rt-PA Stroke Study Group",
+   "journal": "N Engl J Med. 1995;333(24):1581-1587",
+   "year": 1995,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=tissue+plasminogen+activator+acute+ischemic+stroke+NINDS+1995"
+  },
+  {
+   "id": "ecass3",
+   "title": "Thrombolysis with alteplase 3 to 4.5 hours after acute ischemic stroke (ECASS III)",
+   "authors": "Hacke W, et al.",
+   "journal": "N Engl J Med. 2008;359(13):1317-1329",
+   "year": 2008,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hacke+thrombolysis+alteplase+3+to+4.5+hours+ECASS+III"
+  },
+  {
+   "id": "emberson14",
+   "title": "Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase: a meta-analysis of individual patient data",
+   "authors": "Emberson J, et al.",
+   "journal": "Lancet. 2014;384(9958):1929-1935",
+   "year": 2014,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Emberson+treatment+delay+age+stroke+severity+alteplase+meta-analysis+individual+patient+data"
+  },
+  {
+   "id": "wakeup",
+   "title": "MRI-guided thrombolysis for stroke with unknown time of onset (WAKE-UP)",
+   "authors": "Thomalla G, et al.",
+   "journal": "N Engl J Med. 2018;379(7):611-622",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Thomalla+MRI-guided+thrombolysis+unknown+time+of+onset+WAKE-UP"
+  },
+  {
+   "id": "extend",
+   "title": "Thrombolysis guided by perfusion imaging up to 9 hours after onset of stroke (EXTEND)",
+   "authors": "Ma H, et al.",
+   "journal": "N Engl J Med. 2019;380(19):1795-1803",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ma+thrombolysis+guided+by+perfusion+imaging+up+to+9+hours+EXTEND"
+  },
+  {
+   "id": "act22",
+   "title": "Intravenous tenecteplase compared with alteplase for acute ischaemic stroke in Canada (AcT)",
+   "authors": "Menon BK, et al.",
+   "journal": "Lancet. 2022;400(10347):161-169",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Menon+intravenous+tenecteplase+compared+with+alteplase+AcT+Canada"
+  },
+  {
+   "id": "nortest2",
+   "title": "Safety and outcomes of tenecteplase in moderate and severe ischaemic stroke (NOR-TEST 2, part A)",
+   "authors": "Kvistad CE, et al.",
+   "journal": "Lancet Neurol. 2022;21(6):511-519",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kvistad+tenecteplase+moderate+severe+ischaemic+stroke+NOR-TEST+2"
+  },
+  {
+   "id": "prisms",
+   "title": "Effect of alteplase vs aspirin on functional outcome for patients with acute ischemic stroke and minor nondisabling neurologic deficits (PRISMS)",
+   "authors": "Khatri P, et al.",
+   "journal": "JAMA. 2018;320(2):156-166",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khatri+alteplase+vs+aspirin+minor+nondisabling+neurologic+deficits+PRISMS"
+  },
+  {
+   "id": "aramis",
+   "title": "Dual antiplatelet therapy vs alteplase for patients with minor nondisabling acute ischemic stroke (ARAMIS)",
+   "authors": "Chen HS, et al.",
+   "journal": "JAMA. 2023;329(24):2135-2144",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Chen+dual+antiplatelet+therapy+vs+alteplase+minor+nondisabling+ARAMIS"
+  },
+  {
+   "id": "chance",
+   "title": "Clopidogrel with aspirin in acute minor stroke or transient ischemic attack (CHANCE)",
+   "authors": "Wang Y, et al.",
+   "journal": "N Engl J Med. 2013;369(1):11-19",
+   "year": 2013,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wang+clopidogrel+aspirin+acute+minor+stroke+transient+ischemic+attack+CHANCE+2013"
+  },
+  {
+   "id": "point",
+   "title": "Clopidogrel and aspirin in acute ischemic stroke and high-risk TIA (POINT)",
+   "authors": "Johnston SC, et al.",
+   "journal": "N Engl J Med. 2018;379(3):215-225",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Johnston+clopidogrel+aspirin+acute+ischemic+stroke+high-risk+TIA+POINT+2018"
+  },
+  {
+   "id": "thales",
+   "title": "Ticagrelor and aspirin or aspirin alone in acute ischemic stroke or TIA (THALES)",
+   "authors": "Johnston SC, et al.",
+   "journal": "N Engl J Med. 2020;383(3):207-217",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Johnston+ticagrelor+aspirin+acute+ischemic+stroke+TIA+THALES"
+  },
+  {
+   "id": "inspires",
+   "title": "Dual antiplatelet treatment up to 72 hours after ischemic stroke (INSPIRES)",
+   "authors": "Gao Y, et al.",
+   "journal": "N Engl J Med. 2023;389(26):2413-2424",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gao+dual+antiplatelet+treatment+up+to+72+hours+after+ischemic+stroke+INSPIRES"
+  },
+  {
+   "id": "abcd2",
+   "title": "Validation and refinement of scores to predict very early stroke risk after transient ischaemic attack (ABCD2)",
+   "authors": "Johnston SC, et al.",
+   "journal": "Lancet. 2007;369(9558):283-292",
+   "year": 2007,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Johnston+validation+refinement+scores+predict+very+early+stroke+risk+transient+ischaemic+attack+ABCD2"
+  },
+  {
+   "id": "hermes",
+   "title": "Endovascular thrombectomy after large-vessel ischaemic stroke: a meta-analysis of individual patient data from five randomised trials (HERMES)",
+   "authors": "Goyal M, et al.",
+   "journal": "Lancet. 2016;387(10029):1723-1731",
+   "year": 2016,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Goyal+endovascular+thrombectomy+large-vessel+ischaemic+stroke+meta-analysis+HERMES"
+  },
+  {
+   "id": "dawn",
+   "title": "Thrombectomy 6 to 24 hours after stroke with a mismatch between deficit and infarct (DAWN)",
+   "authors": "Nogueira RG, et al.",
+   "journal": "N Engl J Med. 2018;378(1):11-21",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nogueira+thrombectomy+6+to+24+hours+mismatch+deficit+infarct+DAWN"
+  },
+  {
+   "id": "defuse3",
+   "title": "Thrombectomy for stroke at 6 to 16 hours with selection by perfusion imaging (DEFUSE 3)",
+   "authors": "Albers GW, et al.",
+   "journal": "N Engl J Med. 2018;378(8):708-718",
+   "year": 2018,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Albers+thrombectomy+6+to+16+hours+perfusion+imaging+DEFUSE+3"
+  },
+  {
+   "id": "select2",
+   "title": "Trial of endovascular thrombectomy for large ischemic strokes (SELECT2)",
+   "authors": "Sarraj A, et al.",
+   "journal": "N Engl J Med. 2023;388(14):1259-1271",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sarraj+endovascular+thrombectomy+large+ischemic+strokes+SELECT2"
+  },
+  {
+   "id": "angelaspect",
+   "title": "Trial of endovascular therapy for acute ischemic stroke with large infarct (ANGEL-ASPECT)",
+   "authors": "Huo X, et al.",
+   "journal": "N Engl J Med. 2023;388(14):1272-1283",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Huo+endovascular+therapy+acute+ischemic+stroke+large+infarct+ANGEL-ASPECT"
+  },
+  {
+   "id": "attention",
+   "title": "Trial of endovascular treatment of acute basilar-artery occlusion (ATTENTION)",
+   "authors": "Tao C, et al.",
+   "journal": "N Engl J Med. 2022;387(15):1361-1372",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tao+endovascular+treatment+acute+basilar-artery+occlusion+ATTENTION"
+  },
+  {
+   "id": "baoche",
+   "title": "Trial of thrombectomy 6 to 24 hours after stroke due to basilar-artery occlusion (BAOCHE)",
+   "authors": "Jovin TG, et al.",
+   "journal": "N Engl J Med. 2022;387(15):1373-1384",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jovin+thrombectomy+6+to+24+hours+basilar-artery+occlusion+BAOCHE"
+  },
+  {
+   "id": "escapemevo",
+   "title": "Endovascular treatment of stroke due to medium-vessel occlusion (ESCAPE-MeVO)",
+   "authors": "Goyal M, et al.",
+   "journal": "N Engl J Med. 2025;392(14):1385-1395",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Goyal+endovascular+treatment+stroke+medium-vessel+occlusion+ESCAPE-MeVO"
+  },
+  {
+   "id": "distal",
+   "title": "Endovascular treatment for stroke due to occlusion of medium or distal vessels (DISTAL)",
+   "authors": "Psychogios M, et al.",
+   "journal": "N Engl J Med. 2025;392(14):1374-1384",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Psychogios+endovascular+treatment+occlusion+medium+distal+vessels+DISTAL"
+  },
+  {
+   "id": "iris",
+   "title": "Intravenous alteplase before endovascular treatment for ischaemic stroke: a meta-analysis of individual patient data (IRIS)",
+   "authors": "Majoie CB, et al.",
+   "journal": "Lancet. 2023;401(10372):217-225",
+   "year": 2023,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Majoie+intravenous+alteplase+before+endovascular+treatment+meta-analysis+IRIS"
+  },
+  {
+   "id": "mrcleanmed",
+   "title": "Safety and efficacy of aspirin, unfractionated heparin, both, or neither during endovascular stroke treatment (MR CLEAN-MED)",
+   "authors": "van der Steen W, et al.",
+   "journal": "Lancet. 2022;399(10329):1059-1069",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=van+der+Steen+aspirin+unfractionated+heparin+endovascular+stroke+treatment+MR+CLEAN-MED"
+  },
+  {
+   "id": "enchbp",
+   "title": "Intensive blood pressure reduction with intravenous thrombolysis therapy for acute ischaemic stroke (ENCHANTED)",
+   "authors": "Anderson CS, et al.",
+   "journal": "Lancet. 2019;393(10174):877-888",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Anderson+intensive+blood+pressure+reduction+intravenous+thrombolysis+ENCHANTED"
+  },
+  {
+   "id": "ench2mt",
+   "title": "Intensive blood pressure control after endovascular thrombectomy for acute ischaemic stroke (ENCHANTED2/MT)",
+   "authors": "Yang P, et al.",
+   "journal": "Lancet. 2022;400(10363):1585-1596",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Yang+intensive+blood+pressure+control+after+endovascular+thrombectomy+ENCHANTED2+MT"
+  },
+  {
+   "id": "shine",
+   "title": "Intensive vs standard treatment of hyperglycemia and functional outcome in acute ischemic stroke (SHINE)",
+   "authors": "Johnston KC, et al.",
+   "journal": "JAMA. 2019;322(4):326-335",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Johnston+intensive+standard+treatment+hyperglycemia+acute+ischemic+stroke+SHINE"
+  },
+  {
+   "id": "avert",
+   "title": "Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT)",
+   "authors": "AVERT Trial Collaboration group",
+   "journal": "Lancet. 2015;386(9988):46-55",
+   "year": 2015,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=very+early+mobilisation+within+24+h+stroke+onset+AVERT"
+  },
+  {
+   "id": "headpost",
+   "title": "Cluster-randomized, crossover trial of head positioning in acute stroke (HeadPoST)",
+   "authors": "Anderson CS, et al.",
+   "journal": "N Engl J Med. 2017;376(25):2437-2447",
+   "year": 2017,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Anderson+head+positioning+acute+stroke+HeadPoST"
+  },
+  {
+   "id": "ist97",
+   "title": "The International Stroke Trial (IST): aspirin, subcutaneous heparin, both, or neither among 19435 patients with acute ischaemic stroke",
+   "authors": "International Stroke Trial Collaborative Group",
+   "journal": "Lancet. 1997;349(9065):1569-1581",
+   "year": 1997,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=International+Stroke+Trial+aspirin+subcutaneous+heparin+19435+patients"
+  },
+  {
+   "id": "catalyst",
+   "title": "Early versus later anticoagulation in atrial fibrillation after ischaemic stroke: individual participant data meta-analysis (CATALYST)",
+   "authors": "Dehbi HM, et al.",
+   "journal": "Lancet. 2025",
+   "year": 2025,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CATALYST+early+versus+later+anticoagulation+atrial+fibrillation+ischaemic+stroke+meta-analysis"
+  },
+  {
+   "id": "race",
+   "title": "Design and validation of a prehospital stroke scale to predict large arterial occlusion: the RACE scale",
+   "authors": "Pérez de la Ossa N, et al.",
+   "journal": "Stroke. 2014;45(1):87-91",
+   "year": 2014,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perez+de+la+Ossa+prehospital+stroke+scale+large+arterial+occlusion+rapid+arterial+occlusion+evaluation"
+  },
+  {
+   "id": "lams",
+   "title": "A brief prehospital stroke severity scale identifies ischemic stroke patients harboring persisting large arterial occlusions (LAMS)",
+   "authors": "Nazliel B, et al.",
+   "journal": "Stroke. 2008;39(8):2264-2267",
+   "year": 2008,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nazliel+brief+prehospital+stroke+severity+scale+large+arterial+occlusions"
+  },
+  {
+   "id": "aspects",
+   "title": "Validity and reliability of a quantitative computed tomography score in predicting outcome of hyperacute stroke before thrombolytic therapy (ASPECTS)",
+   "authors": "Barber PA, et al.",
+   "journal": "Lancet. 2000;355(9216):1670-1674",
+   "year": 2000,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barber+validity+reliability+quantitative+computed+tomography+score+ASPECTS"
+  },
+  {
    "id": "nihss",
    "title": "NIH Stroke Scale (resmi form ve uygulama yönergesi)",
    "authors": "National Institute of Neurological Disorders and Stroke",
@@ -722,16 +2785,6 @@
    "type": "tool",
    "license": "open-commercial",
    "url": "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale"
-  },
-  {
-   "id": "utd",
-   "title": "UpToDate: Initial assessment and management of acute stroke",
-   "authors": "UpToDate",
-   "journal": "",
-   "year": 2026,
-   "type": "reference",
-   "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=acute%20ischemic%20stroke%20initial%20assessment"
   }
  ]
 }

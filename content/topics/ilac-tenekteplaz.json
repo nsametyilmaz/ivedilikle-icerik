@@ -1,0 +1,1123 @@
+{
+ "id": "ilac-tenekteplaz",
+ "title": "Tenekteplaz (TNK-tPA, Metalyse)",
+ "kind": "drug",
+ "chapter": "ilac-kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-17",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
+ "mainGuideline": "AHA/ASA 2026 inme + ESC 2023 AKS + prospektüs",
+ "summary": [
+  "Alteplazın üç amino asit değiştirilmiş hâli: daha fibrine özgü, daha uzun etkili; tek IV bolus (5 saniye).",
+  "İskemik inme (< 4,5 saat): 0,25 mg/kg, en çok 25 mg, tek bolus. Alteplaza en az eşdeğer; kapıdan iğneye süreyi kısaltır.",
+  "STEMI: kiloya göre 30-50 mg tek bolus; ≥ 75 yaşta yarım doz. İnme dozunun yaklaşık iki katı: karıştırma.",
+  "tPA kontrendikasyonları alteplazla aynıdır: inme tablosu kesin ve göreceli olarak aşağıda.",
+  "0,4 mg/kg inme dozu kullanılmaz (NOR-TEST 2'de kanama ve ölüm arttı)."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Endikasyon ve dozlar",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Endikasyon",
+      "Erişkin",
+      "Çocuk"
+     ],
+     "rows": [
+      [
+       "**Akut iskemik inme**",
+       "0,25 mg/kg (en çok 25 mg) tek IV bolus, 5 saniyede, ardından SF ile yıkama. Prospektüs bantları: < 60 kg 15 mg (3 mL); 60-69 kg 17,5 mg; 70-79 kg 20 mg; 80-89 kg 22,5 mg; ≥ 90 kg 25 mg (5 mg/mL)",
+       "Veri yok"
+      ],
+      [
+       "**İnme, BDT, 4,5-24 saat, trombektomi yapılamıyor**",
+       "0,25 mg/kg (en çok 25 mg); perfüzyon veya DWI-FLAIR uyumsuzluğuyla seçilmiş hastada seçenek",
+       "-"
+      ],
+      [
+       "**STEMI** (fibrinolitik strateji)",
+       "< 60 kg 30 mg; 60-69 kg 35 mg; 70-79 kg 40 mg; 80-89 kg 45 mg; ≥ 90 kg 50 mg; tek bolus. ≥ 75 yaş: yarım doz. Aspirin + klopidogrel + antikoagülanla",
+       "-"
+      ],
+      [
+       "**Yüksek riskli PE**",
+       "STEMI ile aynı kilo bantları, 5-10 saniyede bolus (endikasyon dışı); ardından heparin",
+       "-"
+      ],
+      [
+       "**PE'ye bağlı kardiyak arrest**",
+       "STEMI kilo bantlarıyla tek bolus + terapötik antikoagülan (endikasyon dışı)",
+       "-"
+      ]
+     ],
+     "refs": [
+      "utdtnk",
+      "ais26",
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "tnk-inme",
+     "title": "İnmede tenekteplaz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz (0,25 mg/kg, en çok 25)",
+       "expr": "min(0.25*kg, 25)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "min(0.25*kg, 25)/5",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "Prospektüs bandı",
+       "expr": "kg < 60 ? 15 : (kg < 70 ? 17.5 : (kg < 80 ? 20 : (kg < 90 ? 22.5 : 25)))",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Metalyse 50 mg (10.000 Ü) flakon 10 mL suyla 5 mg/mL olur. İnmede gereken hacmi çek, kalanını hastaya vermeden at. < 50 kg ve tartılmış ağırlıkta 1 kg'lık hassas doz kullanılabilir; ağırlığı tartmak için tedaviyi geciktirme."
+    },
+    {
+     "type": "calc",
+     "id": "tnk-stemi",
+     "title": "STEMI'de tenekteplaz",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 60,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Doz",
+       "expr": "(kg < 60 ? 30 : (kg < 70 ? 35 : (kg < 80 ? 40 : (kg < 90 ? 45 : 50)))) * (yas >= 75 ? 0.5 : 1)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Hacim (5 mg/mL)",
+       "expr": "(kg < 60 ? 30 : (kg < 70 ? 35 : (kg < 80 ? 40 : (kg < 90 ? 45 : 50)))) * (yas >= 75 ? 0.5 : 1) / 5",
+       "unit": "mL",
+       "decimals": 1
+      }
+     ],
+     "note": "≥ 75 yaşta yarım doz STREAM-2 çalışmasına dayanır."
+    }
+   ]
+  },
+  {
+   "key": "farmakoloji",
+   "title": "Etki ve farmakoloji",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Etki",
+       "Alteplaza göre daha fibrine özgü, PAI-1'e dirençli"
+      ],
+      [
+       "Yarılanma ömrü",
+       "Başlangıç 20-24 dakika, son yaklaşık 90-130 dakika: tek bolus yeter"
+      ],
+      [
+       "Atılım",
+       "Karaciğer; böbrek yetmezliğinde doz değişmez; obezitede ayarlama yok"
+      ],
+      [
+       "Flakon",
+       "Metalyse 50 mg (10.000 Ü) + 10 mL = 5 mg/mL"
+      ]
+     ],
+     "refs": [
+      "utdtnk",
+      "ais26",
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "inme-ke",
+   "title": "tPA kontrendikasyonları (inmede tromboliz: kesin ve göreceli)",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Trombolitik kontrendikasyonları (tromboliz kontrendikasyonları, tPA veya rt-PA kontrendikasyonları; alteplaz ve tenekteplaz için aynı) kesin ve göreceli olarak ikiye ayrılır. Kesin kontrendikasyonda tromboliz verilmez; göreceli kontrendikasyonda yarar ve risk tartılarak verilebilir. Tromboliz öncesi zorunlu tek kan testi glukozdur.",
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA endikasyonu (iki koşul birlikte)",
+      "Açıklama"
+     ],
+     "rows": [
+      [
+       "Engelleyici nörolojik defisit yapan iskemik inme",
+       "NIHSS puanından bağımsız. Muayene sırasında düzelme olsa da defisit engelleyici kaldıkça tedavi edilir."
+      ],
+      [
+       "Başlangıçtan bu yana < 4,5 saat",
+       "Başlangıç bilinmiyorsa hastanın en son normal (veya bazal durumunda) görüldüğü saat (SGS) esas alınır."
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Engelleyici defisit nedir?",
+     "items": [
+      "Tam hemianopsi: NIHSS 3. madde ≥ 2.",
+      "Ağır afazi: NIHSS 9. madde ≥ 2.",
+      "Birden fazla duyuda ağır ihmal veya söndürme: NIHSS 11. madde ≥ 2.",
+      "Yerçekimine karşı sürekli çabayı kısıtlayan herhangi bir güçsüzlük: NIHSS 5 veya 6. madde ≥ 2.",
+      "Toplam NIHSS > 5 yapan her defisit.",
+      "Hasta, ailesi veya hekimin engelleyici saydığı her kalıcı defisit: yürüme ataksisi, disfaji, diplopi gibi NIHSS'in yakalamadığı bulgular; piyanistte ince motor kayıp, spikerde dizartri."
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ],
+     "tone": "turuncu",
+     "tag": "NIHSS 0-5 olsa da"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA kesin (mutlak) kontrendikasyonları",
+      "Ayrıntı"
+     ],
+     "rows": [
+      [
+       "**Öykü**",
+       ""
+      ],
+      [
+       "Orta-ağır travmatik beyin hasarı",
+       "Son 14 gün içinde"
+      ],
+      [
+       "Beyin veya omurilik cerrahisi (intrakraniyal, intraspinal)",
+       "Son 14 gün içinde"
+      ],
+      [
+       "Omurilik yaralanması",
+       "Son 3 ay içinde"
+      ],
+      [
+       "İntraaksiyel intrakraniyal tümör",
+       "Beyin parankiminden köken alan (glioma, metastaz). Ekstraaksiyel tümör (menenjiyom) kontrendikasyon değildir"
+      ],
+      [
+       "**Klinik**",
+       ""
+      ],
+      [
+       "Düşürülemeyen kan basıncı",
+       "Sistolik ≥ 185 veya diyastolik ≥ 110 mmHg (IV tedaviyle altına inerse verilebilir)"
+      ],
+      [
+       "Aktif iç kanama",
+       "GİS, GÜS, retroperitoneal vb."
+      ],
+      [
+       "İnfektif endokardit düşündüren tablo",
+       "Ateş, üfürüm, embolik bulgular. Bu hastaya trombektomi yine yapılabilir"
+      ],
+      [
+       "Bilinen veya şüpheli arkus aorta diseksiyonu",
+       "Göğüs-sırt ağrısı, nabız veya tansiyon farkı, geniş mediasten"
+      ],
+      [
+       "Beyin MR'ında ARIA",
+       "Amiloid ilişkili görüntüleme anormalliği (lekanemab, donanemab, aducanumab kullanan Alzheimer hastası)"
+      ],
+      [
+       "Ağır koagülopati",
+       "Aşağıdaki hematolojik eşikler dahil"
+      ],
+      [
+       "**Hematolojik**",
+       ""
+      ],
+      [
+       "Trombosit < 100.000/mm³",
+       "Trombositopeni şüphesi yoksa sonucu bekleme; çıkarsa infüzyonu durdur"
+      ],
+      [
+       "Antikoagülan kullanırken INR > 1,7, PT > 15 sn veya aPTT > 40 sn",
+       "Antikoagülan kullanan veya kullanıp kullanmadığı bilinmeyen hastada sonuç beklenir"
+      ],
+      [
+       "**Beyin BT**",
+       ""
+      ],
+      [
+       "Kanama",
+       "İntraserebral kanama veya subaraknoid kanama"
+      ],
+      [
+       "Geri dönüşsüz hasarı gösteren geniş, belirgin hipodansite",
+       "Silik erken iskemik değişiklikler (hafif hipodansite, gri-beyaz cevher ayrımı kaybı, hiperdens arter) kontrendikasyon değildir"
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "tPA göreceli kontrendikasyonları",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Serum glukozu < 50 mg/dL",
+       "Düzeltilir; defisit sürüyorsa tromboliz verilebilir"
+      ],
+      [
+       "İnme öncesi engellilik (demans dahil)",
+       "Ortak karar; gözlemsel veriler yarar görülebileceğini gösteriyor"
+      ],
+      [
+       "DOAK kullanımı",
+       "Son doz > 48 saat önce (böbrek işlevi normal) veya ilaca özgü test (anti-Xa, trombin zamanı, ekarin) normalse büyük olasılıkla güvenli"
+      ],
+      [
+       "Son 3 ayda iskemik inme",
+       ""
+      ],
+      [
+       "Geçirilmiş intraserebral kanama",
+       "Eski listelerde kesindi; 2026 listesinde göreceli"
+      ],
+      [
+       "Kafa dışı majör travma",
+       "14 gün ile 3 ay arasında"
+      ],
+      [
+       "Kafa dışı majör cerrahi",
+       "Son 10 gün içinde"
+      ],
+      [
+       "GİS veya GÜS kanaması",
+       "Son 21 gün içinde"
+      ],
+      [
+       "İntrakraniyal arter diseksiyonu",
+       "Servikal (kafa dışı) diseksiyon ise yarar genelde ağır basar"
+      ],
+      [
+       "Tedavi edilmemiş intrakraniyal vasküler malformasyon",
+       "AVM, kavernom"
+      ],
+      [
+       "Son 3 ayda STEMI",
+       "Yakın MI sonrası trombolizde perikardiyal kanama ve tamponad bildirildi"
+      ],
+      [
+       "Akut perikardit",
+       ""
+      ],
+      [
+       "Sol atriyum veya sol ventrikül trombüsü",
+       ""
+      ],
+      [
+       "Aktif sistemik malignite",
+       ""
+      ],
+      [
+       "Gebelik ve lohusalık",
+       "Orta-ağır inmede beklenen yarar uterus kanaması riskinden büyükse verilebilir"
+      ],
+      [
+       "Dural ponksiyon (LP, spinal anestezi)",
+       "Son 7 gün içinde"
+      ],
+      [
+       "Bası yapılamayan yerden arter ponksiyonu",
+       "Son 7 gün içinde"
+      ],
+      [
+       "Orta-ağır travmatik beyin hasarı",
+       "14 gün ile 3 ay arasında"
+      ],
+      [
+       "Beyin veya omurilik cerrahisi",
+       "14 gün ile 3 ay arasında"
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yararın genelde riske ağır bastığı durumlar (KE değil)",
+      ""
+     ],
+     "rows": [
+      [
+       "Kafa dışı servikal arter diseksiyonu",
+       ""
+      ],
+      [
+       "Ekstraaksiyel intrakraniyal tümör",
+       "Ör. menenjiyom"
+      ],
+      [
+       "Anjiyografi sırasında gelişen inme",
+       ""
+      ],
+      [
+       "Rüptüre olmamış intrakraniyal anevrizma",
+       ""
+      ],
+      [
+       "Uzak geçmişte GİS veya GÜS kanaması",
+       ""
+      ],
+      [
+       "Uzak geçmişte miyokard enfarktüsü",
+       ""
+      ],
+      [
+       "İnme mi taklitçi mi emin olamamak",
+       "Taklitçilerde tromboliz sonrası kanama yaklaşık %1"
+      ],
+      [
+       "Madde kullanımıyla ilişkili inme",
+       "Kokain, amfetamin"
+      ],
+      [
+       "Moyamoya hastalığında inme",
+       ""
+      ],
+      [
+       "Bilinen orak hücre hastalığında inme",
+       ""
+      ]
+     ],
+     "refs": [
+      "ais26",
+      "utdrep"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "tpa-ke-kontrol",
+     "title": "tPA kontrendikasyon kontrol listesi (inme)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "KESİN · Kafa BT'de kanama",
+       "points": 100
+      },
+      {
+       "label": "KESİN · BT'de geniş, belirgin hipodansite (geri dönüşsüz hasar)",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Düşürülemeyen KB ≥ 185/110 mmHg",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Aktif iç kanama",
+       "points": 100
+      },
+      {
+       "label": "KESİN · İnfektif endokardit şüphesi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Arkus aorta diseksiyonu şüphesi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Son 14 günde orta-ağır kafa travması veya beyin/omurilik cerrahisi",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Son 3 ayda omurilik yaralanması",
+       "points": 100
+      },
+      {
+       "label": "KESİN · İntraaksiyel beyin tümörü",
+       "points": 100
+      },
+      {
+       "label": "KESİN · MR'da ARIA (anti-amiloid tedavi)",
+       "points": 100
+      },
+      {
+       "label": "KESİN · Trombosit < 100.000 veya antikoagülanla INR > 1,7 / PT > 15 sn / aPTT > 40 sn",
+       "points": 100
+      },
+      {
+       "label": "Göreceli · Glukoz < 50 mg/dL (düzeltilince yeniden bak)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 48 saatte DOAK (test normal değil)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 3 ayda iskemik inme",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Geçirilmiş intraserebral kanama",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · 14 gün-3 ay arası orta-ağır kafa travması veya nöroşirürji",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Kafa dışı majör travma (14 gün-3 ay) veya cerrahi (son 10 gün)",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 21 günde GİS veya GÜS kanaması",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 7 günde LP/dural ponksiyon veya bası yapılamayan arter ponksiyonu",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · İntrakraniyal arter diseksiyonu veya tedavisiz vasküler malformasyon",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Son 3 ayda STEMI, akut perikardit, sol kalp trombüsü",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Aktif sistemik malignite",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · Gebelik veya lohusalık",
+       "points": 1
+      },
+      {
+       "label": "Göreceli · İnme öncesi belirgin engellilik",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "İşaretli kontrendikasyon yok: diğer koşullar uygunsa tromboliz ver",
+       "level": "low",
+       "note": "Engelleyici defisit + < 4,5 saat + glukoz kontrol edildi + KB < 185/110."
+      },
+      {
+       "min": 1,
+       "max": 99,
+       "label": "Yalnız göreceli kontrendikasyon: yarar-risk tart",
+       "level": "mid",
+       "note": "Bir veya daha fazla göreceli kontrendikasyona rağmen verilebilir; inmenin ağırlığını ve trombektomi seçeneğini hesaba kat."
+      },
+      {
+       "min": 100,
+       "label": "En az bir KESİN kontrendikasyon: IV tromboliz verme",
+       "level": "high",
+       "note": "Büyük damar tıkanıklığı varsa trombektomi yine seçenek olabilir."
+      }
+     ],
+     "note": "Puanın kendisi anlamsız: kesin = 100, göreceli = 1. Sonuç satırına bak. Liste AHA/ASA 2026 temelli özettir; tam ayrıntı için üstteki tablolar."
+    },
+    {
+     "type": "fold",
+     "title": "Laboratuvar beklenir mi? Uygulama kuralları",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Göreceli kontrendikasyon 'verme' demek değildir: yarar ve risk tartılarak bir veya daha fazla göreceli kontrendikasyona rağmen tromboliz verilebilir.",
+        "Tromboliz öncesi zorunlu tek kan testi glukozdur. Trombosit, INR, aPTT sonuçları yalnız şu üç durumda beklenir: kanama bozukluğu veya trombositopeni şüphesi, antikoagülan kullanımı (heparin, varfarin, DOAK), antikoagülan kullanımının bilinmemesi.",
+        "Sonuç beklenmeden başlanan hastada trombosit < 100.000, INR > 1,7, PT > 15 sn veya aPTT > 40 sn çıkarsa infüzyon durdurulur.",
+        "Hızlı tarama: 'Ağızdan antikoagülan alıyor mu? Heparin veya DMAH alıyor mu? Hemodiyaliz hastası mı?' Üçüne de 'hayır' cevabı (DOAK öncesi bir çalışmada) normal PT ve aPTT'yi %100 duyarlılıkla öngördü.",
+        "Terapötik dozda DMAH son 24 saatte yapıldıysa tromboliz önerilmez. Tromboliz öncesi antiagregan (tekli veya ikili) kullanımı kontrendikasyon değildir.",
+        "Hızla düzelen belirtiler yalnız kalan defisit engelleyici olmaktan çıktıysa tedaviyi engeller. Düzelmeyi izlemek için tedaviyi geciktirme."
+       ],
+       "refs": [
+        "ais26",
+        "utdrep"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Eski listelerden bugüne değişenler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Eski listelerde dışlama nedeniydi",
+        "Bugün"
+       ],
+       "rows": [
+        [
+         "Yaş > 80",
+         "Kontrendikasyon değil; yarar genç hastalarla benzer"
+        ],
+        [
+         "NIHSS > 25",
+         "Kontrendikasyon değil; kanama riski artar ama yarar korunur"
+        ],
+        [
+         "3-4,5 saatte: diyabet + eski inme, oral antikoagülan (INR ≤ 1,7)",
+         "ECASS-3'ün dışlama kriterleriydi; artık dışlanmıyor"
+        ],
+        [
+         "İnme başlangıcında nöbet",
+         "Defisitin inmeye bağlı olduğu düşünülüyorsa (ör. BT anjiyoda tıkanıklık) verilebilir"
+        ],
+        [
+         "Mikrokanama (MR'da SWI/GRE)",
+         "MR'a bakmak için tromboliz geciktirilmez; > 10 mikrokanamada risk artabilir"
+        ],
+        [
+         "Hemodiyaliz hastası",
+         "aPTT normalse verilebilir"
+        ],
+        [
+         "Hafif ama engelleyici inme (NIHSS 0-5)",
+         "Tromboliz adayı. Engelleyici olmayan hafif inmede ise tromboliz yerine ikili antiagregan"
+        ]
+       ],
+       "refs": [
+        "ais26",
+        "utdrep",
+        "utdivt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "ke-diger",
+   "title": "Kontrendikasyonlar: STEMI ve pulmoner emboli",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Hayatı tehdit eden yüksek riskli (masif) PE'de kesin kontrendikasyonların çoğu göreceli hâle gelir: tromboliz yapılmazsa ölüm riski yüksektir. Kontrendikasyon varsa kateter yönelimli tedavi veya cerrahi embolektomi düşünülür.",
+     "refs": [
+      "escpe19"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "STEMI'de fibrinoliz",
+      "Kontrendikasyon"
+     ],
+     "rows": [
+      [
+       "**Kesin**",
+       ""
+      ],
+      [
+       "Geçirilmiş intrakraniyal kanama veya nedeni bilinmeyen inme",
+       "Her zaman"
+      ],
+      [
+       "İskemik inme",
+       "Son 3 ay (inmenin ilk 4,5 saati hariç)"
+      ],
+      [
+       "SSS hasarı, tümörü veya AV malformasyonu, anevrizma",
+       ""
+      ],
+      [
+       "Kafa veya yüzde ciddi kapalı travma, intrakraniyal-intraspinal cerrahi",
+       "Son 2-3 ay (kırık veya beyin hasarıyla)"
+      ],
+      [
+       "Aktif kanama (adet hariç), bilinen kanama bozukluğu",
+       ""
+      ],
+      [
+       "Şüpheli aort diseksiyonu",
+       ""
+      ],
+      [
+       "Son 24 saatte bası yapılamayan ponksiyon",
+       "Karaciğer biyopsisi, LP"
+      ],
+      [
+       "Acil tedaviye yanıtsız ağır hipertansiyon",
+       ""
+      ],
+      [
+       "**Göreceli**",
+       ""
+      ],
+      [
+       "Son 6 ayda TİA; 3 aydan eski iskemik inme; demans",
+       ""
+      ],
+      [
+       "Oral antikoagülan kullanımı",
+       ""
+      ],
+      [
+       "Gebelik veya doğum sonrası ilk hafta",
+       ""
+      ],
+      [
+       "Başvuruda sistolik > 180 veya diyastolik > 110 mmHg; kronik kötü kontrollü hipertansiyon",
+       ""
+      ],
+      [
+       "İleri karaciğer hastalığı, infektif endokardit, aktif peptik ülser",
+       ""
+      ],
+      [
+       "Travmatik veya uzamış (> 10 dakika) KPR",
+       ""
+      ],
+      [
+       "Son 3 haftada majör cerrahi; son 2-4 haftada iç kanama",
+       ""
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "utdalt",
+      "utdtnk"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pulmoner emboli",
+      "Kontrendikasyon"
+     ],
+     "rows": [
+      [
+       "**Kesin**",
+       ""
+      ],
+      [
+       "Geçirilmiş hemorajik inme veya nedeni bilinmeyen inme",
+       ""
+      ],
+      [
+       "Son 6 ayda iskemik inme",
+       ""
+      ],
+      [
+       "SSS tümörü, yapısal intrakraniyal hastalık",
+       ""
+      ],
+      [
+       "Son 3 haftada majör travma, cerrahi, kafa travması",
+       ""
+      ],
+      [
+       "Kanama diatezi, aktif kanama",
+       ""
+      ],
+      [
+       "**Göreceli**",
+       ""
+      ],
+      [
+       "Son 6 ayda TİA, oral antikoagülan, gebelik veya doğum sonrası ilk hafta",
+       ""
+      ],
+      [
+       "Bası yapılamayan ponksiyon, travmatik resüsitasyon",
+       ""
+      ],
+      [
+       "Dirençli hipertansiyon (sistolik > 180)",
+       ""
+      ],
+      [
+       "İleri karaciğer hastalığı, infektif endokardit, aktif peptik ülser",
+       ""
+      ],
+      [
+       "> 75 yaş, düşük ağırlık (< 60 kg), kadın cinsiyet, diyabetik retinopati, son 10 günde LP",
+       "Kanama riskini artırır"
+      ]
+     ],
+     "refs": [
+      "escpe19",
+      "utdalt",
+      "utdtnk"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Kanıt: tenekteplaz alteplaza karşı",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "11 RCT'lik 2024 meta-analizi (inme, 4,5 saat): mükemmel sonuç %53,2 ve %50,4 (RR 1,05), semptomatik kanama %2,2 ve %2,0, ölüm benzer.",
+      "BDT'li hastada trombektomi öncesi reperfüzyon tenekteplazla daha sık; trombektomi öncesi tenekteplaz (BRIDGE-TNK) işlevsel bağımsızlığı artırdı.",
+      "FDA inme onayı Şubat 2025; AHA/ASA 2026 alteplaz veya tenekteplaz önerir, tenekteplazın pratik üstünlüklerini vurgular."
+     ],
+     "refs": [
+      "utdrep",
+      "ais26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kontrendikasyon",
+   "title": "Kontrendikasyonlar ve dikkat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tenekteplaza veya bileşenlerine aşırı duyarlılık.",
+      "Endikasyona özgü kontrendikasyonlar yukarıdaki tablolarda (inme: kesin ve göreceli; STEMI; PE).",
+      "Kanama riskini artıran durumlar (tüm endikasyonlar): yakın majör cerrahi veya doğum, organ biyopsisi, sistolik > 175 mmHg, akut perikardit, subakut endokardit, ağır karaciğer hastalığı, gebelik, diyabetik hemorajik retinopati, ileri yaş.",
+      "Kas içi enjeksiyon yapma; arter ponksiyonu gerekirse bası yapılabilen yer, en az 30 dakika bası."
+     ],
+     "refs": [
+      "utdtnk",
+      "ais26",
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yanetki",
+   "title": "Yan etkiler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Kanama: inmede semptomatik intrakraniyal kanama yaklaşık %2-3; transfüzyon gerektiren majör kanama yaklaşık %1.",
+      "Anjiyoödem yaklaşık %1 (ACE inhibitörü kullananlarda daha sık), anafilaksi nadir.",
+      "Koroner reperfüzyonda aritmiler (sinüs bradikardisi, hızlanmış idiyoventriküler ritim, VT); kolesterol embolisi."
+     ],
+     "refs": [
+      "utdtnk",
+      "ais26",
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "etkilesim",
+   "title": "Etkileşimler",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Antikoagülanlar (heparin, DMAH, DOAK, varfarin)",
+       "Kanama: birlikte kullanma (X). İnmede 24 saat verilmez; PE'de alteplaz infüzyonu sırasında heparin durdurulur, aPTT 2 katın altına inince başlanır"
+      ],
+      [
+       "Antiagreganlar (aspirin, klopidogrel, GP IIb/IIIa)",
+       "Kanama riski artar (C). İnmede trombolizden sonra 24 saat verilmez; tromboliz öncesi kullanım engel değil"
+      ],
+      [
+       "ACE inhibitörleri",
+       "Orolingual anjiyoödem riski artar"
+      ],
+      [
+       "Traneksamik asit, aminokaproik asit",
+       "Karşılıklı etki azalır (X); kanama tedavisinde bilerek kullanılır"
+      ],
+      [
+       "Asundeksian (FXIa inhibitörü)",
+       "Trombolizden sonra en az 24 saat verilmez"
+      ],
+      [
+       "Lekanemab, donanemab, aducanumab",
+       "Beyin kanaması riski; ARIA inmeyi taklit eder ve trombolizin kesin kontrendikasyonudur"
+      ],
+      [
+       "Defibrotid",
+       "Kanama: birlikte kullanma (X)"
+      ],
+      [
+       "Kaplasizumab, bitkisel antikoagülanlar (ginkgo vb.)",
+       "Kanama riski"
+      ]
+     ],
+     "refs": [
+      "utdtnk",
+      "ais26",
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Tenekteplaz tek bolus olduğu için infüzyon pompası ve ikinci hat gerekmez; hastayı trombektomi merkezine sevk ederken 'infüzyon bitti mi' sorusu ortadan kalkar."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İnme dozu (en çok 25 mg) STEMI dozunun (en çok 50 mg) yarısıdır; 50 mg flakondan inmede en fazla 5 mL çekilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ASSENT-2'de MI'da intrakraniyal kanama < 65 yaşta %0,4, ≥ 75 yaşta %1,7: yaşlıda yarım doz bu yüzden."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İnme: 0,25 mg/kg, en çok 25 mg, 5 sn bolus.",
+      "STEMI: 30-50 mg kilo bandı, ≥ 75 yaşta yarım.",
+      "0,4 mg/kg inmede kullanılmaz.",
+      "Kontrendikasyonlar alteplazla aynı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tenekteplazın inme dozu: 0,25 mg/kg, en çok 25 mg.",
+      "STEMI'de ≥ 75 yaşta yarım doz tenekteplaz (STREAM-2).",
+      "Tenekteplaz alteplaza göre daha fibrine özgü ve daha uzun yarılanma ömürlü: tek bolus."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Flakona 'İNME 0,25 mg/kg' veya 'STEMI' diye yaz; iki doz arasındaki fark ölümcül olabilir.",
+      "İnmede hesaplanan hacmi enjektöre çektikten sonra flakonu hemen at.",
+      "Bolustan sonra damar yolunu SF ile yıka; dekstrozlu hatla karıştırma (çöker)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "80 yaşında, 70 kg, anterior STEMI; en yakın PKG merkezine sevk 3 saat.",
+     "question": "Tromboliz dozu?",
+     "answer": "Tenekteplaz 70-79 kg için 40 mg; ≥ 75 yaş olduğu için yarım doz = 20 mg tek bolus. Klopidogrel 75 mg (yüklemesiz), aspirin, enoksaparin (bolussuz, 0,75 mg/kg SC); farmako-invaziv strateji için sevk."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ais26",
+   "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA)",
+   "authors": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 26 Ocak 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000513"
+  },
+  {
+   "id": "utdtnk",
+   "title": "UpToDate: Tenecteplase: Drug information",
+   "authors": "UpToDate (Lexicomp)",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Tenecteplase%3A%20Drug%20information"
+  },
+  {
+   "id": "utdalt",
+   "title": "UpToDate: Alteplase: Drug information",
+   "authors": "UpToDate (Lexicomp)",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Alteplase%3A%20Drug%20information"
+  },
+  {
+   "id": "utdrep",
+   "title": "UpToDate: Approach to reperfusion therapy for acute ischemic stroke",
+   "authors": "UpToDate (Lexicomp)",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Approach%20to%20reperfusion%20therapy%20for%20acute%20ischemic%20stroke"
+  },
+  {
+   "id": "utdivt",
+   "title": "UpToDate: Intravenous thrombolytic therapy for acute ischemic stroke: Therapeutic use",
+   "authors": "UpToDate (Lexicomp)",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Intravenous%20thrombolytic%20therapy%20for%20acute%20ischemic%20stroke%3A%20Therapeutic%20use"
+  },
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "escpe19",
+   "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+   "authors": "Konstantinides SV, et al.",
+   "journal": "Eur Heart J. 2020;41(4):543-603",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=2019+ESC+guidelines+diagnosis+management+acute+pulmonary+embolism+Konstantinides"
+  },
+  {
+   "id": "stream2",
+   "title": "Pharmaco-invasive strategy with half-dose tenecteplase in patients aged 75 years or older with STEMI (STREAM-2)",
+   "authors": "Van de Werf F, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3807-3818",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=STREAM-2+half-dose+tenecteplase+75+years+STEMI+pharmaco-invasive"
+  },
+  {
+   "id": "dm-tenecteplase",
+   "title": "Tenecteplase - prospektüs (DailyMed)",
+   "authors": "U.S. National Library of Medicine",
+   "journal": "DailyMed",
+   "year": 2025,
+   "type": "reference",
+   "license": "open-commercial",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=Tenecteplase"
+  },
+  {
+   "id": "titck",
+   "title": "KÜB/KT (Kısa Ürün Bilgisi ve Kullanma Talimatı) arama",
+   "authors": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+   "journal": "TİTCK",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.titck.gov.tr/kubkt"
+  }
+ ]
+}
