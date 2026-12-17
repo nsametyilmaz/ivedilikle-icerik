@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 62,
- "updatedAt": "2026-12-13",
+ "contentVersion": 63,
+ "updatedAt": "2026-12-17",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -974,13 +974,13 @@
   },
   {
    "id": "akut-iskemik-inme-ve-tromboliz-trombektomi",
-   "title": "Akut iskemik inme ve tromboliz/trombektomi",
+   "title": "Akut iskemik inme: tromboliz (tPA) ve trombektomi",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 2,
-   "updatedAt": "2026-12-06",
-   "minutes": 24,
-   "summary": "Son görülme sağlıklı zamanı (SGS) belirle: tromboliz ve trombektomi kararları buna bağlıdır.",
+   "version": 3,
+   "updatedAt": "2026-12-17",
+   "minutes": 53,
+   "summary": "Son görülme sağlıklı zamanı (SGS) her kararı belirler: IV tromboliz < 4,5 saat, trombektomi ≤ 24 saat. Saati tanıkla telefonda doğrula.",
    "kind": "topic"
   },
   {
@@ -4472,14 +4472,14 @@
   },
   {
    "id": "ilac-alteplaz-tenekteplaz",
-   "title": "Alteplaz ve tenekteplaz",
+   "title": "Alteplaz (tPA, rt-PA, Actilyse)",
    "chapter": "ilac-kardiyovaskuler",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 16,
-   "summary": "Fibrin seçici plazminojen aktivatörleri."
+   "version": 2,
+   "updatedAt": "2026-12-17",
+   "minutes": 23,
+   "summary": "Rekombinant doku plazminojen aktivatörü (tPA): trombüsteki fibrine bağlanır, plazminojeni plazmine çevirir. Yarılanma ömrü yaklaşık 5 dakika; bu yüzden bolus + infüzyon."
   },
   {
    "id": "ilac-nitrogliserin",
@@ -5129,9 +5129,41 @@
    "minutes": 22,
    "summary": "Toraks BT en az iki pencerede okunur: akciğer (−600/1500) ve mediasten (40/400); kemik ayrıca.",
    "kind": "topic"
+  },
+  {
+   "id": "ilac-tenekteplaz",
+   "title": "Tenekteplaz (TNK-tPA, Metalyse)",
+   "chapter": "ilac-kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-17",
+   "minutes": 23,
+   "summary": "Alteplazın üç amino asit değiştirilmiş hâli: daha fibrine özgü, daha uzun etkili; tek IV bolus (5 saniye).",
+   "kind": "drug"
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-17-akut-iskemik-inme-ve-tromboliz-trombektomi-v3",
+   "date": "2026-12-17",
+   "topicId": "akut-iskemik-inme-ve-tromboliz-trombektomi",
+   "title": "Akut iskemik inme baştan yazıldı: tPA kontrendikasyonları kesin/göreceli tablo",
+   "note": "UpToDate'in beş inme konusu, AHA/ASA 2026 ve ana RCT'lerle baştan yazıldı: kesin/göreceli tPA kontrendikasyon tabloları ve kontrol listesi, ilk değerlendirme ve hedef süreler, RACE/LAMS, taklitçiler, doz ve KB tabloları, komplikasyonlar (kanama, anjiyoödem), zaman penceresi kanıtları, trombektomi seçimi ve ASPECTS hesaplayıcı, genel bakım, erken antitrombotik ve AF'de antikoagülan zamanlaması."
+  },
+  {
+   "id": "2026-12-17-ilac-tenekteplaz-v1",
+   "date": "2026-12-17",
+   "topicId": "ilac-tenekteplaz",
+   "title": "Tenekteplaz (TNK-tPA, Metalyse) eklendi",
+   "note": "Tenekteplaz kendi kartına ayrıldı: inmede doz bantları ve hesaplayıcı, kesin/göreceli kontrendikasyon tablosu ve kontrol listesi, STEMI ve PE kontrendikasyonları, kanıt, yan etkiler ve etkileşimler."
+  },
+  {
+   "id": "2026-12-17-ilac-alteplaz-tenekteplaz-v2",
+   "date": "2026-12-17",
+   "topicId": "ilac-alteplaz-tenekteplaz",
+   "title": "Alteplaz (tPA, rt-PA, Actilyse) güncellendi",
+   "note": "Alteplaz ayrı karta ayrıldı (tenekteplaz kendi kartında). Tüm endikasyonlar, inmede kesin/göreceli kontrendikasyon tablosu ve kontrol listesi, STEMI ve PE kontrendikasyonları, izlem, yan etkiler ve etkileşimler eklendi."
+  },
   {
    "id": "2026-12-13-status-epileptikus-v2",
    "date": "2026-12-13",
