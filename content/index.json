@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 63,
- "updatedAt": "2026-12-17",
+ "contentVersion": 64,
+ "updatedAt": "2026-12-22",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -999,8 +999,8 @@
    "title": "İntraserebral kanama",
    "chapter": "noroloji",
    "status": "draft",
-   "version": 4,
-   "updatedAt": "2026-12-13",
+   "version": 5,
+   "updatedAt": "2026-12-22",
    "minutes": 35,
    "summary": "Hematom çoğunlukla ilk 3 saatte büyür; büyüme kötüleşme ve ölümle ilişkili. Tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
    "kind": "topic"
@@ -5143,6 +5143,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-22-intraserebral-kanama-v5",
+   "date": "2026-12-22",
+   "topicId": "intraserebral-kanama",
+   "title": "İntraserebral kanama: AHA/ASA 2026 kılavuzuna göre güncellendi",
+   "note": "AHA/ASA 2026 kılavuzuna göre güncellendi (tam metinle, öneri sınıflarıyla): Code ICH süre hedefleri, SKB 140-220'de hedef 130-140 (30-60 dk), > 220'de yavaş düşürme, Xa inhibitöründe PKK (andeksanet ABD'de çekildi), cerrahi ölçütleri (lober MIS/kraniyotomi Sınıf 1, serebellar ≥ 15 mL, IVH trombolizi, derin kanamada dekompresyon), nöbet ve EEG, VTE, glukoz, ateş, seftriakson, Hb ≥ 9, en az 48 saat tam destek, ikincil korunma."
+  },
   {
    "id": "2026-12-17-akut-iskemik-inme-ve-tromboliz-trombektomi-v3",
    "date": "2026-12-17",

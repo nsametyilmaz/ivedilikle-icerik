@@ -2,18 +2,19 @@
  "id": "intraserebral-kanama",
  "title": "İntraserebral kanama",
  "chapter": "noroloji",
- "version": 4,
- "updatedAt": "2026-12-13",
+ "version": 5,
+ "updatedAt": "2026-12-22",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AHA/ASA 2022 + ESO/EANS 2025 spontan intraserebral kanama kılavuzları",
+ "mainGuideline": "AHA/ASA 2026 + ESO/EANS 2025 spontan intraserebral kanama kılavuzları",
  "summary": [
   "Hematom çoğunlukla ilk 3 saatte büyür; büyüme kötüleşme ve ölümle ilişkili. Tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
-  "Sistolik KB 150-220 mmHg ise hedef 140 mmHg, tercihen ilk 1 saatte (130-150 aralığı); 130'un altına inme. > 220 ise önce hızla 220'nin altına, sonra saatler içinde 140-160'a.",
-  "Tüm antikoagülan ve antiagreganları kes. Varfarin: 4F-PKK + IV K vitamini 10 mg. Dabigatran: idarusizumab 5 g. Xa inhibitörü: andeksanet alfa veya 4F-PKK 50 U/kg. Heparin: protamin.",
+  "'Code ICH' (AHA 2026): görüntüleme gelişten itibaren ≤ 25 dk; ilk antihipertansif, antikoagülan geri döndürme ve nöroşirürji görüşü ≤ 60 dk; yoğun bakıma ≤ 3 saat.",
+  "Sistolik KB 140-220 mmHg ise hedef 130-140 mmHg; tedaviye gelişten sonra 60 dk içinde başla, hedefe 30 dk içinde ulaş (en çok yarar ilk 6 saatte). > 220 ise yavaş: ilk düşüş < %30, önce 160-180'e.",
+  "Tüm antikoagülan ve antiagreganları kes. Varfarin: 4F-PKK + IV K vitamini 10 mg. Dabigatran: idarusizumab 5 g. Xa inhibitörü: 4F-PKK (andeksanet ABD'de piyasadan çekildi). Heparin: protamin. Geri döndürme gelişten sonra ≤ 60 dk.",
   "Antitrombotik kullanmayan hastaya rFVIIa veya traneksamik asit verme (büyümeyi azaltır, sonucu düzeltmez). Antiagregan kullanana trombosit transfüzyonu yapma (PATCH: zarar).",
   "Serebellar kanama > 3 cm (≈ 15 mL) veya kötüleşme, beyin sapı basısı, hidrosefali: acil kraniyektomi + boşaltma (yalnız EVD değil).",
-  "Nöbet profilaksisi yok; steroid yok. İlk gün tam destek ver, yeni tedavi kısıtlamasını en az ikinci güne bırak: skorlar kehanet değildir."
+  "Nöbet profilaksisi yok (yüksek riskli EEG paterni yoksa); steroid yok. Önceden belgelenmiş kısıtlama yoksa en az 48 saat tam destek: skorlar kehanet değildir."
  ],
  "sections": [
   {
@@ -366,7 +367,7 @@
        ],
        "refs": [
         "utdichdx",
-        "ich22"
+        "ich26"
        ]
       },
       {
@@ -663,7 +664,7 @@
        ],
        "refs": [
         "utdichdx",
-        "ich22"
+        "ich26"
        ]
       }
      ],
@@ -677,14 +678,14 @@
        "type": "list",
        "items": [
         "Uzun süredir hipertansif, putaminal kanamalı stabil hasta gibi neden belli olanlarda ek görüntüleme gerekmeyebilir.",
-        "Damar görüntüleme (BT anjiyo veya MR anjiyo) düşük eşikle: lober kanama ve < 70 yaş, derin veya posterior fossa kanaması ve < 45 yaş, 45-70 yaş arası derin kanamada hipertansiyon öyküsü yoksa (AHA 2022).",
+        "BT anjiyo (± BT venografi) önerilir (AHA 2026, Sınıf 1): lober kanama ve < 70 yaş, derin veya posterior fossa kanaması ve < 45 yaş, 45-70 yaş arası derin kanamada hipertansiyon öyküsü yoksa. BT anjiyo veya MR anjiyo damar nedeni düşündürürse en kısa sürede DSA; izole IVH ve negatif BTA/MRA'da DSA (Sınıf 1).",
         "Şüphe uyandıran ilk görüntüleme bulguları: kanamaya oranla fazla erken ödem (tümör, venöz tromboz), arter sulama alanına uyan kanama (hemorajik enfarkt), çok odaklı kanama, izole ventrikül içi kanama.",
         "Neden aramada çoğu hastada kontrastlı beyin MR tercih edilir (MR yapılamıyorsa kontrastlı BT, daha az duyarlı). Damar lezyonu şüphesinde BT/MR anjiyo veya DSA.",
         "Hematom ve ödem yapıyı örtebilir: ilk tetkik negatif ama şüphe sürüyorsa kanama çözüldükten sonra (genellikle 3 ay) MR veya DSA tekrarlanır."
        ],
        "refs": [
         "utdichdx",
-        "ich22"
+        "ich26"
        ]
       }
      ],
@@ -702,15 +703,52 @@
      "kind": "key",
      "title": "Ana mesaj",
      "items": [
-      "Kan basıncını hemen kontrol et, antikoagülanı hemen geri döndür.",
-      "Glukoz, ateş ve tansiyonu birlikte hedefleyen paket (INTERACT3) fonksiyonel sonucu iyileştirdi.",
-      "Yoğun bakıma veya inme ünitesine yatır; nöroşirürji ve nörolojisi olmayan merkez, stabilize edip sevk eder.",
-      "İlk 24 saat (en az ilk gün) tam destek: yeni 'resüsitasyon yapma' kararı ve tedavi kısıtlaması en erken ikinci gün konuşulur."
+      "'Code ICH': inme kodu gibi. İlk 1 saatte tansiyonu düşürmeye başla, antikoagülanı geri döndür, glukozu ve ateşi düzelt, nöroşirürjiyi ara.",
+      "Bu paket (INTERACT3) fonksiyonel sonucu iyileştirdi; AHA 2026 standart protokol öneriyor.",
+      "Yoğun bakım gerekenleri acilden 3 saat içinde yoğun bakıma (riskliyse nöro yoğun bakıma) al.",
+      "Önceden belgelenmiş kısıtlama yoksa en az 48 saat tam destek (Sınıf 2a); 'resüsitasyon yapma' kararı yalnız resüsitasyonu kapsar, diğer tıbbi ve cerrahi tedavileri kısıtlamamalı (aksi ölümü artırır; Sınıf 3: zarar)."
      ],
      "refs": [
-      "utdichtx",
-      "interact3",
-      "ich22"
+      "ich26",
+      "ich26acil",
+      "interact3"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "'Code ICH' adımı (AHA 2026)",
+      "Hedef süre (acile gelişten)"
+     ],
+     "rows": [
+      [
+       "Beyin görüntüleme (BT ± BT anjiyo)",
+       "≤ 25 dakika"
+      ],
+      [
+       "İlk antihipertansif dozu",
+       "≤ 60 dakika; hedefe başlangıçtan sonra ≤ 30 dakikada ulaş"
+      ],
+      [
+       "Antikoagülan geri döndürme",
+       "≤ 60 dakika (koagülasyon sonucunu bekleme)"
+      ],
+      [
+       "Nöroşirürji görüşü",
+       "≤ 60 dakika"
+      ],
+      [
+       "Glukoz ve ateş kontrolü",
+       "İlk 1 saat içinde (paketin parçası)"
+      ],
+      [
+       "Yoğun bakıma transfer",
+       "≤ 3 saat"
+      ]
+     ],
+     "refs": [
+      "ich26",
+      "ich26acil"
      ]
     },
     {
@@ -720,15 +758,17 @@
       {
        "type": "list",
        "items": [
-        "Hastane öncesi: hava yolu, dolaşım desteği, en yakın inme merkezine hızlı nakil.",
-        "Ambulansta tanı konmadan tansiyon düşürme önerilmez: INTERACT4'te görüntüleme öncesi düşürme kanamalı hastaya yarar, iskemik inmeliye zarar verdi.",
+        "Hastane öncesi: hava yolu, dolaşım desteği, en yakın inme merkezine hızlı nakil. Kırsal bölgede trombektomi merkezine doğrudan gitmek (yakın hastaneyi atlamak) kanamada yarar sağlamaz, zararlı olabilir (RACECAT).",
+        "Ambulansta tanı konmadan yoğun tansiyon düşürme önerilmez: INTERACT4'te kanamalı hastaya yarar, iskemik inmeliye zarar verdi. Tanısı konmuş kanamada (ör. BT'li mobil inme ünitesi) SKB > 150 ise ilk 2 saatte başlayıp 30 dakikada 130-140'a indirmek makul olabilir (Sınıf 2b).",
+        "Hidrosefali, ≥ 20 mL supratentoryal veya herhangi bir infratentoryal kanama: nöroşirürjisi olan merkeze.",
         "Acilde: ABC, GKS ve NIHSS, son iyi görülme zamanı, antitrombotik ilaç ve son doz saati, kontrastsız BT (± BT anjiyo).",
         "GKS düşük ve hava yolunu koruyamayan hastada entübasyon; entübasyon sırasında KB dalgalanmasını ve hipoventilasyonu önle."
        ],
        "refs": [
-        "utdichtx",
+        "ich26acil",
         "interact4",
-        "ich22"
+        "racecat",
+        "utdichtx"
        ]
       }
      ],
@@ -747,24 +787,25 @@
        ],
        "rows": [
         [
-         "150-220 mmHg",
-         "140 mmHg (130-150 aralığı); mümkünse ilk 1 saatte",
-         "Klinik stabil kaldıkça; en az 24 saat (AHA: 7 güne kadar) sürdür"
+         "140-220 mmHg",
+         "130-140 mmHg; tedaviye gelişten ≤ 60 dk içinde başla, hedefe ≤ 30 dk'da ulaş",
+         "Hafif-orta kanama, ilk 6 saat: güvenli ve fonksiyonu iyileştirir (AHA 2026, Sınıf 1)"
         ],
         [
          "> 220 mmHg",
-         "Önce hızla < 220; sonra saatler içinde kademeli 140-160",
-         "Optimal hedef belirsiz; kötüleşirse tedaviyi azalt"
+         "Daha yavaş: ilk düşüş < %30 (önce 160-180), 1 saatten uzun sürede",
+         "Hızlı ve büyük düşüş böbrek hasarı yapabilir (Sınıf 2a)"
         ],
         [
          "< 130 mmHg",
-         "Düşürme",
+         "Düşürme; 130'da akut tedaviyi durdur",
          "130'un altı yarar sağlamadı; hipoperfüzyon ve böbrek hasarı riski"
         ]
        ],
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "ich26acil",
+        "utdichtx"
        ]
       },
       {
@@ -802,19 +843,30 @@
         ]
        ],
        "refs": [
-        "utdichtx",
+        "ich26",
+        "utdichtx"
+       ]
+      },
+      {
+       "type": "change",
+       "date": "2026-12",
+       "old": "AHA 2022: SKB 150-220'de hedef 140 (130-150), > 220'de önce < 220.",
+       "new": "AHA 2026: SKB 140-220'de hedef 130-140, ≤ 60 dk içinde başla, ≤ 30 dk'da ulaş; > 220'de ilk düşüş < %30.",
+       "refs": [
+        "ich26",
         "ich22"
        ]
       },
       {
        "type": "list",
        "items": [
-        "KB'yi 5 dakikada bir, nörolojik durumu en az saatte bir izle.",
+        "KB'yi 5 dakikada bir, nörolojik durumu en az saatte bir izle. Birkaç gün boyunca düzgün ve sürekli KB kontrolü sonucu iyileştirir (Sınıf 2a).",
+        "Büyük hematom (≥ 30 mL), ağır defisit (NIHSS ≥ 20) veya cerrahi gereken hastada da SKB 140-220 ise hedef 130-140 makul.",
         "Ani ve büyük dalgalanmalar (KB değişkenliği) büyüme ve kötü sonuçla ilişkili: bolus-bolus yerine titre edilen infüzyon."
        ],
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "utdichtx"
        ]
       },
       {
@@ -883,10 +935,10 @@
        "type": "callout",
        "kind": "key",
        "title": "Ana mesaj",
-       "text": "Tüm antikoagülan ve antiagreganları kes; geri döndürücüyü laboratuvar sonucunu beklemeden hemen ver.",
+       "text": "Tüm antikoagülan ve antiagreganları kes; ilaca özgü geri döndürücüyü laboratuvar sonucunu beklemeden, gelişten sonra 60 dakika içinde ver.",
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "ich26acil"
        ]
       },
       {
@@ -899,18 +951,18 @@
        "rows": [
         [
          "Varfarin (INR ≥ 2)",
-         "4F-PKK (INR 2-<4: 25, 4-6: 35, > 6: 50 U/kg) + K vitamini 10 mg IV yavaş",
+         "4F-PKK (INR 2-<4: 25, 4-6: 35, > 6: 50 U/kg) + K vitamini 10 mg IV yavaş (Sınıf 1; TDP yerine PKK)",
          "PKK yoksa TDP 10-15 mL/kg (yavaş, hacim yükü) veya 3F-PKK + rFVIIa; 30 dk sonra INR"
         ],
         [
          "Dabigatran",
-         "İdarusizumab 5 g IV",
+         "İdarusizumab 5 g IV (Sınıf 2a)",
          "Yoksa 4F-PKK 50 U/kg; son 2 saatte alındıysa aktif kömür; diyaliz edilebilir"
         ],
         [
          "Apiksaban, rivaroksaban, edoksaban",
-         "Andeksanet alfa (varsa) veya 4F-PKK 50 U/kg [T]",
-         "Son 2 saatte alındıysa aktif kömür"
+         "4F-PKK 50 U/kg [T] veya aktive PKK (Sınıf 2b)",
+         "Son 2 saatte alındıysa aktif kömür. Andeksanet AHA 2026'da yer almıyor (ABD'de piyasadan çekildi)"
         ],
         [
          "Fraksiyone olmayan heparin",
@@ -929,25 +981,28 @@
         ],
         [
          "Antiagregan",
-         "Trombosit transfüzyonu YAPMA (cerrahi olmayacaksa)",
+         "Trombosit transfüzyonu YAPMA (cerrahi olmayacaksa; Sınıf 3: zarar)",
          "Acil cerrahi gerekiyorsa trombosit düşünülebilir; desmopressin yararı belirsiz"
         ]
        ],
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "utdichtx"
        ]
       },
       {
        "type": "list",
        "items": [
+        "INR 1,3-1,9 olan varfarinli hastada da PKK düşünülebilir (Sınıf 2b).",
+        "Dabigatranda idarusizumab yoksa PKK/aPKK veya diyaliz düşünülebilir (Sınıf 2b). UFH'de protamin makul (Sınıf 2a); DMAH'de protamin kısmi etkili, düşünülebilir (Sınıf 2b).",
+        "Aspirin kullanan ve acil nöroşirürji gereken hastada trombosit transfüzyonu düşünülebilir (Sınıf 2b); desmopressinin yararı belirsiz (Sınıf 2b).",
         "Ağır faktör eksikliği veya ağır trombositopenide ilgili faktör ya da trombosit replasmanı yapılır.",
         "K vitamini şart: PKK'nın etkisi kısa sürer, K vitamini verilmezse INR saatler sonra yeniden yükselir.",
         "Ayrıntılı dozlar ve hesaplayıcı: 'Antikoagülan ilgili kanama ve geri döndürme' konusunda."
        ],
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "utdichtx"
        ]
       },
       {
@@ -959,13 +1014,14 @@
         "Hemostatik etkinlik andeksanetle daha iyi (%67'ye %53).",
         "Trombotik olay arttı (%10,3'e %5,6), iskemik inme %6,5'e %1,5.",
         "30 günlük ölüm ve fonksiyonel sonuçta fark yok.",
-        "Sonuç: hematomu daha iyi durdurur ama tromboz bedeli var; seçim erişime ve yarar-risk dengesine göre."
+        "Aralık 2025'te FDA'nın tromboembolik risk uyarısından sonra üretici andeksaneti ABD pazarından çekti. AHA kuralı FDA onayı olmayan tedaviye öneri vermediği için AHA 2026 andeksaneti dışarıda bıraktı ve Xa inhibitörlerinde PKK/aPKK'yı 'makul olabilir' (Sınıf 2b) olarak önerdi. Kılavuz, ilacın başka ülkelerde bulunmaya devam edebileceğini belirtiyor; ESO 2025'te yer alıyor."
        ],
        "refs": [
-        "annexai"
+        "annexai",
+        "ich26"
        ],
        "tone": "turuncu",
-       "tag": "Tartışmalı alan"
+       "tag": "ABD'de piyasadan çekildi"
       },
       {
        "type": "callout",
@@ -989,7 +1045,7 @@
        "type": "callout",
        "kind": "key",
        "title": "Ana mesaj",
-       "text": "Koagülopatisi olmayan, antitrombotik kullanmayan hastada rFVIIa ve traneksamik asit çalışma dışında önerilmez: hematom büyümesini azaltırlar ama fonksiyonel sonucu düzeltmezler; rFVIIa trombozu artırır.",
+       "text": "Koagülopatisi olmayan, antitrombotik kullanmayan hastada rFVIIa ve traneksamik asidin fonksiyonel sonuca etkisi belirsiz (AHA 2026, Sınıf 2b); çalışma dışında rutin önerilmez: hematom büyümesini azaltırlar ama fonksiyonel sonucu düzeltmezler; rFVIIa trombozu artırır.",
        "refs": [
         "utdichtx",
         "eso25ich"
@@ -1060,8 +1116,8 @@
         "Kortikosteroid verme: yarar yok, enfeksiyon ve hiperglisemi riski."
        ],
        "refs": [
-        "utdichtx",
-        "ich22"
+        "ich26",
+        "utdichtx"
        ]
       },
       {
@@ -1104,7 +1160,7 @@
         {
          "type": "list",
          "items": [
-          "İnvaziv KİB monitörü: muayenesi güvenilmez olan kötüleşen hasta (GKS < 8 veya sedasyon), transtentoryal herniasyon, hidrosefali riski olan orta hat lezyonu. Hedef serebral perfüzyon basıncı 50-70 mmHg. Sonucu düzelttiğine dair güçlü kanıt yok; enfeksiyon ve kanama riski var.",
+          "Bilinci azaltan hidrosefalide ventrikül drenajı yapılmalı (AHA 2026, Sınıf 1). Bilinci azalmış hastada KİB izlemi ve tedavisi ölümü azaltmak için düşünülebilir (Sınıf 2b); hedef serebral perfüzyon basıncı 50-70 mmHg. Profilaktik ozmotik tedavinin yararı belirsiz, bolus ozmotik tedavi KİB'i geçici düşürmek için düşünülebilir (Sınıf 2b).",
           "Optik sinir kılıf çapı, transkraniyal Doppler gibi invaziv olmayan yöntemlerin kanıtı sınırlı.",
           "Hiperventilasyon: yalnız akut herniasyonda, cerrahiye veya ozmotiğe köprü olarak; hedef PaCO2 30-35 mmHg. 26-30'a inmek iskemi yapar; etkisi birkaç saat sürer.",
           "Propofol: 1-3 mg/kg yükleme, 5-50 mcg/kg/dk (en çok 200); kısa etkili, muayene için kesilebilir. Hipotansiyon sık. > 67 mcg/kg/dk ve > 48 saatte propofol infüzyon sendromu riski.",
@@ -1135,8 +1191,8 @@
         "Serebellar kanamada yalnız ventrikül drenajı değil, posterior fossa dekompresyonu + boşaltma (yalnız EVD yukarı herniasyon riski taşır)."
        ],
        "refs": [
+        "ich26",
         "utdichtx",
-        "ich22",
         "eso25ich"
        ]
       },
@@ -1149,8 +1205,8 @@
        ],
        "rows": [
         [
-         "Serebellar, > 3 cm (≥ 14-15 mL) + beyin sapı basısı",
-         "Acil suboksipital kraniyektomi + hematom boşaltma",
+         "Serebellar: ≥ 15 mL veya kötüleşme, beyin sapı basısı, tıkayıcı hidrosefali",
+         "Acil cerrahi boşaltma ± EVD (AHA 2026, Sınıf 1; ölümü azaltır, fonksiyon yararı gösterilmedi)",
          "Bireysel veri meta-analizi (304 hasta): 3. ay sağkalım %78 vs %61. ≤ 12 mL'de iyi sonuç cerrahide daha kötü (%31 vs %62), ≥ 15 mL'de daha iyi (%75 vs %45). ESO 2025: > 15 mL'de boşaltma"
         ],
         [
@@ -1164,8 +1220,8 @@
          "Serebellar kanamada EVD tek başına yetmez"
         ],
         [
-         "Supratentoryal lober, 30-80 mL, < 24 saat, GKS 5-14",
-         "Minimal invaziv boşaltma düşünülebilir",
+         "Supratentoryal lober, 30-80 mL, GKS 5-14, < 80 yaş, önceki mRS 0-1",
+         "24-48 saat içinde minimal invaziv boşaltma veya 24 saat içinde stereotaktik rehberli kraniyotomi (ikisi de AHA 2026 Sınıf 1). Boşaltma düşünülen > 20-30 mL kanamada MIS açık kraniyotomiye tercih edilir (Sınıf 2a); derin kanamada MIS yararı belirsiz (Sınıf 2b)",
          "ENRICH (300): medyan 54 mL, NIHSS 17, ameliyat 16,8. saatte; 180. gün yarar ağırlıklı fonksiyon skoru 0,46 vs 0,37; 30 gün ölüm %9 vs %18; yarar yalnız lober kanamada"
         ],
         [
@@ -1174,18 +1230,30 @@
          "STICH (1033): iyi sonuç %24 vs %26. STICH II (601, yüzeye ≤ 1 cm, IVH yok): kötü sonuç %59 vs %62, ölümde azalma eğilimi %18 vs %24"
         ],
         [
-         "Derin (bazal ganglion, talamus), büyük",
-         "Dekompresif kraniyektomi seçilmiş hastada",
+         "Derin (bazal ganglion, talamus): 30-100 mL, < 75 yaş, GKS 8-13, NIHSS 10-30",
+         "Hematom boşaltmadan dekompresif kraniyektomi, 72 saat içinde, ölümü azaltmak için düşünülebilir (AHA 2026, Sınıf 2b); derin kanamada MIS ve kraniyotomi yararı belirsiz",
          "SWITCH (197; medyan 57 mL): mRS 5-6 %44 vs %58 (aRR 0,77, sınırda); ölüm %17 vs %27; ama mRS 0-3 her iki kolda %14, mRS 4 cerrahide fazla (%42 vs %27): ölümü önlüyor, ağır sakatlıkla yaşatıyor"
+        ],
+        [
+         "IVH (primer veya < 30 mL supratentoryal kanamadan), EVD gerekiyor, GKS > 3",
+         "EVD + ventrikül içi trombolitik: 72 saat içinde ölümü azaltmak için makul (Sınıf 2a); 48 saat içinde fonksiyonu iyileştirebilir (Sınıf 2b)",
+         "CLEAR III. Bilinci bozuk büyük IVH'de EVD tek başına tıbbi tedaviden iyi (Sınıf 1, ölüm)"
+        ],
+        [
+         "Lober 30-80 mL kraniyotomi yapılan, stabil hematom",
+         "Ek dekompresif kraniyektomi: yararı belirsiz (Sınıf 2b)",
+         "Kötüleşen lober < 100 mL, GKS > 7, ilk 48 saat: hayat kurtarıcı kraniyotomi düşünülebilir (Sınıf 2b)"
         ]
        ],
        "refs": [
+        "ich26",
         "utdichtx",
         "cereb19",
         "enrich",
         "stich",
         "stich2",
         "switch",
+        "clear3",
         "eso25ich"
        ]
       },
@@ -1217,14 +1285,15 @@
       {
        "type": "list",
        "items": [
-        "Nöbet geçirene hemen IV antinöbet ilacı. Nöbet geçirmeyene profilaksi verme (AHA, ESO).",
+        "Nöbet geçirene hemen IV antinöbet ilacı. Klinik nöbet veya yüksek riskli EEG paterni yoksa profilaksi verme: nöbeti azaltmaz, sonucu kötüleştirebilir (AHA 2026, ESO).",
+        "Açıklanamayan veya dalgalanan bilinç bozukluğunda ya da nöbet şüphesinde sürekli EEG düşün. Yüksek riskli EEG paterni olanlarda profilaksi erken elektrografik nöbetleri azaltabilir.",
         "Erken nöbet (< 14 gün): birkaç gün tedavi, stabil ve nöbetsizse azaltıp kes. Geç nöbet (> 14 gün): gliozise bağlı, tekrarlama eğilimli; uzun süreli tedavi.",
         "İlk 2 haftada nöbet %8-15; sürekli EEG ile nonkonvülsif nöbetler dahil ~%30. İnme sonrası epilepsi 1 yılda %2,6-4, 5 yılda ~%7,6.",
         "Profilaksi lober kanamada erken nöbeti azaltabilir ama fonksiyonu ve epilepsiyi değiştirmez; bazı çalışmalarda (özellikle fenitoin) kötü sonuçla ilişkili. Küçük bir levetirasetam çalışmasında 72 saatlik EEG nöbeti %16'ya %43 azaldı ama 1-12. ay sonuçları aynıydı."
        ],
        "refs": [
+        "ich26",
         "utdichtx",
-        "ich22",
         "eso25ich"
        ]
       }
@@ -1240,15 +1309,23 @@
      "rows": [
       [
        "Aspirasyon",
-       "Yutma değerlendirmesine kadar ağızdan bir şey verme; yatak başı 30-45°; yutamıyorsa enteral beslenme"
+       "Ağızdan almadan önce standart yutma taraması (Sınıf 1); yatak başı 30-45°; yutamıyorsa enteral beslenme"
       ],
       [
        "Ventilatör pnömonisi",
-       "Entübe edilen ağır hastaya tek doz seftriakson 2 g IV (PROPHY-VAP: 7 günde VAP %14 vs %32; kanama alt grubu küçük)"
+       "> 48 saat ventilasyon beklenen hastaya entübasyondan sonraki 12 saat içinde tek doz seftriakson 2 g IV (Sınıf 2b; PROPHY-VAP: 7 günde VAP %14 vs %32). İlk 5 günde trakeostomi VAP'ı ve fonksiyonu düzeltmiyor"
+      ],
+      [
+       "Anemi",
+       "Aktif kanama yoksa Hb hedefi ≥ 9 g/dL (≥ 7 yerine) olacak şekilde eritrosit transfüzyonu fonksiyonu iyileştirebilir (Sınıf 2b)"
+      ],
+      [
+       "Kalp",
+       "İlk 24-72 saat kardiyak monitörizasyon: aritmi ve dinamik troponin (Sınıf 2a)"
       ],
       [
        "Derin ven trombozu",
-       "Hareketi kısıtlı hastaya 1. günden aralıklı pnömatik kompresyon; kanama stabil olduktan 1-4 gün sonra DMAH veya UFH profilaksisi (acil cerrahi düşünülen hastada beklet). Meta-analiz: DVT %3,4 vs %14,7, büyüme %2,4 vs %2,8"
+       "Hareketi kısıtlı hastaya tanı günü aralıklı pnömatik kompresyon (Sınıf 1); düşük doz UFH veya DMAH profilaksisini kanamanın 24-48. saatinde başlamak makul olabilir (Sınıf 2b). Kompresyon çorabı tek başına yararsız. Meta-analiz: DVT %3,4 vs %14,7, büyüme %2,4 vs %2,8"
       ],
       [
        "Sıvı",
@@ -1256,11 +1333,11 @@
       ],
       [
        "Ateş",
-       "Kaynağı ara (çoğu aspirasyon pnömonisi), antipiretikle düşür; santral ateş büyük ve ventriküle açılmış kanamada; profilaktik antibiyotik yok"
+       "Kaynağı ara (çoğu aspirasyon pnömonisi), antipiretikle düşür; santral ateş büyük ve ventriküle açılmış kanamada; ateşi ilaçla düşürmek makul olabilir (Sınıf 2b); ateşi önlemek için yüzey soğutma cihazı önerilmez (Sınıf 3)"
       ],
       [
        "Glukoz",
-       "Hiperglisemiyi tedavi et (kötü sonuçla ilişkili), hipoglisemiden kesinlikle kaçın"
+       "İzle; hipoglisemiyi (< 40-60 mg/dL) önle ve tedavi et (Sınıf 1); orta-ağır hiperglisemiyi (> 180-200 mg/dL) tedavi et (Sınıf 2a)"
       ],
       [
        "Mide koruma",
@@ -1269,13 +1346,40 @@
       [
        "Bası yarası",
        "Havalı yatak, sık pozisyon değişimi, cilt bakımı"
+      ],
+      [
+       "Rehabilitasyon",
+       "Multidisipliner rehabilitasyon (Sınıf 1); orta şiddette kanamada 24-48. saatte başlamak yararlı olabilir (Sınıf 2b). İlk 24 saatte yoğun rehabilitasyon zararlı (Sınıf 3)"
       ]
      ],
      "refs": [
+      "ich26",
       "utdichtx",
-      "prophyvap",
-      "ich22"
+      "prophyvap"
      ]
+    },
+    {
+     "type": "fold",
+     "title": "Taburculuk ve ikincil korunma (AHA 2026)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Uzun dönem KB hedefi < 130/80 mmHg (Sınıf 2a). Kontrolsüz hipertansiyonda tek tablette üçlü düşük doz kombinasyon ('triple-pill') eklemek inme ve kardiyovasküler olayları azaltır (TRIDENT; Sınıf 1).",
+        "Kanama geçiren hastada yalnız tekrar kanama değil, iskemik inme ve majör kardiyovasküler olay riski de yüksek: korunma kararında ikisi tartılır.",
+        "Mekanik kapak veya LVAD gibi çok yüksek trombo-emboli riskinde antikoagülana 6-14. günler arasında dönmek makul (Sınıf 2a).",
+        "Non-valvüler AF'de DOAK başlamak düşünülebilir ama net yarar belirsiz (Sınıf 2b; PRESTIGE-AF ve ENRICH-AF). Sol atriyal apendiks kapatma DOAK'ın yerleşik alternatifi değil.",
+        "Endikasyonu varsa antiagregana dönmek güvenli görünüyor (Sınıf 2b). Statinin yarar-zarar dengesi belirsiz. Düzenli uzun süreli NSAİİ zararlı olabilir.",
+        "Anti-amiloid Alzheimer antikorları (ARIA-H riski) kullanan hastada kanama nedenini aramak için GRE/SWI içeren MR."
+       ],
+       "refs": [
+        "ich26",
+        "trident",
+        "prestigeaf"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
     }
    ]
   },
@@ -1288,10 +1392,11 @@
      "type": "callout",
      "kind": "key",
      "title": "Ana mesaj",
-     "text": "Skorlar kötü tedavi kısıtlamasıyla türetildi; erken 'yapılacak bir şey yok' kararı kendini doğrulayan kehanettir. Skoru aileyle konuşmak için kullan, tedaviyi kısmak için değil.",
+     "text": "Skorlar kötü tedavi kısıtlamasıyla türetildi; erken 'yapılacak bir şey yok' kararı kendini doğrulayan kehanettir. ICH skoru tek başına prognoz veya tedavi kısıtlama ölçütü olamaz; önceden belgelenmiş kısıtlama yoksa en az 48 saat tam destek. Önce geri döndürülebilir nedenleri ara: sedasyon, nöbet, hidrosefali, deliryum.",
      "refs": [
-      "utdichtx",
-      "ich22"
+      "ich26",
+      "ich26acil",
+      "utdichtx"
      ]
     },
     {
@@ -1647,15 +1752,16 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "SKB 150-220: hedef 140, ilk 1 saatte; 130'un altına inme.",
-      "SKB > 220: önce < 220, sonra kademeli 140-160.",
+      "Code ICH: BT ≤ 25 dk; KB ilacı, geri döndürme, nöroşirürji ≤ 60 dk; yoğun bakım ≤ 3 saat.",
+      "SKB 140-220: hedef 130-140, başladıktan sonra 30 dk içinde; 130'un altına inme.",
+      "SKB > 220: ilk düşüş < %30 (160-180).",
       "Varfarin: PKK + K vitamini 10 mg IV.",
-      "Dabigatran: idarusizumab 5 g. Xa: andeksanet veya PKK 50 U/kg.",
+      "Dabigatran: idarusizumab 5 g. Xa: 4F-PKK 50 U/kg.",
       "Antiagregana trombosit verme (PATCH).",
       "rFVIIa ve TXA rutin değil.",
       "Serebellar > 3 cm veya bası: kraniyektomi + boşaltma.",
       "Nöbet profilaksisi ve steroid yok.",
-      "İlk gün tam destek."
+      "Kısıtlama belgelenmemişse en az 48 saat tam destek."
      ]
     }
    ]
@@ -1697,7 +1803,7 @@
       "Serebellar kanamada GKS iyi olsa bile nöroşirürjiyi erken ara: bu hastalar dakikalar içinde kötüleşebilir.",
       "Genç, normotansif, lober kanamalı hastada BT anjiyo iste; AVM ve venöz tromboz kaçmasın.",
       "Kötüleşen hastada BT'yi beklemeden mannitol 1 g/kg veya hipertonik salin ver, başı 30°'ye kaldır.",
-      "Kötü prognozlu görünen hastada ilk gün tam destek ver; aileyle ICH skoru üzerinden 'kesin' konuşma."
+      "Kötü prognozlu görünen hastada en az 48 saat tam destek ver; aileyle ICH skoru üzerinden 'kesin' konuşma."
      ]
     }
    ]
@@ -1712,7 +1818,7 @@
      "title": "Kurgu vaka",
      "text": "74 yaşında, apiksaban kullanan, 2 saat önce sol hemipleji. KB 210/110, GKS 13. BT'de sağ putaminal 25 mL hematom.",
      "question": "Tedavi?",
-     "answer": "Sistolik KB'yi nikardipin infüzyonuyla ilk saatte 140'a (130'un altına düşürmeden); andeksanet alfa veya 4F-PKK 50 U/kg; son doz 2 saat içindeyse aktif kömür. BT anjiyoda spot işareti varsa izlemi sıklaştır; inme veya nöroşirürji yoğun bakımı. ICH skoru 0: tam destek."
+     "answer": "SKB 210 (> 220 değil): nikardipin infüzyonunu gelişten sonra 60 dk içinde başlat, 30 dk içinde 130-140'a indir (130'un altına düşürmeden); 4F-PKK 50 U/kg (gelişten sonra ≤ 60 dk); son doz 2 saat içindeyse aktif kömür. BT anjiyoda spot işareti varsa izlemi sıklaştır; inme veya nöroşirürji yoğun bakımı. ICH skoru 0: tam destek."
     },
     {
      "type": "case",
@@ -1732,6 +1838,26 @@
   }
  ],
  "sources": [
+  {
+   "id": "ich26",
+   "title": "2026 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (AHA/ASA)",
+   "authors": "Ziai WC, Sheth KN, et al.",
+   "journal": "Stroke. 2026 (çevrimiçi 17 Aralık 2026)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/STR.0000000000000541"
+  },
+  {
+   "id": "ich26acil",
+   "title": "2026 ICH guideline: Top take-home messages for emergency physicians (AHA)",
+   "authors": "American Heart Association",
+   "journal": "professional.heart.org",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage"
+  },
   {
    "id": "utdichtx",
    "title": "UpToDate: Spontaneous intracerebral hemorrhage: Acute treatment and prognosis",
@@ -1931,6 +2057,46 @@
    "type": "rct",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Dahyot-Fizelier+ceftriaxone+ventilator-associated+pneumonia+acute+brain+injury+PROPHY-VAP"
+  },
+  {
+   "id": "trident",
+   "title": "Triple-pill antihypertensive combination after intracerebral haemorrhage or stroke (TRIDENT)",
+   "authors": "TRIDENT investigators",
+   "journal": "2025-2026",
+   "year": 2026,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=TRIDENT+triple+pill+antihypertensive+recurrent+stroke+intracerebral+haemorrhage"
+  },
+  {
+   "id": "clear3",
+   "title": "Thrombolytic removal of intraventricular haemorrhage in treatment of severe stroke (CLEAR III)",
+   "authors": "Hanley DF, et al.",
+   "journal": "Lancet. 2017;389(10069):603-611",
+   "year": 2017,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hanley+thrombolytic+removal+intraventricular+haemorrhage+CLEAR+III"
+  },
+  {
+   "id": "racecat",
+   "title": "Direct transfer to an endovascular center vs nearest local stroke center in rural areas (RACECAT)",
+   "authors": "Pérez de la Ossa N, et al.",
+   "journal": "JAMA. 2022;327(18):1782-1794",
+   "year": 2022,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Perez+de+la+Ossa+RACECAT+direct+transfer+endovascular+center+rural"
+  },
+  {
+   "id": "prestigeaf",
+   "title": "Direct oral anticoagulants versus no anticoagulation after intracerebral haemorrhage in atrial fibrillation (PRESTIGE-AF)",
+   "authors": "PRESTIGE-AF investigators",
+   "journal": "2025",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRESTIGE-AF+direct+oral+anticoagulant+intracerebral+haemorrhage+atrial+fibrillation"
   },
   {
    "id": "ichscore",
