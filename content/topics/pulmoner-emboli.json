@@ -2,8 +2,8 @@
  "id": "pulmoner-emboli",
  "title": "Pulmoner emboli",
  "chapter": "pulmoner",
- "version": 2,
- "updatedAt": "2026-12-05",
+ "version": 3,
+ "updatedAt": "2026-12-24",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. 2026 AHA/ACC kategorileri ikincil kaynaktan özetlendi; tam metinle karşılaştır.",
  "mainGuideline": "2026 AHA/ACC çok dernekli akut PE kılavuzu + ESC 2019",
@@ -318,7 +318,7 @@
   {
    "key": "risk",
    "title": "Risk sınıflaması (2026 A-E)",
-   "minutes": 3,
+   "minutes": 5,
    "blocks": [
     {
      "type": "p",
@@ -418,6 +418,200 @@
        "level": "high",
        "note": "2026: kategori C, troponin/BNP + laktat, eko"
       }
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "pesi",
+     "title": "PESI (Pulmoner Emboli Şiddet İndeksi)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 60,
+       "min": 18,
+       "max": 120,
+       "step": 1
+      },
+      {
+       "id": "erkek",
+       "label": "Erkek",
+       "unit": "0 = hayır, 1 = evet (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kanser",
+       "label": "Kanser (aktif veya öyküde)",
+       "unit": "0 = yok, 1 = var (+30)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "ky",
+       "label": "Kronik kalp yetmezliği",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "akc",
+       "label": "Kronik akciğer hastalığı",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "bilinc",
+       "label": "Bilinç değişikliği",
+       "unit": "0 = yok, 1 = var (+60)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "nabiz",
+       "label": "Nabız",
+       "unit": "/dk (≥ 110: +20)",
+       "default": 90,
+       "min": 20,
+       "max": 250,
+       "step": 5
+      },
+      {
+       "id": "skb",
+       "label": "Sistolik KB",
+       "unit": "mmHg (< 100: +30)",
+       "default": 120,
+       "min": 30,
+       "max": 260,
+       "step": 5
+      },
+      {
+       "id": "ss",
+       "label": "Solunum sayısı",
+       "unit": "/dk (≥ 30: +20)",
+       "default": 18,
+       "min": 5,
+       "max": 80,
+       "step": 1
+      },
+      {
+       "id": "ates",
+       "label": "Vücut sıcaklığı",
+       "unit": "°C (< 36: +20)",
+       "default": 37,
+       "min": 25,
+       "max": 43,
+       "step": 0.5
+      },
+      {
+       "id": "spo2",
+       "label": "SpO2 (oksijenli veya oksijensiz)",
+       "unit": "% (< 90: +20)",
+       "default": 96,
+       "min": 40,
+       "max": 100,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "PESI puanı",
+       "expr": "yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20",
+       "unit": "puan",
+       "decimals": 0
+      },
+      {
+       "label": "PESI sınıfı (1-5)",
+       "expr": "(yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=65?1:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=85?2:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=105?3:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=125?4:5)))",
+       "unit": "",
+       "decimals": 0
+      },
+      {
+       "label": "30 günlük mortalite, alt sınır",
+       "expr": "(yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=65?0:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=85?1.7:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=105?3.2:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=125?4:10)))",
+       "unit": "%",
+       "decimals": 1
+      },
+      {
+       "label": "30 günlük mortalite, üst sınır",
+       "expr": "(yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=65?1.6:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=85?3.5:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=105?7.1:((yas+(erkek>0)*10+(kanser>0)*30+(ky>0)*10+(akc>0)*10+(nabiz>=110)*20+(skb<100)*30+(ss>=30)*20+(ates<36)*20+(bilinc>0)*60+(spo2<90)*20)<=125?11.4:24.5)))",
+       "unit": "%",
+       "decimals": 1
+      }
+     ],
+     "note": "Bilinç değişikliği: dezoryantasyon, letarji, stupor veya koma. Sınıf I-II düşük, III-V yüksek ağırlık. PESI tanı koydurmaz; yalnız tanısı kesinleşmiş PE'de kullanılır."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "PESI sınıfı",
+      "Puan",
+      "30 günlük mortalite",
+      "2026 kategorisi"
+     ],
+     "rows": [
+      [
+       "I, çok düşük",
+       "≤ 65",
+       "%0-1,6",
+       "B: erken taburculuk adayı"
+      ],
+      [
+       "II, düşük",
+       "66-85",
+       "%1,7-3,5",
+       "B: erken taburculuk adayı"
+      ],
+      [
+       "III, orta",
+       "86-105",
+       "%3,2-7,1",
+       "C veya üzeri: troponin/BNP, laktat, eko"
+      ],
+      [
+       "IV, yüksek",
+       "106-125",
+       "%4,0-11,4",
+       "C veya üzeri"
+      ],
+      [
+       "V, çok yüksek",
+       "> 125",
+       "%10,0-24,5",
+       "C veya üzeri"
+      ]
+     ],
+     "refs": [
+      "pesi2005",
+      "aha2026"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**PESI mi, sPESI mi?** sPESI altı maddeyle yatak başında daha hızlıdır. PESI yaşı ve bilinç durumunu da puanlar, düşük riskli hastayı beş sınıfla daha ayrıntılı ayırır. İkisi de sağ ventrikül işlevini ve troponini içermez, taburculuk için sosyal destek, kanama riski ve oksijen ihtiyacını ayrıca değerlendir.",
+     "refs": [
+      "pesi2005",
+      "esc2019"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "OTPE çalışmasında (344 hasta) PESI I-II olan seçilmiş hastalarda ayaktan tedavi, yatarak tedaviden daha kötü değildi: 90 günde tekrarlayan VTE %0,6'ya karşı %0, ölüm iki grupta da %0,6.",
+     "refs": [
+      "otpe"
      ]
     }
    ]
@@ -538,6 +732,7 @@
       "**Yaş × 10:** 50 yaş üstünde D-dimer eşiği.",
       "**YEARS 0 → 1000, ≥ 1 → 500.**",
       "**sPESI 6 madde:** Yaş > 80, Kanser, Kardiyopulmoner hastalık, Nabız ≥ 110, SKB < 100, SpO2 < 90.",
+      "**PESI:** I-II (≤ 85 puan) düşük ağırlık, III-V yüksek ağırlık.",
       "Alteplaz: 100 mg / 2 saat; arrestte 0,6 mg/kg / 15 dk."
      ]
     }
@@ -591,7 +786,7 @@
      "title": "Vaka 1",
      "text": "58 yaşında erkek, 2 gün önce başlayan nefes darlığı. KB 118/76, nabız 112, SpO2 %91. BTPA'da bilateral PE. Troponin yüksek, ekoda sağ ventrikül dilate. Laktat 1,4.",
      "question": "2026 kategorisi nedir, tromboliz verilir mi?",
-     "answer": "Normotansif, sPESI ≥ 1 (nabız ≥ 110), sağ ventrikül dilatasyonu ve troponin yüksekliği var: kategori C (alt kategori sağ ventrikül + biyobelirteçe göre C2-C3), hipoksi nedeniyle R eki. Sistemik tromboliz rutin değildir; DMAH ile antikoagülasyon, monitörlü izlem ve PERT. Laktat yükselir veya KB düşerse D-E kategorisine geçer ve ileri tedavi gündeme gelir."
+     "answer": "Normotansif, sPESI ≥ 1 (nabız ≥ 110), PESI 88 (58 + erkek 10 + nabız 20: sınıf III), sağ ventrikül dilatasyonu ve troponin yüksekliği var: kategori C (alt kategori sağ ventrikül + biyobelirteçe göre C2-C3), hipoksi nedeniyle R eki. Sistemik tromboliz rutin değildir; DMAH ile antikoagülasyon, monitörlü izlem ve PERT. Laktat yükselir veya KB düşerse D-E kategorisine geçer ve ileri tedavi gündeme gelir."
     },
     {
      "type": "case",
@@ -648,6 +843,26 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://doi.org/10.1093/eurheartj/ehz405"
+  },
+  {
+   "id": "pesi2005",
+   "title": "Derivation and validation of a prognostic model for pulmonary embolism (PESI)",
+   "authors": "Aujesky D, et al.",
+   "journal": "Am J Respir Crit Care Med. 2005;172(8):1041-1046",
+   "year": 2005,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16020800/"
+  },
+  {
+   "id": "otpe",
+   "title": "Outpatient versus inpatient treatment for patients with acute pulmonary embolism (OTPE)",
+   "authors": "Aujesky D, et al.",
+   "journal": "Lancet. 2011;378(9785):41-48",
+   "year": 2011,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21703676/"
   },
   {
    "id": "acep2018",

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 64,
- "updatedAt": "2026-12-22",
+ "contentVersion": 65,
+ "updatedAt": "2026-12-24",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -878,9 +878,9 @@
    "title": "Pulmoner emboli",
    "chapter": "pulmoner",
    "status": "draft",
-   "version": 2,
-   "updatedAt": "2026-12-05",
-   "minutes": 24,
+   "version": 3,
+   "updatedAt": "2026-12-24",
+   "minutes": 26,
    "summary": "Önce klinik olasılık (gestalt, Wells, Geneva), sonra D-dimer stratejisi, en son görüntüleme.",
    "kind": "topic"
   },
@@ -911,8 +911,8 @@
    "title": "Toplum kökenli pnömoni",
    "chapter": "pulmoner",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-24",
    "minutes": 18,
    "summary": "Tanı: klinik + görüntüleme (akciğer grafisi; deneyimli elde akciğer USG kabul edilebilir alternatif).",
    "kind": "topic"
@@ -5143,6 +5143,20 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-24-pnomoni-tkp-v2",
+   "date": "2026-12-24",
+   "topicId": "pnomoni-tkp",
+   "title": "Toplum kökenli pnömoni: PSI hesaplayıcısı eklendi",
+   "note": "PSI (PORT) hesaplayıcısı, sınıf tablosu ve PSI ile CURB-65 karşılaştırması eklendi."
+  },
+  {
+   "id": "2026-12-24-pulmoner-emboli-v3",
+   "date": "2026-12-24",
+   "topicId": "pulmoner-emboli",
+   "title": "Pulmoner emboli: PESI hesaplayıcısı eklendi",
+   "note": "Tam PESI hesaplayıcısı, sınıf tablosu ve PESI ile sPESI karşılaştırması eklendi."
+  },
   {
    "id": "2026-12-22-intraserebral-kanama-v5",
    "date": "2026-12-22",

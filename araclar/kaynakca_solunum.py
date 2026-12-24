@@ -29,6 +29,8 @@ ATS_CAP25 = K("atscap25", "Diagnosis and management of community-acquired pneumo
               "Am J Respir Crit Care Med. 2025 (çevrimiçi)", 2025, "guideline", "free-copyright", "https://doi.org/10.1164/rccm.202507-1692ST")
 CURB65 = K("curb65", "Defining community acquired pneumonia severity on presentation to hospital: an international derivation and validation study (CURB-65)", "Lim WS, et al.",
            "Thorax. 2003;58(5):377-382", 2003, "cohort", "open-nc", "https://pubmed.ncbi.nlm.nih.gov/12728155/")
+PSI = K("psi", "A prediction rule to identify low-risk patients with community-acquired pneumonia (PSI / PORT)", "Fine MJ, et al.",
+        "N Engl J Med. 1997;336(4):243-250", 1997, "cohort", "free-copyright", "https://pubmed.ncbi.nlm.nih.gov/8995086/")
 CAPECOD = K("capecod", "Hydrocortisone in severe community-acquired pneumonia (CAPE COD)", "Dequin PF, et al.",
             "N Engl J Med. 2023;388(21):1931-1941", 2023, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/36942789/")
 BTS_PL = K("btspl23", "British Thoracic Society Guideline for pleural disease", "Roberts ME, et al.",

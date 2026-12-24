@@ -161,6 +161,18 @@ konu("koah-alevlenmesi", "KOAH alevlenmesi", CH, "GOLD 2026",
  [GOLD, ROME, REDUCE, DECAF, ERS_NIV, UTD("COPD exacerbations: Management", "COPD exacerbation management")])
 
 # ---------------------------------------------------------------- Pnömoni
+PSI_PUAN = ("yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20"
+            "+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20"
+            "+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10")
+# Sınıf I: yaş ≤ 50 ve ilk adımdaki 5 ek hastalık + 5 muayene bulgusunun hiçbiri yok (Fine 1997)
+PSI_ADIM1 = ("((yas>50)+(kanser>0)+(kc>0)+(ky>0)+(svh>0)+(bobrek>0)+(bilinc>0)+(ss>=30)+(skb<90)"
+             "+max(ates<35,ates>=40)+(nabiz>=125))==0")
+
+
+def PSI_SEC(a, b, c, d, e):
+    return f"({PSI_ADIM1})?{a}:(({PSI_PUAN})<=70?{b}:(({PSI_PUAN})<=90?{c}:(({PSI_PUAN})<=130?{d}:{e})))"
+
+
 konu("pnomoni-tkp", "Toplum kökenli pnömoni", CH, "ATS/IDSA 2019 + ATS 2025 güncellemesi",
  ["Tanı: klinik + görüntüleme (akciğer grafisi; deneyimli elde akciğer USG kabul edilebilir alternatif).",
   "Şiddet: CURB-65 (veya PSI) yatış kararına yardım eder; IDSA/ATS ağır pnömoni ölçütleri yoğun bakım ihtiyacını gösterir.",
@@ -176,6 +188,39 @@ konu("pnomoni-tkp", "Toplum kökenli pnömoni", CH, "ATS/IDSA 2019 + ATS 2025 g�
           (2, 2, "Orta risk (yaklaşık %9-13): kısa yatış veya yakın izlem", "mid", None),
           (3, None, "Yüksek risk (> %15-20): yatış; 4-5 puanda yoğun bakımı değerlendir", "high", None)],
          note="Türkiye'de laboratuvar genellikle üreyi mg/dL verir; BUN = üre / 2,14."),
+    formul("psi", "PSI (Pnömoni Şiddet İndeksi, PORT skoru)",
+           [gir("yas", "Yaş", "yıl", 60, 18, 120, 1),
+            gir("kadin", "Kadın", "0 = hayır, 1 = evet (−10)", 0, 0, 1),
+            gir("bakim", "Bakımevinde kalıyor", "0 = hayır, 1 = evet (+10)", 0, 0, 1),
+            gir("kanser", "Aktif kanser", "0 = yok, 1 = var (+30)", 0, 0, 1),
+            gir("kc", "Karaciğer hastalığı", "0 = yok, 1 = var (+20)", 0, 0, 1),
+            gir("ky", "Kalp yetmezliği", "0 = yok, 1 = var (+10)", 0, 0, 1),
+            gir("svh", "Serebrovasküler hastalık", "0 = yok, 1 = var (+10)", 0, 0, 1),
+            gir("bobrek", "Böbrek hastalığı", "0 = yok, 1 = var (+10)", 0, 0, 1),
+            gir("bilinc", "Yeni bilinç değişikliği", "0 = yok, 1 = var (+20)", 0, 0, 1),
+            gir("ss", "Solunum sayısı", "/dk (≥ 30: +20)", 18, 5, 80, 1),
+            gir("skb", "Sistolik KB", "mmHg (< 90: +20)", 120, 30, 260, 5),
+            gir("ates", "Vücut sıcaklığı", "°C (< 35 veya ≥ 40: +15)", 37, 25, 43, 0.5),
+            gir("nabiz", "Nabız", "/dk (≥ 125: +10)", 90, 20, 250, 5),
+            gir("ph", "Arteriyel pH", "(< 7,35: +30)", 7.4, 6.6, 7.8, 0.05),
+            gir("ure", "Üre", "mg/dL (≥ 64, yani BUN ≥ 30: +20)", 30, 0, 500, 5),
+            gir("na", "Sodyum", "mmol/L (< 130: +20)", 138, 90, 190, 1),
+            gir("glu", "Glukoz", "mg/dL (≥ 250: +10)", 110, 10, 1500, 10),
+            gir("hct", "Hematokrit", "% (< 30: +10)", 40, 5, 70, 1),
+            gir("o2", "PaO2 < 60 mmHg veya SpO2 < %90", "0 = hayır, 1 = evet (+10)", 0, 0, 1),
+            gir("efuzyon", "Plevral efüzyon", "0 = yok, 1 = var (+10)", 0, 0, 1)],
+           [cik("PSI puanı", PSI_PUAN, "puan", 0),
+            cik("PSI sınıfı (1-5)", PSI_SEC("1", "2", "3", "4", "5"), "", 0),
+            cik("30 günlük mortalite, yaklaşık", PSI_SEC("0.1", "0.6", "0.9", "9.3", "27"), "%", 1)],
+           note="Sınıf I puana göre değil, ilk adıma göre verilir: yaş ≤ 50, beş ek hastalıktan hiçbiri yok, bilinç ve vital bulgular eşiklerin dışında değil. Bakılmayan testi olduğu gibi bırak: puan eklenmez, gerçek puan daha yüksek olabilir. Laboratuvarın BUN veriyorsa üre = BUN × 2,14."),
+    tb(["PSI sınıfı", "Puan", "30 günlük mortalite", "Önerilen yer"],
+       ["I", "İlk adımda belirlenir", "%0,1", "Ayaktan"],
+       ["II", "≤ 70", "%0,6", "Ayaktan"],
+       ["III", "71-90", "%0,9-2,8", "Ayaktan veya kısa süreli gözlem"],
+       ["IV", "91-130", "%8-9", "Yatış"],
+       ["V", "> 130", "%27-29", "Yatış, yoğun bakımı değerlendir"],
+       refs=["psi"]),
+    p("**PSI mı, CURB-65 mi?** PSI düşük riskli hastayı ayırt etmek için geliştirildi; güçlü yanı kimin eve gidebileceğini göstermesidir. Yaş puana doğrudan eklendiği için genç hastada ağır hastalığı olduğundan hafif gösterebilir: 25 yaşında, solunum sayısı 32 ve sistolik KB 85 olan hasta yalnız 65 puanla sınıf II çıkar. CURB-65 yatak başında daha hızlıdır.", "psi", "idsacap19"),
     tb(["IDSA/ATS ağır pnömoni ölçütleri", ""],
        ["Majör (1 tanesi yeterli)", "Vazopressör gerektiren septik şok; mekanik ventilasyon gerektiren solunum yetmezliği"],
        ["Minör (≥ 3 tanesi)", "SS ≥ 30/dk; PaO2/FiO2 ≤ 250; multilober infiltrat; konfüzyon; BUN ≥ 20 mg/dL; lökosit < 4000/mm³; trombosit < 100.000/mm³; ateş < 36 °C; agresif sıvı gerektiren hipotansiyon"],
@@ -211,6 +256,7 @@ konu("pnomoni-tkp", "Toplum kökenli pnömoni", CH, "ATS/IDSA 2019 + ATS 2025 g�
     "Pnömoniden ölümlerin bir kısmı enfeksiyondan değil, sonraki haftalarda gelişen kardiyovasküler olaylardan (miyokard enfarktüsü, aritmi, kalp yetmezliği) kaynaklanır."),
   hatirlatma(
     "CURB-65: konfüzyon, üre, SS ≥ 30, hipotansiyon, yaş ≥ 65.",
+    "PSI: I-II ayaktan, III kısa gözlem, IV-V yatış.",
     "Yatanda beta-laktam + makrolid.",
     "Ağır pnömoni: steroid düşün.",
     "Antibiyotik ilk saatlerde, septik şokta ilk 1 saatte."),
@@ -225,9 +271,11 @@ konu("pnomoni-tkp", "Toplum kökenli pnömoni", CH, "ATS/IDSA 2019 + ATS 2025 g�
   vakalar(
     vaka("Kurgu vaka", "72 yaşında erkek, KOAH. 2 gündür ateş, öksürük. Konfüze, SS 32/dk, KB 95/55, üre 60 mg/dL. Grafide sağ alt lob konsolidasyonu.",
          "CURB-65 ve tedavi?",
-         "CURB-65 = 5 (konfüzyon, üre, SS, diyastolik ≤ 60, yaş). Yatış ve yoğun bakım değerlendirmesi. Kültürler, seftriakson + azitromisin; ağır pnömoni ölçütlerini kontrol et, kontrendikasyon yoksa hidrokortizonu düşün.")),
+         "CURB-65 = 5 (konfüzyon, üre, SS, diyastolik ≤ 60, yaş). PSI en az 112 (yaş 72 + bilinç 20 + SS 20): sınıf IV. Yatış ve yoğun bakım değerlendirmesi. Kültürler, seftriakson + azitromisin; ağır pnömoni ölçütlerini kontrol et, kontrendikasyon yoksa hidrokortizonu düşün.")),
  ],
- [IDSA_CAP, ATS_CAP25, CURB65, CAPECOD, UTD("Community-acquired pneumonia in adults: Assessing severity and determining the appropriate site of care", "community-acquired pneumonia severity site of care")])
+ [IDSA_CAP, ATS_CAP25, CURB65, PSI, CAPECOD, UTD("Community-acquired pneumonia in adults: Assessing severity and determining the appropriate site of care", "community-acquired pneumonia severity site of care")],
+ baslik="Toplum kökenli pnömoni: PSI hesaplayıcısı eklendi",
+ notu="PSI (PORT) hesaplayıcısı, sınıf tablosu ve PSI ile CURB-65 karşılaştırması eklendi.")
 
 # ---------------------------------------------------------------- Pnömotoraks
 konu("pnomotoraks", "Pnömotoraks", CH, "BTS plevral hastalık kılavuzu 2023",

@@ -2,8 +2,8 @@
  "id": "pnomoni-tkp",
  "title": "Toplum kökenli pnömoni",
  "chapter": "pulmoner",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-24",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "ATS/IDSA 2019 + ATS 2025 güncellemesi",
@@ -67,6 +67,267 @@
       }
      ],
      "note": "Türkiye'de laboratuvar genellikle üreyi mg/dL verir; BUN = üre / 2,14."
+    },
+    {
+     "type": "calc",
+     "id": "psi",
+     "title": "PSI (Pnömoni Şiddet İndeksi, PORT skoru)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 60,
+       "min": 18,
+       "max": 120,
+       "step": 1
+      },
+      {
+       "id": "kadin",
+       "label": "Kadın",
+       "unit": "0 = hayır, 1 = evet (−10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "bakim",
+       "label": "Bakımevinde kalıyor",
+       "unit": "0 = hayır, 1 = evet (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kanser",
+       "label": "Aktif kanser",
+       "unit": "0 = yok, 1 = var (+30)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "kc",
+       "label": "Karaciğer hastalığı",
+       "unit": "0 = yok, 1 = var (+20)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "ky",
+       "label": "Kalp yetmezliği",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "svh",
+       "label": "Serebrovasküler hastalık",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "bobrek",
+       "label": "Böbrek hastalığı",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "bilinc",
+       "label": "Yeni bilinç değişikliği",
+       "unit": "0 = yok, 1 = var (+20)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "ss",
+       "label": "Solunum sayısı",
+       "unit": "/dk (≥ 30: +20)",
+       "default": 18,
+       "min": 5,
+       "max": 80,
+       "step": 1
+      },
+      {
+       "id": "skb",
+       "label": "Sistolik KB",
+       "unit": "mmHg (< 90: +20)",
+       "default": 120,
+       "min": 30,
+       "max": 260,
+       "step": 5
+      },
+      {
+       "id": "ates",
+       "label": "Vücut sıcaklığı",
+       "unit": "°C (< 35 veya ≥ 40: +15)",
+       "default": 37,
+       "min": 25,
+       "max": 43,
+       "step": 0.5
+      },
+      {
+       "id": "nabiz",
+       "label": "Nabız",
+       "unit": "/dk (≥ 125: +10)",
+       "default": 90,
+       "min": 20,
+       "max": 250,
+       "step": 5
+      },
+      {
+       "id": "ph",
+       "label": "Arteriyel pH",
+       "unit": "(< 7,35: +30)",
+       "default": 7.4,
+       "min": 6.6,
+       "max": 7.8,
+       "step": 0.05
+      },
+      {
+       "id": "ure",
+       "label": "Üre",
+       "unit": "mg/dL (≥ 64, yani BUN ≥ 30: +20)",
+       "default": 30,
+       "min": 0,
+       "max": 500,
+       "step": 5
+      },
+      {
+       "id": "na",
+       "label": "Sodyum",
+       "unit": "mmol/L (< 130: +20)",
+       "default": 138,
+       "min": 90,
+       "max": 190,
+       "step": 1
+      },
+      {
+       "id": "glu",
+       "label": "Glukoz",
+       "unit": "mg/dL (≥ 250: +10)",
+       "default": 110,
+       "min": 10,
+       "max": 1500,
+       "step": 10
+      },
+      {
+       "id": "hct",
+       "label": "Hematokrit",
+       "unit": "% (< 30: +10)",
+       "default": 40,
+       "min": 5,
+       "max": 70,
+       "step": 1
+      },
+      {
+       "id": "o2",
+       "label": "PaO2 < 60 mmHg veya SpO2 < %90",
+       "unit": "0 = hayır, 1 = evet (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      },
+      {
+       "id": "efuzyon",
+       "label": "Plevral efüzyon",
+       "unit": "0 = yok, 1 = var (+10)",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "PSI puanı",
+       "expr": "yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10",
+       "unit": "puan",
+       "decimals": 0
+      },
+      {
+       "label": "PSI sınıfı (1-5)",
+       "expr": "(((yas>50)+(kanser>0)+(kc>0)+(ky>0)+(svh>0)+(bobrek>0)+(bilinc>0)+(ss>=30)+(skb<90)+max(ates<35,ates>=40)+(nabiz>=125))==0)?1:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=70?2:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=90?3:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=130?4:5)))",
+       "unit": "",
+       "decimals": 0
+      },
+      {
+       "label": "30 günlük mortalite, yaklaşık",
+       "expr": "(((yas>50)+(kanser>0)+(kc>0)+(ky>0)+(svh>0)+(bobrek>0)+(bilinc>0)+(ss>=30)+(skb<90)+max(ates<35,ates>=40)+(nabiz>=125))==0)?0.1:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=70?0.6:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=90?0.9:((yas-(kadin>0)*10+(bakim>0)*10+(kanser>0)*30+(kc>0)*20+(ky>0)*10+(svh>0)*10+(bobrek>0)*10+(bilinc>0)*20+(ss>=30)*20+(skb<90)*20+max(ates<35,ates>=40)*15+(nabiz>=125)*10+(ph<7.35)*30+(ure>=64)*20+(na<130)*20+(glu>=250)*10+(hct<30)*10+(o2>0)*10+(efuzyon>0)*10)<=130?9.3:27)))",
+       "unit": "%",
+       "decimals": 1
+      }
+     ],
+     "note": "Sınıf I puana göre değil, ilk adıma göre verilir: yaş ≤ 50, beş ek hastalıktan hiçbiri yok, bilinç ve vital bulgular eşiklerin dışında değil. Bakılmayan testi olduğu gibi bırak: puan eklenmez, gerçek puan daha yüksek olabilir. Laboratuvarın BUN veriyorsa üre = BUN × 2,14."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "PSI sınıfı",
+      "Puan",
+      "30 günlük mortalite",
+      "Önerilen yer"
+     ],
+     "rows": [
+      [
+       "I",
+       "İlk adımda belirlenir",
+       "%0,1",
+       "Ayaktan"
+      ],
+      [
+       "II",
+       "≤ 70",
+       "%0,6",
+       "Ayaktan"
+      ],
+      [
+       "III",
+       "71-90",
+       "%0,9-2,8",
+       "Ayaktan veya kısa süreli gözlem"
+      ],
+      [
+       "IV",
+       "91-130",
+       "%8-9",
+       "Yatış"
+      ],
+      [
+       "V",
+       "> 130",
+       "%27-29",
+       "Yatış, yoğun bakımı değerlendir"
+      ]
+     ],
+     "refs": [
+      "psi"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**PSI mı, CURB-65 mi?** PSI düşük riskli hastayı ayırt etmek için geliştirildi; güçlü yanı kimin eve gidebileceğini göstermesidir. Yaş puana doğrudan eklendiği için genç hastada ağır hastalığı olduğundan hafif gösterebilir: 25 yaşında, solunum sayısı 32 ve sistolik KB 85 olan hasta yalnız 65 puanla sınıf II çıkar. CURB-65 yatak başında daha hızlıdır.",
+     "refs": [
+      "psi",
+      "idsacap19"
+     ]
     },
     {
      "type": "table",
@@ -234,6 +495,7 @@
      "kind": "reminder",
      "items": [
       "CURB-65: konfüzyon, üre, SS ≥ 30, hipotansiyon, yaş ≥ 65.",
+      "PSI: I-II ayaktan, III kısa gözlem, IV-V yatış.",
       "Yatanda beta-laktam + makrolid.",
       "Ağır pnömoni: steroid düşün.",
       "Antibiyotik ilk saatlerde, septik şokta ilk 1 saatte."
@@ -283,7 +545,7 @@
      "title": "Kurgu vaka",
      "text": "72 yaşında erkek, KOAH. 2 gündür ateş, öksürük. Konfüze, SS 32/dk, KB 95/55, üre 60 mg/dL. Grafide sağ alt lob konsolidasyonu.",
      "question": "CURB-65 ve tedavi?",
-     "answer": "CURB-65 = 5 (konfüzyon, üre, SS, diyastolik ≤ 60, yaş). Yatış ve yoğun bakım değerlendirmesi. Kültürler, seftriakson + azitromisin; ağır pnömoni ölçütlerini kontrol et, kontrendikasyon yoksa hidrokortizonu düşün."
+     "answer": "CURB-65 = 5 (konfüzyon, üre, SS, diyastolik ≤ 60, yaş). PSI en az 112 (yaş 72 + bilinç 20 + SS 20): sınıf IV. Yatış ve yoğun bakım değerlendirmesi. Kültürler, seftriakson + azitromisin; ağır pnömoni ölçütlerini kontrol et, kontrendikasyon yoksa hidrokortizonu düşün."
     }
    ]
   }
@@ -318,6 +580,16 @@
    "type": "cohort",
    "license": "open-nc",
    "url": "https://pubmed.ncbi.nlm.nih.gov/12728155/"
+  },
+  {
+   "id": "psi",
+   "title": "A prediction rule to identify low-risk patients with community-acquired pneumonia (PSI / PORT)",
+   "authors": "Fine MJ, et al.",
+   "journal": "N Engl J Med. 1997;336(4):243-250",
+   "year": 1997,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8995086/"
   },
   {
    "id": "capecod",
