@@ -12,6 +12,7 @@ Taptaze taramasında çıkan ve ilgili konu sayfasına henüz işlenmemiş kıla
 - **subaraknoid-kanama**, **antidot-listesi**, **hemorajik-sok-ve-masif-transfuzyon**, **geriatrik-travma**: andeksanet hâlâ Xa inhibitörü seçeneği olarak yazıyor (4F-PKK de yanında var); ABD pazarından çekildiği notu eklenecek.
 
 ## Tamam
+- **tumor-lizis-sendromu**, **atesli-notropeni**, **vks-sendromu**, **onkolojik-hiperkalsemi**, **hiponatremi**, **kan-transfuzyonu-ve-reaksiyonlari**, **dic**, **ttp-hus**: hematoloji ve onkoloji acilleri açık kaynaklarla gözden geçirildi (sürüm 2; ISTH 2025 DİK skoru, SIC, CISNE, TACO/TRALI). (2026-12-28)
 - **antikoagulan-ilgili-kanama-ve-geri-dondurme**, **ilac-prothrombin-kompleks-konsantresi**, **ilac-idarusizumab-andeksanet**: CHEST 2026 (yalnız özet okundu; tam metin açılırsa ajan seçimi ve doz karşılaştırılmalı) ve andeksanetin ABD pazarından çekilmesi işlendi (sürüm 2). (2026-12-28)
 - **astim-atagi**, **pediatrik-astim**, **ilac-salbutamol**, **ilac-ipratropium**: GINA 2026 acil akış şemalarına (Şekil 8 ve 9) göre güncellendi (sürüm 2). (2026-12-28)
 - **travmatik-arrest**: ELSO/AAST 2026 VA ECMO önerisi eklendi (sürüm 2). (2026-12-28)

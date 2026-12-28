@@ -19,3 +19,5 @@ BICAR = ARA("bicaricu", "Sodium bicarbonate therapy for patients with severe met
 ALKALOZ = ARA("alkaloz", "Metabolic alkalosis pathogenesis, diagnosis, and treatment: core curriculum 2022", "Do C, Vasquez PC, Soleimani M.", "Am J Kidney Dis. 2022;80(4):536-551", 2022,
               "review", "paid", "metabolic alkalosis core curriculum 2022 Am J Kidney Dis")
 LITFL_AB = K("litflab", "LITFL: Acid-base ve elektrolit bölümü", "Life in the Fast Lane", "litfl.com", 2025, "reference", "open-nc", "https://litfl.com/?s=acid+base")
+SIAD23 = K("siad23", "Syndrome of inappropriate antidiuresis: from pathophysiology to management", "Warren AM, Grossmann M, Christ-Crain M, Russell N.",
+           "Endocr Rev. 2023;44(5):819-861", 2023, "review", "open-nc", "https://doi.org/10.1210/endrev/bnad010")

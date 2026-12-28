@@ -2,11 +2,11 @@
  "id": "hiponatremi",
  "title": "Hiponatremi",
  "chapter": "sivi-elektrolit-asit-baz",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESE/ESICM/ERBP 2014 + SALSA",
+ "mainGuideline": "ESE/ESICM/ERBP 2014 + SALSA + Endocrine Reviews 2023",
  "summary": [
   "Ağır semptomlu hiponatremi (kusma, nöbet, bilinç bozukluğu, kardiyorespiratuvar distres): %3 NaCl 150 mL 20 dakikada, Na 5 mmol/L artana kadar 2-3 kez tekrar.",
   "Düzeltme sınırı: ilk 24 saatte ≤ 10 mmol/L (ozmotik demiyelinizasyon riski yüksekse ≤ 8), sonraki her 24 saatte ≤ 8.",
@@ -154,8 +154,8 @@
        "Serum fizyolojik veya dengeli kristaloid 0,5-1 mL/kg/saat; su diürezine dikkat"
       ],
       [
-       "SIADH",
-       "Sıvı kısıtlaması (< 800-1000 mL/gün); ikinci basamak üre veya tolvaptan"
+       "SIADH (uygunsuz ADH)",
+       "Sıvı kısıtlaması (< 1000 mL/gün); ikinci basamak üre veya tolvaptan"
       ],
       [
        "Hipervolemik (KY, siroz)",
@@ -172,6 +172,99 @@
      "text": "SALSA çalışmasında %3 NaCl'nin aralıklı bolus olarak verilmesi sürekli infüzyon kadar güvenliydi, hedefe daha hızlı ulaştı ve aşırı düzeltmeyi artırmadı.",
      "refs": [
       "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "siad",
+   "title": "Uygunsuz ADH sendromu (SIADH, SIAD)",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Vücut su fazlasına rağmen ADH etkisi sürer, idrar seyrelemez. Yeni adı uygunsuz antidiürez sendromudur (SIAD). Bir dışlama tanısıdır.",
+     "refs": [
+      "siad23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ölçüt",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "Serum osmolalitesi",
+       "< 275 mOsm/kg"
+      ],
+      [
+       "İdrar osmolalitesi",
+       "> 100 mOsm/kg"
+      ],
+      [
+       "İdrar Na",
+       "> 30 mmol/L (normal tuz alımıyla)"
+      ],
+      [
+       "Hacim durumu",
+       "Klinik olarak övolemik"
+      ],
+      [
+       "Dışlanacaklar",
+       "Diüretik (özellikle tiazid), böbrek yetmezliği, adrenal yetmezlik, ağır hipotiroidi"
+      ]
+     ],
+     "refs": [
+      "siad23"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Kanser",
+       "En çok küçük hücreli akciğer kanseri (hastaların %10-15'i); baş-boyun tümörleri"
+      ],
+      [
+       "Kanser ilaçları",
+       "Vinkristin, siklofosfamid, sisplatin, ifosfamid"
+      ],
+      [
+       "Diğer ilaçlar",
+       "SSRI, karbamazepin, okskarbazepin, opioid, desmopressin, MDMA (ekstazi)"
+      ],
+      [
+       "Akciğer ve beyin",
+       "Pnömoni; subaraknoid kanama, inme, menenjit, kafa travması"
+      ],
+      [
+       "Geçici",
+       "Ağrı, bulantı, ameliyat sonrası"
+      ]
+     ],
+     "refs": [
+      "siad23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ağır belirti varsa neden aranmadan önce %3 NaCl ver.",
+      "Hafif veya kronikse nedeni düzelt, sıvıyı 1000 mL/günün altına kısıtla. İdrar osmolalitesi > 500 ise kısıtlama çoğu kez yetmez; üre veya tolvaptan için nefroloji ya da endokrinolojiye danış.",
+      "Serum fizyolojik SIADH'yi düzeltmez; idrar çok yoğunsa Na'yı daha da düşürebilir.",
+      "Adrenal yetmezlikten şüpheleniyorsan kortizol örneğini al, hidrokortizonu sonucu beklemeden ver.",
+      "Beyin hasarı olan hastada hipovolemi varsa serebral tuz kaybını düşün: sıvı kısıtlama, tuz ve sıvı ver.",
+      "Belirgin neden yoksa toraks ve beyin görüntülemesiyle tümör ara."
+     ],
+     "refs": [
+      "siad23",
+      "esena14"
      ]
     }
    ]
@@ -231,7 +324,8 @@
      "kind": "practice",
      "items": [
       "Hipovolemik hiponatremiyi SF ile düzeltirken saatlik idrar çıkışını izle; > 100 mL/saat açık idrar su diürezini ve hızlı yükselişi gösterir.",
-      "Kronik hiponatremili yaşlı hastayı 'düzeltelim' diye hızlı tedavi etme."
+      "Kronik hiponatremili yaşlı hastayı 'düzeltelim' diye hızlı tedavi etme.",
+      "Sigara içen hastada açıklanamayan SIADH küçük hücreli akciğer kanserinin ilk bulgusu olabilir; toraks BT iste."
      ]
     }
    ]
@@ -271,6 +365,16 @@
    "type": "rct",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Baek+rapid+intermittent+bolus+slow+continuous+infusion+hypertonic+saline+SALSA"
+  },
+  {
+   "id": "siad23",
+   "title": "Syndrome of inappropriate antidiuresis: from pathophysiology to management",
+   "authors": "Warren AM, Grossmann M, Christ-Crain M, Russell N.",
+   "journal": "Endocr Rev. 2023;44(5):819-861",
+   "year": 2023,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1210/endrev/bnad010"
   },
   {
    "id": "utd",

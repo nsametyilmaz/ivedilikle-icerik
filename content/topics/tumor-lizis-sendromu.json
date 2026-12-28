@@ -2,28 +2,28 @@
  "id": "tumor-lizis-sendromu",
  "title": "Tümör lizis sendromu",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Howard 2011 (NEJM) + Cairo-Bishop",
+ "mainGuideline": "Howard 2011 (NEJM) + BCSH 2015 + BMJ 2026",
  "summary": [
-  "Hızlı hücre yıkımı: hiperkalemi, hiperfosfatemi, hiperürisemi, hipokalsemi; AKI, aritmi, nöbet.",
-  "Yüksek risk: Burkitt lenfoma, ALL, yüksek lökositli AML, yüksek tümör yükü; kemoterapiden sonra 12-72 saat, nadiren kendiliğinden.",
-  "Önleme ve tedavi: agresif hidrasyon (2-3 L/m²/gün), allopurinol veya rasburikaz.",
-  "Rasburikaz 0,2 mg/kg: G6PD eksikliğinde kontrendike (hemoliz, methemoglobinemi).",
-  "Asemptomatik hipokalsemiyi tedavi etme (kalsiyum fosfat çökmesi); semptomatikse düşük doz kalsiyum glukonat."
+  "Hızlı hücre yıkımı: K, fosfat ve ürik asit yükselir, kalsiyum düşer; AKI, aritmi ve nöbet gelişir.",
+  "En riskli hastalar: Burkitt lenfoma, lökositi ≥ 100.000 olan akut lösemi, büyük tümör yükü. Tedaviden sonra ilk 12-72 saatte beklenir; tedavisiz (spontan) de olabilir.",
+  "Temel tedavi: potasyumsuz izotonik sıvı 2,5-3 L/m²/gün; hedef idrar ≥ 2 mL/kg/saat. İdrarı alkalileştirme.",
+  "Yerleşik TLS'de veya ürik asit ≥ 8 mg/dL ise rasburikaz. G6PD eksikliğinde kontrendikedir.",
+  "Asemptomatik hipokalsemiyi tedavi etme. Dirençli hiperkalemi, ağır fosfat yüksekliği veya oligüride diyalizi erken planla."
  ],
  "sections": [
   {
    "key": "tani",
-   "title": "Tanı ve tedavi",
+   "title": "Tanı ve risk",
    "minutes": 3,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Cairo-Bishop laboratuvar ölçütü (2 veya daha fazla)",
+      "Laboratuvar TLS: aynı 24 saatte en az 2'si",
       "Değer"
      ],
      "rows": [
@@ -37,11 +37,11 @@
       ],
       [
        "Fosfat",
-       "≥ 4,5 mg/dL (erişkin)"
+       "≥ 4,5 mg/dL (çocukta ≥ 6,5)"
       ],
       [
-       "Kalsiyum",
-       "≤ 7 mg/dL"
+       "Düzeltilmiş kalsiyum",
+       "≤ 7 mg/dL (iyonize < 1,12 mmol/L)"
       ]
      ],
      "refs": [
@@ -51,12 +51,114 @@
     {
      "type": "list",
      "items": [
-      "Klinik TLS: laboratuvar TLS + AKI, aritmi veya nöbet.",
-      "Hiperkalemi tedavisi standart; diyaliz eşiği düşük tutulmalı (fosfat ve potasyum hızla yükselir).",
-      "İdrar alkalinizasyonu artık önerilmez (kalsiyum fosfat çökmesini artırır)."
+      "Zaman aralığı: tedaviden 3 gün önce ile 7 gün sonra arası.",
+      "Klinik TLS: laboratuvar TLS + kreatinin artışı (≥ 0,3 mg/dL) veya oligüri, aritmi, nöbet ya da semptomatik hipokalsemi."
      ],
      "refs": [
       "tlsnejm"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Risk",
+      "Örnek hastalar"
+     ],
+     "rows": [
+      [
+       "Yüksek (> %5)",
+       "Burkitt lenfoma; ALL'de lökosit ≥ 100.000 veya LDH ≥ 2 kat; AML'de lökosit ≥ 100.000. Orta risklide AKI varsa veya ürik asit, K, fosfat yüksekse yüksek risk say."
+      ],
+      [
+       "Orta (%1-5)",
+       "AML'de lökosit 25.000-100.000; lökositi ve LDH'si daha düşük ALL; küçük hücreli akciğer kanseri gibi kemoterapiye duyarlı, yükü büyük solid tümör"
+      ],
+      [
+       "Düşük (< %1)",
+       "Solid tümörlerin çoğu, miyelom, kronik miyeloid lösemi"
+      ]
+     ],
+     "refs": [
+      "tlscairo10"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Steroid tek başına TLS başlatabilir. Yeni tedaviler de (venetoklaks, CAR-T, bispesifik antikorlar) tetikleyicidir. Lösemi veya lenfoma şüphesinde steroid vermeden önce hematolojiye danış.",
+     "refs": [
+      "tlsnejm"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acilde tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Monitör ve EKG. K, fosfat, Ca, ürik asit, kreatinin, LDH iste; yüksek riskte 4-6 saatte bir tekrarla.",
+      "Potasyum ve kalsiyum içermeyen izotonik sıvı, 2,5-3 L/m²/gün. Kalp ve böbrek yetmezliğinde hızı azalt. Hasta övolemik ama idrar azsa loop diüretik ekle.",
+      "Hiperkalemiyi standart biçimde tedavi et.",
+      "Ürik asidi düşür (aşağıdaki tablo).",
+      "Hipokalsemi: yalnız tetani, nöbet, aritmi veya EKG değişikliği varsa kalsiyum glukonat 1 g yavaş IV; belirtileri gideren en düşük dozda kal [T].",
+      "Nefroloji ve hematolojiyi erken ara; monitörlü yatak veya yoğun bakım."
+     ],
+     "ordered": true,
+     "refs": [
+      "tlsnejm",
+      "tlsbcsh15"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Kime",
+      "Doz ve uyarı"
+     ],
+     "rows": [
+      [
+       "Rasburikaz",
+       "Yerleşik TLS, yüksek risk, ürik asit ≥ 8",
+       "Etiket: 0,2 mg/kg IV, 30 dakikada, günde bir. Erişkinde pratikte çoğu kez tek doz 3 mg yeterli olur; ürik asidi 4-6 saat sonra ölç. Bolus verme."
+      ],
+      [
+       "Allopurinol",
+       "Orta risk, ürik asit normal",
+       "100 mg/m² PO 8 saatte bir (en çok 800 mg/gün); AKI'de azalt. Azatioprin ve merkaptopürinle tehlikeli etkileşir."
+      ],
+      [
+       "Febuksostat",
+       "Allopurinol verilemiyorsa",
+       "40 mg/gün PO"
+      ]
+     ],
+     "refs": [
+      "rasbkub",
+      "tlsbcsh15",
+      "tlscairo10"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Allopurinol yeni ürik asit yapımını durdurur, var olanı temizlemez; yerleşik TLS'de tek başına yetmez.",
+      "Rasburikaz kontrendikasyonları: G6PD eksikliği; önceki rasburikazla anafilaksi, hemoliz veya methemoglobinemi. Riskli hastada G6PD'yi hızlı test et."
+     ],
+     "refs": [
+      "tlsnejm",
+      "rasbkub"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "2026'da yayınlanan 1.276 erişkinlik gözlemsel çalışmada ilk 12 saatte rasburikaz verilenlerde diyaliz veya ölüm daha azdı (%32,7'ye karşı %42,0). Randomize kanıt değildir, ama ilacı geciktirmemeyi destekler.",
+     "refs": [
+      "tlsbmj26"
      ]
     }
    ]
@@ -69,7 +171,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Rasburikaz ürik asidi suda çok daha iyi çözünen allantoine çevirir; ürik asit düzeyini saatler içinde düşürür. Ancak örnek oda sıcaklığında beklerse enzim tüpte de çalışır ve ürik asit yanlış düşük çıkar; örnek buzda taşınmalıdır."
+     "text": "Rasburikaz ürik asidi suda çok daha iyi çözünen allantoine çevirir: ilk 4 saatte düzeyi yaklaşık %86 düşürür. Allopurinolde 48 saatteki düşüş yaklaşık %12'dir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Enzim tüpte de çalışmaya devam eder. Örnek soğutulmuş heparinli tüpe alınıp buzda taşınmazsa ürik asit yanlış düşük çıkar."
     }
    ]
   },
@@ -83,7 +190,7 @@
      "kind": "reminder",
      "items": [
       "K, P, ürik asit yüksek; Ca düşük.",
-      "Hidrasyon.",
+      "Potasyumsuz bol sıvı, alkalileştirme yok.",
       "Rasburikaz öncesi G6PD.",
       "Asemptomatik hipokalsemiye kalsiyum yok."
      ]
@@ -100,7 +207,8 @@
      "kind": "exam",
      "items": [
       "TLS en sık hematolojik malignitelerde, özellikle Burkitt lenfomada görülür.",
-      "Hiperfosfatemi sekonder hipokalsemiye yol açar."
+      "Hiperfosfatemi, kalsiyum fosfat çökmesiyle sekonder hipokalsemi ve AKI yapar.",
+      "Spontan TLS'de fosfat çoğu kez belirgin yükselmez; ürik asit yüksekliği ve AKI öndedir."
      ]
     }
    ]
@@ -114,8 +222,8 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Yeni tanı lösemi veya lenfoma ile gelen hastada kemoterapi öncesi de TLS laboratuvarlarını iste.",
-      "Rasburikaz alan hastanın ürik asit örneğini buzla laboratuvara gönder."
+      "Yeni lösemi veya lenfoma şüphesinde kemoterapi almamış olsa da TLS laboratuvarını iste.",
+      "Açıklanamayan AKI + çok yüksek ürik asit ve LDH: spontan TLS'yi düşün."
      ]
     }
    ]
@@ -130,7 +238,7 @@
      "title": "Kurgu vaka",
      "text": "Burkitt lenfoma, kemoterapiden 24 saat sonra K 6,4, fosfat 8,2, ürik asit 14, kalsiyum 6,8 (asemptomatik), kreatinin 2,6.",
      "question": "Tedavi?",
-     "answer": "Klinik TLS (AKI): hiperkalemi tedavisi, agresif hidrasyon (idrar çıkışı izlemi), rasburikaz 0,2 mg/kg (G6PD normalse), kalsiyum verme (asemptomatik), nefroloji ile acil diyaliz."
+     "answer": "Klinik TLS (AKI): hiperkalemi tedavisi, idrar çıkışını izleyerek potasyumsuz sıvı, G6PD eksikliği yoksa rasburikaz. Hipokalsemi belirtisi ve EKG değişikliği yok: kalsiyumu hipokalsemi için verme (hiperkalemide EKG bozulursa verilir). Nefrolojiyi diyaliz için hemen ara."
     }
    ]
   }
@@ -143,8 +251,48 @@
    "journal": "N Engl J Med. 2011;364(19):1844-1854",
    "year": 2011,
    "type": "review",
+   "license": "free-copyright",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+  },
+  {
+   "id": "tlscairo10",
+   "title": "Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome (TLS) in adults and children with malignant diseases: an expert TLS panel consensus",
+   "authors": "Cairo MS, et al.",
+   "journal": "Br J Haematol. 2010;149(4):578-586",
+   "year": 2010,
+   "type": "guideline",
    "license": "paid",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Howard+Jones+Pui+tumor+lysis+syndrome+NEJM+2011"
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20331465/"
+  },
+  {
+   "id": "tlsbcsh15",
+   "title": "Guidelines for the management of tumour lysis syndrome in adults and children with haematological malignancies (BCSH)",
+   "authors": "Jones GL, et al.",
+   "journal": "Br J Haematol. 2015;169(5):661-671",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25876990/"
+  },
+  {
+   "id": "tlsbmj26",
+   "title": "Early treatment with rasburicase and risk of kidney replacement therapy and death in adults with tumour lysis syndrome: emulated target trial",
+   "authors": "Shenoy T, et al.",
+   "journal": "BMJ. 2026;394:e100040",
+   "year": 2026,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1136/bmj-2026-100040"
+  },
+  {
+   "id": "rasbkub",
+   "title": "Elitek (rasburicase) prescribing information",
+   "authors": "FDA etiketi",
+   "journal": "ABD ürün bilgisi",
+   "year": 2019,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=rasburicase"
   },
   {
    "id": "utd",

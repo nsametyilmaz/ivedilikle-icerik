@@ -2,11 +2,11 @@
  "id": "kan-transfuzyonu-ve-reaksiyonlari",
  "title": "Kan transfüzyonu ve reaksiyonları",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AABB 2023 + derlemeler",
+ "mainGuideline": "AABB 2023 + BSH 2023 + TRALI uzlaşısı 2019",
  "summary": [
   "Eritrosit: çoğu stabil hastada Hb < 7 g/dL (kardiyak cerrahi, ortopedi, KVH'de < 7,5-8). Aktif kanama ve şokta Hb'ye değil kliniğe göre.",
   "Trombosit: profilaktik < 10.000; kanama veya girişimde < 50.000; intrakraniyal kanama veya nöroşirürjide < 100.000.",
@@ -51,12 +51,12 @@
       [
        "TRALI",
        "6 saat içinde nonkardiyojenik pulmoner ödem, hipoksi, ateş, hipotansiyon",
-       "Destek, ventilasyon; diüretik yararsız"
+       "Durdur, oksijen ve ventilasyon desteği; diüretik rutin değil (aşağıya bak)"
       ],
       [
        "TACO",
-       "Sıvı yüklenmesi, hipertansiyon, BNP yüksek",
-       "Durdur, diüretik, NIV"
+       "12 saat içinde sıvı yüklenmesi, hipertansiyon, BNP yüksek",
+       "Durdur, dik oturt, oksijen, diüretik, gerekirse NIV"
       ],
       [
        "Septik (özellikle trombosit)",
@@ -75,7 +75,8 @@
       ]
      ],
      "refs": [
-      "transreak"
+      "transreak",
+      "bshreak23"
      ]
     },
     {
@@ -92,6 +93,95 @@
    ]
   },
   {
+   "key": "taco-trali",
+   "title": "Transfüzyonda nefes darlığı: TACO mu, TRALI mi?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Özellik",
+      "TACO (dolaşım yüklenmesi)",
+      "TRALI (akut akciğer hasarı)"
+     ],
+     "rows": [
+      [
+       "Mekanizma",
+       "Hidrostatik ödem, volüm fazlalığı",
+       "Geçirgenlik ödemi, nötrofil aktivasyonu"
+      ],
+      [
+       "Zaman",
+       "12 saate kadar",
+       "6 saat içinde, çoğu ilk 1-2 saatte"
+      ],
+      [
+       "Kan basıncı",
+       "Çoğunlukla yüksek",
+       "Normal veya düşük"
+      ],
+      [
+       "Ateş",
+       "Beklenmez",
+       "Olabilir (yaklaşık üçte bir)"
+      ],
+      [
+       "Boyun venleri, S3",
+       "Dolgun, olabilir",
+       "Genellikle yok"
+      ],
+      [
+       "BNP veya NT-proBNP",
+       "Yüksek",
+       "Genellikle düşük; ağır hastada ikisinde de yükselebilir"
+      ],
+      [
+       "Ekokardiyografi, akciğer US",
+       "Sol kalp basıncı artmış, plevral sıvı olabilir",
+       "Kalp çoğunlukla normal, yaygın B çizgileri"
+      ],
+      [
+       "Diüretiğe yanıt",
+       "Düzelir",
+       "Düzelmez, hipotansiyon yapabilir"
+      ]
+     ],
+     "refs": [
+      "trali19",
+      "taco19",
+      "bshreak23"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "İkisinde de önce transfüzyonu durdur, damar yolunu açık tut, oksijen ver, kan merkezini ara.",
+      "Akciğer grafisi, yatak başı US, EKG ve BNP iste. Ateş veya hipotansiyon varsa hemoliz testleri ve kültür ekle; anafilaksiyi ve bakteriyel bulaşı dışla.",
+      "TACO: furosemid 40 mg IV (böbrek işlevine göre ayarla) ve gerekirse NIV [T].",
+      "TRALI: destek tedavisi. Hastaların çoğu ventilasyon desteği ister; entübe edersen ARDS gibi akciğer koruyucu ventilasyon uygula. Hipotansiyonda sıvı veya vazopressör. Steroid rutin değildir.",
+      "Ayıramıyorsan: hasta hipotansifse diüretik verme; hemodinamik stabil ve hipoksi sürüyorsa diüretik denenebilir."
+     ],
+     "ordered": true,
+     "refs": [
+      "bshreak23",
+      "trali19"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "TACO riski: ileri yaş, kalp veya böbrek yetmezliği, düşük vücut ağırlığı, pozitif sıvı dengesi, hızlı veya çok ünite.",
+      "Kanaması olmayan riskli hastada tek ünite ver, yeniden değerlendir. Yaklaşık 1 mL/kg/saat ile başla; ünite 4 saat içinde bitmeli. Gerekirse öncesinde diüretik ver.",
+      "TRALI geçiren hasta ileride başka vericiden kan alabilir; vericinin araştırılması için bildirim şarttır."
+     ],
+     "refs": [
+      "bshreak23",
+      "taco19"
+     ]
+    }
+   ]
+  },
+  {
    "key": "enteresan",
    "title": "Bu bilgi enteresan",
    "minutes": 1,
@@ -99,7 +189,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "TRALI ve TACO transfüzyona bağlı ölümlerin en sık iki nedenidir; ikisi de pulmoner ödem yapar ama tedavileri zıttır: TACO'da diüretik yararlı, TRALI'de değildir."
+     "text": "TRALI ve TACO transfüzyona bağlı ölümlerin en sık iki nedenidir; ikisi de pulmoner ödem yapar ama mekanizmaları farklıdır. Bir hastada ikisi birlikte de görülebilir."
     }
    ]
   },
@@ -114,8 +204,8 @@
      "items": [
       "Hb < 7.",
       "Reaksiyon: durdur, kontrol et, bildir.",
-      "TRALI: 6 saat, nonkardiyojenik.",
-      "TACO: diüretik."
+      "TRALI: 6 saat, nonkardiyojenik, destek tedavisi.",
+      "TACO: 12 saat, hipertansiyon, diüretik."
      ]
     }
    ]
@@ -129,6 +219,7 @@
      "type": "callout",
      "kind": "exam",
      "items": [
+      "TRALI'de vericideki anti-HLA veya anti-HNA antikorları rol oynar; plazmadan zengin ürünlerde ve çok doğum yapmış kadın vericide risk yüksektir.",
       "ABO uyumsuzluğu en sık kimlik hatasından kaynaklanır.",
       "IgA eksikliği olan hastada anafilaksi; yıkanmış ürün.",
       "Sitrat iyonize kalsiyumu düşürür."
@@ -161,7 +252,7 @@
      "title": "Kurgu vaka",
      "text": "Transfüzyondan 2 saat sonra ağır nefes darlığı, SpO2 %82, KB 88/50, ateş; grafide bilateral infiltrat, BNP normal.",
      "question": "Tanı ve yaklaşım?",
-     "answer": "TRALI olası: transfüzyonu durdur, oksijen ve gerekirse ventilasyon (koruyucu), hemodinamik destek, diüretik verme; kan merkezine bildir."
+     "answer": "TRALI olası: transfüzyonu durdur, oksijen ve gerekirse ventilasyon (koruyucu), hemodinamik destek. Hipotansif olduğu için diüretik verme. Ateş ve hipotansiyon nedeniyle hemoliz testleri ve kültür de al, sepsis dışlanana kadar antibiyotiği düşün; kan merkezine bildir."
     }
    ]
   }
@@ -178,6 +269,36 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Carson+red+blood+cell+transfusion+2023+AABB+international+guidelines"
   },
   {
+   "id": "bshreak23",
+   "title": "Guideline on the investigation and management of acute transfusion reactions (BSH)",
+   "authors": "Soutar R, et al.",
+   "journal": "Br J Haematol. 2023;201(5):832-844",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1111/bjh.18789"
+  },
+  {
+   "id": "trali19",
+   "title": "A consensus redefinition of transfusion-related acute lung injury",
+   "authors": "Vlaar APJ, et al.",
+   "journal": "Transfusion. 2019;59(7):2465-2476",
+   "year": 2019,
+   "type": "consensus",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1111/trf.15311"
+  },
+  {
+   "id": "taco19",
+   "title": "Revised international surveillance case definition of transfusion-associated circulatory overload",
+   "authors": "Wiersum-Osselton JC, et al.",
+   "journal": "Lancet Haematol. 2019;6(7):e350-e358",
+   "year": 2019,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31080132/"
+  },
+  {
    "id": "transreak",
    "title": "Transfusion reactions: prevention, diagnosis, and treatment",
    "authors": "Delaney M, et al.",
@@ -189,13 +310,13 @@
   },
   {
    "id": "utd",
-   "title": "UpToDate: Approach to the patient with a suspected acute transfusion reaction",
+   "title": "UpToDate: Transfusion-associated circulatory overload (TACO) ve Transfusion-related acute lung injury (TRALI)",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=transfusion%20reactions"
+   "url": "https://www.uptodate.com/contents/search?search=TACO%20TRALI%20transfusion"
   }
  ]
 }

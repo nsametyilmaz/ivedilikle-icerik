@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 66,
+ "contentVersion": 67,
  "updatedAt": "2026-12-28",
  "chapters": [
   {
@@ -1505,9 +1505,9 @@
    "title": "Hiponatremi",
    "chapter": "sivi-elektrolit-asit-baz",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 17,
    "summary": "Ağır semptomlu hiponatremi (kusma, nöbet, bilinç bozukluğu, kardiyorespiratuvar distres): %3 NaCl 150 mL 20 dakikada, Na 5 mmol/L artana kadar 2-3 kez tekrar.",
    "kind": "topic"
   },
@@ -1692,10 +1692,10 @@
    "title": "Ateşli nötropeni",
    "chapter": "enfeksiyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Tanım: tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 16,
+   "summary": "Tanım (febril nötropeni): tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
    "kind": "topic"
   },
   {
@@ -1857,9 +1857,9 @@
    "title": "Kan transfüzyonu ve reaksiyonları",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 12,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 15,
    "summary": "Eritrosit: çoğu stabil hastada Hb < 7 g/dL (kardiyak cerrahi, ortopedi, KVH'de < 7,5-8). Aktif kanama ve şokta Hb'ye değil kliniğe göre.",
    "kind": "topic"
   },
@@ -1879,9 +1879,9 @@
    "title": "TTP/HUS",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 12,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 15,
    "summary": "Trombotik mikroanjiyopati: mikroanjiyopatik hemolitik anemi (şistosit, LDH yüksek, haptoglobin düşük, Coombs negatif) + trombositopeni + organ hasarı.",
    "kind": "topic"
   },
@@ -1890,9 +1890,9 @@
    "title": "DİK (dissemine intravasküler koagülasyon)",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 15,
    "summary": "DİK bir hastalık değil, altta yatan hastalığın (sepsis, travma, malignite, obstetrik komplikasyon, ağır pankreatit) sonucudur.",
    "kind": "topic"
   },
@@ -1923,10 +1923,10 @@
    "title": "Tümör lizis sendromu",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Hızlı hücre yıkımı: hiperkalemi, hiperfosfatemi, hiperürisemi, hipokalsemi; AKI, aritmi, nöbet.",
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 14,
+   "summary": "Hızlı hücre yıkımı: K, fosfat ve ürik asit yükselir, kalsiyum düşer; AKI, aritmi ve nöbet gelişir.",
    "kind": "topic"
   },
   {
@@ -1945,10 +1945,10 @@
    "title": "Vena kava superior (VKS) sendromu",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "En sık neden malignite (akciğer kanseri, lenfoma); giderek artan bir oranı kateter ve cihaz ilişkili trombozdur.",
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 13,
+   "summary": "En sık neden malignitedir (akciğer kanseri, lenfoma); kateter ve kalp pili gibi cihazlara bağlı tromboz giderek artıyor.",
    "kind": "topic"
   },
   {
@@ -1967,10 +1967,10 @@
    "title": "Onkolojik hiperkalsemi",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 10,
-   "summary": "Malignite hastanede hiperkalseminin en sık nedenidir; çoğu PTHrP (humoral), osteolitik metastaz veya kalsitriol aracılı.",
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 12,
+   "summary": "Malignite hastanede hiperkalseminin en sık nedenidir. Çoğunda tümör PTHrP salgılar; daha az sıklıkta osteolitik metastaz, lenfomada kalsitriol.",
    "kind": "topic"
   },
   {
@@ -5143,6 +5143,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-28-hiponatremi-v2",
+   "date": "2026-12-28",
+   "topicId": "hiponatremi",
+   "title": "Hiponatremi güncellendi",
+   "note": "Uygunsuz ADH sendromu (SIADH, SIAD) bölümü eklendi: tanı ölçütleri, kanser ve ilaç nedenleri, tedavi."
+  },
+  {
+   "id": "2026-12-28-atesli-notropeni-v2",
+   "date": "2026-12-28",
+   "topicId": "atesli-notropeni",
+   "title": "Ateşli nötropeni güncellendi",
+   "note": "CISNE skoru, duruma göre antibiyotik tablosu ve yatan hasta izlemi eklendi; görüntüleme ve antibiyotik kesme önerileri AGIHO 2024'e göre güncellendi."
+  },
+  {
+   "id": "2026-12-28-onkolojik-hiperkalsemi-v2",
+   "date": "2026-12-28",
+   "topicId": "onkolojik-hiperkalsemi",
+   "title": "Onkolojik hiperkalsemi güncellendi",
+   "note": "Mekanizma tablosu ve PTH, PTHrP yorumu eklendi; tedavi Endocrine Society 2023'ün denosumab tercihine göre güncellendi."
+  },
+  {
+   "id": "2026-12-28-vks-sendromu-v2",
+   "date": "2026-12-28",
+   "topicId": "vks-sendromu",
+   "title": "Vena kava superior (VKS) sendromu güncellendi",
+   "note": "Aciliyet derecesi tablosu ve stent sonuçları eklendi; malign neden sıralaması ve damar yolu önerisi düzeltildi."
+  },
+  {
+   "id": "2026-12-28-tumor-lizis-sendromu-v2",
+   "date": "2026-12-28",
+   "topicId": "tumor-lizis-sendromu",
+   "title": "Tümör lizis sendromu güncellendi",
+   "note": "Risk grupları, rasburikaz ve allopurinol dozları, izlem sıklığı ve 2026 erken rasburikaz çalışması eklendi."
+  },
+  {
+   "id": "2026-12-28-dic-v2",
+   "date": "2026-12-28",
+   "topicId": "dic",
+   "title": "DİK (dissemine intravasküler koagülasyon) güncellendi",
+   "note": "ISTH skoru 2025 D-dimer eşikleriyle güncellendi; sepsis için SIC skoru ve ayırıcı tanı tablosu eklendi."
+  },
+  {
+   "id": "2026-12-28-ttp-hus-v2",
+   "date": "2026-12-28",
+   "topicId": "ttp-hus",
+   "title": "TTP/HUS güncellendi",
+   "note": "Trombotik mikroanjiyopatide adım adım yaklaşım ve TTP, HÜS, DİK ayırım tablosu eklendi; ISTH 2025 TTP güncellemesi işlendi."
+  },
+  {
+   "id": "2026-12-28-kan-transfuzyonu-ve-reaksiyonlari-v2",
+   "date": "2026-12-28",
+   "topicId": "kan-transfuzyonu-ve-reaksiyonlari",
+   "title": "Kan transfüzyonu ve reaksiyonları güncellendi",
+   "note": "TACO ve TRALI karşılaştırma tablosu, yatak başı yaklaşım ve TACO önleme önerileri eklendi."
+  },
   {
    "id": "2026-12-28-travmatik-arrest-v2",
    "date": "2026-12-28",

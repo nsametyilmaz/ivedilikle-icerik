@@ -2,17 +2,17 @@
  "id": "atesli-notropeni",
  "title": "Ateşli nötropeni",
  "chapter": "enfeksiyon",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "IDSA/ASCO 2018 + ESMO 2016",
+ "mainGuideline": "AGIHO 2024 + IDSA/ASCO 2018 + ESMO 2016 + SEOM 2018",
  "summary": [
-  "Tanım: tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
-  "Kemoterapi alan hastada ateş = ateşli nötropeni varsay; antibiyotik 1 saat içinde.",
-  "Ampirik tedavi: antipsödomonal beta-laktam tek başına (sefepim, piperasilin-tazobaktam veya meropenem).",
-  "Vankomisin yalnızca: hemodinamik instabilite, kateter enfeksiyonu, deri-yumuşak doku enfeksiyonu, pnömoni veya MRSA kolonizasyonu.",
-  "MASCC ≥ 21 ve klinik olarak iyi hasta, seçilmiş merkezlerde ayaktan oral tedavi alabilir."
+  "Tanım (febril nötropeni): tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
+  "Son 6 haftada kemoterapi alan ateşli hastayı nötropenik say. Kültürleri al, antibiyotiği 1 saat içinde ver; nötrofil sonucunu bekleme.",
+  "Stabil hastada antipsödomonal beta-laktam tek başına yeter: piperasilin-tazobaktam veya sefepim; ESBL öyküsünde karbapenem.",
+  "Septik şokta kapsamı genişlet: beta-laktam + amikasin veya karbapenem, ayrıca vankomisin.",
+  "Ayaktan tedavi yalnız seçilmiş hastada: MASCC ≥ 21, solid tümörde CISNE < 3, klinik iyi ve hastaneye 1 saatte ulaşabiliyor."
  ],
  "sections": [
   {
@@ -23,57 +23,73 @@
     {
      "type": "list",
      "items": [
-      "Triyajda öncelik: kemoterapi öyküsü + ateş = 15 dakikada değerlendirme.",
-      "Kan kültürü: periferden ve (varsa) her kateter lümeninden; idrar, balgam, ilgili odaklar. Grafi.",
-      "Rektal muayene ve rektal ateş ölçümü yapılmaz.",
+      "Triyajda sor: 'Son 6 haftada kemoterapi aldın mı?' Evetse hemen değerlendir.",
+      "En az 2 set kan kültürü; kateter varsa biri kateterden. İdrar ve odağa göre örnek. İshal varsa C. difficile.",
+      "Ağız, deri, kateter yeri ve perianal bölgeye bak. Rektal muayene ve rektal ateş ölçümü yapma.",
       "1 saat içinde ampirik antibiyotik.",
-      "Risk değerlendirmesi: MASCC skoru (≥ 21 düşük risk)."
+      "Görüntüleme odağa göre: solunum bulgusunda düşük doz toraks BT (akciğer grafisi erken infiltratı kaçırır), karın ağrısında karın BT.",
+      "Risk belirle: beklenen nötropeni > 7 gün, instabilite veya ciddi eşlik eden hastalık varsa yüksek risk, yatış."
      ],
      "ordered": true,
      "refs": [
-      "idsaasco18",
-      "esmo16fn"
+      "agiho24",
+      "idsaasco18"
      ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Nötropenik sepsiste ateş olmayabilir. Kemoterapi almış hastada hipotermi, hipotansiyon veya açıklanamayan kötüleşme varsa aynı şekilde davran."
     },
     {
      "type": "table",
      "headers": [
-      "İlaç",
-      "Doz (erişkin, normal böbrek)"
+      "Durum",
+      "Antibiyotik (erişkin, normal böbrek)"
      ],
      "rows": [
       [
-       "Sefepim",
-       "2 g IV 8 saatte bir"
+       "Stabil, yüksek risk",
+       "Piperasilin-tazobaktam 4,5 g IV 6 saatte bir veya sefepim 2 g IV 8 saatte bir"
       ],
       [
-       "Piperasilin-tazobaktam",
-       "4,5 g IV 6 saatte bir"
+       "ESBL öyküsü veya kolonizasyonu",
+       "Meropenem 1 g IV 8 saatte bir"
       ],
       [
-       "Meropenem",
-       "1 g IV 8 saatte bir (ESBL kolonizasyonu, ağır sepsis)"
+       "Septik şok, dirençli gram negatif riski",
+       "Yukarıdakilerden biri + amikasin 15-20 mg/kg/gün ya da meropenem; ayrıca vankomisin"
       ],
       [
-       "Vankomisin (endikasyon varsa)",
-       "Yükleme 25-30 mg/kg, sonra düzeye göre [T]"
+       "Kateter, deri-yumuşak doku enfeksiyonu, pnömoni, MRSA kolonizasyonu",
+       "Vankomisin ekle: yükleme 25-30 mg/kg, sonra düzeye göre [T]"
+      ],
+      [
+       "Tiflit, perianal enfeksiyon",
+       "Piperasilin-tazobaktam veya meropenem; sefepim verildiyse metronidazol 500 mg IV 8 saatte bir ekle"
+      ],
+      [
+       "Ağır, ani tip penisilin alerjisi",
+       "Aztreonam 2 g IV 8 saatte bir + vankomisin. Alerji öyküsü olanların çoğu sefepim veya karbapenemi alabilir."
       ],
       [
        "Ayaktan oral (düşük risk)",
-       "Siprofloksasin 750 mg × 2 + amoksisilin-klavulanat 875/125 mg × 2"
+       "Siprofloksasin 750 mg × 2 + amoksisilin-klavulanat 875/125 mg × 2. Kinolon profilaksisi alana verme."
       ]
      ],
      "refs": [
+      "agiho24",
+      "seom18",
       "idsaasco18",
-      "esmo16fn"
+      "ecil10"
      ]
     }
    ]
   },
   {
    "key": "mascc",
-   "title": "MASCC skoru",
-   "minutes": 2,
+   "title": "Risk skorları: MASCC ve CISNE",
+   "minutes": 3,
    "blocks": [
     {
      "type": "calc",
@@ -129,6 +145,91 @@
       }
      ],
      "note": "Hastalık yükünden yalnızca birini işaretle (5 veya 3). En yüksek puan 26."
+    },
+    {
+     "type": "calc",
+     "id": "cisne",
+     "title": "CISNE skoru (stabil görünen solid tümör)",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "ECOG performans durumu ≥ 2",
+       "points": 2
+      },
+      {
+       "label": "Stres hiperglisemisi",
+       "points": 2
+      },
+      {
+       "label": "KOAH",
+       "points": 1
+      },
+      {
+       "label": "Kronik kalp-damar hastalığı",
+       "points": 1
+      },
+      {
+       "label": "Mukozit derece ≥ 2",
+       "points": 1
+      },
+      {
+       "label": "Monosit < 200/mm³",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "max": 0,
+       "label": "Düşük risk (0)",
+       "level": "low",
+       "note": "Diğer koşullar uygunsa ayaktan tedavi"
+      },
+      {
+       "min": 1,
+       "max": 2,
+       "label": "Orta risk (1-2)",
+       "note": "Gözlem; kararı tek tek ver"
+      },
+      {
+       "min": 3,
+       "label": "Yüksek risk (≥ 3)",
+       "level": "high",
+       "note": "MASCC düşük risk dese bile yatır"
+      }
+     ],
+     "note": "Yalnız hafif-orta yoğunlukta kemoterapi alan, stabil solid tümör hastası içindir. Lösemi, lenfoma ve stabil olmayan hastada kullanma."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Eve göndermeden önce ilk dozu acilde ver ve en az 4 saat izle.",
+      "Evde bakacak biri, telefon ve 1 saat içinde hastaneye ulaşım şart. İlk 3 gün her gün aransın; ateş 48-72 saati geçerse veya kötüleşirse geri gelsin."
+     ],
+     "refs": [
+      "seom18",
+      "idsaasco18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlem",
+   "title": "Yatan hastada izlem",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yalnız ateş sürüyor diye antibiyotiği değiştirme; ateşin düşmesi ortanca 3-5 gün sürer. Kötüleşme varsa yeniden kültür al, görüntüle ve kapsamı genişlet.",
+      "Yüksek riskli hastada ateş 72-96 saati geçerse invaziv mantar enfeksiyonunu araştır ve tedaviyi düşün.",
+      "Vankomisini 48 saatte gram pozitif enfeksiyon doğrulanmadıysa kes.",
+      "Hasta klinik olarak düzeldi ve en az 72 saattir ateşsizse ampirik antibiyotik, nötrofil düşük olsa da kesilebilir."
+     ],
+     "refs": [
+      "agiho24",
+      "seom18",
+      "ecil10"
+     ]
     }
    ]
   },
@@ -145,7 +246,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Ateşli nötropenide kan kültürlerinin yalnızca %20-30'u pozitif çıkar; negatif kültür antibiyotiği kesmek için yeterli değildir."
+     "text": "Hastaların yalnız %10-25 kadarında bakteriyemi gösterilir; ilk kültürün negatif olması enfeksiyonu dışlamaz."
     }
    ]
   },
@@ -161,7 +262,7 @@
       "≥ 38,3 tek ya da ≥ 38,0 bir saat + ANC < 500.",
       "1 saat içinde antipsödomonal beta-laktam.",
       "Rutin vankomisin yok.",
-      "MASCC ≥ 21 düşük risk."
+      "MASCC ≥ 21 düşük risk; solid tümörde CISNE ile doğrula."
      ]
     }
    ]
@@ -177,7 +278,7 @@
      "items": [
       "En sık izole edilen etkenler gram pozitif koklar (kateter), ama gram negatifler (Pseudomonas) daha ölümcül.",
       "Nötropenik enterokolit (tiflit): sağ alt kadran ağrısı, ateş; anaerop kapsamı gerekir.",
-      "5-7 günden uzun süren ateşte invaziv fungal enfeksiyon düşün (aspergillus, kandida)."
+      "Geniş spektrumlu antibiyotiğe rağmen 4-7 gün süren ateşte invaziv fungal enfeksiyon düşün (aspergillus, kandida)."
      ]
     }
    ]
@@ -191,9 +292,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Hasta laboratuvar sonucunu beklemeden antibiyotiği başlat; kemoterapiden 7-14 gün sonra nötropeni beklenir.",
+      "Nötrofil en çok kemoterapinin ilk gününden 7-14 gün sonra düşer.",
       "Port kateterden kültür alırken periferik kültürü de al: pozitiflik zaman farkı kateter enfeksiyonunu gösterir.",
-      "Ayaktan tedavi düşündüğün hastanın 1 saat içinde hastaneye ulaşabilmesi ve evde bakıcısı olmalı."
+      "G-CSF ateşli nötropenide rutin tedavi değildir; ağır hastada onkolojiyle konuş."
      ]
     }
    ]
@@ -206,14 +307,44 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Meme kanseri için kemoterapi alan 48 yaşında kadın, 10. günde 38,5 °C ateş. ANC 300/mm³, KB 120/75, genel durumu iyi, KOAH yok, ayaktan.",
-     "question": "MASCC ve plan?",
-     "answer": "Hafif semptom (5) + hipotansiyon yok (5) + KOAH yok (4) + solid tümör (4) + dehidratasyon yok (3) + ayaktan (3) + yaş < 60 (2) = 26: düşük risk. Kültürler alındıktan sonra ilk doz IV antibiyotik; uygun koşullarda ayaktan oral siprofloksasin + amoksisilin-klavulanat ve 24 saat içinde kontrol."
+     "text": "Meme kanseri için kemoterapi alan 48 yaşında kadın, 10. günde 38,5 °C ateş. ANC 300/mm³, monosit 250/mm³, KB 120/75, glukoz normal, mukozit yok, genel durumu iyi (ECOG 0), KOAH ve kalp hastalığı yok, ayaktan.",
+     "question": "Risk ve plan?",
+     "answer": "MASCC: hafif semptom (5) + hipotansiyon yok (5) + KOAH yok (4) + solid tümör (4) + dehidratasyon yok (3) + ayaktan (3) + yaş < 60 (2) = 26, düşük risk. CISNE 0, düşük risk. Kültürlerden sonra ilk doz antibiyotik ve en az 4 saat gözlem; koşullar uygunsa oral siprofloksasin + amoksisilin-klavulanat ile taburcu ve 24 saat içinde kontrol."
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "agiho24",
+   "title": "2024 update of the AGIHO guideline on diagnosis and empirical treatment of fever of unknown origin (FUO) in adult neutropenic patients",
+   "authors": "Sandherr M, et al.",
+   "journal": "Lancet Reg Health Eur. 2025;51:101214",
+   "year": 2025,
+   "type": "guideline",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.lanepe.2025.101214"
+  },
+  {
+   "id": "ecil10",
+   "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy: recommendations from ECIL-10",
+   "authors": "Averbuch D, et al.",
+   "journal": "Lancet Infect Dis. 2026;26(6):e232-e247",
+   "year": 2026,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/S1473-3099(25)00619-X"
+  },
+  {
+   "id": "seom18",
+   "title": "SEOM clinical guideline of febrile neutropenia (2018)",
+   "authors": "Carmona-Bayonas A, et al.",
+   "journal": "Clin Transl Oncol. 2019;21(1):75-86",
+   "year": 2019,
+   "type": "guideline",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1007/s12094-018-1983-4"
+  },
   {
    "id": "idsaasco18",
    "title": "Outpatient management of fever and neutropenia in adults treated for malignancy: ASCO and IDSA Clinical Practice Guideline Update",

@@ -2,19 +2,91 @@
  "id": "ttp-hus",
  "title": "TTP/HUS",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ISTH 2020 TTP kılavuzu + PLASMIC",
+ "mainGuideline": "ISTH 2020 ve 2025 TTP kılavuzu + PLASMIC",
  "summary": [
   "Trombotik mikroanjiyopati: mikroanjiyopatik hemolitik anemi (şistosit, LDH yüksek, haptoglobin düşük, Coombs negatif) + trombositopeni + organ hasarı.",
-  "TTP (ADAMTS13 < %10): nörolojik bulgular, ateş, böbrek hasarı genellikle hafif; tedavi edilmezse mortalite %90.",
+  "TTP (ADAMTS13 < %10): nörolojik bulgular olabilir, böbrek hasarı genellikle hafiftir, ateş seyrektir; tedavi edilmezse mortalite %90'a ulaşır.",
   "TTP şüphesinde ADAMTS13 sonucunu beklemeden acil plazma değişimi + steroid; kaplasizumab eklenebilir.",
   "Trombosit transfüzyonu hayatı tehdit eden kanama dışında verilmez.",
-  "HÜS: STEC (çocukta kanlı ishal sonrası) destek tedavisi; atipik HÜS'te ekulizumab."
+  "HÜS: STEC (çocukta kanlı ishal sonrası) destek tedavisi; kompleman aracılı TMA (atipik HÜS) için erken ekulizumab."
  ],
  "sections": [
+  {
+   "key": "yaklasim",
+   "title": "Şistosit + trombositopeni: ne yapmalı?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Yaymada şistositi doğrulat. LDH, bilirubin, haptoglobin, retikülosit ve direkt Coombs iste. Erken dönemde şistosit az olabilir; şüphe sürerse 12-24 saatte yaymayı tekrarla.",
+      "PT, aPTT, fibrinojen iste: belirgin bozuksa önce DİK'i düşün.",
+      "Kreatinin, idrar çıkışı, EKG ve troponin al. Doğurganlık çağında gebelik testi yap.",
+      "Başka neden ara: sepsis, ağır hipertansiyon, HELLP, yaygın kanser, ilaç, nakil, lupus, B12 eksikliği.",
+      "Belirgin başka neden yoksa ADAMTS13 örneğini plazma vermeden önce al, PLASMIC hesapla, hematolojiyi ara."
+     ],
+     "ordered": true,
+     "refs": [
+      "isthttp20"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "TTP",
+      "STEC-HÜS",
+      "Kompleman aracılı TMA (atipik HÜS)",
+      "DİK"
+     ],
+     "rows": [
+      [
+       "Böbrek",
+       "Hafif",
+       "Belirgin",
+       "Ağır, hızlı",
+       "Değişken"
+      ],
+      [
+       "Trombosit",
+       "Çoğu < 30.000",
+       "Orta düşük",
+       "Orta düşük",
+       "Düşük"
+      ],
+      [
+       "PT, fibrinojen",
+       "Normal",
+       "Normal",
+       "Normal",
+       "Bozuk"
+      ],
+      [
+       "İpucu",
+       "Nörolojik bulgu, ADAMTS13 < %10",
+       "Karın ağrısı, kanlı ishal",
+       "Yeni hipertansiyon, doğum sonrası AKI",
+       "Sepsis, travma, kanser"
+      ],
+      [
+       "Acil adım",
+       "Plazma değişimi + steroid",
+       "Destek",
+       "Kompleman inhibitörü",
+       "Nedeni tedavi et"
+      ]
+     ],
+     "refs": [
+      "isthttp20",
+      "plasmic"
+     ]
+    }
+   ]
+  },
   {
    "key": "skor",
    "title": "PLASMIC skoru",
@@ -66,7 +138,8 @@
        "min": 5,
        "max": 5,
        "label": "Orta olasılık",
-       "level": "mid"
+       "level": "mid",
+       "note": "Başka neden yoksa TTP gibi davran, hematolojiyle karar ver"
       },
       {
        "min": 6,
@@ -74,7 +147,8 @@
        "label": "Yüksek olasılık: plazma değişimi",
        "level": "high"
       }
-     ]
+     ],
+     "note": "Yalnız şistosit ve trombositopenisi olan hastada kullan. 60 yaş üstünde ve TTP nüksünde duyarlılığı düşer; klinik şüphe yüksekse düşük skor dışlamaz."
     }
    ]
   },
@@ -108,7 +182,15 @@
       ]
      ],
      "refs": [
-      "isthttp20"
+      "isthttp20",
+      "isthttp25"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ISTH 2025 güncellemesi edinsel TTP önerilerini değiştirmedi: plazma değişimi ve steroid temel tedavidir, rituksimab ve kaplasizumab eklenebilir. Doğumsal TTP'de rekombinan ADAMTS13 artık plazmaya tercih edilir.",
+     "refs": [
+      "isthttp25"
      ]
     }
    ]
@@ -135,7 +217,7 @@
      "kind": "reminder",
      "items": [
       "MAHA + trombositopeni = TMA.",
-      "PLASMIC ≥ 6: plazma değişimi.",
+      "PLASMIC ≥ 6: plazma değişimi; 5 ise güçlü şüpheyle davran.",
       "Trombosit verme.",
       "STEC-HÜS: antibiyotik yok."
      ]
@@ -151,7 +233,7 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "TTP'de ADAMTS13 aktivitesi < %10.",
+      "TTP'de ADAMTS13 aktivitesi < %10; PT, aPTT ve fibrinojen normaldir.",
       "Periferik yaymada şistositler (parçalanmış eritrositler).",
       "Gebelik, HIV, ilaçlar (kinin, klopidogrel, kalsinörin inhibitörü) TMA tetikleyebilir."
      ]
@@ -200,6 +282,16 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zheng+ISTH+guideline+treatment+thrombotic+thrombocytopenic+purpura+2020"
   },
   {
+   "id": "isthttp25",
+   "title": "2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic purpura",
+   "authors": "Zheng XL, et al.",
+   "journal": "J Thromb Haemost. 2025;23(11):3711-3732",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jtha.2025.06.002"
+  },
+  {
    "id": "plasmic",
    "title": "Derivation and external validation of the PLASMIC score for rapid assessment of adults with thrombotic microangiopathies",
    "authors": "Bendapudi PK, et al.",
@@ -211,13 +303,13 @@
   },
   {
    "id": "utd",
-   "title": "UpToDate: Diagnosis of immune TTP",
+   "title": "UpToDate: Diagnostic approach to suspected TTP, HUS, or other thrombotic microangiopathy (TMA)",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=thrombotic%20thrombocytopenic%20purpura"
+   "url": "https://www.uptodate.com/contents/search?search=thrombotic%20microangiopathy"
   }
  ]
 }

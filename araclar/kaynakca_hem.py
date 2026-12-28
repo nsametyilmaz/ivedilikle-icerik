@@ -43,3 +43,31 @@ ANDEKS_CEKILDI = K("andeks25", "AstraZeneca withdraws factor Xa reversal agent f
                    "https://www.aabb.org/news-resources/news/article/2025/12/23/astrazeneca-withdraws-factor-xa-reversal-agent-from-u.s.-market")
 ONDEXXYA_EMA = K("emaondexxya", "Ondexxya (andexanet alfa) EPAR", "European Medicines Agency", "EMA", 2025, "reference", "free-copyright",
                  "https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya")
+TLS_PMC = K("tlsnejm", "The tumor lysis syndrome", "Howard SC, Jones DP, Pui CH.", "N Engl J Med. 2011;364(19):1844-1854", 2011, "review", "free-copyright",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/")
+TLS_RISK = K("tlscairo10", "Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome (TLS) in adults and children with malignant diseases: an expert TLS panel consensus",
+             "Cairo MS, et al.", "Br J Haematol. 2010;149(4):578-586", 2010, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/20331465/")
+TLS_BCSH = K("tlsbcsh15", "Guidelines for the management of tumour lysis syndrome in adults and children with haematological malignancies (BCSH)", "Jones GL, et al.",
+             "Br J Haematol. 2015;169(5):661-671", 2015, "guideline", "free-copyright", "https://pubmed.ncbi.nlm.nih.gov/25876990/")
+TLS_RAS = K("tlsbmj26", "Early treatment with rasburicase and risk of kidney replacement therapy and death in adults with tumour lysis syndrome: emulated target trial", "Shenoy T, et al.", "BMJ. 2026;394:e100040", 2026,
+            "cohort", "free-copyright", "https://doi.org/10.1136/bmj-2026-100040")
+RASB_KUB = K("rasbkub", "Elitek (rasburicase) prescribing information", "FDA etiketi", "ABD ürün bilgisi", 2019, "reference", "free-copyright",
+             "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=rasburicase")
+VKS_YU = K("svcyu08", "Superior vena cava syndrome: a proposed classification system and algorithm for management", "Yu JB, Wilson LD, Detterbeck FC.",
+           "J Thorac Oncol. 2008;3(8):811-814", 2008, "review", "free-copyright", "https://doi.org/10.1097/JTO.0b013e3181804791")
+VKS_STRAKA = K("svcstraka16", "Review of evolving etiologies, implications and treatment strategies for the superior vena cava syndrome", "Straka C, et al.",
+               "SpringerPlus. 2016;5:229", 2016, "review", "open-commercial", "https://doi.org/10.1186/s40064-016-1900-7")
+VKS_STENT = K("svcaung22", "Endovascular stenting in superior vena cava syndrome: a systematic review and meta-analysis", "Aung EY, et al.",
+              "Cardiovasc Intervent Radiol. 2022;45(9):1236-1254", 2022, "meta-analysis", "open-commercial", "https://doi.org/10.1007/s00270-022-03178-z")
+HCM_MIR = K("hcm15", "Hypercalcemia of malignancy: an update on pathogenesis and management", "Mirrakhimov AE.", "N Am J Med Sci. 2015;7(11):483-493", 2015,
+            "review", "open-nc", "https://doi.org/10.4103/1947-2714.170600")
+BSH_REAK = K("bshreak23", "Guideline on the investigation and management of acute transfusion reactions (BSH)", "Soutar R, et al.", "Br J Haematol. 2023;201(5):832-844", 2023,
+             "guideline", "free-copyright", "https://doi.org/10.1111/bjh.18789")
+TRALI19 = K("trali19", "A consensus redefinition of transfusion-related acute lung injury", "Vlaar APJ, et al.", "Transfusion. 2019;59(7):2465-2476", 2019,
+            "consensus", "open-nc", "https://doi.org/10.1111/trf.15311")
+TACO19 = K("taco19", "Revised international surveillance case definition of transfusion-associated circulatory overload", "Wiersum-Osselton JC, et al.",
+           "Lancet Haematol. 2019;6(7):e350-e358", 2019, "consensus", "paid", "https://pubmed.ncbi.nlm.nih.gov/31080132/")
+ISTH_DIC25 = K("isthdic25", "Updated definition and scoring of disseminated intravascular coagulation in 2025: communication from the ISTH SSC Subcommittee on DIC", "Iba T, et al.",
+               "J Thromb Haemost. 2025;23(7):2356-2362", 2025, "consensus", "paid", "https://doi.org/10.1016/j.jtha.2025.03.038")
+ISTH_TTP25 = K("isthttp25", "2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic purpura", "Zheng XL, et al.",
+               "J Thromb Haemost. 2025;23(11):3711-3732", 2025, "guideline", "free-copyright", "https://doi.org/10.1016/j.jtha.2025.06.002")

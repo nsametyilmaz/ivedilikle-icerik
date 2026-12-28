@@ -2,22 +2,22 @@
  "id": "dic",
  "title": "DİK (dissemine intravasküler koagülasyon)",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ISTH 2001 skoru + ISTH 2013 rehberi",
+ "mainGuideline": "ISTH 2025 tanımı ve skoru",
  "summary": [
   "DİK bir hastalık değil, altta yatan hastalığın (sepsis, travma, malignite, obstetrik komplikasyon, ağır pankreatit) sonucudur.",
   "Laboratuvar: trombositopeni, uzamış PT, düşük fibrinojen, yüksek D-dimer; zamanla değişen değerler tek ölçümden değerlidir.",
-  "ISTH skoru ≥ 5 aşikâr DİK.",
-  "Tedavi altta yatan nedeni düzeltmektir; ürün yalnız kanayan veya girişim gereken hastaya.",
+  "ISTH skoru ≥ 5 aşikâr DİK. Sepsiste daha erken tanı için SIC skoru kullanılır.",
+  "Tedavi altta yatan nedeni düzeltmektir. Ürünü laboratuvar değerine değil, kanamaya veya girişim gereğine göre ver.",
   "Akut promiyelositik lösemide (APL) DİK: hemen ATRA ve hematoloji."
  ],
  "sections": [
   {
    "key": "skor",
-   "title": "ISTH skoru",
+   "title": "ISTH ve SIC skorları",
    "minutes": 3,
    "blocks": [
     {
@@ -37,12 +37,12 @@
       },
       {
        "id": "dd",
-       "label": "D-dimer (0 artmamış, 2 orta artış, 3 belirgin artış)",
-       "unit": "",
-       "default": 3,
+       "label": "D-dimer (normalin üst sınırının kaç katı)",
+       "unit": "kat",
+       "default": 8,
        "min": 0,
-       "max": 3,
-       "step": 1
+       "max": 200,
+       "step": 0.5
       },
       {
        "id": "pt",
@@ -66,12 +66,144 @@
      "outputs": [
       {
        "label": "Skor",
-       "expr": "(plt < 50 ? 2 : (plt <= 100 ? 1 : 0)) + dd + (pt > 6 ? 2 : (pt >= 3 ? 1 : 0)) + (fib < 1 ? 1 : 0)",
+       "expr": "(plt < 50 ? 2 : (plt < 100 ? 1 : 0)) + (dd > 7 ? 3 : (dd > 3 ? 2 : 0)) + (pt > 6 ? 2 : (pt >= 3 ? 1 : 0)) + (fib < 1 ? 1 : 0)",
        "unit": "puan",
        "decimals": 0
       }
      ],
-     "note": "≥ 5: aşikâr DİK; günlük tekrarla. < 5: aşikâr olmayan DİK olabilir, 1-2 günde tekrarla. Fibrinojen 1 g/L = 100 mg/dL."
+     "note": "≥ 5: aşikâr DİK; günlük tekrarla. < 5: aşikâr olmayan DİK olabilir, 1-2 günde tekrarla. Fibrinojen 1 g/L = 100 mg/dL. D-dimer 2025 güncellemesiyle: > 3 kat 2 puan, > 7 kat 3 puan. Skor tek başına ürün verme endikasyonu değildir."
+    },
+    {
+     "type": "calc",
+     "id": "sic",
+     "title": "SIC skoru (sepsise bağlı koagülopati)",
+     "mode": "pick",
+     "bands": [
+      {
+       "max": 3,
+       "label": "SIC yok (< 4)",
+       "level": "low",
+       "note": "Hasta kötüleşirse tekrarla"
+      },
+      {
+       "min": 4,
+       "label": "SIC (≥ 4)",
+       "level": "high",
+       "note": "Erken evre DİK: ISTH skorunu hesapla, odağı kontrol et"
+      }
+     ],
+     "note": "Tanı için trombosit ve INR puanlarının toplamı da 2'den büyük olmalı.",
+     "groups": [
+      {
+       "label": "Trombosit (×10³/mm³)",
+       "options": [
+        {
+         "label": "≥ 150",
+         "points": 0
+        },
+        {
+         "label": "100-149",
+         "points": 1
+        },
+        {
+         "label": "< 100",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "INR",
+       "options": [
+        {
+         "label": "≤ 1,2",
+         "points": 0
+        },
+        {
+         "label": "1,21-1,4",
+         "points": 1
+        },
+        {
+         "label": "> 1,4",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "SOFA toplamı (solunum, dolaşım, karaciğer, böbrek)",
+       "options": [
+        {
+         "label": "0",
+         "points": 0
+        },
+        {
+         "label": "1",
+         "points": 1
+        },
+        {
+         "label": "≥ 2",
+         "points": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ayirici",
+   "title": "Akut mu, kronik mi, başka bir şey mi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Trombosit",
+      "PT/aPTT",
+      "Fibrinojen",
+      "İpucu"
+     ],
+     "rows": [
+      [
+       "Akut DİK",
+       "Düşük",
+       "Uzun",
+       "Düşük (sepsiste normal olabilir)",
+       "Sepsis, travma, APL, obstetrik; kanama önde"
+      ],
+      [
+       "Kronik DİK",
+       "Normal veya hafif düşük",
+       "Normal veya hafif uzun",
+       "Normal veya yüksek",
+       "Pankreas, mide, over kanseri; tromboz önde, D-dimer yüksek"
+      ],
+      [
+       "TTP/HÜS",
+       "Çok düşük",
+       "Normal",
+       "Normal",
+       "Belirgin şistosit, LDH çok yüksek"
+      ],
+      [
+       "Ağır karaciğer hastalığı",
+       "Düşük",
+       "Uzun",
+       "Düşük olabilir",
+       "Siroz veya akut hepatit bulguları"
+      ]
+     ],
+     "refs": [
+      "isthdic25"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Fibrinojen akut faz proteinidir. Sepsiste normal çıkması DİK'i dışlamaz; düşüş eğilimine bak.",
+     "refs": [
+      "isthdic25"
+     ]
     }
    ]
   },
@@ -88,8 +220,12 @@
      ],
      "rows": [
       [
-       "Kanama + trombosit < 50.000",
+       "Kanama veya acil girişim + trombosit < 50.000",
        "Trombosit"
+      ],
+      [
+       "Kanama yok",
+       "Rutin ürün verme; trombosit < 10.000 ise profilaktik trombosit düşün"
       ],
       [
        "Kanama + uzamış PT/aPTT",
@@ -105,16 +241,18 @@
       ]
      ],
      "refs": [
-      "isthdic"
+      "isthdic25"
      ]
     },
     {
      "type": "list",
      "items": [
-      "Traneksamik asit genellikle DİK'te kontrendikedir (tromboz); APL ve hiperfibrinolitik durumlar istisna olabilir [T]."
+      "Traneksamik asit genellikle DİK'te kontrendikedir (tromboz); APL ve hiperfibrinolitik durumlar istisna olabilir [T].",
+      "Protrombin kompleks konsantresi tromboz riskini artırabilir; DİK'te rutin verme [T].",
+      "Kanaması olmayan yatan hastada standart VTE profilaksisini değerlendir."
      ],
      "refs": [
-      "isthdic"
+      "isthdic25"
      ]
     }
    ]
@@ -158,7 +296,7 @@
      "kind": "exam",
      "items": [
       "DİK'te fibrinojen düşük, D-dimer yüksek; TTP'de koagülasyon testleri normaldir.",
-      "En sık DİK nedeni sepsistir."
+      "En sık DİK nedenleri enfeksiyon (sepsis), travma ve malignitedir."
      ]
     }
    ]
@@ -186,7 +324,7 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "Septik şokta hasta, venöz yollardan sızıntı; trombosit 38.000, PT 7 sn uzamış, fibrinojen 0,8 g/L, D-dimer belirgin yüksek.",
+     "text": "Septik şokta hasta, venöz yollardan sızıntı; trombosit 38.000, PT 7 sn uzamış, fibrinojen 0,8 g/L, D-dimer üst sınırın 10 katı.",
      "question": "Skor ve tedavi?",
      "answer": "ISTH = 2 + 3 + 2 + 1 = 8: aşikâr DİK. Sepsisin kaynak kontrolü ve antibiyotik; kanama varken trombosit, TDP ve kriyopresipitat."
     }
@@ -194,6 +332,16 @@
   }
  ],
  "sources": [
+  {
+   "id": "isthdic25",
+   "title": "Updated definition and scoring of disseminated intravascular coagulation in 2025: communication from the ISTH SSC Subcommittee on DIC",
+   "authors": "Iba T, et al.",
+   "journal": "J Thromb Haemost. 2025;23(7):2356-2362",
+   "year": 2025,
+   "type": "consensus",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jtha.2025.03.038"
+  },
   {
    "id": "isthdic",
    "title": "Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation (ISTH)",

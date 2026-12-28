@@ -2,19 +2,69 @@
  "id": "onkolojik-hiperkalsemi",
  "title": "Onkolojik hiperkalsemi",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "Endocrine Society 2023",
  "summary": [
-  "Malignite hastanede hiperkalseminin en sık nedenidir; çoğu PTHrP (humoral), osteolitik metastaz veya kalsitriol aracılı.",
+  "Malignite hastanede hiperkalseminin en sık nedenidir. Çoğunda tümör PTHrP salgılar; daha az sıklıkta osteolitik metastaz, lenfomada kalsitriol.",
   "Belirtiler: yorgunluk, konfüzyon, poliüri, dehidratasyon, kabızlık, bulantı, kısa QT.",
-  "Tedavi: IV serum fizyolojik (idrar 100-150 mL/saat), ardından zoledronik asit 4 mg veya denosumab (böbrek yetmezliğinde).",
-  "Kalsitonin 4 U/kg hızlı ama kısa süreli etki eder (ağır hiperkalsemide köprü).",
+  "Tedavi: önce IV serum fizyolojik. Ağır hiperkalsemide (> 14 mg/dL) kalsitonin + zoledronik asit veya denosumab birlikte başlanır.",
+  "Kılavuz, bifosfonat yerine denosumabı tercih eder (zayıf öneri); böbrek yetmezliğinde de denosumab öne çıkar.",
   "Furosemid yalnız hacim yüklenmesinde; ayrıntılı hesap için Elektrolit bölümündeki 'Kalsiyum ve magnezyum bozuklukları' konusuna bak."
  ],
  "sections": [
+  {
+   "key": "mekanizma",
+   "title": "Neden yükseldi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "Tipik tümör",
+      "Laboratuvar"
+     ],
+     "rows": [
+      [
+       "PTHrP (humoral), yaklaşık %80",
+       "Skuamöz hücreli (akciğer, baş-boyun), böbrek, mesane, meme, over",
+       "PTH düşük, PTHrP yüksek"
+      ],
+      [
+       "Osteolitik metastaz, yaklaşık %20",
+       "Meme kanseri, multipl miyelom",
+       "PTH düşük, PTHrP düşük"
+      ],
+      [
+       "Kalsitriol (1,25-OH D vitamini)",
+       "Lenfoma",
+       "PTH düşük, 1,25-OH D yüksek; steroide yanıt verir"
+      ],
+      [
+       "Ektopik PTH (çok nadir)",
+       "Paratiroid karsinomu, nadir solid tümör",
+       "PTH yüksek"
+      ]
+     ],
+     "refs": [
+      "hcm15"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kanserli hastada da PTH iste. PTH yüksek veya normalin üst yarısındaysa primer hiperparatiroidi düşün; kanserle birlikte görülebilir.",
+      "PTH baskılıysa PTHrP ve 1,25-OH D vitamini servis veya poliklinikte tamamlanır. Acil tedavi bu sonuçları beklemez."
+     ],
+     "refs": [
+      "hcm15"
+     ]
+    }
+   ]
+  },
   {
    "key": "tedavi",
    "title": "Tedavi",
@@ -30,23 +80,23 @@
      "rows": [
       [
        "Serum fizyolojik",
-       "1-2 L bolus, sonra idrar çıkışına göre",
+       "1-2 L, sonra 200-300 mL/saat; idrar hedefi 100-150 mL/saat. Kalp ve böbrek hastasında azalt",
        "Saatler"
       ],
       [
        "Kalsitonin",
-       "4 U/kg SC/IM, 12 saatte bir (48 saatten fazla etkisiz)",
+       "4 U/kg SC/IM, 12 saatte bir (48 saatten sonra etkisi azalır)",
        "4-6 saat"
       ],
       [
        "Zoledronik asit",
-       "4 mg IV 15 dakikada (böbrek fonksiyonuna göre ayar)",
+       "4 mg IV en az 15 dakikada (böbrek fonksiyonuna göre ayar)",
        "2-4 gün"
       ],
       [
        "Denosumab",
-       "120 mg SC (bifosfonata dirençli veya böbrek yetmezliği)",
-       "Günler"
+       "120 mg SC (ilk tercih olabilir; bifosfonata direnç, böbrek yetmezliği)",
+       "2-4 gün"
       ],
       [
        "Glukokortikoid",
@@ -55,17 +105,20 @@
       ]
      ],
      "refs": [
-      "escahm23"
+      "escahm23",
+      "hcm15"
      ]
     },
     {
      "type": "list",
      "items": [
-      "Ağır hiperkalsemi ve böbrek yetmezliğinde diyaliz (düşük kalsiyumlu diyalizat).",
-      "Düzeltilmiş Ca = ölçülen Ca + 0,8 × (4 − albümin); mümkünse iyonize kalsiyum."
+      "Ağır hiperkalsemi ve böbrek yetmezliğinde veya sıvı verilemeyen hastada diyaliz (düşük kalsiyumlu diyalizat).",
+      "Düzeltilmiş Ca = ölçülen Ca + 0,8 × (4 − albümin); mümkünse iyonize kalsiyum.",
+      "Lenfoma tanısı yeni şüpheyse steroidden önce hematolojiye danış: biyopsiyi bozabilir, tümör lizis sendromunu başlatabilir."
      ],
      "refs": [
-      "escahm23"
+      "escahm23",
+      "hcm15"
      ]
     }
    ]
@@ -78,7 +131,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Malignite hiperkalsemisi kötü prognoz göstergesidir: tanıdan sonraki ortanca sağkalım tarihsel olarak birkaç ay civarındaydı; yeni tedavilerle uzasa da hastayla hedefleri konuşmak gerekir."
+     "text": "PTHrP'nin ilk 13 amino asidi PTH ile neredeyse aynıdır ve aynı reseptöre bağlanır. Bu yüzden hiperparatiroidiyi taklit eder, ama PTH testinde ölçülmez."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Malignite hiperkalsemisi kötü prognoz göstergesidir; hastayla tedavi hedeflerini erken konuşmak gerekir."
     }
    ]
   },
@@ -93,7 +151,7 @@
      "items": [
       "SF ile hidrasyon.",
       "Kalsitonin köprü.",
-      "Zoledronik asit veya denosumab.",
+      "Denosumab veya zoledronik asit.",
       "Furosemid rutin değil."
      ]
     }
@@ -108,8 +166,9 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "En sık mekanizma PTHrP salınımıdır (skuamöz hücreli kanserler).",
-      "Denosumab sonrası hipokalsemi riski."
+      "En sık mekanizma PTHrP salınımıdır (skuamöz hücreli kanserler); PTH baskılıdır.",
+      "Lenfomada mekanizma çoğu kez kalsitrioldür ve glukokortikoide yanıt verir.",
+      "Denosumab sonrası hipokalsemi riski vardır; böbrek yetmezliğinde artar."
      ]
     }
    ]
@@ -124,7 +183,7 @@
      "kind": "practice",
      "items": [
       "Konfüzyonla gelen kanser hastasında ilk istenecek tetkiklerden biri kalsiyumdur.",
-      "Kalsiyum içeren sıvılar ve tiazidleri kes."
+      "Kalsiyum içeren sıvıları, tiazidi, lityumu ve D vitaminini kes."
      ]
     }
    ]
@@ -138,8 +197,8 @@
      "type": "case",
      "title": "Kurgu vaka",
      "text": "Akciğer skuamöz hücreli kanseri olan hasta, 3 gündür uykuya meyil; düzeltilmiş Ca 15,2 mg/dL, kreatinin 1,6.",
-     "question": "Tedavi?",
-     "answer": "SF bolus ve idrar çıkışı izlemi, kalsitonin 4 U/kg, zoledronik asit 4 mg (böbreğe göre ayarla) veya denosumab; onkoloji."
+     "question": "Olası mekanizma ve tedavi?",
+     "answer": "Olası mekanizma PTHrP. SF ve idrar çıkışı izlemi, kalsitonin 4 U/kg, birlikte denosumab 120 mg SC veya böbreğe göre ayarlanmış zoledronik asit; PTH örneği al, onkolojiye danış."
     }
    ]
   }
@@ -156,6 +215,16 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=El-Hajj+Fuleihan+treatment+hypercalcemia+malignancy+Endocrine+Society+2023"
   },
   {
+   "id": "hcm15",
+   "title": "Hypercalcemia of malignancy: an update on pathogenesis and management",
+   "authors": "Mirrakhimov AE.",
+   "journal": "N Am J Med Sci. 2015;7(11):483-493",
+   "year": 2015,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://doi.org/10.4103/1947-2714.170600"
+  },
+  {
    "id": "utd",
    "title": "UpToDate: Hypercalcemia of malignancy: Mechanisms",
    "authors": "UpToDate",
@@ -163,7 +232,7 @@
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=hypercalcemia%20of%20malignancy%20treatment"
+   "url": "https://www.uptodate.com/contents/search?search=hypercalcemia%20of%20malignancy"
   }
  ]
 }

@@ -2,60 +2,125 @@
  "id": "vks-sendromu",
  "title": "Vena kava superior (VKS) sendromu",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "Wilson 2007 (NEJM) + derlemeler",
+ "mainGuideline": "Yu 2008 derecelendirmesi + Straka 2016 + Aung 2022",
  "summary": [
-  "En sık neden malignite (akciğer kanseri, lenfoma); giderek artan bir oranı kateter ve cihaz ilişkili trombozdur.",
-  "Belirtiler: yüz ve boyunda ödem, kolda şişlik, göğüs duvarında venöz dolgunluk, dispne, öne eğilince artan baş dolgunluğu.",
-  "Acil olan durumlar: stridor/laringeal ödem ve beyin ödemi (konfüzyon, koma); bunlarda acil endovasküler stent.",
-  "Tanı: kontrastlı toraks BT; doku tanısı olmadan steroid veya radyoterapi verme (lenfoma tanısını bozar).",
-  "Başını yükselt, oksijen; üst ekstremiteden damar yolu ve kontrast vermekten mümkünse kaçın."
+  "En sık neden malignitedir (akciğer kanseri, lenfoma); kateter ve kalp pili gibi cihazlara bağlı tromboz giderek artıyor.",
+  "Yüz, boyun ve kolda şişlik, göğüs duvarında belirgin venler, nefes darlığı; yatınca ve öne eğilince artar.",
+  "Gerçek acil: stridor, konfüzyon veya bilinç bozukluğu, hipotansiyon. Havayolunu güvene al, acil endovasküler stent için girişimsel radyolojiyi ara.",
+  "Diğer hastalarda acele etme: kontrastlı toraks BT, ardından doku tanısı. Tanıdan önce steroid ve radyoterapi verme.",
+  "Başını yükselt, gerekiyorsa oksijen ver, gereksiz sıvı yükleme."
  ],
  "sections": [
+  {
+   "key": "ciddiyet",
+   "title": "Ne kadar acil?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Derece",
+      "Bulgu",
+      "Ne yap?"
+     ],
+     "rows": [
+      [
+       "0-1 (yok, hafif)",
+       "Yalnız görüntüleme bulgusu ya da baş-boyun ödemi, siyanoz, pletore",
+       "BT ve biyopsi planı"
+      ],
+      [
+       "2 (orta)",
+       "İşlevi bozan ödem: öksürük, hafif yutma güçlüğü, görme bozukluğu, baş ve çene hareketinde kısıtlılık",
+       "Yatış, hızlı tanı"
+      ],
+      [
+       "3 (ağır)",
+       "Baş ağrısı, baş dönmesi (hafif-orta beyin ödemi), larinks ödemi, eğilince senkop",
+       "Acil stent değerlendirmesi, monitör"
+      ],
+      [
+       "4 (yaşamı tehdit eden)",
+       "Konfüzyon, uykuya eğilim, stridor, hipotansiyon",
+       "Havayolu + hemen endovasküler girişim"
+      ]
+     ],
+     "refs": [
+      "svcyu08"
+     ]
+    }
+   ]
+  },
   {
    "key": "yaklasim",
    "title": "Yaklaşım",
    "minutes": 3,
    "blocks": [
     {
+     "type": "list",
+     "items": [
+      "Tanı: kontrastlı toraks BT darlığın yerini, trombüsü, kitleyi ve trakea basısını gösterir. Hafif belirtili, kateterli veya kolu şiş hastada önce üst ekstremite Doppler US yapılabilir.",
+      "Trakea basısı ve perikart sıvısını mutlaka ara; ikisi de sedasyon ve entübasyonu tehlikeli yapar."
+     ],
+     "refs": [
+      "svcstraka16"
+     ]
+    },
+    {
      "type": "table",
      "headers": [
       "Durum",
-      "Yaklaşım"
+      "Tedavi"
      ],
      "rows": [
       [
-       "Stridor, laringeal ödem, koma",
-       "Havayolu, acil endovasküler stent (girişimsel radyoloji)"
+       "Derece 3-4",
+       "Endovasküler stent, gerekirse trombektomi veya tromboliz; doku tanısı sonra"
       ],
       [
        "Stabil, tanı yok",
-       "BT + doku tanısı (biyopsi) öncelikli; steroid verme"
+       "Önce biyopsi; steroid ve acil radyoterapi histolojiyi bozabilir"
       ],
       [
-       "Küçük hücreli akciğer kanseri, lenfoma",
-       "Kemoterapi (hızlı yanıt)"
+       "Küçük hücreli akciğer kanseri, lenfoma, germ hücreli tümör",
+       "Kemoterapi (hızlı yanıt verir)"
       ],
       [
-       "Kateter ilişkili tromboz",
-       "Antikoagülasyon ± kateter çıkarılması, gerekirse trombektomi"
+       "Küçük hücreli dışı akciğer kanseri",
+       "Stent ve/veya radyoterapi, sistemik tedavi"
+      ],
+      [
+       "Kateter veya cihaz trombozu",
+       "Kontrendikasyon yoksa antikoagülasyon; kateterin çıkarılmasını ilgili ekiple kararlaştır"
       ]
      ],
      "refs": [
-      "svcnejm"
+      "svcyu08",
+      "svcstraka16"
      ]
     },
     {
      "type": "list",
      "items": [
-      "Steroid yalnız steroide duyarlı tümörde (lenfoma, timoma) veya radyoterapi ödeminde; havayolu tehdidinde uzmanla [T].",
-      "Diüretik etkinliği kanıtlanmamıştır."
+      "Stentle belirtiler hastaların yaklaşık %93'ünde düzelir; komplikasyon yaklaşık %6, yeniden girişim %9'dur."
      ],
      "refs": [
-      "svcnejm"
+      "svcaung22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Steroid yalnız steroide duyarlı tümörde (lenfoma, timoma), doku tanısından sonra ya da radyoterapiye bağlı havayolu ödeminde yer bulur.",
+      "Diüretiğin yararı kanıtlanmamıştır.",
+      "Damar yolu: alt ekstremite tercih edilir. Açık bir kol veni kullanılabilir, ama şiş koldan tahriş edici ilaç ve kas içi enjeksiyon yapma."
+     ],
+     "refs": [
+      "svcstraka16"
      ]
     }
    ]
@@ -69,6 +134,11 @@
      "type": "callout",
      "kind": "interesting",
      "text": "VKS sendromunu ilk kez 1757'de William Hunter sifilitik aort anevrizmasına bağlı olarak tanımladı; antibiyotikler öncesi en sık nedenler sifiliz ve tüberkülozdu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Süperior vena kava yavaş tıkanırsa kollateral damarlar gelişir. Bu yüzden belirtinin ağırlığını darlığın derecesi kadar tıkanma hızı da belirler."
     }
    ]
   },
@@ -82,8 +152,8 @@
      "kind": "reminder",
      "items": [
       "Malignite veya kateter.",
-      "Stridor veya beyin ödemi: stent.",
-      "Önce doku tanısı.",
+      "Stridor, bilinç değişikliği, hipotansiyon: stent.",
+      "Stabilse önce doku tanısı.",
       "Baş yukarı."
      ]
     }
@@ -98,7 +168,7 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "VKS sendromunun en sık nedeni akciğer kanseridir (özellikle küçük hücreli).",
+      "Malign VKS sendromunun en sık nedeni akciğer kanseridir. Sayıca küçük hücreli dışı tip öndedir; hasta başına risk ise küçük hücreli tipte en yüksektir (yaklaşık %10).",
       "Pemberton bulgusu: kollar başın üstüne kaldırılınca yüzde pletore ve dispne."
      ]
     }
@@ -114,7 +184,8 @@
      "kind": "practice",
      "items": [
       "Kemoterapi portu olan hastada yeni kol ve yüz şişliği: kateter trombozunu düşün.",
-      "Entübasyon gerekirse zor havayolu hazırlığıyla, deneyimli kişi tarafından yap; ödem hızla artabilir."
+      "VKS sendromu, tanı konmamış bir kanserin ilk belirtisi olabilir.",
+      "Entübasyon gerekirse zor havayolu hazırlığıyla, mümkünse yarı oturur ve spontan solunumu koruyarak, en deneyimli kişi yapsın."
      ]
     }
    ]
@@ -129,7 +200,7 @@
      "title": "Kurgu vaka",
      "text": "58 yaşında sigara içen erkek, 2 haftadır artan yüz ve boyun şişliği, sabahları belirgin; stridor yok, bilinç açık.",
      "question": "Yaklaşım?",
-     "answer": "Başı yükselt, kontrastlı toraks BT; mediastinal kitle görülürse acil steroid vermeden onkoloji ve göğüs cerrahisi ile biyopsi planı."
+     "answer": "Derece 1. Başı yükselt, kontrastlı toraks BT; mediastinal kitle görülürse steroid vermeden onkoloji ve göğüs hastalıkları ile biyopsi planla. Stridor veya konfüzyon gelişirse acil stent."
     }
    ]
   }
@@ -144,6 +215,36 @@
    "type": "review",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wilson+superior+vena+cava+syndrome+malignant+causes+NEJM+2007"
+  },
+  {
+   "id": "svcyu08",
+   "title": "Superior vena cava syndrome: a proposed classification system and algorithm for management",
+   "authors": "Yu JB, Wilson LD, Detterbeck FC.",
+   "journal": "J Thorac Oncol. 2008;3(8):811-814",
+   "year": 2008,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1097/JTO.0b013e3181804791"
+  },
+  {
+   "id": "svcstraka16",
+   "title": "Review of evolving etiologies, implications and treatment strategies for the superior vena cava syndrome",
+   "authors": "Straka C, et al.",
+   "journal": "SpringerPlus. 2016;5:229",
+   "year": 2016,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1186/s40064-016-1900-7"
+  },
+  {
+   "id": "svcaung22",
+   "title": "Endovascular stenting in superior vena cava syndrome: a systematic review and meta-analysis",
+   "authors": "Aung EY, et al.",
+   "journal": "Cardiovasc Intervent Radiol. 2022;45(9):1236-1254",
+   "year": 2022,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1007/s00270-022-03178-z"
   },
   {
    "id": "utd",
