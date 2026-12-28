@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 65,
- "updatedAt": "2026-12-24",
+ "contentVersion": 66,
+ "updatedAt": "2026-12-28",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -350,9 +350,9 @@
    "title": "Travmatik arrest",
    "chapter": "resusitasyon",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 16,
    "summary": "Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
    "kind": "topic"
   },
@@ -889,10 +889,10 @@
    "title": "Astım atağı",
    "chapter": "pulmoner",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 17,
-   "summary": "Şiddeti hızla belirle: konuşma, solunum sayısı, nabız, SpO2, PEF. Sessiz göğüs, bilinç bulanıklığı, bitkinlik = hayatı tehdit eden atak.",
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 21,
+   "summary": "Şiddeti hızla belirle: konuşma, solunum sayısı, hava girişi, SpO2, PEF. Uykuya meyil, konfüzyon, siyanoz, sessiz göğüs = hayatı tehdit eden atak.",
    "kind": "topic"
   },
   {
@@ -1846,9 +1846,9 @@
    "title": "Antikoagülan ilgili kanama ve geri döndürme",
    "chapter": "hematoloji-ve-onkoloji",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 16,
    "summary": "Kanamayı majör (hayatı tehdit eden, kritik bölge: kafa içi, perikard, spinal, retroperiton, kompartman) veya majör olmayan diye sınıfla.",
    "kind": "topic"
   },
@@ -3089,9 +3089,9 @@
    "title": "Pediatrik astım atağı",
    "chapter": "pediatri",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
+   "version": 2,
+   "updatedAt": "2026-12-28",
+   "minutes": 16,
    "summary": "Şiddeti değerlendir (PRAM skoru, SpO₂, konuşma, bilinç); 'sessiz akciğer' ağır atak bulgusudur.",
    "kind": "topic"
   },
@@ -4762,8 +4762,8 @@
    "chapter": "ilac-antidot",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-28",
    "minutes": 14,
    "summary": "Faktör II, VII, IX, X (ve protein C, S) içerir."
   },
@@ -4773,8 +4773,8 @@
    "chapter": "ilac-antidot",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-28",
    "minutes": 14,
    "summary": "İdarusizumab: dabigatranı bağlayan monoklonal antikor fragmanı; 5 g IV (2 x 2,5 g)."
   },
@@ -4795,8 +4795,8 @@
    "chapter": "ilac-solunum-alerji",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-28",
    "minutes": 15,
    "summary": "Kısa etkili beta-2 agonist: hızlı bronkodilatasyon."
   },
@@ -4806,8 +4806,8 @@
    "chapter": "ilac-solunum-alerji",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-28",
    "minutes": 15,
    "summary": "Kısa etkili muskarinik antagonist: bronkodilatör."
   },
@@ -5143,6 +5143,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-28-travmatik-arrest-v2",
+   "date": "2026-12-28",
+   "topicId": "travmatik-arrest",
+   "title": "Travmatik arrest güncellendi",
+   "note": "VA ECMO'nun yeri eklendi (ELSO/AAST 2026): refrakter arrestte yalnız seçilmiş hastada koşullu kurtarma seçeneği; kanama kontrolü ve torakotomiyi geciktirmemeli."
+  },
+  {
+   "id": "2026-12-28-ilac-ipratropium-v2",
+   "date": "2026-12-28",
+   "topicId": "ilac-ipratropium",
+   "title": "İpratropium bromür güncellendi",
+   "note": "Astım atağı dozu GINA 2026'ya göre güncellendi (4 puf veya 0,25 mg nebül, orta ve ağır atakta)."
+  },
+  {
+   "id": "2026-12-28-ilac-salbutamol-v2",
+   "date": "2026-12-28",
+   "topicId": "ilac-salbutamol",
+   "title": "Salbutamol güncellendi",
+   "note": "Astım atağı dozları GINA 2026'ya göre şiddete ayrıldı ve düşürüldü."
+  },
+  {
+   "id": "2026-12-28-pediatrik-astim-v2",
+   "date": "2026-12-28",
+   "topicId": "pediatrik-astim",
+   "title": "Pediatrik astım atağı güncellendi",
+   "note": "GINA 2026 akış şemalarına göre güncellendi: oksijen SpO₂ < %92 iken, yaşa ve şiddete göre daha düşük salbutamol dozları, taburculuk ve yatış ölçütleri."
+  },
+  {
+   "id": "2026-12-28-astim-atagi-v2",
+   "date": "2026-12-28",
+   "topicId": "astim-atagi",
+   "title": "Astım atağı güncellendi",
+   "note": "GINA 2026 acil akış şemasına göre güncellendi: oksijen SpO2 < %92 iken (hedef %92-95), şiddete göre daha düşük salbutamol dozları, hafif atakta budesonid-formoterol seçeneği, dört basamaklı şiddet tablosu, yatış ve taburculuk ölçütleri."
+  },
+  {
+   "id": "2026-12-28-ilac-idarusizumab-andeksanet-v2",
+   "date": "2026-12-28",
+   "topicId": "ilac-idarusizumab-andeksanet",
+   "title": "İdarusizumab ve andeksanet alfa güncellendi",
+   "note": "Andeksanetin ABD pazarından çekildiği eklendi, Xa inhibitöründe PCC öne alındı; andeksanet doz satırında apiksaban eşiği düzeltildi (> 5 mg ve < 8 saat: yüksek doz)."
+  },
+  {
+   "id": "2026-12-28-ilac-prothrombin-kompleks-konsantresi-v2",
+   "date": "2026-12-28",
+   "topicId": "ilac-prothrombin-kompleks-konsantresi",
+   "title": "Protrombin kompleks konsantresi (4 faktörlü PCC) güncellendi",
+   "note": "Xa inhibitörü kanamasında PCC artık 'andeksanet yoksa' koşuluna bağlı değil; CHEST 2026 eklendi."
+  },
+  {
+   "id": "2026-12-28-antikoagulan-ilgili-kanama-ve-geri-dondurme-v2",
+   "date": "2026-12-28",
+   "topicId": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
+   "title": "Antikoagülan ilgili kanama ve geri döndürme güncellendi",
+   "note": "Xa inhibitörü kanamasında 4F-PKK öne alındı; andeksanetin ABD pazarından çekildiği eklendi. CHEST 2026 önerileri tablo olarak girdi."
+  },
   {
    "id": "2026-12-24-pnomoni-tkp-v2",
    "date": "2026-12-24",

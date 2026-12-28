@@ -67,11 +67,12 @@ konu("gebelikte-arrest", "Gebelikte arrest", CH, "AHA 2025 Part 10 + ERC 2025 Ö
  [AHA_SC, AHA_EXEC, ERC_SC, UTD("Sudden cardiac arrest in pregnancy", "cardiac arrest in pregnancy")])
 
 # ---------------------------------------------------------------- Travmatik arrest
-konu("travmatik-arrest", "Travmatik arrest", CH, "ERC 2025 Özel durumlar + EAST",
+konu("travmatik-arrest", "Travmatik arrest", CH, "ERC 2025 Özel durumlar + EAST + ELSO/AAST 2026",
  ["Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
   "Hipovolemi (kanama kontrolü, kan), Oksijenasyon (havayolu), Tansiyon pnömotoraks (iki taraflı dekompresyon), Tamponad (perikardiyosentez veya torakotomi).",
   "Adrenalinin hipovolemik arrestte yeri sınırlı; önce hacim ve kanama kontrolü.",
   "Penetran göğüs yaralanmasında, yaşam belirtisi yakın zamanda kaybolduysa resüsitatif torakotomi.",
+  "Refrakter arrestte VA ECMO yalnız koşullu bir kurtarma seçeneği: kısa süreli arrest, geri döndürülebilir yaralanma, deneyimli merkez.",
   "Tıbbi nedenli arrest (önce arrest, sonra kaza) olasılığını unutma: standart ALS."],
  [
   B("hott", "HOTT yaklaşımı", 3,
@@ -96,13 +97,27 @@ konu("travmatik-arrest", "Travmatik arrest", CH, "ERC 2025 Özel durumlar + EAST
        ["Künt travma, yaşam belirtisi yok", "Önerilmez"],
        refs=["east2015"]),
     p("Yaşam belirtisi: pupil reaksiyonu, spontan hareket, organize EKG aktivitesi, solunum çabası. Penetran yaralanmada CPR'nin ilk 15 dakikası, künt travmada ilk 10 dakikası içinde yapılması önerilir [T].", "east2015")),
+  B("ecmo", "VA ECMO'nun yeri", 2,
+    anamesaj("VA ECMO standart bakım değildir. Kanama kontrolünü ve endike resüsitatif torakotomiyi **geciktirmemeli**.", refs=["elso26travma"]),
+    tb(["Düşünülebilir (hepsi birlikte)", "Uygun değil"],
+       ["Refrakter travmatik arrest, kısa arrest süresi", "Uzamış kötü perfüzyon"],
+       ["Geri döndürülebilir olabilecek yaralanma", "Yaşamla bağdaşmayan yaralanma"],
+       ["Çok disiplinli karar; kanülasyonda eğitimli ekip hemen hazır", "Arrest öncesi kötü genel durum"],
+       ["Travma ve ECMO deneyimi olan merkez", "Hızla düzeltilemeyen kontrolsüz kanama"],
+       refs=["elso26travma"]),
+    li("Kanıt düzeyi çok düşük: küçük, gözlemsel ve sonuçları birbirini tutmayan seriler.",
+       "Ağır hipovolemide yeterli ECMO akımı sağlanamayabilir; önce kanama kontrolü ve kan.",
+       "Sistemik antikoagülasyon ancak kanama kontrol altına alınınca düşünülür; kanama riski yüksekse düşük doz ya da heparinsiz strateji seçenektir.",
+       "Arrest olmadan kardiyojenik şokta (ör. kalp yaralanması) da yalnız kanama kontrolüyle birlikte ya da sonrasında köprü olarak düşünülebilir.",
+       refs=["elso26travma"])),
   enteresan(
     "Bıçaklanmaya bağlı izole tamponadda resüsitatif torakotomi ile sağkalım %15-20'ye ulaşabilirken, künt travmada yaşam belirtisi yoksa sağkalım %1'in altındadır.",
     "ERC'nin 'kompresyon geciktirilmez' kuralının tek istisnası travmatik arresttir: önce HOTT."),
   hatirlatma(
     "HOTT: Hipovolemi, Oksijenasyon, Tansiyon pnömotoraks, Tamponad.",
     "Önce kanama kontrolü, sonra adrenalin.",
-    "Penetran + yaşam belirtisi = torakotomi."),
+    "Penetran + yaşam belirtisi = torakotomi.",
+    "VA ECMO: yalnız seçilmiş hasta, kanama kontrolünü geciktirmeden."),
   sinav(
     "Travmatik arrestte en sık geri döndürülebilir neden hipovolemidir.",
     "İğne dekompresyonu yerine parmak torakostomi (pozitif basınçlı ventile hastada) daha güvenilir.",
@@ -117,11 +132,15 @@ konu("travmatik-arrest", "Travmatik arrest", CH, "ERC 2025 Özel durumlar + EAST
          "Penetran göğüs yaralanması + yakın zamanda kaybedilen yaşam belirtisi + tamponad: resüsitatif torakotomi (sol anterolateral), perikardiyotomi, kalp yarasına bası/dikiş. Eş zamanlı kan transfüzyonu ve sağ göğse parmak torakostomi.")),
   degisiklik(
     degisim("2025", "REBOA travmatik arrestte bir seçenek olarak tartışılıyordu.",
-            "ERC 2025: REBOA klinik çalışma dışında rutin önerilmez.", refs=["rcuk25als"])),
+            "ERC 2025: REBOA klinik çalışma dışında rutin önerilmez.", refs=["rcuk25als"]),
+    degisim("2026", "Travmatik arrestte ECMO için ayrı bir öneri bu sayfada yoktu.",
+            "ELSO/AAST 2026: refrakter arrestte, kısa süreli ve geri döndürülebilir yaralanmada VA ECMO kurtarma amacıyla düşünülebilir (çok düşük kanıt).", refs=["elso26travma"])),
  ],
  [ERC_SC, RCUK_ALS,
   K("east2015", "An evidence-based approach to patient selection for emergency department thoracotomy: EAST practice management guideline", "Seamon MJ, et al.", "J Trauma Acute Care Surg. 2015;79(1):159-173", 2015, "guideline", "paid", "https://pubmed.ncbi.nlm.nih.gov/26091330/"),
-  UTD("Initial management of trauma in adults", "traumatic cardiac arrest")])
+  K("elso26travma", "ELSO/AAST 2026 GRADE consensus guideline on extracorporeal membrane oxygenation for trauma patients", "Powell EK, et al.", "J Trauma Acute Care Surg. 2027;102(1):22-38", 2026, "guideline", "free-copyright", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885727/"),
+  UTD("Initial management of trauma in adults", "traumatic cardiac arrest")],
+ notu="VA ECMO'nun yeri eklendi (ELSO/AAST 2026): refrakter arrestte yalnız seçilmiş hastada koşullu kurtarma seçeneği; kanama kontrolü ve torakotomiyi geciktirmemeli.")
 
 # ---------------------------------------------------------------- Boğulma
 konu("bogulmada-arrest", "Boğulmada arrest", CH, "AHA 2025 Part 10 + ERC 2025 Özel durumlar",

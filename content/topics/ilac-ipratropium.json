@@ -3,16 +3,16 @@
  "title": "İpratropium bromür",
  "kind": "drug",
  "chapter": "ilac-solunum-alerji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
- "mainGuideline": "GINA 2025 + GOLD 2026",
+ "mainGuideline": "GINA 2026 + GOLD 2026",
  "summary": [
   "Kısa etkili muskarinik antagonist: bronkodilatör.",
-  "Ağır astım atağında acilde salbutamole ek: 0,5 mg nebül, 20 dakikada bir, 3 doz (çocukta 0,25 mg).",
+  "Orta ve ağır astım atağında salbutamole ek (GINA 2026): 4 puf veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz.",
   "KOAH alevlenmesinde salbutamolle birlikte.",
-  "Hafif atakta ek fayda göstermez; ilk saatten sonra rutin sürdürmenin yararı sınırlı."
+  "Hafif atakta ek fayda göstermez; ilk 1-2 saatten sonra rutin sürdürülmez."
  ],
  "sections": [
   {
@@ -29,9 +29,9 @@
      ],
      "rows": [
       [
-       "Ağır astım atağı (ilk saat)",
-       "0,5 mg nebül, 20 dakikada bir, 3 doz; MDI 4-8 puf (20 µg) [T]",
-       "0,25 mg nebül (≥ 6 yaş 0,25-0,5 mg), 20 dakikada bir, 3 doz"
+       "Orta ve ağır astım atağı (ilk 1-2 saat)",
+       "4 puf (20 µg) veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz (BTS nebül dozu 0,5 mg)",
+       "4 puf veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz"
       ],
       [
        "KOAH alevlenmesi",
@@ -40,8 +40,9 @@
       ]
      ],
      "refs": [
-      "gina25",
-      "gold26"
+      "gina26",
+      "gold26",
+      "btsnice24"
      ]
     }
    ]
@@ -68,8 +69,9 @@
       ]
      ],
      "refs": [
-      "gina25",
-      "gold26"
+      "gina26",
+      "gold26",
+      "btsnice24"
      ]
     }
    ]
@@ -86,8 +88,9 @@
       "Dar açılı glokom (maske ile nebülde göze kaçmasın)."
      ],
      "refs": [
-      "gina25",
-      "gold26"
+      "gina26",
+      "gold26",
+      "btsnice24"
      ]
     }
    ]
@@ -105,8 +108,9 @@
       "İdrar retansiyonu (prostat hipertrofisi)."
      ],
      "refs": [
-      "gina25",
-      "gold26"
+      "gina26",
+      "gold26",
+      "btsnice24"
      ]
     }
    ]
@@ -129,8 +133,9 @@
       ]
      ],
      "refs": [
-      "gina25",
-      "gold26"
+      "gina26",
+      "gold26",
+      "btsnice24"
      ]
     }
    ]
@@ -156,8 +161,8 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Ağır atakta 0,5 mg, 3 doz.",
-      "Çocukta 0,25 mg.",
+      "Orta-ağır atakta 4 puf veya 0,25 mg nebül, en çok 3 doz.",
+      "KOAH'ta 0,5 mg nebül.",
       "Salbutamolle aynı hazne."
      ]
     }
@@ -209,14 +214,14 @@
  ],
  "sources": [
   {
-   "id": "gina25",
-   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
-   "authors": "Global Initiative for Asthma (GINA)",
-   "journal": "GINA, 2025",
-   "year": 2025,
+   "id": "gina26",
+   "title": "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes",
+   "authors": "Reddel HK, et al.",
+   "journal": "Am J Respir Crit Care Med. 2026;212(12):2919-2942",
+   "year": 2026,
    "type": "guideline",
-   "license": "free-copyright",
-   "url": "https://ginasthma.org/reports/"
+   "license": "open-nc",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808754/"
   },
   {
    "id": "gold26",
@@ -227,6 +232,16 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://goldcopd.org/2026-gold-report/"
+  },
+  {
+   "id": "btsnice24",
+   "title": "Asthma: diagnosis, monitoring and chronic asthma management (BTS/NICE/SIGN NG245) ve BTS/SIGN akut astım bölümü",
+   "authors": "BTS, NICE, SIGN",
+   "journal": "2024",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.brit-thoracic.org.uk/quality-improvement/guidelines/asthma/"
   },
   {
    "id": "dm-ipratropium-bromide-inhalation-solution",

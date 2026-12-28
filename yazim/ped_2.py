@@ -2,16 +2,17 @@ from yazim import *
 from kaynakca import UTD
 from kaynakca_ped import *
 from kaynakca_travma import PECARN
+from kaynakca_solunum import GINA26, GINA26_OZET
 
 CH = "pediatri"
 
 # ---------------------------------------------------------------- Astım
-konu("pediatrik-astim", "Pediatrik astım atağı", CH, "GINA 2025 + PRAM skoru",
+konu("pediatrik-astim", "Pediatrik astım atağı", CH, "GINA 2026 + PRAM skoru",
  ["Şiddeti değerlendir (PRAM skoru, SpO₂, konuşma, bilinç); 'sessiz akciğer' ağır atak bulgusudur.",
-  "Salbutamol ölçülü doz inhaler + aralık odası (spacer), nebülizer kadar etkilidir: ilk saatte 20 dakikada bir.",
-  "Orta-ağır atakta ipratropium (ilk saatte 3 doz) ve erken sistemik steroid.",
+  "Salbutamol ölçülü doz inhaler + aralık odası (spacer), nebülizer kadar etkilidir. **GINA 2026 dozu:** hafif 4 puf, orta 4-6 puf, ağır 6-10 puf (≤ 5 yaşta 4-6 puf); yanıta göre tekrarla.",
+  "Orta-ağır atakta ipratropium (en çok 3 doz) ve ilk saatte sistemik steroid. Anafilaksi varsa önce IM adrenalin.",
   "Ağır ve yanıtsız atakta IV magnezyum sülfat 40-50 mg/kg (en çok 2 g) 20 dakikada.",
-  "SpO₂ hedefi %94-98. Kan gazında normal veya yüksek pCO₂ yorgunluğu gösterir."],
+  "**Oksijeni SpO₂ < %92 ise başlat:** hedef 6-11 yaşta %92-95, ≤ 5 yaşta ≥ %92. Kan gazında normal veya yüksek pCO₂ yorgunluğu gösterir."],
  [
   B("pram", "PRAM skoru", 3,
     formul("pram", "PRAM (Pediatrik Solunum Değerlendirme Ölçeği)",
@@ -21,19 +22,36 @@ konu("pediatrik-astim", "Pediatrik astım atağı", CH, "GINA 2025 + PRAM skoru"
             gir("hava", "Hava girişi (0 normal, 1 bazallerde azalmış, 2 yaygın azalmış, 3 yok/minimal)", "", 1, 0, 3, 1),
             gir("wh", "Hışıltı (0 yok, 1 yalnız ekspiratuvar, 2 insp + eksp, 3 stetoskopsuz duyulur veya sessiz akciğer)", "", 1, 0, 3, 1)],
            [cik("PRAM", "sat + supra + skalen + hava + wh", "puan", 0)],
-           note="0-3 hafif, 4-7 orta, 8-12 ağır."),
+           note="0-3 hafif, 4-7 orta, 8-12 ağır. GINA 2026: 8-10 ağır, 11-12 hayatı tehdit eden."),
     tb(["İlaç", "Doz"],
-       ["Salbutamol MDI + spacer (100 µg/puf)", "≤ 6 yaş 6 puf, > 6 yaş 12 puf; ilk saatte 20 dk'da bir [T]"],
-       ["Salbutamol nebül", "< 20 kg 2,5 mg, ≥ 20 kg 5 mg"],
-       ["İpratropium bromür", "250 µg (< 20 kg) veya 500 µg, ilk saatte 3 doz"],
+       ["Salbutamol ve ipratropium", "Şiddete göre: aşağıdaki 'Şiddete göre tedavi' bölümü"],
        ["Prednizolon", "1-2 mg/kg (en çok 40 mg) 3-5 gün"],
        ["Deksametazon", "0,3-0,6 mg/kg (en çok 16 mg) 1-2 doz"],
-       ["Magnezyum sülfat IV", "40-50 mg/kg (en çok 2 g) 20 dakikada"],
-       refs=["gina25", "pram"])),
+       ["Magnezyum sülfat IV", "40-50 mg/kg (en çok 2 g) 20 dakikada [T]; ≤ 5 yaşta yalnız ≥ 2 yaş ve yanıtsız ağır atakta düşün"],
+       refs=["gina26", "gina26ozet", "pram"])),
+  B("tedavi", "Şiddete göre tedavi", 4,
+    tb(["Şiddet (PRAM)", "6-11 yaş (ve ergen)", "≤ 5 yaş"],
+       ["Hafif (1-3), SpO₂ ≥ %94", "Salbutamol 4 puf ya da budesonid-formoterol 160/4,5 µg 2 puf; gerekirse 30-60 dk sonra bir kez daha", "Salbutamol 4 puf ya da nebül 2,5 mg; gerekirse 30-60 dk sonra bir kez daha"],
+       ["Orta (4-7), SpO₂ ≥ %92", "Salbutamol 4-6 puf + ipratropium 4 puf; ya da nebül 2,5 mg + 0,25 mg. Steroid", "Salbutamol 4-6 puf + ipratropium 4 puf; ya da nebül 2,5 mg + 0,25 mg. Steroid"],
+       ["Ağır (8-10), SpO₂ < %92", "Salbutamol 6-10 puf + ipratropium 4 puf; ya da nebül 5 mg + 0,25 mg. O₂, steroid, IV magnezyumu düşün", "Salbutamol 4-6 puf + ipratropium 4 puf; ya da nebül 2,5 mg + 0,25 mg. O₂, steroid, IV magnezyumu düşün"],
+       ["Hayatı tehdit eden (11-12; uykuya meyil, konfüzyon, siyanoz)", "Nebül salbutamol + ipratropium, %100 O₂, steroid, IV magnezyum; çocuk yoğun bakım veya anestezi", "60 dk sürekli nebül salbutamol + ipratropium, %100 O₂, IV/IM steroid, IV magnezyum; çocuk yoğun bakım veya anestezi"],
+       refs=["gina26"]),
+    li("Orta ve ağır atakta doz gerekirse 20-30 dakika arayla en çok 3 kez tekrarlanır; en geç 1 saatte PRAM'ı yeniden hesapla.",
+       "Puf başına salbutamol 100 µg, ipratropium 20 µg. Spacer'a her seferinde tek puf, **her puftan önce çalkala**; ≤ 5 yaşta her puftan sonra 5-6 normal soluk, gerekirse yüz maskesi.",
+       "≤ 5 yaşta solunum sayısı > 40/dk ağır atak ölçütüdür (≥ 6 yaşta > 30/dk).",
+       "≤ 5 yaşta astım dışı nedenleri düşün: krup, bronşiyolit, yabancı cisim.",
+       refs=["gina26"]),
+    tb(["Taburculuğu düşün", "Yatışı düşün"],
+       ["Son salbutamolden sonra en az 1-2 saat 'hafif' ölçütlerde", "Düzelme yok ya da 1-2 saatten sık SABA ihtiyacı"],
+       ["SpO₂ ≥ %92 (oda havası); ≥ 6 yaşta PEF > %70", "SpO₂ < %92 (oda havası)"],
+       ["Evde yeterli olanak", "Steroidden 4-6 saat sonra süren dispne; takip güçlüğü"],
+       refs=["gina26"]),
+    p("6-11 yaşta herkesi inhaler steroid içeren tedaviyle gönder; kontrol 2-5 gün içinde. ≤ 5 yaşta orta-ağır atak sonrası ya da ataklar arasında sık yakınma varsa inhaler steroid başla veya artır; kontrol ideal olarak 1-3 gün içinde.", "gina26")),
   enteresan(
     "Spacer ile verilen inhaler, çocuklarda nebülizere en az eşit etkilidir, daha az taşikardi yapar ve acilde kalış süresini kısaltır; üstelik çocuk evde de aynı yöntemi kullanabilir."),
   hatirlatma(
-    "Spacer + salbutamol.",
+    "Spacer + salbutamol: hafif 4, orta 4-6 puf.",
+    "O₂ yalnız SpO₂ < %92.",
     "Erken steroid.",
     "Ağırda IV Mg.",
     "Normal pCO₂ = yorgunluk."),
@@ -46,9 +64,13 @@ konu("pediatrik-astim", "Pediatrik astım atağı", CH, "GINA 2025 + PRAM skoru"
   vakalar(
     vaka("Kurgu vaka", "7 yaşında astımlı, SpO₂ %91, suprasternal çekilme, yaygın azalmış hava girişi, insp ve eksp hışıltı, skalen kasılma yok.",
          "PRAM ve tedavi?",
-         "PRAM = 2 + 2 + 0 + 2 + 2 = 8 (ağır): O₂, salbutamol + ipratropium 20 dk'da bir, prednizolon veya deksametazon; 1 saatte yanıt yoksa IV magnezyum ve yatış.")),
+         "PRAM = 2 + 2 + 0 + 2 + 2 = 8 (ağır): O₂ (hedef %92-95), salbutamol 6-10 puf + ipratropium 4 puf (gerekirse 20-30 dk arayla en çok 3 kez), prednizolon veya deksametazon; 1 saatte yanıt yoksa IV magnezyum ve yatış.")),
+  degisiklik(
+    degisim("2026", "SpO₂ hedefi %94-98'di; salbutamol 6 yaşa kadar 6, üstünde 12 puf veriliyordu.",
+            "GINA 2026: oksijen yalnız SpO₂ < %92 ise (6-11 yaş hedef %92-95, ≤ 5 yaş ≥ %92); salbutamol şiddete göre 4 ile 10 puf arası, ≤ 5 yaşta en çok 6 puf.", refs=["gina26"])),
  ],
- [GINA, PRAM, UTD("Acute asthma exacerbations in children younger than 12 years: Emergency department management", "pediatric asthma exacerbation")])
+ [GINA26, GINA26_OZET, PRAM, UTD("Acute asthma exacerbations in children younger than 12 years: Emergency department management", "pediatric asthma exacerbation")],
+ notu="GINA 2026 akış şemalarına göre güncellendi: oksijen SpO₂ < %92 iken, yaşa ve şiddete göre daha düşük salbutamol dozları, taburculuk ve yatış ölçütleri.")
 
 # ---------------------------------------------------------------- Pnömoni
 konu("pnomoni", "Çocukta toplum kökenli pnömoni", CH, "PIDS/IDSA 2011 + SAFER ve CAP-IT çalışmaları",

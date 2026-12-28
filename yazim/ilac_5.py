@@ -2,6 +2,7 @@ from yazim import *
 from kaynakca import AHA_SC
 from kaynakca_toks import *
 from kaynakca_ilac import DM, TITCK, kgdoz
+from kaynakca_hem import CHEST26_OAK, ANDEKS_CEKILDI, ONDEXXYA_EMA
 
 CH = "ilac-antidot"
 
@@ -291,18 +292,18 @@ ilac("ilac-protamin", "Protamin sülfat", CH, "ACC 2020 antikoagülan kanama kar
      "Son 2-3 saatte yaklaşık 2500-3000 U: 25-30 mg protamin 10 dakikada; aPTT kontrolü, nöroşirürji."))
 
 # ---------------------------------------------------------------- PCC
-ilac("ilac-prothrombin-kompleks-konsantresi", "Protrombin kompleks konsantresi (4 faktörlü PCC)", CH, "ACC 2020 antikoagülan kanama karar yolu",
+ilac("ilac-prothrombin-kompleks-konsantresi", "Protrombin kompleks konsantresi (4 faktörlü PCC)", CH, "CHEST 2026 + ACC 2020 antikoagülan kanama karar yolu",
  ["Faktör II, VII, IX, X (ve protein C, S) içerir.",
   "Varfarine bağlı majör kanamada K vitaminiyle birlikte ilk tercih (TDP'den hızlı, daha az hacim).",
   "INR'ye göre doz: 2-4: 25 U/kg; 4-6: 35 U/kg; > 6: 50 U/kg (en çok 2500/3500/5000 U); sabit doz 1000-1500 U da kullanılır.",
-  "Xa inhibitörü (apiksaban, rivaroksaban) kanamasında andeksanet yoksa 50 U/kg (veya 2000 U).",
+  "Xa inhibitörü (apiksaban, rivaroksaban, edoksaban) majör kanamasında 50 U/kg veya sabit 2000 U [T]; andeksanet ABD pazarından çekildiği için öne geçti.",
   "Tromboz riski vardır."],
- [ACC_BLEED, DM("Prothrombin complex concentrate human"), TITCK],
+ [CHEST26_OAK, ACC_BLEED, ANDEKS_CEKILDI, DM("Prothrombin complex concentrate human"), TITCK],
  [("Varfarin + majör kanama, INR 2-4", "25 U/kg (en çok 2500 U) + K vitamini 10 mg IV", "Uzman"),
   ("Varfarin + majör kanama, INR 4-6", "35 U/kg (en çok 3500 U) + K vitamini", "Uzman"),
   ("Varfarin + majör kanama, INR > 6", "50 U/kg (en çok 5000 U) + K vitamini", "Uzman"),
   ("Sabit doz alternatif", "1000-1500 U [T]", "-"),
-  ("Xa inhibitörü kanaması", "50 U/kg veya 2000 U (andeksanet yoksa) [T]", "Uzman")],
+  ("Xa inhibitörü kanaması", "50 U/kg veya sabit 2000 U [T]", "Uzman")],
  hesap=[formul("pcc", "Varfarin için PCC", [gir("kg", "Ağırlık", "kg", 70, 3, 150, 1), gir("inr", "INR", "", 3.5, 1.5, 15, 0.1)],
                [cik("Doz", "inr < 4 ? min(25*kg, 2500) : (inr <= 6 ? min(35*kg, 3500) : min(50*kg, 5000))", "U", 0)],
                note="INR'yi 15-30 dakika sonra kontrol et. K vitamini olmadan etkisi 6-8 saatte geçer.")],
@@ -311,32 +312,34 @@ ilac("ilac-prothrombin-kompleks-konsantresi", "Protrombin kompleks konsantresi (
  etk=[("Antikoagülanlar", "Etkilerini geri döndürür")],
  ent=["PCC, TDP'ye göre INR'yi dakikalar içinde düzeltir; aynı etki için TDP'de litrelerce sıvı gerekir."],
  hat=["INR 2-4: 25; 4-6: 35; > 6: 50 U/kg.", "K vitamini ekle.", "Xa inhibitöründe 50 U/kg."],
- sin=["Varfarine bağlı majör kanamada PCC + IV K vitamini önerilir.", "TDP'nin dezavantajları: hacim, çözünme süresi, kan grubu uyumu."],
+ sin=["Varfarine bağlı majör kanamada PCC + IV K vitamini önerilir (CHEST 2026: TDP yerine PCC, koşullu).", "TDP'nin dezavantajları: hacim, çözünme süresi, kan grubu uyumu."],
  pra=["Kanama ve INR yüksekliği olan hastada PCC'yi ilk tetkiklerden hemen sonra iste; hazırlanması zaman alabilir."],
  vk=("Kurgu vaka", "Varfarin kullanan 80 kg hasta, intrakraniyal kanama, INR 4,8.", "Geri döndürme?",
-     "PCC 35 U/kg = 2800 U + K vitamini 10 mg IV yavaş; 30 dakika sonra INR; nöroşirürji, kan basıncı kontrolü."))
+     "PCC 35 U/kg = 2800 U + K vitamini 10 mg IV yavaş; 30 dakika sonra INR; nöroşirürji, kan basıncı kontrolü."),
+ notu="Xa inhibitörü kanamasında PCC artık 'andeksanet yoksa' koşuluna bağlı değil; CHEST 2026 eklendi.")
 
 # ---------------------------------------------------------------- İdarusizumab / andeksanet
-ilac("ilac-idarusizumab-andeksanet", "İdarusizumab ve andeksanet alfa", CH, "ACC 2020 antikoagülan kanama karar yolu",
+ilac("ilac-idarusizumab-andeksanet", "İdarusizumab ve andeksanet alfa", CH, "CHEST 2026 + ACC 2020 antikoagülan kanama karar yolu",
  ["İdarusizumab: dabigatranı bağlayan monoklonal antikor fragmanı; 5 g IV (2 x 2,5 g).",
   "Andeksanet alfa: apiksaban ve rivaroksabanı bağlayan rekombinant faktör Xa; düşük veya yüksek doz rejimi.",
-  "Andeksanet yoksa 4 faktörlü PCC 50 U/kg (veya 2000 U) kullanılır.",
+  "**Andeksanet Aralık 2025'te ABD pazarından çekildi** (tromboembolik olaylar). Xa inhibitörü kanamasında 4 faktörlü PCC 50 U/kg veya sabit 2000 U kullanılır [T].",
   "Dabigatran hemodiyalizle de uzaklaştırılabilir.",
   "Türkiye'de andeksanet bulunabilirliği sınırlıdır [T]."],
- [ACC_BLEED, DM("Idarucizumab"), DM("Andexanet alfa"), TITCK],
+ [CHEST26_OAK, ACC_BLEED, ANDEKS_CEKILDI, ONDEXXYA_EMA, DM("Idarucizumab"), DM("Andexanet alfa"), TITCK],
  [("Dabigatran + hayatı tehdit eden kanama veya acil cerrahi", "İdarusizumab 5 g IV (2 flakon 2,5 g, art arda bolus veya 5-10 dakikada)", "Uzman"),
-  ("Apiksaban veya rivaroksaban (≤ 10 mg) ya da son doz > 8 saat", "Andeksanet düşük doz: 400 mg (30 mg/dk) + 4 mg/dk 120 dakika", "-"),
-  ("Rivaroksaban > 10 mg veya bilinmiyor, son doz < 8 saat", "Andeksanet yüksek doz: 800 mg (30 mg/dk) + 8 mg/dk 120 dakika", "-"),
-  ("Andeksanet yoksa (Xa inhibitörü)", "4F-PCC 50 U/kg veya 2000 U [T]", "-")],
+  ("Xa inhibitörü + majör kanama", "4F-PCC 50 U/kg veya sabit 2000 U [T]", "Uzman"),
+  ("Andeksanet, düşük doz (yalnız ruhsatlı ve bulunan yerde): apiksaban ≤ 5 mg, rivaroksaban ≤ 10 mg ya da son doz ≥ 8 saat önce", "400 mg (30 mg/dk) + 4 mg/dk 120 dakika", "-"),
+  ("Andeksanet, yüksek doz (yalnız ruhsatlı ve bulunan yerde): apiksaban > 5 mg, rivaroksaban > 10 mg ya da doz bilinmiyor, son doz < 8 saat önce", "800 mg (30 mg/dk) + 8 mg/dk 120 dakika", "-")],
  kontr=["Bilinen aşırı duyarlılık.", "Andeksanet: tromboz riski yüksek hastada dikkat (iskemik olaylar bildirilmiştir)."],
- yan=["İdarusizumab: baş ağrısı, hipokalemi, tromboembolik olay (altta yatan risk).", "Andeksanet: tromboembolik olaylar, iskemik inme, kardiyak arrest (ANNEXA-I'de tromboz artışı)."],
+ yan=["İdarusizumab: baş ağrısı, hipokalemi, tromboembolik olay (altta yatan risk).", "Andeksanet: tromboembolik olaylar, iskemik inme, kardiyak arrest. FDA verisinde tromboz %14,6 (olağan bakımda %6,9); ABD'den çekilmesinin nedeni."],
  etk=[("Heparin", "Andeksanet heparin etkisini de bloke eder (sonraki kardiyak cerrahi veya ECMO'da sorun)")],
- ent=["ANNEXA-I çalışmasında intrakraniyal kanamada andeksanet hematom büyümesini olağan bakıma göre daha iyi sınırladı ama iskemik inme dahil trombotik olaylar arttı."],
- hat=["Dabigatran: idarusizumab 5 g.", "Xa inhibitörü: andeksanet veya PCC.", "Diyaliz dabigatranı uzaklaştırır."],
+ ent=["ANNEXA-I çalışmasında intrakraniyal kanamada andeksanet hematom büyümesini olağan bakıma göre daha iyi sınırladı ama iskemik inme dahil trombotik olaylar arttı. FDA bu riskin yarardan ağır bastığına karar verdi ve ilaç Aralık 2025'te ABD pazarından çekildi."],
+ hat=["Dabigatran: idarusizumab 5 g.", "Xa inhibitörü: 4F-PCC.", "Diyaliz dabigatranı uzaklaştırır."],
  sin=["İdarusizumab yalnız dabigatranı geri döndürür.", "Andeksanet heparin etkisini de engeller."],
  pra=["Son DOAK dozunun saatini, dozu ve böbrek fonksiyonunu not et; geri döndürme kararı buna dayanır."],
  vk=("Kurgu vaka", "Dabigatran kullanan hasta, travmatik subdural hematom, son doz 3 saat önce.", "Geri döndürme?",
-     "İdarusizumab 5 g IV; nöroşirürji. İdarusizumab yoksa hemodiyaliz düşünülebilir ve PCC denenebilir."))
+     "İdarusizumab 5 g IV; nöroşirürji. İdarusizumab yoksa hemodiyaliz düşünülebilir ve PCC denenebilir."),
+ notu="Andeksanetin ABD pazarından çekildiği eklendi, Xa inhibitöründe PCC öne alındı; andeksanet doz satırında apiksaban eşiği düzeltildi (> 5 mg ve < 8 saat: yüksek doz).")
 
 # ---------------------------------------------------------------- K vitamini
 ilac("ilac-k-vitamini", "K vitamini (fitomenadion)", CH, "ACCP 2012 + ACC 2020",

@@ -3,16 +3,16 @@
  "title": "Protrombin kompleks konsantresi (4 faktörlü PCC)",
  "kind": "drug",
  "chapter": "ilac-antidot",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
- "mainGuideline": "ACC 2020 antikoagülan kanama karar yolu",
+ "mainGuideline": "CHEST 2026 + ACC 2020 antikoagülan kanama karar yolu",
  "summary": [
   "Faktör II, VII, IX, X (ve protein C, S) içerir.",
   "Varfarine bağlı majör kanamada K vitaminiyle birlikte ilk tercih (TDP'den hızlı, daha az hacim).",
   "INR'ye göre doz: 2-4: 25 U/kg; 4-6: 35 U/kg; > 6: 50 U/kg (en çok 2500/3500/5000 U); sabit doz 1000-1500 U da kullanılır.",
-  "Xa inhibitörü (apiksaban, rivaroksaban) kanamasında andeksanet yoksa 50 U/kg (veya 2000 U).",
+  "Xa inhibitörü (apiksaban, rivaroksaban, edoksaban) majör kanamasında 50 U/kg veya sabit 2000 U [T]; andeksanet ABD pazarından çekildiği için öne geçti.",
   "Tromboz riski vardır."
  ],
  "sections": [
@@ -51,7 +51,7 @@
       ],
       [
        "Xa inhibitörü kanaması",
-       "50 U/kg veya 2000 U (andeksanet yoksa) [T]",
+       "50 U/kg veya sabit 2000 U [T]",
        "Uzman"
       ]
      ]
@@ -178,7 +178,7 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Varfarine bağlı majör kanamada PCC + IV K vitamini önerilir.",
+      "Varfarine bağlı majör kanamada PCC + IV K vitamini önerilir (CHEST 2026: TDP yerine PCC, koşullu).",
       "TDP'nin dezavantajları: hacim, çözünme süresi, kan grubu uyumu."
      ]
     }
@@ -215,6 +215,16 @@
  ],
  "sources": [
   {
+   "id": "chest26oak",
+   "title": "Management of serious/life-threatening bleeding and urgent surgery in patients taking oral anticoagulant therapy: CHEST clinical practice guideline (yalnız özet okundu)",
+   "authors": "Douketis JD, et al.",
+   "journal": "Chest. 2026 (çevrimiçi 22 Aralık)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.chest.2026.11.048"
+  },
+  {
    "id": "accbleed",
    "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
    "authors": "Tomaselli GF, et al.",
@@ -223,6 +233,16 @@
    "type": "consensus",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "andeks25",
+   "title": "AstraZeneca withdraws factor Xa reversal agent from U.S. market (FDA güvenlik bildirimi özeti)",
+   "authors": "AABB",
+   "journal": "AABB News, 23 Aralık 2025",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.aabb.org/news-resources/news/article/2025/12/23/astrazeneca-withdraws-factor-xa-reversal-agent-from-u.s.-market"
   },
   {
    "id": "dm-prothrombin-complex-concentrate-human",

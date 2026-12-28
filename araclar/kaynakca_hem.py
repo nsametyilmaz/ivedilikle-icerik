@@ -34,3 +34,12 @@ ES_CA = ARA("escahm23", "Treatment of hypercalcemia of malignancy in adults: an 
             "J Clin Endocrinol Metab. 2023;108(3):507-528", 2023, "guideline", "free-copyright", "El-Hajj Fuleihan treatment hypercalcemia malignancy Endocrine Society 2023")
 HIT4T = ARA("4t", "Evaluation of pretest clinical score (4 T's) for the diagnosis of heparin-induced thrombocytopenia", "Lo GK, et al.", "J Thromb Haemost. 2006;4(4):759-765", 2006,
             "cohort", "paid", "Lo evaluation pretest clinical score 4 T's heparin-induced thrombocytopenia 2006")
+
+# Antikoagülana bağlı kanama (28 Ara 2026)
+CHEST26_OAK = K("chest26oak", "Management of serious/life-threatening bleeding and urgent surgery in patients taking oral anticoagulant therapy: CHEST clinical practice guideline (yalnız özet okundu)", "Douketis JD, et al.",
+                "Chest. 2026 (çevrimiçi 22 Aralık)", 2026, "guideline", "paid", "https://doi.org/10.1016/j.chest.2026.11.048")
+ANDEKS_CEKILDI = K("andeks25", "AstraZeneca withdraws factor Xa reversal agent from U.S. market (FDA güvenlik bildirimi özeti)", "AABB",
+                   "AABB News, 23 Aralık 2025", 2025, "reference", "free-copyright",
+                   "https://www.aabb.org/news-resources/news/article/2025/12/23/astrazeneca-withdraws-factor-xa-reversal-agent-from-u.s.-market")
+ONDEXXYA_EMA = K("emaondexxya", "Ondexxya (andexanet alfa) EPAR", "European Medicines Agency", "EMA", 2025, "reference", "free-copyright",
+                 "https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya")

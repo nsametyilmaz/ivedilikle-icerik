@@ -47,3 +47,9 @@ TXA_INH = K("txainh", "Inhaled tranexamic acid for hemoptysis treatment: a rando
             "Chest. 2018;154(6):1379-1384", 2018, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/30321510/")
 DAS = K("das15", "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults", "Frerk C, et al.",
         "Br J Anaesth. 2015;115(6):827-848", 2015, "guideline", "open-nc", "https://pubmed.ncbi.nlm.nih.gov/26556848/")
+
+# GINA 2026 (28 Ara 2026): Şekil 8 (≥ 6 yaş) ve Şekil 9 (≤ 5 yaş) acil servis akış şemaları
+GINA26 = K("gina26", "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes", "Reddel HK, et al.",
+           "Am J Respir Crit Care Med. 2026;212(12):2919-2942", 2026, "guideline", "open-nc", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808754/")
+GINA26_OZET = K("gina26ozet", "GINA Summary Guide 2026", "Global Initiative for Asthma (GINA)", "GINA, 2026", 2026, "guideline", "free-copyright",
+                "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf")

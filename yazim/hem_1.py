@@ -5,11 +5,11 @@ from kaynakca_hem import *
 CH = "hematoloji-ve-onkoloji"
 
 # ---------------------------------------------------------------- Antikoagülan geri döndürme
-konu("antikoagulan-ilgili-kanama-ve-geri-dondurme", "Antikoagülan ilgili kanama ve geri döndürme", CH, "ACC 2020 uzman uzlaşı yolu",
+konu("antikoagulan-ilgili-kanama-ve-geri-dondurme", "Antikoagülan ilgili kanama ve geri döndürme", CH, "CHEST 2026 + ACC 2020 uzman uzlaşı yolu",
  ["Kanamayı majör (hayatı tehdit eden, kritik bölge: kafa içi, perikard, spinal, retroperiton, kompartman) veya majör olmayan diye sınıfla.",
   "Son doz saati, böbrek fonksiyonu ve ilaç düzeyi (varsa) karar için önemlidir.",
   "Varfarin + majör kanama: 4F-PKK (INR'ye göre 25-50 U/kg) + IV K vitamini 10 mg.",
-  "Dabigatran: idarusizumab 5 g IV. Xa inhibitörleri: andeksanet alfa veya 4F-PKK 50 U/kg [T].",
+  "Dabigatran: idarusizumab 5 g IV. Xa inhibitörleri: **4F-PKK 50 U/kg veya sabit 2000 U** [T]. Andeksanet Aralık 2025'te ABD pazarından çekildi.",
   "Heparin: protamin (son 2-3 saatteki doz için 1 mg / 100 U); enoksaparin: son 8 saatte 1 mg / 1 mg (kısmi etki)."],
  [
   B("doz", "Dozlar", 4,
@@ -21,22 +21,35 @@ konu("antikoagulan-ilgili-kanama-ve-geri-dondurme", "Antikoagülan ilgili kanama
     tb(["İlaç", "Geri döndürme", "Ek"],
        ["Varfarin", "4F-PKK + K vitamini 10 mg IV (yavaş)", "PKK yoksa TDP 10-15 mL/kg (hacim yükü)"],
        ["Dabigatran", "İdarusizumab 5 g IV (2 × 2,5 g)", "Yoksa 4F-PKK 50 U/kg; diyaliz edilebilir"],
-       ["Apiksaban, rivaroksaban, edoksaban", "Andeksanet alfa (varsa) veya 4F-PKK 50 U/kg [T]", "Son 2-4 saatte alındıysa aktif kömür"],
+       ["Apiksaban, rivaroksaban, edoksaban", "4F-PKK 50 U/kg veya sabit 2000 U [T]", "Son 2-4 saatte alındıysa aktif kömür. Andeksanet yalnız ruhsatlı ve bulunan yerde; tromboz riski yüksek"],
        ["Anfraksiyone heparin", "Protamin 1 mg / 100 U (son 2-3 saatteki doz), en çok 50 mg", "Yavaş IV, anafilaksiye dikkat"],
        ["Enoksaparin", "Son 8 saatte: 1 mg protamin / 1 mg enoksaparin; 8-12 saat: 0,5 mg / 1 mg", "Yalnız kısmi nötralizasyon"],
        ["Antiagregan", "Trombosit transfüzyonu rutin değil (intrakraniyal kanamada zararlı olabilir)", "Desmopressin 0,3 µg/kg düşünülebilir [T]"],
        ["Trombolitik", "Kriyopresipitat (fibrinojen > 150-200 mg/dL), traneksamik asit", ""],
        refs=["accbleed20"])),
+  B("chest", "CHEST 2026 ne diyor", 2,
+    p("CHEST'in 2026 kılavuzunda güçlü öneri yok; aşağıdakilerin hepsi koşullu, çünkü kanıt sınırlı.", "chest26oak"),
+    tb(["Durum", "Öneri (koşullu)"],
+       ["Varfarin + majör kanama", "TDP yerine PKK ile geri döndür"],
+       ["Varfarin + acil cerrahi", "Geri döndürmemek yerine TDP veya PKK ile geri döndür"],
+       ["DOAK + majör kanama", "Kanamayı durdurma ya da sınırlama olasılığı varsa geri döndür"],
+       ["Varfarin veya DOAK, majör kanama sonrası", "Antikoagülana yeniden başla"],
+       refs=["chest26oak"]),
+    tanim("Andeksanet neden geri planda?",
+          items=["FDA, pazarlama sonrası verilerde ciddi ve ölümcül tromboembolik olay artışı nedeniyle risklerin yarardan ağır bastığına karar verdi. ABD'de satış Aralık 2025'te bitti.",
+                 "FDA'nın aktardığı randomize çalışma verisinde tromboz %14,6'ya karşı olağan bakımda %6,9; 30 günde tromboza bağlı ölüm %2,5'e karşı %0,9.",
+                 "Avrupa İlaç Ajansı sayfasında koşullu ruhsatı sürüyor görünüyor (Aralık 2026)."],
+          tone="turuncu", tag="ABD'de piyasadan çekildi", refs=["andeks25", "emaondexxya"])),
   B("genel", "Genel yaklaşım", 1,
     li("Majör olmayan kanamada yerel önlemler (bası, tampon, cerrahi hemostaz) ve antikoagülanın geçici kesilmesi çoğu zaman yeterli.",
-       "Antikoagülanı yeniden başlatma kararını kanama yeri ve tromboz riski birlikte belirler; genellikle yeniden başlamak yararlıdır.",
-       refs=["accbleed20"])),
+       "Majör kanama durduktan sonra antikoagülana yeniden başlamak önerilir (CHEST 2026, koşullu); zamanını kanama yeri ve tromboz riski birlikte belirler.",
+       refs=["accbleed20", "chest26oak"])),
   enteresan(
     "Varfarin etkisi INR normale dönse de K vitamini verilmezse saatler sonra geri döner (rebound); çünkü PKK'nın yarılanma ömrü varfarinden kısadır."),
   hatirlatma(
     "Varfarin: PKK + K vitamini.",
     "Dabigatran: idarusizumab.",
-    "Xa: andeksanet veya PKK.",
+    "Xa inhibitörü: 4F-PKK.",
     "Heparin: protamin.",
     "Antiagregana trombosit yok."),
   sinav(
@@ -49,8 +62,14 @@ konu("antikoagulan-ilgili-kanama-ve-geri-dondurme", "Antikoagülan ilgili kanama
     vaka("Kurgu vaka", "80 kg, varfarin kullanan hasta, GİS kanaması ve şok; INR 4,5.",
          "Geri döndürme?",
          "4F-PKK 35 U/kg = 2800 U + K vitamini 10 mg IV; resüsitasyon, transfüzyon, endoskopi; 30 dakika sonra INR.")),
+ degisiklik(
+    degisim("2025-2026", "Xa inhibitörü kanamasında andeksanet ilk seçenekler arasındaydı.",
+            "Andeksanet ABD pazarından çekildi (Aralık 2025); sayfada 4F-PKK öne alındı.", refs=["andeks25"]),
+    degisim("2026", "ACC 2020 uzlaşı yolu tek ana kaynaktı.",
+            "CHEST 2026: varfarinde TDP yerine PKK, DOAK majör kanamasında yarar beklenen hastada geri döndürme, kanama sonrası antikoagülana yeniden başlama (hepsi koşullu).", refs=["chest26oak"])),
  ],
- [ACC_BLEED, UTD("Management of warfarin-associated bleeding or supratherapeutic INR", "anticoagulant reversal bleeding")])
+ [CHEST26_OAK, ACC_BLEED, ANDEKS_CEKILDI, ONDEXXYA_EMA, UTD("Management of warfarin-associated bleeding or supratherapeutic INR", "anticoagulant reversal bleeding")],
+ notu="Xa inhibitörü kanamasında 4F-PKK öne alındı; andeksanetin ABD pazarından çekildiği eklendi. CHEST 2026 önerileri tablo olarak girdi.")
 
 # ---------------------------------------------------------------- Transfüzyon
 konu("kan-transfuzyonu-ve-reaksiyonlari", "Kan transfüzyonu ve reaksiyonları", CH, "AABB 2023 + derlemeler",

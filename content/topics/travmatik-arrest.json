@@ -2,16 +2,17 @@
  "id": "travmatik-arrest",
  "title": "Travmatik arrest",
  "chapter": "resusitasyon",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ERC 2025 Özel durumlar + EAST",
+ "mainGuideline": "ERC 2025 Özel durumlar + EAST + ELSO/AAST 2026",
  "summary": [
   "Travmatik arrestte öncelik kompresyon değil, geri döndürülebilir nedenleri eş zamanlı tedavi etmektir: HOTT.",
   "Hipovolemi (kanama kontrolü, kan), Oksijenasyon (havayolu), Tansiyon pnömotoraks (iki taraflı dekompresyon), Tamponad (perikardiyosentez veya torakotomi).",
   "Adrenalinin hipovolemik arrestte yeri sınırlı; önce hacim ve kanama kontrolü.",
   "Penetran göğüs yaralanmasında, yaşam belirtisi yakın zamanda kaybolduysa resüsitatif torakotomi.",
+  "Refrakter arrestte VA ECMO yalnız koşullu bir kurtarma seçeneği: kısa süreli arrest, geri döndürülebilir yaralanma, deneyimli merkez.",
   "Tıbbi nedenli arrest (önce arrest, sonra kaza) olasılığını unutma: standart ALS."
  ],
  "sections": [
@@ -125,6 +126,62 @@
    ]
   },
   {
+   "key": "ecmo",
+   "title": "VA ECMO'nun yeri",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "VA ECMO standart bakım değildir. Kanama kontrolünü ve endike resüsitatif torakotomiyi **geciktirmemeli**.",
+     "refs": [
+      "elso26travma"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Düşünülebilir (hepsi birlikte)",
+      "Uygun değil"
+     ],
+     "rows": [
+      [
+       "Refrakter travmatik arrest, kısa arrest süresi",
+       "Uzamış kötü perfüzyon"
+      ],
+      [
+       "Geri döndürülebilir olabilecek yaralanma",
+       "Yaşamla bağdaşmayan yaralanma"
+      ],
+      [
+       "Çok disiplinli karar; kanülasyonda eğitimli ekip hemen hazır",
+       "Arrest öncesi kötü genel durum"
+      ],
+      [
+       "Travma ve ECMO deneyimi olan merkez",
+       "Hızla düzeltilemeyen kontrolsüz kanama"
+      ]
+     ],
+     "refs": [
+      "elso26travma"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Kanıt düzeyi çok düşük: küçük, gözlemsel ve sonuçları birbirini tutmayan seriler.",
+      "Ağır hipovolemide yeterli ECMO akımı sağlanamayabilir; önce kanama kontrolü ve kan.",
+      "Sistemik antikoagülasyon ancak kanama kontrol altına alınınca düşünülür; kanama riski yüksekse düşük doz ya da heparinsiz strateji seçenektir.",
+      "Arrest olmadan kardiyojenik şokta (ör. kalp yaralanması) da yalnız kanama kontrolüyle birlikte ya da sonrasında köprü olarak düşünülebilir."
+     ],
+     "refs": [
+      "elso26travma"
+     ]
+    }
+   ]
+  },
+  {
    "key": "enteresan",
    "title": "Bu bilgi enteresan",
    "minutes": 1,
@@ -152,7 +209,8 @@
      "items": [
       "HOTT: Hipovolemi, Oksijenasyon, Tansiyon pnömotoraks, Tamponad.",
       "Önce kanama kontrolü, sonra adrenalin.",
-      "Penetran + yaşam belirtisi = torakotomi."
+      "Penetran + yaşam belirtisi = torakotomi.",
+      "VA ECMO: yalnız seçilmiş hasta, kanama kontrolünü geciktirmeden."
      ]
     }
    ]
@@ -216,6 +274,15 @@
      "refs": [
       "rcuk25als"
      ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Travmatik arrestte ECMO için ayrı bir öneri bu sayfada yoktu.",
+     "new": "ELSO/AAST 2026: refrakter arrestte, kısa süreli ve geri döndürülebilir yaralanmada VA ECMO kurtarma amacıyla düşünülebilir (çok düşük kanıt).",
+     "refs": [
+      "elso26travma"
+     ]
     }
    ]
   }
@@ -250,6 +317,16 @@
    "type": "guideline",
    "license": "paid",
    "url": "https://pubmed.ncbi.nlm.nih.gov/26091330/"
+  },
+  {
+   "id": "elso26travma",
+   "title": "ELSO/AAST 2026 GRADE consensus guideline on extracorporeal membrane oxygenation for trauma patients",
+   "authors": "Powell EK, et al.",
+   "journal": "J Trauma Acute Care Surg. 2027;102(1):22-38",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885727/"
   },
   {
    "id": "utd",

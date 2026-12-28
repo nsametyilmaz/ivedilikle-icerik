@@ -2,16 +2,16 @@
  "id": "antikoagulan-ilgili-kanama-ve-geri-dondurme",
  "title": "Antikoagülan ilgili kanama ve geri döndürme",
  "chapter": "hematoloji-ve-onkoloji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ACC 2020 uzman uzlaşı yolu",
+ "mainGuideline": "CHEST 2026 + ACC 2020 uzman uzlaşı yolu",
  "summary": [
   "Kanamayı majör (hayatı tehdit eden, kritik bölge: kafa içi, perikard, spinal, retroperiton, kompartman) veya majör olmayan diye sınıfla.",
   "Son doz saati, böbrek fonksiyonu ve ilaç düzeyi (varsa) karar için önemlidir.",
   "Varfarin + majör kanama: 4F-PKK (INR'ye göre 25-50 U/kg) + IV K vitamini 10 mg.",
-  "Dabigatran: idarusizumab 5 g IV. Xa inhibitörleri: andeksanet alfa veya 4F-PKK 50 U/kg [T].",
+  "Dabigatran: idarusizumab 5 g IV. Xa inhibitörleri: **4F-PKK 50 U/kg veya sabit 2000 U** [T]. Andeksanet Aralık 2025'te ABD pazarından çekildi.",
   "Heparin: protamin (son 2-3 saatteki doz için 1 mg / 100 U); enoksaparin: son 8 saatte 1 mg / 1 mg (kısmi etki)."
  ],
  "sections": [
@@ -81,8 +81,8 @@
       ],
       [
        "Apiksaban, rivaroksaban, edoksaban",
-       "Andeksanet alfa (varsa) veya 4F-PKK 50 U/kg [T]",
-       "Son 2-4 saatte alındıysa aktif kömür"
+       "4F-PKK 50 U/kg veya sabit 2000 U [T]",
+       "Son 2-4 saatte alındıysa aktif kömür. Andeksanet yalnız ruhsatlı ve bulunan yerde; tromboz riski yüksek"
       ],
       [
        "Anfraksiyone heparin",
@@ -112,6 +112,64 @@
    ]
   },
   {
+   "key": "chest",
+   "title": "CHEST 2026 ne diyor",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "CHEST'in 2026 kılavuzunda güçlü öneri yok; aşağıdakilerin hepsi koşullu, çünkü kanıt sınırlı.",
+     "refs": [
+      "chest26oak"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Öneri (koşullu)"
+     ],
+     "rows": [
+      [
+       "Varfarin + majör kanama",
+       "TDP yerine PKK ile geri döndür"
+      ],
+      [
+       "Varfarin + acil cerrahi",
+       "Geri döndürmemek yerine TDP veya PKK ile geri döndür"
+      ],
+      [
+       "DOAK + majör kanama",
+       "Kanamayı durdurma ya da sınırlama olasılığı varsa geri döndür"
+      ],
+      [
+       "Varfarin veya DOAK, majör kanama sonrası",
+       "Antikoagülana yeniden başla"
+      ]
+     ],
+     "refs": [
+      "chest26oak"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Andeksanet neden geri planda?",
+     "items": [
+      "FDA, pazarlama sonrası verilerde ciddi ve ölümcül tromboembolik olay artışı nedeniyle risklerin yarardan ağır bastığına karar verdi. ABD'de satış Aralık 2025'te bitti.",
+      "FDA'nın aktardığı randomize çalışma verisinde tromboz %14,6'ya karşı olağan bakımda %6,9; 30 günde tromboza bağlı ölüm %2,5'e karşı %0,9.",
+      "Avrupa İlaç Ajansı sayfasında koşullu ruhsatı sürüyor görünüyor (Aralık 2026)."
+     ],
+     "refs": [
+      "andeks25",
+      "emaondexxya"
+     ],
+     "tone": "turuncu",
+     "tag": "ABD'de piyasadan çekildi"
+    }
+   ]
+  },
+  {
    "key": "genel",
    "title": "Genel yaklaşım",
    "minutes": 1,
@@ -120,10 +178,11 @@
      "type": "list",
      "items": [
       "Majör olmayan kanamada yerel önlemler (bası, tampon, cerrahi hemostaz) ve antikoagülanın geçici kesilmesi çoğu zaman yeterli.",
-      "Antikoagülanı yeniden başlatma kararını kanama yeri ve tromboz riski birlikte belirler; genellikle yeniden başlamak yararlıdır."
+      "Majör kanama durduktan sonra antikoagülana yeniden başlamak önerilir (CHEST 2026, koşullu); zamanını kanama yeri ve tromboz riski birlikte belirler."
      ],
      "refs": [
-      "accbleed20"
+      "accbleed20",
+      "chest26oak"
      ]
     }
    ]
@@ -151,7 +210,7 @@
      "items": [
       "Varfarin: PKK + K vitamini.",
       "Dabigatran: idarusizumab.",
-      "Xa: andeksanet veya PKK.",
+      "Xa inhibitörü: 4F-PKK.",
       "Heparin: protamin.",
       "Antiagregana trombosit yok."
      ]
@@ -201,9 +260,44 @@
      "answer": "4F-PKK 35 U/kg = 2800 U + K vitamini 10 mg IV; resüsitasyon, transfüzyon, endoskopi; 30 dakika sonra INR."
     }
    ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2025-2026",
+     "old": "Xa inhibitörü kanamasında andeksanet ilk seçenekler arasındaydı.",
+     "new": "Andeksanet ABD pazarından çekildi (Aralık 2025); sayfada 4F-PKK öne alındı.",
+     "refs": [
+      "andeks25"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "ACC 2020 uzlaşı yolu tek ana kaynaktı.",
+     "new": "CHEST 2026: varfarinde TDP yerine PKK, DOAK majör kanamasında yarar beklenen hastada geri döndürme, kanama sonrası antikoagülana yeniden başlama (hepsi koşullu).",
+     "refs": [
+      "chest26oak"
+     ]
+    }
+   ]
   }
  ],
  "sources": [
+  {
+   "id": "chest26oak",
+   "title": "Management of serious/life-threatening bleeding and urgent surgery in patients taking oral anticoagulant therapy: CHEST clinical practice guideline (yalnız özet okundu)",
+   "authors": "Douketis JD, et al.",
+   "journal": "Chest. 2026 (çevrimiçi 22 Aralık)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.chest.2026.11.048"
+  },
   {
    "id": "accbleed20",
    "title": "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
@@ -213,6 +307,26 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Tomaselli+2020+ACC+expert+consensus+decision+pathway+bleeding+oral+anticoagulants"
+  },
+  {
+   "id": "andeks25",
+   "title": "AstraZeneca withdraws factor Xa reversal agent from U.S. market (FDA güvenlik bildirimi özeti)",
+   "authors": "AABB",
+   "journal": "AABB News, 23 Aralık 2025",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.aabb.org/news-resources/news/article/2025/12/23/astrazeneca-withdraws-factor-xa-reversal-agent-from-u.s.-market"
+  },
+  {
+   "id": "emaondexxya",
+   "title": "Ondexxya (andexanet alfa) EPAR",
+   "authors": "European Medicines Agency",
+   "journal": "EMA",
+   "year": 2025,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya"
   },
   {
    "id": "utd",

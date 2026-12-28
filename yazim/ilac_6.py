@@ -1,5 +1,5 @@
 from yazim import *
-from kaynakca_solunum import GINA, GOLD, BTS_ASTIM
+from kaynakca_solunum import GINA, GINA26, GOLD, BTS_ASTIM
 from kaynakca_toks import LITFL, ARA
 from kaynakca_ilac import DM, TITCK, kgdoz
 
@@ -13,50 +13,54 @@ CROUP = ARA("croupcochrane", "Glucocorticoids for croup in children", "Gates A, 
             "meta-analysis", "paid", "Gates glucocorticoids for croup in children Cochrane 2018")
 
 # ---------------------------------------------------------------- Salbutamol
-ilac("ilac-salbutamol", "Salbutamol", CH, "GINA 2025 + GOLD 2026",
+ilac("ilac-salbutamol", "Salbutamol", CH, "GINA 2026 + GOLD 2026",
  ["Kısa etkili beta-2 agonist: hızlı bronkodilatasyon.",
-  "Astım atağında ilk saat 20 dakikada bir: ölçülü doz inhaler + aralık odacığı 4-10 puf veya nebül 2,5-5 mg.",
+  "Astım atağında doz şiddete göre (GINA 2026): hafif 4, orta 4-6, ağır 6-10 puf aralık odacığıyla; nebül ortada 2,5 mg, ağırda 5 mg.",
   "Ölçülü doz inhaler + aralık odacığı nebül kadar etkilidir.",
   "Hiperkalemide 10-20 mg nebül potasyumu 0,5-1 mmol/L düşürür.",
   "Yan etkiler: taşikardi, tremor, hipokalemi, laktik asidoz."],
- [GINA, GOLD, DM("Albuterol sulfate inhalation"), TITCK],
- [("Astım atağı", "4-10 puf (100 µg) aralık odacığıyla veya 2,5-5 mg nebül, ilk saat 20 dakikada bir; sonra 1-4 saatte bir", "≤ 5 yaş: 2-6 puf; ≥ 6 yaş: 4-10 puf; nebül 2,5 mg (< 5 yaş) veya 5 mg"),
-  ("Ağır astım (sürekli nebül)", "10-15 mg/saat [T]", "0,5 mg/kg/saat (en çok 15-20 mg/saat) [T]"),
+ [GINA26, GOLD, DM("Albuterol sulfate inhalation"), TITCK],
+ [("Astım atağı, hafif", "4 puf (100 µg); gerekirse 30-60 dakika sonra bir kez daha", "4 puf; ≤ 5 yaşta nebül 2,5 mg da olur"),
+  ("Astım atağı, orta", "4-6 puf veya 2,5 mg nebül; gerekirse 20-30 dakika arayla en çok 3 kez", "Erişkinle aynı"),
+  ("Astım atağı, ağır", "6-10 puf veya 5 mg nebül; gerekirse 20-30 dakika arayla en çok 3 kez, sonra yanıta göre", "≥ 6 yaş erişkinle aynı; ≤ 5 yaş 4-6 puf veya 2,5 mg nebül"),
+  ("Hayatı tehdit eden astım (sürekli nebül)", "10-15 mg/saat [T]", "0,5 mg/kg/saat (en çok 15-20 mg/saat) [T]"),
   ("KOAH alevlenmesi", "2,5-5 mg nebül (± ipratropium), 4-6 saatte bir veya gerektikçe", "-"),
   ("Hiperkalemi", "10-20 mg nebül 10-20 dakikada", "2,5-5 mg nebül [T]"),
   ("Anafilakside bronkospazm (adrenaline ek)", "2,5-5 mg nebül", "2,5-5 mg nebül")],
- refs=["gina25"],
+ refs=["gina26"],
  fk=[("Etki başlangıcı", "5 dakika, zirve 30-60 dakika"), ("Süre", "4-6 saat")],
  kontr=["Bilinen aşırı duyarlılık.", "Taşiaritmi ve ağır koroner hastalıkta dikkat (yüksek doz)."],
  yan=["Taşikardi, çarpıntı, tremor.", "Hipokalemi, hiperglisemi.", "Laktik asidoz (yüksek doz, tip B).", "Paradoksal bronkospazm (nadir)."],
  etk=[("Beta-blokerler (seçici olmayan)", "Etki azalır, bronkospazm"), ("Diüretikler, steroidler", "Hipokalemi artar"), ("Digoksin", "Hipokalemi ile aritmi")],
  ent=["Ölçülü doz inhaler aralık odacığıyla kullanıldığında ilacın akciğere ulaşan miktarı nebülize forma benzer ya da daha fazladır; ayrıca enfeksiyon bulaşı riski daha düşüktür."],
- hat=["İlk saat 20 dakikada bir.", "MDI + aralık odacığı = nebül.", "Hiperkalemide 10-20 mg.", "Potasyumu izle."],
+ hat=["Hafif 4, orta 4-6, ağır 6-10 puf.",  "Her puftan önce çalkala.", "MDI + aralık odacığı = nebül.", "Hiperkalemide 10-20 mg.", "Potasyumu izle."],
  sin=["Salbutamol hücre içine potasyum alımını artırır (Na-K-ATPaz).", "Astımda yalnız SABA kullanımı artık önerilmiyor (GINA)."],
  pra=["Nebül hazırlarken salbutamolü ipratropiumla aynı hazneye koyabilirsin.", "Laktat yükselmesini ve taşikardiyi kötüleşme sanıp dozu artırmadan önce hastanın kliniğine bak."],
  vk=("Kurgu vaka", "6 yaşında, 20 kg çocuk, orta şiddette astım atağı, SpO2 %93.", "Salbutamol?",
-     "Aralık odacığıyla 4-10 puf (100 µg) 20 dakikada bir, ilk saat; oksijen, prednizolon 1-2 mg/kg (en çok 40 mg); ağır atakta ipratropium ekle."))
+     "Aralık odacığıyla 4-6 puf (100 µg) + ipratropium 4 puf; gerekirse 20-30 dakika arayla en çok 3 kez. Prednizolon 1-2 mg/kg (en çok 40 mg). SpO2 %92'nin altına inmedikçe oksijen gerekmez (GINA 2026)."),
+ notu="Astım atağı dozları GINA 2026'ya göre şiddete ayrıldı ve düşürüldü.")
 
 # ---------------------------------------------------------------- İpratropium
-ilac("ilac-ipratropium", "İpratropium bromür", CH, "GINA 2025 + GOLD 2026",
+ilac("ilac-ipratropium", "İpratropium bromür", CH, "GINA 2026 + GOLD 2026",
  ["Kısa etkili muskarinik antagonist: bronkodilatör.",
-  "Ağır astım atağında acilde salbutamole ek: 0,5 mg nebül, 20 dakikada bir, 3 doz (çocukta 0,25 mg).",
+  "Orta ve ağır astım atağında salbutamole ek (GINA 2026): 4 puf veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz.",
   "KOAH alevlenmesinde salbutamolle birlikte.",
-  "Hafif atakta ek fayda göstermez; ilk saatten sonra rutin sürdürmenin yararı sınırlı."],
- [GINA, GOLD, DM("Ipratropium bromide inhalation solution"), TITCK],
- [("Ağır astım atağı (ilk saat)", "0,5 mg nebül, 20 dakikada bir, 3 doz; MDI 4-8 puf (20 µg) [T]", "0,25 mg nebül (≥ 6 yaş 0,25-0,5 mg), 20 dakikada bir, 3 doz"),
+  "Hafif atakta ek fayda göstermez; ilk 1-2 saatten sonra rutin sürdürülmez."],
+ [GINA26, GOLD, BTS_ASTIM, DM("Ipratropium bromide inhalation solution"), TITCK],
+ [("Orta ve ağır astım atağı (ilk 1-2 saat)", "4 puf (20 µg) veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz (BTS nebül dozu 0,5 mg)", "4 puf veya 0,25 mg nebül, 20-30 dakika arayla en çok 3 doz"),
   ("KOAH alevlenmesi", "0,5 mg nebül, 4-8 saatte bir", "-")],
- refs=["gina25", "gold26"],
+ refs=["gina26", "gold26", "btsnice24"],
  fk=[("Etki başlangıcı", "15 dakika, zirve 1-2 saat"), ("Süre", "4-6 saat")],
  kontr=["Atropin veya türevlerine aşırı duyarlılık.", "Dar açılı glokom (maske ile nebülde göze kaçmasın)."],
  yan=["Ağız kuruluğu, öksürük.", "Göze kaçarsa midriyazis ve akut glokom.", "İdrar retansiyonu (prostat hipertrofisi)."],
  etk=[("Diğer antikolinerjikler", "Antikolinerjik etkiler artar")],
  ent=["Nebül maskesinden göze kaçan ipratropium tek taraflı midriyaziye yol açabilir; bu tablo kafa içi patolojiyle karıştırılıp gereksiz BT çekilmesine neden olabilir."],
- hat=["Ağır atakta 0,5 mg, 3 doz.", "Çocukta 0,25 mg.", "Salbutamolle aynı hazne."],
+ hat=["Orta-ağır atakta 4 puf veya 0,25 mg nebül, en çok 3 doz.", "KOAH'ta 0,5 mg nebül.", "Salbutamolle aynı hazne."],
  sin=["İpratropium ağır astımda hastaneye yatışı azaltır; hafif atakta ek yararı yoktur.", "Nebülize ipratropium sonrası tek taraflı midriyazi farmakolojiktir (pilokarpine yanıt vermez)."],
  pra=["Ağız parçalı nebülizer göze kaçmayı önler."],
  vk=("Kurgu vaka", "Astım atağı, nebül sonrası sol pupil 7 mm, ışık yanıtı yok, nörolojik muayene normal.", "Olası neden?",
-     "Göze kaçan ipratropiuma bağlı farmakolojik midriyazi; %1 pilokarpin damlası ile daralmaz. Diğer nörolojik bulgu yoksa görüntüleme gerekmeyebilir."))
+     "Göze kaçan ipratropiuma bağlı farmakolojik midriyazi; %1 pilokarpin damlası ile daralmaz. Diğer nörolojik bulgu yoksa görüntüleme gerekmeyebilir."),
+ notu="Astım atağı dozu GINA 2026'ya göre güncellendi (4 puf veya 0,25 mg nebül, orta ve ağır atakta).")
 
 # ---------------------------------------------------------------- Metilprednizolon / prednizolon
 ilac("ilac-metilprednizolon-prednizolon", "Metilprednizolon ve prednizolon", CH, "GINA 2025 + GOLD 2026",

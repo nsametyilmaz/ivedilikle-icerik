@@ -3,14 +3,14 @@
  "title": "Salbutamol",
  "kind": "drug",
  "chapter": "ilac-solunum-alerji",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-28",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
- "mainGuideline": "GINA 2025 + GOLD 2026",
+ "mainGuideline": "GINA 2026 + GOLD 2026",
  "summary": [
   "Kısa etkili beta-2 agonist: hızlı bronkodilatasyon.",
-  "Astım atağında ilk saat 20 dakikada bir: ölçülü doz inhaler + aralık odacığı 4-10 puf veya nebül 2,5-5 mg.",
+  "Astım atağında doz şiddete göre (GINA 2026): hafif 4, orta 4-6, ağır 6-10 puf aralık odacığıyla; nebül ortada 2,5 mg, ağırda 5 mg.",
   "Ölçülü doz inhaler + aralık odacığı nebül kadar etkilidir.",
   "Hiperkalemide 10-20 mg nebül potasyumu 0,5-1 mmol/L düşürür.",
   "Yan etkiler: taşikardi, tremor, hipokalemi, laktik asidoz."
@@ -30,12 +30,22 @@
      ],
      "rows": [
       [
-       "Astım atağı",
-       "4-10 puf (100 µg) aralık odacığıyla veya 2,5-5 mg nebül, ilk saat 20 dakikada bir; sonra 1-4 saatte bir",
-       "≤ 5 yaş: 2-6 puf; ≥ 6 yaş: 4-10 puf; nebül 2,5 mg (< 5 yaş) veya 5 mg"
+       "Astım atağı, hafif",
+       "4 puf (100 µg); gerekirse 30-60 dakika sonra bir kez daha",
+       "4 puf; ≤ 5 yaşta nebül 2,5 mg da olur"
       ],
       [
-       "Ağır astım (sürekli nebül)",
+       "Astım atağı, orta",
+       "4-6 puf veya 2,5 mg nebül; gerekirse 20-30 dakika arayla en çok 3 kez",
+       "Erişkinle aynı"
+      ],
+      [
+       "Astım atağı, ağır",
+       "6-10 puf veya 5 mg nebül; gerekirse 20-30 dakika arayla en çok 3 kez, sonra yanıta göre",
+       "≥ 6 yaş erişkinle aynı; ≤ 5 yaş 4-6 puf veya 2,5 mg nebül"
+      ],
+      [
+       "Hayatı tehdit eden astım (sürekli nebül)",
        "10-15 mg/saat [T]",
        "0,5 mg/kg/saat (en çok 15-20 mg/saat) [T]"
       ],
@@ -56,7 +66,7 @@
       ]
      ],
      "refs": [
-      "gina25"
+      "gina26"
      ]
     }
    ]
@@ -83,7 +93,7 @@
       ]
      ],
      "refs": [
-      "gina25"
+      "gina26"
      ]
     }
    ]
@@ -100,7 +110,7 @@
       "Taşiaritmi ve ağır koroner hastalıkta dikkat (yüksek doz)."
      ],
      "refs": [
-      "gina25"
+      "gina26"
      ]
     }
    ]
@@ -119,7 +129,7 @@
       "Paradoksal bronkospazm (nadir)."
      ],
      "refs": [
-      "gina25"
+      "gina26"
      ]
     }
    ]
@@ -150,7 +160,7 @@
       ]
      ],
      "refs": [
-      "gina25"
+      "gina26"
      ]
     }
    ]
@@ -176,7 +186,8 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "İlk saat 20 dakikada bir.",
+      "Hafif 4, orta 4-6, ağır 6-10 puf.",
+      "Her puftan önce çalkala.",
       "MDI + aralık odacığı = nebül.",
       "Hiperkalemide 10-20 mg.",
       "Potasyumu izle."
@@ -224,21 +235,21 @@
      "title": "Kurgu vaka",
      "text": "6 yaşında, 20 kg çocuk, orta şiddette astım atağı, SpO2 %93.",
      "question": "Salbutamol?",
-     "answer": "Aralık odacığıyla 4-10 puf (100 µg) 20 dakikada bir, ilk saat; oksijen, prednizolon 1-2 mg/kg (en çok 40 mg); ağır atakta ipratropium ekle."
+     "answer": "Aralık odacığıyla 4-6 puf (100 µg) + ipratropium 4 puf; gerekirse 20-30 dakika arayla en çok 3 kez. Prednizolon 1-2 mg/kg (en çok 40 mg). SpO2 %92'nin altına inmedikçe oksijen gerekmez (GINA 2026)."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "gina25",
-   "title": "Global Strategy for Asthma Management and Prevention, 2025 update",
-   "authors": "Global Initiative for Asthma (GINA)",
-   "journal": "GINA, 2025",
-   "year": 2025,
+   "id": "gina26",
+   "title": "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes",
+   "authors": "Reddel HK, et al.",
+   "journal": "Am J Respir Crit Care Med. 2026;212(12):2919-2942",
+   "year": 2026,
    "type": "guideline",
-   "license": "free-copyright",
-   "url": "https://ginasthma.org/reports/"
+   "license": "open-nc",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808754/"
   },
   {
    "id": "gold26",
