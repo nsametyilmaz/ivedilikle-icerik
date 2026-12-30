@@ -1,6 +1,6 @@
 {
- "versionCode": 17,
- "versionName": "1.9.3",
- "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.9.3.apk",
- "notes": "Arrest koçu: her nabız YOK kontrolünde ve yeniden arrestte ritim soruluyor. VF veya nabızsız VT seçilince \"Şok verildi mi?\" çıkıyor; \"Şok verildi\" şok sayacını artırıyor, \"Verilmedi\" olay kaydına yazılıyor."
+ "versionCode": 18,
+ "versionName": "1.10.0",
+ "url": "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/surumler/IVEDILIKLE-1.10.0.apk",
+ "notes": "Onaylı konularda yeşil tik. Ana sayfanın altında Okunan Başlıklar ve Okuma Sırası (en fazla 10 konu); konu içinde \"Okuma listesine ekle\". Arama artık kelimeleri hangi sırada yazarsan yaz buluyor. Okuma kayıtları bu sürümde bir kez sıfırlanır."
 }

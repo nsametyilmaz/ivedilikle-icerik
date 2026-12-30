@@ -25,6 +25,9 @@ const FOLD = { 'ı': 'i', 'I': 'i', 'İ': 'i', 'î': 'i', 'Î': 'i', 'ş': 's', 
 /** Türkçe karakter ve büyük/küçük harf duyarsız; her karakter tek karaktere eşlenir, konumlar korunur. */
 function fold(s) { let o = ''; for (const c of String(s)) { const f = FOLD[c]; o += f !== undefined ? f : (c.toLowerCase().length === 1 ? c.toLowerCase() : c); } return o; }
 
+/** Aranan ifade ve tek tek kelimeleri (en az 2 harf). */
+const terms = (n) => { const w = n.split(/\s+/).filter((x) => x.length > 1); return w.length > 1 ? [n].concat(w) : [n]; };
+
 /** Düz metni (** kalın ve aranan kelime vurgusuyla) güvenli HTML'e çevirir. */
 function rich(text, hl) {
   hl = hl === undefined ? S.highlight : hl;
@@ -33,8 +36,13 @@ function rich(text, hl) {
   parts.forEach((p, i) => {
     let h = '';
     if (hl) {
-      const f = fold(p); let pos = 0, at;
-      while ((at = f.indexOf(hl, pos)) >= 0) { h += esc(p.slice(pos, at)) + '<mark>' + esc(p.slice(at, at + hl.length)) + '</mark>'; pos = at + hl.length; }
+      const f = fold(p), T = terms(hl); let pos = 0;
+      for (;;) {
+        let at = -1, len = 0; // en erken, eşitse en uzun eşleşme (önce tam ifade)
+        for (const w of T) { const k = f.indexOf(w, pos); if (k >= 0 && (at < 0 || k < at || (k === at && w.length > len))) { at = k; len = w.length; } }
+        if (at < 0) break;
+        h += esc(p.slice(pos, at)) + '<mark>' + esc(p.slice(at, at + len)) + '</mark>'; pos = at + len;
+      }
       h += esc(p.slice(pos));
     } else h = esc(p);
     out += i % 2 ? '<b>' + h + '</b>' : h;
@@ -504,10 +512,17 @@ function buildSearch() {
 function search(q) {
   const n = fold(q.trim()); if (n.length < 2) return [];
   if (!S.searchIdx) buildSearch();
-  const hits = [];
+  const hits = [], W = terms(n).slice(1), tf = {};
   for (const e of S.searchIdx) {
-    const at = e.f.indexOf(n); if (at < 0) continue;
-    let score = (e.isTitle ? 100 : 0) + (at === 0 || !/[a-z0-9]/.test(e.f[at - 1]) ? 10 : 0) + (ready(e.m) ? 5 : 0);
+    // Önce tam ifade; yoksa kelimelerin hepsi (sıra fark etmez) bu metinde ya da konunun adında geçmeli
+    let at = e.f.indexOf(n); const exact = at >= 0;
+    if (!exact) {
+      if (!W.length) continue;
+      const title = tf[e.m.id] ?? (tf[e.m.id] = fold(e.m.title)), pos = W.map((w) => e.f.indexOf(w));
+      if (!pos.some((k) => k >= 0) || !W.every((w, i) => pos[i] >= 0 || title.includes(w))) continue;
+      at = Math.min(...pos.filter((k) => k >= 0));
+    }
+    let score = (exact && W.length ? 200 : 0) + (e.isTitle ? 100 : 0) + (at === 0 || !/[a-z0-9]/.test(e.f[at - 1]) ? 10 : 0) + (ready(e.m) ? 5 : 0);
     let st = Math.max(0, at - 40); if (st > 0) { const sp = e.text.lastIndexOf(' ', st); st = sp < 0 ? st : sp + 1; }
     const en = Math.min(e.text.length, at + n.length + 90);
     hits.push({ e, score, snip: (st > 0 ? '…' : '') + e.text.slice(st, en) + (en < e.text.length ? '…' : '') });
@@ -662,7 +677,7 @@ function blockHtml(b, t, key) {
     case 'example':
       return '<div class="ex"><div class="et">✏️ ' + esc(b.title || 'Örnek hesaplama') + '</div>' + (b.text ? '<p>' + rich(b.text) + '</p>' : '') + list(b.steps, true) + (b.result ? '<div class="result"><b>Sonuç:</b> ' + rich(b.result) + '</div>' : '') + '</div>';
     case 'case': {
-      const open = S.highlight && fold(b.answer || '').includes(S.highlight);
+      const open = S.highlight && terms(S.highlight).some((w) => fold(b.answer || '').includes(w));
       return '<div class="case"><div class="et">🚑 ' + esc(b.title || 'Vaka') + '</div><p>' + rich(b.text) + '</p><p class="q"><b>Soru:</b> ' + rich(b.question) + '</p>' +
         '<button class="btn tonal full" data-reveal ' + (open ? 'style="display:none"' : '') + '>Cevabı göster</button><div class="ans" ' + (open ? '' : 'style="display:none"') + '>' + rich(b.answer) + '</div></div>';
     }
