@@ -2,17 +2,17 @@
  "id": "hs-troponin-algoritmalari",
  "title": "hs-troponin algoritmaları",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-30",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESC 2023 AKS",
+ "mainGuideline": "ESC 2023 AKS + 5. Evrensel MI Tanımı 2026",
  "summary": [
-  "ESC 0/1 saat (veya 0/2 saat) algoritması: ilk ve 1. saat değerleriyle dışla, gözle veya dahil et.",
-  "Eşikler kite özgüdür: laboratuvarının hangi testi kullandığını bil.",
-  "Ağrı başlangıcı 3 saatten uzunsa ve 0. saat çok düşükse tek ölçümle dışlama yapılabilir.",
-  "Gözlem bölgesindeki hastaya 3. saat troponini ve eko.",
-  "Troponin yüksekliği MI demek değildir; dinamik değişim ve klinik tablo gerekir."
+  "STEMİ'de ve dirençli ağrıda troponin beklenmez; algoritma stabil, EKG'si tanısal olmayan hasta içindir.",
+  "ESC 0/1 saat (veya 0/2 saat): ilk değer ve değişimle dışla, gözle veya dahil et.",
+  "Tek ölçümle dışlama yalnız ağrı > 3 saat önce başladıysa ve değer 'çok düşük' ise.",
+  "Eşik kite özgüdür. Laboratuvarının hangi testi kullandığını bil.",
+  "Troponin yüksekliği MI demek değildir: yükselme/düşme + iskemi kanıtı gerekir."
  ],
  "sections": [
   {
@@ -26,23 +26,23 @@
      "steps": [
       {
        "kind": "start",
-       "text": "NSTE-AKS şüphesi, STEMİ yok"
+       "text": "NSTE-AKS şüphesi, stabil, STEMİ yok"
       },
       {
        "kind": "decision",
        "text": "0. saat 'çok düşük' (ve ağrı > 3 saat) ya da 0. saat 'düşük' + 1. saat değişim küçük mü?",
-       "yes": "Dışla (rule-out): ayaktan değerlendirme",
+       "yes": "Dışla: klinik + HEART ile taburculuğu değerlendir",
        "no": "Devam"
       },
       {
        "kind": "decision",
        "text": "0. saat 'yüksek' ya da 1. saat değişim büyük mü?",
-       "yes": "Dahil et (rule-in): NSTEMİ yönetimi",
+       "yes": "Dahil et: NSTEMİ yönetimi",
        "no": "Gözlem bölgesi"
       },
       {
        "kind": "end",
-       "text": "Gözlem: 3. saat troponin, eko, klinik yeniden değerlendirme"
+       "text": "Gözlem: 3. saat troponin, tekrar EKG, eko"
       }
      ],
      "refs": [
@@ -102,7 +102,57 @@
     {
      "type": "callout",
      "kind": "warning",
-     "text": "Tablodaki eşikler ESC 2023 kılavuzundan özetlendi [T]; kendi laboratuvarının kitiyle ve kılavuz tablosuyla karşılaştırmadan kullanma."
+     "text": "Eşikler ESC 2023'ten özetlendi [T]. Kendi laboratuvarının kiti ve kılavuz tablosuyla karşılaştırmadan kullanma."
+    },
+    {
+     "type": "p",
+     "text": "ACC/AHA 2025: yüksek duyarlı testte tekrar 1-2 saat, konvansiyonel testte 3-6 saat sonra.",
+     "refs": [
+      "acc25acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zaman",
+   "title": "Troponinin saati",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ağrıdan sonra",
+      "Ne beklenir?"
+     ],
+     "rows": [
+      [
+       "İlk 2-3 saat",
+       "Henüz yükselmemiş olabilir. Tek negatif değer dışlamaz"
+      ],
+      [
+       "3-6 saat",
+       "Çoğu MI'da belirgin yükselme"
+      ],
+      [
+       "12-24 saat",
+       "Tepe. Değişim az görünebilir"
+      ],
+      [
+       "7-10 gün",
+       "Yüksek kalabilir; geç başvuran hastada düz seyir MI'yı dışlamaz"
+      ]
+     ],
+     "refs": [
+      "utdtrop",
+      "utdmi"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Geç başvuran MI hastalarının yaklaşık dörtte birinde iki ölçüm arasında anlamlı fark görülmez. Klinik ve EKG uyuyorsa 'delta yok' diye vazgeçme.",
+     "refs": [
+      "utdmi"
+     ]
     }
    ]
   },
@@ -174,6 +224,49 @@
    ]
   },
   {
+   "key": "yuksek",
+   "title": "Yüksek çıktı: MI mı?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Yüksek troponini okuma",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Troponin > cinsiyete özgü 99. persentil"
+      },
+      {
+       "kind": "decision",
+       "text": "Seri ölçümde yükselme veya düşme var mı?",
+       "yes": "Akut hasar",
+       "no": "Kronik hasar: böbrek yetmezliği, KY, yapısal kalp hastalığı"
+      },
+      {
+       "kind": "decision",
+       "text": "İskemi kanıtı var mı? (ağrı, yeni ST-T, yeni Q, yeni duvar hareket bozukluğu, anjiyoda trombüs)",
+       "yes": "MI",
+       "no": "Akut miyokard hasarı: miyokardit, PE, sepsis, inme, kontüzyon"
+      },
+      {
+       "kind": "decision",
+       "text": "Akut koroner patoloji mi?",
+       "yes": "Primer MI: AKS yönetimi",
+       "no": "Sekonder MI: nedeni düzelt"
+      },
+      {
+       "kind": "end",
+       "text": "İşlemden sonraki 30 gün içindeyse işlemle ilişkili MI: kardiyoloji"
+      }
+     ],
+     "refs": [
+      "udmi5",
+      "utdmi"
+     ]
+    }
+   ]
+  },
+  {
    "key": "enteresan",
    "title": "Bu bilgi enteresan",
    "minutes": 1,
@@ -181,7 +274,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Yüksek duyarlı testlerle sağlıklı insanların çoğunda ölçülebilir troponin bulunur. 'Normal' değer artık sıfır değil, 99. persentilin altıdır ve bu sınır kadın ve erkekte farklıdır."
+     "text": "Yüksek duyarlı testlerle sağlıklı insanların çoğunda ölçülebilir troponin bulunur. 'Normal' artık sıfır değil, 99. persentilin altıdır ve bu sınır kadında daha düşüktür."
     },
     {
      "type": "callout",
@@ -202,7 +295,7 @@
       "Kit = eşik. Laboratuvarına sor.",
       "Elecsys hs-TnT: < 5 çok düşük; < 12 + Δ < 3 dışla; ≥ 52 veya Δ ≥ 5 dahil et.",
       "Ağrı < 3 saat ise tek ölçümle dışlama yok.",
-      "Gözlem bölgesi = 3. saat + eko."
+      "Gözlem bölgesi = 3. saat + EKG + eko."
      ]
     }
    ]
@@ -216,9 +309,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "MI tanısı: 99. persentil üstünde troponin + yükselme/düşme + iskemi kanıtı (4. evrensel tanım).",
+      "MI tanısı: 99. persentil üstünde troponin + yükselme/düşme + iskemi kanıtı.",
       "Miyokard hasarı ≠ MI: iskemi kanıtı yoksa hasar denir.",
-      "0/1 saat algoritmasının negatif prediktif değeri > %99."
+      "0/1 saat algoritmasının negatif prediktif değeri > %99.",
+      "5. Evrensel Tanım (2026) MI'yı primer, sekonder ve işlemle ilişkili diye ayırır; eski sorularda tip 1-5 geçer."
      ]
     }
    ]
@@ -232,8 +326,8 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Algoritma STEMİ, ağrısı süren veya instabil hastada kullanılmaz.",
-      "1. saat örneğini zamanında al: 45-75 dakika aralığı kabul edilir [T]; geç alınan örnek yorumu bozar.",
+      "Algoritma STEMİ'de, ağrısı süren veya instabil hastada kullanılmaz.",
+      "Örneklerin alınış saatini yaz; 1. saat örneği geç alındıysa 0/1 değil 0/2 eşiğini kullan.",
       "Dışlanan hastanın ağrısı kardiyak gibi duruyorsa ayaktan BT koroner anjiyo veya stres testi planla."
      ]
     }
@@ -249,7 +343,23 @@
      "title": "Kurgu vaka",
      "text": "Hemodiyaliz hastası 66 yaşında erkek, 4 saattir göğüs baskısı. Architect hs-TnI 0. saat 38 ng/L, 1. saat 41 ng/L. EKG'de yeni değişiklik yok.",
      "question": "Nasıl yorumlarsın?",
-     "answer": "Dışlama ve dahil etme ölçütleri yok: gözlem bölgesi. Bazal yükseklik böbrek yetmezliğine bağlı olabilir. 3. saat troponin, eko ve klinik yeniden değerlendirme; dinamik artış olursa NSTEMİ."
+     "answer": "Dışlama ve dahil etme ölçütü yok: gözlem bölgesi. Bazal yükseklik böbrek yetmezliğine bağlı olabilir. 3. saat troponin, eko, tekrar EKG; dinamik artış olursa NSTEMİ."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "4. Evrensel Tanım (2018): MI tip 1, 2, 3, 4a-c, 5.",
+     "new": "5. Evrensel Tanım (2026): primer, sekonder ve işlemle ilişkili (≤ 30 gün) MI. Troponin eşiği cinsiyete özgü 99. persentil.",
+     "refs": [
+      "udmi5"
+     ]
     }
    ]
   }
@@ -266,24 +376,44 @@
    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
   },
   {
-   "id": "fourthudmi",
-   "title": "Fourth Universal Definition of Myocardial Infarction (2018)",
-   "authors": "Thygesen K, et al.",
-   "journal": "Eur Heart J. 2019;40(3):237-269",
-   "year": 2018,
-   "type": "consensus",
+   "id": "acc25acs",
+   "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+   "authors": "Rao SV, et al.",
+   "journal": "J Am Coll Cardiol. 2025;85(22):2135-2237",
+   "year": 2025,
+   "type": "guideline",
    "license": "free-copyright",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30165617/"
+   "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
   },
   {
-   "id": "utd",
+   "id": "udmi5",
+   "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+   "authors": "Mills NL, Newby LK, Zaman S, et al.",
+   "journal": "Glob Heart. 2026;21(1):64 (Eur Heart J, Circulation ve JACC'de eş zamanlı)",
+   "year": 2026,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.5334/gh.1578"
+  },
+  {
+   "id": "utdtrop",
    "title": "UpToDate: Troponin testing: Clinical use",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=high%20sensitivity%20troponin"
+   "url": "https://www.uptodate.com/contents/search?search=troponin%20testing%20clinical%20use"
+  },
+  {
+   "id": "utdmi",
+   "title": "UpToDate: Diagnosis of acute myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=diagnosis%20of%20acute%20myocardial%20infarction"
   }
  ]
 }

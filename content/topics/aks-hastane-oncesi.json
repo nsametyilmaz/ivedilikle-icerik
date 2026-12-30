@@ -1,0 +1,573 @@
+{
+ "id": "aks-hastane-oncesi",
+ "title": "AKS: hastane öncesi yönetim ve sevk",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-30",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ACC/AHA 2025 AKS + ESC 2023 AKS",
+ "summary": [
+  "Sahada 12 derivasyonlu EKG ≤ 10 dakikada çekilir, merkeze iletilir. Kateter ekibi hasta yoldayken aktive edilir.",
+  "STEMİ hastası doğrudan PKG merkezine gider; en yakın acil atlanabilir, PKG merkezinde de acil servis atlanıp salona girilir.",
+  "Tanıdan tel geçişine 120 dakikayı aşacaksa ve kontrendikasyon yoksa litik sahada ya da ilk hastanede verilir, hasta beklemeden PKG merkezine yola çıkar.",
+  "Aspirin herkese (kontrendikasyon yoksa). O2 yalnız SpO2 < %90. Nitrattan önce kan basıncı, V4R ve PDE-5 sorusu.",
+  "Yolda ölüm nedeni VF'dir: defibrilatör pedleri hastanın üzerinde, damar yolu açık."
+ ],
+ "sections": [
+  {
+   "key": "zaman",
+   "title": "Saatler",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/aks-zaman-cizelgesi.svg",
+     "title": "STEMİ zaman hedefleri",
+     "caption": "İlk tıbbi temas (İTT) saati başlatır. İki yolun da ilk adımı 10 dakikada EKG'dir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Aralık",
+      "Hedef"
+     ],
+     "rows": [
+      [
+       "İTT'den EKG'ye",
+       "≤ 10 dk"
+      ],
+      [
+       "Tanıdan tel geçişine, hasta PKG merkezinde",
+       "≤ 60 dk (ESC)"
+      ],
+      [
+       "Tanıdan tel geçişine, hasta sevkle gelecek",
+       "≤ 90 dk (ESC). ACC/AHA: İTT'den cihaza ≤ 120 dk"
+      ],
+      [
+       "PKG'yi seçmek için en uzun beklenen süre",
+       "120 dk"
+      ],
+      [
+       "Tanıdan litik bolusuna",
+       "≤ 10 dk (ESC), en geç ≤ 30 dk (ACC/AHA)"
+      ],
+      [
+       "PKG yapamayan hastanede kalış (kapıdan kapıya)",
+       "≤ 30 dk"
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Gecikmenin ilk parçası hastanın kendisidir. Kadınlar ve yaşlılar daha geç başvuruyor; 'ne zaman başladı?' sorusunun yanıtını saat olarak yaz.",
+     "refs": [
+      "utdreperf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sahada",
+   "title": "Sahada ilk 10 dakika",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ABC, monitör, defibrilatör pedleri. Arrest olursa şok saniyeler içinde verilmeli.",
+      "12 derivasyonlu EKG. İnferior yükselmede V4R, V1-V3 çökmesinde V7-V9 ekle.",
+      "Damar yolu: tercihen sol kol. Sağ radiyal bölge anjiyo için boş kalsın.",
+      "Aspirin 162-325 mg çiğnet (ESC: 150-300 mg). Diseksiyon veya aktif kanama şüphesinde verme.",
+      "Kısa öykü: başlangıç saati, kanama ve inme öyküsü, antikoagülan, alerji, PDE-5 inhibitörü.",
+      "EKG'yi ilet, telefonla konuş, 'STEMİ' de. Fotoğraf da yeter; iletim kararı geciktirmesin.",
+      "Tanı kesin değilse yolda 10-15 dakikada bir EKG tekrarla. Geçici ST yükselmesi kaybolsa bile ilk kaydı sakla ve teslim et."
+     ],
+     "ordered": true,
+     "refs": [
+      "acc25acs",
+      "utdstemi",
+      "utdpre"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Otomatik EKG yorumuna güvenip bırakma. 'Normal' yazan kayıtta de Winter, posterior MI veya hiperakut T olabilir. Taşikardi, LBBB ve titreşim de yanlış STEMİ uyarısı üretir.",
+     "refs": [
+      "omirev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "Yolda ne verilir, ne verilmez?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Ver",
+      "Verme / dikkat"
+     ],
+     "rows": [
+      [
+       "Aspirin",
+       "162-325 mg çiğnet, enterik kaplı olmayan",
+       "Diseksiyon, aktif kanama, gerçek alerji"
+      ],
+      [
+       "Nitrogliserin",
+       "Ağrı, hipertansiyon, akciğer ödemi: 0,3-0,4 mg dil altı, 5 dk arayla en çok 3",
+       "SKB < 90, sağ ventrikül MI, ağır AD, HOKM, belirgin bradi/taşikardi, PDE-5 (24 sa; tadalafil 48 sa)"
+      ],
+      [
+       "O2",
+       "SpO2 < %90",
+       "Satürasyonu iyi hastada yararı yok"
+      ],
+      [
+       "Opioid",
+       "Dirençli ağrı: morfin 2-4 mg IV, 5-15 dk'da titre",
+       "Hipotansiyon; oral P2Y12 emilimini geciktirir"
+      ],
+      [
+       "UFH",
+       "Primer PKG'ye giden hastada 70-100 Ü/kg IV, kurum protokolü varsa",
+       "Sevki geciktirme; litik verilecekse doz farklı"
+      ],
+      [
+       "P2Y12",
+       "Tanı kesin ve kardiyolojiyle ortak protokol varsa",
+       "Tanı belirsizse, diseksiyon veya acil cerrahi olasıysa bekle"
+      ],
+      [
+       "NSAİİ",
+       "Yeri yok",
+       "MI'da kaçın"
+      ],
+      [
+       "Profilaktik antiaritmik",
+       "Yeri yok",
+       "Yalnız ortaya çıkan aritmi tedavi edilir"
+      ]
+     ],
+     "refs": [
+      "acc25acs",
+      "esc23acs",
+      "utded",
+      "deto2x"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Sahada heparin: kanıt ne diyor?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "HEPARIN-STEMI'de (2026) ilk temasta 70-100 Ü/kg UFH alanların %43'ünde, anjiyoda alanların %27'sinde damar işlem başlamadan akıma açılmıştı (TIMI 2-3). Kanama artmadı.",
+       "refs": [
+        "hepstemi"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Hastane öncesi UFH meta-analizinde ölümdeki azalma istatistiksel anlamlılığa ulaşmadı. Yani damarı daha erken açıyor, hayat kurtardığı henüz gösterilmedi.",
+       "refs": [
+        "ufhmeta"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    },
+    {
+     "type": "fold",
+     "title": "Nitrat ve inferior MI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "2023 meta-analizinde sağ ventrikül MI'da nitratla istenmeyen olay artışı kesin gösterilemedi (göreli risk 1,31; güven aralığı 0,81-2,12). Çalışmalar küçük, kılavuzlar hâlâ kaçınmayı öneriyor.",
+       "refs": [
+        "nitratrv"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Pratik kural: inferior MI'da V4R görmeden nitrat verme. Nitrat zaten yaşamı uzatmaz, yalnız ağrıyı azaltır.",
+       "refs": [
+        "acc25acs"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle."
+    }
+   ]
+  },
+  {
+   "key": "nereye",
+   "title": "Nereye götürmeli?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Sahada STEMİ: hedef hastane",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "EKG'de STEMİ veya eşdeğeri"
+      },
+      {
+       "kind": "decision",
+       "text": "Arrest sonrası, şok veya dirençli aritmi mi?",
+       "yes": "En uygun PKG merkezi (tercihen şok ekibi olan); hava yolu güvensizse en yakın acilde kısa duruş",
+       "no": "Devam"
+      },
+      {
+       "kind": "decision",
+       "text": "Tel geçişi tanıdan ≤ 120 dk içinde mümkün mü?",
+       "yes": "Doğrudan PKG merkezi, ön bildirim, acili atla",
+       "no": "Kontrendikasyon listesi"
+      },
+      {
+       "kind": "decision",
+       "text": "Kesin kontrendikasyon var mı?",
+       "yes": "Süre uzasa da PKG merkezi",
+       "no": "Litik: sahada (eğitimli ekip) veya en yakın hastanede"
+      },
+      {
+       "kind": "end",
+       "text": "Litik alan herkes beklemeden PKG merkezine gider"
+      }
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs",
+      "utdpre"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "120 dakikayı hesaplarken yalnız yol süresini değil, araç bekleme, yükleme, salonun hazırlanması ve damar girişini de say.",
+     "refs": [
+      "utdreperf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "litik",
+   "title": "Hastane öncesi litik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Koşullar: eğitimli ekip, 12 derivasyonlu EKG'yi okuyacak hekim (yerinde ya da uzaktan), yazılı kontrol listesi, monitör ve defibrilatör.",
+      "En çok yarar: semptomun ilk 2-3 saati ve PKG'ye uzun yol.",
+      "Bolus kolaylığı nedeniyle tenekteplaz tercih edilir. Yanında aspirin, klopidogrel ve enoksaparin ya da UFH.",
+      "Doz, kontrendikasyon tablosu ve izlem için STEMİ konusuna bak."
+     ],
+     "refs": [
+      "utdpre",
+      "esc23acs"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Litik öncesi 10 soru",
+     "text": "Hepsi 'hayır' ise ver. 'Evet' varsa kesin ve göreceli kontrendikasyon tablosuna bak.",
+     "items": [
+      "Daha önce beyin kanaması?",
+      "Son 6 ayda inme veya TİA?",
+      "Beyin tümörü, anevrizma, AVM?",
+      "Son 3 ayda ciddi kafa veya yüz travması?",
+      "Son 1 ayda büyük ameliyat veya travma?",
+      "Aktif kanama, son 1 ayda GİS kanaması, kanama hastalığı?",
+      "Kan sulandırıcı kullanıyor mu?",
+      "Kan basıncı > 180/110 mmHg?",
+      "Diseksiyon düşündüren ağrı, nabız veya KB farkı?",
+      "Gebelik ya da 10 dakikayı aşan KPR?"
+     ],
+     "refs": [
+      "utdlitik",
+      "esc23acs"
+     ],
+     "tone": "turuncu"
+    }
+   ]
+  },
+  {
+   "key": "sevk",
+   "title": "Sevk ve teslim",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Teslimde söyle",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "Kim, ne",
+       "61 yaş, erkek, inferior STEMİ, V4R pozitif"
+      ],
+      [
+       "Saatler",
+       "Ağrı 09.10, İTT 09.42, EKG 09.48"
+      ],
+      [
+       "Durum",
+       "KB 96/60, nabız 58, SpO2 %96, Killip I"
+      ],
+      [
+       "Verilenler",
+       "Aspirin 300 mg 09.50, UFH 5000 Ü 09.55 (doz ve saat)"
+      ],
+      [
+       "Riskler",
+       "Apiksaban kullanıyor, son doz dün 21.00; kontrast alerjisi yok"
+      ],
+      [
+       "Yanında",
+       "Bütün EKG'ler, kimlik, yakınının telefonu"
+      ]
+     ],
+     "refs": [
+      "utdstemi"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Sevk ekibinde defibrilasyon, hava yolu ve transkutan pil yapabilecek biri olsun.",
+      "Kabul için yatak veya troponin sonucu bekletme. STEMİ kabulü tek telefonla olmalı.",
+      "İnfüzyonları azalt: hayati olmayan pompa, araçta zaman kaybı ve hata kaynağıdır."
+     ],
+     "refs": [
+      "acc25acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ER-TIMI 19 çalışmasında litiğin sahada başlanması, ilk temastan ilaca kadar geçen süreyi 63 dakikadan 31 dakikaya indirdi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "PULSE-MI çalışmasında ambulansta verilen yüksek doz steroid infarkt alanını küçültmedi. Sahada verilecek 'mucize ilaç' hâlâ zaman."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "EKG 10, litik 10, kapıdan kapıya 30, PKG 120.",
+      "Ekibi hasta yoldayken aktive et.",
+      "Ped takılı, sol koldan damar yolu.",
+      "Nitrattan önce: KB, V4R, PDE-5."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "PKG'ye beklenen gecikme > 120 dakika ise fibrinolitik.",
+      "Litik verilen hasta başarılı görünse de PKG merkezine sevk edilir.",
+      "STEMİ'de O2 endikasyonu SpO2 < %90.",
+      "AKS'de hastane öncesi ölümlerin başlıca nedeni ventriküler fibrilasyondur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Saati EKG kâğıdına kalemle yaz: ağrı başlangıcı, İTT, EKG, tanı. Bütün kararlar bu dört sayıya dayanır.",
+      "Kateter salonunu 'olası STEMİ' için aramaktan çekinme. Bir miktar gereksiz aktivasyon, kaçırılan tıkanmadan iyidir.",
+      "Bulunduğun bölgede PKG merkezine gerçek süreyi (gündüz, gece, kış) önceden ölç ve panoya as."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "İlçe hastanesi. 57 yaşında kadın, 50 dakikadır göğüs ağrısı. EKG'de V1-V4 ST yükselmesi. En yakın PKG merkezi 130 km, ambulans 15 dakikada hazır, yol 95 dakika. Kontrendikasyon yok, 70 kg.",
+     "question": "PKG mi, litik mi?",
+     "answer": "15 + 95 dakika yol, üstüne salon hazırlığı ve damar girişi eklenince 120 dakika aşılır. Tanıdan sonra 10 dakika içinde tenekteplaz 40 mg, aspirin, klopidogrel 300 mg, enoksaparin 30 mg IV + 70 mg SC ver. Hemen yola çıkar; 60-90. dakika EKG'si yolda ya da varışta çekilir."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "Ambulansta 66 yaşında erkek, DII-DIII-aVF'de ST yükselmesi, KB 104/62. Ekip dil altı nitrat vermek üzere.",
+     "question": "Ne yaparsın?",
+     "answer": "Dur. V4R çek, PDE-5 inhibitörü sor. V4R'de ≥ 0,5 mm yükselme varsa nitrat verme, damar yolunu aç, 250 mL sıvıyı hazırla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc23acs",
+   "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+   "authors": "Byrne RA, et al.",
+   "journal": "Eur Heart J. 2023;44(38):3720-3826",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+  },
+  {
+   "id": "acc25acs",
+   "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+   "authors": "Rao SV, et al.",
+   "journal": "J Am Coll Cardiol. 2025;85(22):2135-2237",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+  },
+  {
+   "id": "hepstemi",
+   "title": "HEPARIN-STEMI: ilk tıbbi temasta UFH",
+   "authors": "Fister M, et al.",
+   "journal": "Circulation. 2026;153(20):1526-1534",
+   "year": 2026,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1161/CIRCULATIONAHA.126.079839"
+  },
+  {
+   "id": "ufhmeta",
+   "title": "STEMI'de hastane öncesi UFH: meta-analiz",
+   "authors": "Wu YJ, et al.",
+   "journal": "Eur J Emerg Med. 2027;34(1):21-31",
+   "year": 2027,
+   "type": "meta-analysis",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1097/MEJ.0000000000001371"
+  },
+  {
+   "id": "nitratrv",
+   "title": "Sağ ventrikül MI'da nitratlar: sistematik derleme ve meta-analiz",
+   "authors": "Wilkinson-Stokes M, et al.",
+   "journal": "Emerg Med J. 2023;40(2):108-113",
+   "year": 2023,
+   "type": "meta-analysis",
+   "license": "paid",
+   "url": "https://doi.org/10.1136/emermed-2021-212294"
+  },
+  {
+   "id": "deto2x",
+   "title": "Oxygen Therapy in Suspected Acute Myocardial Infarction (DETO2X-AMI)",
+   "authors": "Hofmann R, et al.",
+   "journal": "N Engl J Med. 2017;377:1240-1249",
+   "year": 2017,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28844200/"
+  },
+  {
+   "id": "omirev",
+   "title": "Akut koroner tıkanmanın EKG bulguları: derleme",
+   "authors": "Ricci F, et al.",
+   "journal": "Ann Emerg Med. 2025;85(4):330-340",
+   "year": 2025,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.annemergmed.2024.11.019"
+  },
+  {
+   "id": "utdpre",
+   "title": "UpToDate: Prehospital fibrinolysis for STEMI",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=prehospital%20fibrinolysis%20STEMI"
+  },
+  {
+   "id": "utdreperf",
+   "title": "UpToDate: Acute STEMI: Selecting a reperfusion strategy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=STEMI%20selecting%20a%20reperfusion%20strategy"
+  },
+  {
+   "id": "utdstemi",
+   "title": "UpToDate: Overview of the acute management of ST-elevation myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ST%20elevation%20myocardial%20infarction%20acute%20management"
+  },
+  {
+   "id": "utdlitik",
+   "title": "UpToDate: Acute STEMI: The use of fibrinolytic therapy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=STEMI%20fibrinolytic%20therapy"
+  },
+  {
+   "id": "utded",
+   "title": "UpToDate: Initial evaluation and management of suspected acute coronary syndrome in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=suspected%20acute%20coronary%20syndrome%20emergency%20department"
+  }
+ ]
+}

@@ -60,3 +60,10 @@ travmada-goz-yaralanmasi
 savas-ve-kisitli-ortamda-travma
 # 13 Ara 2026: TUKMOS müfredatı v2.4; 30 Ara 2026: revize edildi
 tukmos-girisimsel-yeterlilikler
+# 30 Ara 2026: akut koroner sendrom (17 UpToDate makalesi)
+gogus-agrisi-yaklasimi
+aks-hastane-oncesi
+stemi
+nste-aks
+hs-troponin-algoritmalari
+ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa

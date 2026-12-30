@@ -2,19 +2,56 @@
  "id": "nste-aks",
  "title": "NSTE-AKS",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-30",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
  "mainGuideline": "ESC 2023 AKS + ACC/AHA 2025 AKS",
  "summary": [
-  "NSTEMİ: troponin yükselmesi + iskemi bulgusu, ST yükselmesi yok. Kararsız angina: troponin normal.",
-  "Risk sınıfına göre invaziv strateji: çok yüksek risk hemen (< 2 saat), yüksek risk erken (< 24 saat), diğerleri seçici.",
-  "Aspirin herkese; erken (< 24 saat) anjiyo planlanıyorsa rutin P2Y12 ön yüklemesi önerilmez (ESC 2023).",
-  "Antikoagülan: anjiyo bekleniyorsa UFH veya enoksaparin; konservatif yolda fondaparinuks.",
-  "Yüksek yoğunluklu statin hemen."
+  "NSTEMİ: troponin yükselmesi + iskemi, kalıcı ST yükselmesi yok. Kararsız angina: troponin normal.",
+  "Acildeki asıl iş, içinde tıkalı damar olan hastayı bulmak: NSTEMİ'lerin yaklaşık dörtte biri ile üçte birinde damar tam tıkalıdır.",
+  "Dirençli ağrı, şok, akut kalp yetmezliği, ölümcül aritmi veya dinamik ST değişikliği: < 2 saatte anjiyo. Troponin bekleme.",
+  "Aspirin + antikoagülan. Erken (< 24 saat) anjiyo planlıysa P2Y12 rutin olarak acilde yüklenmez.",
+  "Fibrinolitik verilmez."
  ],
  "sections": [
+  {
+   "key": "tikanma",
+   "title": "Önce tıkanmayı ara",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "'NSTEMİ' demek 'acil değil' demek değildir. Her seferinde sor: bu damar şu an tıkalı mı?"
+    },
+    {
+     "type": "list",
+     "items": [
+      "V1-V3'te ST çökmesi varsa V7-V9 çek: posterior STEMİ olabilir.",
+      "de Winter, hiperakut T, LBBB/pilde Sgarbossa ara.",
+      "aVR'de yükselme + ≥ 6 derivasyonda çökme: sol ana, çok damar veya yaygın iskemi (anemi, şok, hipoksi).",
+      "Nitratla geçmeyen ağrı, EKG tanısal olmasa da çok yüksek risktir. Ağrıyı morfinle susturup bekletme.",
+      "İlk EKG tanısal değilse 15-30 dakikada bir tekrar, dirençli şüphede 5-10 dakikada bir.",
+      "POCUS: yeni duvar hareket bozukluğu şüpheyi artırır, normal eko dışlamaz."
+     ],
+     "refs": [
+      "omirev",
+      "esc23acs",
+      "utded",
+      "utdekg"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/aks-stemi-esdegerleri.svg",
+     "title": "Gözden kaçan paternler",
+     "caption": "ST yükselmeden gelen tıkanmalar. Wellens'te damar o an açıktır ama kritik darlık vardır.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
   {
    "key": "risk",
    "title": "Risk ve zamanlama",
@@ -24,78 +61,24 @@
      "type": "table",
      "headers": [
       "Risk",
-      "Ölçütler ve zamanlama (ESC 2023)"
+      "Ölçüt",
+      "Anjiyo"
      ],
      "rows": [
       [
-       "Çok yüksek",
-       "Hemodinamik instabilite veya kardiyojenik şok, tedaviye dirençli ağrı, yaşamı tehdit eden aritmi, mekanik komplikasyon, akut kalp yetmezliği, tekrarlayan dinamik ST-T değişikliği (özellikle aralıklı ST yükselmesi). **Hemen (< 2 saat) anjiyo.**"
+       "**Çok yüksek**",
+       "Şok veya hemodinamik instabilite, dirençli ya da tekrarlayan ağrı, akut kalp yetmezliği, ölümcül aritmi/arrest, mekanik komplikasyon, tekrarlayan dinamik ST değişikliği",
+       "**< 2 saat.** Kardiyolojiyi şimdi ara, PKG merkezi değilse STEMİ gibi sevk et"
       ],
       [
-       "Yüksek",
-       "Kesin NSTEMİ tanısı, dinamik ST-T değişiklikleri, ROSC sonrası şok olmayan hasta, GRACE > 140. **Erken (< 24 saat) anjiyo.**"
+       "**Yüksek**",
+       "Kesin NSTEMİ, dinamik ST-T değişikliği, geçici ST yükselmesi, GRACE > 140",
+       "**< 24 saat**"
       ],
       [
-       "Düşük",
-       "Yukarıdakilerin hiçbiri yok. **Seçici invaziv strateji** (önce non-invaziv test)."
-      ]
-     ],
-     "refs": [
-      "esc23acs"
-     ]
-    },
-    {
-     "type": "p",
-     "text": "ACC/AHA 2025: yüksek riskli NSTE-AKS'de 24 saat içinde invaziv strateji makul; çok yüksek riskte acil.",
-     "refs": [
-      "acc25acs"
-     ]
-    }
-   ]
-  },
-  {
-   "key": "tedavi",
-   "title": "Tedavi",
-   "minutes": 3,
-   "blocks": [
-    {
-     "type": "table",
-     "headers": [
-      "İlaç",
-      "Doz"
-     ],
-     "rows": [
-      [
-       "Aspirin",
-       "150-300 mg ağızdan yükleme, 75-100 mg/gün."
-      ],
-      [
-       "P2Y12",
-       "Anjiyo < 24 saatte yapılacaksa yükleme anjiyoda (ESC). Anjiyo gecikecekse tikagrelor 180 mg veya klopidogrel 300-600 mg düşün. Prasugrel yalnız anatomisi bilinen ve PKG yapılacak hastada."
-      ],
-      [
-       "Fondaparinuks",
-       "2,5 mg SC günde bir (konservatif yol; PKG'de ek UFH bolus gerekir). CrCl < 20 mL/dk'da verme."
-      ],
-      [
-       "Enoksaparin",
-       "1 mg/kg SC 12 saatte bir (CrCl < 30: günde bir)."
-      ],
-      [
-       "UFH",
-       "60-70 Ü/kg IV bolus (en fazla 5000 Ü) + 12-15 Ü/kg/saat (en fazla 1000 Ü/saat), aPTT 1,5-2,5 kat [T]."
-      ],
-      [
-       "Nitrat",
-       "Dil altı 0,4 mg, 5 dk arayla 3 kez; süren ağrı, hipertansiyon veya kalp yetmezliğinde IV."
-      ],
-      [
-       "Beta-bloker",
-       "Kalp yetmezliği ve şok bulgusu yoksa ilk 24 saatte oral. IV beta-bloker şok riski nedeniyle rutin değil."
-      ],
-      [
-       "Statin",
-       "Atorvastatin 80 mg veya rosuvastatin 20-40 mg."
+       "**Düşük**",
+       "Hiçbiri yok",
+       "Yatış sırasında veya seçici; önce non-invaziv test"
       ]
      ],
      "refs": [
@@ -104,26 +87,143 @@
      ]
     },
     {
-     "type": "callout",
-     "kind": "warning",
-     "text": "Nitrat kontrendikasyonları: sistolik KB < 90 mmHg, sağ ventrikül infarktı, son 24 saatte sildenafil/vardenafil veya 48 saatte tadalafil."
+     "type": "p",
+     "text": "GRACE skoru yaş, kalp hızı, sistolik KB, kreatinin, Killip sınıfı, arrest, ST sapması ve troponinden hesaplanır; çevrimiçi araç gerekir. Çok yüksek risk ölçütü olan hastada skor hesaplamak zaman kaybıdır.",
+     "refs": [
+      "esc23acs"
+     ]
     }
    ]
   },
   {
-   "key": "grace",
-   "title": "GRACE ve kanama riski",
+   "key": "tedavi",
+   "title": "Acilde tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Aspirin",
+       "162-325 mg çiğnet (ESC 150-300 mg)",
+       "Herkese"
+      ],
+      [
+       "UFH",
+       "60-70 Ü/kg IV bolus (en çok 5000 Ü), 12-15 Ü/kg/saat (en çok 1000 Ü/saat) [T]",
+       "Hemen anjiyoya gidecek, böbrek yetmezliği olan hastada uygun. ACC/AHA üst sınırı 60 Ü/kg, 4000 Ü"
+      ],
+      [
+       "Enoksaparin",
+       "1 mg/kg SC 12 saatte bir (CrCl < 30: günde bir)",
+       "Erken anjiyoda seçenek"
+      ],
+      [
+       "Fondaparinuks",
+       "2,5 mg SC günde bir",
+       "Anjiyo hemen planlanmıyorsa. PKG'de ek UFH gerekir. CrCl < 20'de verme"
+      ],
+      [
+       "P2Y12",
+       "Tikagrelor 180 mg veya klopidogrel 300-600 mg",
+       "Anjiyo > 24 saat gecikecekse, kanama riski düşükse. Prasugrel anatomi bilinmeden verilmez"
+      ],
+      [
+       "Nitrat",
+       "Dil altı 0,3-0,4 mg, 5 dakika arayla 3; sonra IV",
+       "Süren ağrı, hipertansiyon, akciğer ödemi"
+      ],
+      [
+       "Beta-bloker",
+       "Oral, ilk 24 saat",
+       "Şok, KY bulgusu, bradikardi, blok yoksa"
+      ],
+      [
+       "Statin",
+       "Atorvastatin 40-80 mg veya rosuvastatin 20-40 mg",
+       "Acilde başlanabilir"
+      ]
+     ],
+     "refs": [
+      "esc23acs",
+      "acc25acs",
+      "utdnste",
+      "utded"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Nitrat verme: SKB < 90 mmHg, sağ ventrikül MI, ağır aort darlığı, HOKM, son 24 saatte sildenafil/vardenafil ya da 48 saatte tadalafil.",
+     "refs": [
+      "utded"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "DOAK kullanan hastada son doz saatini öğren; üstüne tedavi dozunda heparin eklemeden önce kardiyolojiyle konuş.",
+     "refs": [
+      "esc23acs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sekonder",
+   "title": "Troponin yüksek ama AKS mi?",
    "minutes": 2,
    "blocks": [
     {
      "type": "p",
-     "text": "GRACE skoru yaş, kalp hızı, sistolik KB, kreatinin, Killip sınıfı, arrest, ST sapması ve troponinden hesaplanır; > 140 yüksek risk. Tam hesaplama için çevrimiçi araç gerekir; uygulamada basit sürüm yok."
+     "text": "2026 evrensel tanımı 'tip 1, tip 2' yerine nedene göre konuşuyor. Acil için pratik karşılığı: heparin mi, altta yatan neden mi?",
+     "refs": [
+      "udmi5"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Primer MI",
+      "Sekonder MI",
+      "Akut miyokard hasarı"
+     ],
+     "rows": [
+      [
+       "Mekanizma",
+       "Plak, tromboz, SCAD, emboli, spazm",
+       "Başka bir akut hastalıkta arz-talep dengesizliği",
+       "İskemi kanıtı yok"
+      ],
+      [
+       "Örnek",
+       "Göğüs ağrısı, dinamik ST",
+       "Kanama, sepsis, hızlı AF, hipoksi, ağır hipertansiyon + iskemi",
+       "Miyokardit, PE, KY, sepsis, böbrek yetmezliği"
+      ],
+      [
+       "Acilde öncelik",
+       "Antitrombotik + anjiyo",
+       "Nedeni düzelt: kan, O2, hız, sıvı",
+       "Nedeni ara"
+      ]
+     ],
+     "refs": [
+      "udmi5",
+      "utdmi"
+     ]
     },
     {
      "type": "p",
-     "text": "Kanama riski için ARC-HBR ölçütleri kullanılır: ileri yaş, antikoagülan kullanımı, ağır böbrek yetmezliği, anemi, trombositopeni, yakın zamanda kanama veya inme.",
+     "text": "Sekonder MI denebilmesi için dengesizliğin altında tıkayıcı koroner hastalık ya da yeni duvar hareket bozukluğu gösterilmelidir. Acilde bu çoğu kez kesinleşmez; olası tanı olarak yaz.",
      "refs": [
-      "esc23acs"
+      "udmi5",
+      "utdmi"
      ]
     }
    ]
@@ -136,12 +236,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "ESC 2023, NSTE-AKS'de rutin P2Y12 ön yüklemesini bıraktı: ACCOAST ve DUBIUS çalışmaları ön yüklemenin iskemik yararını göstermedi, ama kanamayı artırdı. Anatomi bilinmeden yüklenen ilaç, acil bypass gereken hastada ameliyatı geciktirebilir."
+     "text": "ESC 2023 rutin P2Y12 ön yüklemesini bıraktı. ACCOAST'ta ön yükleme iskemik olayı azaltmadı, kanamayı artırdı. Anatomi bilinmeden yüklenen ilaç, acil bypass gereken hastada ameliyatı da geciktirir."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Troponin pozitif hastaların bir kısmı tip 2 MI'dır (anemi, taşiaritmi, sepsis gibi arz-talep dengesizliği). Bu hastalarda antitrombotik değil, altta yatan neden tedavi edilir."
+     "text": "NSTEMİ hastalarının %41'inde ilk EKG'de ne ST çökmesi ne T negatifliği vardır."
     }
    ]
   },
@@ -155,9 +255,9 @@
      "kind": "reminder",
      "items": [
       "Çok yüksek risk < 2 saat, yüksek risk < 24 saat.",
-      "GRACE > 140 = yüksek risk.",
-      "Fondaparinuks 2,5 mg SC, konservatif yolda.",
-      "PDE-5 inhibitörü + nitrat = derin hipotansiyon."
+      "V1-V3 çökmesi = V7-V9 çek.",
+      "Litik yok. Acele P2Y12 yok.",
+      "Dirençli ağrı = kardiyolojiyi şimdi ara."
      ]
     }
    ]
@@ -172,9 +272,10 @@
      "kind": "exam",
      "items": [
       "Kararsız angina ile NSTEMİ arasındaki fark troponindir.",
-      "Tip 1 MI: plak rüptürü; tip 2 MI: arz-talep dengesizliği.",
-      "Fondaparinuks ile PKG sırasında kateter trombozu riski: ek UFH bolusu gerekir.",
-      "NSTE-AKS'de fibrinolitik yararsız ve zararlıdır."
+      "Fondaparinuks ile PKG'de kateter trombozu riski: ek UFH gerekir.",
+      "NSTE-AKS'de fibrinolitik yararsız ve zararlıdır.",
+      "Wellens: ağrısızken V2-V3'te bifazik veya derin negatif T; efor testi kontrendike.",
+      "GRACE > 140 = yüksek risk."
      ]
     }
    ]
@@ -188,9 +289,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Troponin yüksekliği + göğüs ağrısı her zaman AKS değil: miyokardit, PE, diseksiyon, sepsis ve böbrek yetmezliğini düşün.",
-      "DOAK kullanan NSTE-AKS hastasında DOAK'ı ve son doz saatini kardiyoloğa bildir; ek antikoagülan kararı buna göre verilir.",
-      "Ağrısı dirençli NSTE-AKS hastası 'çok yüksek risk'tir: beklemeden kardiyolojiyi ara."
+      "Konsültasyonda 'NSTEMİ var' yerine 'nitrata rağmen ağrısı süren, çok yüksek riskli NSTE-AKS' de. Yanıt süresi değişir.",
+      "Böbrek yetmezliğinde ya da saatler içinde anjiyo olasıysa UFH'yi enoksaparine tercih et; ikisini üst üste verme.",
+      "Anemik, taşikardik veya septik hastada heparin başlamadan önce 'bu sekonder mi?' diye sor."
      ]
     }
    ]
@@ -202,10 +303,24 @@
    "blocks": [
     {
      "type": "case",
+     "title": "Gerçek olgu: de Winter",
+     "text": "55 yaşında erkek, göğüs ağrısı. EKG'de prekordiyal derivasyonlarda yukarı eğimli ST çökmesi ve uzun, simetrik T. Klasik STEMİ ölçütü yok.",
+     "question": "NSTEMİ mi diyeceksin?",
+     "answer": "Hayır. Bu de Winter paterni, akut tıkanma kabul edilir ve kateter ekibi hemen aranır. Beklenen yer proksimal LAD'dir; bu hastada tıkalı olan ikinci diyagonal daldı. (BMC Cardiovasc Disord 2024, doi:10.1186/s12872-024-04208-z)"
+    },
+    {
+     "type": "case",
      "title": "Kurgu vaka",
-     "text": "74 yaşında kadın, 6 saattir göğüs ağrısı, EKG'de V4-V6'da 1 mm ST depresyonu, hs-troponin 0. saat 120 ng/L, 1. saat 180 ng/L. Hemodinamisi stabil, ağrısı nitratla geçmiş.",
+     "text": "74 yaşında kadın, 6 saattir göğüs ağrısı. V4-V6'da 1 mm ST çökmesi, hs-troponin 0. saat 120, 1. saat 180 ng/L. Hemodinamisi stabil, ağrısı nitratla geçmiş.",
      "question": "Risk sınıfı ve zamanlama?",
-     "answer": "Kesin NSTEMİ tanısı: yüksek risk. Erken (< 24 saat) invaziv strateji. Aspirin, antikoagülan (enoksaparin veya UFH), statin; P2Y12 yüklemesini anjiyoya bırakmak ESC 2023'e uygundur."
+     "answer": "Kesin NSTEMİ: yüksek risk, < 24 saat anjiyo. Aspirin, antikoagülan, statin. P2Y12'yi anjiyoya bırak. Ağrı geri gelirse çok yüksek riske geçer: < 2 saat."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "81 yaşında erkek, melena ve halsizlik, Hb 6,2. Hafif göğüs baskısı, V4-V6'da ST çökmesi, troponin yüksek.",
+     "question": "Heparin verir misin?",
+     "answer": "Hayır. Kanamaya bağlı sekonder MI olası. Öncelik eritrosit (MI'da daha yüksek Hb hedefi makul), PPİ, endoskopi. Antitrombotik kararı kanama durunca kardiyoloji ile."
     }
    ]
   },
@@ -214,6 +329,15 @@
    "title": "Ne değişti",
    "minutes": 1,
    "blocks": [
+    {
+     "type": "change",
+     "date": "2026",
+     "old": "Tip 1 ve tip 2 MI terimleri.",
+     "new": "5. Evrensel Tanım: primer MI (akut koroner patoloji) ve sekonder MI (başka hastalıkta arz-talep dengesizliği). Sekonder MI için tıkayıcı koroner hastalık veya yeni duvar hareket bozukluğu aranıyor.",
+     "refs": [
+      "udmi5"
+     ]
+    },
     {
      "type": "change",
      "date": "2023",
@@ -248,14 +372,74 @@
    "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
   },
   {
-   "id": "utd",
-   "title": "UpToDate: Overview of the acute management of non-ST elevation acute coronary syndromes",
+   "id": "udmi5",
+   "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+   "authors": "Mills NL, Newby LK, Zaman S, et al.",
+   "journal": "Glob Heart. 2026;21(1):64 (Eur Heart J, Circulation ve JACC'de eş zamanlı)",
+   "year": 2026,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.5334/gh.1578"
+  },
+  {
+   "id": "omirev",
+   "title": "Akut koroner tıkanmanın EKG bulguları: derleme",
+   "authors": "Ricci F, et al.",
+   "journal": "Ann Emerg Med. 2025;85(4):330-340",
+   "year": 2025,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.annemergmed.2024.11.019"
+  },
+  {
+   "id": "utdnste",
+   "title": "UpToDate: Overview of the acute management of non-ST-elevation acute coronary syndromes",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=non-ST%20elevation%20acute%20coronary%20syndrome"
+   "url": "https://www.uptodate.com/contents/search?search=non-ST%20elevation%20acute%20coronary%20syndrome%20acute%20management"
+  },
+  {
+   "id": "utded",
+   "title": "UpToDate: Initial evaluation and management of suspected acute coronary syndrome in the emergency department",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=suspected%20acute%20coronary%20syndrome%20emergency%20department"
+  },
+  {
+   "id": "utdmi",
+   "title": "UpToDate: Diagnosis of acute myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=diagnosis%20of%20acute%20myocardial%20infarction"
+  },
+  {
+   "id": "utdekg",
+   "title": "UpToDate: Electrocardiogram in the diagnosis of myocardial ischemia and infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=electrocardiogram%20myocardial%20ischemia%20infarction"
+  },
+  {
+   "id": "vdewinter",
+   "title": "de Winter paterni ve diyagonal dal tıkanması (olgu)",
+   "authors": "Ni, et al.",
+   "journal": "BMC Cardiovasc Disord. 2024;24:524",
+   "year": 2024,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1186/s12872-024-04208-z"
   }
  ]
 }

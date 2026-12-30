@@ -21,3 +21,8 @@ bt_sema.build(bt); bt_gercek.build(bt)
 # İntraserebral kanama: kontrastsız BT büyüme işaretleri -> content/images/noro
 import ich
 ich.build(noro)
+# Akut koroner sendrom şemaları -> content/images/kardiyo
+import aks
+kard = os.path.join(HERE, '..', '..', 'content', 'images', 'kardiyo')
+os.makedirs(kard, exist_ok=True)
+aks.build(kard)

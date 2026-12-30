@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 68,
+ "contentVersion": 69,
  "updatedAt": "2026-12-30",
  "chapters": [
   {
@@ -636,44 +636,60 @@
    "title": "Göğüs ağrısı yaklaşımı",
    "chapter": "kardiyovaskuler",
    "status": "draft",
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 22,
+   "summary": "İlk 10 dakikada EKG çek ve bir hekim okusun. Tek EKG yetmez: AKS şüphesi sürüyorsa 15-30 dakikada bir tekrarla.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "aks-hastane-oncesi",
+   "title": "AKS: hastane öncesi yönetim ve sevk",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "İlk 10 dakikada EKG: STEMİ ve eşdeğerlerini yakala.",
-   "kind": "topic"
+   "updatedAt": "2026-12-30",
+   "minutes": 22,
+   "summary": "Sahada 12 derivasyonlu EKG ≤ 10 dakikada çekilir, merkeze iletilir. Kateter ekibi hasta yoldayken aktive edilir.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "stemi",
    "title": "STEMİ",
    "chapter": "kardiyovaskuler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 18,
-   "summary": "Tanı: iki ardışık derivasyonda yeni ST yükselmesi (V2-V3'te erkek < 40 y ≥ 2,5 mm, ≥ 40 y ≥ 2 mm, kadın ≥ 1,5 mm; diğerlerinde ≥ 1 mm).",
-   "kind": "topic"
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 35,
+   "summary": "Tanı EKG ile konur, troponin beklenmez. Eşdeğerler (posterior MI, de Winter, Sgarbossa) de aynı aciliyettedir.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "nste-aks",
    "title": "NSTE-AKS",
    "chapter": "kardiyovaskuler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 17,
-   "summary": "NSTEMİ: troponin yükselmesi + iskemi bulgusu, ST yükselmesi yok. Kararsız angina: troponin normal.",
-   "kind": "topic"
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 19,
+   "summary": "NSTEMİ: troponin yükselmesi + iskemi, kalıcı ST yükselmesi yok. Kararsız angina: troponin normal.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "hs-troponin-algoritmalari",
    "title": "hs-troponin algoritmaları",
    "chapter": "kardiyovaskuler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "ESC 0/1 saat (veya 0/2 saat) algoritması: ilk ve 1. saat değerleriyle dışla, gözle veya dahil et.",
-   "kind": "topic"
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 18,
+   "summary": "STEMİ'de ve dirençli ağrıda troponin beklenmez; algoritma stabil, EKG'si tanısal olmayan hasta içindir.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "akut-kalp-yetmezligi",
@@ -4105,11 +4121,12 @@
    "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)",
    "chapter": "pocus-ve-goruntuleme",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 11,
-   "summary": "Asıl hedef koroner tıkanmayı (OMI) bulmaktır; klasik STEMİ ölçütleri tıkanmaların bir kısmını kaçırır.",
-   "kind": "topic"
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 25,
+   "summary": "Aradığın şey ST yükselmesi değil, tıkalı damar (OMI). Klasik STEMİ ölçütleri tıkanmaların bir kısmını kaçırır.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "rontgen-ve-bt-okuma-temelleri",
@@ -5193,6 +5210,48 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-30-ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa-v2",
+   "date": "2026-12-30",
+   "topicId": "ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa",
+   "title": "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa) güncellendi",
+   "note": "Baştan yazıldı: okuma sırası, derivasyon ve damar haritası, ST ölçümü, STEMİ'nin seyri, eşdeğerler, sağ ve arka derivasyonlar, RCA/Cx ayrımı, Sgarbossa, taklitçiler. Sekiz özgün şema."
+  },
+  {
+   "id": "2026-12-30-hs-troponin-algoritmalari-v2",
+   "date": "2026-12-30",
+   "topicId": "hs-troponin-algoritmalari",
+   "title": "hs-troponin algoritmaları güncellendi",
+   "note": "Troponinin zamanlaması, yüksek troponini okuma şeması ve 5. Evrensel MI Tanımı (2026) eklendi: tip 1-5 yerine primer, sekonder ve işlemle ilişkili MI."
+  },
+  {
+   "id": "2026-12-30-nste-aks-v2",
+   "date": "2026-12-30",
+   "topicId": "nste-aks",
+   "title": "NSTE-AKS güncellendi",
+   "note": "Acil tıp eksenine göre yeniden yazıldı: gizli tıkanmayı arama, iki saatlik ve 24 saatlik karar, acilde ilaçlar, primer ve sekonder MI ayrımı (5. Evrensel Tanım 2026), de Winter olgusu."
+  },
+  {
+   "id": "2026-12-30-stemi-v2",
+   "date": "2026-12-30",
+   "topicId": "stemi",
+   "title": "STEMİ güncellendi",
+   "note": "Acil tıp eksenine göre yeniden yazıldı: reperfüzyon kararı, salona kadar PKG yolu, litik yolu ve paket hesaplayıcısı, iki kılavuzlu kontrendikasyon tablosu, litik sonrası izlem, sağ ventrikül MI, şok, aritmi, ROSC. Dört yeni şema."
+  },
+  {
+   "id": "2026-12-30-aks-hastane-oncesi-v1",
+   "date": "2026-12-30",
+   "topicId": "aks-hastane-oncesi",
+   "title": "Yeni konu: AKS hastane öncesi yönetim ve sevk",
+   "note": "Yeni konu: sahada ilk 10 dakika, zaman hedefleri, yolda verilecek ve verilmeyecek ilaçlar, hedef hastane kararı, hastane öncesi litik soruları, sevk ve teslim."
+  },
+  {
+   "id": "2026-12-30-gogus-agrisi-yaklasimi-v2",
+   "date": "2026-12-30",
+   "topicId": "gogus-agrisi-yaklasimi",
+   "title": "Göğüs ağrısı yaklaşımı güncellendi",
+   "note": "Acil tıp eksenine göre yeniden yazıldı: ilk 10 dakika sırası, göğüs ağrısı olmadan gelen MI, kime hemen EKG kuralı, ölümcül nedenler tablosu, seçmeli HEART, taburcu öncesi kontrol, iki gerçek olgu."
+  },
   {
    "id": "2026-12-30-tukmos-girisimsel-yeterlilikler-v2",
    "date": "2026-12-30",

@@ -118,48 +118,7 @@ konu("usg-esliginde-damar-yolu", "USG eşliğinde damar yolu", CH, "Meta-analizl
  ],
  [PIV_US, UTD("Peripheral venous access in adults", "ultrasound guided peripheral IV")], notu=NOT)
 
-# ---------------------------------------------------------------- EKG
-konu("ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa", "EKG yorumlama (OMI, STEMİ eşdeğerleri, Sgarbossa)", CH, "ESC 2023 AKS + Smith-modifiye Sgarbossa",
- ["Asıl hedef koroner tıkanmayı (OMI) bulmaktır; klasik STEMİ ölçütleri tıkanmaların bir kısmını kaçırır.",
-  "STEMİ eşdeğerleri: posterior MI (V1-V3 ST çökmesi + V7-V9 ST yükselmesi), De Winter T dalgaları, aVR ST yükselmesi + yaygın ST çökmesi, hiperakut T dalgaları, Wellens (reperfüze, kritik LAD darlığı).",
-  "Sol dal bloğu ve pace ritminde Smith-modifiye Sgarbossa ölçütleri kullanılır.",
-  "Seri EKG: 15-30 dakikada bir tekrar; belirtiler değiştikçe yeniden çek.",
-  "Ayırıcı: erken repolarizasyon, perikardit, sol ventrikül hipertrofisi, Brugada, anevrizma, hiperkalemi."],
- [
-  B("sgarbossa", "Smith-modifiye Sgarbossa", 3,
-    formul("sgar", "Smith-modifiye Sgarbossa (diskordan ST/S oranı)",
-           [gir("st", "En belirgin diskordan ST yükselmesi", "mm", 3, 0, 15, 0.5), gir("s", "Aynı derivasyonda S dalgası derinliği", "mm", 10, 1, 50, 0.5),
-            gir("konk", "Konkordan ST yükselmesi ≥ 1 mm veya V1-V3'te konkordan ST çökmesi ≥ 1 mm (0 yok, 1 var)", "", 0, 0, 1, 1)],
-           [cik("ST/S oranı", "st/s", "", 2),
-            cik("OMI ölçütü (1 = pozitif)", "konk == 1 ? 1 : (st/s >= 0.25 ? 1 : 0)", "", 0)],
-           note="Herhangi biri: (1) ≥ 1 derivasyonda konkordan ST yükselmesi ≥ 1 mm, (2) V1-V3'te konkordan ST çökmesi ≥ 1 mm, (3) diskordan ST yükselmesi ≥ 1 mm ve ST/S oranı ≥ %25."),
-    tb(["Patern", "Bulgu", "Anlam"],
-       ["Posterior MI", "V1-V3 ST çökmesi, büyük R, dik T; V7-V9'da ST yükselmesi ≥ 0,5 mm", "Sirkumfleks/RCA tıkanması"],
-       ["De Winter", "V1-V6 yukarı eğimli ST çökmesi + uzun simetrik T, aVR'de hafif ST yükselmesi", "Proksimal LAD tıkanması"],
-       ["Wellens", "V2-V3 derin simetrik veya bifazik T (ağrısız dönemde)", "Kritik LAD darlığı; stres testi yapma"],
-       ["aVR yükselmesi + yaygın ST çökmesi", "Sol ana veya çok damar, yaygın iskemi", "Acil kardiyoloji"],
-       ["Hiperakut T", "Geniş tabanlı, QRS'e göre büyük T", "Erken OMI"],
-       refs=["omi", "smithsgar", "esc23acs"])),
-  enteresan(
-    "OMI paradigmasını geliştirenlerden biri Türk kardiyolog Emre Aslanger'dir; ekip, klasik STEMİ ölçütlerinin akut koroner tıkanmaların önemli bir kısmını kaçırdığını gösterdi."),
-  hatirlatma(
-    "Hedef OMI.",
-    "STEMİ eşdeğerlerini bil.",
-    "Sol dal blokta Sgarbossa.",
-    "Seri EKG."),
-  sinav(
-    "Wellens sendromunda EKG ağrısız dönemde çekilir; kritik LAD darlığı.",
-    "Posterior MI'da V1-V3 ST çökmesi ayna görüntüsüdür; arka derivasyonlar tanıyı doğrular."),
-  pratik(
-    "Göğüs ağrılı hastada EKG'yi önceki EKG ile karşılaştır; yeni değişiklik daha anlamlıdır.",
-    "Şüphede kardiyologla EKG'yi görüntü olarak paylaş; 'STEMİ değil' demeden önce eşdeğerleri ara."),
-  vakalar(
-    vaka("Kurgu vaka", "Sol dal bloklu hasta, göğüs ağrısı; V3'te 4 mm diskordan ST yükselmesi, S dalgası 12 mm.",
-         "Yorum?",
-         "ST/S = 4/12 = 0,33 ≥ 0,25: Smith-modifiye Sgarbossa pozitif, OMI kabul et; acil kateterizasyon.")),
- ],
- [OMI, SGARBOSSA, ESC_ACS, UTD("Electrocardiogram in the diagnosis of myocardial ischemia and infarction", "STEMI equivalents Sgarbossa")])
-
+# EKG yorumlama: yazim/kardiyo_aks.py
 # ---------------------------------------------------------------- Röntgen BT
 konu("rontgen-ve-bt-okuma-temelleri", "Röntgen ve BT okuma temelleri", CH, "Derlemeler",
  ["Sistematik oku: hasta bilgisi ve teknik, sonra her yapıyı sırayla; 'gözden kaçan ikinci bulgu' en sık hatadır.",
