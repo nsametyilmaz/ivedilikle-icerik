@@ -2,15 +2,17 @@
  "id": "tukmos-girisimsel-yeterlilikler",
  "title": "TÜKMOS girişimsel yeterlilikler",
  "chapter": "analjezi-sedasyon-girisimler",
- "version": 1,
- "updatedAt": "2026-12-13",
+ "version": 2,
+ "updatedAt": "2026-12-30",
  "status": "draft",
  "reviewNote": "Kaynaktan olduğu gibi aktarıldı: TUKMOS Acil Tıp Çekirdek Müfredatı v2.4. Kesin düzey için asıl belgeye bak.",
  "mainGuideline": "TUKMOS Acil Tıp Çekirdek Müfredatı v2.4 (2019)",
  "summary": [
   "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
   "Düzey 1: bilir ve açıklar; 2: acil durumda kılavuz eşliğinde ya da gözetimle yapar; 3: karmaşık olmayan tipik olguda yapar; 4: her olguda yapar.",
-  "Tablo müfredattan olduğu gibi aktarıldı; teorik konular bu sayfada yok."
+  "Üç tablo var: 21 alanda 79 girişim, aynı girişimlerin düzeye göre listesi ve rotasyonlarda beklenen girişimsel hedefler.",
+  "Rotasyon hedefi, uzmanlık sonunda beklenen düzeyden düşük olabilir: ör. lomber ponksiyon nöroloji rotasyonunda 1, uzmanlıkta 3.",
+  "Tablolar müfredattan aktarıldı; teorik konular bu sayfada yok."
  ],
  "sections": [
   {
@@ -797,12 +799,744 @@
      "sub": "4 işlem"
     }
    ]
+  },
+  {
+   "key": "duzeye-gore",
+   "title": "Düzeye göre liste",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Önceki sayfadaki tablonun aynı 79 işlemi, bu kez beklenen düzeye göre gruplandı. En üstte bağımsız yapman beklenenler var.",
+     "refs": [
+      "tukmos24"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Düzey 4: her olguda yapar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Alan",
+        "İşlemler"
+       ],
+       "rows": [
+        [
+         "Kardiyopulmoner resüsitasyon",
+         "Yetişkin ve çocuklarda kardiyopulmoner resüsitasyon (KPR)"
+        ],
+        [
+         "Acil hava yolu",
+         "Temel ve ileri hava yolu yönetimi"
+        ],
+        [
+         "Kritik hasta yönetimi",
+         "Kritik hasta monitörizasyonu; Hızlı ardışık entübasyon; Girişimsel sedasyon ve analjezi; Lokal, topikal anestezi; EKG değerlendirme"
+        ],
+        [
+         "Solunum ve ventilasyonun değerlendirilmesi",
+         "Oksijen tedavisi; Kan gazı analizi, pulse oksimetre ve kapnografi kullanımı"
+        ],
+        [
+         "Dolaşım",
+         "Defibrilasyon, kardiyoversiyon"
+        ],
+        [
+         "Gastrointestinal girişimler",
+         "Nazogastrik sonda yerleştirme; Gastrik lavaj; Abdominal parasentez"
+        ],
+        [
+         "Kas-iskelet sistemi girişimleri",
+         "Omurga tahtası ve spinal immobilizasyon"
+        ],
+        [
+         "Adli durumlar",
+         "Adli kayıtların yazılması ve korunması"
+        ],
+        [
+         "Akademik beceriler",
+         "Bilimsel sunum hazırlama"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "16 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Düzey 3: tipik olguda yapar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Alan",
+        "İşlemler"
+       ],
+       "rows": [
+        [
+         "Acil hava yolu",
+         "Alternatif hava yolu yönetimi"
+        ],
+        [
+         "Kritik hasta yönetimi",
+         "İnvaziv ve non-invaziv mekanik ventilasyon"
+        ],
+        [
+         "Solunum ve ventilasyonun değerlendirilmesi",
+         "Torasentez; Göğüs tüpü uygulama, sualtı drenaj takibi"
+        ],
+        [
+         "Vasküler yol",
+         "Santral venöz kateterizasyon"
+        ],
+        [
+         "KBB girişimleri",
+         "Nazal tampon uygulaması; Yabancı cisim çıkarılması"
+        ],
+        [
+         "Genitoüriner girişimler",
+         "Mesane kateterizasyonu"
+        ],
+        [
+         "Kas-iskelet sistemi girişimleri",
+         "Fraktür immobilizasyonu; Eklem dislokasyon redüksiyonu; Splint uygulama (alçı, flaster, bandaj)"
+        ],
+        [
+         "Nörolojik girişim ve beceriler",
+         "Lomber ponksiyon"
+        ],
+        [
+         "Yara bakımı",
+         "Apse insizyon ve drenajı; Yumuşak doku yaralanmaları ve laserasyonların tedavisi; Yara irrigasyonu ve yara bakımı; Yara kapatma teknikleri (sütür, stapler, doku yapıştırıcısı)"
+        ],
+        [
+         "Adli durumlar",
+         "Uygun adli bildirimleri yapma"
+        ],
+        [
+         "Acilde görüntüleme yöntemleri",
+         "Yatak başı acil USG kullanımı; Direkt grafi yorumlama"
+        ],
+        [
+         "Akademik beceriler",
+         "Sözlü bildiri hazırlama"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "20 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Düzey 2: gözetimle yapar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Alan",
+        "İşlemler"
+       ],
+       "rows": [
+        [
+         "Acil hava yolu",
+         "Zor hava yolu yönetimi"
+        ],
+        [
+         "Dolaşım",
+         "Transkutanöz pacing"
+        ],
+        [
+         "Vasküler yol",
+         "İntraosseöz yol uygulama"
+        ],
+        [
+         "Gastrointestinal girişimler",
+         "Herni redüksiyonu; Yabancı cisim çıkarılması"
+        ],
+        [
+         "Kas-iskelet sistemi girişimleri",
+         "Eklem aspirasyonu"
+        ],
+        [
+         "Yara bakımı",
+         "Yabancı cisim çıkarılması"
+        ],
+        [
+         "Acilde görüntüleme yöntemleri",
+         "Tomografi yorumlama; MR yorumlama; Yatak başı ekokardiyografi değerlendirme"
+        ],
+        [
+         "Afet tıbbı",
+         "Kitlesel yaralanmalı olay yönetimi"
+        ],
+        [
+         "Akademik beceriler",
+         "Bilimsel makale hazırlama; Bilimsel çalışma planlama ve uygulama"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "13 işlem"
+    },
+    {
+     "type": "fold",
+     "title": "Düzey 1: bilir, açıklar",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Alan",
+        "İşlemler"
+       ],
+       "rows": [
+        [
+         "Kritik hasta yönetimi",
+         "Rejyonal anestezi teknikleri"
+        ],
+        [
+         "Solunum ve ventilasyonun değerlendirilmesi",
+         "Weaning"
+        ],
+        [
+         "Dolaşım",
+         "Acil perikardiyosentez; İnvaziv hemodinamik monitörizasyon"
+        ],
+        [
+         "KBB girişimleri",
+         "Krikotirotomi yapılması; Trakeostomi yapılması"
+        ],
+        [
+         "Gastrointestinal girişimler",
+         "Özofagus varisinde balon tamponad"
+        ],
+        [
+         "Genitoüriner girişimler",
+         "Suprapubik sistostomi; Testiküler torsiyon redüksiyonu; Yabancı cisim çıkarılması"
+        ],
+        [
+         "Hijyenik girişim ve beceriler",
+         "Kimyasal, biyolojik, radyolojik ve nükleer dekontaminasyon"
+        ],
+        [
+         "Kas-iskelet sistemi girişimleri",
+         "Kompartman sendromu yönetimi; Fasiotomi; Eskarotomi"
+        ],
+        [
+         "Obstetrik ve jinekolojik girişimler ve beceriler",
+         "Acil doğum; Perimortem sezaryen; Spekulumla vajinal muayene; Cinsel istismar olgusunun değerlendirilmesi"
+        ],
+        [
+         "Oftalmik girişim ve beceriler",
+         "Yabancı cisim çıkarılması; Slit lamp; Lateral kantotomi; Göz içi basınç ölçümü"
+        ],
+        [
+         "Ateş kontrol girişimleri",
+         "Isıtma ve soğutma tekniklerini uygulama; Alternatif ölçüm yöntemleri"
+        ],
+        [
+         "Kritik hastanın transportu becerileri",
+         "Telekomünikasyon ve telemedisin uygulamaları; Hastane öncesi ve hastane içi hasta transportu"
+        ],
+        [
+         "Adli durumlar",
+         "Uygun örnek alma"
+        ],
+        [
+         "Acilde görüntüleme yöntemleri",
+         "Retrograd sistoüretrogram"
+        ],
+        [
+         "Afet tıbbı",
+         "Afete hazırlık; Hastane afet planı düzenlemesi"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "30 işlem"
+    }
+   ]
+  },
+  {
+   "key": "rotasyonlar",
+   "title": "Rotasyon hedefleri",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Müfredatın her rotasyon için yazdığı **girişimsel yetkinlik hedefleri** (s. 21-26). Belge bu başlığa bazı hasta yönetimi hedeflerini de koyuyor; olduğu gibi aktarıldı. Bu tablolarda kıdem yazmıyor.",
+     "refs": [
+      "tukmos24"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Anesteziyoloji ve reanimasyon",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Rejyonel anestezi ve periferik sinir blokları",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Uygun balon-valf-maske kullanımı",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Endotrakeal ve nazotrakeal entübasyon",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Zor hava yolu yönetimi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Ameliyathane dışı anestezi ve bilinçli sedasyon uygulamaları",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Supraglottik hava yolu açma",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Cerrahi hava yolu açma",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Santral damar yolu açma ve kateterizasyon",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "İntraarteriyel yol açma",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay · 9 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Genel cerrahi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Apse drenajı",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Tromboze hemoroid tedavisi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Uygun yara kapatma yöntemleri",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Yara bakımı",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Cerrahi hastalarında sıvı resüsitasyonu",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay · 5 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "İç hastalıkları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Uygun sıvı elektrolit tedavisi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Yoğun bakıma yatış endikasyonu koyma",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Diyabetik ketoasidoz yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "ABY yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "GİS kanamalı hasta",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Hepatik yetmezlik yönetimi",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay · 6 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Kardiyoloji",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "İleri monitörizasyon tekniklerinin uygulanması",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Disritmi yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "İskemik kalp hastalığı olan hastaların yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Kalp yetmezliği olan hastaların yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Geçici transvenöz pacemaker uygulaması",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Acil transtorasik ekokardiyografik değerlendirme",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay · 6 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Çocuk sağlığı ve hastalıkları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Pediyatrik damar yolu açma",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Suprapubik mesane aspirasyonu",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Pediyatrik lomber ponksiyon",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Pediyatrik EKG yorumlaması",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Pediyatrik grafilerin yorumlanması",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Yenidoğan ve/veya çocuk resüsitasyonu",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Çocuk hastalarda ateş ayırıcı tanısını yapabilme",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Çocuklarda sıvı ve elektrolit tedavisi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Sarılığı olan çocuklarda ayırıcı tanı ve yaklaşım",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "2 ay (1 ayı çocuk acilde önerilir) · 9 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Kadın hastalıkları ve doğum",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Düşük riskli gebelik ve doğum eyleminin yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Komplike gebelik ve doğum eyleminin yönetimi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Genital sistem travması geçiren gebe ve gebe olmayan hastaların değerlendirilmesi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Genital ve pelvik enfeksiyöz hastalıkların yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Cinsel tacize uğramış hastaları değerlendirme",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Vajinal kanaması olan gebe hastaların yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Vajinal kanaması olan gebe olmayan hastaların yönetimi",
+         "**2** · gözetimle yapar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay · 7 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Nöroloji",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "İnme hastalarının yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Santral sinir sistemi enfeksiyonu olan hastaların yönetimi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Epileptik hastanın yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Beyin tomografisinin değerlendirilmesi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Beyin MR görüntülemesinin değerlendirilmesi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Lomber ponksiyon",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay, göğüs hastalıklarıyla seçmeli · 6 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Göğüs hastalıkları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Pulmoner emboli yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Pnömoni hastalarının yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Tüberküloz hastalarının yönetimi",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "KOAH ve astım hastalarının yönetimi",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "SFT değerlendirmesi",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay, nörolojiyle seçmeli · 5 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Ortopedi ve travmatoloji",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Ortopedik radyolojik değerlendirme",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Ekstremite stabilizasyon yöntemleri (atel, alçı dahil)",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Ekstansör tendon onarımı",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "Kapalı kırık redüksiyonu",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay, radyolojiyle seçmeli · 4 hedef"
+    },
+    {
+     "type": "fold",
+     "title": "Radyoloji",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "Düzey"
+       ],
+       "rows": [
+        [
+         "Direkt grafi değerlendirme",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "Bilgisayarlı tomografi değerlendirme",
+         "**2** · gözetimle yapar"
+        ],
+        [
+         "MR değerlendirme",
+         "**1** · bilir, açıklar"
+        ],
+        [
+         "USG değerlendirme",
+         "**1** · bilir, açıklar"
+        ]
+       ],
+       "refs": [
+        "tukmos24"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "1 ay, ortopediyle seçmeli · 4 hedef"
+    }
+   ]
   }
  ],
  "sources": [
   {
    "id": "tukmos24",
-   "title": "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (3.7.2 Girişimsel yetkinlikler, s. 13-16)",
+   "title": "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (3.7.2 Girişimsel yetkinlikler, s. 13-16; 6 Rotasyon hedefleri, s. 21-26)",
    "authors": "TUKMOS (T.C. Sağlık Bakanlığı Tıpta Uzmanlık Kurulu)",
    "journal": "11.09.2019'dan itibaren geçerli",
    "year": 2019,
