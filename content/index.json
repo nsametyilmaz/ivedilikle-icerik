@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 67,
- "updatedAt": "2026-12-28",
+ "contentVersion": 68,
+ "updatedAt": "2026-12-30",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -3738,9 +3738,9 @@
    "title": "TÜKMOS girişimsel yeterlilikler",
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-13",
-   "minutes": 5,
+   "version": 2,
+   "updatedAt": "2026-12-30",
+   "minutes": 10,
    "summary": "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
    "kind": "topic"
   },
@@ -5143,6 +5143,13 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-30-tukmos-girisimsel-yeterlilikler-v2",
+   "date": "2026-12-30",
+   "topicId": "tukmos-girisimsel-yeterlilikler",
+   "title": "TÜKMOS girişimsel yeterlilikler güncellendi",
+   "note": "Müfredat v2.4 ile yeniden karşılaştırıldı; düzeye göre liste ve 10 rotasyonun girişimsel hedefleri eklendi."
+  },
   {
    "id": "2026-12-28-hiponatremi-v2",
    "date": "2026-12-28",

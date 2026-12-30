@@ -6,22 +6,47 @@ CH = "analjezi-sedasyon-girisimler"
 # v2.4 PDF'in herkese açık resmi adresi bulunamadı; Samet'in gönderdiği kopya depoda (13 Ara 2026).
 # Eski v2.3 resmi adresi: https://shgmtescil.saglik.gov.tr/Eklenti/29636/0/aciltipmufredatv23pdf.pdf
 URL = "https://raw.githubusercontent.com/nsametyilmaz/ivedilikle-icerik/main/content/belgeler/tukmos-acil-tip-mufredat-v2.4.pdf"
-TUKMOS = K("tukmos24", "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (3.7.2 Girişimsel yetkinlikler, s. 13-16)",
+TUKMOS = K("tukmos24", "Acil Tıp Uzmanlık Eğitimi Çekirdek Müfredatı v2.4 (3.7.2 Girişimsel yetkinlikler, s. 13-16; 6 Rotasyon hedefleri, s. 21-26)",
            "TUKMOS (T.C. Sağlık Bakanlığı Tıpta Uzmanlık Kurulu)", "11.09.2019'dan itibaren geçerli", 2019,
            "guideline", "free-copyright", URL)
 
 H = ["İşlem", "Düzey"]
 
 
+TUM = []  # (grup, işlem, düzey, kıdem): düzeye göre liste bu tablodan üretilir
+
+
 def grup(baslik, *satirlar):
+    for ad, d in satirlar:
+        TUM.append((baslik, ad, d[2], d[-1]))
     return alt(baslik, tb(H, *satirlar, refs=["tukmos24"]), sub="%d işlem" % len(satirlar))
+
+
+ANLAM = {1: "bilir, açıklar", 2: "gözetimle yapar", 3: "tipik olguda yapar", 4: "her olguda yapar"}
+
+
+def rotasyon(baslik, sure, *satirlar):
+    return alt(baslik, tb(H, *[[ad, "**%d** · %s" % (d, ANLAM[d])] for ad, d in satirlar], refs=["tukmos24"]),
+               sub="%s · %d hedef" % (sure, len(satirlar)))
+
+
+def duzey_listesi(d):
+    gr = {}
+    for g, ad, dz, k in TUM:
+        if int(dz) == d:
+            gr.setdefault(g, []).append(ad)
+    n = sum(map(len, gr.values()))
+    return alt("Düzey %d: %s" % (d, ANLAM[d]), tb(["Alan", "İşlemler"], *[[g, "; ".join(v)] for g, v in gr.items()], refs=["tukmos24"]),
+               sub="%d işlem" % n)
 
 
 konu("tukmos-girisimsel-yeterlilikler", "TÜKMOS girişimsel yeterlilikler", CH,
      "TUKMOS Acil Tıp Çekirdek Müfredatı v2.4 (2019)",
      ["Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
       "Düzey 1: bilir ve açıklar; 2: acil durumda kılavuz eşliğinde ya da gözetimle yapar; 3: karmaşık olmayan tipik olguda yapar; 4: her olguda yapar.",
-      "Tablo müfredattan olduğu gibi aktarıldı; teorik konular bu sayfada yok."],
+      "Üç tablo var: 21 alanda 79 girişim, aynı girişimlerin düzeye göre listesi ve rotasyonlarda beklenen girişimsel hedefler.",
+      "Rotasyon hedefi, uzmanlık sonunda beklenen düzeyden düşük olabilir: ör. lomber ponksiyon nöroloji rotasyonunda 1, uzmanlıkta 3.",
+      "Tablolar müfredattan aktarıldı; teorik konular bu sayfada yok."],
      [
       B("duzeyler", "Düzey tanımları", 1,
         tb(["Düzey", "Tanım"],
@@ -135,8 +160,50 @@ konu("tukmos-girisimsel-yeterlilikler", "TÜKMOS girişimsel yeterlilikler", CH,
              ["Sözlü bildiri hazırlama", "**3** · tipik olguda yapar · kıdem 1"],
              ["Bilimsel makale hazırlama", "**2** · gözetimle yapar · kıdem 1"],
              ["Bilimsel çalışma planlama ve uygulama", "**2** · gözetimle yapar · kıdem 1"])),
+      B("duzeye-gore", "Düzeye göre liste", 2,
+        p("Önceki sayfadaki tablonun aynı 79 işlemi, bu kez beklenen düzeye göre gruplandı. En üstte bağımsız yapman beklenenler var.", "tukmos24"),
+        duzey_listesi(4), duzey_listesi(3), duzey_listesi(2), duzey_listesi(1)),
+      B("rotasyonlar", "Rotasyon hedefleri", 3,
+        p("Müfredatın her rotasyon için yazdığı **girişimsel yetkinlik hedefleri** (s. 21-26). Belge bu başlığa bazı hasta yönetimi hedeflerini de koyuyor; olduğu gibi aktarıldı. Bu tablolarda kıdem yazmıyor.", "tukmos24"),
+        rotasyon("Anesteziyoloji ve reanimasyon", "1 ay",
+             ["Rejyonel anestezi ve periferik sinir blokları", 1], ["Uygun balon-valf-maske kullanımı", 2],
+             ["Endotrakeal ve nazotrakeal entübasyon", 2], ["Zor hava yolu yönetimi", 1],
+             ["Ameliyathane dışı anestezi ve bilinçli sedasyon uygulamaları", 2], ["Supraglottik hava yolu açma", 2],
+             ["Cerrahi hava yolu açma", 1], ["Santral damar yolu açma ve kateterizasyon", 2], ["İntraarteriyel yol açma", 1]),
+        rotasyon("Genel cerrahi", "1 ay",
+             ["Apse drenajı", 2], ["Tromboze hemoroid tedavisi", 1], ["Uygun yara kapatma yöntemleri", 2], ["Yara bakımı", 2],
+             ["Cerrahi hastalarında sıvı resüsitasyonu", 2]),
+        rotasyon("İç hastalıkları", "1 ay",
+             ["Uygun sıvı elektrolit tedavisi", 2], ["Yoğun bakıma yatış endikasyonu koyma", 2], ["Diyabetik ketoasidoz yönetimi", 2],
+             ["ABY yönetimi", 2], ["GİS kanamalı hasta", 1], ["Hepatik yetmezlik yönetimi", 1]),
+        rotasyon("Kardiyoloji", "1 ay",
+             ["İleri monitörizasyon tekniklerinin uygulanması", 1], ["Disritmi yönetimi", 2],
+             ["İskemik kalp hastalığı olan hastaların yönetimi", 2], ["Kalp yetmezliği olan hastaların yönetimi", 2],
+             ["Geçici transvenöz pacemaker uygulaması", 1], ["Acil transtorasik ekokardiyografik değerlendirme", 2]),
+        rotasyon("Çocuk sağlığı ve hastalıkları", "2 ay (1 ayı çocuk acilde önerilir)",
+             ["Pediyatrik damar yolu açma", 2], ["Suprapubik mesane aspirasyonu", 1], ["Pediyatrik lomber ponksiyon", 1],
+             ["Pediyatrik EKG yorumlaması", 2], ["Pediyatrik grafilerin yorumlanması", 2], ["Yenidoğan ve/veya çocuk resüsitasyonu", 2],
+             ["Çocuk hastalarda ateş ayırıcı tanısını yapabilme", 2], ["Çocuklarda sıvı ve elektrolit tedavisi", 2],
+             ["Sarılığı olan çocuklarda ayırıcı tanı ve yaklaşım", 1]),
+        rotasyon("Kadın hastalıkları ve doğum", "1 ay",
+             ["Düşük riskli gebelik ve doğum eyleminin yönetimi", 2], ["Komplike gebelik ve doğum eyleminin yönetimi", 1],
+             ["Genital sistem travması geçiren gebe ve gebe olmayan hastaların değerlendirilmesi", 1],
+             ["Genital ve pelvik enfeksiyöz hastalıkların yönetimi", 2], ["Cinsel tacize uğramış hastaları değerlendirme", 1],
+             ["Vajinal kanaması olan gebe hastaların yönetimi", 2], ["Vajinal kanaması olan gebe olmayan hastaların yönetimi", 2]),
+        rotasyon("Nöroloji", "1 ay, göğüs hastalıklarıyla seçmeli",
+             ["İnme hastalarının yönetimi", 2], ["Santral sinir sistemi enfeksiyonu olan hastaların yönetimi", 1],
+             ["Epileptik hastanın yönetimi", 2], ["Beyin tomografisinin değerlendirilmesi", 2],
+             ["Beyin MR görüntülemesinin değerlendirilmesi", 2], ["Lomber ponksiyon", 1]),
+        rotasyon("Göğüs hastalıkları", "1 ay, nörolojiyle seçmeli",
+             ["Pulmoner emboli yönetimi", 2], ["Pnömoni hastalarının yönetimi", 2], ["Tüberküloz hastalarının yönetimi", 1],
+             ["KOAH ve astım hastalarının yönetimi", 2], ["SFT değerlendirmesi", 1]),
+        rotasyon("Ortopedi ve travmatoloji", "1 ay, radyolojiyle seçmeli",
+             ["Ortopedik radyolojik değerlendirme", 2], ["Ekstremite stabilizasyon yöntemleri (atel, alçı dahil)", 2],
+             ["Ekstansör tendon onarımı", 1], ["Kapalı kırık redüksiyonu", 1]),
+        rotasyon("Radyoloji", "1 ay, ortopediyle seçmeli",
+             ["Direkt grafi değerlendirme", 2], ["Bilgisayarlı tomografi değerlendirme", 2], ["MR değerlendirme", 1], ["USG değerlendirme", 1])),
      ],
      [TUKMOS],
-     notu="Yeni: TÜKMOS çekirdek müfredatındaki girişimsel yetkinlikler ve beklenen düzeyler (tablo).",
+     notu="Müfredat v2.4 ile yeniden karşılaştırıldı; düzeye göre liste ve 10 rotasyonun girişimsel hedefleri eklendi.",
      reviewNote="Kaynaktan olduğu gibi aktarıldı: TUKMOS Acil Tıp Çekirdek Müfredatı v2.4. Kesin düzey için asıl belgeye bak.",
      serbest=True)
