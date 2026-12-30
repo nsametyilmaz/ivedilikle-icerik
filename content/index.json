@@ -981,7 +981,8 @@
    "updatedAt": "2026-12-17",
    "minutes": 53,
    "summary": "Son görülme sağlıklı zamanı (SGS) her kararı belirler: IV tromboliz < 4,5 saat, trombektomi ≤ 24 saat. Saati tanıkla telefonda doğrula.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "tia",
@@ -1003,7 +1004,8 @@
    "updatedAt": "2026-12-22",
    "minutes": 35,
    "summary": "Hematom çoğunlukla ilk 3 saatte büyür; büyüme kötüleşme ve ölümle ilişkili. Tansiyon kontrolü ve antikoagülanın geri döndürülmesi zamanla yarışır.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "subaraknoid-kanama",
@@ -1047,7 +1049,8 @@
    "updatedAt": "2026-12-13",
    "minutes": 46,
    "summary": "Konvülzif status: 5 dakikayı geçen nöbet ya da arada bilinç düzelmeden tekrarlayan nöbetler. Tanı kliniktir; tedavi için EEG veya BT bekleme.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "ilk-nobet",
@@ -1190,7 +1193,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 47,
    "summary": "**Önce resüsitasyon, sonra endoskopi.** İnstabil hastada 2 adet 16G damar yolu, 500-1000 mL kristaloid, gerekirse **1:1:1 masif transfüzyon**; Hb'yi bekleme.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "alt-gis-kanama",
@@ -1201,7 +1205,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 31,
    "summary": "**%80-85'i kendiliğinden durur**, mortalite %2-4; ölümlerin çoğu eşlik eden hastalıktan.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "akut-pankreatit",
@@ -1366,7 +1371,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 39,
    "summary": "**Tanım (KDIGO):** kreatininde 48 saatte **≥ 0,3 mg/dL** artış, ya da 7 gün içinde bazalin **≥ 1,5 katı**, ya da **6 saat** boyunca idrar **< 0,5 mL/kg/saat**.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "renal-kolik",
@@ -1509,7 +1515,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 17,
    "summary": "Ağır semptomlu hiponatremi (kusma, nöbet, bilinç bozukluğu, kardiyorespiratuvar distres): %3 NaCl 150 mL 20 dakikada, Na 5 mmol/L artana kadar 2-3 kez tekrar.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "hipernatremi",
@@ -1696,7 +1703,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 16,
    "summary": "Tanım (febril nötropeni): tek ölçümde ≥ 38,3 °C ya da 1 saat süren ≥ 38,0 °C + mutlak nötrofil sayısı < 500/mm³ (ya da 48 saatte < 500'e düşmesi beklenen).",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "nekrotizan-yumusak-doku-enfeksiyonu",
@@ -1861,7 +1869,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 15,
    "summary": "Eritrosit: çoğu stabil hastada Hb < 7 g/dL (kardiyak cerrahi, ortopedi, KVH'de < 7,5-8). Aktif kanama ve şokta Hb'ye değil kliniğe göre.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "orak-hucre-krizi",
@@ -1883,7 +1892,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 15,
    "summary": "Trombotik mikroanjiyopati: mikroanjiyopatik hemolitik anemi (şistosit, LDH yüksek, haptoglobin düşük, Coombs negatif) + trombositopeni + organ hasarı.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "dic",
@@ -1894,7 +1904,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 15,
    "summary": "DİK bir hastalık değil, altta yatan hastalığın (sepsis, travma, malignite, obstetrik komplikasyon, ağır pankreatit) sonucudur.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "trombositopeni",
@@ -1927,7 +1938,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 14,
    "summary": "Hızlı hücre yıkımı: K, fosfat ve ürik asit yükselir, kalsiyum düşer; AKI, aritmi ve nöbet gelişir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "hiperviskozite",
@@ -1949,7 +1961,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 13,
    "summary": "En sık neden malignitedir (akciğer kanseri, lenfoma); kateter ve kalp pili gibi cihazlara bağlı tromboz giderek artıyor.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "malign-spinal-kord-basisi",
@@ -1971,7 +1984,8 @@
    "updatedAt": "2026-12-28",
    "minutes": 12,
    "summary": "Malignite hastanede hiperkalseminin en sık nedenidir. Çoğunda tümör PTHrP salgılar; daha az sıklıkta osteolitik metastaz, lenfomada kalsitriol.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "immunoterapi-yan-etkileri",
@@ -2400,7 +2414,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 24,
    "summary": "**ATLS 11'in omurgası xABCDE'dir:** x = ölümcül dış kanama, A = havayolu (servikal hareket kısıtlamasıyla), B = solunum, C = dolaşım ve kanama kontrolü, D = nörolojik durum, E = açığa çıkarma ve çevre (ısı).",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "travma-ekibi-ve-iletisim",
@@ -2411,7 +2426,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 17,
    "summary": "Önlenebilir hataların çoğu **durumsal farkındalık ve iletişim** hatasıdır. ATLS 11 ekip çalışmasını ekten çıkarıp ayrı bölüm yaptı.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "olumcul-dis-kanama-kontrolu",
@@ -2422,7 +2438,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 18,
    "summary": "**x adımı:** sürekli, büyük hacimli ya da fışkıran, **basıyla kontrol edilebilir** dış kanamayı hastanın gelişiyle birlikte durdur. Havayolu ile aynı anda yapılır.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "travmada-havayolu",
@@ -2433,7 +2450,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 30,
    "summary": "**Konuşabilen hastanın havayolu o an açıktır;** yine de yüz, boyun ve yanık yaralanmasında ödem saatler içinde artar: sık yeniden değerlendir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "toraks-travmasi",
@@ -2444,7 +2462,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 27,
    "summary": "**Bak, dinle, hisset:** boyun ve göğsü aç (boyunluğun önünü geçici aç, manuel stabilizasyonu sürdür), trakea yeri, boyun venleri, hareket simetrisi, ön (2-3. aralık) ve yan (5-6. aralık) solunum sesleri, hassasiyet ve krepitasyon.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "hemorajik-sok-ve-masif-transfuzyon",
@@ -2455,7 +2474,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 31,
    "summary": "**Travmada şokun en sık nedeni kanamadır.** Soğuk deri + taşikardi = şok, aksi kanıtlanana dek. Taşikardi en erken ölçülebilir bulgudur; hipotansiyon geç.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "txa",
@@ -2466,7 +2486,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 14,
    "summary": "**Endikasyon:** ağır kanamalı (özellikle hipotansif) ya da kanama riski yüksek travma hastası, **yaralanmadan sonraki ilk 3 saat** içinde. Ne kadar erken o kadar iyi.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "kafa-travmasi-ve-bt-kurallari",
@@ -2477,7 +2498,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 26,
    "summary": "**Amaç ikincil beyin hasarını önlemek:** tek bir hipoksi ya da hipotansiyon atağı bile ölümü artırır; ikisi birlikte riski **iki katına** çıkarır.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "servikal-omurga-nexus-kanada-c-spine",
@@ -2488,7 +2510,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 19,
    "summary": "ATLS 11 'immobilizasyon' yerine **spinal hareket kısıtlaması (SHK)** der: hiçbir yöntem tam immobilizasyon sağlamaz.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "spinal-kord-yaralanmasi",
@@ -2499,7 +2522,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 22,
    "summary": "**Sakral koruma** (perianal duyu, istemli anal kasılma, ayak başparmağı fleksiyonu) varsa yaralanma **tam değildir:** prognoz daha iyi. Bulbokavernöz refleks ya da anal refleks sakral koruma sayılmaz.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "e-aciga-cikarma-ve-travma-hipotermisi",
@@ -2510,7 +2534,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 18,
    "summary": "E'nin iki amacı: **1) tümüyle soyup gözden kaçan yaralanmayı bulmak, 2) yaşamı tehdit eden çevresel durumu (hipotermi, hipertermi) hemen tedavi etmek.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "yaniklar-ve-sivi-tedavisi",
@@ -2521,7 +2546,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 28,
    "summary": "**Önce yanmayı durdur:** ateşi söndür, kaynaktan uzaklaştır; kimyasal tozu fırçala, bol suyla yıka. Yanığı **20 dakika oda ısısında akan suyla** soğut (ilk 3 saatte etkili); **buz yok;** sonra sıcak, kuru örtü.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "inhalasyon-hasari",
@@ -2532,7 +2558,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 18,
    "summary": "Yanık merkezine yatanların **%2-14'ünde** inhalasyon hasarı; deri yanığı olmadan da olur. Üç tip: **supraglottik (ısı, ödem), subglottik (kimyasal, partikül), sistemik zehirlenme (CO, siyanür).**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "kas-iskelet-travmasi",
@@ -2543,7 +2570,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 29,
    "summary": "ATLS 11 kas-iskelet yaralanmasını üç önceliğe ayırır: **yaşamı tehdit eden** (pelvis ve büyük arter kanaması, travmatik amputasyon, iki taraflı femur), **uzvu tehdit eden** (açık kırık, eklem içine penetran yara, büyük eklem çıkığı, iskemik damar yaralanması, kompartman, ezilme) ve **kalıcı işlev kaybı yapabilen** (sinir, eklem-bağ, izole kırık).",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "ekstremite-vaskuler-yaralanmasi",
@@ -2554,7 +2582,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 16,
    "summary": "**Kesin bulgular** (pulsatil kanama, büyüyen ya da pulsatil hematom, distal nabız yokluğu, üfürüm/thrill, distal iskemi) = arter yaralanması: kanamayı kontrol et, **doğrudan cerrahi.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "kompartman-sendromu",
@@ -2565,7 +2594,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 14,
    "summary": "Esnemeyen bölmede basınç artışı: iskemi, venöz konjesyon, kas ve sinir hasarı. Fasya şart değil: **deri tek başına** kısıtlayıcı olabilir; **açık kırıkta da** gelişir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "pediatrik-travma",
@@ -2576,7 +2606,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 29,
    "summary": "Çocuk küçük erişkin değildir: küçük gövdeye düşen enerji **çoklu yaralanma** yapar; büyük baş **kafa travmasını** sıklaştırır; geniş yüzey alanı **hızlı hipotermi** demektir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "geriatrik-travma",
@@ -2587,7 +2618,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 25,
    "summary": "En sık mekanizma **ayakta düşme;** önemsiz görünen düşme kot kırıkları, beyin kanaması, servikal kırık ve pelvis kırığı yapar. Yaşlı travma hastası **sık olarak eksik triyajlanır.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "gebe-travmasi",
@@ -2598,7 +2630,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 24,
    "summary": "**Bebeği kurtarmanın en iyi yolu anneyi kurtarmaktır.** Fetal ölümün başlıca nedeni annede şok ve ölümdür. Önce anne, sonra fetüs, sonra sekonder bakı.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "sekonder-baki",
@@ -2609,7 +2642,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 24,
    "summary": "Primer bakı ölümcül olanı bulur; **sekonder bakı her yaralanmayı bulur.** Primer bakı bitmeden ve hasta hemodinamik olarak normal ya da düzelmiş değilse **başlamaz.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "definitif-bakima-transfer",
@@ -2620,7 +2654,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 20,
    "summary": "Sonuç, hastanın **zamanında doğru merkeze** ulaşmasına bağlıdır. Transfer planlı ve yapılandırılmış bir olaydır; travma merkezi içinde acilden ameliyathaneye geçiş de transferdir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "travma-sistemleri-ve-kitlesel-olay",
@@ -2631,7 +2666,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 18,
    "summary": "Travma sisteminin amacı: **doğru hasta, doğru yerde, doğru zamanda doğru bakım.** Travma merkezinde tedavi edilenlerde ölüm riski travma merkezi olmayanlara göre yaklaşık **%25 daha düşük** bulundu.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "yaralanma-onleme-ve-travma-bilgili-bakim",
@@ -2642,7 +2678,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 17,
    "summary": "Kazalar çoğunlukla **öngörülebilir ve önlenebilir:** belirli yerlerde ve gruplarda kümelenir. Travma ekibi önleme için en güncel yerel veriyi taşır.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "kotu-haber-verme",
@@ -2653,7 +2690,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 16,
    "summary": "Kötü haber de primer bakı gibi **hazırlık ve yapı** ister; doğaçlama nadiren işe yarar.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "aort-ozofagus-ve-mediasten-yaralanmasi",
@@ -2664,7 +2702,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 22,
    "summary": "Bu yaralanmalar primer bakıda çoğu zaman sessizdir; **mekanizmadan şüphelenip sekonder bakıda aranır.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "abdominal-travma-ve-fast",
@@ -2675,7 +2714,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 33,
    "summary": "İlk iş: **dolaşım basamağında gövde kanamasını ara.** Hemodinamisi bozuk, çoklu künt yaralı hastada FAST (yoksa DPL) ile karın içi kanama ya da kirlenme hızla değerlendirilir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "pelvik-kirik",
@@ -2686,7 +2726,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 21,
    "summary": "Pelvis kırığına bağlı ölümde **geri döndürülebilir en büyük etken kanamadır.** Hipotansif pelvis kırıklı hastanın ölüm oranı yüksektir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "uriner-sistem-travmasi",
@@ -2697,7 +2738,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 19,
    "summary": "Böbrek, üreter, mesane, üretra ve dış genital yaralanmaları çoğunlukla çoklu travmanın parçasıdır; **önce xABCDE.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "penetran-travma",
@@ -2708,7 +2750,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 28,
    "summary": "Yaklaşım künt travmadaki gibi **xABCDE;** ama 'x' (dış kanama) ve 'E' (tam soyma) penetran travmada daha da kritiktir.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "penetran-boyun-yaralanmasi",
@@ -2719,7 +2762,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 21,
    "summary": "**Platizmayı geçen** yaralanma ciddidir. Penetran boyun yaralanmalarında damar yaralanması sık (%40'a kadar), aerodigestif yaralanma da sık.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "maksillofasiyal-travma",
@@ -2730,7 +2774,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 19,
    "summary": "**Önce havayolu:** kanama, ödem, yumuşak doku çökmesi, iki taraflı mandibula ya da orta yüz kırığı havayolunu tıkar; **sırt üstü yatışta daha kötü.** Kondil kırığı ağız açıklığını (trismus) kısıtlar.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "travmada-goz-yaralanmasi",
@@ -2741,7 +2786,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 22,
    "summary": "**Hayat, uzuv, görme:** hayatı tehdit edenler çözülünce görmeyi tehdit eden göz yaralanması **ilk saatlerde** aranır.",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "savas-ve-kisitli-ortamda-travma",
@@ -2752,7 +2798,8 @@
    "updatedAt": "2026-12-10",
    "minutes": 26,
    "summary": "Savaş, afet (deprem) ve kırsal ortamda ATLS ilkeleri geçerlidir ama **kaynağa ve güvenliğe göre uyarlanır.**",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "omuz-cikigi-ve-reduksiyon",
@@ -4479,7 +4526,8 @@
    "version": 2,
    "updatedAt": "2026-12-17",
    "minutes": 23,
-   "summary": "Rekombinant doku plazminojen aktivatörü (tPA): trombüsteki fibrine bağlanır, plazminojeni plazmine çevirir. Yarılanma ömrü yaklaşık 5 dakika; bu yüzden bolus + infüzyon."
+   "summary": "Rekombinant doku plazminojen aktivatörü (tPA): trombüsteki fibrine bağlanır, plazminojeni plazmine çevirir. Yarılanma ömrü yaklaşık 5 dakika; bu yüzden bolus + infüzyon.",
+   "onayli": true
   },
   {
    "id": "ilac-nitrogliserin",
@@ -5139,7 +5187,8 @@
    "updatedAt": "2026-12-17",
    "minutes": 23,
    "summary": "Alteplazın üç amino asit değiştirilmiş hâli: daha fibrine özgü, daha uzun etkili; tek IV bolus (5 saniye).",
-   "kind": "drug"
+   "kind": "drug",
+   "onayli": true
   }
  ],
  "changelog": [

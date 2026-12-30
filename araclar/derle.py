@@ -53,6 +53,9 @@ for e in yazim.TOPICS:
         newlog.append({'id': cid, 'date': today, 'topicId': t['id'], 'title': title, 'note': e['note']})
     print(('YENİ ' if ver == 1 else 'GÜNCEL ') + t['id'], 'v%d' % ver)
 
+# Onaylı konular (araclar/onayli.txt): uygulamada yeşil tik
+onayli = {s.strip() for s in open(os.path.join(ROOT, 'araclar', 'onayli.txt'), encoding='utf-8') if s.strip() and not s.startswith('#')}
+
 # index.json'u konulardan yeniden üret
 for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'topics', '*.json'))):
     t = json.load(open(f, encoding='utf-8'))
@@ -64,6 +67,10 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'topics', '*.json'))):
               'version': t['version'], 'updatedAt': t['updatedAt'],
               'minutes': sum(s.get('minutes', 1) for s in t['sections']),
               'summary': t['summary'][0] if t.get('summary') else '', 'kind': t.get('kind', 'topic')})
+assert onayli <= set(byid), ('onayli.txt: bilinmeyen konu', onayli - set(byid))
+for t in idx['topics']:
+    if t['id'] in onayli: t['onayli'] = True
+    else: t.pop('onayli', None)
 if changed:
     idx['changelog'] = newlog[::-1] + idx['changelog']
     idx['contentVersion'] = idx.get('contentVersion', 1) + 1

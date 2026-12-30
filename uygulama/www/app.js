@@ -62,6 +62,12 @@ const IC = {
 };
 IC.image = '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9.5" r="1.7" fill="currentColor"/><path d="M4 17l5-4.5 4 3.5 3-2.5 4 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>';
 IC.arrest = '<path d="M12 20.5S3 15 3 8.8C3 5.9 5.3 3.8 7.8 3.8c1.8 0 3.3 1 4.2 2.4.9-1.4 2.4-2.4 4.2-2.4C18.7 3.8 21 5.9 21 8.8 21 15 12 20.5 12 20.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4.5 12h4l1.5-3 2.5 6 1.5-3h5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>';
+IC.done = '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.3l2.8 2.8L16 9.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+IC.queue = '<path d="M10 6h10M10 12h10M10 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 5l1.5-1V8M4 11.2c1.8-1.2 2.6.4 1.4 1.4L4 14h2.4M4 16.4c2.4-.6 2.6 1.6 1 1.7 1.8.1 1.6 2.4-1 1.8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>';
+IC.listadd = '<path d="M4 6h12M4 11h12M4 16h6M17 14v7M13.5 17.5h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>';
+IC.listin = '<path d="M4 6h12M4 11h12M4 16h6M13.5 17.5l2.6 2.6 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+IC.up = '<path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>';
+IC.down = '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>';
 const icon = (n) => '<svg viewBox="0 0 24 24">' + IC[n] + '</svg>';
 
 // ---------- durum ----------
@@ -102,8 +108,41 @@ function eachBlock(t, fn) {
   const walk = (b, id, sec, si, par) => { fn(b, id, sec, si, par); if (b.type === 'fold') (b.blocks || []).forEach((c, j) => walk(c, subId(id, j), sec, si, b)); };
   t.sections.forEach((sec, si) => sec.blocks.forEach((b, bi) => walk(b, topId(t, si, bi), sec, si, null)));
 }
-function readSet(id) { return new Set(pref('read_' + id, [])); }
-function markRead(id, key) { const s = readSet(id); s.add(key); setPref('read_' + id, [...s]); }
+// Okuma kayıtları. OKU öneki bir "okuma turu"dur: önek değişince eski kayıtlar bir daha okunmaz, yani her şey okunmamış olur.
+// 1.10.0'da istek üzerine baştan başlandı (eski kayıtlar öneksizdi). Önek sabit kaldıkça yeni kayıtlar silinmez.
+const OKU = 'o1_';
+function readSet(id) { return new Set(pref(OKU + 'read_' + id, [])); }
+function markRead(id, key) { const s = readSet(id); s.add(key); setPref(OKU + 'read_' + id, [...s]); }
+// Bitirilen konular {id: 'YYYY-AA-GG'} ve okuma sırası [id] (en fazla 10)
+const QMAX = 10;
+const finished = () => pref(OKU + 'okunan', {});
+const isDone = (id) => !!finished()[id];
+const queue = () => pref(OKU + 'sira', []).filter((id) => ready(meta(id)));
+const setQueue = (q) => setPref(OKU + 'sira', q);
+const localDate = () => { const d = new Date(), z = (n) => String(n).padStart(2, '0'); return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()); };
+const trDate = (s) => new Date(s + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+function finish(id) {
+  const q = queue(), inQ = q.includes(id), f = finished();
+  f[id] = localDate(); setPref(OKU + 'okunan', f);
+  if (inQ) setQueue(q.filter((x) => x !== id));
+  toast(inQ ? 'Bitti. Okuma Sırası’ndan çıktı, Okunan Başlıklar’a eklendi.' : 'Bitti. Okunan Başlıklar’a eklendi.');
+}
+function unfinish(id) { const f = finished(); delete f[id]; setPref(OKU + 'okunan', f); restart(id); }
+function restart(id) { setPref(OKU + 'read_' + id, []); setPref(OKU + 'sec_' + id, 0); setPref(OKU + 'scr_' + id + '_0', 0); }
+function toggleQueue(id) {
+  const q = queue();
+  if (q.includes(id)) { setQueue(q.filter((x) => x !== id)); return toast('Okuma Sırası’ndan çıkarıldı.'); }
+  if (q.length >= QMAX) return toast('Okuma Sırası dolu (' + QMAX + ' konu). Önce birini bitir ya da çıkar.');
+  if (isDone(id)) restart(id); // yeniden okunacak: bölüm işaretleri baştan başlar
+  setQueue(q.concat(id)); toast('Okuma Sırası’na eklendi (' + (q.length + 1) + '/' + QMAX + ').');
+}
+let toastT;
+function toast(msg) {
+  let el = $('#toast'); if (!el) { el = document.createElement('div'); el.id = 'toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
+  el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 2600);
+}
+// Yeşil onay tiki: gönderilen PDF kaynağına göre revize edilen konular (index.json "onayli")
+const tick = (m) => (m && m.onayli ? ' <span class="onay" role="img" aria-label="Onaylandı"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.4l3 3 6-6.4" fill="none" stroke="var(--surface)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' : '');
 function clearUnread(id) { if (S.unread.delete(id)) A.setUnread(JSON.stringify([...S.unread])); }
 
 function applyTheme() {
@@ -125,7 +164,7 @@ function openTopic(id, page, block, q) {
 function saveScroll() {
   const c = cur(); if (!c) return;
   c.scroll = window.scrollY;
-  if (c.v === 'reader' && c.curPage != null) setPref('scr_' + c.id + '_' + c.curPage, window.scrollY);
+  if (c.v === 'reader' && c.curPage != null) setPref(OKU + 'scr_' + c.id + '_' + c.curPage, window.scrollY);
 }
 
 // ---------- uygulama güncellemesi ----------
@@ -156,10 +195,10 @@ function bar(title, extra) {
 function topicRow(m) {
   const r = ready(m);
   const rd = r ? readSet(m.id).size : 0;
-  const info = r ? (m.minutes || 0) + ' dk' + (rd ? ' · ' + rd + ' bölüm okundu' : '') + (m.status === 'draft' ? ' · taslak' : '') : '';
+  const info = r ? (m.minutes || 0) + ' dk' + (isDone(m.id) ? ' · okundu' : rd ? ' · ' + rd + ' bölüm okundu' : '') + (m.status === 'draft' && !m.onayli ? ' · taslak' : '') : '';
   return '<div class="row ' + (r ? '' : 'off') + '" ' + (r ? 'data-open="' + esc(m.id) + '"' : '') + '>' +
     '<span class="dot ' + (S.unread.has(m.id) ? '' : 'no') + '"></span>' +
-    '<div class="grow"><div>' + esc(m.title) + '</div>' + (info ? '<div class="small muted">' + info + '</div>' : '') + '</div>' +
+    '<div class="grow"><div>' + esc(m.title) + tick(m) + '</div>' + (info ? '<div class="small muted">' + info + '</div>' : '') + '</div>' +
     (r ? '<span class="chev">' + icon('chev') + '</span>' : '<span class="small muted">yakında</span>') + '</div>';
 }
 
@@ -251,11 +290,11 @@ function vHome() {
     '<button class="tile" data-tab="drugs"><span class="ti">' + icon('pill') + '</span><b>İlaçlar</b><span>' + cnt('drug') + '</span></button>' +
     '<button class="tile" data-tab="calcs"><span class="ti">' + icon('calc') + '</span><b>Hesapla</b><span>' + calcCount() + '</span></button>' +
     '<button class="tile" data-act="galeri"><span class="ti">' + icon('image') + '</span><b>Galeri</b><span id="imgcnt">' + (S.allImgs ? S.allImgs.length : 'görseller') + '</span></button></div>';
-  const lastId = pref('lastTopic', null), lm = lastId && meta(lastId);
-  if (ready(lm)) {
+  const lastId = pref(OKU + 'lastTopic', null), lm = lastId && meta(lastId);
+  if (ready(lm) && (!isDone(lastId) || queue().includes(lastId))) {
     const t = topic(lastId);
     if (t) {
-      const pages = pagesOf(t), p = Math.min(pref('sec_' + lastId, 0), pages.length - 1), rd = readSet(lastId).size;
+      const pages = pagesOf(t), p = Math.min(pref(OKU + 'sec_' + lastId, 0), pages.length - 1), rd = readSet(lastId).size;
       h += '<div class="card tap cont" data-open="' + esc(lastId) + '"><div class="grow"><div class="label">Kaldığın yerden devam et</div>' +
         '<div class="ct">' + esc(lm.title) + '</div>' +
         '<div class="small muted">Bölüm ' + (p + 1) + '/' + pages.length + ': ' + esc(pages[p].title) + '</div>' +
@@ -267,8 +306,60 @@ function vHome() {
   h += '<div id="chgbox">' + (S.changes ? changeCard() : '') + '</div>';
   h += interestingCard();
   h += '<div id="galbox">' + galleryStrip() + '</div>';
+  const q = queue(), dn = Object.keys(finished()).filter((id) => ready(meta(id))).length;
+  h += '<div class="sech"><span>Okumalarım</span><i></i></div>' +
+    homeRow('okunan', 'done', 'Okunan Başlıklar', dn ? dn + ' başlık bitirdin' : 'Bitirdiğin konular burada toplanır', dn) +
+    homeRow('sira', 'queue', 'Okuma Sırası', q.length ? 'Sıradaki: ' + meta(q[0]).title : 'Okumak istediğin konuları sırala', q.length + '/' + QMAX);
   h += '<p class="small muted" style="padding:20px">Kişisel çalışma notlarıdır, klinik karar desteği değildir. Uygulamadan önce orijinal kılavuzu kontrol et.</p>';
   return h;
+}
+
+function homeRow(act, ic, title, sub, cnt) {
+  return '<div class="card tap hrow" data-act="' + act + '"><span class="ti">' + icon(ic) + '</span><div class="grow"><b>' + title + '</b><div class="small muted ell">' + esc(sub) + '</div></div><span class="cnt">' + cnt + '</span><span class="chev">' + icon('chev') + '</span></div>';
+}
+const chaptersSorted = () => S.index.chapters.slice().sort((a, b) => ((a.kind === 'drug') - (b.kind === 'drug')) || a.no - b.no);
+function vFinished() {
+  const f = finished(), all = S.index.topics.filter((m) => ready(m) && f[m.id]);
+  let h = bar('Okunan Başlıklar');
+  if (!all.length) return h + '<div class="empty">Henüz bitirdiğin bir konu yok.<br>Bir konunun bütün bölümlerini okuyunca ya da son sayfada <b>Bitir ✓</b> düğmesine basınca konu buraya eklenir.</div>';
+  h += '<div class="small muted" style="padding:0 20px 4px">' + all.length + ' başlık</div>';
+  chaptersSorted().forEach((ch) => {
+    const ts = all.filter((m) => m.chapter === ch.id); if (!ts.length) return;
+    h += '<div class="card rgrp"><div class="rgh"><b>' + (ch.kind === 'drug' ? 'İlaçlar: ' : ch.no + '. ') + esc(ch.title) + '</b><span class="small muted">' + ts.length + '</span></div>' +
+      ts.map((m) => '<div class="row" data-open="' + esc(m.id) + '"><div class="grow"><div>' + esc(m.title) + tick(m) + '</div><div class="small muted">' + esc(trDate(f[m.id])) + '</div></div><span class="chev">' + icon('chev') + '</span></div>').join('') + '</div>';
+  });
+  return h;
+}
+function vQueue() {
+  const q = queue();
+  let h = bar('Okuma Sırası', '<span class="small muted" style="padding-right:16px">' + q.length + '/' + QMAX + '</span>');
+  if (!q.length) h += '<div class="empty">Okuma sıran boş.<br>En fazla ' + QMAX + ' konu ekleyebilirsin. Bitirdiğin konu buradan kendiliğinden çıkar.</div>';
+  else h += '<div class="card qlist">' + q.map((id, i) => {
+    const m = meta(id), rd = readSet(id).size;
+    return '<div class="qrow"><div class="qmain" data-open="' + esc(id) + '"><span class="qno">' + (i + 1) + '</span><div class="grow"><div>' + esc(m.title) + tick(m) + '</div><div class="small muted">' + (m.minutes || 0) + ' dk' + (rd ? ' · ' + rd + ' bölüm okundu' : '') + '</div></div></div>' +
+      '<div class="qbtn"><button class="icon" data-qmove="-1" data-id="' + esc(id) + '" aria-label="Yukarı taşı" ' + (i ? '' : 'disabled') + '>' + icon('up') + '</button>' +
+      '<button class="icon" data-qmove="1" data-id="' + esc(id) + '" aria-label="Aşağı taşı" ' + (i < q.length - 1 ? '' : 'disabled') + '>' + icon('down') + '</button>' +
+      '<button class="icon" data-qtoggle="' + esc(id) + '" aria-label="Sıradan çıkar">' + icon('close') + '</button></div></div>';
+  }).join('') + '</div>';
+  h += '<div style="margin:12px 16px"><button class="btn full" data-act="siraekle" ' + (q.length >= QMAX ? 'disabled' : '') + '>' + (q.length >= QMAX ? 'Sıra dolu' : '+ Konu ekle') + '</button></div>';
+  return h;
+}
+function vQueueAdd() {
+  return bar('Konu ekle', '<span class="small muted" id="qcnt" style="padding-right:16px"></span>') +
+    '<div class="searchbox">' + icon('search') + '<input id="qa" type="text" enterkeyhint="search" autocomplete="off" placeholder="Konu ya da ilaç adı…" value="' + esc(cur().q || '') + '"></div><div id="qres"></div>';
+}
+function renderQueueAdd() {
+  const c = cur(), n = fold((c.q || '').trim()), q = queue(), full = q.length >= QMAX;
+  $('#qcnt').textContent = q.length + '/' + QMAX;
+  const row = (m) => { const on = q.includes(m.id); return '<div class="row' + (on || !full ? '' : ' off') + '" data-qtoggle="' + esc(m.id) + '"><div class="grow"><div>' + esc(m.title) + tick(m) + '</div><div class="small muted">' + (m.minutes || 0) + ' dk' + (isDone(m.id) ? ' · okundu' : '') + '</div></div><span class="qadd' + (on ? ' on' : '') + '">' + (on ? 'Sırada ✓' : '+ Ekle') + '</span></div>'; };
+  let h = '';
+  chaptersSorted().forEach((ch) => {
+    const ts = S.index.topics.filter((m) => m.chapter === ch.id && ready(m) && (!n || fold(m.title).includes(n))); if (!ts.length) return;
+    const open = n || c.open === ch.id;
+    h += '<div class="card rgrp"><div class="rgh"' + (n ? '' : ' data-chapter="' + esc(ch.id) + '"') + '><b>' + (ch.kind === 'drug' ? 'İlaçlar: ' : ch.no + '. ') + esc(ch.title) + '</b><span class="small muted">' + ts.length + '</span>' +
+      (n ? '' : '<span class="chev" style="transform:rotate(' + (open ? 270 : 90) + 'deg)">' + icon('chev') + '</span>') + '</div>' + (open ? ts.map(row).join('') : '') + '</div>';
+  });
+  $('#qres').innerHTML = (full ? '<div class="small muted" style="padding:4px 24px">Sıra dolu. Yeni konu eklemek için önce birini bitir ya da çıkar.</div>' : '') + (h || '<div class="empty">Bu adla konu yok.</div>');
 }
 
 function vChapters(kind) {
@@ -437,7 +528,7 @@ function hitHtml({ e, snip }, n) {
   }
   const where = [e.pageTitle, e.label].filter(Boolean).join(' › ');
   return '<div class="hit ' + (r ? '' : 'off') + '" ' + (r ? 'data-goto="' + esc(e.m.id) + '" data-page="' + e.page + '" data-block="' + e.block + '" data-q="' + esc(n) + '"' : '') + '>' +
-    '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
+    '<div class="ht">' + (e.m.kind === 'drug' ? '💊' : '📖') + ' <span style="flex:1">' + rich(e.m.title, n) + tick(e.m) + '</span>' + (r ? '' : '<span class="small muted">yakında</span>') + '</div>' +
     (e.isTitle ? '<div class="small muted">' + esc(e.label) + '</div>' : '<div class="where">' + esc(where) + '</div><div class="snip">' + rich(snip, n) + '</div>') + '</div>';
 }
 function renderResults() {
@@ -476,16 +567,20 @@ function vReader(c) {
   const t = topic(c.id);
   if (!t) return bar('Bulunamadı') + '<div class="empty">Bu sayfa henüz yok.</div>';
   const pages = pagesOf(t);
-  if (c.curPage == null) c.curPage = Math.min(pages.length - 1, Math.max(0, c.page >= 0 ? c.page : pref('sec_' + c.id, 0)));
+  if (c.curPage == null) c.curPage = Math.min(pages.length - 1, Math.max(0, c.page >= 0 ? c.page : pref(OKU + 'sec_' + c.id, 0)));
   const p = c.curPage, pg = pages[p];
-  setPref('sec_' + c.id, p); setPref('lastTopic', c.id);
+  setPref(OKU + 'sec_' + c.id, p); setPref(OKU + 'lastTopic', c.id);
   S.highlight = c.q || '';
   const rd = readSet(c.id);
-  let h = bar(t.title, '<button class="icon" data-act="smaller" aria-label="Küçült">' + icon('minus') + '</button><button class="icon" data-act="bigger" aria-label="Büyüt">' + icon('plus') + '</button>');
+  const mt = meta(c.id), inQ = queue().includes(c.id);
+  let h = bar(t.title, tick(mt) + '<button class="icon' + (inQ ? ' qin' : '') + '" data-qtoggle="' + esc(c.id) + '" aria-label="' + (inQ ? 'Okuma listesinden çıkar' : 'Okuma listesine ekle') + '">' + icon(inQ ? 'listin' : 'listadd') + '</button><button class="icon" data-act="smaller" aria-label="Küçült">' + icon('minus') + '</button><button class="icon" data-act="bigger" aria-label="Büyüt">' + icon('plus') + '</button>');
   h += '<div class="chips" id="chips">' + pages.map((x, i) => '<button class="chip ' + (i === p ? 'on' : '') + '" data-page="' + i + '">' + (rd.has(x.key) && i !== p ? '✓ ' : '') + esc(x.title) + '</button>').join('') + '</div>';
   h += '<div class="page"><div><h2>' + esc(pg.title) + '</h2>' + (pg.minutes ? '<div class="small muted">≈ ' + pg.minutes + ' dk okuma</div>' : '') + '</div>';
   if (pg.key === 'ozet') {
-    if (t.status === 'draft' && t.reviewNote) h += '<div class="draft">✎ ' + esc(t.reviewNote) + '</div>';
+    h += '<button class="btn tonal full" data-qtoggle="' + esc(c.id) + '">' + (inQ ? '✓ Okuma listesinde (çıkar)' : '+ Okuma listesine ekle') + '</button>';
+    if (isDone(c.id)) h += '<div class="okd"><span>✓ Bu konuyu bitirdin: ' + esc(trDate(finished()[c.id])) + '</span><button class="btn ghost" data-act="okunmadi">Okunmadı yap</button></div>';
+    if (mt && mt.onayli) h += '<div class="onayli">' + tick(mt) + '<span><b>Onaylandı.</b> Gönderilen kaynağa göre revize edildi. Dozları kullanmadan önce yine de kaynakla karşılaştır.</span></div>';
+    else if (t.status === 'draft' && t.reviewNote) h += '<div class="draft">✎ ' + esc(t.reviewNote) + '</div>';
     h += '<div class="small muted">Son güncelleme: ' + esc(t.updatedAt) + ' · sürüm ' + t.version + (t.mainGuideline ? '<br>Dayanak: ' + esc(t.mainGuideline) : '') + '</div>';
     h += '<ul class="b">' + t.summary.map((s) => '<li>' + rich(s) + '</li>').join('') + '</ul>';
     t.sections.forEach((s, si) => { if (s.ozet) h += '<h3 class="ozh">' + esc(s.title) + '</h3>' + blocksHtml(s.blocks, t, c, 0, (i) => 1000 * (si + 1) + i); });
@@ -525,7 +620,7 @@ function blocksHtml(bl, t, c, p, idOf) {
 }
 function setPage(n) {
   const c = cur(); saveScroll();
-  c.curPage = n; c.jump = null; c.scroll = pref('scr_' + c.id + '_' + n, 0);
+  c.curPage = n; c.jump = null; c.scroll = pref(OKU + 'scr_' + c.id + '_' + n, 0);
   render(false);
 }
 
@@ -814,7 +909,7 @@ function render(fresh) {
   document.body.classList.toggle('reader', c.v === 'reader');
   if (c.v !== 'reader') S.highlight = '';
   G = [];
-  const html = { gallery: () => vGallery(c), home: vHome, topics: () => vChapters('topic'), drugs: vDrugs, calcs: vCalcs, updates: vUpdates, search: vSearch, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
+  const html = { gallery: () => vGallery(c), home: vHome, topics: () => vChapters('topic'), drugs: vDrugs, calcs: vCalcs, updates: vUpdates, search: vSearch, okunan: vFinished, sira: vQueue, siraekle: vQueueAdd, settings: vSettings, calc: () => vCalcOne(c), taptaze: vTaptaze, reader: () => vReader(c) }[c.v]();
   $('#app').innerHTML = html;
   renderTabs();
   document.querySelectorAll('[data-calc]').forEach(updateCalc);
@@ -825,6 +920,10 @@ function render(fresh) {
   }
   if (c.v === 'home' && !S.changes) setTimeout(() => { allChanges(); const el = $('#chgbox'); if (el) el.innerHTML = changeCard(); }, 250);
   if (c.v === 'home' && !S.allImgs) setTimeout(() => { const n = allImages().length, el = $('#imgcnt'); if (el) el.textContent = n; const gb = $('#galbox'); if (gb) gb.innerHTML = galleryStrip(); }, 400);
+  if (c.v === 'siraekle') {
+    renderQueueAdd();
+    const q = $('#qa'); q.addEventListener('input', () => { c.q = q.value; renderQueueAdd(); });
+  }
   if (c.v === 'search') {
     renderResults();
     const q = $('#q'); if (fresh) setTimeout(() => q.focus(), 50);
@@ -840,7 +939,7 @@ function render(fresh) {
       if (el) { requestAnimationFrame(() => { window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 120); }); return; }
     }
     if (fresh && c.page >= 0) { window.scrollTo(0, 0); return; }
-    if (fresh) { window.scrollTo(0, pref('scr_' + c.id + '_' + c.curPage, 0)); return; }
+    if (fresh) { window.scrollTo(0, pref(OKU + 'scr_' + c.id + '_' + c.curPage, 0)); return; }
   }
   window.scrollTo(0, fresh ? 0 : c.scroll || 0);
 }
@@ -863,10 +962,15 @@ document.addEventListener('click', (ev) => {
     return lbOpen(+z.dataset.zoom);
   }
   if (LB.open) return;
-  const el = ev.target.closest('[data-pick],[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
+  const el = ev.target.closest('[data-qmove],[data-qtoggle],[data-pick],[data-jump],[data-grp],[data-calcview],[data-act],[data-open],[data-goto],[data-tab],[data-chapter],[data-page],[data-url],[data-theme],[data-calcopen],[data-step],[data-reset],[data-reveal]');
   if (!el) return;
   const d = el.dataset, c = cur();
   if (d.tab) return tab(d.tab);
+  if (d.qmove) {
+    const q = queue(), i = q.indexOf(d.id), j = i + +d.qmove; if (i < 0 || j < 0 || j >= q.length) return;
+    [q[i], q[j]] = [q[j], q[i]]; setQueue(q); saveScroll(); return render(false);
+  }
+  if (d.qtoggle) { toggleQueue(d.qtoggle); if (c.v === 'siraekle') return renderQueueAdd(); saveScroll(); return render(false); }
   if (d.pick) {
     const calc = el.closest('[data-calc]'), st = calcState[calc.dataset.calc], [gi, oi] = d.pick.split(':').map(Number);
     if (st[gi] === oi) delete st[gi]; else st[gi] = oi;
@@ -890,7 +994,7 @@ document.addEventListener('click', (ev) => {
   }
   if ('reset' in d) { const calc = el.closest('[data-calc]'); calcState[calc.dataset.calc] = {}; calc.querySelectorAll('input[type=checkbox]').forEach((x) => { x.checked = false; x.parentElement.classList.remove('on'); }); calc.querySelectorAll('.opt.on').forEach((x) => x.classList.remove('on')); return updateCalc(calc); }
   if ('calcopen' in d) { c.open = d.calcopen; return render(false); }
-  if (d.chapter) { c.scroll = window.scrollY; c.open = c.open === d.chapter ? '' : d.chapter; return render(false); }
+  if (d.chapter) { c.scroll = window.scrollY; c.open = c.open === d.chapter ? '' : d.chapter; if (c.v === 'siraekle') return renderQueueAdd(); return render(false); }
   if (d.theme) { S.theme = d.theme; setPref('theme', S.theme); applyTheme(); return render(false); }
   if (d.page !== undefined && c.v === 'reader') return setPage(+d.page);
   switch (d.act) {
@@ -900,6 +1004,8 @@ document.addEventListener('click', (ev) => {
     case 'galeri': return go({ v: 'gallery' });
     case 'arrest': return window.Arrest && Arrest.open();
     case 'updates': return go({ v: 'updates' });
+    case 'okunan': case 'sira': case 'siraekle': return go({ v: d.act });
+    case 'okunmadi': unfinish(c.id); toast('Okunmadı olarak işaretlendi.'); saveScroll(); return render(false);
     case 'more': setPref('off_' + d.k, pref('off_' + d.k, 0) + 1); return render(false);
     case 'cleargq': S.gq = ''; $('#gq').value = ''; return renderGallery();
     case 'back': return back();
@@ -914,8 +1020,12 @@ document.addEventListener('click', (ev) => {
     case 'next': {
       const t = topic(c.id), pages = pagesOf(t);
       markRead(c.id, pages[c.curPage].key);
-      if (c.curPage < pages.length - 1) return setPage(c.curPage + 1);
-      return back();
+      const last = c.curPage >= pages.length - 1, rs = readSet(c.id);
+      // Bütün bölümler okununca ya da son sayfada "Bitir" denince konu biter (Kaynaklar sayfası şart değil)
+      if (last || ((!isDone(c.id) || queue().includes(c.id)) && pages.every((x) => x.key === 'kaynaklar' || rs.has(x.key)))) finish(c.id);
+      if (!last) return setPage(c.curPage + 1);
+      const bitti = c.id; back(); setPref(OKU + 'sec_' + bitti, 0); setPref(OKU + 'scr_' + bitti + '_0', 0); // yeniden açılınca baştan
+      return;
     }
   }
 });

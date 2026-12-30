@@ -1,0 +1,60 @@
+# Onaylı konular: PDF kaynağı gönderilip "buna göre revize et" denen konular.
+# derle.py bu listedeki konulara index.json'da "onayli": true yazar; uygulama yeşil tik gösterir.
+# Yeni bir konu PDF ile revize edildiğinde id'sini buraya ekle. Yalnız listeyi uygulamak için: python3 araclar/derle.py /dev/null
+
+# 10 Ara 2026: 3 UpToDate makalesi
+akut-bobrek-hasari
+# 10 Ara 2026: 5 UpToDate makalesi
+ust-gis-kanama
+alt-gis-kanama
+# 13 Ara 2026: 2 UpToDate makalesi; 22 Ara 2026: AHA/ASA 2026 kılavuzu
+intraserebral-kanama
+# 13 Ara 2026: 3 UpToDate makalesi
+status-epileptikus
+# 17 Ara 2026: 5 UpToDate makalesi + 2 ilaç bilgisi
+akut-iskemik-inme-ve-tromboliz-trombektomi
+ilac-alteplaz-tenekteplaz
+ilac-tenekteplaz
+# 28 Ara 2026: 12 UpToDate makalesi
+atesli-notropeni
+dic
+ttp-hus
+kan-transfuzyonu-ve-reaksiyonlari
+hiponatremi
+tumor-lizis-sendromu
+vks-sendromu
+onkolojik-hiperkalsemi
+# 10 Ara 2026: ATLS 11 (travma bölümünün tamamı)
+primer-ve-sekonder-baki
+travma-ekibi-ve-iletisim
+olumcul-dis-kanama-kontrolu
+travmada-havayolu
+toraks-travmasi
+hemorajik-sok-ve-masif-transfuzyon
+txa
+kafa-travmasi-ve-bt-kurallari
+servikal-omurga-nexus-kanada-c-spine
+spinal-kord-yaralanmasi
+e-aciga-cikarma-ve-travma-hipotermisi
+yaniklar-ve-sivi-tedavisi
+inhalasyon-hasari
+kas-iskelet-travmasi
+ekstremite-vaskuler-yaralanmasi
+kompartman-sendromu
+pediatrik-travma
+geriatrik-travma
+gebe-travmasi
+sekonder-baki
+definitif-bakima-transfer
+travma-sistemleri-ve-kitlesel-olay
+yaralanma-onleme-ve-travma-bilgili-bakim
+kotu-haber-verme
+aort-ozofagus-ve-mediasten-yaralanmasi
+abdominal-travma-ve-fast
+pelvik-kirik
+uriner-sistem-travmasi
+penetran-travma
+penetran-boyun-yaralanmasi
+maksillofasiyal-travma
+travmada-goz-yaralanmasi
+savas-ve-kisitli-ortamda-travma
