@@ -58,3 +58,5 @@ penetran-boyun-yaralanmasi
 maksillofasiyal-travma
 travmada-goz-yaralanmasi
 savas-ve-kisitli-ortamda-travma
+# 13 Ara 2026: TUKMOS müfredatı v2.4; 30 Ara 2026: revize edildi
+tukmos-girisimsel-yeterlilikler

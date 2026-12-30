@@ -3789,7 +3789,8 @@
    "updatedAt": "2026-12-30",
    "minutes": 10,
    "summary": "Acil tıp uzmanlık öğrencisinin hangi girişimi hangi düzeyde yapabilmesi gerektiği (TUKMOS çekirdek müfredatı, girişimsel yetkinlikler tablosu).",
-   "kind": "topic"
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "acil-serviste-analjezi-multimodal",
