@@ -3,15 +3,15 @@
  "title": "Furosemid",
  "kind": "drug",
  "chapter": "ilac-kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2026-12-31",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
- "mainGuideline": "ESC 2021/2023 kalp yetmezliği",
+ "mainGuideline": "ESC 2026 kalp yetmezliği",
  "summary": [
   "Kıvrım diüretiği: Henle kulpunda Na-K-2Cl taşıyıcısını inhibe eder.",
-  "Akut kalp yetmezliğinde konjesyon: diüretik kullanmayan hastada 20-40 mg IV; kullananda günlük oral dozun 1-2 katı IV.",
-  "2 saatte idrar sodyumu < 50-70 mmol/L veya 6 saatte idrar < 100-150 mL/saat ise dozu iki katına çıkar.",
+  "Akut kalp yetmezliğinde konjesyon: diüretik kullanmayan hastada 40 mg IV; kullananda günlük oral dozun 2 katı IV (ESC 2026).",
+  "2. saatte idrar sodyumu < 70 mmol/L veya ilk 6 saatte idrar < 100 mL/saat ise dozu iki katına çıkar ya da ikinci diüretik ekle.",
   "Hiperkalemide ek tedavi (volüm yüklü ve böbreği çalışan hastada); hiperkalsemide yalnız sıvı sonrası.",
   "Hipokalemi, hipomagnezemi, hipovolemi ve ototoksisite."
  ],
@@ -31,17 +31,17 @@
      "rows": [
       [
        "Akut kalp yetmezliği (diüretik kullanmayan)",
-       "20-40 mg IV",
+       "40 mg IV",
        "1 mg/kg IV (en çok 40 mg) [T]"
       ],
       [
        "Akut kalp yetmezliği (kronik kullanan)",
-       "Günlük oral dozun 1-2 katı IV (bolus veya infüzyon)",
+       "Günlük oral dozun 2 katı IV (bolus veya infüzyon). Böbrek yetmezliğinde daha yüksek başla",
        "-"
       ],
       [
        "Yanıt yetersiz",
-       "Dozu iki katına çıkar (günlük en çok 400-600 mg); asetazolamid veya tiyazid ekle",
+       "Dozu iki katına çıkar (günde en çok 600 mg, ağır böbrek yetmezliğinde 1000 mg) veya asetazolamid ya da tiyazid ekle",
        "-"
       ],
       [
@@ -51,7 +51,7 @@
       ]
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     },
     {
@@ -72,19 +72,19 @@
      ],
      "outputs": [
       {
-       "label": "IV doz, alt sınır",
-       "expr": "oral == 0 ? 20 : oral",
+       "label": "İlk IV doz",
+       "expr": "oral == 0 ? 40 : min(2*oral, 250)",
        "unit": "mg",
        "decimals": 0
       },
       {
-       "label": "IV doz, üst sınır",
-       "expr": "oral == 0 ? 40 : 2*oral",
+       "label": "Yanıt yetersizse sonraki doz",
+       "expr": "oral == 0 ? 80 : min(4*oral, 250)",
        "unit": "mg",
        "decimals": 0
       }
      ],
-     "note": "2 saatte spot idrar sodyumu < 50-70 mmol/L ise dozu iki katına çıkar (ESC). Hızlı IV verişte (> 4 mg/dk) ototoksisite riski."
+     "note": "2. saatte spot idrar sodyumu < 70 mmol/L ise dozu iki katına çıkar (ESC 2026). Tek bolus 250 mg'da sınırlandı. Hızlı IV verişte (> 4 mg/dk) ototoksisite riski."
     }
    ]
   },
@@ -110,7 +110,7 @@
       ]
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     }
    ]
@@ -129,7 +129,7 @@
       "Sülfonamid alerjisi: çapraz reaksiyon çok nadir."
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     }
    ]
@@ -148,7 +148,7 @@
       "Hiperürisemi, gut."
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     }
    ]
@@ -183,7 +183,7 @@
       ]
      ],
      "refs": [
-      "esc21hf"
+      "esc26hf"
      ]
     }
    ]
@@ -209,8 +209,8 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Kullanmıyorsa 20-40 mg IV.",
-      "Kullanıyorsa oral dozun 1-2 katı IV.",
+      "Kullanmıyorsa 40 mg IV.",
+      "Kullanıyorsa oral dozun 2 katı IV.",
       "2. saatte idrar Na'sına bak.",
       "K ve Mg'yi izle."
      ]
@@ -257,21 +257,21 @@
      "title": "Kurgu vaka",
      "text": "75 yaşında erkek, kronik kalp yetmezliği, evde furosemid 80 mg/gün; 1 haftadır artan ödem ve nefes darlığı, KB 130/80.",
      "question": "Doz?",
-     "answer": "Furosemid 80-160 mg IV; 2. saatte idrar sodyumu ve 6. saatte idrar çıkışına göre dozu artır; K, Mg ve kreatinin izlemi."
+     "answer": "Furosemid 160 mg IV; 2. saatte idrar sodyumu ve 6. saatte idrar çıkışına göre dozu artır; K, Mg ve kreatinin izlemi."
     }
    ]
   }
  ],
  "sources": [
   {
-   "id": "esc21hf",
-   "title": "2021 ESC Guidelines for heart failure + 2023 focused update",
-   "authors": "McDonagh TA, et al.",
-   "journal": "Eur Heart J. 2021;42:3599-3726; 2023;44:3627-3639",
-   "year": 2023,
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
    "type": "guideline",
    "license": "free-copyright",
-   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-and-Chronic-Heart-Failure"
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
   },
   {
    "id": "dm-furosemide-injection",

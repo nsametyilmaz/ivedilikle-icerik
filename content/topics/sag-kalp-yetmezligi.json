@@ -1,0 +1,363 @@
+{
+ "id": "sag-kalp-yetmezligi",
+ "title": "Sağ kalp yetmezliği",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-31",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2026 KY kılavuzu",
+ "summary": [
+  "Sağ ventrikül basınç artışına dayanamaz: genişler, septumu sola iter, sol ventrikül de dolamaz.",
+  "Boyun veni dolgun, akciğer temiz, tansiyon düşükse önce üç nedeni ara: **pulmoner emboli, sağ ventrikül MI, tamponad**.",
+  "En sık neden sol kalp yetmezliğidir; akut tabloda önce PE ve RV MI dışlanır.",
+  "Sıvıyı körlemesine verme. Boş hastada 200-300 mL dene; dolgun hastada diüretik ver.",
+  "Hipotansiyonda noradrenalini erken başla, düşük debide dobutamin ekle.",
+  "Hipoksi, hiperkapni, yüksek PEEP ve hazırlıksız entübasyon sağ ventrikülü çökertir."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve nedenler",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-sag-ventrikul.svg",
+     "title": "Sağ ventrikül neden çöker?",
+     "caption": "Septum düzleşince sol ventrikül kısa eksende 'D' harfine benzer.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Muayene:** dolgun boyun veni, hepatojuguler reflü, bacak ödemi, asit, hassas karaciğer. Kussmaul bulgusu olabilir.",
+      "**EKG:** V1-V4 T negatifliği, sağ aks, sağ dal bloğu, AF. İnferior ST yükselmesinde V4R çek.",
+      "**Laboratuvar:** bilirubin, ALP, GGT ve kreatinin artar. BNP sağ-sol ayrımı yapmaz.",
+      "**Eko:** RV ≥ LV, septum düzleşmesi, TAPSE < 17 mm, geniş ve sabit VCİ."
+     ],
+     "refs": [
+      "utdrhfdx",
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu",
+      "Özgül tedavi"
+     ],
+     "rows": [
+      [
+       "Pulmoner emboli",
+       "Ani başlangıç, tek bacak şiş, RV büyük",
+       "Antikoagülan; şokta tromboliz"
+      ],
+      [
+       "Sağ ventrikül MI",
+       "İnferior STEMI, V4R'de ST yükselmesi",
+       "PKG; nitrat verme"
+      ],
+      [
+       "Sol kalp yetmezliği",
+       "B çizgisi, düşük EF veya HFpEF",
+       "Diüretik, sol KY tedavisi"
+      ],
+      [
+       "Pulmoner hipertansiyon",
+       "Kalın RV duvarı, bilinen hastalık",
+       "Evdeki PH ilacını kesme, merkezi ara"
+      ],
+      [
+       "ARDS, ağır KOAH",
+       "Hipoksi, hiperkapni",
+       "Akciğer koruyucu ventilasyon"
+      ],
+      [
+       "Tamponad",
+       "Perikart sıvısı, pulsus paradoksus",
+       "Drenaj"
+      ],
+      [
+       "LVAD'lı hasta",
+       "Düşük akım alarmı",
+       "LVAD ekibini ara"
+      ]
+     ],
+     "refs": [
+      "utdrhfmx",
+      "esc26hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Acilde tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Hipotansif sağ kalp yetmezliği",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Dolgun boyun veni + temiz akciğer + düşük tansiyon"
+      },
+      {
+       "kind": "step",
+       "text": "O2 (SpO2 ≥ %90), EKG ve V4R, eko, laktat, kan gazı"
+      },
+      {
+       "kind": "decision",
+       "text": "PE, RV MI veya tamponad var mı?",
+       "yes": "Nedeni hemen tedavi et",
+       "no": "Desteğe devam et, nedeni aramayı sürdür"
+      },
+      {
+       "kind": "decision",
+       "text": "Hasta boş mu (VCİ dar, boyun veni düz, RV geniş değil)?",
+       "yes": "200-300 mL kristalloid, yeniden değerlendir",
+       "no": "Sıvı verme"
+      },
+      {
+       "kind": "step",
+       "text": "Noradrenalin başla; düşük debi sürerse dobutamin ekle"
+      },
+      {
+       "kind": "step",
+       "text": "Sinüs ritmini koru: hızlı AF hastayı bozuyorsa kardiyoversiyon"
+      },
+      {
+       "kind": "end",
+       "text": "Yanıt yok: şok ekibi, inhale vazodilatör, mekanik destek"
+      }
+     ],
+     "refs": [
+      "utdrhfmx",
+      "esc26hf",
+      "rv26"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sorun",
+      "Kısa doz"
+     ],
+     "rows": [
+      [
+       "Sıvı yükü, KB iyi",
+       "Furosemid 40 mg IV veya evdeki dozun 2 katı. Ağızdan emilim barsak ödemi nedeniyle güvenilmez"
+      ],
+      [
+       "Boş hasta",
+       "200-300 mL kristalloid. PE'de toplam 500 mL'yi geçmeden vazopresöre dön"
+      ],
+      [
+       "Hipotansiyon",
+       "Noradrenalin 0,05-0,5 mcg/kg/dk [T]"
+      ],
+      [
+       "Düşük debi",
+       "Dobutamin 2-5 mcg/kg/dk başla, en çok 20"
+      ],
+      [
+       "Hipotansiyon + pulmoner hipertansiyon",
+       "Vazopresin 0,01-0,04 Ü/dk eklenebilir [T]"
+      ]
+     ],
+     "refs": [
+      "esc26hf",
+      "utdrhfmx",
+      "utdino",
+      "rv26"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**RV MI'da sıvı refleks değildir.** Boyun veni düzse ve akciğer temizse küçük bolus dene. Boyun veni zaten doluysa sıvı septumu daha da iter.",
+     "refs": [
+      "utdrhfmx"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Hipotansif sağ kalp yetmezliğinde dolgun boyun veni 'sıvı ver' anlamına gelmez. Litrelerce sıvı debiyi artırmaz, düşürür.",
+     "refs": [
+      "utdrhfmx",
+      "rv26"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "solunum",
+   "title": "Ventilasyon: en tehlikeli an",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**NIV'i dikkatli kullan.** Pozitif basınç sağ kalbe dönüşü azaltır; ESC 2026 izole sağ KY ve hipotansiyonda dikkat istiyor.",
+      "**Mümkünse entübe etme.** Yüksek akım nazal oksijen iyi bir ara basamaktır.",
+      "**Entübe edeceksen:** önce noradrenalini başlat, propofolden kaçın, etomidat veya azaltılmış ketamin seç [T], iyi ön oksijenle.",
+      "**Ventilatör:** tidal hacim 6 mL/kg, PEEP'i en düşük yeterli düzeyde tut, plato < 30 cmH2O, hiperkapni ve asidozdan kaçın."
+     ],
+     "refs": [
+      "esc26hf",
+      "rv26",
+      "utdrhfmx"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sağ ventrikül ince duvarlıdır. Hacim artışına uyar ama basınç birden yükselince dakikalar içinde yetersizliğe girer. Büyük PE'nin öldürme yolu budur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sağ koroner arter normalde hem sistolde hem diyastolde dolar. Pulmoner basınç yükselince sistolik akım kaybolur; noradrenalin aort basıncını yükselterek bu akımı geri kazandırır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "PE, RV MI, tamponad: önce bunlar.",
+      "Boyun veni doluysa sıvı verme.",
+      "Noradrenalin erken, dobutamin ikinci.",
+      "RV MI'da nitrat yok.",
+      "Entübasyondan önce vazopresör."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Sağ ventrikül MI üçlüsü: hipotansiyon, dolgun boyun veni, temiz akciğer.",
+      "Kussmaul bulgusu: inspiryumda boyun veni dolgunluğunun artması.",
+      "D işareti sağ ventrikül basınç veya hacim yükünü gösterir.",
+      "Hipoksi, hiperkapni ve asidoz pulmoner damar direncini artırır.",
+      "Sağ kalp yetmezliğinin en sık nedeni sol kalp yetmezliğidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İnferior STEMI'de nitrat vermeden önce V4R çek. 30 saniye sürer.",
+      "Bilinen pulmoner hipertansiyon hastasında evdeki infüzyon pompası durmuşsa bu acildir. Pompayı kapatma, merkezini ara.",
+      "Şok hastasında VCİ geniş ve sabitse sıvıyı durdur, probu sağ ventriküle çevir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "61 yaşında, bir haftadır yatak istirahatinde. Ani nefes darlığı ve bayılma. KB 82/50, nabız 124, SpO2 %88. Boyun venleri dolgun, akciğer temiz. Ekoda RV > LV, septum düz.",
+     "question": "Sıvı mı, vazopresör mü?",
+     "answer": "Olası yüksek riskli PE. Boyun venleri dolgun, bu yüzden sıvı yüklemesi septumu daha çok iter. Oksijen, noradrenalin, heparin ve kontrendikasyon yoksa sistemik tromboliz. Entübasyondan kaçın; kaçınılmazsa vazopresör akarken yap."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
+  },
+  {
+   "id": "ehj26ed",
+   "title": "Acute heart failure in emergency settings: ACVC, HFA ve EUSEM klinik uzlaşısı",
+   "authors": "Price S, Peacock WF, et al.",
+   "journal": "Eur Heart J. 2026 (doi:10.1093/eurheartj/ehag744)",
+   "year": 2026,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag744"
+  },
+  {
+   "id": "utdrhfdx",
+   "title": "UpToDate: Right heart failure: Clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=right%20heart%20failure%20clinical%20manifestations%20diagnosis"
+  },
+  {
+   "id": "utdrhfmx",
+   "title": "UpToDate: Right heart failure: Causes and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=right%20heart%20failure%20causes%20management"
+  },
+  {
+   "id": "utdino",
+   "title": "UpToDate: Inotropic agents in heart failure with reduced ejection fraction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=inotropic%20agents%20heart%20failure"
+  },
+  {
+   "id": "rv26",
+   "title": "Physiology-guided management of acute right ventricular failure and pulmonary hypertension",
+   "authors": "Eraky AM, et al.",
+   "journal": "Med Sci (Basel). 2026;14(6)",
+   "year": 2026,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.3390/medsci14060694"
+  }
+ ]
+}

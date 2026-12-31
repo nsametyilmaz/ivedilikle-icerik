@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 69,
- "updatedAt": "2026-12-30",
+ "contentVersion": 70,
+ "updatedAt": "2026-12-31",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -693,14 +693,63 @@
   },
   {
    "id": "akut-kalp-yetmezligi",
-   "title": "Akut (dekompanse) kalp yetmezliği",
+   "title": "Akut (dekompanse) kalp yetmezliği: acil yönetim",
    "chapter": "kardiyovaskuler",
    "status": "draft",
-   "version": 2,
-   "updatedAt": "2026-12-05",
+   "version": 3,
+   "updatedAt": "2026-12-31",
+   "minutes": 32,
+   "summary": "Tedavi tetkiki beklemez. İlk 10 dakikada hastayı oturt, monitörle, EKG çek; şok ve solunum yetmezliğini ara.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "kalp-yetmezligi-tanisi",
+   "title": "Nefes darlığında kalp yetmezliği tanısı",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-31",
+   "minutes": 23,
+   "summary": "Tek bir bulgu tanı koydurmaz. Öykü, muayene, EKG, akciğer USG ve natriüretik peptidi birleştir.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "akut-pulmoner-odem-scape",
+   "title": "Akut pulmoner ödem ve SCAPE",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-31",
    "minutes": 18,
-   "summary": "ESC 2026 'akut KY' yerine 'dekompanse KY' diyor; hastane içi bakım üç evrede: ilk müdahale, stabilizasyon, taburculuk öncesi ve erken dönem.",
-   "kind": "topic"
+   "summary": "SCAPE: sempatik fırtınayla dakikalar içinde gelişen, tansiyonu çok yüksek akut pulmoner ödem.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "sag-kalp-yetmezligi",
+   "title": "Sağ kalp yetmezliği",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-31",
+   "minutes": 17,
+   "summary": "Sağ ventrikül basınç artışına dayanamaz: genişler, septumu sola iter, sol ventrikül de dolamaz.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "kalp-yetmezligi-ozel-durumlar",
+   "title": "Kalp yetmezliğinde özel durumlar",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2026-12-31",
+   "minutes": 23,
+   "summary": "**Hızlı AF:** instabilse acil kardiyoversiyon. Değilse önce KY'yi tedavi et; düşük EF'te diltiazem verme.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "af-ve-flutter",
@@ -4597,8 +4646,8 @@
    "chapter": "ilac-kardiyovaskuler",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2026-12-31",
    "minutes": 15,
    "summary": "Kıvrım diüretiği: Henle kulpunda Na-K-2Cl taşıyıcısını inhibe eder."
   },
@@ -5210,6 +5259,48 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-31-ilac-furosemid-v2",
+   "date": "2026-12-31",
+   "topicId": "ilac-furosemid",
+   "title": "Furosemid güncellendi",
+   "note": "İlk doz ve yanıt eşikleri ESC 2026 kalp yetmezliği kılavuzuna göre güncellendi."
+  },
+  {
+   "id": "2026-12-31-kalp-yetmezligi-ozel-durumlar-v1",
+   "date": "2026-12-31",
+   "topicId": "kalp-yetmezligi-ozel-durumlar",
+   "title": "Kalp yetmezliğinde özel durumlar eklendi",
+   "note": "Yeni konu: KY'de hızlı AF, inotrop seçimi, HFpEF ve hipotansiyon, diyaliz hastası, yüksek debili KY, Pickering sendromu, ileri KY. Bir özgün şema ve iki gerçek olgu."
+  },
+  {
+   "id": "2026-12-31-sag-kalp-yetmezligi-v1",
+   "date": "2026-12-31",
+   "topicId": "sag-kalp-yetmezligi",
+   "title": "Sağ kalp yetmezliği eklendi",
+   "note": "Yeni konu: sağ kalp yetmezliğinin acilde tanınması, D işareti, sıvı mı vazopresör mü kararı, ventilasyon tuzakları. Bir özgün şema."
+  },
+  {
+   "id": "2026-12-31-akut-pulmoner-odem-scape-v1",
+   "date": "2026-12-31",
+   "topicId": "akut-pulmoner-odem-scape",
+   "title": "Akut pulmoner ödem ve SCAPE eklendi",
+   "note": "Yeni konu: SCAPE'yi tanıma, ilk 15 dakika akışı, NIV ve nitrogliserin dozları, yüksek doz nitratın kanıtı, iki gerçek olgu. İki özgün şema."
+  },
+  {
+   "id": "2026-12-31-kalp-yetmezligi-tanisi-v1",
+   "date": "2026-12-31",
+   "topicId": "kalp-yetmezligi-tanisi",
+   "title": "Nefes darlığında kalp yetmezliği tanısı eklendi",
+   "note": "Yeni konu: nefes darlığında öykü ve muayenenin tanısal değeri, yaşa göre NT-proBNP eşikleri, 8 bölge akciğer USG, grafi, HFpEF ve H2FPEF skoru. Üç özgün şema."
+  },
+  {
+   "id": "2026-12-31-akut-kalp-yetmezligi-v3",
+   "date": "2026-12-31",
+   "topicId": "akut-kalp-yetmezligi",
+   "title": "Akut (dekompanse) kalp yetmezliği: acil yönetim güncellendi",
+   "note": "ESC 2026 tam metnine göre acil ekseninde yeniden yazıldı. Furosemid ilk dozu 40 mg veya evdeki dozun 2 katı, yanıt eşikleri netleşti; kısa doz tablosu, HEARTRISK6 skoru ve 4 şema eklendi. Tanı, pulmoner ödem, sağ kalp yetmezliği ve özel durumlar ayrı konulara ayrıldı."
+  },
   {
    "id": "2026-12-30-ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa-v2",
    "date": "2026-12-30",

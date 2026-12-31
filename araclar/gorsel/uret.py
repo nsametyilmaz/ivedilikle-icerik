@@ -26,3 +26,6 @@ import aks
 kard = os.path.join(HERE, '..', '..', 'content', 'images', 'kardiyo')
 os.makedirs(kard, exist_ok=True)
 aks.build(kard)
+# Kalp yetmezliği şemaları -> content/images/kardiyo
+import ky
+ky.build(kard)

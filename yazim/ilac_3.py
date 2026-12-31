@@ -1,5 +1,5 @@
 from yazim import *
-from kaynakca_kardiyo import ESC_ACS, AHA_ACS, ESC_AF, ESC_HF, ESC_AORT, AHA_ACUTEBP
+from kaynakca_kardiyo import ESC_ACS, AHA_ACS, ESC_AF, ESC_HF, ESC_HF26, ESC_AORT, AHA_ACUTEBP
 from kaynakca_toks import LITFL
 from kaynakca_ilac import DM, TITCK, infuzyon, kgdoz
 
@@ -221,34 +221,35 @@ ilac("ilac-labetalol", "Labetalol", CH, "AHA 2025 kan basıncı + ESC 2024 hiper
      "Labetalol 20 mg IV, 10 dakika sonra 40 mg, sonra 80 mg (hedef < 160/110); magnezyum sülfat, obstetri."))
 
 # ---------------------------------------------------------------- Furosemid
-ilac("ilac-furosemid", "Furosemid", CH, "ESC 2021/2023 kalp yetmezliği",
+ilac("ilac-furosemid", "Furosemid", CH, "ESC 2026 kalp yetmezliği",
  ["Kıvrım diüretiği: Henle kulpunda Na-K-2Cl taşıyıcısını inhibe eder.",
-  "Akut kalp yetmezliğinde konjesyon: diüretik kullanmayan hastada 20-40 mg IV; kullananda günlük oral dozun 1-2 katı IV.",
-  "2 saatte idrar sodyumu < 50-70 mmol/L veya 6 saatte idrar < 100-150 mL/saat ise dozu iki katına çıkar.",
+  "Akut kalp yetmezliğinde konjesyon: diüretik kullanmayan hastada 40 mg IV; kullananda günlük oral dozun 2 katı IV (ESC 2026).",
+  "2. saatte idrar sodyumu < 70 mmol/L veya ilk 6 saatte idrar < 100 mL/saat ise dozu iki katına çıkar ya da ikinci diüretik ekle.",
   "Hiperkalemide ek tedavi (volüm yüklü ve böbreği çalışan hastada); hiperkalsemide yalnız sıvı sonrası.",
   "Hipokalemi, hipomagnezemi, hipovolemi ve ototoksisite."],
- [ESC_HF, DM("Furosemide injection"), TITCK],
- [("Akut kalp yetmezliği (diüretik kullanmayan)", "20-40 mg IV", "1 mg/kg IV (en çok 40 mg) [T]"),
-  ("Akut kalp yetmezliği (kronik kullanan)", "Günlük oral dozun 1-2 katı IV (bolus veya infüzyon)", "-"),
-  ("Yanıt yetersiz", "Dozu iki katına çıkar (günlük en çok 400-600 mg); asetazolamid veya tiyazid ekle", "-"),
+ [ESC_HF26, DM("Furosemide injection"), TITCK],
+ [("Akut kalp yetmezliği (diüretik kullanmayan)", "40 mg IV", "1 mg/kg IV (en çok 40 mg) [T]"),
+  ("Akut kalp yetmezliği (kronik kullanan)", "Günlük oral dozun 2 katı IV (bolus veya infüzyon). Böbrek yetmezliğinde daha yüksek başla", "-"),
+  ("Yanıt yetersiz", "Dozu iki katına çıkar (günde en çok 600 mg, ağır böbrek yetmezliğinde 1000 mg) veya asetazolamid ya da tiyazid ekle", "-"),
   ("Hiperkalemi (hipervolemik)", "40-80 mg IV", "1 mg/kg [T]")],
- refs=["esc21hf"],
+ refs=["esc26hf"],
  hesap=[formul("furo", "Akut KY başlangıç dozu", [gir("oral", "Evde günlük oral furosemid", "mg", 40, 0, 500, 10)],
-               [cik("IV doz, alt sınır", "oral == 0 ? 20 : oral", "mg", 0),
-                cik("IV doz, üst sınır", "oral == 0 ? 40 : 2*oral", "mg", 0)],
-               note="2 saatte spot idrar sodyumu < 50-70 mmol/L ise dozu iki katına çıkar (ESC). Hızlı IV verişte (> 4 mg/dk) ototoksisite riski.")],
+               [cik("İlk IV doz", "oral == 0 ? 40 : min(2*oral, 250)", "mg", 0),
+                cik("Yanıt yetersizse sonraki doz", "oral == 0 ? 80 : min(4*oral, 250)", "mg", 0)],
+               note="2. saatte spot idrar sodyumu < 70 mmol/L ise dozu iki katına çıkar (ESC 2026). Tek bolus 250 mg'da sınırlandı. Hızlı IV verişte (> 4 mg/dk) ototoksisite riski.")],
  fk=[("Etki başlangıcı", "IV 5 dakika (venodilatasyon), diürez 15-30 dakika"), ("Süre", "IV 2 saat (6 saate kadar)")],
  kontr=["Anüri, ağır hipovolemi veya dehidratasyon.", "Ağır hipokalemi veya hiponatremi (düzeltilmeden).", "Hepatik koma.",
         "Sülfonamid alerjisi: çapraz reaksiyon çok nadir."],
  yan=["Hipokalemi, hipomagnezemi, hiponatremi, metabolik alkaloz.", "Hipovolemi, prerenal böbrek hasarı, hipotansiyon.", "Ototoksisite (hızlı yüksek doz, aminoglikozidle).", "Hiperürisemi, gut."],
  etk=[("Aminoglikozidler", "Ototoksisite ve nefrotoksisite"), ("Digoksin", "Hipokalemiye bağlı toksisite"), ("Lityum", "Düzey artar"), ("NSAİİ", "Diüretik etki azalır")],
  ent=["DOSE çalışmasında furosemidin bolus veya sürekli infüzyon olarak verilmesi arasında fark çıkmadı; yüksek doz (oral dozun 2,5 katı) daha fazla dekonjesyon sağladı."],
- hat=["Kullanmıyorsa 20-40 mg IV.", "Kullanıyorsa oral dozun 1-2 katı IV.", "2. saatte idrar Na'sına bak.", "K ve Mg'yi izle."],
+ hat=["Kullanmıyorsa 40 mg IV.", "Kullanıyorsa oral dozun 2 katı IV.", "2. saatte idrar Na'sına bak.", "K ve Mg'yi izle."],
  sin=["Kıvrım diüretikleri Na-K-2Cl kotransporterini inhibe eder.", "Diüretik direncinde tiyazid veya asetazolamid eklemek (sekansiyel nefron blokajı) etkili olabilir."],
  pra=["Hipertansif pulmoner ödemde ilk ilaç nitrogliserin ve NIV'dir; bu hastaların çoğu hipervolemik değil, sıvı yeniden dağılımı vardır.",
       "Sonda takmadan önce idrar çıkışını saatlik izlemenin başka yolu var mı düşün; sonda enfeksiyon riskidir."],
  vk=("Kurgu vaka", "75 yaşında erkek, kronik kalp yetmezliği, evde furosemid 80 mg/gün; 1 haftadır artan ödem ve nefes darlığı, KB 130/80.", "Doz?",
-     "Furosemid 80-160 mg IV; 2. saatte idrar sodyumu ve 6. saatte idrar çıkışına göre dozu artır; K, Mg ve kreatinin izlemi."))
+     "Furosemid 160 mg IV; 2. saatte idrar sodyumu ve 6. saatte idrar çıkışına göre dozu artır; K, Mg ve kreatinin izlemi."),
+ notu="İlk doz ve yanıt eşikleri ESC 2026 kalp yetmezliği kılavuzuna göre güncellendi.")
 
 # ---------------------------------------------------------------- Digoksin
 ilac("ilac-digoksin", "Digoksin", CH, "ESC 2024 AF",

@@ -67,3 +67,9 @@ stemi
 nste-aks
 hs-troponin-algoritmalari
 ekg-yorumlama-omi-stemi-esdegerleri-sgarbossa
+# 31 Ara 2026: kalp yetmezliği (18 UpToDate makalesi + ESC 2026 tam metni)
+akut-kalp-yetmezligi
+kalp-yetmezligi-tanisi
+akut-pulmoner-odem-scape
+sag-kalp-yetmezligi
+kalp-yetmezligi-ozel-durumlar

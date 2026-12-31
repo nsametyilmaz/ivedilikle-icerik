@@ -1,0 +1,538 @@
+{
+ "id": "kalp-yetmezligi-tanisi",
+ "title": "Nefes darlığında kalp yetmezliği tanısı",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-31",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2026 KY kılavuzu + ACVC/HFA/EUSEM 2026",
+ "summary": [
+  "Tek bir bulgu tanı koydurmaz. Öykü, muayene, EKG, akciğer USG ve natriüretik peptidi birleştir.",
+  "NT-proBNP < 300 pg/mL veya BNP < 100 pg/mL akut KY'yi olası kılmaz. Obez hastada ve HFpEF'te yanıltabilir.",
+  "NT-proBNP için KY lehine eşik yaşla değişir: < 50 yaş > 450, 50-74 yaş > 900, > 74 yaş > 1800 pg/mL.",
+  "Akciğer USG'de iki yanda en az ikişer bölgede ≥ 3 B çizgisi, ralden ve grafiden daha güvenilir.",
+  "Normal akciğer grafisi KY'yi dışlamaz.",
+  "Klinik şüphe yüksekse peptid düşük olsa bile eko iste."
+ ],
+ "sections": [
+  {
+   "key": "oyku",
+   "title": "Öykü ve muayene ne kadar güvenilir?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Bulgu",
+      "Duyarlılık",
+      "Özgüllük",
+      "Yorum"
+     ],
+     "rows": [
+      [
+       "Nefes darlığı",
+       "%89",
+       "%51",
+       "Yokluğu KY'yi azaltır, varlığı ayırt etmez"
+      ],
+      [
+       "Ortopne",
+       "%44",
+       "%89",
+       "Varsa değerli"
+      ],
+      [
+       "S3 (galo)",
+       "%4-11",
+       "%99",
+       "Duyarsan güçlü kanıt, duymazsan anlamı yok"
+      ],
+      [
+       "Ral",
+       "%62",
+       "%68",
+       "KOAH ve pnömonide de var"
+      ]
+     ],
+     "refs": [
+      "utddx",
+      "ehj26ed"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**KY lehine:** bilinen KY veya MI, ortopne, gece nefes darlığıyla uyanma, dolgun boyun veni, hepatojuguler reflü, son günlerde kilo artışı.",
+      "**Öne eğilince nefes darlığı (bendopne):** ayakkabı bağlarken 30 saniye içinde başlar, yüksek dolum basıncını düşündürür.",
+      "**Yaşlıda silik gelir:** konfüzyon, iştahsızlık, halsizlik, düşme.",
+      "**Bacak ödemi tek başına zayıf bulgudur.** Venöz yetmezlik, amlodipin, karaciğer ve böbrek hastalığı da yapar."
+     ],
+     "refs": [
+      "esc26hf",
+      "utddx"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "peptid",
+   "title": "BNP ve NT-proBNP",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-natriuretik-peptid.svg",
+     "title": "Natriüretik peptid eşikleri",
+     "caption": "Alt eşik dışlamak için, yaşa göre üst eşik KY lehine kullanılır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Dışlama:** NT-proBNP < 300, BNP < 100 pg/mL veya MR-proANP < 120 pmol/L.",
+      "**NT-proBNP > 5000 pg/mL:** çok yüksek risk, genellikle yatış.",
+      "**Bilinen KY'de** kişinin eski değeriyle karşılaştır. %25-30'dan fazla artış kötüleşmeyi destekler.",
+      "**Sakubitril-valsartan alan hastada NT-proBNP iste.** BNP ilacın etkisiyle yükselir.",
+      "**Böbrek yetmezliğinde** değerler yüksek çıkar ama test yine değerlidir; eşiği tek başına kullanma.",
+      "Dışlama eşiğinin altında olsa da şüphe sürüyorsa eko yap."
+     ],
+     "refs": [
+      "esc26hf",
+      "ehj26ed",
+      "utddx"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "Obez hastada düşük peptid: KY'yi dışlamaz.",
+      "AF'li yaşlıda orta derecede yüksek peptid: KY olmadan da görülür.",
+      "Sepsis ve PE'de yüksek peptid: kalp zorlanmasını gösterir, nedeni göstermez."
+     ],
+     "refs": [
+      "esc26hf",
+      "utddx"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "usg",
+   "title": "Yatak başı USG",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-akciger-usg-8-bolge.svg",
+     "title": "Akciğer USG: 8 bölge",
+     "caption": "Sekiz bölge taraması yaklaşık 2-3 dakika sürer.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "Duyarlılık",
+      "Özgüllük"
+     ],
+     "rows": [
+      [
+       "Akciğer USG (≥ 3 B çizgisi, iki yanda ≥ 2 bölge)",
+       "%85",
+       "%93"
+      ],
+      [
+       "Muayenede ral",
+       "%62",
+       "%68"
+      ]
+     ],
+     "refs": [
+      "ehj26ed"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Karşılaştırmalı meta-analizde akciğer USG'nin duyarlılığı (%88) grafiden (%73) yüksekti.",
+     "refs": [
+      "maw19"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Kalp:** sol ventrikül kasılması kabaca iyi mi, kötü mü? Sağ ventrikül büyük mü? Perikart sıvısı var mı? Belirgin kapak kaçağı var mı?",
+      "**VCİ geniş ve solunumla değişmiyor:** sağ atriyum basıncı yüksek. PE, tamponad ve sağ kalp yetmezliğinde de böyledir.",
+      "**Tekrarla:** B çizgileri tedaviyle saatler içinde azalır, yanıtı izlemek için kullanılabilir."
+     ],
+     "refs": [
+      "ehj26ed",
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/pocus/akciger-b-cizgileri.svg",
+     "title": "B çizgileri",
+     "caption": "Plevradan başlayıp ekranın dibine inen, solunumla hareket eden dikey çizgiler.",
+     "credit": "Özgün şema: İvedilikle"
+    }
+   ]
+  },
+  {
+   "key": "ekg",
+   "title": "EKG, grafi, kan",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-akciger-grafisi.svg",
+     "title": "Grafide konjesyon",
+     "caption": "Şematik çizim. Yatarak çekilen AP grafide kalp olduğundan büyük görünür.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**EKG:** tamamen normal EKG, sol ventrikül sistolik bozukluğunu büyük ölçüde dışlar (negatif öngörü yaklaşık %98). HFpEF'te EKG normal olabilir.",
+      "**EKG'de ara:** iskemi, AF, LBBB, sol ventrikül hipertrofisi, düşük voltaj (tamponad, amiloid).",
+      "**Grafi:** ödem görünüyorsa özgüllüğü çok yüksek, görünmüyorsa KY'yi dışlamaz.",
+      "**Grafinin asıl işi** pnömoni, pnömotoraks ve kitle gibi diğer nedenleri göstermek.",
+      "**Yeni tanı KY'de kan:** hemogram, böbrek, elektrolit, karaciğer, TSH, HbA1c, ferritin ve transferrin satürasyonu."
+     ],
+     "refs": [
+      "utddx",
+      "ehj26ed",
+      "esc26hf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ayirici",
+   "title": "KY mi, başka bir şey mi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tanı",
+      "KY'den ayıran ipucu"
+     ],
+     "rows": [
+      [
+       "KOAH, astım",
+       "Uzamış ekspirium, hışıltı; USG'de A çizgisi, plevra kayması var"
+      ],
+      [
+       "Pnömoni",
+       "Ateş, tek taraflı B çizgisi veya konsolidasyon"
+      ],
+      [
+       "Pulmoner emboli",
+       "Akciğer temiz, sağ ventrikül büyük, tek bacak şiş"
+      ],
+      [
+       "ARDS",
+       "Plevra düzensiz, B çizgileri yamalı, enfeksiyon veya travma öyküsü"
+      ],
+      [
+       "Tamponad",
+       "Boyun veni dolgun, KB düşük, akciğer temiz; perikart sıvısı"
+      ],
+      [
+       "Böbrek yetmezliği",
+       "Kaçırılmış diyaliz, yüksek kreatinin ve potasyum"
+      ],
+      [
+       "Ağır anemi",
+       "Solukluk, taşikardi, sıcak ekstremite"
+      ]
+     ],
+     "refs": [
+      "utddx",
+      "ehj26ed"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**'Kardiyak astım':** pulmoner ödem hışıltı yapabilir. İlk kez hışıltıyla gelen yaşlıda önce KY'yi düşün ve akciğer USG yap.",
+     "refs": [
+      "utddx"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hfpef",
+   "title": "EF normal çıktı: HFpEF olabilir mi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "ESC 2026'da iki grup kaldı: **HFrEF** (EF < %50) ve **HFpEF** (EF ≥ %50; daha önce de %50'nin altına inmemiş).",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "HFpEF için üçü birden: belirti veya bulgu, EF ≥ %50, dolum basıncı yüksekliğini gösteren yapısal veya işlevsel bulgu. Yüksek peptid destekler.",
+      "**Ekoda destekleyenler:** E/e' > 9, PASP > 35 mmHg veya TR hızı > 2,8 m/sn, sol atriyum büyümesi, duvar kalınlaşması.",
+      "**Tipik hasta:** ileri yaş, obezite, hipertansiyon, AF, diyabet, böbrek hastalığı."
+     ],
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "h2fpef",
+     "title": "H2FPEF (HFpEF olasılığı)",
+     "mode": "pick",
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "Olasılık düşük (0-1)",
+       "level": "low",
+       "note": "Yaklaşık %14-24. Başka neden ara"
+      },
+      {
+       "min": 2,
+       "max": 5,
+       "label": "Orta (2-5)",
+       "note": "Yaklaşık %40-84. Eko ve kardiyoloji değerlendirmesi"
+      },
+      {
+       "min": 6,
+       "label": "Olasılık yüksek (≥ 6)",
+       "level": "high",
+       "note": "≥ %90"
+      }
+     ],
+     "note": "Ayaktan, açıklanamayan efor dispnesi için geliştirildi. ESC 2026 bu skorların şüphe uyandırmak için kullanılmasını, kesin tanı için kullanılmamasını istiyor.",
+     "groups": [
+      {
+       "label": "Vücut kitle indeksi > 30",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 2
+        }
+       ]
+      },
+      {
+       "label": "İki veya daha çok tansiyon ilacı",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 1
+        }
+       ]
+      },
+      {
+       "label": "Atriyal fibrilasyon (kalıcı veya paroksismal)",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 3
+        }
+       ]
+      },
+      {
+       "label": "PASP > 35 mmHg",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 1
+        }
+       ]
+      },
+      {
+       "label": "Yaş > 60",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 1
+        }
+       ]
+      },
+      {
+       "label": "E/e' > 9",
+       "options": [
+        {
+         "label": "Hayır",
+         "points": 0
+        },
+        {
+         "label": "Evet",
+         "points": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Seksen yaş üstü sağlıklı insanların %75'inden fazlasında NT-proBNP 125 pg/mL'nin üzerinde. ESC 2026'nın yaşa göre eşik önermesinin nedeni bu."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "S3 duyduğunda KY olasılığı çok yükselir, ama hastaların onda birinden azında duyulur."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dışla: NT-proBNP < 300, BNP < 100.",
+      "Yaş eşikleri: 450, 900, 1800.",
+      "Obez hastada düşük peptide güvenme.",
+      "İki yanda ikişer bölgede ≥ 3 B çizgisi.",
+      "Normal grafi KY'yi dışlamaz."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "En özgül muayene bulgusu S3'tür, duyarlılığı düşüktür.",
+      "Sakubitril BNP'yi yükseltir, NT-proBNP'yi etkilemez.",
+      "ESC 2026: HFrEF < %50, HFpEF ≥ %50; HFmrEF kalktı.",
+      "Kerley B çizgileri interstisyel ödemi, kelebek gölge alveoler ödemi gösterir.",
+      "Peptid obezitede düşük; ileri yaş, AF, böbrek yetmezliği, PE ve sepsiste yüksek bulunur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Prob elindeyse akciğer USG'yi grafiden önce yap. 'KOAH mı, KY mi?' sorusunun en hızlı cevabı budur.",
+      "Hastanın eski NT-proBNP değerini sistemden bul. Yeni değer tek başına daha az şey söyler.",
+      "Boyun venine bakarken başı 45 derece kaldır ve ışığı yandan tut. Kulak memesini oynatan nabız venöz olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "78 yaşında, KOAH ve hipertansiyon öyküsü, vücut kitle indeksi 38. İki gündür nefes darlığı ve hışıltı. Grafi normal okundu. NT-proBNP 620 pg/mL. USG'de iki yanda üçer bölgede 4-5 B çizgisi.",
+     "question": "KY'yi dışladın mı?",
+     "answer": "Hayır. NT-proBNP yaş eşiğinin (1800) altında ama 300'ün üstünde ve hasta obez, yani değer yanıltıcı düşük olabilir. İki taraflı B çizgileri KY lehine çok güçlü. Normal grafi dışlatmaz. KY gibi tedavi et, eko planla; KOAH tedavisini de sürdür."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
+  },
+  {
+   "id": "ehj26ed",
+   "title": "Acute heart failure in emergency settings: ACVC, HFA ve EUSEM klinik uzlaşısı",
+   "authors": "Price S, Peacock WF, et al.",
+   "journal": "Eur Heart J. 2026 (doi:10.1093/eurheartj/ehag744)",
+   "year": 2026,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag744"
+  },
+  {
+   "id": "utddx",
+   "title": "UpToDate: Heart failure: Clinical manifestations and diagnosis in adults",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heart%20failure%20clinical%20manifestations%20diagnosis%20adults"
+  },
+  {
+   "id": "utdhfpef",
+   "title": "UpToDate: Heart failure with preserved ejection fraction: Clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heart%20failure%20preserved%20ejection%20fraction%20diagnosis"
+  },
+  {
+   "id": "maw19",
+   "title": "Akut KY'de akciğer ultrasonu ve grafi: meta-analiz",
+   "authors": "Maw AM, et al.",
+   "journal": "JAMA Netw Open. 2019;2(3):e190703",
+   "year": 2019,
+   "type": "meta-analysis",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2019.0703"
+  }
+ ]
+}

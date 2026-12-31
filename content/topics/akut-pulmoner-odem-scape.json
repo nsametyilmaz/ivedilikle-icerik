@@ -1,0 +1,462 @@
+{
+ "id": "akut-pulmoner-odem-scape",
+ "title": "Akut pulmoner ödem ve SCAPE",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-31",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2026 KY kılavuzu + ACVC/HFA/EUSEM 2026",
+ "summary": [
+  "SCAPE: sempatik fırtınayla dakikalar içinde gelişen, tansiyonu çok yüksek akut pulmoner ödem.",
+  "Sorun çoğu zaman fazla sıvı değil, sıvının akciğere kaymasıdır. İlk ikili **NIV ve nitrat**.",
+  "Damar yolu yoksa dil altı nitrogliserin 0,4 mg ile başla, birkaç dakikada bir yinele.",
+  "SCAPE'de yüksek doz IV nitrogliserin (≥ 100 mcg/dk, bolusla veya bolussuz) düşük dozdan daha hızlı düzeltiyor; kanıt küçük çalışmalardan [T].",
+  "Furosemid yalnız sıvı yükü varsa. Yüksek doz çoğunlukla gerekmez.",
+  "Morfin ve IV beta-bloker rutin yok. SKB < 100 olursa nitratı kes."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Tanı ve mekanizma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-scape-dongu.svg",
+     "title": "SCAPE döngüsü",
+     "caption": "Döngüyü iki noktadan kır: nitrat damarı gevşetir, NIV hipoksiyi ve solunum işini azaltır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Ani başlar:** dakikalar veya birkaç saat. Hasta oturur, terler, konuşamaz, panik içindedir.",
+      "**SKB çoğunda > 160 mmHg**, taşikardi, solunum > 25/dk, SpO2 < %90, yaygın ral veya hışıltı.",
+      "**USG'de yaygın iki taraflı B çizgisi.** Bacak ödemi olmayabilir.",
+      "Tetikleyiciler: ilaç bırakma, iskemi, AF, akut kapak yetersizliği, kaçırılmış diyaliz, renal arter darlığı, ağrı, uyarıcı madde."
+     ],
+     "refs": [
+      "esc26hf",
+      "scaperev"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Tansiyonu normal veya düşük pulmoner ödem SCAPE değildir. Kardiyojenik şok, akut mitral yetersizliği veya ağır aort darlığı düşün; yüksek doz nitrat verme.",
+     "refs": [
+      "scaperev",
+      "ehj26ed"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "İlk 15 dakika",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "SCAPE yaklaşımı",
+     "steps": [
+      {
+       "kind": "start",
+       "text": "Ani ağır nefes darlığı + SKB ≥ 160 + iki taraflı B çizgisi"
+      },
+      {
+       "kind": "step",
+       "text": "Oturt, monitör, EKG. NIV: CPAP veya EPAP 5-10 cmH2O, FiO2 %100 ile başla ve azalt"
+      },
+      {
+       "kind": "step",
+       "text": "Damar yolu açılırken dil altı nitrogliserin 0,4 mg, birkaç dakikada bir"
+      },
+      {
+       "kind": "step",
+       "text": "IV nitrogliserin: ≥ 100 mcg/dk ile başla; hazırsa önce bolus 600-1000 mcg, 2 dakikada [T]"
+      },
+      {
+       "kind": "decision",
+       "text": "10-15 dakikada solunum rahatladı mı, SKB düştü mü?",
+       "yes": "İnfüzyonu 10 dakikada bir azalt, NIV'i yavaşça bırak",
+       "no": "İnfüzyonu 200-400 mcg/dk'ya artır [T]"
+      },
+      {
+       "kind": "decision",
+       "text": "Sıvı yükü var mı (kilo artışı, ödem, geniş VCİ)?",
+       "yes": "Furosemid 40 mg veya evdeki günlük dozun 2 katı IV",
+       "no": "Diüretik ertelenebilir"
+      },
+      {
+       "kind": "end",
+       "text": "Düzelmiyorsa: ikinci vazodilatör, neden için eko, entübasyon hazırlığı"
+      }
+     ],
+     "refs": [
+      "esc26hf",
+      "ehj26ed",
+      "scaperev"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-nitrat-doz.svg",
+     "title": "Nitrogliserin dozu",
+     "caption": "Düşük doz venleri, yüksek doz arterleri de gevşetir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Kısa doz",
+      "Not"
+     ],
+     "rows": [
+      [
+       "Nitrogliserin dil altı veya sprey",
+       "0,4 mg, birkaç dakikada bir",
+       "KB'yi her dozdan önce ölç"
+      ],
+      [
+       "Nitrogliserin IV, standart",
+       "5-20 mcg/dk, en çok 200",
+       "KB 110-160 olan hastada"
+      ],
+      [
+       "Nitrogliserin IV, yüksek doz [T]",
+       "Bolus 600-1000 mcg, sonra 100-400 mcg/dk",
+       "Yalnız SCAPE'de, sürekli izlemle"
+      ],
+      [
+       "Furosemid",
+       "40 mg IV veya evdeki dozun 2 katı",
+       "Yalnız sıvı yükünde"
+      ],
+      [
+       "Midazolam",
+       "1 mg IV, en çok 3 mg",
+       "NIV'e uyum için; solunumu izle"
+      ],
+      [
+       "Nitroprussid",
+       "5-10 mcg/dk başla, titre et [T]",
+       "Nitrata yanıtsız; arter hattı"
+      ]
+     ],
+     "refs": [
+      "ehj26ed",
+      "scaperev",
+      "siddiqua24",
+      "utdadhf"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**KB hedefi:** ilk saatte düşüş en çok %25, 6 saatte SKB 130-140 mmHg.",
+      "**KB > 40 mmHg düştü ama SKB > 100:** infüzyonu yarıya indir. **SKB < 100:** kes.",
+      "**Nitrat verme:** SKB < 90, sağ ventrikül MI, ağır aort darlığı veya hipertrofik obstrüktif kardiyomiyopati, son 24 saatte sildenafil, 48 saatte tadalafil."
+     ],
+     "refs": [
+      "ehj26ed",
+      "utdadhf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kanit",
+   "title": "Yüksek doz nitratın kanıtı ne kadar güçlü?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Çalışma",
+      "Hasta",
+      "Sonuç"
+     ],
+     "rows": [
+      [
+       "Siddiqua 2024 (randomize)",
+       "52",
+       "6 saatte düzelme %65'e karşı %12. Entübasyon %4'e karşı %19 (anlamlı değil)"
+      ],
+      [
+       "Mathew 2021 (pilot)",
+       "25",
+       "Ortalama bolus 872 mcg. Hipotansiyon görülmedi"
+      ],
+      [
+       "Houseman 2023 (HI-DOSE)",
+       "Geriye dönük",
+       "≥ 100 mcg/dk infüzyonla hipotansiyon %4"
+      ],
+      [
+       "Pramudyo 2025 (meta-analiz)",
+       "185",
+       "Mekanik ventilasyon riski %69 daha düşük"
+      ]
+     ],
+     "refs": [
+      "siddiqua24",
+      "mathew21",
+      "hidose",
+      "scapemeta"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Çalışmalar küçük ve ölüm farkı gösterilemedi. ESC 2026 vazodilatörü SKB > 110 mmHg ise 'düşünülebilir' (IIb) diye veriyor ve yüksek doz bolus için ayrı öneri yapmıyor. Bu nedenle bolus dozları **[T]** işaretli; kurum protokolünüze göre kullan.",
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Bütün akut KY hastalarına yoğun vazodilatör vermek işe yaramadı (GALACTIC). Yararı beklenen grup, tansiyonu yüksek pulmoner ödem.",
+     "refs": [
+      "galactic"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "niv",
+   "title": "NIV ve entübasyon",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**CPAP 5 cmH2O ile başla, 10'a çık.** CPAP ve BiPAP'ın ölüm yararı benzer; hiperkapnide BiPAP seç.",
+      "**Maskeyi önce elle tut,** hastaya anlat, sonra bağla. İlk 5 dakika en zor kısım.",
+      "**1 saatte düzelme yoksa** entübasyona hazırlan.",
+      "**Entübasyon tehlikelidir:** sempatik destek kaybolunca KB düşer. Vazopresörü hazır tut, önce iyi oksijenle, PEEP'i sürdür.",
+      "**Entübasyon sonrası nitrat dozunu yeniden ayarla;** sedasyon KB'yi zaten düşürür."
+     ],
+     "refs": [
+      "nivcoch",
+      "ehj26ed",
+      "scaperev"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "SCAPE hastası terler, bağırır, maskeyi iter. 'Sakinleştirelim' diye verilen morfin solunumu baskılar. Hastayı sakinleştiren şey nitrat ve NIV'dir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Hastaların önemli bölümü euvolemiktir. Furosemid en erken 30 dakikada idrar yaptırır; nitrat dakikalar içinde etki eder."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "NIV + nitrat, sonra diüretik.",
+      "Dil altı nitrat damar yolunu beklemez.",
+      "Yüksek tansiyon yoksa SCAPE deme.",
+      "1. saatte KB düşüşü en çok %25.",
+      "Entübasyondan önce vazopresör hazır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Akut pulmoner ödemde NIV ölümü ve entübasyonu azaltır (Cochrane 2019).",
+      "Nitrogliserin düşük dozda venodilatör, yüksek dozda arteriyel dilatördür.",
+      "Sağ ventrikül MI ve PDE-5 inhibitörü kullanımı nitrat kontrendikasyonudur.",
+      "Tekrarlayan ani pulmoner ödem + hipertansiyon + böbrek yetmezliği: iki taraflı renal arter darlığı (Pickering sendromu)."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Yüksek doz nitrat vereceksen infüzyon hızını mcg/dk olarak ekibe yüksek sesle söyle ve yazdır. mL/saat ile karışma en sık hatadır.",
+      "Hazır pompa yoksa dil altı 0,4 mg'ı yinelemek işe yarar: 5 dakikada bir 0,4 mg yaklaşık 80 mcg/dk'dır, ama emilim değişkendir.",
+      "KB düştüğünde infüzyonu birden kesmek yerine kademeli azalt; döngü geri dönebilir.",
+      "Kontrast veya ilaç sonrası nefes darlığında deri bulgusu yoksa ve KB çok yüksekse anafilaksi yerine SCAPE düşün."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: 1000 mcg bolus",
+     "text": "43 yaşında, EF %35. Ani nefes darlığı; KB 230/120, nabız 115, solunum 30/dk, SpO2 %90.",
+     "question": "Ne yapıldı, ne oldu?",
+     "answer": "BiPAP 12/6 başlandı, 1000 mcg nitrogliserin bolus ve 100 mcg/dk infüzyon verildi. 60. dakikada KB 150/113, SpO2 %95 oldu ve entübasyon gerekmedi. Sonra LAD orta bölümünde %90 darlık bulundu ve PKG yapıldı. Tetikleyiciyi aramayı unutma. (Perm J 2024, doi:10.7812/TPP/23.149)"
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: anafilaksi sanılan SCAPE",
+     "text": "70 yaşında, IV kontrastlı BT'den hemen sonra nefes darlığı, SpO2 %74. Anafilaksi denip 3 kez IM adrenalin ve infüzyon verilmiş. SKB > 200; ürtiker, hışıltı yok.",
+     "question": "Neden düzelmedi?",
+     "answer": "Tablo SCAPE'ydi ve adrenalin sempatik fırtınayı besledi. Nitrogliserin ve CPAP başlandı. Lorazepam sonrası hiperkapni gelişti (pH 7,15, pCO2 67) ve hasta entübe edildi; sonunda iyileşti. EF > %60'tı, yani korunmuş EF SCAPE'yi dışlamaz. (Clin Pract Cases Emerg Med 2025, doi:10.5811/cpcem.38444)"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
+  },
+  {
+   "id": "ehj26ed",
+   "title": "Acute heart failure in emergency settings: ACVC, HFA ve EUSEM klinik uzlaşısı",
+   "authors": "Price S, Peacock WF, et al.",
+   "journal": "Eur Heart J. 2026 (doi:10.1093/eurheartj/ehag744)",
+   "year": 2026,
+   "type": "consensus",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag744"
+  },
+  {
+   "id": "scaperev",
+   "title": "Emergency medicine updates: Sympathetic crashing acute pulmonary edema",
+   "authors": "Long B, et al.",
+   "journal": "Am J Emerg Med. 2025;90:35-40",
+   "year": 2025,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2024.12.061"
+  },
+  {
+   "id": "siddiqua24",
+   "title": "SCAPE'de yüksek ve düşük doz IV nitrogliserin: randomize çalışma",
+   "authors": "Siddiqua N, et al.",
+   "journal": "Emerg Med J. 2024;41(2):96-102",
+   "year": 2024,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1136/emermed-2023-213285"
+  },
+  {
+   "id": "scapemeta",
+   "title": "SCAPE'de düşük ve yüksek doz nitrogliserin: meta-analiz",
+   "authors": "Pramudyo M, et al.",
+   "journal": "BMJ Open. 2025;15(6):e099142",
+   "year": 2025,
+   "type": "meta-analysis",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1136/bmjopen-2025-099142"
+  },
+  {
+   "id": "mathew21",
+   "title": "High-dose nitroglycerin bolus for SCAPE: pilot study",
+   "authors": "Mathew R, et al.",
+   "journal": "J Emerg Med. 2021;61(3):271-277",
+   "year": 2021,
+   "type": "study",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jemermed.2021.05.011"
+  },
+  {
+   "id": "hidose",
+   "title": "HI-DOSE SCAPE: yüksek doz nitrogliserin infüzyonu",
+   "authors": "Houseman BS, et al.",
+   "journal": "Am J Emerg Med. 2023;63:74-78",
+   "year": 2023,
+   "type": "study",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2022.10.018"
+  },
+  {
+   "id": "nivcoch",
+   "title": "Non-invasive positive pressure ventilation for cardiogenic pulmonary oedema (Cochrane)",
+   "authors": "Berbenetz N, et al.",
+   "journal": "Cochrane Database Syst Rev. 2019;4:CD005351",
+   "year": 2019,
+   "type": "meta-analysis",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1002/14651858.CD005351.pub4"
+  },
+  {
+   "id": "galactic",
+   "title": "Comprehensive vasodilation vs usual care in acute heart failure (GALACTIC)",
+   "authors": "Kozhuharov N, et al.",
+   "journal": "JAMA. 2019;322(23):2292-2302",
+   "year": 2019,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1001/jama.2019.18598"
+  },
+  {
+   "id": "utdadhf",
+   "title": "UpToDate: Heart failure: Management of acute decompensation and volume overload",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20decompensated%20heart%20failure%20management%20volume%20overload"
+  },
+  {
+   "id": "vscape",
+   "title": "SCAPE tedavi protokolü: olgu serisi",
+   "authors": "Verma A, et al.",
+   "journal": "Perm J. 2024;28(2):116-120",
+   "year": 2024,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.7812/TPP/23.149"
+  },
+  {
+   "id": "vkontrast",
+   "title": "Kontrast madde sonrası SCAPE (olgu)",
+   "authors": "Adams CP, Wade CI",
+   "journal": "Clin Pract Cases Emerg Med. 2025;9(3):282-284",
+   "year": 2025,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.5811/cpcem.38444"
+  }
+ ]
+}

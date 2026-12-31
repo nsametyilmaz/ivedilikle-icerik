@@ -1,0 +1,495 @@
+{
+ "id": "kalp-yetmezligi-ozel-durumlar",
+ "title": "Kalp yetmezliğinde özel durumlar",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2026-12-31",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2026 KY kılavuzu",
+ "summary": [
+  "**Hızlı AF:** instabilse acil kardiyoversiyon. Değilse önce KY'yi tedavi et; düşük EF'te diltiazem verme.",
+  "**Düşük debi:** hipotansiyon ve hipoperfüzyon yoksa inotrop verme.",
+  "**HFpEF ve hipotansiyon:** inotrop değil vazopresör ve hacim değerlendirmesi. Çıkış yolu darlığında inotrop zarar verir.",
+  "**Diyaliz hastası:** kesin tedavi acil diyalizdir. NIV ve nitrat köprüdür; potasyuma bak.",
+  "**Yüksek debili KY:** eller sıcak, nabız basıncı geniş. Nedeni tedavi et; beriberide tiamin hayat kurtarır.",
+  "**Tekrarlayan ani ödem ve hipertansiyon:** renal arter darlığını düşün."
+ ],
+ "sections": [
+  {
+   "key": "af",
+   "title": "Hızlı AF ve KY",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/ky-af-hiz-kontrolu.svg",
+     "title": "Hızlı AF + akut KY",
+     "caption": "Hız çoğu zaman dekompansasyonun sonucudur. Konjesyon düzelince hız da düşer.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**İnstabil hasta:** acil kardiyoversiyon (ESC 2026 Sınıf I). Antikoagülanı da başlat.",
+      "**Düşük EF, instabil ama kardiyoversiyon uygun değil veya işe yaramadı:** IV amiodaron veya digoksin (IIb).",
+      "**Düşük EF, stabil:** uzun dönemde ilk ilaç beta-bloker. Dekompanse hastada akutta IV beta-blokerden kaçın, evdekini sürdür.",
+      "**HFpEF:** hız kontrol ilaçları için sağlam kanıt yok. Diltiazem veya beta-bloker kullanılabilir, hipotansiyona dikkat.",
+      "**Verme (düşük EF):** diltiazem, verapamil, propafenon, flekainid, dronedaron.",
+      "**İstirahat hız hedefi < 110/dk.**",
+      "**Antikoagülan:** CHA2DS2-VA ≥ 2 ise önerilir, 1 ise düşünülür. KY tek başına 1 puandır."
+     ],
+     "refs": [
+      "esc26hf",
+      "utdafhf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Kısa doz"
+     ],
+     "rows": [
+      [
+       "Amiodaron",
+       "300 mg IV 30-60 dakikada, sonra 900-1200 mg/24 saat [T]"
+      ],
+      [
+       "Digoksin",
+       "0,25-0,5 mg IV, sonra 4-6 saatte bir 0,25 mg; 24 saatte en çok 1,5 mg [T]. Böbrek yetmezliğinde azalt"
+      ],
+      [
+       "Diltiazem (yalnız EF korunmuşsa)",
+       "0,25 mg/kg IV, 2 dakikada"
+      ],
+      [
+       "Metoprolol (yalnız EF korunmuşsa)",
+       "2,5-5 mg IV, 2 dakikada"
+      ]
+     ],
+     "refs": [
+      "utdafhf",
+      "esc26hf",
+      "esc24af"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Amiodaron ritmi sinüse çevirebilir. Antikoagülan almayan ve AF süresi 24 saati aşan hastada emboli riskini tart.",
+     "refs": [
+      "utdafhf",
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dusukdebi",
+   "title": "Düşük debi ve inotrop seçimi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Şüphelen:** dar nabız basıncı, soğuk el-ayak, yorgunluk, bulantı, az idrar, diüretiğe yanıtsızlık, laktat artışı.",
+      "**İnotrop koşulu:** SKB < 90 + hipoperfüzyon + sıvı denemesi dahil standart tedaviye yanıtsızlık (IIb).",
+      "**KB düşükse noradrenalin** ile birlikte ver; inotrop damarı da gevşetir."
+     ],
+     "refs": [
+      "esc26hf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İnotrop",
+      "Kısa doz",
+      "Ne zaman seçerim?"
+     ],
+     "rows": [
+      [
+       "Dobutamin",
+       "2-5 mcg/kg/dk başla, genelde 2-10, en çok 20",
+       "KB düşük veya böbrek yetmezliği. Yarı ömrü 2 dakika, ayarı kolay"
+      ],
+      [
+       "Milrinon",
+       "0,125-0,5 mcg/kg/dk, yükleme yapma",
+       "Beta-bloker alan, pulmoner hipertansiyonu olan. Böbrekten atılır, KB düşürür"
+      ],
+      [
+       "Levosimendan",
+       "0,05-0,2 mcg/kg/dk, 24 saat [T]",
+       "Beta-bloker alan. KB düşürür"
+      ]
+     ],
+     "refs": [
+      "esc26hf",
+      "utdino"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Milrinon ile dobutamini karşılaştıran randomize çalışmada fark çıkmadı. Düşük doz dopaminin böbreği koruduğu gösterilemedi.",
+     "refs": [
+      "esc26hf",
+      "utdino"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hfpef",
+   "title": "HFpEF ve hipotansiyon",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**EF normalken tansiyon düşükse** önce hacim, sepsis, PE, tamponad ve kanamayı düşün.",
+      "**İnotrop verme.** Kasılma zaten iyi. Vazopresör seç.",
+      "**Dinamik çıkış yolu darlığı** (hipertrofik kardiyomiyopati, küçük ve hiperkinetik ventrikül): sıvı ver, fenilefrin veya noradrenalin başla, nabzı yavaşlat. Dobutamin, nitrat ve diüretik kötüleştirir.",
+      "**Ağır aort darlığı:** ön yüke bağımlıdır. Diüretiği küçük dozla ver, nitrattan kaçın."
+     ],
+     "refs": [
+      "utdadhf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diyaliz",
+   "title": "Diyaliz hastası",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Sor:** son diyaliz ne zaman, kuru kilosu kaç, bugün kaç kilo, idrarı var mı?",
+      "**Potasyum ve EKG hemen.** Hiperkalemi eşlik edebilir.",
+      "**Kesin tedavi acil diyaliz veya ultrafiltrasyon.** Nefrolojiyi baştan ara.",
+      "**Köprü:** NIV, dil altı ve IV nitrogliserin.",
+      "**Furosemid** yalnız idrarı olan hastada işe yarar.",
+      "**Digoksinden kaçın.** Dar aralık ve potasyum oynamaları toksisiteyi artırır.",
+      "**Fistülde yüksek akım** yüksek debili KY yapabilir. Fistül kolundan KB ölçme."
+     ],
+     "refs": [
+      "utddial",
+      "utdadhf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yuksekdebi",
+   "title": "Yüksek debili KY",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Kalp güçlü pompalar ama doku istediğini alamaz ya da damarlar aşırı gevşektir. Konjesyon vardır, ekstremiteler sıcaktır.",
+     "refs": [
+      "utdhigh"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**İpucu:** sıcak cilt, taşikardi, geniş nabız basıncı, sıçrayıcı nabız, ekoda hiperkinetik ventrikül.",
+      "**Test:** hemogram, TSH ve serbest T4, karaciğer testleri, laktat, kültür; şüphede tiamin düzeyi."
+     ],
+     "refs": [
+      "utdhigh"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "Acilde ne yaparım?"
+     ],
+     "rows": [
+      [
+       "Ağır anemi",
+       "Yavaş transfüzyon: yarım ünite 3-4 saatte, gerekirse furosemid 20-40 mg IV"
+      ],
+      [
+       "Beriberi (alkol, kötü beslenme, bariatrik cerrahi, uzun süreli diüretik)",
+       "Tiamin 100-500 mg IV, sonucu bekleme; magnezyumu düzelt"
+      ],
+      [
+       "Tirotoksikoz",
+       "Antitiroid tedavi. Beta-blokeri düşük dozla ve dikkatle ver"
+      ],
+      [
+       "Sepsis",
+       "Antibiyotik, noradrenalin"
+      ],
+      [
+       "AV fistül",
+       "Üfürüm dinle; damar cerrahisi"
+      ],
+      [
+       "Siroz, obezite, Paget, yaygın deri hastalığı",
+       "Altta yatan hastalık, ölçülü diüretik"
+      ]
+     ],
+     "refs": [
+      "utdhigh"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Damarlar zaten gevşektir. **Vazodilatör verme;** SKB < 90 ise vazopresör kullan.",
+     "refs": [
+      "utdhigh"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pickering",
+   "title": "Pickering sendromu ve ileri KY",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Pickering:** renal arter darlığına bağlı tekrarlayan ani pulmoner ödem. İki taraflı darlıkta veya tek böbrekte görülür.",
+      "**Şüphelen:** EF normal, tansiyon çok yüksek, kreatinin yüksek veya ACEİ/ARB sonrası yükselmiş.",
+      "**Acilde:** NIV ve nitrat. Euvolemik hastada diüretiği zorlama. Taburculuktan önce renal damar görüntüle."
+     ],
+     "refs": [
+      "utdadhf",
+      "vpick"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**İleri KY'yi tanı ve yönlendir:** son 12 ayda ≥ 2 plansız başvuru veya 1 kez inotrop ihtiyacı, giderek artan diüretik dozu, ilaçları tansiyon nedeniyle tolere edememe, dinlenirken belirti. Nakil veya LVAD adayı olabilir; ileri KY merkezine erken haber ver.",
+     "refs": [
+      "esc26hf",
+      "utdadv"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Yaşam sonu evresindeki hastada nefes darlığını düşük doz opiatla rahatlatmak uygundur. Hastanın daha önce söylediği tedavi sınırlarını sor.",
+     "refs": [
+      "esc26hf",
+      "utdrefr"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Yaşlıda tirotoksikoz titreme ve terleme yapmayabilir. Tek bulgusu yeni AF ve kalp yetmezliği olabilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Şoşin beriberi, laktatı yüksek ve sıcak bir şoktur. Sepsis sanılır, tiamin verilince saatler içinde düzelebilir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pickering sendromu, iki taraflı renal arter darlığı olanların yaklaşık %41'inde, tek taraflı olanların %12'sinde bildirildi."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Düşük EF + hızlı AF: diltiazem yok.",
+      "Normal EF + hipotansiyon: dobutamin yok.",
+      "Diyaliz hastası: potasyum, sonra diyaliz.",
+      "Eller sıcak KY: yüksek debi.",
+      "Açıklanamayan laktat + kötü beslenme: tiamin."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ESC 2026: dekompanse KY'de hızlı AF ve instabilite varsa acil kardiyoversiyon, Sınıf I.",
+      "CHA2DS2-VA'da cinsiyet puanı yoktur; KY 1, yaş ≥ 75 2 puandır.",
+      "Yaş beriberi yüksek debili kalp yetmezliği yapar, tedavisi tiamindir.",
+      "Hipertrofik obstrüktif kardiyomiyopatide dobutamin, nitrat ve diüretik darlığı artırır.",
+      "Milrinon fosfodiesteraz-3 inhibitörüdür; etkisi beta reseptöründen bağımsızdır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Fistülü olan hastada fistüle 30 saniye basınca nabız belirgin yavaşlıyorsa (Branham bulgusu) akım kalbi zorluyor olabilir [T].",
+      "Yeni KY ve yeni AF birlikteyse TSH'yı acilde iste. Servise kalırsa unutulur.",
+      "Diyaliz ünitesini NIV'i bağlarken arattır; hazırlık süresi en uzun adımdır.",
+      "Alkol kullanan veya zayıflamış hastada nedeni belirsiz KY ve laktat yüksekliğinde tiamini hemen ver. Zararı çok az."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: 24 yaşında arrest",
+     "text": "24 yaşında, kısa süreli kalp durması sonrası getirildi. Ağır laktik asidoz, geniş nabız basıncı, ekoda yüksek debi. Kumar bağımlılığı nedeniyle uzun süredir kötü besleniyor.",
+     "question": "Eksik olan ne?",
+     "answer": "Tiamin. Tanı şoşin beriberi; tiamin sonrası hasta tamamen düzeldi. Sıcak şok ve açıklanamayan laktatta beslenme öyküsü sor. (J Cardiol Cases 2023, doi:10.1016/j.jccase.2022.11.007)"
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: tekrarlayan ani ödem",
+     "text": "32 yaşında, çalışan tek böbreği var. Üst üste ani pulmoner ödem ve hipertansif acil. Kreatinin 6,2 mg/dL, EF normal. Renal Doppler normal okunmuş.",
+     "question": "Doppler normalse renal arter darlığını dışladın mı?",
+     "answer": "Hayır. Anjiyografide renal arter darlığı bulundu, stentle ataklar bitti. Klinik tipikse Doppler ile yetinme. (Radiol Case Rep 2023, doi:10.1016/j.radcr.2023.04.063)"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
+  },
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "utdafhf",
+   "title": "UpToDate: Atrial fibrillation and heart failure: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20heart%20failure%20management"
+  },
+  {
+   "id": "utdino",
+   "title": "UpToDate: Inotropic agents in heart failure with reduced ejection fraction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=inotropic%20agents%20heart%20failure"
+  },
+  {
+   "id": "utddial",
+   "title": "UpToDate: Management of heart failure in patients on dialysis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heart%20failure%20dialysis%20management"
+  },
+  {
+   "id": "utdhigh",
+   "title": "UpToDate: Clinical manifestations, diagnosis, and management of high-output heart failure",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=high-output%20heart%20failure"
+  },
+  {
+   "id": "utdadhf",
+   "title": "UpToDate: Heart failure: Management of acute decompensation and volume overload",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acute%20decompensated%20heart%20failure%20management%20volume%20overload"
+  },
+  {
+   "id": "utdrefr",
+   "title": "UpToDate: Management of refractory heart failure with reduced ejection fraction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=refractory%20heart%20failure%20management"
+  },
+  {
+   "id": "utdadv",
+   "title": "UpToDate: Clinical manifestations and diagnosis of advanced heart failure",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=advanced%20heart%20failure%20diagnosis"
+  },
+  {
+   "id": "vberi",
+   "title": "Shoshin beriberi (olgu)",
+   "authors": "Murase C, et al.",
+   "journal": "J Cardiol Cases. 2023;27(3):128-131",
+   "year": 2023,
+   "type": "case",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jccase.2022.11.007"
+  },
+  {
+   "id": "vpick",
+   "title": "Tek böbrekli hastada Pickering sendromu (olgu)",
+   "authors": "Malas A, et al.",
+   "journal": "Radiol Case Rep. 2023;18(8):2618-2620",
+   "year": 2023,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.radcr.2023.04.063"
+  }
+ ]
+}
