@@ -1,116 +1,616 @@
 {
  "id": "vt-ve-genis-qrs-tasikardi",
- "title": "VT ve geniş QRS'li taşikardi",
+ "title": "Geniş QRS'li taşikardi: tanı ve acil tedavi",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESC 2022 VA + ERC 2025",
+ "mainGuideline": "ESC 2022 VA + AHA 2025 + ERC 2025",
  "summary": [
-  "Geniş QRS'li taşikardi aksi kanıtlanana kadar VT'dir; özellikle yapısal kalp hastalığı ve MI öyküsü varsa.",
-  "Instabil: senkronize kardiyoversiyon. Nabızsız: defibrilasyon.",
-  "Stabil monomorfik VT: elektriksel kardiyoversiyon veya ilaç (ESC 2022: prokainamid; amiodaron yapısal hastalıkta).",
-  "Polimorfik VT: iskemi ara; QT uzunsa torsades (magnezyum, hız artırma).",
-  "Verapamil geniş QRS'li taşikardide verilmez."
+  "**Geniş QRS (≥ 120 ms) + > 100/dk:** aksi kanıtlanana kadar VT. Olguların %80'i, kalp hastalarında %90'dan fazlası VT'dir.",
+  "**Tansiyonun iyi olması VT'yi dışlatmaz.** Hasta konuşuyor diye SVT deme.",
+  "**İnstabil:** senkronize şok, 120-150 J, yetmezse artır. Polimorfikse veya nabız yoksa senkronsuz şok.",
+  "**Stabil:** sedasyonla şok (ESC Sınıf I) veya ilaç: prokainamid (IIa), amiodaron (IIb).",
+  "**Verapamil ve diltiazem verme** (Sınıf III). Tek istisna, kesin tanılı fasiküler VT.",
+  "**Düzensiz + geniş + çok hızlı:** WPW + AF. Adenozin dahil AV düğüm blokeri yok, şokla."
  ],
  "sections": [
   {
-   "key": "ayirim",
-   "title": "VT mi, aberan SVT mi?",
-   "minutes": 3,
+   "key": "akis",
+   "title": "İlk 10 dakika",
+   "minutes": 4,
    "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-acil-akis.svg",
+     "title": "Nabızlı geniş QRS: acil akış",
+     "caption": "Önce stabil mi, sonra düzenli mi, sonra tanı.",
+     "credit": "Özgün şema: İvedilikle"
+    },
     {
      "type": "list",
      "items": [
-      "VT lehine: AV dissosiyasyon (füzyon ve yakalama atımları), QRS > 160 ms, aşırı sol aks (kuzeybatı aks), prekordiyal konkordans, MI veya yapısal kalp hastalığı öyküsü, yaş > 35.",
-      "**Brugada ölçütleri:** prekordiyal derivasyonlarda RS yok → VT; RS > 100 ms → VT; AV dissosiyasyon → VT; V1-2 ve V6'da VT morfolojisi → VT.",
-      "**aVR yaklaşımı (Vereckei):** aVR'de başlangıçta R dalgası → VT; ilk r veya q > 40 ms → VT; inen kolda çentik → VT; Vi/Vt ≤ 1 → VT."
+      "**Nabız yoksa** arrest: defibrilasyon ve KPR.",
+      "**Pedleri yapıştır,** monitör, damar yolu, oksijen gerekiyorsa.",
+      "**12 derivasyonlu EKG çek** (Sınıf I). İnstabilse ritim şeridi yeter, şoku geciktirme.",
+      "**Eski EKG'yi bul.** Ayırıcı tanıda en değerli belge budur.",
+      "**Kan:** K, Mg, kreatinin, kan gazı. Göğüs ağrısı varsa veya instabilse troponin; digoksin alıyorsa düzeyi."
      ],
+     "ordered": true,
      "refs": [
-      "esc22va"
-     ]
-    },
-    {
-     "type": "callout",
-     "kind": "warning",
-     "text": "Ölçütler hiçbir zaman %100 değil. Emin değilsen VT gibi tedavi et; SVT gibi tedavi edilen VT'de verapamil kollapsa yol açabilir."
-    }
-   ]
-  },
-  {
-   "key": "tedavi",
-   "title": "Tedavi",
-   "minutes": 3,
-   "blocks": [
-    {
-     "type": "flow",
-     "title": "Nabızlı geniş QRS'li taşikardi",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Geniş QRS, nabız var"
-      },
-      {
-       "kind": "decision",
-       "text": "Instabil mi? (şok, senkop, iskemi, KY)",
-       "yes": "Senkronize kardiyoversiyon (sedasyonla); en fazla 3 deneme, sonra amiodaron 300 mg 10-20 dk ve tekrar",
-       "no": "Stabil"
-      },
-      {
-       "kind": "decision",
-       "text": "Düzenli monomorfik mi?",
-       "yes": "Prokainamid veya amiodaron; ya da elektif kardiyoversiyon",
-       "no": "Düzensiz: AF + aberasyon, AF + WPW, polimorfik VT"
-      },
-      {
-       "kind": "end",
-       "text": "Altta yatan nedeni ara: iskemi, elektrolit, ilaç, yapısal hastalık"
-      }
-     ],
-     "refs": [
-      "esc22va",
-      "erc25als"
+      "utdgqy",
+      "utdgqt",
+      "aha17va"
      ]
     },
     {
      "type": "table",
      "headers": [
-      "İlaç",
-      "Doz"
+      "Öneri",
+      "ESC 2022",
+      "AHA 2017",
+      "AHA 2025"
      ],
      "rows": [
       [
-       "Amiodaron",
-       "ERC: 300 mg IV 10-20 dk'da, sonra 900 mg/24 saat. AHA: 150 mg 10 dk'da, gerekirse tekrar, sonra 1 mg/dk 6 saat"
+       "İnstabil: senkronize şok",
+       "I",
+       "I",
+       "1"
+      ],
+      [
+       "Stabil VT: senkronize şok",
+       "I (sedasyon riski düşükse)",
+       "I",
+       "1 (ilaç başarısız veya verilemiyor)"
       ],
       [
        "Prokainamid",
-       "10-15 mg/kg IV 20-50 mg/dk hızla (hipotansiyon, QRS %50 genişleme veya toplam 17 mg/kg'da dur) [T]; Türkiye'de bulunmayabilir"
+       "IIa",
+       "IIa",
+       "2b"
       ],
       [
-       "Lidokain",
-       "1-1,5 mg/kg IV; iskemik VT'de"
+       "Amiodaron",
+       "IIb",
+       "IIb",
+       "2b"
       ],
       [
-       "Magnezyum",
-       "Torsades: 2 g IV 1-2 dk'da (arrest) ya da 10-15 dk'da (nabızlı)"
+       "Sotalol IV",
+       "IIb (kalp sağlamsa)",
+       "IIb",
+       "2b"
+      ],
+      [
+       "Adenozin (düzenli, tek biçim, tanı belirsiz)",
+       "IIa (SVT şüphesi)",
+       "-",
+       "2b"
+      ],
+      [
+       "Verapamil, diltiazem (tanı belirsiz)",
+       "III",
+       "III",
+       "3: zararlı"
       ]
      ],
      "refs": [
       "esc22va",
-      "erc25als",
+      "aha17va",
       "aha25als"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "\"İnstabil\" derken ne arıyorum?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Şok: SKB < 90, soğuk ekstremite",
+        "Senkop veya bilinç değişikliği",
+        "Miyokard iskemisi",
+        "Ağır kalp yetmezliği",
+        "Yeni ROSC sonrası hasta"
+       ],
+       "refs": [
+        "rcuk25als"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "ERC'nin beş bulgusu"
+    }
+   ]
+  },
+  {
+   "key": "tani",
+   "title": "VT mi, SVT mi?",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Önce hastaya sor",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "**MI, kalp yetmezliği, düşük EF, ICD**",
+       "VT, %90'dan fazla"
+      ],
+      [
+       "**35 yaş üstü**",
+       "VT olasılığı %85"
+      ],
+      [
+       "**Genç, yıllardır aynı ataklar**",
+       "SVT lehine (35 yaş altında %70)"
+      ],
+      [
+       "**Kalıcı AF + düzenli geniş QRS**",
+       "Büyük olasılıkla VT. AF kendiliğinden düzenli olmaz"
+      ],
+      [
+       "**Flekainid, TCA, diyaliz, böbrek yetmezliği**",
+       "İlaç veya hiperkalemi"
+      ]
+     ],
+     "refs": [
+      "utdgqt"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-vt-ipuclari.svg",
+     "title": "EKG'de VT lehine bulgular",
+     "caption": "Bu bulgular VT'yi destekler. Yoklukları SVT demek değildir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-algoritmalar.svg",
+     "title": "Üç algoritma yan yana",
+     "caption": "Acilde Basel veya aVR yöntemi en hızlısı.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Algoritma",
+      "Nasıl?",
+      "Performans"
+     ],
+     "rows": [
+      [
+       "**Basel (2022)**",
+       "3 ölçütten 2'si: klinik risk (MI, ileri KY, ICD/CRT [T]); DII'de ilk tepe > 40 ms; aVR'de ilk tepe > 40 ms",
+       "Duyarlılık %93, özgüllük %90. Ortanca 36 saniye"
+      ],
+      [
+       "**aVR (Vereckei 2008)**",
+       "İlk dalga R; ilk r/q > 40 ms; inen kolda çentik; Vi/Vt ≤ 1. Biri varsa VT",
+       "Ortanca 50 saniye"
+      ],
+      [
+       "**Brugada (1991)**",
+       "V1-V6'da RS yok; RS > 100 ms; AV ayrışma; V1 ve V6 biçimi",
+       "İlk yayında %99/%97; sonra duyarlılık %79-92, özgüllük %43-70"
+      ]
+     ],
+     "refs": [
+      "basel22",
+      "vereckei08",
+      "utdgqt"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**\"Genç ve stabil, demek ki SVT.\"** İdiyopatik VT tam bu hastada görülür.",
+      "**Adenozin döndürdü, demek ki SVT.** Çıkış yolu VT'si de adenozinle durabilir.",
+      "**Artefakt:** titreyen hastada dar QRS'ler sahte dalgaların içinden aralıkla geçer. Nabza ve SpO2 dalgasına bak.",
+      "**Makinenin yorumu:** \"sinüs taşikardisi, dal bloğu\" yazabilir."
+     ],
+     "refs": [
+      "utdgqt",
+      "utdgqy"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Brugada'nın 4. basamağı: V1 ve V6 biçimi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "",
+        "V1-V2",
+        "V6"
+       ],
+       "rows": [
+        [
+         "**Sağ dal bloğu gibi**",
+         "Tek R, qR veya R > r'",
+         "QS ya da R/S < 1"
+        ],
+        [
+         "**Sol dal bloğu gibi**",
+         "İlk R > 30 ms, S'de çentik, RS > 70 ms",
+         "QR veya QS"
+        ]
+       ],
+       "refs": [
+        "utdgqt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bu biçimler VT lehine"
+    },
+    {
+     "type": "fold",
+     "title": "Muayene ne katar?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Boyunda düzensiz dev (cannon) A dalgaları** ve değişen S1 şiddeti AV ayrışmadır: VT.",
+        "**Göğüste cihaz** var mı, bak. ICD'li hastada geniş QRS VT'dir.",
+        "**Diyaliz fistülü** hiperkalemi düşündürür."
+       ],
+       "refs": [
+        "utdgqt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Boyun veni, cihaz, fistül"
+    }
+   ]
+  },
+  {
+   "key": "duzensiz",
+   "title": "Düzensizse",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-duzensiz.svg",
+     "title": "Düzensiz geniş QRS",
+     "caption": "RR değişkenliği %10'un üzerindeyse düzensizdir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ritim",
+      "Yap",
+      "Yapma"
+     ],
+     "rows": [
+      [
+       "**WPW + AF**",
+       "Senkronize şok (200 J). Stabilse ibutilid veya prokainamid",
+       "Adenozin, beta-bloker, verapamil, diltiazem, digoksin, IV amiodaron"
+      ],
+      [
+       "**Torsades**",
+       "Senkronsuz şok, magnezyum 2 g",
+       "Amiodaron, sotalol, prokainamid"
+      ],
+      [
+       "**İskemik polimorfik VT**",
+       "Senkronsuz şok, beta-bloker, amiodaron, anjiyografi",
+       "Magnezyuma güvenmek"
+      ],
+      [
+       "**AF + eski dal bloğu**",
+       "AF gibi hız kontrolü",
+       "VT sanıp yüklemek"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha25als",
+      "utdtasi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sok",
+   "title": "Kardiyoversiyon",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-enerji.svg",
+     "title": "Senkron mu, senkronsuz mu?",
+     "caption": "Cihaz QRS ile T'yi ayıramıyorsa senkronsuz ver.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kaynak",
+      "Nabızlı monomorfik VT, ilk enerji (bifazik)"
+     ],
+     "rows": [
+      [
+       "ERC / RCUK 2025, EHRA 2024",
+       "120-150 J, basamaklı artır"
+      ],
+      [
+       "UpToDate",
+       "Bir makalede 100 J, diğerinde 200 J"
+      ],
+      [
+       "AHA 2025",
+       "VT için ayrı değer vermez; cihaz üreticisinin önerisi"
+      ]
+     ],
+     "refs": [
+      "rcuk25als",
+      "ehra24es",
+      "utdgqy",
+      "utdsmvt",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Uygulamanın seçimi:** 120-150 J ile başla, sonra en yüksek enerji. Üç şok tutmazsa amiodaron 300 mg (10-20 dk) veya prokainamid 10-15 mg/kg (20 dk), ardından yeniden şok.",
+     "refs": [
+      "rcuk25als"
      ]
     },
     {
      "type": "list",
      "items": [
-      "**Torsades:** QT uzatan ilaçları kes, K > 4,5 mEq/L ve Mg normal tut, magnezyum; dirençli olguda isoproterenol veya geçici pacing (hız 90-110/dk) [T].",
-      "**Elektriksel fırtına:** 24 saatte ≥ 3 VT/VF atağı. Beta-bloker (propranolol), amiodaron, sedasyon, gerekirse entübasyon; elektrofizyoloji ile ablasyon."
+      "**Sedasyon:** etomidat 0,1 mg/kg, propofol 0,5 mg/kg veya midazolam 1-2 mg + fentanil [T]. Hipotansifte dozu azalt.",
+      "**ICD veya pil varsa** ped cihazdan en az 8 cm uzakta, tercihen ön-arka.",
+      "**Digoksin zehirlenmesi:** kardiyoversiyondan kaçın. Zorunluysa önce lidokain 1 mg/kg (en çok 100 mg), en düşük enerji.",
+      "**Antikoagülan beklenmez:** VT şoku için gerekmez [T]."
      ],
      "refs": [
+      "ehra24es",
+      "utdkv"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "Stabil hastada ilaç",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç (ESC sınıfı)",
+      "Doz (IV)",
+      "Verme"
+     ],
+     "rows": [
+      [
+       "**Adenozin** (SVT şüphesinde IIa)",
+       "6 mg, sonra 12 mg, hızlı. Yalnız düzenli ve tek biçimliyse",
+       "Düzensiz, polimorfik veya instabil hasta (AHA 2025 Sınıf 3)"
+      ],
+      [
+       "**Prokainamid** (IIa)",
+       "10-15 mg/kg, 20 dakikada (en çok 1 g; hız ≤ 50 mg/dk). İdame 1-4 mg/dk",
+       "Ağır KY, akut MI, son dönem böbrek yetmezliği, uzun QT. Türkiye'de bulunmayabilir [T]"
+      ],
+      [
+       "**Amiodaron** (IIb)",
+       "AHA: 150 mg, 10 dakikada, yinelenir; 1 mg/dk 6 saat, 0,5 mg/dk 18 saat. ERC: 300 mg, 10-60 dakikada; sonra 900 mg/24 saat",
+       "Uzun QT, torsades, WPW + AF"
+      ],
+      [
+       "**Lidokain**",
+       "1-1,5 mg/kg; 5-10 dakikada bir 0,5-0,75 mg/kg, toplam 3 mg/kg. İdame 1-4 mg/dk",
+       "İleri AV blok. Akut iskemi dışında etkisi zayıf (%10-20)"
+      ],
+      [
+       "**Sotalol** (IIb)",
+       "1,5 mg/kg (yaklaşık 100 mg), 5 dakikada",
+       "Uzun QT, KY, böbrek yetmezliği"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha25als",
+      "rcuk25als",
+      "aha17va",
+      "utdgqy"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**PROCAMIO (62 hasta):** VT 40 dakikada prokainamidle %67, amiodaronla %38 sonlandı. Ağır kardiyak olay %9'a karşı %41.",
+      "**Amiodaron hemen döndürmez.** Türkiye'de çoğu acilde eldeki ilaçtır; asıl işi tekrarı önlemektir. Dönmezse şokla.",
+      "**İkinci antiaritmiği ekleme.** Tansiyon düşer, QT uzar.",
+      "**Prokainamidde EHRA 2024 daha temkinli:** en çok 500-750 mg; geçirilmiş MI ve düşük EF'de kaçın. ESC 2022 yalnız ağır KY, akut MI ve son dönem böbrek yetmezliğini dışlar."
+     ],
+     "refs": [
+      "procamio",
+      "utdgqy",
+      "ehra24es",
       "esc22va"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "prokainamid-gq",
+     "title": "Prokainamid",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "10 mg/kg (PROCAMIO)",
+       "expr": "min(10*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "15 mg/kg, en çok 1 g (ERC)",
+       "expr": "min(15*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "10 mg/kg için hız (20 dakikada)",
+       "expr": "min(10*kg, 1000)/20",
+       "unit": "mg/dk",
+       "decimals": 0
+      },
+      {
+       "label": "Kesin üst sınır (17 mg/kg, AHA)",
+       "expr": "17*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Hız 50 mg/dk'yı geçmesin. Ritim dönünce, tansiyon düşünce veya QRS %50 genişleyince dur."
+    },
+    {
+     "type": "calc",
+     "id": "amio-gq",
+     "title": "Amiodaron infüzyon hızı (AHA şeması)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "mg",
+       "label": "Torbadaki amiodaron",
+       "unit": "mg",
+       "default": 900,
+       "min": 150,
+       "max": 1200,
+       "step": 50
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim (%5 dekstroz)",
+       "unit": "mL",
+       "default": 500,
+       "min": 100,
+       "max": 1000,
+       "step": 50
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Derişim",
+       "expr": "mg/ml",
+       "unit": "mg/mL",
+       "decimals": 2
+      },
+      {
+       "label": "İlk 6 saat (1 mg/dk)",
+       "expr": "60/(mg/ml)",
+       "unit": "mL/saat",
+       "decimals": 0
+      },
+      {
+       "label": "Sonraki 18 saat (0,5 mg/dk)",
+       "expr": "30/(mg/ml)",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Periferik yolda derişim 2 mg/mL'yi geçmesin. Heparinle aynı hattan verme."
+    },
+    {
+     "type": "calc",
+     "id": "lido-gq",
+     "title": "Lidokain",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İlk bolus (1 mg/kg)",
+       "expr": "kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "İlk bolus (1,5 mg/kg)",
+       "expr": "1.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Yineleme (0,5-0,75 mg/kg), alt",
+       "expr": "0.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "1 saatte en yüksek (3 mg/kg, en çok 300)",
+       "expr": "min(3*kg, 300)",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "KY, karaciğer yetmezliği ve yaşlıda idameyi düşük tut. Uyuşma, konfüzyon, nöbet: kes [T]."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "80 kg, eski MI, stabil VT 168/dk, KB 118/70, EF %45",
+     "steps": [
+      "Sedasyon riski düşükse ilk seçim 120-150 J senkronize şok",
+      "Prokainamid varsa 10 × 80 = 800 mg, 20 dakikada (40 mg/dk)",
+      "Yoksa amiodaron 150 mg + 100 mL %5 dekstroz, 10 dakikada; yanıt yoksa şok"
+     ],
+     "result": "Şok, ya da 800 mg prokainamid, ya da 150 mg amiodaron"
+    }
+   ]
+  },
+  {
+   "key": "sonra",
+   "title": "Ritim döndükten sonra",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Yeni 12 derivasyonlu EKG:** ST yükselmesi, QTc, delta, Brugada deseni ara.",
+      "**Yatır, monitörle izle.** Sürekli VT geçiren hasta taburcu edilmez.",
+      "**Eko herkese.** Koroner hastalık şüphesinde anjiyografi; ardından kardiyak MR (ESC IIa).",
+      "**VT EKG'sini sakla.** Ablasyonda odağın yerini gösterir.",
+      "**İnfüzyon** döndükten sonra çoğu hastada durdurulabilir; tekrarlıyorsa sürdür."
+     ],
+     "refs": [
+      "esc22va",
+      "utdgqy"
      ]
     }
    ]
@@ -123,12 +623,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Yapısal kalp hastalığı olan erişkinde geniş QRS'li taşikardilerin yaklaşık %80'i VT'dir; hemodinamik stabilite VT'yi dışlamaz."
-    },
-    {
-     "type": "callout",
-     "kind": "interesting",
-     "text": "ESC 2022'de stabil VT'de prokainamid, amiodarona göre daha az yan etki ve daha yüksek sonlanma oranıyla öne çıktı (PROCAMIO çalışması)."
+     "text": "Uzmanlar bile yanılır: 2024'teki bir çalışmada elektrofizyolog olmayan kardiyologlar geniş QRS'li taşikardilerin %73'ünü doğru bildi, VT'yi yakalama oranları %60'tı. \"Emin değilsen VT say\" kuralı bu yüzden var."
     }
    ]
   },
@@ -141,10 +636,11 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Geniş QRS = VT varsay.",
-      "Instabil = senkronize kardiyoversiyon; polimorfik = senkronize olmayan şok.",
-      "Torsades = magnezyum 2 g.",
-      "Elektriksel fırtına = 24 saatte ≥ 3 atak."
+      "Geniş QRS = VT, aksi kanıtlanana kadar.",
+      "Stabil olması tanıyı değiştirmez.",
+      "Verapamil ve diltiazem yok.",
+      "120-150 J, senkron açık; polimorfikse senkronsuz.",
+      "Düzensiz + geniş: adenozin yok."
      ]
     }
    ]
@@ -158,9 +654,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Füzyon ve yakalama atımları AV dissosiyasyonun kanıtıdır ve VT tanısı koydurur.",
-      "Prekordiyal pozitif veya negatif konkordans VT lehinedir.",
-      "Hiperkalemi ve Na kanal blokerleri (TCA) geniş QRS'li taşikardi taklidi yapar: kalsiyum ve bikarbonat."
+      "Füzyon ve yakalama vurusu AV ayrışmanın kanıtıdır, VT tanısı koydurur.",
+      "Konkordansın özgüllüğü %90'ın üzerinde, duyarlılığı yaklaşık %20'dir.",
+      "Kuzeybatı aksı VT lehinedir; antidromik AVRT ve biventriküler pil istisnadır.",
+      "PROCAMIO: prokainamid amiodarondan hem etkili hem güvenliydi."
      ]
     }
    ]
@@ -174,9 +671,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Eski EKG çok değerlidir: sinüste aynı dal bloğu morfolojisi varsa aberasyon lehine.",
-      "Kardiyoversiyon için sedasyonda etomidat veya düşük doz propofol + fentanil; hipotansif hastada ketamin [T].",
-      "VT sonrası mutlaka troponin, elektrolitler ve eko; ICD değerlendirmesi için kardiyoloji."
+      "Şerit değil 12 derivasyon iste: VT'nin çıkış yerini ve tipini yalnız o gösterir.",
+      "Her şoktan sonra birçok cihaz SYNC'i kapatır. Yeniden aç.",
+      "Kardiyolojiye \"geniş QRS\" değil, \"MI öykülü hastada 170/dk, düzenli, QRS 180 ms, stabil\" de.",
+      "Hız 120'nin altında ve QRS çok genişse önce potasyumu düşün."
      ]
     }
    ]
@@ -189,9 +687,41 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "67 yaşında erkek, eski anterior MI. Çarpıntı, hız 170/dk, QRS 170 ms, KB 120/80, bilinç açık.",
-     "question": "Ne verirsin, ne vermezsin?",
-     "answer": "MI öyküsü + çok geniş QRS: VT. Stabil olduğu için prokainamid ya da amiodaron (300 mg IV 10-20 dk) veya sedasyonla elektif senkronize kardiyoversiyon. Verapamil ve adenozinden kaçın (adenozin yalnızca düzenli, monomorfik ve tanı belirsizse düşünülebilir)."
+     "text": "67 yaşında, eski anterior MI. Çarpıntı; hız 170/dk, düzenli, QRS 170 ms, KB 120/80, bilinç açık. Nöbetçi \"stabil, SVT olmalı, diltiazem verelim\" diyor.",
+     "question": "Katılıyor musun?",
+     "answer": "Hayır. MI öyküsü + geniş QRS VT'dir; diltiazem hastayı çökertebilir. Pedler, EKG, K ve Mg. Sedasyonla 120-150 J senkronize şok; ya da prokainamid, yoksa amiodaron 150 mg 10 dakikada. Sonra troponin, eko, kardiyoloji yatışı."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: \"genç, stabil\" ama VT",
+     "text": "42 yaşında, sağlıklı. Kusma sonrası çarpıntı; hız 262/dk, düzenli geniş QRS, sağ dal bloğu görünümü ve sağ aks. KB 144/123. SVT düşünülüp 6 mg adenozin, sonra lidokain verildi; ikisi de döndürmedi.",
+     "question": "Hangi ritim?",
+     "answer": "Sol ön fasiküler VT. Kardiyoloji önerisiyle verapamil 2,5 mg IV sinüse döndürdü; eko normaldi, ablasyonla iyileşti. Bu ilaç yalnız tanı konduğunda güvenlidir; belirsizse şok seçilir. (West J Emerg Med 2026, doi:10.5811/westjem.65063)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "Tek kısa VT konusu.",
+     "new": "Beş konuya ayrıldı: acil yaklaşım, monomorfik VT, polimorfik VT ve torsades, elektriksel fırtına ve ICD, taklitler ve özel hastalar.",
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "ESC 2022",
+     "old": "Stabil VT'de amiodaron öne çıkıyordu.",
+     "new": "Şok Sınıf I, prokainamid IIa; amiodaron IIb'ye indi.",
+     "refs": [
+      "esc22va"
+     ]
     }
    ]
   }
@@ -208,14 +738,14 @@
    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
   },
   {
-   "id": "erc25als",
-   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
-   "authors": "European Resuscitation Council",
-   "journal": "Resuscitation. 2025",
-   "year": 2025,
+   "id": "aha17va",
+   "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+   "authors": "Al-Khatib SM, et al.",
+   "journal": "Circulation. 2018;138:e272-e391",
+   "year": 2017,
    "type": "guideline",
    "license": "free-copyright",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+   "url": "https://doi.org/10.1161/CIR.0000000000000549"
   },
   {
    "id": "aha25als",
@@ -228,14 +758,124 @@
    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
   },
   {
-   "id": "utd",
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "ehra24es",
+   "title": "Management of patients with an electrical storm or clustered ventricular arrhythmias: EHRA clinical consensus statement",
+   "authors": "EHRA",
+   "journal": "Europace. 2024;26:euae049",
+   "year": 2024,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/europace/euae049"
+  },
+  {
+   "id": "procamio",
+   "title": "Randomized comparison of intravenous procainamide vs. intravenous amiodarone for tolerated wide QRS tachycardia (PROCAMIO)",
+   "authors": "Ortiz M, et al.",
+   "journal": "Eur Heart J. 2017;38:1329-1335",
+   "year": 2017,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehw230"
+  },
+  {
+   "id": "basel22",
+   "title": "Simplified integrated clinical and electrocardiographic algorithm for wide QRS complex tachycardia: the Basel algorithm",
+   "authors": "Moccetti F, et al.",
+   "journal": "JACC Clin Electrophysiol. 2022;8:831-839",
+   "year": 2022,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jacep.2022.03.017"
+  },
+  {
+   "id": "vereckei08",
+   "title": "New algorithm using only lead aVR for differential diagnosis of wide QRS complex tachycardia",
+   "authors": "Vereckei A, et al.",
+   "journal": "Heart Rhythm. 2008;5:89-98",
+   "year": 2008,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.hrthm.2007.09.020"
+  },
+  {
+   "id": "aiwct24",
+   "title": "Yapay zekâ ile geniş QRS'li taşikardi ayrımı",
+   "authors": "Chow, et al.",
+   "journal": "Can J Cardiol. 2024",
+   "year": 2024,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.cjca.2024.03.027"
+  },
+  {
+   "id": "vfasc26",
+   "title": "Idiopathic left anterior fascicular ventricular tachycardia in the emergency department (olgu)",
+   "authors": "West J Emerg Med",
+   "journal": "West J Emerg Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.5811/westjem.65063"
+  },
+  {
+   "id": "utdgqy",
    "title": "UpToDate: Wide QRS complex tachycardias: Approach to management",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=wide%20complex%20tachycardia%20management"
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20approach%20to%20management"
+  },
+  {
+   "id": "utdgqt",
+   "title": "UpToDate: Wide QRS complex tachycardias: Clinical manifestations, evaluation, and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20clinical%20manifestations%20diagnosis"
+  },
+  {
+   "id": "utdsmvt",
+   "title": "UpToDate: Sustained monomorphic ventricular tachycardia in patients with structural heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sustained%20monomorphic%20ventricular%20tachycardia%20structural%20heart%20disease"
+  },
+  {
+   "id": "utdtasi",
+   "title": "UpToDate: Overview of the acute management of tachyarrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=overview%20of%20the%20acute%20management%20of%20tachyarrhythmias"
+  },
+  {
+   "id": "utdkv",
+   "title": "UpToDate: Cardioversion for specific arrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardioversion%20for%20specific%20arrhythmias"
   }
  ]
 }

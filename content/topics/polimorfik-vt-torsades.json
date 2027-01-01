@@ -1,0 +1,556 @@
+{
+ "id": "polimorfik-vt-torsades",
+ "title": "Polimorfik VT ve torsades",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2022 VA + AHA 2025 + ERC 2025 + AHA/ACC/HRS 2017 VA",
+ "summary": [
+  "**Sürüyorsa önce şok:** senkronsuz, en yüksek enerji (AHA 2025 Sınıf 1). Tartışma sonra.",
+  "**Döndükten sonra tek soru: QTc uzun mu?**",
+  "**QT uzun = torsades:** magnezyum 2 g, K ≥ 4, ilacı kes, hızı 100'e çıkar. Amiodaron verme.",
+  "**QT normal = iskemi:** acil anjiyografi, IV beta-bloker, amiodaron veya lidokain. Magnezyumun yararı yok.",
+  "**Genç, kalp sağlam:** Brugada, CPVT, erken bağlı ekstrasistol. Her birinin ilacı farklı.",
+  "**CPVT'de adrenalin ve izoproterenol verme.** Çoğu zaman beta-bloker ilk ilaçtır."
+ ],
+ "sections": [
+  {
+   "key": "ayir",
+   "title": "İlk ayrım",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-polimorfik.svg",
+     "title": "Polimorfik VT: karar",
+     "caption": "Tedaviyi sinüsteki QT belirler, VT'nin görünüşü değil.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Şok senkronsuz:** QRS'ler değiştiği için cihaz kilitlenemez.",
+      "**Kendiliğinden duruyorsa** tekrar edecektir. Pedleri çıkarma, 12 derivasyonlu EKG çek.",
+      "**QTc ölç:** ≥ 480 ms uzun, ≥ 500 ms yüksek risk. Hızlı ritimde Fridericia kullan. Hesaplayıcı \"Ani kardiyak ölüm sendromları\" konusunda."
+     ],
+     "refs": [
+      "aha25als",
+      "esc22va"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "torsades",
+   "title": "QT uzun: torsades",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-torsades.svg",
+     "title": "Torsades: başlangıç ve tedavi",
+     "caption": "Tipik başlangıç: erken vuru, uzun ara, T üstüne düşen yeni vuru.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "Doz",
+      "Sınıf"
+     ],
+     "rows": [
+      [
+       "**Çökmüşse şok**",
+       "Senkronsuz, en yüksek enerji",
+       "AHA 2025: 1"
+      ],
+      [
+       "**Magnezyum sülfat**",
+       "2 g (8 mmol), 10 dakikada; arrestte 1-2 dakikada. Yanıt yoksa 5-15 dakikada yinele",
+       "AHA 2017: I; ESC: I; AHA 2025: 2b"
+      ],
+      [
+       "**Potasyum**",
+       "≥ 4 mmol/L olacak",
+       "AHA 2017: I; ESC: I"
+      ],
+      [
+       "**QT uzatan ilacı kes**",
+       "Hepsini; bitkisel ürünleri de sor",
+       "ESC: I"
+      ],
+      [
+       "**Geçici pil**",
+       "Yaklaşık 100/dk, atriyal veya ventriküler",
+       "AHA 2017: I; ESC: I"
+      ],
+      [
+       "**İzoproterenol**",
+       "2 mcg/dk ile başla (aralık 0,5-10), hız 100/dk olana kadar. Yalnız edinsel uzun QT",
+       "AHA 2017: I; ESC: I"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha17va",
+      "aha25als",
+      "rcuk25als",
+      "utdtasi",
+      "ehra24es"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "izo-tdp",
+     "title": "İzoproterenol infüzyonu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/dk",
+       "default": 2,
+       "min": 0.5,
+       "max": 10,
+       "step": 0.5
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki ilaç",
+       "unit": "mg",
+       "default": 1,
+       "min": 0.2,
+       "max": 4,
+       "step": 0.2
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 50,
+       "max": 500,
+       "step": 50
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Derişim",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "İskemide ve doğuştan uzun QT'de verme. Türkiye'de bulunmayabilir [T]; yoksa transkutan pil hızı 90-100/dk'ya ayarla."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Lidokain** QT'yi uzatmaz; magnezyuma yanıtsız torsadeste denenebilir [T].",
+      "**Böbrek yetmezliğinde** yinelenen magnezyumda refleksleri ve solunumu izle.",
+      "**QTc düzelene kadar monitör.** Metadon gibi uzun ömürlü ilaçlarda günler sürer [T]."
+     ],
+     "refs": [
+      "utdtasi"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Hangi ilaçlar QT'yi uzatır?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Grup",
+        "Örnek"
+       ],
+       "rows": [
+        [
+         "Antiaritmik",
+         "Sotalol, amiodaron (torsades nadir), dofetilid, ibutilid, prokainamid"
+        ],
+        [
+         "Antibiyotik, antifungal",
+         "Klaritromisin, eritromisin, moksifloksasin, flukonazol"
+        ],
+        [
+         "Psikiyatri",
+         "Haloperidol, ketiapin, sitalopram, essitalopram"
+        ],
+        [
+         "Bulantı",
+         "Ondansetron, domperidon, droperidol"
+        ],
+        [
+         "Diğer",
+         "Metadon, hidroksiklorokin, arsenik, berberin"
+        ]
+       ],
+       "refs": [
+        "aha17va",
+        "vberb26"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Güncel liste: crediblemeds.org. **Çarpan etki:** düşük K ve Mg, kadın cinsiyet, bradikardi, KY, birden çok ilaç."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İlaç grupları, risk çarpanları"
+    },
+    {
+     "type": "fold",
+     "title": "Doğuştan uzun QT",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Seçici olmayan beta-bloker** (propranolol, nadolol) Sınıf I.",
+        "**İzoproterenol verme;** atağı tetikler.",
+        "**Tetikleyici ipucu verir:** yüzme ve efor (LQT1), ani ses (LQT2), uyku (LQT3).",
+        "**Torsades sürerse** magnezyum, potasyum, pil, derin sedasyon.",
+        "**QT uzatan ilaç verme** (AHA 2017 Sınıf III)."
+       ],
+       "refs": [
+        "esc22va",
+        "aha17va",
+        "ehra24es"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Tedavisi edinselden farklı"
+    }
+   ]
+  },
+  {
+   "key": "iskemi",
+   "title": "QT normal: iskemi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Doz",
+      "Sınıf"
+     ],
+     "rows": [
+      [
+       "**Acil anjiyografi**",
+       "ST yükselmesi varsa hemen; yoksa da kardiyolojiyi hemen ara",
+       "AHA 2017: I"
+      ],
+      [
+       "**IV beta-bloker**",
+       "Metoprolol 5 mg, 5 dk'da bir, toplam 15 mg; ya da esmolol 0,5 mg/kg, sonra 50-250 mcg/kg/dk",
+       "ESC: I; AHA 2017: IIa"
+      ],
+      [
+       "**Amiodaron**",
+       "150 mg, 10 dakikada; sonra 1 mg/dk",
+       "ESC: IIa; AHA 2025: 2b"
+      ],
+      [
+       "**Lidokain**",
+       "1-1,5 mg/kg, sonra 1-4 mg/dk",
+       "ESC: IIb; AHA 2025: 2b"
+      ],
+      [
+       "**Magnezyum**",
+       "Rutin verme",
+       "AHA 2025: 3, yararsız"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha17va",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Beta-bloker verme:** kardiyojenik şok, akciğer ödemi, ileri blok, bradikardi.",
+      "**Koroner spazm** da yapar: ağrı geceleri, EKG arada normal. Nitrat ve kalsiyum kanal blokeri (AHA 2017 Sınıf I).",
+      "**Dirençliyse** mekanik dolaşım desteği ve fırtına basamakları."
+     ],
+     "refs": [
+      "utdtasi",
+      "aha17va",
+      "esc22va"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "genc",
+   "title": "Kalp sağlam, iskemi yok",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Tanı",
+      "İpucu",
+      "Fırtınada ver",
+      "Verme"
+     ],
+     "rows": [
+      [
+       "**Brugada**",
+       "V1-V2'de kubbe ST, ateş, gece",
+       "Ateşi düşür. İzoproterenol (IIa), kinidin (IIa)",
+       "Prokainamid, flekainid, beta-bloker, amiodaron [T]"
+      ],
+      [
+       "**CPVT**",
+       "Çocuk-genç, efor veya korku, çift yönlü VT",
+       "Beta-bloker (propranolol), sedasyon; flekainid eklenir",
+       "Adrenalin, izoproterenol"
+      ],
+      [
+       "**İdiyopatik VF, erken bağlı ekstrasistol**",
+       "Hep aynı biçimli erken vuru T üstüne düşer",
+       "İzoproterenol, verapamil, kinidin (IIa). Ablasyon",
+       "Beta-bloker [T]"
+      ],
+      [
+       "**Erken repolarizasyon**",
+       "Alt veya yan derivasyonda J noktası yüksek",
+       "İzoproterenol, kinidin (IIa)",
+       "-"
+      ],
+      [
+       "**Kısa QT**",
+       "QTc ≤ 320 ms (öykü varsa ≤ 360)",
+       "İzoproterenol (AHA 2017 IIa)",
+       "-"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "ehra24es",
+      "aha17va"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "CPVT'li hastanın arrestinde adrenalin VF'yi sürdürebilir. Tanı biliniyorsa adrenalinden kaçın, beta-bloker ver.",
+     "refs": [
+      "ehra24es"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Çift yönlü VT** erişkinde önce digoksin zehirlenmesidir: digoksin antikoru (AHA 2017 Sınıf I).",
+      "**Hepsi yatar,** ICD ve aile taraması için elektrofizyolojiye gider."
+     ],
+     "refs": [
+      "aha17va",
+      "ehra24es"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "\"Torsades de pointes\" sivri uçların burkulması demektir. Adı 1966'da Fransız kardiyolog Dessertenne koydu [T]."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Magnezyum QT'yi kısaltmaz; torsadesi başlatan erken vuruları bastırır. Bu yüzden düzey normalken de çalışır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Önce şok, sonra QT.",
+      "QT uzun: magnezyum, potasyum, hız.",
+      "QT normal: koroner.",
+      "Torsades + amiodaron = kötüleşir.",
+      "CPVT'de adrenalin yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Torsades tanımı: uzun QT zemininde polimorfik VT.",
+      "Edinsel torsadeste magnezyum yetmezse hız artırılır: pil veya izoproterenol.",
+      "QT'si normal polimorfik VT'nin en sık nedeni akut iskemidir; magnezyum yararsızdır.",
+      "Brugada fırtınasında izoproterenol, CPVT fırtınasında beta-bloker verilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ondansetron, haloperidol veya makrolid yazmadan önce senkop ve QT öyküsü sor.",
+      "Transkutan pil torsadeste zaman kazandırır: hızı 100'e ayarla, mekanik yakalamayı nabızla doğrula.",
+      "Arrestten dönen hastada ilk EKG'de QT'ye bak. \"Protokol\" diye amiodaron infüzyonu başlatma."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: amiodaronla durmayan VT",
+     "text": "92 yaşında, 2 haftadır tekrarlayan kısa bayılmalar. Acilde nabızsız polimorfik VT, şokla dönüyor, tekrarlıyor. Amiodaron 150 mg + infüzyon başlandı. Sinüste hız 61/dk, QTc 616 ms. K ve Mg normal.",
+     "question": "Hata nerede? Neyi sormadılar?",
+     "answer": "Torsades; amiodaron QT'yi uzattığı için kesildi. Magnezyum 2 g, lidokain ve izoproterenol 2 mcg/dk ile ataklar durdu. Neden, iki haftadır aldığı bitkisel berberindi; bırakınca QTc 454 ms'ye indi. Bitkisel ürünleri sor. (Clin Pract Cases Emerg Med 2026, doi:10.5811/cpcem.56949)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: QT normal",
+     "text": "54 yaşında, göğüs ağrısı, V2-V5'te ST çökmesi. Monitörde 12 saniyelik polimorfik VT, kendiliğinden durdu. QTc 430 ms, KB 138/84.",
+     "question": "Magnezyum mu?",
+     "answer": "Hayır. İskemik polimorfik VT: pedler, AKS tedavisi, metoprolol 5 mg IV (KY ve blok yoksa), K ≥ 4. Çok yüksek riskli NSTE-AKS, acil anjiyografi. Tekrarlarsa amiodaron veya lidokain."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "AHA 2025",
+     "old": "Polimorfik VT'de magnezyum alışkanlıkla veriliyordu.",
+     "new": "QT normalse magnezyum Sınıf 3 (yararsız); QT uzunsa 2b.",
+     "refs": [
+      "aha25als"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "aha17va",
+   "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+   "authors": "Al-Khatib SM, et al.",
+   "journal": "Circulation. 2018;138:e272-e391",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000549"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "ehra24es",
+   "title": "Management of patients with an electrical storm or clustered ventricular arrhythmias: EHRA clinical consensus statement",
+   "authors": "EHRA",
+   "journal": "Europace. 2024;26:euae049",
+   "year": 2024,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/europace/euae049"
+  },
+  {
+   "id": "vberb26",
+   "title": "Berberine poisoning with polymorphic ventricular tachycardia (olgu)",
+   "authors": "Clin Pract Cases Emerg Med",
+   "journal": "Clin Pract Cases Emerg Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.5811/cpcem.56949"
+  },
+  {
+   "id": "utdtasi",
+   "title": "UpToDate: Overview of the acute management of tachyarrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=overview%20of%20the%20acute%20management%20of%20tachyarrhythmias"
+  },
+  {
+   "id": "utdmiva",
+   "title": "UpToDate: Ventricular arrhythmias during acute myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ventricular%20arrhythmias%20during%20acute%20myocardial%20infarction"
+  }
+ ]
+}

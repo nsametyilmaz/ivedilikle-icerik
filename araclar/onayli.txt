@@ -85,3 +85,9 @@ avnrt
 avrt-wpw
 atriyal-tasikardi
 svt-ozel-durumlar
+# 2 Oca 2027: geniş QRS (ESC VA 2022, AHA/ACC/HRS VA 2017 + 11 UpToDate makalesi)
+vt-ve-genis-qrs-tasikardi
+monomorfik-vt
+polimorfik-vt-torsades
+elektriksel-firtina-icd
+genis-qrs-ozel-durumlar

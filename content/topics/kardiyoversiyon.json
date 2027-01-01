@@ -2,7 +2,7 @@
  "id": "kardiyoversiyon",
  "title": "Kardiyoversiyon",
  "chapter": "analjezi-sedasyon-girisimler",
- "version": 3,
+ "version": 4,
  "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -45,8 +45,8 @@
       ],
       [
        "Monomorfik VT (nabızlı)",
-       "100 J",
-       "Artırarak"
+       "120-150 J (ERC 2025)",
+       "Artırarak. UpToDate 100 J ile başlar"
       ],
       [
        "Polimorfik VT, VF",

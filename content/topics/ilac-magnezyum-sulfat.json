@@ -3,13 +3,13 @@
  "title": "Magnezyum sülfat",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA 2025 + GINA 2025",
  "summary": [
-  "Torsades de pointes'in ilk tedavisi: 1-2 g IV (arrestte hızlı, nabız varsa 5-15 dakikada).",
+  "Torsades de pointes'in ilk tedavisi: 2 g IV (arrestte hızlı, nabız varsa 10 dakikada).",
   "Ağır astım atağında 2 g IV 20 dakikada.",
   "Eklampsi profilaksisi ve tedavisi: 4-6 g yükleme, 1-2 g/saat idame.",
   "Toksisite: derin tendon reflekslerinin kaybı, solunum depresyonu; antidot kalsiyum glukonat.",
@@ -31,8 +31,8 @@
      "rows": [
       [
        "Torsades de pointes (nabızlı)",
-       "1-2 g IV 5-15 dakikada",
-       "25-50 mg/kg (en çok 2 g) 10-20 dakikada"
+       "2 g IV 10 dakikada; 5-15 dakikada yinelenebilir. QT normalse yararsız (AHA 2025)",
+       "50 mg/kg (en çok 2 g), ERC 2025"
       ],
       [
        "Torsades / hipomagnezemi ile arrest",
@@ -262,7 +262,7 @@
      "title": "Kurgu vaka",
      "text": "Metadon kullanan hasta, QTc 620 ms, kendiliğinden sonlanan torsades atakları.",
      "question": "İlk ilaç?",
-     "answer": "Magnezyum sülfat 2 g IV 5-15 dakikada; potasyumu 4,5-5 mmol/L'ye yükselt, QT uzatan ilaçları kes; tekrarlarsa overdrive pacing veya izoproterenol."
+     "answer": "Magnezyum sülfat 2 g IV 10 dakikada; potasyumu en az 4 mmol/L yap, QT uzatan ilaçları kes; tekrarlarsa overdrive pacing veya izoproterenol."
     }
    ]
   }

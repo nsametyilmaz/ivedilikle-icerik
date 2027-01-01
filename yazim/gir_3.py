@@ -100,7 +100,7 @@ konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
        ["AF", "≥ 200 J", "Başarısızsa en yüksek enerji, ped üstüne bastır"],
        ["Atriyal flutter", "≤ 100 J (ESC 2019) veya 200 J (AHA 2025)", "İkisi de kabul edilir"],
        ["SVT", "70-120 J (ERC 2025) veya 50-100 J", "AHA 2025: cihazın önerdiği; bilinmiyorsa en yüksek. Pratikte 100 J"],
-       ["Monomorfik VT (nabızlı)", "100 J", "Artırarak"],
+       ["Monomorfik VT (nabızlı)", "120-150 J (ERC 2025)", "Artırarak. UpToDate 100 J ile başlar"],
        ["Polimorfik VT, VF", "Senkronize değil: defibrilasyon (200 J veya üretici önerisi)", ""],
        refs=["aha25als2", "escaf24"]),
     li("Digoksin toksisitesinde kardiyoversiyondan kaçın (VF riski) veya düşük enerjiyle.",
@@ -125,7 +125,7 @@ konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
          "İnstabil AF: hemen senkronize kardiyoversiyon 200 J (ön-arka ped), kısa sedasyon (etomidat 0,1 mg/kg); başarısızsa enerji artır; ardından antikoagülasyon planı.")),
  ],
  [AHA_ACLS, ESC_AF, UTD("Cardioversion for specific arrhythmias", "synchronized cardioversion energy")],
- notu="SVT enerjisi ERC 2025 ve AHA 2025'e göre düzeltildi.")
+ notu="Nabızlı VT enerjisi ERC 2025'e göre 120-150 J olarak güncellendi.")
 
 # ---------------------------------------------------------------- TCP
 konu("transkutan-pace", "Transkutan pace", CH, "AHA 2025 ALS",

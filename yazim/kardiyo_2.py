@@ -4,59 +4,6 @@ from kaynakca_kardiyo import *
 
 CH = "kardiyovaskuler"
 
-# ---------------------------------------------------------------- VT ve geniş QRS
-konu("vt-ve-genis-qrs-tasikardi", "VT ve geniş QRS'li taşikardi", CH, "ESC 2022 VA + ERC 2025",
- ["Geniş QRS'li taşikardi aksi kanıtlanana kadar VT'dir; özellikle yapısal kalp hastalığı ve MI öyküsü varsa.",
-  "Instabil: senkronize kardiyoversiyon. Nabızsız: defibrilasyon.",
-  "Stabil monomorfik VT: elektriksel kardiyoversiyon veya ilaç (ESC 2022: prokainamid; amiodaron yapısal hastalıkta).",
-  "Polimorfik VT: iskemi ara; QT uzunsa torsades (magnezyum, hız artırma).",
-  "Verapamil geniş QRS'li taşikardide verilmez."],
- [
-  B("ayirim", "VT mi, aberan SVT mi?", 3,
-    li("VT lehine: AV dissosiyasyon (füzyon ve yakalama atımları), QRS > 160 ms, aşırı sol aks (kuzeybatı aks), prekordiyal konkordans, MI veya yapısal kalp hastalığı öyküsü, yaş > 35.",
-       "**Brugada ölçütleri:** prekordiyal derivasyonlarda RS yok → VT; RS > 100 ms → VT; AV dissosiyasyon → VT; V1-2 ve V6'da VT morfolojisi → VT.",
-       "**aVR yaklaşımı (Vereckei):** aVR'de başlangıçta R dalgası → VT; ilk r veya q > 40 ms → VT; inen kolda çentik → VT; Vi/Vt ≤ 1 → VT.",
-       refs=["esc22va"]),
-    uyari("Ölçütler hiçbir zaman %100 değil. Emin değilsen VT gibi tedavi et; SVT gibi tedavi edilen VT'de verapamil kollapsa yol açabilir.")),
-  B("tedavi", "Tedavi", 3,
-    akis("Nabızlı geniş QRS'li taşikardi",
-         bas("Geniş QRS, nabız var"),
-         karar("Instabil mi? (şok, senkop, iskemi, KY)", "Senkronize kardiyoversiyon (sedasyonla); en fazla 3 deneme, sonra amiodaron 300 mg 10-20 dk ve tekrar", "Stabil"),
-         karar("Düzenli monomorfik mi?", "Prokainamid veya amiodaron; ya da elektif kardiyoversiyon", "Düzensiz: AF + aberasyon, AF + WPW, polimorfik VT"),
-         son("Altta yatan nedeni ara: iskemi, elektrolit, ilaç, yapısal hastalık"),
-         refs=["esc22va", "erc25als"]),
-    tb(["İlaç", "Doz"],
-       ["Amiodaron", "ERC: 300 mg IV 10-20 dk'da, sonra 900 mg/24 saat. AHA: 150 mg 10 dk'da, gerekirse tekrar, sonra 1 mg/dk 6 saat"],
-       ["Prokainamid", "10-15 mg/kg IV 20-50 mg/dk hızla (hipotansiyon, QRS %50 genişleme veya toplam 17 mg/kg'da dur) [T]; Türkiye'de bulunmayabilir"],
-       ["Lidokain", "1-1,5 mg/kg IV; iskemik VT'de"],
-       ["Magnezyum", "Torsades: 2 g IV 1-2 dk'da (arrest) ya da 10-15 dk'da (nabızlı)"],
-       refs=["esc22va", "erc25als", "aha25als"]),
-    li("**Torsades:** QT uzatan ilaçları kes, K > 4,5 mEq/L ve Mg normal tut, magnezyum; dirençli olguda isoproterenol veya geçici pacing (hız 90-110/dk) [T].",
-       "**Elektriksel fırtına:** 24 saatte ≥ 3 VT/VF atağı. Beta-bloker (propranolol), amiodaron, sedasyon, gerekirse entübasyon; elektrofizyoloji ile ablasyon.",
-       refs=["esc22va"])),
-  enteresan(
-    "Yapısal kalp hastalığı olan erişkinde geniş QRS'li taşikardilerin yaklaşık %80'i VT'dir; hemodinamik stabilite VT'yi dışlamaz.",
-    "ESC 2022'de stabil VT'de prokainamid, amiodarona göre daha az yan etki ve daha yüksek sonlanma oranıyla öne çıktı (PROCAMIO çalışması)."),
-  hatirlatma(
-    "Geniş QRS = VT varsay.",
-    "Instabil = senkronize kardiyoversiyon; polimorfik = senkronize olmayan şok.",
-    "Torsades = magnezyum 2 g.",
-    "Elektriksel fırtına = 24 saatte ≥ 3 atak."),
-  sinav(
-    "Füzyon ve yakalama atımları AV dissosiyasyonun kanıtıdır ve VT tanısı koydurur.",
-    "Prekordiyal pozitif veya negatif konkordans VT lehinedir.",
-    "Hiperkalemi ve Na kanal blokerleri (TCA) geniş QRS'li taşikardi taklidi yapar: kalsiyum ve bikarbonat."),
-  pratik(
-    "Eski EKG çok değerlidir: sinüste aynı dal bloğu morfolojisi varsa aberasyon lehine.",
-    "Kardiyoversiyon için sedasyonda etomidat veya düşük doz propofol + fentanil; hipotansif hastada ketamin [T].",
-    "VT sonrası mutlaka troponin, elektrolitler ve eko; ICD değerlendirmesi için kardiyoloji."),
-  vakalar(
-    vaka("Kurgu vaka", "67 yaşında erkek, eski anterior MI. Çarpıntı, hız 170/dk, QRS 170 ms, KB 120/80, bilinç açık.",
-         "Ne verirsin, ne vermezsin?",
-         "MI öyküsü + çok geniş QRS: VT. Stabil olduğu için prokainamid ya da amiodaron (300 mg IV 10-20 dk) veya sedasyonla elektif senkronize kardiyoversiyon. Verapamil ve adenozinden kaçın (adenozin yalnızca düzenli, monomorfik ve tanı belirsizse düşünülebilir).")),
- ],
- [ESC_VA, ERC_ALS, AHA_ALS, UTD("Wide QRS complex tachycardias: Approach to management", "wide complex tachycardia management")])
-
 # ---------------------------------------------------------------- Bradikardi
 konu("bradikardi-ve-av-bloklar", "Bradikardi ve AV bloklar", CH, "AHA 2025 + ERC 2025 + ESC 2021 Pacing",
  ["Semptomlu bradikardi: atropin (AHA 2025: 1 mg, 3-5 dk'da bir, en fazla 3 mg; ERC: 500 mcg, en fazla 3 mg).",

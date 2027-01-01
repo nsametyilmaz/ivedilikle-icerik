@@ -1,0 +1,539 @@
+{
+ "id": "genis-qrs-ozel-durumlar",
+ "title": "Geniş QRS: VT taklitleri ve özel hastalar",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2022 VA + AHA 2025 + ERC 2025 + ERC 2025 çocuk",
+ "summary": [
+  "**Hiperkalemi:** çok geniş QRS, hız çoğunlukla < 120. Kalsiyum ver; antiaritmik verme.",
+  "**Zehirlenme (TCA, flekainid, kokain):** sodyum bikarbonat 1-2 mEq/kg. Prokainamid ve amiodaron verme.",
+  "**Aberan SVT:** sinüsteki dal bloğuyla aynı biçim. Adenozin; emin değilsen VT say.",
+  "**Pil aracılı taşikardi:** her QRS önünde pil çizgisi, hız üst sınırda. Mıknatısla durur.",
+  "**Gebe:** şok güvenli (Sınıf I). Amiodaron verme.",
+  "**Çocuk:** instabilse 1 J/kg senkronize, ikiye katla, en çok 4 J/kg. Torsadeste magnezyum 50 mg/kg."
+ ],
+ "sections": [
+  {
+   "key": "taklit",
+   "title": "VT sanılanlar",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-taklitler.svg",
+     "title": "VT sanılan dört tablo",
+     "caption": "Ortak ipucu: öykü VT'ye uymuyor ya da hız beklenenden düşük.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tablo",
+      "İpucu",
+      "Ver",
+      "Verme"
+     ],
+     "rows": [
+      [
+       "**Hiperkalemi**",
+       "Diyaliz, ACEİ, spironolakton; sivri T, P yok",
+       "Kalsiyum glukonat %10 30 mL, 10 dk; insülin 10 U + glukoz 25 g; salbutamol",
+       "Lidokain, prokainamid, amiodaron [T]"
+      ],
+      [
+       "**TCA, difenhidramin**",
+       "Koma, nöbet; aVR'de R > 3 mm",
+       "Bikarbonat 1-2 mEq/kg, QRS daralana kadar; hedef pH 7,50-7,55",
+       "Sınıf IA, IC; fenitoin; flumazenil"
+      ],
+      [
+       "**Flekainid, propafenon**",
+       "AF hastası, böbrek yetmezliği, QRS > 160",
+       "Bikarbonat 1-2 mEq/kg, EKG ile yinele",
+       "Amiodaron (flekainid düzeyini artırır)"
+      ],
+      [
+       "**Kokain**",
+       "Ajitasyon, göğüs ağrısı",
+       "Benzodiazepin, bikarbonat; dirençliyse lidokain [T]",
+       "Beta-bloker [T]"
+      ],
+      [
+       "**Digoksin**",
+       "Çift yönlü VT, bulantı, K yüksek",
+       "Digoksin antikoru",
+       "Şok (zorunlu değilse)"
+      ],
+      [
+       "**AIVR**",
+       "Reperfüzyon sonrası 50-100/dk",
+       "İzle",
+       "Antiaritmik"
+      ]
+     ],
+     "refs": [
+      "utdgqt",
+      "aha17va",
+      "vflekwct26"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Ayrıntı:** \"Hiperkalemi\", \"Trisiklik antidepresan zehirlenmesi\", \"Digoksin zehirlenmesi\" konularında."
+    },
+    {
+     "type": "calc",
+     "id": "bikarb-gq",
+     "title": "Sodyum bikarbonat bolus (%8,4)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 3,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "1 mEq/kg",
+       "expr": "kg",
+       "unit": "mEq = mL",
+       "decimals": 0
+      },
+      {
+       "label": "2 mEq/kg",
+       "expr": "2*kg",
+       "unit": "mEq = mL",
+       "decimals": 0
+      }
+     ],
+     "note": "3-5 dakikada bir EKG çek, QRS daralıyorsa tanı da desteklenir. Potasyum düşer, izle."
+    }
+   ]
+  },
+  {
+   "key": "svt",
+   "title": "SVT ama geniş",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Nasıl anlarım?",
+      "Tedavi"
+     ],
+     "rows": [
+      [
+       "**Eski dal bloğu + SVT**",
+       "Sinüs EKG'siyle aynı QRS",
+       "Dar QRS'li SVT gibi: vagal, adenozin. Tanı kesinse verapamil de olur"
+      ],
+      [
+       "**Hıza bağlı aberasyon**",
+       "Tipik sağ dal bloğu, genç hasta",
+       "Aynı; belirsizse VT say"
+      ],
+      [
+       "**Antidromik AVRT**",
+       "WPW biliniyor, düzenli, tam ön uyarılmış",
+       "Şok (I) veya prokainamid, ibutilid. AV düğüm blokerinden kaçın"
+      ],
+      [
+       "**WPW + AF**",
+       "Düzensiz, 200-300/dk, genişlik değişken",
+       "Şok; stabilse ibutilid veya prokainamid. IV amiodaron yok"
+      ],
+      [
+       "**Flutter 1:1**",
+       "Sınıf IC ilaç kullanan, 200-250/dk",
+       "Şok, sonra AV düğüm blokeri"
+      ]
+     ],
+     "refs": [
+      "utdgqy",
+      "utdgqt",
+      "esc22va"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Aksesuar yollar için \"AVRT ve WPW\", flutter için \"Atriyal flutter\" konusuna bak."
+    }
+   ]
+  },
+  {
+   "key": "pil",
+   "title": "Kalp pili ve ICD",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Görünüm",
+      "Anlamı",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**Pil çizgisi + QRS, 110-130/dk, sabit**",
+       "Pil aracılı taşikardi",
+       "Mıknatıs; olmazsa adenozin [T]"
+      ],
+      [
+       "**Pil çizgisi + düzensiz hızlı QRS**",
+       "Pil AF'yi izliyor",
+       "Mıknatıs hızı düşürür, AF'yi tedavi et"
+      ],
+      [
+       "**Pil çizgisi yok, geniş QRS, ICD'li**",
+       "VT, aksi kanıtlanana kadar",
+       "ATP, şok"
+      ],
+      [
+       "**CRT pili, kuzeybatı aksı**",
+       "Normal pil vurusu olabilir",
+       "Eski EKG ile karşılaştır"
+      ]
+     ],
+     "refs": [
+      "utdgqy",
+      "utdgqt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gebe",
+   "title": "Gebelik",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**Sürekli VT, instabil**",
+       "Senkronize şok, enerji aynı (ESC I, AHA 2017 I). Uterusu sola kaydır, fetüsü izle"
+      ],
+      [
+       "**Stabil monomorfik VT**",
+       "Beta-bloker, prokainamid, sotalol veya flekainid (ESC IIa). Yapısal hastalıkta flekainid yok"
+      ],
+      [
+       "**İdiyopatik VT, idame**",
+       "Metoprolol, propranolol veya verapamil (IIa)"
+      ],
+      [
+       "**Uzun QT, CPVT**",
+       "Beta-bloker gebelikte ve lohusalıkta sürer (I)"
+      ],
+      [
+       "**Amiodaron, atenolol**",
+       "Kontrendike; amiodaron yalnız yaşamı tehdit eden, başka çaresi olmayan durumda [T]"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha17va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Son 6 hafta ve doğum sonrası yeni VT:** peripartum kardiyomiyopati ara, eko iste.",
+      "**Arrestte** ilaçlar ve enerji değişmez."
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cocuk",
+   "title": "Çocuk",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Ayrım:** çocukta geniş QRS'nin eşiği yaşa göre daha dardır: 8 yaş altında > 90 ms [T].",
+      "**İnstabil:** senkronize 1 J/kg, her denemede ikiye katla, en çok 4 J/kg. Nabız yoksa defibrilasyon 4 J/kg.",
+      "**Stabil:** vagal manevra tanıya yardım eder. Çocuk kardiyolojisiyle amiodaron, lidokain, esmolol, magnezyum veya prokainamid.",
+      "**Torsades:** magnezyum 50 mg/kg, en çok 2 g.",
+      "**Ara:** miyokardit, doğumsal kalp cerrahisi, uzun QT, CPVT, zehirlenme, hiperkalemi.",
+      "**Verapamil** 1 yaş altında yasak (ESC Sınıf III)."
+     ],
+     "refs": [
+      "rcuk25pls",
+      "esc22va"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "vt-cocuk",
+     "title": "Çocukta VT: enerji ve dozlar",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 15,
+       "min": 2,
+       "max": 60,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Senkronize, ilk (1 J/kg)",
+       "expr": "kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "İkinci (2 J/kg)",
+       "expr": "2*kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "En yüksek (4 J/kg)",
+       "expr": "4*kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "Magnezyum (50 mg/kg, en çok 2 g)",
+       "expr": "min(50*kg, 2000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Amiodaron (5 mg/kg, en çok 300) [T]",
+       "expr": "min(5*kg, 300)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Lidokain (1 mg/kg) [T]",
+       "expr": "kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Amiodaron 20-60 dakikada [T]; prokainamidle birlikte verme. Ritim dönmezse şok."
+    }
+   ]
+  },
+  {
+   "key": "diger",
+   "title": "Kalp yetmezliği, diyaliz, yaşlı",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Değişen ne?"
+     ],
+     "rows": [
+      [
+       "**Dekompanse KY**",
+       "Erken şok. Prokainamid, sotalol, flekainid, verapamil yok. Tek ilaç amiodaron"
+      ],
+      [
+       "**Diyaliz hastası**",
+       "Önce K. Bekleme, EKG uyuyorsa kalsiyum ver. Prokainamid ve sotalol yok"
+      ],
+      [
+       "**Çok yaşlı, kırılgan**",
+       "Sedasyon dozunu yarıla [T]. ICD'nin kapatılması isteniyor mu, sor"
+      ],
+      [
+       "**Doğumsal kalp cerrahisi**",
+       "VT ve 1:1 flutter sık. Şok, merkezini ara"
+      ],
+      [
+       "**LVAD**",
+       "VT'yi uyanık tolere edebilir. Nabız aranmaz; pompa merkezini ara, pompayı koruyarak şokla"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "utdgqy",
+      "utdsmvt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Flekainid kullanan hastada taşikardi QRS'yi daha da genişletir: ilaç açık sodyum kanalına bağlanır, hız arttıkça etkisi büyür. Yavaşlatınca QRS de daralır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Geniş + yavaş: potasyum.",
+      "Geniş + koma: bikarbonat.",
+      "Geniş + pil çizgisi: mıknatıs.",
+      "Gebede şok evet, amiodaron hayır.",
+      "Çocuk: 1 - 2 - 4 J/kg."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "aVR'de R > 3 mm ve QRS > 100 ms TCA zehirlenmesini destekler; tedavi bikarbonattır.",
+      "Çift yönlü VT: erişkinde digoksin, çocukta CPVT.",
+      "Gebede sürekli VT'nin tedavisi elektriksel kardiyoversiyondur (Sınıf I).",
+      "Sinüsle aynı QRS biçimi SVT lehinedir; dal-dal reentran VT istisnadır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Lidokain veya amiodaron yazmadan kan gazındaki potasyuma bak; 2 dakika sürer.",
+      "Bikarbonat sonrası QRS daraldıysa tanıyı da koymuş oldun. Öncesi ve sonrası EKG'yi sakla.",
+      "Kalsiyum hatayla VT'ye verilse de zararı azdır; hiperkalemiyi kaçırmanın zararı büyüktür [T]."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: VT sanılan flekainid",
+     "text": "85 yaşında, pili var, AF için flekainid 150 mg × 2, GFR 42. Nefes darlığı; 125/dk, QRS 174 ms, sol dal bloğu görünümü, negatif konkordans. KB 118/72. VT denip amiodaron verildi.",
+     "question": "Hangi bilgi tanıyı değiştirir?",
+     "answer": "Flekainid + böbrek yetmezliği + düşük hız. Pil kaydı aberan atriyal taşikardiyi gösterdi. Amiodaron flekainid düzeyini artırdığı için kesildi; 50 mEq bikarbonat boluslarıyla QRS daraldı. (JACC Case Rep 2026, doi:10.1016/j.jaccas.2026.108865)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: diyaliz günü kaçmış",
+     "text": "56 yaşında diyaliz hastası, halsizlik. Geniş QRS (200 ms), düzenli, 96/dk, P yok. KB 92/50.",
+     "question": "Amiodaron mu, şok mu?",
+     "answer": "Hiçbiri. Hiperkalemi: %10 kalsiyum glukonat 30 mL, EKG düzelmezse yinele; insülin 10 U + glukoz 25 g, salbutamol, acil diyaliz. Kan gazındaki potasyumu beklerken kalsiyumu başlat."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "aha17va",
+   "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+   "authors": "Al-Khatib SM, et al.",
+   "journal": "Circulation. 2018;138:e272-e391",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000549"
+  },
+  {
+   "id": "rcuk25pls",
+   "title": "Paediatric advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "resus.org.uk",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/node/36439"
+  },
+  {
+   "id": "vflekwct26",
+   "title": "Device interrogation unmasking flecainide-induced wide complex tachycardia (olgu)",
+   "authors": "JACC Case Reports",
+   "journal": "JACC Case Rep. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.108865"
+  },
+  {
+   "id": "utdgqt",
+   "title": "UpToDate: Wide QRS complex tachycardias: Clinical manifestations, evaluation, and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20clinical%20manifestations%20diagnosis"
+  },
+  {
+   "id": "utdgqy",
+   "title": "UpToDate: Wide QRS complex tachycardias: Approach to management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20approach%20to%20management"
+  },
+  {
+   "id": "utdsmvt",
+   "title": "UpToDate: Sustained monomorphic ventricular tachycardia in patients with structural heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sustained%20monomorphic%20ventricular%20tachycardia%20structural%20heart%20disease"
+  }
+ ]
+}

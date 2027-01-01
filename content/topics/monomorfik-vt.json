@@ -1,0 +1,583 @@
+{
+ "id": "monomorfik-vt",
+ "title": "Monomorfik VT: hastaya göre tedavi",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2022 VA + AHA/ACC/HRS 2017 VA",
+ "summary": [
+  "**Sürekli VT:** ≥ 30 saniye ya da daha önce çöktüren. NSVT: ≥ 3 vuru, < 30 saniye.",
+  "**Yapısal kalp hastalığı** en sık neden; kaynak eski MI nedbesidir. Şok veya prokainamid.",
+  "**Ağır KY, akut MI:** prokainamid ve flekainid yok. Şok, gerekirse amiodaron ya da lidokain.",
+  "**Sağlam kalp:** RVOT VT'de beta-bloker, fasiküler VT'de verapamil (ikisi de ESC Sınıf I).",
+  "**Reperfüzyon sonrası 50-100/dk geniş ritim (AIVR)** tedavi istemez.",
+  "**Taburcu etme.** İlk sürekli VT: yatış, eko, koroner değerlendirme, ICD veya ablasyon kararı."
+ ],
+ "sections": [
+  {
+   "key": "secim",
+   "title": "Kime hangi ilaç?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-ilac-secimi.svg",
+     "title": "Stabil monomorfik VT: seçim",
+     "caption": "Kalbin durumu ilacı belirler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Yap",
+      "Yapma"
+     ],
+     "rows": [
+      [
+       "**Yapısal kalp, KY yok**",
+       "Şok (I) veya prokainamid 10 mg/kg, 20 dk (IIa)",
+       "Flekainid, propafenon, verapamil"
+      ],
+      [
+       "**Ağır KY, EF çok düşük**",
+       "Erken şok. Amiodaron 150 mg, 10 dk; hipotansiyonu izle",
+       "Prokainamid, sotalol, verapamil"
+      ],
+      [
+       "**Akut MI**",
+       "Şok, acil PKG, IV beta-bloker (şok ve KY yoksa), lidokain veya amiodaron",
+       "Sınıf IC ilaç, koruyucu amaçlı lidokain"
+      ],
+      [
+       "**Evde amiodaron alıyor**",
+       "Şok veya ATP; prokainamid ya da lidokain eklenebilir",
+       "IV amiodaron yüklemesinden çok şey beklemek"
+      ],
+      [
+       "**ICD'si var**",
+       "Cihazla hızlı uyarı (ATP), olmazsa şok",
+       "Cihazı beklemek: VT hızı eşiğin altında olabilir"
+      ],
+      [
+       "**Böbrek yetmezliği**",
+       "Şok; amiodaronda doz ayarı yok",
+       "Prokainamid, sotalol. Önce potasyuma bak"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "utdsmvt",
+      "utdgqy",
+      "utdamio"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "prokainamid-mvt",
+     "title": "Prokainamid",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "10 mg/kg (PROCAMIO)",
+       "expr": "min(10*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "15 mg/kg, en çok 1 g (ERC)",
+       "expr": "min(15*kg, 1000)",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "10 mg/kg için hız (20 dakikada)",
+       "expr": "min(10*kg, 1000)/20",
+       "unit": "mg/dk",
+       "decimals": 0
+      },
+      {
+       "label": "Kesin üst sınır (17 mg/kg, AHA)",
+       "expr": "17*kg",
+       "unit": "mg",
+       "decimals": 0
+      }
+     ],
+     "note": "Hız 50 mg/dk'yı geçmesin. Ritim dönünce, tansiyon düşünce veya QRS %50 genişleyince dur."
+    },
+    {
+     "type": "fold",
+     "title": "Amiodaronu güvenle vermek",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**%5 dekstrozla hazırla,** SF ile değil.",
+        "**Derişim ≤ 2 mg/mL** ise çevresel yol olur; üstünde santral yol. Flebit sıktır.",
+        "**Ek bolus** 150 mg; 24 saatte en çok 6-8 kez.",
+        "**Digoksin** dozunu %30-50 azalt. Varfarinde INR izle.",
+        "**QTc ≥ 500 ms** ise diğer QT uzatan ilaçları kes, yeniden değerlendir."
+       ],
+       "refs": [
+        "utdamio",
+        "utdgqy"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Çözücü, hat, etkileşim"
+    }
+   ]
+  },
+  {
+   "key": "idiyopatik",
+   "title": "Sağlam kalpte VT",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-idiyopatik.svg",
+     "title": "RVOT VT ve fasiküler VT",
+     "caption": "EKG biçimi hem odağı hem ilacı söyler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "RVOT VT",
+      "Fasiküler VT"
+     ],
+     "rows": [
+      [
+       "**Kim**",
+       "Genç-orta yaş; efor, stres",
+       "15-40 yaş, erkekte daha sık"
+      ],
+      [
+       "**EKG**",
+       "Sol dal bloğu gibi, aşağı aks",
+       "Sağ dal bloğu gibi, sol (nadiren sağ) aks, QRS 100-140 ms"
+      ],
+      [
+       "**İlaç**",
+       "Metoprolol 5 mg IV, 5 dk'da bir, toplam 15 mg. Esmolol 0,5 mg/kg",
+       "Verapamil 2,5-5 mg IV, 15-30 dk'da bir yinelenebilir"
+      ],
+      [
+       "**Sınıf**",
+       "ESC I; AHA 2017 I (beta-bloker veya KKB)",
+       "ESC I; AHA 2017 I"
+      ],
+      [
+       "**Kalıcı**",
+       "Ablasyon (ESC I)",
+       "Ablasyon (ESC I)"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "aha17va",
+      "vfasc26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Verapamil için üç şart: EKG tipik, EF normal, kardiyoloji aynı görüşte. Biri eksikse şokla. 1 yaş altında hiç verme.",
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**\"Sağlam kalp\" demeden önce** ARVC, sarkoidoz ve Brugada dışlanmalı: eko ve kardiyak MR.",
+      "**Amiodaron** idiyopatik VT'de ilk ilaç değildir (ESC Sınıf III)."
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mi",
+   "title": "MI sırasında",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ritim",
+      "Ne zaman?",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**VF, polimorfik VT**",
+       "İlk saatler, iskemi",
+       "Şok, acil PKG, IV beta-bloker (I), amiodaron (IIa), lidokain (IIb)"
+      ],
+      [
+       "**Monomorfik VT**",
+       "Çoğunlukla 48 saatten sonra; nedbe habercisi",
+       "Şok. ICD ve ablasyon değerlendirmesi"
+      ],
+      [
+       "**AIVR (50-100/dk)**",
+       "Reperfüzyon sonrası",
+       "Dokunma"
+      ],
+      [
+       "**Erken vuru, NSVT**",
+       "İlk 48 saat, çok sık",
+       "K ≥ 4 mmol/L, Mg ≥ 2 mg/dL, beta-bloker. Antiaritmik verme"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "utdmiva"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Koruyucu antiaritmik verme** (ESC ve AHA Sınıf III).",
+      "**AIVR'yi bastırma:** lidokain veya amiodaron asistoliye götürebilir [T].",
+      "**STEMİ'de sürekli VT/VF** hastaların %5-9'unda görülür; hastane içi ölümü artırır."
+     ],
+     "refs": [
+      "esc22va",
+      "aha17va",
+      "utdmiva"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nsvt",
+   "title": "Sürekli olmayan VT (NSVT)",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Acilde"
+     ],
+     "rows": [
+      [
+       "**Tek atak, belirtisiz, kalp sağlam**",
+       "K, Mg, EKG, eko planla. Tedavi yok"
+      ],
+      [
+       "**Belirtili, kalp sağlam**",
+       "Beta-bloker; olmazsa verapamil veya diltiazem"
+      ],
+      [
+       "**EF düşük veya eski MI**",
+       "Beta-bloker, KY tedavisi. Verapamil, diltiazem yok. Kardiyolojiyle ICD"
+      ],
+      [
+       "**Senkop, çok hızlı NSVT, T üstüne düşen erken vuru**",
+       "Yatır"
+      ]
+     ],
+     "refs": [
+      "utdnsvt",
+      "esc22va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Kardiyoversiyon yapma:** ritim zaten kendiliğinden duruyor.",
+      "**İlaç öyküsü:** QT uzatan ilaç, uyarıcı, diüretik sor."
+     ],
+     "refs": [
+      "esc22va",
+      "utdnsvt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sonrasi",
+   "title": "Yatış ve kalıcı tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "ESC 2022"
+     ],
+     "rows": [
+      [
+       "**Kronik koroner hastalık, EF < %40, sürekli VT**",
+       "ICD (I)"
+      ],
+      [
+       "**EF ≥ %40, iyi tolere edilen VT**",
+       "Ablasyon veya ICD (IIa); amiodaron (IIa)"
+      ],
+      [
+       "**İdiyopatik VT**",
+       "Ablasyon (I)"
+      ],
+      [
+       "**Durmayan VT**",
+       "Acil ablasyon (I)"
+      ]
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**VANISH2 (2025, 416 hasta):** MI sonrası VT'de ablasyonla başlamak ilaçtan üstün. Ölüm, fırtına veya ICD şoku %51'e karşı %61 (HR 0,75).",
+      "**Geri döndürülebilir neden** (elektrolit, ilaç, iskemi) bulunsa da monomorfik VT'nin altında çoğunlukla nedbe vardır. ICD kararını kardiyoloji verir."
+     ],
+     "refs": [
+      "vanish2",
+      "esc22va",
+      "utdsmvt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Dal-dal reentran VT (BBRVT)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kim:** dilate kardiyomiyopati, ileri kapak hastalığı veya kapak cerrahisi sonrası, miyotonik distrofi.",
+        "**EKG:** çok hızlı (> 200/dk), tipik sol dal bloğu. Sinüsteki EKG'ye benzer, bu yüzden SVT sanılır.",
+        "**Senkop ve arrest sıktır.** Şokla.",
+        "**Ablasyon iyileştirir** (AHA 2017 Sınıf I); ilaçlar zayıf kalır."
+       ],
+       "refs": [
+        "utdbbr",
+        "aha17va"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "SVT'ye en çok benzeyen VT"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fasiküler VT'de kalsiyum kanalına bağımlı bir Purkinje halkası döner. Bu yüzden başka VT'de tehlikeli olan verapamil burada en iyi ilaçtır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Ağır KY veya akut MI: prokainamid yok.",
+      "RVOT: beta-bloker. Fasiküler: verapamil.",
+      "AIVR'ye dokunma.",
+      "Koruyucu lidokain yok.",
+      "İlk VT taburcu edilmez."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "RVOT VT: sol dal bloğu görünümü + aşağı aks. Fasiküler VT: sağ dal bloğu görünümü + sol aks.",
+      "MI'dan 48 saat sonra gelişen monomorfik VT nedbeyi gösterir ve ICD değerlendirmesi ister.",
+      "Yapısal kalp hastalığında Sınıf IC ilaçlar ölümü artırır (CAST).",
+      "Dal-dal reentran VT'nin tedavisi ablasyondur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "VT döndü diye amiodaron infüzyonunu otomatik başlatma; tek atakta çoğu hastaya gerekmez.",
+      "Potasyum 3,6 \"normal\" yazsa da VT'li hastada 4'ün üzerine çıkar.",
+      "Yavaş VT (120-150/dk) evde amiodaron alan hastada sık görülür ve sinüs sanılır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: EF %20",
+     "text": "59 yaşında, dilate kardiyomiyopati, EF %20, ICD yok. VT 158/dk, KB 98/60, akciğerlerde raller, bilinç açık.",
+     "question": "Prokainamid verir misin?",
+     "answer": "Hayır; ağır KY'de verilmez. Akciğer ödemi geliştiği için hasta stabil sayılmaz. Düşük doz etomidatla sedasyon, 120-150 J senkronize şok. Tekrarlarsa amiodaron 150 mg 10 dakikada. Koroner yoğun bakım, ICD değerlendirmesi."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: trombolitik sonrası",
+     "text": "STEMİ'ye tenekteplaz verildi, 40 dakika sonra ağrı geçti. Monitörde 78/dk geniş QRS, KB 125/75.",
+     "question": "Ne yaparsın?",
+     "answer": "AIVR, reperfüzyon ritmi. Tedavi yok. Amiodaron, lidokain veya şok verme. 12 derivasyonda ST'nin gerilediğini gör, K ve Mg'yi kontrol et."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "aha17va",
+   "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+   "authors": "Al-Khatib SM, et al.",
+   "journal": "Circulation. 2018;138:e272-e391",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000549"
+  },
+  {
+   "id": "procamio",
+   "title": "Randomized comparison of intravenous procainamide vs. intravenous amiodarone for tolerated wide QRS tachycardia (PROCAMIO)",
+   "authors": "Ortiz M, et al.",
+   "journal": "Eur Heart J. 2017;38:1329-1335",
+   "year": 2017,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehw230"
+  },
+  {
+   "id": "vanish2",
+   "title": "Catheter ablation or antiarrhythmic drugs for ventricular tachycardia (VANISH2)",
+   "authors": "Sapp JL, et al.",
+   "journal": "N Engl J Med. 2025;392:737-747",
+   "year": 2025,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1056/NEJMoa2409501"
+  },
+  {
+   "id": "vfasc26",
+   "title": "Idiopathic left anterior fascicular ventricular tachycardia in the emergency department (olgu)",
+   "authors": "West J Emerg Med",
+   "journal": "West J Emerg Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.5811/westjem.65063"
+  },
+  {
+   "id": "utdsmvt",
+   "title": "UpToDate: Sustained monomorphic ventricular tachycardia in patients with structural heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sustained%20monomorphic%20ventricular%20tachycardia%20structural%20heart%20disease"
+  },
+  {
+   "id": "utdgqy",
+   "title": "UpToDate: Wide QRS complex tachycardias: Approach to management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20approach%20to%20management"
+  },
+  {
+   "id": "utdmiva",
+   "title": "UpToDate: Ventricular arrhythmias during acute myocardial infarction",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ventricular%20arrhythmias%20during%20acute%20myocardial%20infarction"
+  },
+  {
+   "id": "utdnsvt",
+   "title": "UpToDate: Nonsustained ventricular tachycardia: Clinical manifestations, evaluation, and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=nonsustained%20ventricular%20tachycardia"
+  },
+  {
+   "id": "utdbbr",
+   "title": "UpToDate: Bundle branch reentrant ventricular tachycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=bundle%20branch%20reentrant%20ventricular%20tachycardia"
+  },
+  {
+   "id": "utdamio",
+   "title": "UpToDate: Amiodarone: Clinical uses, administration, and adverse effects",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=amiodarone%20clinical%20uses%20administration"
+  }
+ ]
+}

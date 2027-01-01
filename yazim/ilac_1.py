@@ -17,7 +17,7 @@ ilac("ilac-amiodaron", "Amiodaron", CH, "AHA/ERC 2025 + ESC 2024 AF",
   "%5 dekstrozla seyrelt; hipotansiyon ve bradikardi en sık akut yan etkiler."],
  [AHA_ALS, ERC_ALS, ESC_AF, DM("Amiodarone"), TITCK],
  [("Şoka dirençli VF / nabızsız VT", "300 mg IV/IO bolus (3. şoktan sonra); 5. şoktan sonra 150 mg", "5 mg/kg IV/IO (en çok 300 mg), en çok 3 doz"),
-  ("Stabil monomorfik VT, geniş QRS'li taşikardi", "150 mg 10 dakikada (gerekirse tekrar), sonra 1 mg/dk 6 saat, 0,5 mg/dk 18 saat", "5 mg/kg 20-60 dakikada (en çok 300 mg) [T]"),
+  ("Stabil monomorfik VT, geniş QRS'li taşikardi", "AHA: 150 mg 10 dakikada (gerekirse tekrar), sonra 1 mg/dk 6 saat, 0,5 mg/dk 18 saat. ERC: 300 mg 10-60 dakikada, sonra 900 mg/24 saat. Şok ve prokainamid önce gelir (ESC 2022: amiodaron IIb)", "5 mg/kg 20-60 dakikada (en çok 300 mg) [T]"),
   ("AF/AFL hız veya ritim kontrolü (kalp yetmezliğinde de)", "300 mg 30-60 dakikada, sonra 24 saatte 900-1200 mg", "Uzman")],
  refs=["aha25als", "esc24af"],
  hesap=[kgdoz("amio-cocuk", "Arrest dozu (çocuk)", 5, 300, kg=20, konsantrasyon=50, not_="Ampul 150 mg/3 mL = 50 mg/mL [T]. Arrestte seyreltmeden bolus, ardından serum fizyolojik ile yıka.")],
@@ -41,7 +41,7 @@ ilac("ilac-amiodaron", "Amiodaron", CH, "AHA/ERC 2025 + ESC 2024 AF",
  pra=["Arrestte bolus amiodaronu seyreltmeden ver ve hemen 20 mL serum fizyolojik ile yıka.", "Stabil hastada yüklemeyi çok hızlı yapma; hipotansiyon çoğunlukla hızla ilişkilidir."],
  vk=("Kurgu vaka", "60 yaşında erkek, monomorfik VT, nabız 170/dk, KB 105/70, bilinç açık.", "Farmakolojik seçenek?",
      "Hemodinamik stabil: amiodaron 150 mg 10 dakikada (veya prokainamid); yanıtsızsa veya kötüleşirse senkronize kardiyoversiyon. Elektrolitleri düzelt."),
- notu="WPW + AF'de IV amiodaronun kontrendike olduğu netleştirildi; AF dozu kılavuzla karşılaştırıldı.")
+ notu="Stabil VT dozu AHA ve ERC için ayrı yazıldı, ESC 2022 sınıfı eklendi.")
 
 # ---------------------------------------------------------------- Atropin
 ilac("ilac-atropin", "Atropin", CH, "AHA 2025 bradikardi algoritması",
@@ -277,13 +277,13 @@ ilac("ilac-sodyum-bikarbonat", "Sodyum bikarbonat", CH, "AHA 2025 + LITFL",
 
 # ---------------------------------------------------------------- Magnezyum
 ilac("ilac-magnezyum-sulfat", "Magnezyum sülfat", CH, "AHA 2025 + GINA 2025",
- ["Torsades de pointes'in ilk tedavisi: 1-2 g IV (arrestte hızlı, nabız varsa 5-15 dakikada).",
+ ["Torsades de pointes'in ilk tedavisi: 2 g IV (arrestte hızlı, nabız varsa 10 dakikada).",
   "Ağır astım atağında 2 g IV 20 dakikada.",
   "Eklampsi profilaksisi ve tedavisi: 4-6 g yükleme, 1-2 g/saat idame.",
   "Toksisite: derin tendon reflekslerinin kaybı, solunum depresyonu; antidot kalsiyum glukonat.",
   "Türkiye'de ampul konsantrasyonları farklı (%15, %50): gram olarak hesapla [T]."],
  [AHA_ALS, GINA, DM("Magnesium sulfate injection"), TITCK],
- [("Torsades de pointes (nabızlı)", "1-2 g IV 5-15 dakikada", "25-50 mg/kg (en çok 2 g) 10-20 dakikada"),
+ [("Torsades de pointes (nabızlı)", "2 g IV 10 dakikada; 5-15 dakikada yinelenebilir. QT normalse yararsız (AHA 2025)", "50 mg/kg (en çok 2 g), ERC 2025"),
   ("Torsades / hipomagnezemi ile arrest", "2 g IV bolus", "25-50 mg/kg (en çok 2 g) bolus"),
   ("Ağır astım", "2 g IV 20 dakikada", "40-50 mg/kg (en çok 2 g) 20 dakikada"),
   ("Eklampsi / ağır preeklampsi", "4-6 g 15-20 dakikada, sonra 1-2 g/saat", "-"),
@@ -303,4 +303,5 @@ ilac("ilac-magnezyum-sulfat", "Magnezyum sülfat", CH, "AHA 2025 + GINA 2025",
  pra=["Eklampsi infüzyonunda saatlik patella refleksi, solunum sayısı ve idrar çıkışı izle.",
       "Ampulü '%' ile değil gram ile iste; %15 ve %50 karışıklığı ciddi hatalara yol açar."],
  vk=("Kurgu vaka", "Metadon kullanan hasta, QTc 620 ms, kendiliğinden sonlanan torsades atakları.", "İlk ilaç?",
-     "Magnezyum sülfat 2 g IV 5-15 dakikada; potasyumu 4,5-5 mmol/L'ye yükselt, QT uzatan ilaçları kes; tekrarlarsa overdrive pacing veya izoproterenol."))
+     "Magnezyum sülfat 2 g IV 10 dakikada; potasyumu en az 4 mmol/L yap, QT uzatan ilaçları kes; tekrarlarsa overdrive pacing veya izoproterenol."),
+ notu="Torsades dozu AHA 2025 ve ERC 2025'e göre düzenlendi; QT normal polimorfik VT'de yararsız olduğu eklendi.")

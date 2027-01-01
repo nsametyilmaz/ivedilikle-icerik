@@ -3,7 +3,7 @@
  "title": "Amiodaron",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 2,
+ "version": 3,
  "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
@@ -35,7 +35,7 @@
       ],
       [
        "Stabil monomorfik VT, geniş QRS'li taşikardi",
-       "150 mg 10 dakikada (gerekirse tekrar), sonra 1 mg/dk 6 saat, 0,5 mg/dk 18 saat",
+       "AHA: 150 mg 10 dakikada (gerekirse tekrar), sonra 1 mg/dk 6 saat, 0,5 mg/dk 18 saat. ERC: 300 mg 10-60 dakikada, sonra 900 mg/24 saat. Şok ve prokainamid önce gelir (ESC 2022: amiodaron IIb)",
        "5 mg/kg 20-60 dakikada (en çok 300 mg) [T]"
       ],
       [

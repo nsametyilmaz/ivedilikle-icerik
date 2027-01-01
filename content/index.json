@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 72,
+ "contentVersion": 73,
  "updatedAt": "2027-01-01",
  "chapters": [
   {
@@ -873,14 +873,63 @@
   },
   {
    "id": "vt-ve-genis-qrs-tasikardi",
-   "title": "VT ve geniş QRS'li taşikardi",
+   "title": "Geniş QRS'li taşikardi: tanı ve acil tedavi",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2027-01-01",
+   "minutes": 29,
+   "summary": "**Geniş QRS (≥ 120 ms) + > 100/dk:** aksi kanıtlanana kadar VT. Olguların %80'i, kalp hastalarında %90'dan fazlası VT'dir.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "monomorfik-vt",
+   "title": "Monomorfik VT: hastaya göre tedavi",
    "chapter": "kardiyovaskuler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 14,
-   "summary": "Geniş QRS'li taşikardi aksi kanıtlanana kadar VT'dir; özellikle yapısal kalp hastalığı ve MI öyküsü varsa.",
-   "kind": "topic"
+   "updatedAt": "2027-01-01",
+   "minutes": 23,
+   "summary": "**Sürekli VT:** ≥ 30 saniye ya da daha önce çöktüren. NSVT: ≥ 3 vuru, < 30 saniye.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "polimorfik-vt-torsades",
+   "title": "Polimorfik VT ve torsades",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 23,
+   "summary": "**Sürüyorsa önce şok:** senkronsuz, en yüksek enerji (AHA 2025 Sınıf 1). Tartışma sonra.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "elektriksel-firtina-icd",
+   "title": "Elektriksel fırtına ve ICD şokları",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 22,
+   "summary": "**Tanım:** 24 saatte ≥ 3 sürekli VT/VF atağı, aralarında en az 5 dakika, her biri ATP veya şokla sonlanmış.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "genis-qrs-ozel-durumlar",
+   "title": "Geniş QRS: VT taklitleri ve özel hastalar",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 25,
+   "summary": "**Hiperkalemi:** çok geniş QRS, hız çoğunlukla < 120. Kalsiyum ver; antiaritmik verme.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "bradikardi-ve-av-bloklar",
@@ -4092,7 +4141,7 @@
    "title": "Kardiyoversiyon",
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
-   "version": 3,
+   "version": 4,
    "updatedAt": "2027-01-01",
    "minutes": 11,
    "summary": "Senkronize kardiyoversiyon: nabızlı ve instabil taşiaritmide (hipotansiyon, şok, iskemi, akut KY, bilinç bozukluğu) acil.",
@@ -4413,7 +4462,7 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 2,
+   "version": 3,
    "updatedAt": "2027-01-01",
    "minutes": 17,
    "summary": "Sınıf III antiaritmik (ayrıca sodyum kanal, beta ve kalsiyum kanal blokajı)."
@@ -4512,10 +4561,10 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 15,
-   "summary": "Torsades de pointes'in ilk tedavisi: 1-2 g IV (arrestte hızlı, nabız varsa 5-15 dakikada)."
+   "summary": "Torsades de pointes'in ilk tedavisi: 2 g IV (arrestte hızlı, nabız varsa 10 dakikada)."
   },
   {
    "id": "ilac-ketamin",
@@ -5357,6 +5406,62 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2027-01-01-kardiyoversiyon-v4",
+   "date": "2027-01-01",
+   "topicId": "kardiyoversiyon",
+   "title": "Kardiyoversiyon güncellendi",
+   "note": "Nabızlı VT enerjisi ERC 2025'e göre 120-150 J olarak güncellendi."
+  },
+  {
+   "id": "2027-01-01-ilac-magnezyum-sulfat-v2",
+   "date": "2027-01-01",
+   "topicId": "ilac-magnezyum-sulfat",
+   "title": "Magnezyum sülfat güncellendi",
+   "note": "Torsades dozu AHA 2025 ve ERC 2025'e göre düzenlendi; QT normal polimorfik VT'de yararsız olduğu eklendi."
+  },
+  {
+   "id": "2027-01-01-ilac-amiodaron-v3",
+   "date": "2027-01-01",
+   "topicId": "ilac-amiodaron",
+   "title": "Amiodaron güncellendi",
+   "note": "Stabil VT dozu AHA ve ERC için ayrı yazıldı, ESC 2022 sınıfı eklendi."
+  },
+  {
+   "id": "2027-01-01-genis-qrs-ozel-durumlar-v1",
+   "date": "2027-01-01",
+   "topicId": "genis-qrs-ozel-durumlar",
+   "title": "Geniş QRS: VT taklitleri ve özel hastalar",
+   "note": "Yeni konu: hiperkalemi, sodyum kanal blokeri, pil aracılı taşikardi ve aberan SVT ayrımı; gebe, çocuk, KY ve diyaliz hastasında geniş QRS."
+  },
+  {
+   "id": "2027-01-01-elektriksel-firtina-icd-v1",
+   "date": "2027-01-01",
+   "topicId": "elektriksel-firtina-icd",
+   "title": "Elektriksel fırtına ve ICD şokları",
+   "note": "Yeni konu: elektriksel fırtına basamakları ve dozları, stellat gangliyon bloğu, ICD şoku, mıknatıs, nakil."
+  },
+  {
+   "id": "2027-01-01-polimorfik-vt-torsades-v1",
+   "date": "2027-01-01",
+   "topicId": "polimorfik-vt-torsades",
+   "title": "Polimorfik VT ve torsades",
+   "note": "Yeni konu: torsades basamakları, iskemik polimorfik VT, Brugada, CPVT ve erken bağlı ekstrasistolde ilaç seçimi."
+  },
+  {
+   "id": "2027-01-01-monomorfik-vt-v1",
+   "date": "2027-01-01",
+   "topicId": "monomorfik-vt",
+   "title": "Monomorfik VT",
+   "note": "Yeni konu: yapısal ve idiyopatik monomorfik VT, MI sırasında VT, NSVT, AIVR, dal-dal reentran VT."
+  },
+  {
+   "id": "2027-01-01-vt-ve-genis-qrs-tasikardi-v2",
+   "date": "2027-01-01",
+   "topicId": "vt-ve-genis-qrs-tasikardi",
+   "title": "Geniş QRS'li taşikardi: tanı ve acil tedavi",
+   "note": "Geniş QRS baştan yazıldı: ESC 2022, AHA 2025, ERC 2025 ve AHA/ACC/HRS 2017 esas alındı; yeni şemalar, üç algoritma, doz hesaplayıcıları eklendi."
+  },
   {
    "id": "2027-01-01-ilac-adenozin-v2",
    "date": "2027-01-01",

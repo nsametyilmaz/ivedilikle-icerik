@@ -34,3 +34,5 @@ import af
 af.build(kard)
 import svt
 svt.build(kard)
+import genis
+genis.build(kard)

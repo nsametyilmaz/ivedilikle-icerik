@@ -1,0 +1,556 @@
+{
+ "id": "elektriksel-firtina-icd",
+ "title": "Elektriksel fırtına ve ICD şokları",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "EHRA 2024 + ESC 2022 VA",
+ "summary": [
+  "**Tanım:** 24 saatte ≥ 3 sürekli VT/VF atağı, aralarında en az 5 dakika, her biri ATP veya şokla sonlanmış.",
+  "**Önce sempatik sistemi sustur:** sedasyon (I) + seçici olmayan beta-bloker, tercihen propranolol (I).",
+  "**Amiodaron ekle (I).** Yetmezse lidokain. Torsadesse magnezyum.",
+  "**Derin sedasyon ve entübasyon (IIa)** fırtınaların yaklaşık yarısını durdurur.",
+  "**Ablasyon merkezini ilk saatte ara.** Dirençli veya durmayan VT'de Sınıf I.",
+  "**ICD şokladıysa ritme bak.** Uygunsuzsa mıknatıs, uygunsa fırtına tedavisi."
+ ],
+ "sections": [
+  {
+   "key": "basamak",
+   "title": "Basamaklar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-firtina.svg",
+     "title": "Elektriksel fırtına: basamaklar",
+     "caption": "Basamaklar üst üste eklenir; biri yetmezse öbürünü bekletme.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Öneri",
+      "ESC 2022"
+     ],
+     "rows": [
+      [
+       "Hafif-orta sedasyon",
+       "I"
+      ],
+      [
+       "Seçici olmayan beta-bloker + IV amiodaron (yapısal kalpte)",
+       "I"
+      ],
+      [
+       "Torsadeste magnezyum + potasyum",
+       "I"
+      ],
+      [
+       "Dirençli veya durmayan VT'de ablasyon",
+       "I"
+      ],
+      [
+       "Derin sedasyon, entübasyon",
+       "IIa"
+      ],
+      [
+       "Tetikleyen erken vurunun ablasyonu",
+       "IIa"
+      ],
+      [
+       "Sempatik blok (stellat gangliyon, denervasyon)",
+       "IIb"
+      ],
+      [
+       "Mekanik dolaşım desteği",
+       "IIb"
+      ]
+     ],
+     "refs": [
+      "esc22va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Pedler takılı,** ICD varsa cihaz programcısını çağır.",
+      "**Ritmi adlandır:** monomorfik mi, polimorfik mi, QT uzun mu? Tedavi buna bağlı.",
+      "**Nedeni ara:** iskemi, K, Mg, KY, ateş, ilaç değişikliği, tirotoksikoz, ilacını bırakma.",
+      "**Sedasyon, beta-bloker, amiodaron** aynı yarım saatte başlasın.",
+      "**Merkezi ara.** Ablasyon, sempatik blok ve ECMO yoksa nakil."
+     ],
+     "ordered": true,
+     "refs": [
+      "ehra24es",
+      "esc22va"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "İlaçlar ve dozlar",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Verme / dikkat"
+     ],
+     "rows": [
+      [
+       "**Propranolol**",
+       "IV 0,15 mg/kg, 10 dakikada. Ya da ağızdan 40 mg, 6 saatte bir (160 mg/gün; en çok 320)",
+       "Şok, akut KY, astım, blok. Brugada'da verme"
+      ],
+      [
+       "**Esmolol**",
+       "0,5 mg/kg, 1 dakikada; sonra 25-50, en çok 250 mcg/kg/dk",
+       "Aynı; tansiyon düşerse kapat, hızla geçer"
+      ],
+      [
+       "**Metoprolol**",
+       "5 mg IV, 5 dk'da bir, toplam 15 mg",
+       "Propranololden daha az etkili"
+      ],
+      [
+       "**Amiodaron**",
+       "150 mg, 10 dakikada (AHA) ya da 5 mg/kg, 20 dk-2 saatte; sonra 600-1200 mg/24 saat",
+       "Uzun QT, torsades, Brugada"
+      ],
+      [
+       "**Lidokain**",
+       "1-1,5 mg/kg; yinele 0,5-0,75 mg/kg. İdame 1-4 mg/dk",
+       "İleri blok, karaciğer yetmezliği"
+      ],
+      [
+       "**Prokainamid**",
+       "10 mg/kg, 20 dakikada (EHRA: en çok 500-750 mg). İdame 2-6 mg/dk",
+       "KY, düşük EF, eski MI (EHRA), uzun QT, Brugada"
+      ],
+      [
+       "**Midazolam**",
+       "0,01-0,05 mg/kg; infüzyon 0,02-0,1 mg/kg/saat",
+       "Solunum depresyonu"
+      ],
+      [
+       "**Propofol**",
+       "0,8-1,2 mg/kg; infüzyon 0,3-3 mg/kg/saat",
+       "EF düşükse hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "ehra24es",
+      "esc22va",
+      "aha17va"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Neden propranolol?** ICD'li 60 hastada ağızdan propranolol + IV amiodaron, metoprolol + amiodarondan üstündü: aritmi daha çabuk durdu, ICD tedavisi azaldı.",
+      "**IV propranolol yoksa** ağızdan veya nazogastrikten 40 mg ver, kısa vadede esmolol ekle [T].",
+      "**Yeni MI (< 3 ay):** lidokain yerine önce beta-bloker veya sempatik blok."
+     ],
+     "refs": [
+      "propmeto18",
+      "ehra24es"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "esmolol-es",
+     "title": "Esmolol (10 mg/mL) ve propranolol",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 75,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Esmolol infüzyon",
+       "unit": "mcg/kg/dk",
+       "default": 50,
+       "min": 25,
+       "max": 250,
+       "step": 25
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Esmolol yükleme (0,5 mg/kg, 1 dk)",
+       "expr": "0.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Esmolol infüzyon",
+       "expr": "doz*kg*60/10000",
+       "unit": "mL/saat",
+       "decimals": 1
+      },
+      {
+       "label": "Propranolol IV (0,15 mg/kg, 10 dk)",
+       "expr": "0.15*kg",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "İkisini birlikte yükleme. KB ve hızı 5 dakikada bir ölç."
+    },
+    {
+     "type": "fold",
+     "title": "Ritme göre fırtına tedavisi",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Ritim",
+        "Öne çıkan",
+        "Kaçın"
+       ],
+       "rows": [
+        [
+         "**Monomorfik, yapısal kalp**",
+         "Propranolol + amiodaron, ablasyon",
+         "Flekainid"
+        ],
+        [
+         "**Polimorfik, iskemi**",
+         "Anjiyografi, beta-bloker, amiodaron, lidokain",
+         "Magnezyuma güvenmek"
+        ],
+        [
+         "**Torsades**",
+         "Magnezyum, pil, izoproterenol (edinsel)",
+         "Amiodaron, prokainamid"
+        ],
+        [
+         "**Brugada, erken repolarizasyon**",
+         "İzoproterenol, kinidin, ateşi düşür",
+         "Beta-bloker, sodyum kanal blokeri"
+        ],
+        [
+         "**CPVT**",
+         "Beta-bloker, sedasyon, flekainid",
+         "Adrenalin, izoproterenol"
+        ]
+       ],
+       "refs": [
+        "ehra24es",
+        "esc22va"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Aynı ilaç birine iyi gelir, öbürüne zarar verir"
+    },
+    {
+     "type": "fold",
+     "title": "Stellat gangliyon bloğu",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Ne:** boyunda, C6 düzeyinde solda sempatik gangliyona ultrasonla lokal anestezik.",
+        "**STAR (131 hasta, 19 merkez):** işlemden sonraki 12 saatte hastaların %92'sinde atak sayısı en az yarıya indi. Ağır komplikasyon %0,5.",
+        "**Sınırı:** randomize çalışma yok; ablasyona köprüdür (ESC IIb).",
+        "**Beklenen etki:** Horner sendromu, ses kısıklığı [T]. İki tarafı aynı anda yapma [T]."
+       ],
+       "refs": [
+        "star24",
+        "ehra24es",
+        "esc22va"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Dirençli fırtınada yatak başı seçenek"
+    }
+   ]
+  },
+  {
+   "key": "icd",
+   "title": "ICD şokladı",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/genis-icd.svg",
+     "title": "ICD şoku: uygun mu?",
+     "caption": "Karar monitördeki ritme bağlı.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Başvuru",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**Tek şok, hasta iyi**",
+       "EKG, K, Mg, troponin gerekiyorsa; aynı gün cihaz kontrolü. Kontrol temizse taburcu olabilir [T]"
+      ],
+      [
+       "**2 veya daha çok şok**",
+       "Monitör, cihaz kontrolü, yatış"
+      ],
+      [
+       "**≥ 3 atak / 24 saat**",
+       "Fırtına basamakları"
+      ],
+      [
+       "**Şok var, ritim AF, SVT, sinüs**",
+       "Uygunsuz şok. Programcı yoksa mıknatıs (ESC I), hızı tedavi et"
+      ],
+      [
+       "**Şok var, ritim normal**",
+       "Elektrot kırığı veya parazit. Mıknatıs, cihaz kontrolü, grafi"
+      ],
+      [
+       "**VT sürüyor, cihaz sessiz**",
+       "Hız eşiğin altında ya da tedavi hakkı tükendi. Cihazla ATP veya dışarıdan şok"
+      ]
+     ],
+     "refs": [
+      "esc22va",
+      "ehra24es",
+      "utdgqy"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Mıknatıs ICD'de** şok ve ATP'yi kapatır, pil işlevini değiştirmez. Kaldırınca cihaz eski hâline döner.",
+      "**Mıknatıs varken** hasta monitörden ayrılmaz; harici defibrilatör başında durur.",
+      "**Harici ped** cihazdan en az 8 cm uzak, ön-arka. Şoktan sonra cihaz kontrol edilir.",
+      "**Ruh sağlığı:** ICD'lilerin %24-87'sinde kaygı veya çökkünlük belirtisi var. Çoklu şoktan sonra konuş, destek iste."
+     ],
+     "refs": [
+      "ehra24es",
+      "esc22va",
+      "utdgqy"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nakil",
+   "title": "Ablasyon ve nakil",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hemen ara",
+      "Yanında gitsin"
+     ],
+     "rows": [
+      [
+       "Durmayan VT",
+       "VT'nin 12 derivasyonlu EKG'si"
+      ],
+      [
+       "Beta-bloker + amiodarona yanıtsız",
+       "ICD markası, modeli, son kontrolü"
+      ],
+      [
+       "EF düşük, tansiyon sınırda",
+       "Verilen ilaç ve toplam doz"
+      ],
+      [
+       "Entübasyon gerekti",
+       "Pedler takılı, yedek defibrilatör ve ilaç"
+      ]
+     ],
+     "refs": [
+      "ehra24es"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Fırtına, yapısal kalp hastasında ölüm riskini tek tük VT geçirenlere göre yaklaşık 2,5 kat artırır. Şoklar dursa da hasta koroner yoğun bakımda kalır.",
+     "refs": [
+      "ehra24es"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Fırtınada her şok ağrı ve korkuyla adrenalini yükseltir, adrenalin de yeni VT'yi başlatır. Bu yüzden midazolam burada yalnız konfor değil, antiaritmik tedavidir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "3 atak, 24 saat, 5 dakika ara.",
+      "Sedasyon + propranolol + amiodaron.",
+      "Brugada'da beta-bloker, CPVT'de izoproterenol yok.",
+      "Mıknatıs: şok kapanır, pil çalışır.",
+      "Ablasyon merkezini ilk saatte ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Elektriksel fırtına: 24 saatte en az 3 ayrı sürekli ventriküler aritmi atağı.",
+      "Fırtınada propranolol metoprololden üstündür; seçici olmaması nedeniyle.",
+      "Mıknatıs ICD'de taşiaritmi tedavisini kapatır, kalp pilinde asenkron uyarı başlatır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "ICD'si çalan hastaya dokunabilirsin; sağlık çalışanına zarar vermez, hafif karıncalanma olabilir [T].",
+      "Mıknatısın yerini nöbet başında öğren. Acilde çoğu zaman crash arabasının altındadır.",
+      "ICD'li hastada adrenalin ve dobutamini en düşük dozda tut; ikisi de fırtınayı besler."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: 24 saatte 42 şok",
+     "text": "71 yaşında, iskemik kardiyomiyopati, EF %35-40, CRT-D. KB 90/70, soğuk ekstremite, K 4,0, Mg 2,0. Tekrarlayan monomorfik VT. Amiodaron, lidokain, magnezyum, entübasyon ve derin sedasyona rağmen 42 uygun şok. Şok tablosu nedeniyle beta-bloker verilemedi.",
+     "question": "Başka ne yapılabilirdi?",
+     "answer": "Erken ablasyon, stellat gangliyon bloğu, mekanik destek. Merkezde yoktu; nakil için yatak bulunamadı, hasta 5. günde kaybedildi. Ders: ikinci ilaç tutmadığında değil, fırtına tanısında merkezi ara. (Med Int 2026, doi:10.3892/mi.2026.306)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: dört şok",
+     "text": "62 yaşında, eski MI, ICD. İki saatte 4 şok. Monitörde şoklar arasında sinüs 96/dk, sonra monomorfik VT 190/dk. KB 126/78, çok korkmuş, akciğerler temiz, K 3,4.",
+     "question": "İlk 30 dakikan?",
+     "answer": "Fırtına, uygun şoklar; mıknatıs koyma. Midazolam 1-2 mg, propranolol 40 mg ağızdan (IV varsa 0,15 mg/kg), amiodaron 150 mg 10 dakikada, K > 4, Mg. Cihaz kontrolüyle ATP artırılsın. Troponin, EKG, ablasyon merkezini ara."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc22va",
+   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+   "authors": "Zeppenfeld K, et al.",
+   "journal": "Eur Heart J. 2022;43(40):3997-4126",
+   "year": 2022,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+  },
+  {
+   "id": "aha17va",
+   "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+   "authors": "Al-Khatib SM, et al.",
+   "journal": "Circulation. 2018;138:e272-e391",
+   "year": 2017,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000549"
+  },
+  {
+   "id": "ehra24es",
+   "title": "Management of patients with an electrical storm or clustered ventricular arrhythmias: EHRA clinical consensus statement",
+   "authors": "EHRA",
+   "journal": "Europace. 2024;26:euae049",
+   "year": 2024,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/europace/euae049"
+  },
+  {
+   "id": "propmeto18",
+   "title": "Propranolol versus metoprolol for treatment of electrical storm in patients with ICD",
+   "authors": "Chatzidou S, et al.",
+   "journal": "J Am Coll Cardiol. 2018;71:1897-1906",
+   "year": 2018,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.jacc.2018.02.056"
+  },
+  {
+   "id": "star24",
+   "title": "Electrical storm treatment by percutaneous stellate ganglion block: the STAR study",
+   "authors": "Savastano S, et al.",
+   "journal": "Eur Heart J. 2024;45:823-833",
+   "year": 2024,
+   "type": "cohort",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehae021"
+  },
+  {
+   "id": "vstorm26",
+   "title": "Refractory ventricular tachycardia storm with 42 ICD shocks in 24 h (olgu)",
+   "authors": "Medicine International",
+   "journal": "Med Int. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.3892/mi.2026.306"
+  },
+  {
+   "id": "utdgqy",
+   "title": "UpToDate: Wide QRS complex tachycardias: Approach to management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=wide%20QRS%20complex%20tachycardias%20approach%20to%20management"
+  },
+  {
+   "id": "utdsmvt",
+   "title": "UpToDate: Sustained monomorphic ventricular tachycardia in patients with structural heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sustained%20monomorphic%20ventricular%20tachycardia%20structural%20heart%20disease"
+  }
+ ]
+}
