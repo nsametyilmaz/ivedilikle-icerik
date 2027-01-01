@@ -29,3 +29,6 @@ aks.build(kard)
 # Kalp yetmezliği şemaları -> content/images/kardiyo
 import ky
 ky.build(kard)
+# AF ve flutter şemaları -> content/images/kardiyo
+import af
+af.build(kard)

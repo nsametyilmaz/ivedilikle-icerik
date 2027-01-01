@@ -73,3 +73,9 @@ kalp-yetmezligi-tanisi
 akut-pulmoner-odem-scape
 sag-kalp-yetmezligi
 kalp-yetmezligi-ozel-durumlar
+# 1 Oca 2027: AF ve flutter (ESC AF 2024, ACC/AHA AF 2023, ESC SVT 2019 + 14 UpToDate makalesi)
+af-ve-flutter
+af-hiz-kontrolu
+af-kardiyoversiyon-ritim
+af-antikoagulan
+atriyal-flutter

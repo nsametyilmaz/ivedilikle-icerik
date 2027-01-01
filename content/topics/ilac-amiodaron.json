@@ -3,8 +3,8 @@
  "title": "Amiodaron",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA/ERC 2025 + ESC 2024 AF",
@@ -40,7 +40,7 @@
       ],
       [
        "AF/AFL hız veya ritim kontrolü (kalp yetmezliğinde de)",
-       "300 mg 30-60 dakikada, sonra 24 saatte 900-1200 mg [T]",
+       "300 mg 30-60 dakikada, sonra 24 saatte 900-1200 mg",
        "Uzman"
       ]
      ],
@@ -257,7 +257,7 @@
      "items": [
       "ALS'de amiodaron ve lidokain eşdeğer seçeneklerdir (AHA 2025).",
       "Amiodaron digoksin ve varfarin düzeyini artırır.",
-      "WPW'de pre-eksite AF'de AV düğüm blokerleri kontrendikedir; amiodaron da tartışmalıdır, elektriksel kardiyoversiyon tercih edilir."
+      "WPW'de pre-eksite AF'de AV düğüm blokerleri ve IV amiodaron kontrendikedir (ESC 2019, ACC/AHA 2023); elektriksel kardiyoversiyon, stabilse ibutilid veya prokainamid."
      ]
     }
    ]

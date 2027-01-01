@@ -18,7 +18,7 @@ ilac("ilac-amiodaron", "Amiodaron", CH, "AHA/ERC 2025 + ESC 2024 AF",
  [AHA_ALS, ERC_ALS, ESC_AF, DM("Amiodarone"), TITCK],
  [("Şoka dirençli VF / nabızsız VT", "300 mg IV/IO bolus (3. şoktan sonra); 5. şoktan sonra 150 mg", "5 mg/kg IV/IO (en çok 300 mg), en çok 3 doz"),
   ("Stabil monomorfik VT, geniş QRS'li taşikardi", "150 mg 10 dakikada (gerekirse tekrar), sonra 1 mg/dk 6 saat, 0,5 mg/dk 18 saat", "5 mg/kg 20-60 dakikada (en çok 300 mg) [T]"),
-  ("AF/AFL hız veya ritim kontrolü (kalp yetmezliğinde de)", "300 mg 30-60 dakikada, sonra 24 saatte 900-1200 mg [T]", "Uzman")],
+  ("AF/AFL hız veya ritim kontrolü (kalp yetmezliğinde de)", "300 mg 30-60 dakikada, sonra 24 saatte 900-1200 mg", "Uzman")],
  refs=["aha25als", "esc24af"],
  hesap=[kgdoz("amio-cocuk", "Arrest dozu (çocuk)", 5, 300, kg=20, konsantrasyon=50, not_="Ampul 150 mg/3 mL = 50 mg/mL [T]. Arrestte seyreltmeden bolus, ardından serum fizyolojik ile yıka.")],
  fk=[("Etki başlangıcı (IV)", "Dakikalar (antiaritmik etki tam olarak saatler-günler)"), ("Yarılanma ömrü", "Haftalar (uzun süreli kullanımda 40-55 gün)"), ("Metabolizma", "Karaciğer (CYP3A4); birçok etkileşim")],
@@ -37,10 +37,11 @@ ilac("ilac-amiodaron", "Amiodaron", CH, "AHA/ERC 2025 + ESC 2024 AF",
  ent=["Amiodaronun yarılanma ömrü haftalarla ölçülür; kesildikten aylar sonra bile etkileşim ve yan etki görülebilir.",
       "Ağırlığının yaklaşık %37'si iyottur; tek bir 200 mg tablet günlük iyot ihtiyacının onlarca katını içerir."],
  hat=["Arrest: 300 mg, sonra 150 mg.", "Stabil VT: 150 mg 10 dakikada.", "%5 dekstrozla seyrelt.", "Hipotansiyona dikkat."],
- sin=["ALS'de amiodaron ve lidokain eşdeğer seçeneklerdir (AHA 2025).", "Amiodaron digoksin ve varfarin düzeyini artırır.", "WPW'de pre-eksite AF'de AV düğüm blokerleri kontrendikedir; amiodaron da tartışmalıdır, elektriksel kardiyoversiyon tercih edilir."],
+ sin=["ALS'de amiodaron ve lidokain eşdeğer seçeneklerdir (AHA 2025).", "Amiodaron digoksin ve varfarin düzeyini artırır.", "WPW'de pre-eksite AF'de AV düğüm blokerleri ve IV amiodaron kontrendikedir (ESC 2019, ACC/AHA 2023); elektriksel kardiyoversiyon, stabilse ibutilid veya prokainamid."],
  pra=["Arrestte bolus amiodaronu seyreltmeden ver ve hemen 20 mL serum fizyolojik ile yıka.", "Stabil hastada yüklemeyi çok hızlı yapma; hipotansiyon çoğunlukla hızla ilişkilidir."],
  vk=("Kurgu vaka", "60 yaşında erkek, monomorfik VT, nabız 170/dk, KB 105/70, bilinç açık.", "Farmakolojik seçenek?",
-     "Hemodinamik stabil: amiodaron 150 mg 10 dakikada (veya prokainamid); yanıtsızsa veya kötüleşirse senkronize kardiyoversiyon. Elektrolitleri düzelt."))
+     "Hemodinamik stabil: amiodaron 150 mg 10 dakikada (veya prokainamid); yanıtsızsa veya kötüleşirse senkronize kardiyoversiyon. Elektrolitleri düzelt."),
+ notu="WPW + AF'de IV amiodaronun kontrendike olduğu netleştirildi; AF dozu kılavuzla karşılaştırıldı.")
 
 # ---------------------------------------------------------------- Atropin
 ilac("ilac-atropin", "Atropin", CH, "AHA 2025 bradikardi algoritması",

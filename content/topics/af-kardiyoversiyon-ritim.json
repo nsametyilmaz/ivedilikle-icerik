@@ -1,0 +1,785 @@
+{
+ "id": "af-kardiyoversiyon-ritim",
+ "title": "AF'de kardiyoversiyon ve ritim kontrolü",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 AF + ACC/AHA 2023 AF",
+ "summary": [
+  "**Hemen şok:** AF yüzünden instabil hasta ve instabil WPW + AF.",
+  "**Enerji:** senkronize, bifazik, **en az 200 J.** Başarısızsa cihazın en yüksek enerjisi.",
+  "**Stabil hastada saat sınırı 24'tür** (ESC 2024). Aşmışsa veya bilinmiyorsa: 3 hafta antikoagülan ya da TÖE. ACC/AHA sınırı 48 saat.",
+  "**Acele yok:** ilk 48 saatte hastaların yaklaşık üçte ikisi kendiliğinden düzelir.",
+  "**Kardiyoversiyondan sonra en az 4 hafta antikoagülan.** Uzun dönemi ritim değil, inme riski belirler.",
+  "**Ritim kontrolü mutlaka konuşulacaklar:** hızın bozduğu düşük EF, KY, belirtili AF, ilk 1 yıldaki riskli AF, hız kontrolü başarısızlığı."
+ ],
+ "sections": [
+  {
+   "key": "kime",
+   "title": "Kime ritim kontrolü şart?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-ritim-kime.svg",
+     "title": "Ritim mi, hız mı?",
+     "caption": "Solda ritim kontrolünü zorunlu kılan veya güçlendiren durumlar, sağda hız kontrolünün yettiği hasta.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Öneri",
+      "Zamanı"
+     ],
+     "rows": [
+      [
+       "**AF yüzünden instabil**",
+       "ESC I, ACC 1",
+       "Şimdi, şokla"
+      ],
+      [
+       "**WPW + AF**",
+       "ACC 1",
+       "Şimdi; sonra ablasyon"
+      ],
+      [
+       "**Düşük EF + sürekli AF, hızın bozduğu kalp şüphesi**",
+       "ACC 1; ablasyon ESC I",
+       "Bu yatışta kardiyoloji"
+      ],
+      [
+       "**Hız kontrolüne rağmen belirtili**",
+       "ESC IIa, ACC 2a",
+       "Planlı"
+      ],
+      [
+       "**Tanıdan beri < 1 yıl ve inme riski var**",
+       "ESC IIa, ACC 2a",
+       "Erken kontrol"
+      ],
+      [
+       "**Seçilmiş KY hastası**",
+       "Ablasyon ESC IIa",
+       "Planlı"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "İlk üç satır acil hekiminin kaçırmaması gereken gruptur. Diğerlerinde işin, hastayı \"hızı düştü\" diye bırakmayıp kardiyolojiye yönlendirmektir."
+    },
+    {
+     "type": "fold",
+     "title": "Hız kontrolü hangi hastada yeter?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kalıcı AF; belirtisi olmayan veya çok hafif olan yaşlı",
+        "Yıllardır süren AF, çok büyük sol atriyum (> 6 cm)",
+        "Ağır, düzeltilmemiş kapak hastalığı",
+        "Tetikleyicisi sürüyor: sepsis, tirotoksikoz, PE",
+        "Antikoagülan kullanamıyor veya atriyumda trombüs var"
+       ],
+       "refs": [
+        "utdafcv",
+        "esc24af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sinüse döndürmek için zorlama"
+    },
+    {
+     "type": "fold",
+     "title": "EAST-AFNET 4 ne gösterdi?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tanısı 1 yıldan yeni ve ek riski olan 2789 hastada erken ritim kontrolü; kardiyovasküler ölüm, inme ve KY/AKS yatışı birleşik sonucunu yılda %5,0'dan %3,9'a düşürdü (HR 0,79).",
+       "refs": [
+        "east4"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Erken ritim kontrolünün dayanağı"
+    }
+   ]
+  },
+  {
+   "key": "zaman",
+   "title": "Saat kuralı: 24 saat, 3 hafta, 4 hafta",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-kv-zaman.svg",
+     "title": "Stabil hastada kardiyoversiyon zamanı",
+     "caption": "Süreyi bilmiyorsan 24 saatten uzun kabul et.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yapılacak (ESC 2024)"
+     ],
+     "rows": [
+      [
+       "**< 24 saat**",
+       "Antikoagülanı başlat; bekle-gör veya kardiyoversiyon"
+      ],
+      [
+       "**≥ 24 saat / bilinmiyor**",
+       "En az 3 hafta aksatmadan DOAK (ya da INR ≥ 2) **veya** TÖE ile trombüs dışla (Sınıf I)"
+      ],
+      [
+       "**TÖE'de trombüs**",
+       "En az 4 hafta antikoagülan, sonra TÖE'yi yinele. Hız kontrolüyle devam"
+      ],
+      [
+       "**İnstabil**",
+       "Süreye bakma, şokla. Antikoagülanı hemen başlat"
+      ],
+      [
+       "**Kardiyoversiyondan sonra**",
+       "Herkese en az 4 hafta. CHA2DS2-VA yüksekse süresiz"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "ESC ile ACC/AHA nerede ayrılıyor?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "",
+        "ESC 2024",
+        "ACC/AHA 2023"
+       ],
+       "rows": [
+        [
+         "Güvenli süre",
+         "24 saat",
+         "48 saat"
+        ],
+        [
+         "24-48 saat arası",
+         "3 hafta veya TÖE",
+         "CHA2DS2-VASc ≥ 2 ise önce görüntüleme düşün (2b)"
+        ],
+        [
+         "Trombüs varsa",
+         "≥ 4 hafta + tekrar TÖE",
+         "3-6 hafta + tekrar görüntüleme"
+        ]
+       ],
+       "refs": [
+        "esc24af",
+        "acc23af"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Bu uygulama ESC'nin 24 saatlik sınırını esas alır. Daha güvenli ve daha yenidir."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "24 saat mi, 48 saat mi?"
+    },
+    {
+     "type": "fold",
+     "title": "4 haftayı kimde atlayabilirim?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Yalnız AF süresi kesin olarak < 24 saat **ve** inme riski düşük (CHA2DS2-VA 0) hastada isteğe bağlıdır. Şüphede ver. Atriyum sinüse döndükten sonra da haftalarca tembel kasılır; pıhtı bu dönemde oluşur.",
+       "refs": [
+        "esc24af",
+        "utdafhemo"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Çok dar bir istisna"
+    },
+    {
+     "type": "fold",
+     "title": "Bekle-gör nasıl yapılır?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kime:** stabil, belirtisi katlanılır, başlangıcı net (< 36 saat).",
+        "Hızı < 110'a indir, antikoagülan kararını ver, eve gönder.",
+        "**Ertesi gün EKG.** Hâlâ AF ise başlangıçtan itibaren 48 saat dolmadan kardiyoversiyon.",
+        "Hasta 24 saati aşacaksa antikoagülanı baştan başlatmış olman gerekir."
+       ],
+       "refs": [
+        "race7",
+        "esc24af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "RACE 7 modeli"
+    }
+   ]
+  },
+  {
+   "key": "elektrik",
+   "title": "Elektriksel kardiyoversiyon: adım adım",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-ped-joule.svg",
+     "title": "Ped yeri ve enerji",
+     "caption": "İki yerleşim de kabul edilir. Asıl fark enerjide ve temasta.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Hazırla:** monitör, oksijen, aspiratör, hava yolu, damar yolu. Atropin ve transkütan pacing elinin altında.",
+      "**Kontrol et:** K ve Mg, QT, digoksin zehirlenmesi bulgusu, antikoagülan durumu. Onam al.",
+      "**Sedasyon ve analjezi:** propofol 0,5-1 mg/kg, etomidat 0,1-0,15 mg/kg veya midazolam 1-2 mg titre [T]. Hipotansifte dozu azalt.",
+      "**Pedler:** ön-arka veya ön-yan. Göğüs kılını al, sıkı yapıştır.",
+      "**SENKRON tuşu.** R dalgalarında işaret gör.",
+      "**200 J bifazik.** Tuşu şok çıkana kadar basılı tut.",
+      "**Olmadı:** en yüksek enerji, ped üstüne elle bastır (yalıtımlı eldivenle), yeri değiştir. Her şoktan önce SENKRON'u yeniden aç.",
+      "**Sonra:** 12 derivasyonlu EKG, en az 1-2 saat izlem, antikoagülan reçetesi."
+     ],
+     "ordered": true,
+     "refs": [
+      "esc24af",
+      "acc23af",
+      "utdafcv"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ritim",
+      "İlk enerji (bifazik, senkronize)"
+     ],
+     "rows": [
+      [
+       "**AF**",
+       "≥ 200 J. En yüksek sabit enerji de doğru seçim"
+      ],
+      [
+       "**Atriyal flutter**",
+       "ESC 2019: ≤ 100 J yeter. AHA 2025: 200 J"
+      ],
+      [
+       "**İnstabil WPW + AF**",
+       "≥ 200 J, AF gibi"
+      ],
+      [
+       "**Senkron tutmuyor, hasta çöküyor**",
+       "Senkronsuz şok (defibrilasyon)"
+      ]
+     ],
+     "refs": [
+      "acc23af",
+      "esc19svt",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Neden 200 J ile başlıyoruz?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "En yüksek sabit enerji (360 J) ilk şokta %75, düşükten başlayıp artırma %34 başarılı oldu. Cilt yanığı ve miyokart hasarı artmadı.",
+        "RAFF2'de acilde 200 J ve üzeri şokla başarı %92 idi. Ön-arka ve ön-yan pedler arasında fark çıkmadı.",
+        "Düşük enerji hastaya daha çok şok, daha uzun sedasyon demektir."
+       ],
+       "refs": [
+        "maxj",
+        "raff2"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İki randomize çalışma"
+    },
+    {
+     "type": "fold",
+     "title": "Şoktan önce dur: kime elektif kardiyoversiyon yapma",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Antikoagülansız > 24 saat ve TÖE yok (Sınıf III)",
+        "Sol atriyumda trombüs",
+        "Digoksin zehirlenmesi, düzeltilmemiş hipokalemi",
+        "Tetikleyici sürüyor (sepsis, tirotoksikoz, PE)",
+        "Kendiliğinden girip çıkan AF: şok tutmaz"
+       ],
+       "refs": [
+        "esc24af",
+        "utdafcv"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Beş durum"
+    },
+    {
+     "type": "fold",
+     "title": "Komplikasyonlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Bradikardi ve duraklama: hasta sinüste ve hız ilacı almış yaşlı. Atropin, pacing.",
+        "Emboli: çoğu ilk 10 günde [T]. Antikoagülan bu yüzden 4 hafta.",
+        "VF: senkronsuz şok. Hemen defibrile et.",
+        "Pulmoner ödem: yaklaşık %1, özellikle düşük EF ve kapak hastalığında.",
+        "Erken tekrar: ilk ayda yarısından fazlası."
+       ],
+       "refs": [
+        "utdafcv",
+        "utdafhemo",
+        "esc24af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bradikardi, emboli, VF, ödem"
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "İlaçla kardiyoversiyon",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Yeni başlamış AF'de (< 48 saat) ve stabil hastada işe yarar. Sedasyon gerekmez ama elektrikten yavaş ve daha az etkilidir. **Antikoagülan kuralı aynıdır.**",
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç (sınıf)",
+      "Doz",
+      "Verme"
+     ],
+     "rows": [
+      [
+       "**Flekainid** (ESC I)",
+       "Ağızdan < 70 kg 200 mg, ≥ 70 kg 300 mg; veya 2 mg/kg IV, 10 dakikada",
+       "Düşük EF, koroner hastalık, ciddi LVH, flutter"
+      ],
+      [
+       "**Propafenon** (ESC I)",
+       "Ağızdan < 70 kg 450 mg, ≥ 70 kg 600 mg; veya 1,5-2 mg/kg IV, 10 dakikada",
+       "Flekainid gibi; ağır bronkospazm"
+      ],
+      [
+       "**Vernakalant** (ESC I)",
+       "3 mg/kg IV, 10 dakikada (en çok 339 mg). 15 dakika sonra 2 mg/kg (en çok 226 mg)",
+       "SKB < 100, son 1 ayda AKS, NYHA III-IV, uzun QT, ağır aort darlığı"
+      ],
+      [
+       "**Amiodaron** (KY, LVH, KAH'ta ESC I)",
+       "300 mg IV, 30-60 dakikada; sonra 24 saatte 900-1200 mg",
+       "Acelen varsa: etkisi 8-12 saat sonra. Tirotoksikoz"
+      ],
+      [
+       "**İbutilid** (ACC 2a)",
+       "1 mg IV, 10 dakikada (< 60 kg: 0,01 mg/kg). 10 dakika sonra 1 kez yinele",
+       "Uzun QT, düşük EF, düşük K/Mg. En az 4 saat monitör: torsades"
+      ],
+      [
+       "**Prokainamid** (ACC 2b)",
+       "1 g IV, 30 dakikada; sonra 2 mg/dk",
+       "Düşük EF, uzun QT, hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Flekainid veya propafenondan en az 30 dakika önce beta-bloker ya da diltiazem ver. Yoksa AF yavaş fluttere dönüp 1:1 iletilebilir: düzenli, geniş QRS'li, 200/dk taşikardi.",
+     "refs": [
+      "esc24af",
+      "utdafcv"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Cepte hap (pill-in-the-pocket)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Seyrek ama rahatsız edici atakları olan, yapısal kalp hastalığı bulunmayan hastaya (ESC IIa).",
+        "**İlk doz gözlem altında** denenir; güvenliyse sonraki ataklarda evde tek doz alır.",
+        "Önce AV düğüm blokeri, 30 dakika sonra flekainid veya propafenon. 24 saatte yineleme yok."
+       ],
+       "refs": [
+        "esc24af",
+        "utdafcv"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Evde tek doz"
+    },
+    {
+     "type": "fold",
+     "title": "Hangi ilacı kime?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Kalp",
+        "Seçenek"
+       ],
+       "rows": [
+        [
+         "Yapısal hastalık yok",
+         "Flekainid, propafenon, vernakalant"
+        ],
+        [
+         "Koroner hastalık, orta LVH, EF %41-49",
+         "Vernakalant (koşullar uygunsa), amiodaron"
+        ],
+        [
+         "EF ≤ %40, ağır LVH, ağır aort darlığı",
+         "Yalnız amiodaron"
+        ],
+        [
+         "QTc > 500 ms, ileri AV blok",
+         "İlaç verme (Sınıf III)"
+        ]
+       ],
+       "refs": [
+        "esc24af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "EF ve koroner hastalığa göre"
+    }
+   ]
+  },
+  {
+   "key": "uzun",
+   "title": "Uzun dönem: kardiyolojide ne olur?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Seçenek",
+      "Kime"
+     ],
+     "rows": [
+      [
+       "**Kateter ablasyonu**",
+       "Paroksismal AF'de ilk seçenek olabilir (ESC I); ilaç başarısızsa (ESC I); hızın bozduğu kalpte (ESC I)"
+      ],
+      [
+       "Flekainid, propafenon, dronedaron",
+       "EF normal, önemli yapısal hastalık yok"
+      ],
+      [
+       "Dronedaron, amiodaron",
+       "Koroner hastalık, EF %41-49, kapak hastalığı"
+      ],
+      [
+       "Amiodaron",
+       "EF ≤ %40"
+      ],
+      [
+       "Sotalol (IIb)",
+       "EF normal, QT izlenebiliyor"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "utdafabl"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Ablasyon sonrası acile gelen hasta:** ilk 2-3 ayda AF sık tekrarlar. Nefes darlığı, göğüs ağrısı ve ateşte tamponad, pulmoner ven darlığı, atriyo-özofageal fistül (ateş + nörolojik bulgu, 1-6 hafta) düşün. Fistül şüphesinde endoskopi yapma, kontrastlı BT iste [T].",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AF'yi sinüse döndürmek inme riskini tek başına ortadan kaldırmaz. Uzun dönem antikoagülan kararında \"artık ritmi normal\" cümlesinin yeri yoktur."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Kardiyoversiyon bazen teşhis aracıdır: belirtisi olup olmadığını bilmeyen hastada sinüse dönünce kendini daha iyi hissediyorsa AF gerçekten belirtilidir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AF'de etkili şok, tuşa basıldığında değil bir sonraki R dalgasında çıkar. Hızlı ve düzensiz ritimde 1-2 saniyelik gecikme normaldir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "İnstabil: şok. Stabil: 24 saat sorusu.",
+      "AF: 200 J. Olmadı: en yüksek.",
+      "3 hafta önce, 4 hafta sonra.",
+      "Flekainidden önce AV düğüm blokeri.",
+      "Düşük EF: yalnız amiodaron veya elektrik."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ESC 2024: AF > 24 saat ise antikoagülan veya TÖE olmadan kardiyoversiyon önerilmez (Sınıf III).",
+      "Flekainid ve propafenon koroner hastalıkta ve düşük EF'te kontrendikedir.",
+      "İbutilid: torsades riski, en az 4 saat monitör. Flutterde AF'den daha etkilidir.",
+      "Kardiyoversiyon sonrası en az 4 hafta antikoagülan (atriyal sersemleme).",
+      "Yeni düşük EF + persistan AF: taşikardi kardiyomiyopatisi, ritim kontrolü."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kalın göğüslü hastada ilk şokta en yüksek enerjiye geç ve ped üzerine bastır.",
+      "Senkron işareti T dalgasına düşüyorsa derivasyonu değiştir.",
+      "Hız ilacı verdikten hemen sonra şok vereceksen pacing hazır olsun.",
+      "Taburcu notuna yaz: kardiyoversiyon tarihi, antikoagülanın adı ve en erken bitiş tarihi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: flekainidden sonra 192/dk",
+     "text": "60 yaşında, yeni AF nedeniyle IV flekainid verildi. Kısa süre sonra düzenli, geniş QRS'li, 192/dk taşikardi ve belirti gelişti.",
+     "question": "Ne oldu? Nasıl önlenirdi?",
+     "answer": "AF fluttere dönüştü ve 1:1 iletildi; flekainid QRS'i genişlettiği için VT'ye benzedi. Amiodaron ve beta-bloker sonrası sinüse döndü. Önceden beta-bloker vermek riski azaltır. İnstabil olsaydı kardiyoversiyon. (Eur Heart J Case Rep 2021, doi:10.1093/ehjcr/ytab396)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: 30 saat",
+     "text": "52 yaşında, 30 saattir çarpıntı, hız 128, stabil, antikoagülan almıyor. CHA2DS2-VA 0. Hasta bugün düzelmek istiyor.",
+     "question": "Şok verir misin?",
+     "answer": "ESC'ye göre hayır: süre 24 saati aştı. Hız kontrolü + DOAK başla; TÖE ile erken ya da 3 hafta sonra planlı kardiyoversiyon. ACC/AHA'da 48 saate kadar yapılabilir; fark budur."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "48 saatten kısa AF'de antikoagülan hazırlığı olmadan kardiyoversiyon yapılabilirdi.",
+     "new": "ESC sınırı 24 saate indirdi. Bekle-gör (48 saat) seçenek olarak önerildi (IIa).",
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2023-2024",
+     "old": "Ablasyon ilaç başarısızlığından sonra düşünülürdü; ritim kontrolü yalnız belirti içindi.",
+     "new": "Paroksismal AF'de ablasyon ilk seçenek olabilir. Tanının ilk yılında ritim kontrolü riski azaltır.",
+     "refs": [
+      "esc24af",
+      "acc23af"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "acc23af",
+   "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+   "authors": "Joglar JA, et al.",
+   "journal": "Circulation. 2024;149:e1-e156",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000001193"
+  },
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "utdafcv",
+   "title": "UpToDate: Atrial fibrillation: Cardioversion",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20cardioversion"
+  },
+  {
+   "id": "utdafabl",
+   "title": "UpToDate: Atrial fibrillation: Catheter ablation compared with antiarrhythmic drugs",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20catheter%20ablation%20antiarrhythmic%20drugs"
+  },
+  {
+   "id": "utdafhemo",
+   "title": "UpToDate: Hemodynamic consequences of atrial fibrillation and cardioversion to sinus rhythm",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=hemodynamic%20consequences%20atrial%20fibrillation%20cardioversion"
+  },
+  {
+   "id": "race7",
+   "title": "Early or delayed cardioversion in recent-onset atrial fibrillation (RACE 7 ACWAS)",
+   "authors": "Pluymaekers NAHA, et al.",
+   "journal": "N Engl J Med. 2019;380:1499-1508",
+   "year": 2019,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1056/NEJMoa1900353"
+  },
+  {
+   "id": "east4",
+   "title": "Early rhythm-control therapy in patients with atrial fibrillation (EAST-AFNET 4)",
+   "authors": "Kirchhof P, et al.",
+   "journal": "N Engl J Med. 2020;383:1305-1316",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1056/NEJMoa2019422"
+  },
+  {
+   "id": "maxj",
+   "title": "Maximum-fixed energy shocks for cardioverting atrial fibrillation",
+   "authors": "Schmidt AS, et al.",
+   "journal": "Eur Heart J. 2020;41:626-631",
+   "year": 2020,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehz585"
+  },
+  {
+   "id": "raff2",
+   "title": "Electrical versus pharmacological cardioversion for emergency department patients with acute atrial fibrillation (RAFF2)",
+   "authors": "Stiell IG, et al.",
+   "journal": "Lancet. 2020;395:339-349",
+   "year": 2020,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/S0140-6736(19)32994-0"
+  },
+  {
+   "id": "vflek",
+   "title": "Atrial flutter with flecainide-induced 1:1 conduction (olgu)",
+   "authors": "Dardas S, Khan A",
+   "journal": "Eur Heart J Case Rep. 2021;5(10):ytab396",
+   "year": 2021,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1093/ehjcr/ytab396"
+  }
+ ]
+}

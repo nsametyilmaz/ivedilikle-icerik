@@ -3,16 +3,16 @@
  "title": "Diltiazem",
  "kind": "drug",
  "chapter": "ilac-kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "ESC 2024 AF",
  "summary": [
   "Non-dihidropiridin kalsiyum kanal blokeri: AV düğüm iletimini yavaşlatır.",
-  "AF/flutter hız kontrolü: 0,25 mg/kg IV 2 dakikada (ortalama 20 mg); 15 dakika sonra gerekirse 0,35 mg/kg.",
+  "AF/flutter hız kontrolü: 0,25 mg/kg IV 2-5 dakikada (ortalama 20 mg); 15 dakika sonra gerekirse 0,35 mg/kg.",
   "İnfüzyon 5-15 mg/saat.",
-  "EF < %40 olan kalp yetmezliğinde, hipotansiyonda ve pre-eksite AF'de kontrendike.",
+  "EF ≤ %40 olan kalp yetmezliğinde, hipotansiyonda ve pre-eksite AF'de kontrendike.",
   "IV beta-blokerle peş peşe verme."
  ],
  "sections": [
@@ -31,7 +31,7 @@
      "rows": [
       [
        "AF/flutter hız kontrolü",
-       "0,25 mg/kg IV 2 dakikada; 15 dakika sonra 0,35 mg/kg; infüzyon 5-15 mg/saat",
+       "0,25 mg/kg IV 2-5 dakikada; 15 dakika sonra 0,35 mg/kg; infüzyon 5-15 mg/saat",
        "Uzman"
       ],
       [
@@ -113,7 +113,7 @@
     {
      "type": "list",
      "items": [
-      "EF < %40 olan kalp yetmezliği veya dekompanse kalp yetmezliği.",
+      "EF ≤ %40 olan kalp yetmezliği veya dekompanse kalp yetmezliği.",
       "Hipotansiyon (sistolik < 90), kardiyojenik şok.",
       "Pre-eksite AF (WPW), geniş QRS'li taşikardi.",
       "2-3. derece AV blok, hasta sinüs sendromu."
@@ -241,7 +241,7 @@
      "title": "Kurgu vaka",
      "text": "65 yaşında kadın, AF, nabız 150/dk, KB 135/85, EF normal, 70 kg.",
      "question": "Hız kontrolü?",
-     "answer": "Diltiazem 0,25 mg/kg = 17,5 mg IV 2 dakikada; yetersizse 15 dakika sonra 0,35 mg/kg; ardından infüzyon veya oral tedavi; antikoagülasyon ve ritim kontrolü kararı."
+     "answer": "Diltiazem 0,25 mg/kg = 17,5 mg IV 2-5 dakikada; yetersizse 15 dakika sonra 0,35 mg/kg; ardından infüzyon veya oral tedavi; antikoagülasyon ve ritim kontrolü kararı."
     }
    ]
   }

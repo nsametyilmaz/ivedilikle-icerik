@@ -1,0 +1,559 @@
+{
+ "id": "af-antikoagulan",
+ "title": "AF'de antikoagülan: kime, hangisi, hangi doz",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 AF + ACC/AHA 2023 AF",
+ "summary": [
+  "**CHA2DS2-VA ≥ 2: ver** (Sınıf I). **1: düşün** (IIa). **0: gerekmez.** Cinsiyet artık puan değil.",
+  "**Skora bakmadan ver:** orta-ağır mitral darlığı, mekanik kapak, hipertrofik kardiyomiyopati, kardiyak amiloidoz.",
+  "**AF'nin tipi önemsiz.** Paroksismal, persistan, kalıcı ve flutter aynı kuralla değerlendirilir.",
+  "**DOAK, varfarine tercih edilir.** İstisna: mekanik kapak ve orta-ağır mitral darlığı.",
+  "**Aspirin antikoagülan yerine geçmez** (Sınıf III).",
+  "**Dozu ölçüt karşılanmadan düşürme.** \"Yaşlı diye yarım doz\" inme riskini artırır, kanamayı azaltmaz."
+ ],
+ "sections": [
+  {
+   "key": "kime",
+   "title": "Kime antikoagülan?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-antikoagulan-kime.svg",
+     "title": "Üç adımda karar",
+     "caption": "Önce skordan bağımsız gruplara bak, sonra puanı hesapla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "calc",
+     "id": "cha2ds2va",
+     "title": "CHA2DS2-VA",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "C: Kalp yetmezliği (EF ne olursa olsun) veya EF ≤ %40",
+       "points": 1
+      },
+      {
+       "label": "H: Hipertansiyon",
+       "points": 1
+      },
+      {
+       "label": "A: Yaş ≥ 75",
+       "points": 2
+      },
+      {
+       "label": "D: Diyabet",
+       "points": 1
+      },
+      {
+       "label": "S: İnme, TİA veya sistemik emboli",
+       "points": 2
+      },
+      {
+       "label": "V: Damar hastalığı (MI, koroner, periferik arter, aort plağı)",
+       "points": 1
+      },
+      {
+       "label": "A: Yaş 65-74",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 0,
+       "label": "0: antikoagülan gerekmez",
+       "level": "low",
+       "note": "Her yıl ve her yeni hastalıkta yeniden hesapla"
+      },
+      {
+       "min": 1,
+       "max": 1,
+       "label": "1: antikoagülan düşünülmeli (IIa)",
+       "note": "Hastayla konuş"
+      },
+      {
+       "min": 2,
+       "label": "≥ 2: antikoagülan önerilir (I)",
+       "level": "high",
+       "note": "DOAK; mekanik kapak ve orta-ağır mitral darlığında varfarin"
+      }
+     ],
+     "note": "Yaş için yalnız bir satırı işaretle. ACC/AHA 2023 cinsiyeti de sayar: erkekte ≥ 2, kadında ≥ 3 puan Sınıf 1."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Skora bakmadan",
+      "İlaç"
+     ],
+     "rows": [
+      [
+       "**Mekanik kapak**",
+       "Varfarin"
+      ],
+      [
+       "**Orta-ağır mitral darlığı** (romatizmal)",
+       "Varfarin"
+      ],
+      [
+       "**Hipertrofik kardiyomiyopati**",
+       "DOAK veya varfarin (Sınıf I)"
+      ],
+      [
+       "**Kardiyak amiloidoz**",
+       "DOAK veya varfarin (Sınıf I)"
+      ],
+      [
+       "**Kardiyoversiyon yapılan herkes**",
+       "En az 4 hafta"
+      ],
+      [
+       "Erişkin doğumsal kalp hastalığı (bazıları)",
+       "Düşünülmeli (IIa)"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Cihazla saptanan, kısa AF",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pil kaydında görülen, yüzey EKG'si olmayan AF'de inme yılda yaklaşık %1'dir. DOAK inmeyi azaltır ama büyük kanamayı daha çok artırır. Yalnız inme riski yüksek, kanama riski düşük hastada düşün (IIb). Acilde başlamana gerek yok.",
+       "refs": [
+        "esc24af",
+        "utdafoac"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Subklinik AF"
+    },
+    {
+     "type": "fold",
+     "title": "Tetikleyiciye bağlı AF (sepsis, cerrahi, alkol)",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "AF \"nedeni geçti\" diye sıfırlanmaz. Riski yüksek hastada tetikleyici düzeldikten sonra uzun dönem antikoagülan düşünülür (IIa). Ağır hastalık sırasında yarar belirsizdir; kararı taburculukta ver.",
+       "refs": [
+        "esc24af",
+        "acc23af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kararı taburculukta ver"
+    }
+   ]
+  },
+  {
+   "key": "doz",
+   "title": "Hangi ilaç, hangi doz?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "DOAK",
+      "Tam doz",
+      "Azaltılmış doz ve ölçütü"
+     ],
+     "rows": [
+      [
+       "**Apiksaban**",
+       "5 mg, günde 2",
+       "2,5 mg günde 2: **üçünden en az ikisi** (yaş ≥ 80, kilo ≤ 60 kg, kreatinin ≥ 1,5 mg/dL)"
+      ],
+      [
+       "**Rivaroksaban**",
+       "20 mg, günde 1, **yemekle**",
+       "15 mg: CrCl 15-49 mL/dk"
+      ],
+      [
+       "**Edoksaban**",
+       "60 mg, günde 1",
+       "30 mg: CrCl 15-50, **veya** ≤ 60 kg, **veya** siklosporin, dronedaron, eritromisin, ketokonazol"
+      ],
+      [
+       "**Dabigatran**",
+       "150 mg, günde 2",
+       "110 mg günde 2: yaş ≥ 80 veya verapamil. CrCl < 30 ise verme"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "apiksaban",
+     "title": "Apiksaban dozu",
+     "mode": "sum",
+     "items": [
+      {
+       "label": "Yaş ≥ 80",
+       "points": 1
+      },
+      {
+       "label": "Kilo ≤ 60 kg",
+       "points": 1
+      },
+      {
+       "label": "Kreatinin ≥ 1,5 mg/dL (133 µmol/L)",
+       "points": 1
+      }
+     ],
+     "bands": [
+      {
+       "min": 0,
+       "max": 1,
+       "label": "5 mg günde 2 kez",
+       "level": "low",
+       "note": "Tek ölçüt doz düşürmez"
+      },
+      {
+       "min": 2,
+       "label": "2,5 mg günde 2 kez",
+       "note": "En az iki ölçüt var"
+      }
+     ],
+     "note": "CrCl 15-29 mL/dk ise ölçüte bakmadan 2,5 mg günde 2 (Avrupa prospektüsü) [T]. Yalnız AF içindir; DVT/PE dozu farklıdır."
+    },
+    {
+     "type": "calc",
+     "id": "crcl-af",
+     "title": "Kreatinin klirensi (Cockcroft-Gault)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "yas",
+       "label": "Yaş",
+       "unit": "yıl",
+       "default": 75,
+       "min": 18,
+       "max": 110,
+       "step": 1
+      },
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "kr",
+       "label": "Kreatinin",
+       "unit": "mg/dL",
+       "default": 1.0,
+       "min": 0.3,
+       "max": 15,
+       "step": 0.1
+      },
+      {
+       "id": "k",
+       "label": "Kadın ise 1",
+       "unit": "",
+       "default": 0,
+       "min": 0,
+       "max": 1,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "CrCl",
+       "expr": "(140-yas)*kg/(72*kr)*(k==1 ? 0.85 : 1)",
+       "unit": "mL/dk",
+       "decimals": 0
+      }
+     ],
+     "note": "DOAK dozunda eGFR değil bu değer kullanılır."
+    },
+    {
+     "type": "fold",
+     "title": "Varfarin ne zaman?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Mekanik kapak, orta-ağır mitral darlığı",
+        "DOAK ile etkileşen ilaç: rifampisin, karbamazepin, fenitoin, bazı HIV ilaçları",
+        "**Hedef INR 2-3.** Mekanik kapakta hedef kapağa göre değişir.",
+        "Başlarken etki 5 gün sürer. Yüksek riskte heparinle köprüle [T]."
+       ],
+       "refs": [
+        "esc24af",
+        "utdafstr"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "INR 2-3"
+    },
+    {
+     "type": "fold",
+     "title": "Diyaliz ve ileri böbrek yetmezliği",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "CrCl < 15 mL/dk ve diyaliz hastasında kanıt zayıftır. Karar bireyseldir; nefroloji ile konuş. Kırılgan, kanama öyküsü olan hastada vermemek de makul.",
+       "refs": [
+        "utdafoac"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kanıt az, karar bireysel"
+    }
+   ]
+  },
+  {
+   "key": "kanama",
+   "title": "Kanama riski",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kanama skoru antikoagülanı engellemek için kullanılmaz** (Sınıf III). Düzeltilecek riski bulmak içindir.",
+      "**Düzelt:** yüksek tansiyon (SKB > 160 [T]), NSAİİ ve aspirin, aşırı alkol, oynak INR, gereksiz ikili tedavi.",
+      "**Düşme riski tek başına engel değildir.** Yaralanmalı düşme öyküsü varsa bireysel karar ver.",
+      "**Kesin engel:** aktif büyük kanama, yeni kafa içi kanama, ağır trombositopeni. Uzun süreli engelde sol atriyal apendiks kapatma düşünülür (IIb)."
+     ],
+     "refs": [
+      "esc24af",
+      "utdafoac"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kanayan antikoagülanlı hastanın tedavisi ayrı konudadır: **Antikoagülan kanama ve geri çevirme**."
+    }
+   ]
+  },
+  {
+   "key": "ozel",
+   "title": "AKS, stent, inme",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Özet"
+     ],
+     "rows": [
+      [
+       "**AF + AKS / stent**",
+       "Üçlü tedavi en çok 1 hafta (stent trombozu riski çok yüksekse 1 aya kadar), sonra DOAK + klopidogrel; AKS'de 12. aya, elektif stentte 6. aya kadar. Sonra yalnız DOAK"
+      ],
+      [
+       "**İskemik inme, küçük-orta**",
+       "DOAK 48 saat içinde başlanabilir"
+      ],
+      [
+       "**İskemik inme, büyük**",
+       "6-7. günde, kontrol görüntülemeden sonra"
+      ],
+      [
+       "**DOAK alırken inme**",
+       "Uyumu ve dozu sorgula. İlaç değiştirmenin veya aspirin eklemenin yararı gösterilmedi"
+      ],
+      [
+       "**Kararlı koroner hastalık (> 12 ay)**",
+       "Yalnız DOAK; aspirini kes"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "utdafstr"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "AF'li AKS hastasına tikagrelor veya prasugrel + DOAK verme alışkanlığından kaçın; antikoagülanla birlikte klopidogrel seçilir.",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AF'li hastada inme önleyen ilaç hızı düşüren değil, pıhtıyı önleyendir. Antikoagülan iskemik inmeyi yaklaşık üçte iki azaltır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "ESC 2024 kadın cinsiyeti skordan çıkardı. Kadın olmak tek başına risk değil, yaş ve diğer etkenlerle birlikte riski değiştiren bir etkendi."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Azaltılmış doz apiksaban için iki ölçüt gerekir. 85 yaşında, 70 kg, kreatinini 1,0 olan hastanın doğru dozu 5 mg günde 2 kezdir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "VA ≥ 2 ver, 1 düşün, 0 verme.",
+      "Mitral darlığı ve mekanik kapak: varfarin.",
+      "HKM ve amiloid: skora bakma.",
+      "Aspirin inmeyi önlemez, kanatır.",
+      "Apiksaban yarım doz: üçte iki kuralı."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "CHA2DS2-VA: yaş ≥ 75 ve inme/TİA 2'şer puan, diğerleri 1 puan; cinsiyet yok.",
+      "Orta-ağır mitral darlığı veya mekanik kapak + AF: varfarin; DOAK kontrendike.",
+      "Dabigatran CrCl < 30'da verilmez; verapamil ile 110 mg günde 2.",
+      "AF + PCI: üçlü tedavi en çok 1 hafta, sonra DOAK + klopidogrel.",
+      "HAS-BLED yüksekliği antikoagülanı kesme nedeni değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "İlk DOAK dozunu acilde ver, reçeteyi eline ver. \"Kardiyoloji başlasın\" denen hastaların bir kısmı hiç başlamıyor.",
+      "DOAK başlamadan üç şeye bak: kreatinin, kilo, ilaç listesi (verapamil, antiepileptik, HIV, mantar ilacı).",
+      "Rivaroksaban 15 ve 20 mg aç karnına az emilir; \"yemekle\" diye yaz.",
+      "Hastaya söyle: çarpıntın geçse de ilacı kesme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: bir kez oldu, geçti",
+     "text": "69 yaşında kadın, hipertansif. Çarpıntı 5 saat sürmüş, EKG'de AF varmış, acilde sinüse dönmüş. \"Artık iyiyim\" diyor.",
+     "question": "Antikoagülan gerekir mi?",
+     "answer": "Evet. CHA2DS2-VA = 2 (hipertansiyon 1, yaş 65-74 1). Paroksismal olması ve sinüse dönmesi kararı değiştirmez. DOAK başla, kreatinin ve kiloya göre doz seç."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: yarım doz",
+     "text": "82 yaşında, 74 kg, kreatinin 1,1, AF. Evde apiksaban 2,5 mg günde 2 alıyor.",
+     "question": "Doz doğru mu?",
+     "answer": "Hayır. Yalnız yaş ölçütü var, iki ölçüt gerekir. Doğru doz 5 mg günde 2. Eksik doz inme riskini artırır."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "CHA2DS2-VASc (kadına +1 puan).",
+     "new": "CHA2DS2-VA. Eşik herkes için aynı: ≥ 2 ver, 1 düşün.",
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "HAS-BLED ile kanama riski puanlanır, yüksekse çekinilirdi.",
+     "new": "Kanama skoru antikoagülanı engellemek için kullanılmaz (Sınıf III); düzeltilebilir risk aranır.",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "acc23af",
+   "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+   "authors": "Joglar JA, et al.",
+   "journal": "Circulation. 2024;149:e1-e156",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000001193"
+  },
+  {
+   "id": "utdafoac",
+   "title": "UpToDate: Atrial fibrillation in adults: Selection of candidates for long-term anticoagulation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20selection%20of%20candidates%20anticoagulation"
+  },
+  {
+   "id": "utdafstr",
+   "title": "UpToDate: Stroke in patients with atrial fibrillation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=stroke%20in%20patients%20with%20atrial%20fibrillation"
+  }
+ ]
+}

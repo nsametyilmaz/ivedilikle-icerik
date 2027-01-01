@@ -1,0 +1,685 @@
+{
+ "id": "af-hiz-kontrolu",
+ "title": "AF'de hız kontrolü: ilaç, doz, kime verme",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2024 AF + ACC/AHA 2023 AF",
+ "summary": [
+  "**İlk soru EF.** EF > %40: beta-bloker, diltiazem veya verapamil. EF ≤ %40: beta-bloker ve/veya digoksin. Hepsi Sınıf I.",
+  "**Metoprolol** 2,5-5 mg IV, 2 dakikada; en çok 15 mg. **Diltiazem** 0,25 mg/kg IV; sonra 5-15 mg/saat.",
+  "**Hedef:** dinlenirken < 110/dk. Belirti sürüyorsa daha düşük.",
+  "**EF ≤ %40 ise diltiazem ve verapamil verme** (ACC: zararlı).",
+  "**Dekompanse KY veya hipotansiyon:** IV amiodaron, digoksin veya landiolol (Sınıf IIb).",
+  "**IV beta-bloker ile IV diltiazemi peş peşe verme.** Biri yetmezse dozunu tamamla, sonra digoksin veya magnezyum ekle."
+ ],
+ "sections": [
+  {
+   "key": "secim",
+   "title": "Hangi hastaya hangi ilaç?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-hiz-secimi.svg",
+     "title": "Hız kontrolünde ilk ilaç",
+     "caption": "Yatak başı EF tahmini ilaç seçimini belirler. EF bilinmiyorsa ve KY bulgusu varsa düşük say.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "İlk seçenek",
+      "Kaçın"
+     ],
+     "rows": [
+      [
+       "EF normal, ek hastalık yok",
+       "Diltiazem veya metoprolol",
+       ""
+      ],
+      [
+       "EF ≤ %40, kompanse",
+       "Beta-bloker (düşük doz) ve/veya digoksin",
+       "Diltiazem, verapamil"
+      ],
+      [
+       "Dekompanse KY, hipotansiyon",
+       "Amiodaron veya digoksin; landiolol",
+       "Diltiazem, verapamil, yüksek doz beta-bloker"
+      ],
+      [
+       "AKS, geçirilmiş MI",
+       "Beta-bloker",
+       "KY varsa diltiazem"
+      ],
+      [
+       "Astım, bronkospazm",
+       "Diltiazem veya verapamil",
+       "Beta-bloker"
+      ],
+      [
+       "Tirotoksikoz, yüksek katekolamin",
+       "Beta-bloker",
+       "Amiodaron"
+      ],
+      [
+       "WPW + AF",
+       "Kardiyoversiyon",
+       "**Hepsi**"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af",
+      "utdafrate"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Hızı düşürmeden önce sor: bu hız neye yanıt? Sepsis, kanama ve PE'de hızı bastırmak debiyi düşürür.",
+     "refs": [
+      "esc24af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dozlar",
+   "title": "İlaçlar, dozlar, sınıflar",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Sınıf I:** önerilir. **IIa:** düşünülmeli. **IIb:** düşünülebilir. **III:** verme."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç (sınıf)",
+      "IV doz",
+      "Tercih etme"
+     ],
+     "rows": [
+      [
+       "**Metoprolol** (ESC I, ACC 1)",
+       "2,5-5 mg, 2 dakikada. 5 dakikada bir yinele, en çok 15 mg",
+       "Dekompanse KY, hipotansiyon, ağır bronkospazm, 2-3. derece AV blok"
+      ],
+      [
+       "**Esmolol** (ESC I, ACC 1)",
+       "500 mcg/kg 1 dakikada, sonra 50-300 mcg/kg/dk",
+       "Aynı. Yarı ömrü kısa, kesince 10-20 dakikada geçer"
+      ],
+      [
+       "**Landiolol** (KY'de ESC IIb)",
+       "Bolus 100 mcg/kg (istenirse), sonra 10-40 mcg/kg/dk. KY veya şokta bolussuz 1-10",
+       "Ağır bradikardi, AV blok"
+      ],
+      [
+       "**Diltiazem** (EF > %40: ESC I, ACC 1)",
+       "0,25 mg/kg, 2-5 dakikada. 15 dakika sonra gerekirse 0,35 mg/kg. Ardından 5-15 mg/saat",
+       "**EF ≤ %40 (III)**, dekompanse KY, hipotansiyon"
+      ],
+      [
+       "**Verapamil** (EF > %40: ESC I, ACC 1)",
+       "2,5-10 mg, 5 dakikada. 15-30 dakika sonra yinelenebilir [T]",
+       "Diltiazemle aynı; tansiyonu daha çok düşürür [T]"
+      ],
+      [
+       "**Digoksin** (ESC I, ACC 2a)",
+       "0,5 mg, sonra 6 saatte bir 0,25 mg. 24 saatte 0,75-1,5 mg",
+       "Böbrek yetmezliği (dozu azalt), düşük K. Etkisi saatler sürer, eforda zayıf"
+      ],
+      [
+       "**Amiodaron** (ESC IIb, ACC 2b)",
+       "300 mg, 30-60 dakikada; sonra 24 saatte 900-1200 mg",
+       "Tirotoksikoz, iyot alerjisi. Antikoagülansız > 24 saat AF: sinüse dönerse emboli riski"
+      ],
+      [
+       "**Magnezyum**, ek ilaç (ACC 2a)",
+       "2-4 g, 15-20 dakikada [T]",
+       "Ağır böbrek yetmezliği, hipotansiyon"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af",
+      "utdafrate"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "WPW + AF'de bu listedeki AV düğüm ilaçlarının hiçbirini verme. Adenozin de dahil.",
+     "refs": [
+      "acc23af",
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "diltiazem",
+     "title": "Diltiazem IV dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "İlk bolus (0,25 mg/kg)",
+       "expr": "0.25*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "İkinci bolus (0,35 mg/kg)",
+       "expr": "0.35*kg",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Bolus 2-5 dakikada. Ortalama ilk doz 20 mg. Yaşlı veya tansiyonu sınırda hastada daha düşük dozla başla [T]. EF ≤ %40, hipotansiyon ve WPW'de verme."
+    },
+    {
+     "type": "calc",
+     "id": "esmolol-af",
+     "title": "Esmolol (10 mg/mL)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "İnfüzyon",
+       "unit": "mcg/kg/dk",
+       "default": 50,
+       "min": 50,
+       "max": 300,
+       "step": 25
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Yükleme (500 mcg/kg, 1 dk)",
+       "expr": "0.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Yükleme hacmi",
+       "expr": "0.05*kg",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "İnfüzyon hızı",
+       "expr": "doz*kg*60/10000",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "10 mg/mL hazır torba veya flakon için. 4-5 dakikada bir 50 mcg/kg/dk artır."
+    }
+   ]
+  },
+  {
+   "key": "nasil",
+   "title": "Uygulama: hedef, kombinasyon, ağızdan geçiş",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Hedef < 110/dk** (gevşek kontrol, ESC IIa). Acilde 20-30 dakikada 100-110'a inmek yeterli.",
+      "**Daha sıkı hedef** (< 80): belirti sürüyorsa veya hızlı AF'nin kalbi bozduğundan şüpheleniyorsan.",
+      "**Diltiazem metoprololden biraz daha hızlı ve etkilidir.** EF normalse ikisi de doğru seçimdir.",
+      "**İlk ilaç yetmediyse** aynı sınıfın dozunu tamamla. Sonra digoksin veya magnezyum ekle.",
+      "**Beta-bloker + diltiazem/verapamil** yalnız yakın izlemde ve uzman kararıyla."
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af",
+      "race2",
+      "utdafrate"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ağızdan idame",
+      "Doz"
+     ],
+     "rows": [
+      [
+       "Metoprolol",
+       "25-100 mg günde 2 kez; uzun salımlı 50-200 mg günde 1"
+      ],
+      [
+       "Bisoprolol",
+       "1,25-20 mg günde 1"
+      ],
+      [
+       "Karvedilol",
+       "3,125-50 mg günde 2"
+      ],
+      [
+       "Diltiazem",
+       "60 mg günde 3; uzun salımlı en çok 360 mg/gün"
+      ],
+      [
+       "Verapamil",
+       "40 mg günde 2; uzun salımlı en çok 480 mg/gün"
+      ],
+      [
+       "Digoksin",
+       "0,0625-0,25 mg günde 1; düzey < 1,2 ng/mL"
+      ]
+     ],
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "dilt-po",
+     "title": "Diltiazem infüzyonundan ağızdan doza",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "hiz",
+       "label": "İnfüzyon hızı",
+       "unit": "mg/saat",
+       "default": 5,
+       "min": 3,
+       "max": 15,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Günlük ağızdan doz",
+       "expr": "(hiz*3+3)*10",
+       "unit": "mg/gün",
+       "decimals": 0
+      }
+     ],
+     "note": "Ağızdan ilk dozu ver, infüzyonu 1-2 saat sonra kes [T]. 5 mg/saat yaklaşık 180 mg/güne denk gelir."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "80 kg, EF %60, hız 155/dk, KB 138/84",
+     "steps": [
+      "Diltiazem 0,25 × 80 = 20 mg IV, 3 dakikada",
+      "15 dakika sonra hız 128: 0,35 × 80 = 28 mg",
+      "Hız 104: infüzyon 5 mg/saat veya ağızdan 60 mg"
+     ],
+     "result": "Günlük ağızdan karşılık: (5 × 3 + 3) × 10 = 180 mg"
+    }
+   ]
+  },
+  {
+   "key": "ky",
+   "title": "Kalp yetmezliğinde hız kontrolü",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Önce konjesyonu çöz. Hız çoğu zaman dekompansasyonun sonucudur ve diüretikle birlikte düşer.",
+     "refs": [
+      "utdafhf"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Yapılacak"
+     ],
+     "rows": [
+      [
+       "**İnstabil, AF suçlu**",
+       "Acil kardiyoversiyon (ESC 2026 KY: Sınıf I)"
+      ],
+      [
+       "**EF ≤ %40, dekompanse**",
+       "Amiodaron 300 mg IV veya digoksin 0,5 mg IV (IIb); varsa landiolol 1-10 mcg/kg/dk. Yeni beta-bloker başlama, evdekini mümkünse sürdür"
+      ],
+      [
+       "**EF ≤ %40, kompanse**",
+       "Beta-bloker ve/veya digoksin (Sınıf I)"
+      ],
+      [
+       "**EF %41-49 veya HFpEF**",
+       "Beta-bloker veya diltiazem; hipotansiyona dikkat. Yetmezse digoksin"
+      ],
+      [
+       "**EF bilinmiyor**",
+       "Yatak başı eko. Yapamıyorsan düşük EF gibi davran"
+      ]
+     ],
+     "refs": [
+      "esc24af",
+      "esc26hf",
+      "acc23af",
+      "utdafhf"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "EF ≤ %40'ta diltiazem ve verapamil zararlıdır. Acilde yanlışlıkla diltiazem alan düşük EF'li hastalarda KY kötüleşmesi %33, metoprolol alanlarda %15 bulundu.",
+     "refs": [
+      "acc23af",
+      "utdafhf"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "AF mi KY yaptı, KY mi AF yaptı?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Yeni AF + yeni düşük EF:** hızın bozduğu kalp (taşikardi kardiyomiyopatisi) olabilir. Hız veya ritim düzelince EF haftalar-aylar içinde toparlar.",
+        "Bu hasta **ritim kontrolü adayıdır** (ACC Sınıf 1). Kardiyolojiyi acilden ara.",
+        "İkisi birlikte yeniyse TSH iste."
+       ],
+       "refs": [
+        "acc23af",
+        "esc24af",
+        "utdafhf"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Taşikardi kardiyomiyopatisi"
+    },
+    {
+     "type": "fold",
+     "title": "İlaçlar yetmiyorsa",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kardiyoversiyon (antikoagülan koşuluyla), ardından amiodaron",
+        "Kateter ablasyonu: düşük EF'li seçilmiş hastada",
+        "AV düğüm ablasyonu + kalıcı pil (ESC IIa); ağır belirtili kalıcı AF ve KY yatışı varsa CRT ile"
+       ],
+       "refs": [
+        "esc24af"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kardiyolojiye konuşacağın seçenekler"
+    }
+   ]
+  },
+  {
+   "key": "hata",
+   "title": "Sık hatalar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "EF'e bakmadan diltiazem",
+      "Metoprolol yetmeyince hemen ardından diltiazem",
+      "Sepsisli hastada hızı 90'a indirmeye çalışmak",
+      "Digoksinden 15 dakikada sonuç beklemek",
+      "Amiodaronu \"yalnız hız ilacı\" sanmak"
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "Ekoyu prob elindeyken 30 saniyede yap: EF iyi mi, kötü mü?",
+      "Bir ilacın dozunu tamamla, sonra başka mekanizma ekle",
+      "Hedef 110; neden düzelince hız da düşer",
+      "Digoksini erken ver, köprü için başka ilaç düşün",
+      "Amiodarondan önce süreyi sor ve antikoagülanı başlat"
+     ],
+     "refs": [
+      "esc24af",
+      "acc23af"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RACE II'de gevşek hedef (< 110) sıkı hedef (< 80) kadar güvenliydi. Gevşek grupta hastaların %98'i, sıkı grupta %67'si hedefe ulaştı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "RATE-AF'de kalıcı AF'li yaşlılarda düşük doz digoksin, bisoprolol ile aynı yaşam kalitesini daha az yan etkiyle sağladı."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Bir karşılaştırmada hız 24 saatte diltiazemle %90, digoksin ve amiodaronla %74 hastada kontrol altına alındı. Diltiazem farkı ilk saatlerde açtı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "EF ≤ %40: diltiazem ve verapamil yok.",
+      "Metoprolol 5-5-5. Diltiazem 0,25, sonra 0,35.",
+      "Digoksin 0,5 mg, sonra 0,25; 24 saatte en çok 1,5 mg.",
+      "Hedef < 110.",
+      "WPW: hiçbiri."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Dekompanse düşük EF'li KY'de hızlı AF: amiodaron veya digoksin; verapamil ve diltiazem kontrendike.",
+      "Digoksin vagal tonusla etki eder; eforda ve sempatik aktivitede hız kontrolü zayıftır.",
+      "Astımlı hastada hız kontrolü: non-dihidropiridin kalsiyum kanal blokeri.",
+      "Tirotoksikozda AF: beta-bloker.",
+      "Hedef istirahat hızı < 110/dk, kanıt RACE II."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Diltiazem öncesi tansiyon sınırdaysa bolusu 10 mg'lık parçalara böl ve yavaş ver [T].",
+      "Evde beta-bloker alan hasta ilacını birkaç gündür almadıysa sorun budur; ağızdan dozunu ver.",
+      "IV ilaçla hız düşünce ağızdan dozu hemen ver. Yoksa bir saat sonra hız geri gelir.",
+      "Amiodaronu %5 dekstrozla hazırla, geniş damardan ver. 24 saati geçecekse santral yol."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka: EF'i kim biliyor?",
+     "text": "71 yaşında, hızlı AF 152/dk, KB 112/70, iki yanda ral. Yatak başı ekoda EF görsel olarak %25.",
+     "question": "Hız için ne verirsin?",
+     "answer": "Önce oksijen/NIV ve IV furosemid. Hız için amiodaron 300 mg IV 30-60 dakikada veya digoksin 0,5 mg IV. Diltiazem verme. AF süresini öğren, antikoagülanı başlat. Yeni KY ve yeni AF birlikteyse taşikardi kardiyomiyopatisi ve TSH'yı düşün."
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: yetmeyen ilk ilaç",
+     "text": "58 yaşında, EF normal, hız 160/dk, KB 142/88. Metoprolol 3 × 5 mg sonrası hız 132/dk.",
+     "question": "Diltiazem ekler misin?",
+     "answer": "Hemen ardından hayır; ikisi birlikte ağır bradikardi ve hipotansiyon yapabilir. Magnezyum 2-4 g veya digoksin ekle, tetikleyiciyi yeniden ara. AF < 24 saat ise kardiyoversiyon da iyi seçenektir."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2024",
+     "old": "Digoksin ikinci sıradaydı; hız eşiği EF < %40 olarak yazılırdı.",
+     "new": "EF > %40'ta digoksin de ilk seçenekler arasında (Sınıf I B). Eşik: EF ≤ %40'ta diltiazem ve verapamil yok.",
+     "refs": [
+      "esc24af"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2023",
+     "old": "Magnezyum kılavuzda yer almıyordu.",
+     "new": "ACC/AHA: standart ilaca IV magnezyum eklemek makul (2a).",
+     "refs": [
+      "acc23af"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc24af",
+   "title": "2024 ESC Guidelines for the management of atrial fibrillation",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "Eur Heart J. 2024;45(36):3314-3414",
+   "year": 2024,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation"
+  },
+  {
+   "id": "acc23af",
+   "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+   "authors": "Joglar JA, et al.",
+   "journal": "Circulation. 2024;149:e1-e156",
+   "year": 2023,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000001193"
+  },
+  {
+   "id": "esc26hf",
+   "title": "2026 ESC Guidelines for the management of heart failure",
+   "authors": "Køber L, Adamo M, et al.",
+   "journal": "Eur Heart J. 2026;47(38):5346 (doi:10.1093/eurheartj/ehag100)",
+   "year": 2026,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100"
+  },
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "utdafrate",
+   "title": "UpToDate: Control of ventricular rate in patients with atrial fibrillation who do not have heart failure",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20control%20of%20ventricular%20rate"
+  },
+  {
+   "id": "utdafhf",
+   "title": "UpToDate: Atrial fibrillation and heart failure: Management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrial%20fibrillation%20heart%20failure%20management"
+  },
+  {
+   "id": "race2",
+   "title": "Lenient versus strict rate control in patients with atrial fibrillation (RACE II)",
+   "authors": "Van Gelder IC, et al.",
+   "journal": "N Engl J Med. 2010;362:1363-1373",
+   "year": 2010,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1056/NEJMoa1001337"
+  },
+  {
+   "id": "rateaf",
+   "title": "Digoxin vs bisoprolol for heart rate control in atrial fibrillation (RATE-AF)",
+   "authors": "Kotecha D, et al.",
+   "journal": "JAMA. 2020;324:2497-2508",
+   "year": 2020,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1001/jama.2020.23138"
+  }
+ ]
+}

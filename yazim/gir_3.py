@@ -91,14 +91,15 @@ konu("torasentez", "Torasentez", CH, "BTS 2023 + Light ölçütleri",
 konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
  ["Senkronize kardiyoversiyon: nabızlı ve instabil taşiaritmide (hipotansiyon, şok, iskemi, akut KY, bilinç bozukluğu) acil.",
   "Senkronizasyon R dalgasına kilitlenir; T dalgasında şok VF tetikleyebilir. Her şoktan önce senkron modu kontrol et.",
-  "AF'de stabil hastada: 48 saatten kısa ve düşük inme riski varsa kardiyoversiyon; aksi halde antikoagülasyon veya TEE (ESC 2024 bekle-gör yaklaşımını da destekler).",
-  "Ped yerleşimi: ön-arka (anteroposterior) AF'de daha etkili olabilir.",
+  "AF ve flutterde stabil hasta: süre kesin < 24 saat ise kardiyoversiyon ya da bekle-gör; ≥ 24 saat veya bilinmiyorsa önce 3 hafta antikoagülan veya TÖE (ESC 2024).",
+  "Ped yerleşimi: ön-arka veya ön-yan; AF'de belirgin fark yok. Enerji ve ped teması daha önemli.",
   "Sedasyon: propofol veya etomidat, düşük doz; havayolu hazırlığı."],
  [
   B("enerji", "Başlangıç enerjileri (bifazik)", 3,
     tb(["Ritim", "Başlangıç", "Not"],
-       ["AF", "120-200 J (birçok merkez 200 J ile başlar)", "Gerekirse artır"],
-       ["Atriyal flutter, SVT", "50-100 J", ""],
+       ["AF", "≥ 200 J", "Başarısızsa en yüksek enerji, ped üstüne bastır"],
+       ["Atriyal flutter", "≤ 100 J (ESC 2019) veya 200 J (AHA 2025)", "İkisi de kabul edilir"],
+       ["SVT", "50-100 J [T]", ""],
        ["Monomorfik VT (nabızlı)", "100 J", "Artırarak"],
        ["Polimorfik VT, VF", "Senkronize değil: defibrilasyon (200 J veya üretici önerisi)", ""],
        refs=["aha25als2", "escaf24"]),
@@ -110,7 +111,7 @@ konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
   hatirlatma(
     "İnstabil + nabız = senkronize şok.",
     "Her şokta senkronu kontrol et.",
-    "AF 48 saat kuralı.",
+    "AF ve flutter: 24 saat sorusu, 3 hafta önce, 4 hafta sonra.",
     "Ön-arka pedler."),
   sinav(
     "Polimorfik VT'de senkronizasyon güvenilir değildir; defibrilasyon yapılır.",
@@ -123,7 +124,8 @@ konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
          "Yaklaşım?",
          "İnstabil AF: hemen senkronize kardiyoversiyon 200 J (ön-arka ped), kısa sedasyon (etomidat 0,1 mg/kg); başarısızsa enerji artır; ardından antikoagülasyon planı.")),
  ],
- [AHA_ACLS, ESC_AF, UTD("Cardioversion for specific arrhythmias", "synchronized cardioversion energy")])
+ [AHA_ACLS, ESC_AF, UTD("Cardioversion for specific arrhythmias", "synchronized cardioversion energy")],
+ notu="AF ve flutter enerjileri ile 24 saat kuralı ESC 2024, ACC/AHA 2023 ve AHA 2025'e göre düzeltildi.")
 
 # ---------------------------------------------------------------- TCP
 konu("transkutan-pace", "Transkutan pace", CH, "AHA 2025 ALS",

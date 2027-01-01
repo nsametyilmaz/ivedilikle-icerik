@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 70,
- "updatedAt": "2026-12-31",
+ "contentVersion": 71,
+ "updatedAt": "2027-01-01",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -753,14 +753,63 @@
   },
   {
    "id": "af-ve-flutter",
-   "title": "AF ve flutter",
+   "title": "Atriyal fibrilasyon: tanı, gruplar, acil yaklaşım",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2027-01-01",
+   "minutes": 25,
+   "summary": "**Tanı EKG ile konur:** belirgin P yok, RR tamamen düzensiz. 12 derivasyon veya en az 30 saniyelik ritim şeridi.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "af-hiz-kontrolu",
+   "title": "AF'de hız kontrolü: ilaç, doz, kime verme",
    "chapter": "kardiyovaskuler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 17,
-   "summary": "Instabil hastada (şok, iskemi, pulmoner ödem, senkop) senkronize kardiyoversiyon.",
-   "kind": "topic"
+   "updatedAt": "2027-01-01",
+   "minutes": 26,
+   "summary": "**İlk soru EF.** EF > %40: beta-bloker, diltiazem veya verapamil. EF ≤ %40: beta-bloker ve/veya digoksin. Hepsi Sınıf I.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "af-kardiyoversiyon-ritim",
+   "title": "AF'de kardiyoversiyon ve ritim kontrolü",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 27,
+   "summary": "**Hemen şok:** AF yüzünden instabil hasta ve instabil WPW + AF.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "af-antikoagulan",
+   "title": "AF'de antikoagülan: kime, hangisi, hangi doz",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 22,
+   "summary": "**CHA2DS2-VA ≥ 2: ver** (Sınıf I). **1: düşün** (IIa). **0: gerekmez.** Cinsiyet artık puan değil.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "atriyal-flutter",
+   "title": "Atriyal flutter",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 21,
+   "summary": "**Düzenli, dar QRS, tam 150/dk: aksi kanıtlanana kadar 2:1 flutter.**",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "svt",
@@ -3994,8 +4043,8 @@
    "title": "Kardiyoversiyon",
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 11,
    "summary": "Senkronize kardiyoversiyon: nabızlı ve instabil taşiaritmide (hipotansiyon, şok, iskemi, akut KY, bilinç bozukluğu) acil.",
    "kind": "topic"
@@ -4315,8 +4364,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 17,
    "summary": "Sınıf III antiaritmik (ayrıca sodyum kanal, beta ve kalsiyum kanal blokajı)."
   },
@@ -4624,8 +4673,8 @@
    "chapter": "ilac-kardiyovaskuler",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 15,
    "summary": "Non-dihidropiridin kalsiyum kanal blokeri: AV düğüm iletimini yavaşlatır."
   },
@@ -4657,8 +4706,8 @@
    "chapter": "ilac-kardiyovaskuler",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 15,
    "summary": "Na-K-ATPaz inhibitörü: zayıf pozitif inotrop, vagal tonus artışıyla AV iletimini yavaşlatır."
   },
@@ -5259,6 +5308,69 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2027-01-01-atriyal-flutter-v1",
+   "date": "2027-01-01",
+   "topicId": "atriyal-flutter",
+   "title": "Atriyal flutter eklendi",
+   "note": "Yeni konu (AF'den ayrıldı): 2:1 flutter EKG'si, mekanizma, joule, hangi ilaç verilir ve verilmez, 1:1 flutter, antikoagülan ve ablasyon."
+  },
+  {
+   "id": "2027-01-01-af-antikoagulan-v1",
+   "date": "2027-01-01",
+   "topicId": "af-antikoagulan",
+   "title": "AF'de antikoagülan: kime, hangisi, hangi doz eklendi",
+   "note": "Yeni konu: CHA2DS2-VA, skordan bağımsız endikasyonlar, DOAK dozları ve azaltma ölçütleri (hesaplayıcılı), AKS ve inmede antikoagülan."
+  },
+  {
+   "id": "2027-01-01-af-kardiyoversiyon-ritim-v1",
+   "date": "2027-01-01",
+   "topicId": "af-kardiyoversiyon-ritim",
+   "title": "AF'de kardiyoversiyon ve ritim kontrolü eklendi",
+   "note": "Yeni konu: kime ritim kontrolü şart, 24 saat / 3 hafta / 4 hafta kuralı, joule değerleri ve ped yeri, ilaçla kardiyoversiyon dozları, ESC ile ACC/AHA farkı."
+  },
+  {
+   "id": "2027-01-01-af-hiz-kontrolu-v1",
+   "date": "2027-01-01",
+   "topicId": "af-hiz-kontrolu",
+   "title": "AF'de hız kontrolü: ilaç, doz, kime verme eklendi",
+   "note": "Yeni konu: hız kontrolünde ilaç, doz, öneri sınıfı ve ne zaman tercih edilmeyeceği; EF'e göre seçim; kalp yetmezliğinde hız kontrolü; ağızdan geçiş hesaplayıcısı."
+  },
+  {
+   "id": "2027-01-01-af-ve-flutter-v2",
+   "date": "2027-01-01",
+   "topicId": "af-ve-flutter",
+   "title": "AF: tanı, gruplar ve acil yaklaşım baştan yazıldı",
+   "note": "AF baştan yazıldı ve konulara ayrıldı: tanı, gruplar, hangi AF'ye ne yapılır, WPW, sepsis, tirotoksikoz, gebelik. Flutter artık ayrı konu. Yeni şemalar ve gerçek olgu eklendi."
+  },
+  {
+   "id": "2027-01-01-ilac-digoksin-v2",
+   "date": "2027-01-01",
+   "topicId": "ilac-digoksin",
+   "title": "Digoksin güncellendi",
+   "note": "AF yükleme dozu ESC 2024 ve ACC/AHA 2023 ile karşılaştırılıp netleştirildi."
+  },
+  {
+   "id": "2027-01-01-ilac-diltiazem-v2",
+   "date": "2027-01-01",
+   "topicId": "ilac-diltiazem",
+   "title": "Diltiazem güncellendi",
+   "note": "AF'de EF eşiği ≤ %40 ve bolus süresi 2-5 dakika olarak güncellendi (ESC 2024, ACC/AHA 2023)."
+  },
+  {
+   "id": "2027-01-01-ilac-amiodaron-v2",
+   "date": "2027-01-01",
+   "topicId": "ilac-amiodaron",
+   "title": "Amiodaron güncellendi",
+   "note": "WPW + AF'de IV amiodaronun kontrendike olduğu netleştirildi; AF dozu kılavuzla karşılaştırıldı."
+  },
+  {
+   "id": "2027-01-01-kardiyoversiyon-v2",
+   "date": "2027-01-01",
+   "topicId": "kardiyoversiyon",
+   "title": "Kardiyoversiyon güncellendi",
+   "note": "AF ve flutter enerjileri ile 24 saat kuralı ESC 2024, ACC/AHA 2023 ve AHA 2025'e göre düzeltildi."
+  },
   {
    "id": "2026-12-31-ilac-furosemid-v2",
    "date": "2026-12-31",

@@ -3,15 +3,15 @@
  "title": "Digoksin",
  "kind": "drug",
  "chapter": "ilac-kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "ESC 2024 AF",
  "summary": [
   "Na-K-ATPaz inhibitörü: zayıf pozitif inotrop, vagal tonus artışıyla AV iletimini yavaşlatır.",
   "AF'de hız kontrolü (özellikle kalp yetmezliği veya hipotansiyonu olanda); etkisi yavaş başlar.",
-  "IV yükleme 0,25-0,5 mg, sonra 4-6 saatte bir 0,25 mg (24 saatte toplam 0,75-1,5 mg) [T].",
+  "IV yükleme 0,5 mg, sonra 6 saatte bir 0,25 mg (24 saatte toplam 0,75-1,5 mg).",
   "Hedef kan düzeyi 0,5-0,9 ng/mL; dar terapötik aralık.",
   "Böbrek yetmezliği, hipokalemi, yaşlı ve etkileşen ilaçlar toksisiteyi artırır."
  ],
@@ -31,7 +31,7 @@
      "rows": [
       [
        "AF hız kontrolü (yükleme)",
-       "0,25-0,5 mg IV, sonra 4-6 saatte bir 0,25 mg (24 saatte en çok 1,5 mg) [T]",
+       "0,25-0,5 mg IV, sonra 6 saatte bir 0,25 mg (24 saatte en çok 1,5 mg)",
        "Uzman"
       ],
       [
