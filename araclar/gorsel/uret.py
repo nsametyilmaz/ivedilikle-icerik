@@ -32,3 +32,5 @@ ky.build(kard)
 # AF ve flutter şemaları -> content/images/kardiyo
 import af
 af.build(kard)
+import svt
+svt.build(kard)

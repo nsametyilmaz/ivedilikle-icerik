@@ -1,121 +1,770 @@
 {
  "id": "svt",
- "title": "SVT",
+ "title": "SVT: tanı ve acil tedavi",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESC 2019 SVT + ERC 2025",
+ "mainGuideline": "ESC 2019 SVT + ACC/AHA/HRS 2015 SVT + AHA 2025",
  "summary": [
-  "Düzenli dar QRS'li taşikardi: önce modifiye Valsalva.",
-  "Olmazsa adenozin 6 mg hızlı IV, gerekirse 12 mg, sonra 18 mg (ESC).",
-  "Adenozin sonrası: verapamil/diltiazem veya beta-bloker; instabilde senkronize kardiyoversiyon.",
-  "Adenozinin tanısal değeri: flutter veya atriyal taşikardide AV blok dalgaları ortaya çıkarır.",
-  "Ön uyarılma (WPW) ile birlikte düzensiz taşikardide adenozin verilmez."
+  "**İlk soru:** hasta instabil mi? Evetse senkronize kardiyoversiyon, bekleme.",
+  "**Düzenli, dar QRS ve stabil:** modifiye Valsalva → adenozin → verapamil veya diltiazem (ya da beta-bloker) → kardiyoversiyon.",
+  "**Adenozin 6 mg,** olmazsa 12 mg, sonra 18 mg (ESC). Büyük damardan 1-2 saniyede, hemen ardından 20 mL SF.",
+  "**Ritmi kaydederek ver.** Sonlanma şekli tanıyı söyler: P ile biterse AVNRT veya AVRT, blok altında P'ler sürerse flutter veya atriyal taşikardi.",
+  "**Düzensiz + geniş + çok hızlı** ise WPW + AF'dir. Adenozin, verapamil, diltiazem, beta-bloker ve amiodaron verme.",
+  "**Sinüse dönünce yeni EKG çek,** delta dalgası ara. Her SVT hastası ablasyon için kardiyolojiyle görüşmeli."
  ],
  "sections": [
   {
-   "key": "tedavi",
-   "title": "Basamaklı tedavi",
-   "minutes": 3,
+   "key": "tani",
+   "title": "Tanı: dar QRS'liye bakış",
+   "minutes": 4,
    "blocks": [
-    {
-     "type": "flow",
-     "title": "Düzenli dar QRS'li taşikardi",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Stabil SVT"
-      },
-      {
-       "kind": "step",
-       "text": "Modifiye Valsalva: oturur pozisyonda 15 sn 40 mmHg üfle (10 mL enjektörü it), hemen sırtüstü yatır ve bacakları 45° kaldır, 15 sn"
-      },
-      {
-       "kind": "decision",
-       "text": "Sinüse döndü mü?",
-       "yes": "EKG, gözlem",
-       "no": "Adenozin 6 mg hızlı IV + 20 mL SF ile it"
-      },
-      {
-       "kind": "decision",
-       "text": "Sinüse döndü mü?",
-       "yes": "Gözlem",
-       "no": "Adenozin 12 mg, gerekirse 18 mg"
-      },
-      {
-       "kind": "decision",
-       "text": "Sinüse döndü mü?",
-       "yes": "Gözlem",
-       "no": "Verapamil/diltiazem veya beta-bloker; instabilse senkronize kardiyoversiyon"
-      },
-      {
-       "kind": "end",
-       "text": "Tekrarlayan ataklar: kardiyoloji, ablasyon"
-      }
-     ],
-     "refs": [
-      "esc19svt",
-      "erc25als"
-     ]
-    },
     {
      "type": "table",
      "headers": [
-      "İlaç",
-      "Doz"
+      "Üç soru",
+      "Yanıt ne söyler?"
      ],
      "rows": [
       [
-       "Adenozin",
-       "6 mg hızlı IV bolus (antekübital), 20 mL SF ile; sonra 12 mg; ESC: 18 mg'a kadar"
+       "**1. Düzenli mi?**",
+       "Düzensizse AF, değişken bloklu flutter veya multifokal atriyal taşikardi. Düzenliyse devam"
       ],
       [
-       "Adenozin (santral kateter, kalp nakli, dipiridamol/karbamazepin)",
-       "3 mg ile başla"
+       "**2. Nasıl başladı?**",
+       "Aniden başlayıp aniden bitiyorsa SVT. Yavaşça hızlanıyorsa sinüs taşikardisi"
       ],
       [
-       "Verapamil",
-       "5-10 mg (0,075-0,15 mg/kg) IV 2 dk'da"
-      ],
-      [
-       "Diltiazem",
-       "0,25 mg/kg IV 2 dk'da"
-      ],
-      [
-       "Metoprolol",
-       "2,5-15 mg IV, 2,5-5 mg'lık dozlarla"
-      ],
-      [
-       "Senkronize kardiyoversiyon",
-       "ERC: 70-120 J ile başla, gerekirse artır [T]"
+       "**3. P dalgası nerede?**",
+       "QRS'nin içinde, ST üzerinde ya da QRS'den önce: aşağıdaki şema"
       ]
      ],
      "refs": [
       "esc19svt",
-      "rcuk25als"
+      "utddar"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-p-nerede.svg",
+     "title": "P dalgası nerede?",
+     "caption": "Düzenli dar QRS'li taşikardide dört sık neden. Eski EKG varsa yanına koy; yeni çıkan çentik çoğu zaman P dalgasıdır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ritim",
+      "Hız ve öykü",
+      "EKG ipucu"
+     ],
+     "rows": [
+      [
+       "**AVNRT** (en sık)",
+       "Kadın, genç-orta yaş. Boyunda vuru hissi",
+       "P görünmez ya da V1'de yalancı r', alt derivasyonlarda yalancı S. RP ≤ 90 ms"
+      ],
+      [
+       "**Ortodromik AVRT**",
+       "Daha genç. WPW veya gizli yol",
+       "P, ST üzerinde, ters. RP > 90 ms ama PR'den kısa. Her zaman 1:1"
+      ],
+      [
+       "**Fokal atriyal taşikardi**",
+       "Isınıp soğur. Ataklar kısa ama sık",
+       "P, QRS'den önce ve sinüsten farklı. RP ≥ PR. AV blok olabilir"
+      ],
+      [
+       "**Atriyal flutter 2:1**",
+       "Sabit, yaklaşık 150/dk",
+       "Testere dişi; V1'de ikinci P, T dalgasının içinde saklanır"
+      ],
+      [
+       "**Sinüs taşikardisi**",
+       "Ateş, kanama, ağrı, PE",
+       "Normal P. Hız dakikalar içinde değişir"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utddar"
      ]
     },
     {
      "type": "callout",
-     "kind": "warning",
-     "text": "Adenozin sırasında defibrilatör hazır olsun; nadiren AF ve WPW'de çok hızlı ventrikül yanıtı veya bronkospazm yapabilir. Ağır astımda dikkatli kullan."
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**ST çökmesi** SVT'de sıktır (AVNRT'de %25-50) ve çoğu zaman iskemi değildir. Ritim düzelince tekrar bak.",
+      "**Sonrasında T negatifliği** hastaların yaklaşık %40'ında çıkar, saatler veya günler sürer.",
+      "**QRS alternansı** AVRT'ye özgü değildir; çok hızlı her SVT'de görülür.",
+      "**\"Panik atak\" tanısı** SVT'yi geciktirir. Çarpıntı aniden başlıyorsa EKG'de yakalamaya çalış."
+     ],
+     "refs": [
+      "utdavnrt",
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Hangi bulgu hangi tanıyı dışlar?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**AV blok varsa AVRT değildir.** Devre hem atriyumu hem ventrikülü ister.",
+        "**P sayısı QRS'den fazlaysa** flutter veya atriyal taşikardi. Çok nadiren AVNRT.",
+        "**Atriyum hızı > 250/dk** ise flutter; 200-250 arası çoğunlukla atriyal taşikardi.",
+        "**Dal bloğu gelişince hız düşüyorsa** aksesuar yol aynı taraftadır: AVRT.",
+        "**Düzenli demek** RR değişkenliğinin %10'un altında olması demektir."
+       ],
+       "refs": [
+        "esc19svt",
+        "utddar"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "AV blok, hız, dal bloğu"
+    },
+    {
+     "type": "fold",
+     "title": "Hangi tetkik?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Herkese:** taşikardi sırasında ve sonrasında 12 derivasyonlu EKG (ESC Sınıf I).",
+        "**Hemogram, elektrolit, kreatinin, TSH.**",
+        "**Ekokardiyografi:** ilk atakta planla; kalp yetmezliği bulgusu varsa hemen.",
+        "**Troponin rutin değil.** Hızlı SVT tek başına yükseltir. Göğüs ağrısı tipikse veya hasta riskliyse iste [T]."
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "EKG, kan, eko"
     }
    ]
   },
   {
-   "key": "ayirici",
-   "title": "Ayırıcı tanı",
+   "key": "akis",
+   "title": "Acil basamaklar ve sınıfları",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-acil-akis.svg",
+     "title": "Düzenli, dar QRS: acil basamaklar",
+     "caption": "Tanı kesin olmasa da düzenli dar QRS'li taşikardide sıra aynıdır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "ESC 2019",
+      "ACC/AHA 2015",
+      "AHA 2025"
+     ],
+     "rows": [
+      [
+       "İnstabilde senkronize kardiyoversiyon",
+       "I",
+       "I",
+       "1"
+      ],
+      [
+       "Vagal manevra",
+       "I",
+       "I",
+       "1"
+      ],
+      [
+       "Adenozin",
+       "I",
+       "I",
+       "1"
+      ],
+      [
+       "Verapamil / diltiazem IV",
+       "IIa",
+       "IIa",
+       "2a"
+      ],
+      [
+       "Beta-bloker IV",
+       "IIa",
+       "IIa",
+       "2a [T]"
+      ],
+      [
+       "Stabil, ilaçlar başarısız: kardiyoversiyon",
+       "I",
+       "I",
+       "1"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Geçiş hızlı olsun.** Valsalva ve adenozin toplam 5-10 dakika sürer.",
+      "**Dar QRS'lide amiodaron ve digoksin** ESC 2019'un acil basamaklarında artık yok.",
+      "**İnstabil ama bilinci açık hastada** sedasyon hazırlanırken bir doz adenozin denenebilir. AHA 2025 düzenli dar QRS'lide buna izin verir; kardiyoversiyonu geciktirme."
+     ],
+     "refs": [
+      "esc19svt",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "\"İnstabil\" derken ne arıyorum?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Hipotansiyon veya şok",
+        "Bilinç değişikliği, senkop",
+        "Devam eden iskemik göğüs ağrısı",
+        "Akut kalp yetmezliği"
+       ],
+       "refs": [
+        "aha25als",
+        "utdtasi"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sağlam kalpte 180/dk çoğu zaman iyi tolere edilir. Hasta çok kötü, hız 150'nin altındaysa asıl neden başka olabilir [T]."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Dört bulgu"
+    }
+   ]
+  },
+  {
+   "key": "valsalva",
+   "title": "1. basamak: modifiye Valsalva",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-valsalva.svg",
+     "title": "Modifiye Valsalva, adım adım",
+     "caption": "REVERT yöntemi. Fark yaratan kısım, ıkınma biter bitmez yatırıp bacakları kaldırmak.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Sonuç:** REVERT'te modifiye %43, standart %17. Dokuz çalışmalık 2026 meta-analizinde %50 ve %19.",
+      "**AVRT'de daha iyi çalışır,** AVNRT'de daha az.",
+      "**Bir kez daha denenebilir.** İkincisi de olmazsa adenozine geç."
+     ],
+     "refs": [
+      "revert",
+      "mvm26",
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Karotis masajı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Modifiye Valsalva'dan daha az etkilidir;** ikinci seçenek.",
+        "**Nasıl:** hasta monitörde, boyun uzatılmış, baş karşı tarafa dönük. Tek taraf, en çok 5 saniye.",
+        "**Yapma:** geçirilmiş inme veya TİA, karotis üfürümü.",
+        "**İki tarafı aynı anda asla.**"
+       ],
+       "refs": [
+        "esc19svt",
+        "utddar"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Tek taraf, 5 saniye"
+    },
+    {
+     "type": "fold",
+     "title": "Hasta Valsalva yapamıyorsa",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Yüze soğuk uygulama erişkinde nadiren kullanılır; bebekte ilk seçenektir.",
+        "Göz küresine bası yapma.",
+        "Oyalanma, adenozine geç."
+       ],
+       "refs": [
+        "esc19svt",
+        "rcuk25pls"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Bilinç, yaş, uyum"
+    }
+   ]
+  },
+  {
+   "key": "adenozin",
+   "title": "2. basamak: adenozin",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-adenozin-teknik.svg",
+     "title": "Adenozin nasıl verilir?",
+     "caption": "İşe yaramayan adenozinin en sık nedeni ince damar yolu ve yavaş yıkamadır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Doz ve uygulama"
+     ],
+     "rows": [
+      [
+       "**İlk doz**",
+       "6 mg, 1-2 saniyede, hemen ardından 20 mL SF"
+      ],
+      [
+       "**İkinci doz**",
+       "1-2 dakika sonra 12 mg"
+      ],
+      [
+       "**Üçüncü doz**",
+       "ESC: 18 mg. ACC/AHA 2015: 12 mg yinelenir, 18 mg güvenli bulunmuş. AHA 2025 yalnız 6 ve 12 mg yazar"
+      ],
+      [
+       "**Beklenen**",
+       "Hastaların yaklaşık %90'ı döner. Etki 20-30 saniyede biter"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-adenozin-yanit.svg",
+     "title": "Adenozin sonrası şerit ne diyor?",
+     "caption": "Kaydı açık tutmanın nedeni bu: ritim dönmese de tanı çıkar.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Ne yaparım?"
+     ],
+     "rows": [
+      [
+       "**Düzensiz geniş QRS (WPW + AF)**",
+       "**Verme.** VF'ye gidebilir"
+      ],
+      [
+       "**2-3. derece AV blok, hasta sinüs**",
+       "**Verme** (çalışan pil yoksa)"
+      ],
+      [
+       "**Ağır astım, aktif bronkospazm**",
+       "Verapamil tercih et. Hafif astımda dikkatle verilebilir"
+      ],
+      [
+       "**Kalp nakli**",
+       "Kaynaklar çelişiyor: ESC yeni veriye dayanarak kullanılabilir der, UpToDate kontrendike sayar. Verilecekse 3 mg ile başla [T]"
+      ],
+      [
+       "**Dipiridamol alan**",
+       "Etki güçlenir. 3 mg ile başla [T]"
+      ],
+      [
+       "**Santral kateterden veriliyorsa**",
+       "3 mg ile başla [T]"
+      ],
+      [
+       "**Teofilin alan**",
+       "Etki zayıflar, daha yüksek doz gerekebilir"
+      ],
+      [
+       "**Yakında kahve içmiş**",
+       "Etkisi tartışmalı; dozu değiştirme"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utddar"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Tek enjektör tekniği",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Adenozini 20 mL'lik enjektörde SF ile karıştırıp tek seferde hızla it [T].",
+        "2023 derlemesi: ilk dozda dönüş, çift enjektöre göre daha sık (OR 2,87). Hasta sayısı az, üstünlük kesin değil.",
+        "Üç yollu musluk yoksa iyi bir seçenek."
+       ],
+       "refs": [
+        "tekenj23"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Musluk yoksa"
+    },
+    {
+     "type": "fold",
+     "title": "Yan etki ve hazırlık",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Sık, kısa:** nefes darlığı, yüz kızarması, göğüste baskı, kötü his. Önceden söyle.",
+        "**Birkaç saniye asistoli** beklenen etkidir.",
+        "**AF başlatabilir.** WPW'li hastada tehlikeli olduğundan defibrilatör başında ver.",
+        "**2026 çalışması (81 hasta):** adenozin %88, diltiazem %90 döndürdü. Adenozin 5,5 saniyede, diltiazem 105 saniyede. Diltiazemde hipotansiyon %10, adenozinde 0."
+       ],
+       "refs": [
+        "esc19svt",
+        "adedilt26"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Asistoli, AF, diltiazemle karşılaştırma"
+    }
+   ]
+  },
+  {
+   "key": "ilaclar",
+   "title": "3. basamak: ilaçlar ve dozlar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-ilac-secimi.svg",
+     "title": "Adenozin olmadı: sıradaki ilaç",
+     "caption": "EF, tansiyon ve akciğer ilacı seçer.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "İlaç (ESC sınıfı)",
+      "Doz (IV)",
+      "Verme"
+     ],
+     "rows": [
+      [
+       "**Verapamil** (IIa)",
+       "5-10 mg (0,075-0,15 mg/kg), 2 dakikada. Yanıt yoksa 30 dakika sonra 10 mg (0,15 mg/kg)",
+       "EF < %40, hipotansiyon, geniş QRS, WPW + AF, bebek"
+      ],
+      [
+       "**Diltiazem** (IIa)",
+       "0,25 mg/kg (yaklaşık 20 mg), 2 dakikada. 15 dakika sonra 0,35 mg/kg. İnfüzyon 5-10, en çok 15 mg/saat",
+       "Verapamille aynı"
+      ],
+      [
+       "**Esmolol** (IIa)",
+       "500 mcg/kg, 1 dakikada; sonra 50-300 mcg/kg/dk",
+       "Dekompanse KY, aktif bronkospazm, blok"
+      ],
+      [
+       "**Metoprolol** (IIa)",
+       "2,5-5 mg, 2-5 dakikada; 10 dakikada bir, toplam 15 mg",
+       "Esmololle aynı. Döndürmekten çok yavaşlatır"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Kalsiyum kanal blokeri beta-blokerden önce gelir:** döndürme oranı diltiazemde %64-98.",
+      "**İkisini art arda IV verme.** Derin bradikardi ve hipotansiyon olabilir.",
+      "**Amiodaron** yalnız diğerleri verilemiyor veya işe yaramıyorsa (AVNRT'de ACC/AHA 2015 Sınıf IIb). 150 mg, 10 dakikada [T]."
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "verapamil-svt",
+     "title": "Verapamil ve diltiazem IV dozu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Verapamil, alt sınır (0,075 mg/kg)",
+       "expr": "min(0.075*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Verapamil, üst sınır (0,15 mg/kg, en çok 10)",
+       "expr": "min(0.15*kg, 10)",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Diltiazem ilk bolus (0,25 mg/kg)",
+       "expr": "0.25*kg",
+       "unit": "mg",
+       "decimals": 1
+      },
+      {
+       "label": "Diltiazem ikinci bolus (0,35 mg/kg)",
+       "expr": "0.35*kg",
+       "unit": "mg",
+       "decimals": 1
+      }
+     ],
+     "note": "Birini seç; ikisini birlikte verme. Bolus 2 dakikada, yaşlıda 3 dakikada [T]."
+    },
+    {
+     "type": "calc",
+     "id": "esmolol-svt",
+     "title": "Esmolol (10 mg/mL)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "İnfüzyon",
+       "unit": "mcg/kg/dk",
+       "default": 50,
+       "min": 50,
+       "max": 300,
+       "step": 25
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Yükleme (500 mcg/kg, 1 dk)",
+       "expr": "0.5*kg",
+       "unit": "mg",
+       "decimals": 0
+      },
+      {
+       "label": "Yükleme hacmi",
+       "expr": "0.05*kg",
+       "unit": "mL",
+       "decimals": 1
+      },
+      {
+       "label": "İnfüzyon hızı",
+       "expr": "doz*kg*60/10000",
+       "unit": "mL/saat",
+       "decimals": 1
+      }
+     ],
+     "note": "Yarılanma ömrü yaklaşık 9 dakika [T]. Tansiyon düşerse kapat, etki hızla geçer."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "64 kg, EF normal, KB 128/76, iki doz adenozine yanıtsız",
+     "steps": [
+      "Verapamil alt sınır 0,075 × 64 = 4,8 mg, üst sınır 0,15 × 64 = 9,6 mg",
+      "5 mg, 2 dakikada IV; EKG kaydı açık",
+      "Ya da diltiazem 0,25 × 64 = 16 mg, 2 dakikada"
+     ],
+     "result": "Verapamil 5 mg veya diltiazem 16 mg"
+    }
+   ]
+  },
+  {
+   "key": "sok",
+   "title": "4. basamak: kardiyoversiyon",
    "minutes": 2,
    "blocks": [
     {
      "type": "list",
      "items": [
-      "**AVNRT:** en sık; P dalgası QRS içinde veya hemen sonrasında (V1'de psödo-r').",
-      "**AVRT (ortodromik):** P dalgası QRS'den sonra, RP > 70 ms; sinüs ritminde delta dalgası olabilir.",
-      "**Atriyal flutter 2:1:** hız sabit 150/dk; adenozin flutter dalgalarını gösterir.",
-      "**Atriyal taşikardi:** P dalgası QRS'den önce; adenozinle sonlanmayabilir."
+      "**Ne zaman:** instabil hasta hemen; stabil hasta ilaçlar başarısız veya verilemiyorsa.",
+      "**Senkron modunu aç,** her şoktan önce yeniden kontrol et.",
+      "**Sedasyon ver,** havayolu hazır olsun. Gebede de yapılır."
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kaynak",
+      "İlk enerji (bifazik)"
+     ],
+     "rows": [
+      [
+       "ERC / RCUK 2025",
+       "70-120 J, yetmezse basamaklı artır"
+      ],
+      [
+       "AHA 2025",
+       "Cihaz üreticisinin önerdiği; bilinmiyorsa en yüksek"
+      ],
+      [
+       "UpToDate",
+       "50-100 J, sonra artır"
+      ]
+     ],
+     "refs": [
+      "rcuk25als",
+      "aha25als",
+      "utdkv"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Pratik seçim:** 100 J ile başla, dönmezse artır. Üç kaynağın aralığına da uyar [T]."
+    },
+    {
+     "type": "fold",
+     "title": "Döndü ama hemen yeniden başladı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Şokun enerjisini artırma,** sorun enerji değil tetikleyici erken vurudur.",
+        "Uzun etkili bir ilaç ekle: verapamil, diltiazem veya beta-bloker. Sonra gerekirse yeniden adenozin ya da şok.",
+        "Otomatik atriyal taşikardi şokla kalıcı düzelmez; hızı kontrol et, kardiyolojiyi ara."
+       ],
+       "refs": [
+        "aha15svt",
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Tekrarlayan SVT"
+    }
+   ]
+  },
+  {
+   "key": "genis",
+   "title": "QRS genişse?",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "QRS ≥ 120 ms ise aksi kanıtlanana kadar VT say. Verapamil ve diltiazem verme (ESC Sınıf III).",
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Düzenli ve tek biçimli, hasta stabil:** adenozin tanı için denenebilir; istirahat EKG'sinde ön uyarılma olmamalı (ESC IIa, AHA 2025 2b).",
+      "**Düzensiz:** WPW + AF veya polimorf VT. Adenozin verme.",
+      "**İnstabil:** senkronize kardiyoversiyon."
+     ],
+     "refs": [
+      "esc19svt",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sonra",
+   "title": "Döndükten sonra",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-sonra.svg",
+     "title": "Sinüse döndü: şimdi ne olacak?",
+     "caption": "Acilden çıkış kararı delta dalgasına bağlı.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Yatır veya gözle",
+      "Taburcu edebilirim"
+     ],
+     "rows": [
+      [
+       "Senkop, WPW + AF, arrest",
+       "Ritim sinüs, tansiyon iyi, belirti geçti"
+      ],
+      [
+       "Dönmüyor ya da hemen tekrarlıyor",
+       "Yeni EKG'de delta yok"
+      ],
+      [
+       "Kalp yetmezliği, düşük EF",
+       "Vagal manevrayı yapabiliyor"
+      ],
+      [
+       "Altta ciddi neden (PE, sepsis, zehirlenme)",
+       "Kardiyoloji kontrolü yazıldı"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Ablasyon ilk seçenek tedavidir** (tekrarlayan, belirtili AVNRT ve AVRT'de ESC Sınıf I). \"Son çare\" diye anlatma.",
+      "**Antikoagülan gerekmez;** AF veya flutter varsa ayrı değerlendir.",
+      "**Araç kullanma:** bayıldıysa ritim kontrol altına alınana kadar kullanmasın."
      ],
      "refs": [
       "esc19svt"
@@ -131,17 +780,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "REVERT çalışmasında (Lancet 2015) Valsalva sonrası hastayı yatırıp bacaklarını kaldırmak, standart Valsalva'ya göre sinüse dönüşü %17'den %43'e çıkardı."
+     "text": "Adenozinin yarı ömrü 10 saniyenin altındadır. Alyuvarlar ve damar duvarı onu hızla temizler; el sırtından yavaş verilen doz kalbe ulaşmadan kaybolur."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Adenozinin yarı ömrü 10 saniyeden kısadır. Hastaya önceden 'birkaç saniye göğsünüzde baskı ve ölüm hissi olabilir' demek, işlem sonrası paniği azaltır."
-    },
-    {
-     "type": "callout",
-     "kind": "interesting",
-     "text": "Kafein ve teofilin adenozin reseptörlerini bloke ettiğinden daha yüksek doz gerekebilir."
+     "text": "Atak sonrası bol idrar bir ipucudur. Atriyum duvarı gerilince natriüretik peptid salınır."
     }
    ]
   },
@@ -154,10 +798,11 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Valsalva + bacak kaldırma.",
-      "Adenozin 6 → 12 → (18) mg, hızlı ve ardından SF.",
-      "Santral yol ve kalp nakli: 3 mg.",
-      "Instabil = senkronize kardiyoversiyon."
+      "Üfle, yatır, bacak kaldır.",
+      "6 - 12 - 18, hızlı it, hemen yıka, kaydet.",
+      "Düzensiz + geniş = adenozin yok.",
+      "EF düşükse verapamil ve diltiazem yok.",
+      "Döndü: yeni EKG, delta ara."
      ]
     }
    ]
@@ -171,9 +816,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Adenozin karotis masajından ve verapamilden önce gelir (Valsalva hariç).",
-      "WPW'de ortodromik AVRT dar QRS'lidir ve adenozin güvenlidir; düzensiz geniş QRS (AF + WPW) ise adenozin kontrendikedir.",
-      "Karotis masajı karotis üfürümü veya son 3 ayda inme/TİA'da yapılmaz."
+      "Düzenli dar QRS'li stabil taşikardide ilk adım vagal manevra, ilk ilaç adenozindir.",
+      "Adenozin sonrası AV blok altında P dalgaları sürüyorsa AVNRT ve AVRT dışlanır.",
+      "Teofilin adenozini zayıflatır, dipiridamol güçlendirir.",
+      "WPW'de ortodromik AVRT (dar, düzenli) adenozin alabilir; WPW + AF (geniş, düzensiz) alamaz."
      ]
     }
    ]
@@ -187,9 +833,10 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Adenozini antekübital veya daha proksimal damardan, üç yollu musluk ile 20 mL SF'yi aynı anda iterek ver.",
-      "Adenozin verirken EKG kaydı aç: sonlanma anı ya da ortaya çıkan flutter dalgaları tanıyı belirler.",
-      "Sinüse dönünce 12 derivasyonlu EKG çek; delta dalgası arıyorsun."
+      "Hız tam 150 ise flutter 2:1 düşün; adenozin F dalgalarını ortaya çıkarır ama döndürmez.",
+      "Pedleri adenozinden önce yapıştır. AF veya VF çıkarsa saniyeler kazanırsın.",
+      "Adenozin işe yaramadıysa dozu artırmadan önce damar yolunu ve itiş hızını sorgula.",
+      "Kaydı sakla ve hastaya ver. Ablasyon kararını bu şerit kolaylaştırır."
      ]
     }
    ]
@@ -201,10 +848,43 @@
    "blocks": [
     {
      "type": "case",
-     "title": "Kurgu vaka",
-     "text": "24 yaşında kadın, 1 saattir çarpıntı, nabız 190/dk düzenli, dar QRS, KB 115/70.",
-     "question": "İlk adımın ne?",
-     "answer": "Modifiye Valsalva (oturur pozisyonda 15 sn ıkınma, sonra sırtüstü ve bacaklar 45° yukarı). Başarısızsa adenozin 6 mg hızlı IV, sonra 12 mg."
+     "title": "Gerçek olgu: 6 mg adenozin, ardından VF",
+     "text": "26 yaşında sağlıklı kadın, çarpıntı ve göğüste baskı. KB 187/101, dar QRS, hız 180-210 arasında oynuyor. Vagal manevra başarısız, SVT düşünülüp 6 mg adenozin veriliyor; hemen VF gelişiyor.",
+     "question": "Ne kaçmış? Neyi doğru yaptılar?",
+     "answer": "EKG yeniden okununca ritmin hızlı yanıtlı AF olduğu anlaşıldı; hızın 180-210 arasında oynaması ipucuydu. Aksesuar yol bulunmadı. Defibrilatör hazır olduğu için tek 150 J şokla döndü. Ders: önce düzeni kontrol et, adenozini defibrilatör başında ver. (J Med Case Rep 2017, doi:10.1186/s13256-016-1177-z)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: EF düşük",
+     "text": "68 yaşında, iskemik kardiyomiyopati, EF %30. Düzenli dar QRS 170/dk, KB 112/70, akciğerler temiz. Modifiye Valsalva ve 6-12-18 mg adenozin işe yaramadı.",
+     "question": "Sıradaki adım?",
+     "answer": "Diltiazem ve verapamil yok (EF < %40). Kompanse hastada küçük dozlarla esmolol denenebilir; en güvenli yol sedasyonla senkronize kardiyoversiyon. Adenozin sırasındaki kaydı incele: flutter veya atriyal taşikardi olabilir."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "1 Ocak 2027",
+     "old": "Tek kısa SVT konusu.",
+     "new": "SVT beş konuya ayrıldı: acil tedavi, AVNRT, AVRT ve WPW, atriyal taşikardiler, özel durumlar. Her ilaca doz, sınıf ve \"verme\" durumu eklendi.",
+     "refs": [
+      "esc19svt",
+      "aha15svt"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "ESC 2019",
+     "old": "Dar QRS'lide amiodaron ve digoksin acil seçenekler arasındaydı; verapamil ve diltiazem Sınıf I'di.",
+     "new": "Amiodaron ve digoksin acil basamaklardan çıktı; verapamil ve diltiazem IIa oldu.",
+     "refs": [
+      "esc19svt"
+     ]
     }
    ]
   }
@@ -221,14 +901,24 @@
    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
   },
   {
-   "id": "erc25als",
-   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
-   "authors": "European Resuscitation Council",
-   "journal": "Resuscitation. 2025",
+   "id": "aha15svt",
+   "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+   "authors": "Page RL, et al.",
+   "journal": "Circulation. 2016;133:e506-e574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000311"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
    "year": 2025,
    "type": "guideline",
    "license": "free-copyright",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
   },
   {
    "id": "rcuk25als",
@@ -241,6 +931,16 @@
    "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
   },
   {
+   "id": "rcuk25pls",
+   "title": "Paediatric advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "resus.org.uk",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/node/36439"
+  },
+  {
    "id": "revert",
    "title": "Postural modification to the standard Valsalva manoeuvre for emergency treatment of SVT (REVERT)",
    "authors": "Appelboam A, et al.",
@@ -248,17 +948,87 @@
    "year": 2015,
    "type": "rct",
    "license": "paid",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26314489/"
+   "url": "https://doi.org/10.1016/S0140-6736(15)61485-4"
   },
   {
-   "id": "utd",
+   "id": "mvm26",
+   "title": "Effectiveness of the modified vs the standard Valsalva maneuver for SVT in the emergency department: systematic review and meta-analysis",
+   "authors": "Tesch, et al.",
+   "journal": "Intern Emerg Med. 2026",
+   "year": 2026,
+   "type": "meta",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1007/s11739-026-04505-9"
+  },
+  {
+   "id": "adedilt26",
+   "title": "Outcomes of a modified Valsalva maneuver and randomized comparison of IV adenosine versus diltiazem in stable narrow-complex SVT",
+   "authors": "Er, et al.",
+   "journal": "BMC Cardiovasc Disord. 2026",
+   "year": 2026,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1186/s12872-026-06641-8"
+  },
+  {
+   "id": "tekenj23",
+   "title": "Single- versus double-syringe adenosine technique for SVT: systematic review",
+   "authors": "Miyawaki, et al.",
+   "journal": "Am J Cardiovasc Drugs. 2023",
+   "year": 2023,
+   "type": "meta",
+   "license": "paid",
+   "url": "https://doi.org/10.1007/s40256-023-00581-w"
+  },
+  {
+   "id": "vadevf",
+   "title": "Adenosine induced ventricular fibrillation in a structurally normal heart (olgu)",
+   "authors": "Rajkumar CA, et al.",
+   "journal": "J Med Case Rep. 2017;11:21",
+   "year": 2017,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1186/s13256-016-1177-z"
+  },
+  {
+   "id": "utdtasi",
+   "title": "UpToDate: Overview of the acute management of tachyarrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=overview%20of%20the%20acute%20management%20of%20tachyarrhythmias"
+  },
+  {
+   "id": "utddar",
+   "title": "UpToDate: Narrow QRS complex tachycardias: Clinical manifestations, diagnosis, and evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=narrow%20QRS%20complex%20tachycardias%20diagnosis"
+  },
+  {
+   "id": "utdavnrt",
    "title": "UpToDate: Atrioventricular nodal reentrant tachycardia",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=supraventricular%20tachycardia%20acute%20management"
+   "url": "https://www.uptodate.com/contents/search?search=atrioventricular%20nodal%20reentrant%20tachycardia"
+  },
+  {
+   "id": "utdkv",
+   "title": "UpToDate: Cardioversion for specific arrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardioversion%20for%20specific%20arrhythmias"
   }
  ]
 }

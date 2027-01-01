@@ -1,0 +1,505 @@
+{
+ "id": "svt-ozel-durumlar",
+ "title": "SVT: gebe, çocuk ve zor hastalar",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2019 SVT + ACC/AHA/HRS 2015 SVT + AHA 2025 + ERC 2025 çocuk",
+ "summary": [
+  "**Gebe:** sıra aynı. Modifiye Valsalva, adenozin (doz azaltılmaz), metoprolol. İnstabilse her trimesterde kardiyoversiyon.",
+  "**Çocuk:** adenozin 0,1 mg/kg (en çok 6 mg), sonra 0,2 mg/kg (en çok 12 mg). İnstabilse 1 J/kg senkronize.",
+  "**Bebek:** emmeme, solukluk, huzursuzluk. Hız ≥ 220/dk. IV verapamil verme.",
+  "**Astım:** adenozin yerine verapamil veya diltiazem. Beta-bloker yok.",
+  "**Düşük EF:** verapamil ve diltiazem yok. Dekompanseyse beta-bloker de yok, kardiyoversiyon.",
+  "**Sporcu, sürücü, senkop:** ablasyon öne geçer."
+ ],
+ "sections": [
+  {
+   "key": "gebe",
+   "title": "Gebelik",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "Doz",
+      "ESC 2019"
+     ],
+     "rows": [
+      [
+       "**İnstabil: senkronize kardiyoversiyon**",
+       "Erişkinle aynı enerji. Fetal kalp hızını izle",
+       "I"
+      ],
+      [
+       "**Vagal manevra**",
+       "Modifiye Valsalva; 20. haftadan sonra sola yatık tut [T]",
+       "I"
+      ],
+      [
+       "**Adenozin**",
+       "6-12-18 mg. Başarı yaklaşık %90",
+       "I"
+      ],
+      [
+       "**Metoprolol IV**",
+       "2,5-5 mg, yavaş. Atenolol verme",
+       "IIa"
+      ],
+      [
+       "**Verapamil IV**",
+       "5 mg, yavaş; annede hipotansiyon plasentayı etkiler",
+       "ACC/AHA 2015: IIb"
+      ],
+      [
+       "**Digoksin**",
+       "Atriyal taşikardide hız kontrolü; WPW yoksa",
+       "IIa"
+      ],
+      [
+       "**Amiodaron**",
+       "Verme",
+       "III"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdsvtgebe"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Koruyucu ilaç:** belirtisi azsa verme, özellikle ilk trimesterde.",
+      "**Gerekliyse:** delta yoksa beta-1 seçici bloker, sonra verapamil (IIa). Delta varsa flekainid veya propafenon (IIa), kardiyoloji başlar.",
+      "**Gebelik planlayan SVT hastası** önce ablasyon olmalı (I).",
+      "**Çarpıntı + nefes darlığı:** PE, kardiyomiyopati, tirotoksikoz, anemi de ara."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdsvtgebe"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cocuk",
+   "title": "Çocuk ve bebek",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-cocuk.svg",
+     "title": "Çocuk: SVT mi, sinüs taşikardisi mi?",
+     "caption": "Üstte ayırıcı tanı, altta basamaklar.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "calc",
+     "id": "svt-cocuk",
+     "title": "Çocukta SVT: adenozin ve enerji",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 10,
+       "min": 2,
+       "max": 60,
+       "step": 0.5
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Adenozin 1. doz (0,1 mg/kg, en çok 6)",
+       "expr": "min(0.1*kg, 6)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Adenozin 2. doz (0,2 mg/kg, en çok 12)",
+       "expr": "min(0.2*kg, 12)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "ERC 2025 2. doz (0,3 mg/kg, en çok 12)",
+       "expr": "min(0.3*kg, 12)",
+       "unit": "mg",
+       "decimals": 2
+      },
+      {
+       "label": "Kardiyoversiyon ilk (1 J/kg)",
+       "expr": "kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "İkinci (2 J/kg)",
+       "expr": "2*kg",
+       "unit": "J",
+       "decimals": 0
+      },
+      {
+       "label": "En yüksek (4 J/kg)",
+       "expr": "4*kg",
+       "unit": "J",
+       "decimals": 0
+      }
+     ],
+     "note": "Adenozini büyük damardan ver, 5-10 mL SF ile hızla yıka [T]. Kardiyoversiyonda defibrilatörün verebildiği en yakın düşük değeri seç."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Kaynak",
+      "Adenozin 1. doz",
+      "2. doz"
+     ],
+     "rows": [
+      [
+       "Klasik",
+       "0,1 mg/kg (en çok 6 mg)",
+       "0,2 mg/kg (en çok 12 mg)"
+      ],
+      [
+       "ERC / RCUK 2025",
+       "0,1-0,2 mg/kg (en çok 6 mg)",
+       "0,3 mg/kg (en çok 12-18 mg)"
+      ],
+      [
+       "2026 meta-analizi",
+       "0,1 mg/kg: %38 dönüş",
+       "0,15-0,225 mg/kg: %47; 0,25-0,4 mg/kg: %59"
+      ]
+     ],
+     "refs": [
+      "rcuk25pls",
+      "pedade26"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Vagal:** bebekte yüze 10-15 saniye buz torbası [T], burnu kapatma. Büyük çocukta modifiye Valsalva: %53'e karşı standart %33.",
+      "**Bebekte kalp yetmezliği** sıktır, özellikle atak 48 saati geçtiyse. Dört ayın altında başvuranların %38'inde var.",
+      "**Mekanizma:** çoğunlukla AVRT (%73); bebekte %80'den fazla.",
+      "**Dönmeyen çocuk:** çocuk kardiyolojisini ara. Amiodaron ya da kardiyoversiyon onunla birlikte.",
+      "**Yatır:** senkop, kalp yetmezliği, durmayan taşikardi, WPW, ilk ataklı bebek [T]."
+     ],
+     "refs": [
+      "rcuk25pls",
+      "pedmvm25",
+      "utdsvtped"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "akciger",
+   "title": "Astım ve KOAH",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Aktif hışıltı veya ağır astım:** adenozinden kaçın. Verapamil 5-10 mg veya diltiazem 0,25 mg/kg.",
+      "**Kontrollü, hafif astım:** adenozin dikkatle verilebilir; salbutamol ve havayolu hazır olsun.",
+      "**Beta-bloker** aktif bronkospazmda yok.",
+      "**Salbutamol sonrası 130-140/dk** çoğunlukla sinüs taşikardisidir; P dalgasını ara."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kalp",
+   "title": "Kalp yetmezliği, nakil, ameliyatlı kalp",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Yap",
+      "Yapma"
+     ],
+     "rows": [
+      [
+       "**EF < %40, kompanse**",
+       "Valsalva, adenozin, dikkatle beta-bloker, kardiyoversiyon",
+       "Verapamil, diltiazem"
+      ],
+      [
+       "**Akut dekompanse KY**",
+       "Adenozin; olmazsa erken kardiyoversiyon",
+       "Verapamil, diltiazem, beta-bloker"
+      ],
+      [
+       "**Kalp nakli**",
+       "Önce vagal (etkisi zayıf olabilir [T]); adenozin 3 mg ile başla [T]; nakil merkezini ara",
+       "Tam doz adenozini ilk adımda"
+      ],
+      [
+       "**Doğumsal kalp cerrahisi**",
+       "Adenozin (I), instabilde kardiyoversiyon (I), merkez ile görüş",
+       "Gözlemle vakit kaybetme"
+      ],
+      [
+       "**Kalp pili, ICD**",
+       "Pedleri cihazdan uzağa koy, sonra cihaz kontrolü",
+       "-"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Taşikardi mi kalbi bozdu, kalp mi taşikardi yaptı?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Şüphelen:** EF düşük ve hız sürekli > 100/dk.",
+        "**Tipik:** genç hasta, EF çoğunlukla < %30, kapak ve koroner hastalığı yok.",
+        "**Ablasyon Sınıf I.** EF yaklaşık 3 ayda düzelir.",
+        "**Nüks ederse** EF daha hızlı düşer, izlemi sürdür [T]."
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Taşikardiyomiyopati"
+    }
+   ]
+  },
+  {
+   "key": "zehir",
+   "title": "İlaç ve madde",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kokain, amfetamin:** önce benzodiazepin. SVT sürerse adenozin, sonra diltiazem [T].",
+      "**Teofilin:** adenozin etkisiz kalabilir. Hipokalemiyi düzelt [T].",
+      "**Trisiklik, antihistaminik + geniş QRS:** SVT değil zehirlenme; sodyum bikarbonat [T]."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Uyarıcı maddelerle gelen hastada hız çoğu zaman sinüs kaynaklıdır. Ritmi adlandırmadan ilaç verme.",
+     "refs": [
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yasam",
+   "title": "Spor, sürücülük, seyahat",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Sporcu:** WPW'de yarışmadan önce EFÇ ve gerekirse ablasyon. Diğer SVT'lerde de ablasyon tercih edilir.",
+      "**Sürücü:** bayılma yoksa kullanabilir. Bayıldıysa nedeni tedavi edilene kadar kullanamaz. Ağır vasıta ve toplu taşımada kural daha sıkı, rapor gerekir.",
+      "**Yalnız yaşayan veya sık seyahat eden:** ablasyon eşiğini düşür [T]."
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Küçük çocuklar adenozine erişkinden daha az yanıt verir. 2026 meta-analizinde klasik 0,1 mg/kg dozu 10 çocuktan yalnız 4'ünü döndürdü; ERC 2025'in üst sınırı yükseltmesi bununla uyumlu."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Gebede şok güvenli, amiodaron değil.",
+      "Çocuk: 0,1 - 0,2 mg/kg, 1 J/kg.",
+      "Bebekte ≥ 220/dk sinüs değildir.",
+      "Hışıltı var: verapamil veya diltiazem.",
+      "Bebeğe IV verapamil yok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Gebede SVT'de vagal manevradan sonra ilk ilaç adenozindir.",
+      "Bebekte SVT'nin en sık mekanizması aksesuar yollu AVRT'dir.",
+      "Çocukta SVT için senkronize kardiyoversiyon 1 J/kg ile başlar."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Ağlayan bebekte hız 200/dk: sakinleştir, ateşi düşür, yeniden ölç. Sabit kalıyorsa SVT.",
+      "Bebekte buz torbası yüzü kaplar ama burnu ve ağzı kapatmaz; EKG kaydı açık olsun.",
+      "Gebede uterusu sola kaydır, kadın doğumu erkenden ara."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: 20 günlük bebek",
+     "text": "Özofagus atrezisi ameliyatı geçirmiş, sepsisten yeni çıkmış 20 günlük yenidoğan. Düzenli dar QRS'li taşikardi; uzun RP, alt derivasyonlarda ters P. Ventrikül işlevi iyi.",
+     "question": "Hangi ritim? Ne yapılır?",
+     "answer": "PJRT düşündürür. Adenozin taşikardiyi aniden bitirdi; idame için flekainid başlandı ve yaklaşık 9 ay boyunca sürekli atak görülmedi. Uzun RP'li taşikardiyi \"sepsise bağlı sinüs\" diye geçme. (Front Cardiovasc Med 2026, doi:10.3389/fcvm.2026.2030924)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: 28 haftalık gebe",
+     "text": "31 yaşında, 28 haftalık gebe, 40 dakikadır çarpıntı. Düzenli dar QRS 190/dk, KB 108/66. Delta öyküsü yok.",
+     "question": "Sıran ne?",
+     "answer": "Sola yatık konumda modifiye Valsalva. Olmazsa adenozin 6 mg, sonra 12 mg; doz azaltılmaz. Yanıt yoksa metoprolol 2,5-5 mg yavaş IV. Tansiyon düşerse senkronize kardiyoversiyon. Fetal kalp hızını izle, doğum sonrası ablasyon planla."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "aha15svt",
+   "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+   "authors": "Page RL, et al.",
+   "journal": "Circulation. 2016;133:e506-e574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000311"
+  },
+  {
+   "id": "rcuk25pls",
+   "title": "Paediatric advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "resus.org.uk",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/node/36439"
+  },
+  {
+   "id": "pedade26",
+   "title": "Adenosine Dose and Cardioversion in Pediatric SVT: systematic review and meta-analysis",
+   "authors": "Dos Santos, et al.",
+   "journal": "Pediatr Cardiol. 2026",
+   "year": 2026,
+   "type": "meta",
+   "license": "paid",
+   "url": "https://doi.org/10.1007/s00246-026-04281-5"
+  },
+  {
+   "id": "pedmvm25",
+   "title": "Modified versus standard Valsalva maneuvers in children with paroxysmal SVT: randomized trial",
+   "authors": "Magor, et al.",
+   "journal": "BMC Pediatr. 2025",
+   "year": 2025,
+   "type": "rct",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1186/s12887-025-06396-9"
+  },
+  {
+   "id": "vpjrt",
+   "title": "Neonatal permanent junctional reciprocating tachycardia following esophageal atresia repair (olgu)",
+   "authors": "Rivellino, et al.",
+   "journal": "Front Cardiovasc Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.3389/fcvm.2026.2030924"
+  },
+  {
+   "id": "utdsvtgebe",
+   "title": "UpToDate: Supraventricular arrhythmias during pregnancy",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=supraventricular%20arrhythmias%20during%20pregnancy"
+  },
+  {
+   "id": "utdsvtped",
+   "title": "UpToDate: Clinical features and diagnosis of supraventricular tachycardia in children",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=supraventricular%20tachycardia%20in%20children%20clinical%20features%20diagnosis"
+  },
+  {
+   "id": "utdavnrt",
+   "title": "UpToDate: Atrioventricular nodal reentrant tachycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrioventricular%20nodal%20reentrant%20tachycardia"
+  }
+ ]
+}

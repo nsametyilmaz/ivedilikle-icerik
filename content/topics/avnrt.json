@@ -1,0 +1,409 @@
+{
+ "id": "avnrt",
+ "title": "AVNRT",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2019 SVT + ACC/AHA/HRS 2015 SVT + AHA 2025",
+ "summary": [
+  "**En sık paroksismal SVT:** ataklı SVT'lerin yaklaşık üçte ikisi. Kadınlarda iki kattan sık.",
+  "**Devre AV düğümün içinde.** Kısa süreli AV blok atağı bitirir; adenozin bu yüzden çalışır.",
+  "**EKG:** düzenli dar QRS, P görünmez ya da V1'de yalancı r'.",
+  "**Öykü:** aniden başlar ve biter, boyunda vuru hissi, sonra bol idrar.",
+  "**Acil tedavi:** modifiye Valsalva → adenozin → verapamil veya diltiazem → kardiyoversiyon.",
+  "**Kalıcı çözüm ablasyon:** başarı %97, AV blok riski %1'in altında."
+ ],
+ "sections": [
+  {
+   "key": "nedir",
+   "title": "Nedir, nasıl tanınır?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-avnrt-devre.svg",
+     "title": "AVNRT devresi",
+     "caption": "Tipik AVNRT'de uyarı yavaş yoldan iner, hızlı yoldan döner. Atriyum ve ventrikül neredeyse aynı anda kasılır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Hız** çoğunlukla 140-180/dk, bazen daha yüksek.",
+      "**V1'de yalancı r', DII-III-aVF'de yalancı S, aVL'de çentik:** AVNRT için özgüllüğü yüksek (%91-100), duyarlılığı düşük. Yokluğu dışlatmaz.",
+      "**Boyunda vuru (kurbağa belirtisi):** atriyum kapalı triküspide karşı kasılır.",
+      "**Senkop** hastaların yaklaşık %16'sında; çoğu atağın başında."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "Yol",
+      "EKG"
+     ],
+     "rows": [
+      [
+       "**Tipik** (yavaş-hızlı, %80-90)",
+       "Yavaştan iner, hızlıdan döner",
+       "P, QRS içinde. RP ≤ 90 ms"
+      ],
+      [
+       "**Atipik**",
+       "Hızlıdan iner, yavaştan döner veya iki yavaş yol",
+       "Alt derivasyonlarda ters P. RP uzun olabilir; atriyal taşikardiye ve AVRT'ye benzer"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "acil",
+   "title": "Acil tedavi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Basamak",
+      "Doz",
+      "ESC / ACC-AHA"
+     ],
+     "rows": [
+      [
+       "**Modifiye Valsalva**",
+       "15 saniye ıkınma, yatır, bacakları kaldır",
+       "I / I"
+      ],
+      [
+       "**Adenozin**",
+       "6 - 12 - 18 mg hızlı IV. Atakların yaklaşık %86'sını bitirir",
+       "I / I"
+      ],
+      [
+       "**Verapamil**",
+       "5-10 mg, 2 dakikada",
+       "IIa / IIa"
+      ],
+      [
+       "**Diltiazem**",
+       "0,25 mg/kg, 2 dakikada; sonra 0,35 mg/kg",
+       "IIa / IIa"
+      ],
+      [
+       "**Esmolol, metoprolol**",
+       "500 mcg/kg yükleme / 2,5-5 mg, toplam 15 mg",
+       "IIa / IIa"
+      ],
+      [
+       "**Senkronize kardiyoversiyon**",
+       "İnstabilse hemen; stabilse ilaçlar başarısızsa",
+       "I / I"
+      ],
+      [
+       "**Amiodaron**",
+       "Son seçenek",
+       "- / IIb"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Uygulama ayrıntıları ve hesaplayıcılar** \"SVT: tanı ve acil tedavi\" konusunda."
+    },
+    {
+     "type": "fold",
+     "title": "Ağızdan tek doz (acil değil, seçilmiş hasta)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Diltiazem 120 mg + propranolol 80 mg:** bir çalışmada %94'e varan dönüş.",
+        "**Risk:** hipotansiyon, AV blok, senkop. Yaşlıda, sinüs veya AV düğüm hastalığında verme.",
+        "**İlk dozu gözetim altında dene,** sonra evde kullanıma izin ver [T].",
+        "ACC/AHA 2015 ağızdan beta-bloker, diltiazem veya verapamile Sınıf IIb verir."
+       ],
+       "refs": [
+        "esc19svt",
+        "aha15svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Diltiazem + propranolol"
+    }
+   ]
+  },
+  {
+   "key": "uzun",
+   "title": "Atak bitti: kime ne?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Hasta",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "**Acile başvuracak kadar belirtili**",
+       "Ablasyon için yönlendir"
+      ],
+      [
+       "**Sık atak veya Valsalva'ya yanıtsız**",
+       "Ablasyon (ESC Sınıf I)"
+      ],
+      [
+       "**Senkop, anjina, ağır nefes darlığı yapan atak**",
+       "Ablasyon"
+      ],
+      [
+       "**Seyrek, kısa, Valsalva'yla geçen**",
+       "İlaçsız izlem kabul edilir (IIa). Yarısı 13 yılda belirtisizleşmiş"
+      ],
+      [
+       "**Ablasyon istemiyor**",
+       "Diltiazem, verapamil (EF normalse) veya beta-bloker (IIa)"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Ablasyon ilaçtan üstün:** 61 hastalık çalışmada 5 yıl ataksız kalan %100'e karşı %25.",
+      "**Komplikasyon:** AV blok < %1. Nüks %1-4."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdavnrt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Ablasyon bekleyene reçete",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İlaç",
+        "Başlangıç",
+        "Verme"
+       ],
+       "rows": [
+        [
+         "Metoprolol",
+         "25-50 mg, günde 2 [T]",
+         "Astım, bradikardi"
+        ],
+        [
+         "Diltiazem uzun salımlı",
+         "120 mg/gün [T]",
+         "EF < %40"
+        ],
+        [
+         "Verapamil uzun salımlı",
+         "120-240 mg/gün [T]",
+         "EF < %40, beta-blokerle birlikte"
+        ]
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Önce sinüs EKG'sine bak.** Delta dalgası varsa bu ilaçları yazma."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Dozlar"
+    },
+    {
+     "type": "fold",
+     "title": "Etripamil: burundan verapamil akrabası",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Nasıl:** hasta evde 70 mg sıkar; 10 dakikada geçmezse bir 70 mg daha. 24 saatte en çok 140 mg.",
+        "**RAPID:** 30 dakikada dönüş %64, plaseboda %31.",
+        "**Kontrendike:** NYHA II-IV kalp yetmezliği, delta dalgası veya WPW, hasta sinüs, Mobitz 2 ve üstü blok.",
+        "**Otururken sıksın;** baş dönmesi ve senkop bildirildi.",
+        "FDA Aralık 2025'te onayladı. Türkiye'de ruhsatını doğrulayamadım."
+       ],
+       "refs": [
+        "rapid23",
+        "etripfda",
+        "utdavnrt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Evde tedavi"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Çift AV düğüm yolu sağlıklı insanların da bir kısmında vardır. Atak için bir de erken vuru gerekir; kahve, uykusuzluk ve stres bu kıvılcımı sağlar [T]."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "AVNRT bebekte nadirdir; 2 yaşın altında SVT görürsen önce AVRT düşün."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "V1'de yeni r' = P dalgası.",
+      "Boyunda vuru, sonra bol idrar.",
+      "Acile geldiyse ablasyonu konuş.",
+      "AV blok riski < %1."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Tipik AVNRT'de RP ≤ 90 ms; P dalgası QRS içinde kaybolur.",
+      "Tipik AVNRT: yavaş yoldan iner, hızlı yoldan çıkar.",
+      "Tekrarlayan belirtili AVNRT'de Sınıf I tedavi yavaş yol ablasyonudur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Atak EKG'si ile sinüs EKG'sini yan yana koy. Yalancı r' yalnız karşılaştırınca fark edilir.",
+      "Taburcu etmeden önce hastaya Valsalva'yı yaptır, 10 mL enjektörü eve ver.",
+      "Adenozinle dönüp dakikalar içinde yeniden başlıyorsa verapamil veya diltiazem ekle."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "42 yaşında kadın, üçüncü çarpıntı atağı, \"boynum atıyor\". Düzenli dar QRS 176/dk, V1'de küçük r'. KB 118/74. Modifiye Valsalva iki kez başarısız.",
+     "question": "Şimdi ne yaparsın, taburcu ederken ne söylersin?",
+     "answer": "Antekübital yoldan adenozin 6 mg + 20 mL SF, kayıt açık. Döndü; yeni EKG'de r' kayboldu, delta yok: AVNRT. Acile üçüncü gelişi, ablasyon için elektrofizyolojiye yönlendir. Modifiye Valsalva'yı öğret, 15 dakikada geçmezse veya bayılırsa gelsin [T]."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "aha15svt",
+   "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+   "authors": "Page RL, et al.",
+   "journal": "Circulation. 2016;133:e506-e574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000311"
+  },
+  {
+   "id": "rapid23",
+   "title": "Self-administered intranasal etripamil for conversion of PSVT (RAPID)",
+   "authors": "Stambler BS, et al.",
+   "journal": "Lancet. 2023;402:118-128",
+   "year": 2023,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00776-6"
+  },
+  {
+   "id": "etripfda",
+   "title": "CARDAMYST (etripamil) nasal spray: prospectus",
+   "authors": "FDA / DailyMed",
+   "journal": "dailymed.nlm.nih.gov",
+   "year": 2025,
+   "type": "label",
+   "license": "free-copyright",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a92170b9-4f93-4b83-b2cd-cb85c52821cd"
+  },
+  {
+   "id": "utdavnrt",
+   "title": "UpToDate: Atrioventricular nodal reentrant tachycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrioventricular%20nodal%20reentrant%20tachycardia"
+  },
+  {
+   "id": "utddar",
+   "title": "UpToDate: Narrow QRS complex tachycardias: Clinical manifestations, diagnosis, and evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=narrow%20QRS%20complex%20tachycardias%20diagnosis"
+  }
+ ]
+}

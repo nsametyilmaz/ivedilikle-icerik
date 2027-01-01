@@ -3,8 +3,8 @@
  "title": "Adenozin",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA 2025 taşikardi + ESC 2019 SVT",
@@ -30,8 +30,8 @@
      "rows": [
       [
        "Stabil dar QRS'li düzenli taşikardi (SVT)",
-       "6 mg hızlı IV, sonra 12 mg; gerekirse 12 mg (ESC: 18 mg) tekrar",
-       "0,1 mg/kg (en çok 6 mg), sonra 0,2 mg/kg (en çok 12 mg)"
+       "6 mg hızlı IV, sonra 12 mg; gerekirse 18 mg (ESC). AHA 2025 yalnız 6 ve 12 mg yazar",
+       "0,1 mg/kg (en çok 6 mg), sonra 0,2 mg/kg (en çok 12 mg). ERC 2025: ilk 0,1-0,2, ikinci 0,3 mg/kg (en çok 12-18 mg)"
       ],
       [
        "Düzenli monomorfik geniş QRS'li taşikardi (tanı/tedavi)",
@@ -40,8 +40,8 @@
       ],
       [
        "Santral venöz yol, kalp nakli, dipiridamol kullanan",
-       "3 mg ile başla",
-       "Doz azalt"
+       "3 mg ile başla [T]",
+       "Doz azalt [T]"
       ]
      ],
      "refs": [
@@ -136,7 +136,8 @@
      "items": [
       "Pre-eksite AF veya düzensiz geniş QRS'li taşikardi (VF'ye dönüşebilir).",
       "2-3. derece AV blok, hasta sinüs sendromu (pacemaker yoksa).",
-      "Ağır astım veya aktif bronkospazm (ESC kontrendikasyon sayar; KOAH'ta dikkat).",
+      "Ağır astım veya aktif bronkospazm: verapamil ya da diltiazem tercih et. Hafif astım ve KOAH'ta dikkatle.",
+      "Kalp nakli: UpToDate kontrendike sayar, ESC 2019 yeni veriye dayanarak kullanılabilir der.",
       "Polimorf geniş QRS'li taşikardi."
      ],
      "refs": [
@@ -177,8 +178,12 @@
      ],
      "rows": [
       [
-       "Teofilin, kafein",
+       "Teofilin",
        "Adenozin etkisi azalır; daha yüksek doz gerekebilir"
+      ],
+      [
+       "Kafein",
+       "Etkisi tartışmalı (ESC 2019)"
       ],
       [
        "Dipiridamol",

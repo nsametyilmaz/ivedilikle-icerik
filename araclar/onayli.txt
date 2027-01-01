@@ -79,3 +79,9 @@ af-hiz-kontrolu
 af-kardiyoversiyon-ritim
 af-antikoagulan
 atriyal-flutter
+# 1 Oca 2027: SVT (ESC SVT 2019, ACC/AHA/HRS 2015 + 9 UpToDate makalesi)
+svt
+avnrt
+avrt-wpw
+atriyal-tasikardi
+svt-ozel-durumlar

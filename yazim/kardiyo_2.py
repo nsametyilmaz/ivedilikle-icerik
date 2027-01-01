@@ -4,64 +4,6 @@ from kaynakca_kardiyo import *
 
 CH = "kardiyovaskuler"
 
-# ---------------------------------------------------------------- SVT
-konu("svt", "SVT", CH, "ESC 2019 SVT + ERC 2025",
- ["Düzenli dar QRS'li taşikardi: önce modifiye Valsalva.",
-  "Olmazsa adenozin 6 mg hızlı IV, gerekirse 12 mg, sonra 18 mg (ESC).",
-  "Adenozin sonrası: verapamil/diltiazem veya beta-bloker; instabilde senkronize kardiyoversiyon.",
-  "Adenozinin tanısal değeri: flutter veya atriyal taşikardide AV blok dalgaları ortaya çıkarır.",
-  "Ön uyarılma (WPW) ile birlikte düzensiz taşikardide adenozin verilmez."],
- [
-  B("tedavi", "Basamaklı tedavi", 3,
-    akis("Düzenli dar QRS'li taşikardi",
-         bas("Stabil SVT"),
-         adim("Modifiye Valsalva: oturur pozisyonda 15 sn 40 mmHg üfle (10 mL enjektörü it), hemen sırtüstü yatır ve bacakları 45° kaldır, 15 sn"),
-         karar("Sinüse döndü mü?", "EKG, gözlem", "Adenozin 6 mg hızlı IV + 20 mL SF ile it"),
-         karar("Sinüse döndü mü?", "Gözlem", "Adenozin 12 mg, gerekirse 18 mg"),
-         karar("Sinüse döndü mü?", "Gözlem", "Verapamil/diltiazem veya beta-bloker; instabilse senkronize kardiyoversiyon"),
-         son("Tekrarlayan ataklar: kardiyoloji, ablasyon"),
-         refs=["esc19svt", "erc25als"]),
-    tb(["İlaç", "Doz"],
-       ["Adenozin", "6 mg hızlı IV bolus (antekübital), 20 mL SF ile; sonra 12 mg; ESC: 18 mg'a kadar"],
-       ["Adenozin (santral kateter, kalp nakli, dipiridamol/karbamazepin)", "3 mg ile başla"],
-       ["Verapamil", "5-10 mg (0,075-0,15 mg/kg) IV 2 dk'da"],
-       ["Diltiazem", "0,25 mg/kg IV 2 dk'da"],
-       ["Metoprolol", "2,5-15 mg IV, 2,5-5 mg'lık dozlarla"],
-       ["Senkronize kardiyoversiyon", "ERC: 70-120 J ile başla, gerekirse artır [T]"],
-       refs=["esc19svt", "rcuk25als"]),
-    uyari("Adenozin sırasında defibrilatör hazır olsun; nadiren AF ve WPW'de çok hızlı ventrikül yanıtı veya bronkospazm yapabilir. Ağır astımda dikkatli kullan.")),
-  B("ayirici", "Ayırıcı tanı", 2,
-    li("**AVNRT:** en sık; P dalgası QRS içinde veya hemen sonrasında (V1'de psödo-r').",
-       "**AVRT (ortodromik):** P dalgası QRS'den sonra, RP > 70 ms; sinüs ritminde delta dalgası olabilir.",
-       "**Atriyal flutter 2:1:** hız sabit 150/dk; adenozin flutter dalgalarını gösterir.",
-       "**Atriyal taşikardi:** P dalgası QRS'den önce; adenozinle sonlanmayabilir.",
-       refs=["esc19svt"])),
-  enteresan(
-    "REVERT çalışmasında (Lancet 2015) Valsalva sonrası hastayı yatırıp bacaklarını kaldırmak, standart Valsalva'ya göre sinüse dönüşü %17'den %43'e çıkardı.",
-    "Adenozinin yarı ömrü 10 saniyeden kısadır. Hastaya önceden 'birkaç saniye göğsünüzde baskı ve ölüm hissi olabilir' demek, işlem sonrası paniği azaltır.",
-    "Kafein ve teofilin adenozin reseptörlerini bloke ettiğinden daha yüksek doz gerekebilir."),
-  hatirlatma(
-    "Valsalva + bacak kaldırma.",
-    "Adenozin 6 → 12 → (18) mg, hızlı ve ardından SF.",
-    "Santral yol ve kalp nakli: 3 mg.",
-    "Instabil = senkronize kardiyoversiyon."),
-  sinav(
-    "Adenozin karotis masajından ve verapamilden önce gelir (Valsalva hariç).",
-    "WPW'de ortodromik AVRT dar QRS'lidir ve adenozin güvenlidir; düzensiz geniş QRS (AF + WPW) ise adenozin kontrendikedir.",
-    "Karotis masajı karotis üfürümü veya son 3 ayda inme/TİA'da yapılmaz."),
-  pratik(
-    "Adenozini antekübital veya daha proksimal damardan, üç yollu musluk ile 20 mL SF'yi aynı anda iterek ver.",
-    "Adenozin verirken EKG kaydı aç: sonlanma anı ya da ortaya çıkan flutter dalgaları tanıyı belirler.",
-    "Sinüse dönünce 12 derivasyonlu EKG çek; delta dalgası arıyorsun."),
-  vakalar(
-    vaka("Kurgu vaka", "24 yaşında kadın, 1 saattir çarpıntı, nabız 190/dk düzenli, dar QRS, KB 115/70.",
-         "İlk adımın ne?",
-         "Modifiye Valsalva (oturur pozisyonda 15 sn ıkınma, sonra sırtüstü ve bacaklar 45° yukarı). Başarısızsa adenozin 6 mg hızlı IV, sonra 12 mg.")),
- ],
- [ESC_SVT, ERC_ALS, RCUK_ALS,
-  K("revert", "Postural modification to the standard Valsalva manoeuvre for emergency treatment of SVT (REVERT)", "Appelboam A, et al.", "Lancet. 2015;386:1747-1753", 2015, "rct", "paid", "https://pubmed.ncbi.nlm.nih.gov/26314489/"),
-  UTD("Atrioventricular nodal reentrant tachycardia", "supraventricular tachycardia acute management")])
-
 # ---------------------------------------------------------------- VT ve geniş QRS
 konu("vt-ve-genis-qrs-tasikardi", "VT ve geniş QRS'li taşikardi", CH, "ESC 2022 VA + ERC 2025",
  ["Geniş QRS'li taşikardi aksi kanıtlanana kadar VT'dir; özellikle yapısal kalp hastalığı ve MI öyküsü varsa.",

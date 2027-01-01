@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "contentVersion": 71,
+ "contentVersion": 72,
  "updatedAt": "2027-01-01",
  "chapters": [
   {
@@ -813,14 +813,63 @@
   },
   {
    "id": "svt",
-   "title": "SVT",
+   "title": "SVT: tanı ve acil tedavi",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2027-01-01",
+   "minutes": 31,
+   "summary": "**İlk soru:** hasta instabil mi? Evetse senkronize kardiyoversiyon, bekleme.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "avnrt",
+   "title": "AVNRT",
    "chapter": "kardiyovaskuler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Düzenli dar QRS'li taşikardi: önce modifiye Valsalva.",
-   "kind": "topic"
+   "updatedAt": "2027-01-01",
+   "minutes": 17,
+   "summary": "**En sık paroksismal SVT:** ataklı SVT'lerin yaklaşık üçte ikisi. Kadınlarda iki kattan sık.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "avrt-wpw",
+   "title": "AVRT ve WPW",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 24,
+   "summary": "**Aksesuar yol** atriyum ile ventrikülü AV düğüm dışından bağlar. Delta dalgası görünürse ön uyarılma, atak da varsa WPW sendromu.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "atriyal-tasikardi",
+   "title": "Atriyal taşikardiler",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 24,
+   "summary": "**Odak atriyumda.** AV düğüm devrenin parçası değil; adenozin çoğu zaman yalnız blok yapar, ritmi bitirmez.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "svt-ozel-durumlar",
+   "title": "SVT: gebe, çocuk ve zor hastalar",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-01",
+   "minutes": 21,
+   "summary": "**Gebe:** sıra aynı. Modifiye Valsalva, adenozin (doz azaltılmaz), metoprolol. İnstabilse her trimesterde kardiyoversiyon.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "vt-ve-genis-qrs-tasikardi",
@@ -4043,7 +4092,7 @@
    "title": "Kardiyoversiyon",
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
-   "version": 2,
+   "version": 3,
    "updatedAt": "2027-01-01",
    "minutes": 11,
    "summary": "Senkronize kardiyoversiyon: nabızlı ve instabil taşiaritmide (hipotansiyon, şok, iskemi, akut KY, bilinç bozukluğu) acil.",
@@ -4386,8 +4435,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-01",
    "minutes": 17,
    "summary": "AV düğümde geçici blok: AV düğüm bağımlı reentran SVT'yi sonlandırır, atriyal flutter ve taşikardilerde tanıya yardım eder."
   },
@@ -5308,6 +5357,55 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2027-01-01-ilac-adenozin-v2",
+   "date": "2027-01-01",
+   "topicId": "ilac-adenozin",
+   "title": "Adenozin güncellendi",
+   "note": "ESC 2019, AHA 2025 ve ERC 2025 dozlarıyla karşılaştırıldı; astım, kalp nakli ve kafein notları düzeltildi."
+  },
+  {
+   "id": "2027-01-01-kardiyoversiyon-v3",
+   "date": "2027-01-01",
+   "topicId": "kardiyoversiyon",
+   "title": "Kardiyoversiyon güncellendi",
+   "note": "SVT enerjisi ERC 2025 ve AHA 2025'e göre düzeltildi."
+  },
+  {
+   "id": "2027-01-01-svt-ozel-durumlar-v1",
+   "date": "2027-01-01",
+   "topicId": "svt-ozel-durumlar",
+   "title": "SVT: gebe, çocuk ve zor hastalar",
+   "note": "Yeni konu: gebelik, çocuk dozları ve hesaplayıcı, astım, kalp yetmezliği, nakil, sürücülük."
+  },
+  {
+   "id": "2027-01-01-atriyal-tasikardi-v1",
+   "date": "2027-01-01",
+   "topicId": "atriyal-tasikardi",
+   "title": "Atriyal taşikardiler",
+   "note": "Yeni konu: fokal ve multifokal atriyal taşikardi, bloklu AT ve digoksin, makroreentran AT, IST, POTS."
+  },
+  {
+   "id": "2027-01-01-avrt-wpw-v1",
+   "date": "2027-01-01",
+   "topicId": "avrt-wpw",
+   "title": "AVRT ve WPW",
+   "note": "Yeni konu: aksesuar yollar, ortodromik ve antidromik AVRT, WPW + AF, belirtisiz delta dalgası."
+  },
+  {
+   "id": "2027-01-01-avnrt-v1",
+   "date": "2027-01-01",
+   "topicId": "avnrt",
+   "title": "AVNRT",
+   "note": "Yeni konu: AVNRT mekanizması, EKG ipuçları, dozlar, ablasyon ve etripamil."
+  },
+  {
+   "id": "2027-01-01-svt-v2",
+   "date": "2027-01-01",
+   "topicId": "svt",
+   "title": "SVT: tanı ve acil tedavi",
+   "note": "SVT baştan yazıldı: ESC 2019, ACC/AHA/HRS 2015 ve AHA 2025 esas alındı; 8 yeni şema, doz hesaplayıcıları eklendi."
+  },
   {
    "id": "2027-01-01-atriyal-flutter-v1",
    "date": "2027-01-01",

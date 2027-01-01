@@ -1,0 +1,559 @@
+{
+ "id": "avrt-wpw",
+ "title": "AVRT ve WPW",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2019 SVT + ACC/AHA/HRS 2015 SVT + AHA 2025",
+ "summary": [
+  "**Aksesuar yol** atriyum ile ventrikülü AV düğüm dışından bağlar. Delta dalgası görünürse ön uyarılma, atak da varsa WPW sendromu.",
+  "**Ortodromik AVRT (> %90):** dar, düzenli. SVT gibi tedavi et; adenozin verilebilir.",
+  "**Antidromik AVRT:** geniş, düzenli. VT'den ayıramazsın; kardiyoversiyon ya da prokainamid.",
+  "**WPW + AF:** düzensiz, çok hızlı, geniş. Adenozin, beta-bloker, verapamil, diltiazem, digoksin ve IV amiodaron yasak.",
+  "**Her belirtili WPW'de ablasyon** ilk seçenek (Sınıf I): başarı %92.",
+  "**Belirtisiz delta dalgası da kardiyolojiye gider.** İlk bulgu ani ölüm olabilir."
+ ],
+ "sections": [
+  {
+   "key": "ekg",
+   "title": "İstirahat EKG'si",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-wpw-ekg.svg",
+     "title": "WPW: istirahat EKG'si",
+     "caption": "Üç bulgu: PR ≤ 120 ms, delta dalgası, geniş QRS.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Terim",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "**Ön uyarılma (WPW paterni)**",
+       "Delta var, atak yok. Toplumda %0,15-0,25"
+      ],
+      [
+       "**WPW sendromu**",
+       "Delta + taşiaritmi"
+      ],
+      [
+       "**Gizli (concealed) yol**",
+       "Yalnız geriye iletir. Sinüs EKG'si normal, AVRT yapar, hızlı AF iletimi yapmaz"
+      ],
+      [
+       "**Örtük (latent) yol**",
+       "İleri iletir ama delta zor görünür; adenozin ortaya çıkarabilir"
+      ]
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**Alt derivasyonda negatif delta** eski inferior MI'a benzer (yalancı Q).",
+      "**Delta aralıklı olabilir.** Tek normal EKG dışlatmaz.",
+      "**ST-T değişikliği** ön uyarılmanın kendisindendir; iskemi yorumunu güçleştirir."
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "avrt",
+   "title": "AVRT: iki yön, iki tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-avrt-devre.svg",
+     "title": "Ortodromik ve antidromik AVRT",
+     "caption": "QRS'nin genişliğini uyarının ventriküle hangi yoldan indiği belirler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Ortodromik",
+      "Antidromik"
+     ],
+     "rows": [
+      [
+       "**EKG**",
+       "Dar, düzenli, 150-220/dk veya üstü. P ST üzerinde",
+       "Geniş (tam ön uyarılmış), düzenli"
+      ],
+      [
+       "**İlk adım**",
+       "Modifiye Valsalva (I), adenozin 6-12-18 mg (I)",
+       "İnstabilse kardiyoversiyon (I). Tanı kesin ve ritim düzenliyse önce vagal manevra ve adenozin denenebilir"
+      ],
+      [
+       "**Sonra**",
+       "Verapamil, diltiazem (IIa), beta-bloker (IIa)",
+       "Prokainamid, ibutilid, flekainid, propafenon veya kardiyoversiyon (IIa)"
+      ],
+      [
+       "**Dirençli**",
+       "Kardiyoversiyon (I)",
+       "Amiodaron (IIb)"
+      ],
+      [
+       "**Verme**",
+       "Ritim düzensizleşirse AV düğüm blokeri",
+       "Verapamil, diltiazem, beta-bloker"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Delta dalgası bilinen hastada ortodromik AVRT:** ACC/AHA 2015 verapamil, diltiazem ve beta-blokeri IIb'ye indirir, çünkü ritim AF'ye dönerse tehlikelidir. ESC bu ayrımı acilde yapmaz.",
+      "**Adenozin AF başlatabilir.** Bu hastada defibrilatör pedi takılmadan verme."
+     ],
+     "refs": [
+      "aha15svt",
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Prokainamid ve ibutilid dozları",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İlaç",
+        "Doz",
+        "Verme"
+       ],
+       "rows": [
+        [
+         "**Prokainamid**",
+         "20-50 mg/dk IV; en çok 17 mg/kg. QRS %50 genişler veya tansiyon düşerse dur",
+         "Uzun QT, kalp yetmezliği. Türkiye'de bulunmayabilir [T]"
+        ],
+        [
+         "**İbutilid**",
+         "≥ 60 kg: 1 mg, 10 dakikada. < 60 kg: 0,01 mg/kg",
+         "QTc ≥ 440 ms, düşük K veya Mg"
+        ]
+       ],
+       "refs": [
+        "aha25als",
+        "aha15svt"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**İkisi de yoksa** senkronize kardiyoversiyon hem en hızlı hem en güvenli yoldur."
+      },
+      {
+       "type": "calc",
+       "id": "prokainamid-wpw",
+       "title": "Prokainamid sınırları",
+       "mode": "formula",
+       "inputs": [
+        {
+         "id": "kg",
+         "label": "Ağırlık",
+         "unit": "kg",
+         "default": 70,
+         "min": 30,
+         "max": 200,
+         "step": 1
+        },
+        {
+         "id": "hiz",
+         "label": "Veriş hızı",
+         "unit": "mg/dk",
+         "default": 30,
+         "min": 20,
+         "max": 50,
+         "step": 5
+        }
+       ],
+       "outputs": [
+        {
+         "label": "En yüksek toplam doz (17 mg/kg)",
+         "expr": "17*kg",
+         "unit": "mg",
+         "decimals": 0
+        },
+        {
+         "label": "Bu hızla süre",
+         "expr": "17*kg/hiz",
+         "unit": "dk",
+         "decimals": 0
+        }
+       ],
+       "note": "Ritim dönerse, QRS %50 genişlerse veya hipotansiyon gelişirse daha önce dur."
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Hız, üst sınır, ne zaman dur"
+    }
+   ]
+  },
+  {
+   "key": "waf",
+   "title": "WPW + AF: düğümü kapatma",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/af-wpw.svg",
+     "title": "Neden AV düğüm blokeri yok?",
+     "caption": "AV düğüm kapanınca bütün uyarılar aksesuar yoldan geçer ve VF gelişebilir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Seçenek",
+      "ESC 2019",
+      "Not"
+     ],
+     "rows": [
+      [
+       "**Senkronize kardiyoversiyon**",
+       "I (instabil ve ilaçlar başarısız)",
+       "≥ 200 J ile başla; stabilde de ilk seçim olabilir"
+      ],
+      [
+       "**İbutilid, prokainamid**",
+       "IIa",
+       "ACC/AHA 2015: I"
+      ],
+      [
+       "**Flekainid, propafenon**",
+       "IIb",
+       "Yapısal kalp hastalığında verme"
+      ],
+      [
+       "**IV amiodaron**",
+       "III",
+       "Eskiden seçenekti, artık zararlı"
+      ],
+      [
+       "**Adenozin, beta-bloker, verapamil, diltiazem, digoksin**",
+       "Verme",
+       "VF riski"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "title": "Kim ani ölüm riskinde?",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Yüksek risk bulgusu",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "**AF sırasında en kısa ön uyarılmış RR ≤ 250 ms**",
+       "Yol çok hızlı iletiyor. Ablasyon (I)"
+      ],
+      [
+       "**Yolun refrakter periyodu ≤ 250 ms (EFÇ)**",
+       "Aynı"
+      ],
+      [
+       "**Birden çok aksesuar yol**",
+       "Ablasyon (I)"
+      ],
+      [
+       "**EFÇ'de AVRT uyarılması**",
+       "Ablasyon (I)"
+      ],
+      [
+       "**Senkop, arrest, WPW + AF öyküsü**",
+       "Yatır, elektrofizyolojiyi ara"
+      ]
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Belirtisiz ön uyarılma:** beş kişiden biri yaşamı boyunca aritmi geçirir. VF veya arrest yaklaşık 1000 kişi-yılda 2,4.",
+      "**EFÇ:** yarışmacı sporcu ve riskli meslekte (pilot, sürücü) Sınıf I; diğerlerinde IIa.",
+      "**Eforda delta aniden kayboluyorsa** yol yavaştır, risk düşüktür. Yavaşça silikleşmesi aynı güvenceyi vermez [T]."
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Tesadüfen delta gördüm, hasta başka şikâyetle geldi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Çarpıntı, senkop, ailede ani ölüm sor.",
+        "Öykü temizse taburcu et, kardiyolojiye yazılı yönlendir, EKG'nin kopyasını ver.",
+        "Verapamil, diltiazem, beta-bloker, digoksin başlama.",
+        "Kardiyoloji görene kadar yarışmalı spordan uzak dursun [T]."
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sor, yönlendir, kopya ver"
+    }
+   ]
+  },
+  {
+   "key": "uzun",
+   "title": "Kalıcı tedavi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Ablasyon (Sınıf I):** başarı %92, nüks %8, ciddi komplikasyon %1,5.",
+      "**İlaç, yalnız delta yoksa:** beta-bloker, diltiazem veya verapamil (IIa).",
+      "**Delta varsa ve ablasyon olmuyorsa:** flekainid veya propafenon (IIb), kardiyoloji başlar."
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "PJRT: hiç durmayan uzun RP'li taşikardi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Kim:** çoğunlukla bebek ve çocuk. Yavaş ileten gizli yol.",
+        "**EKG:** uzun RP, DII-III-aVF'de derin ters P.",
+        "**Önemi:** saatlerce, günlerce sürer; kalp yetmezliği yapar. \"Dirençli sinüs taşikardisi\" ya da \"kardiyomiyopati\" sanılır.",
+        "**Çözüm:** ablasyon."
+       ],
+       "refs": [
+        "esc19svt",
+        "vpjrt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Çocukta kalp yetmezliği nedeni"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Ön uyarılmada QRS bir füzyondur: aynı vuruda ventrikülün bir kısmı aksesuar yoldan, kalanı AV düğümden uyarılır. AV düğüm yavaşladıkça delta büyür; bu yüzden vagal manevra ve adenozin deltayı belirginleştirir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Dar + düzenli: adenozin olur. Geniş + düzensiz: şok.",
+      "WPW + AF'de IV amiodaron da yasak.",
+      "AV blok varsa AVRT değildir.",
+      "Delta gördün: reçeteden AV blokerleri çıkar.",
+      "RR ≤ 250 ms tehlikelidir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Ortodromik AVRT: AV düğümden iner, aksesuar yoldan döner, QRS dardır.",
+      "WPW + AF'de ESC 2019 IV amiodaronu Sınıf III yapar.",
+      "Gizli aksesuar yolda istirahat EKG'si normaldir; ön uyarılmış AF gelişmez.",
+      "WPW'de ani ölüm mekanizması: AF → aksesuar yoldan çok hızlı iletim → VF."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "SVT döner dönmez 12 derivasyonlu EKG çek; delta bazen yalnız ilk dakikalarda belirgindir.",
+      "WPW + AF şeridinde en kısa RR'yi ölç: 6 küçük kareden (240 ms) kısaysa raporuna yaz.",
+      "Genç hastada \"eski inferior MI\" yazan EKG'de PR'ye bak."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: EKG'si neredeyse normal arrest",
+     "text": "35 yaşında eski sporcu, uykuda tanıklı arrest, VF. Dördüncü şokla döndü. Koroner anjiyografi, eko, MR normal; ajmalin testi negatif. EKG'de PR normal, V3'te hafif eğik başlangıç.",
+     "question": "Atlanan ne olabilir?",
+     "answer": "18 mg adenozin verilince sol yan duvarda örtük aksesuar yol ortaya çıktı. EFÇ'de AF sırasında en kısa ön uyarılmış RR 196 ms'ydi ve hasta çöktü. Ablasyon yapıldı, ICD gerekmedi. Normal PR, aksesuar yolu dışlatmaz. (Eur Heart J Case Rep 2025, doi:10.1093/ehjcr/ytaf451)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: aynı hasta, iki EKG",
+     "text": "22 yaşında, WPW tanılı. İlk EKG: dar, düzenli 200/dk, KB 110/70. Adenozin 6 mg sonrası: geniş, düzensiz, yer yer 280/dk, KB 75/40.",
+     "question": "Ne oldu, ne yaparsın?",
+     "answer": "Ortodromik AVRT bitti ama adenozin AF başlattı; AF aksesuar yoldan iletiliyor. Hemen senkronize kardiyoversiyon (200 J). Amiodaron, diltiazem, beta-bloker verme. Yatır, ablasyon planla."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "ESC 2019",
+     "old": "Ön uyarılmış AF'de IV amiodaron seçenekti.",
+     "new": "IV amiodaron Sınıf III (zararlı) oldu.",
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "ESC 2019",
+     "old": "2003 kılavuzunda belirtisiz ön uyarılma için bu öneri yoktu.",
+     "new": "EFÇ ile risk değerlendirmesi IIa; yüksek riskli bulguda ablasyon Sınıf I.",
+     "refs": [
+      "esc19svt"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "aha15svt",
+   "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+   "authors": "Page RL, et al.",
+   "journal": "Circulation. 2016;133:e506-e574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000311"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "vlatent",
+   "title": "Accessory pathway unmasked by adenosine in a patient with unexplained cardiac arrest (olgu)",
+   "authors": "Taddeucci S, et al.",
+   "journal": "Eur Heart J Case Rep. 2025",
+   "year": 2025,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1093/ehjcr/ytaf451"
+  },
+  {
+   "id": "vpjrt",
+   "title": "Neonatal permanent junctional reciprocating tachycardia following esophageal atresia repair (olgu)",
+   "authors": "Rivellino, et al.",
+   "journal": "Front Cardiovasc Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.3389/fcvm.2026.2030924"
+  },
+  {
+   "id": "utdtasi",
+   "title": "UpToDate: Overview of the acute management of tachyarrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=overview%20of%20the%20acute%20management%20of%20tachyarrhythmias"
+  },
+  {
+   "id": "utddar",
+   "title": "UpToDate: Narrow QRS complex tachycardias: Clinical manifestations, diagnosis, and evaluation",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=narrow%20QRS%20complex%20tachycardias%20diagnosis"
+  }
+ ]
+}

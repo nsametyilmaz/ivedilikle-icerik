@@ -2,7 +2,7 @@
  "id": "kardiyoversiyon",
  "title": "Kardiyoversiyon",
  "chapter": "analjezi-sedasyon-girisimler",
- "version": 2,
+ "version": 3,
  "updatedAt": "2027-01-01",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
@@ -40,8 +40,8 @@
       ],
       [
        "SVT",
-       "50-100 J [T]",
-       ""
+       "70-120 J (ERC 2025) veya 50-100 J",
+       "AHA 2025: cihazın önerdiği; bilinmiyorsa en yüksek. Pratikte 100 J"
       ],
       [
        "Monomorfik VT (nabızlı)",

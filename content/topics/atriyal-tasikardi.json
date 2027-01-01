@@ -1,0 +1,515 @@
+{
+ "id": "atriyal-tasikardi",
+ "title": "Atriyal taşikardiler",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-01",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2019 SVT + ACC/AHA/HRS 2015 SVT + AHA 2025",
+ "summary": [
+  "**Odak atriyumda.** AV düğüm devrenin parçası değil; adenozin çoğu zaman yalnız blok yapar, ritmi bitirmez.",
+  "**Fokal atriyal taşikardi:** tek tip, sinüsten farklı P. Beta-bloker, diltiazem veya verapamil.",
+  "**Multifokal atriyal taşikardi:** en az 3 farklı P, düzensiz. Akciğeri, potasyumu, magnezyumu düzelt; şoklama.",
+  "**Digoksin alan hastada atriyal taşikardi + AV blok** zehirlenmedir, aksi kanıtlanana kadar.",
+  "**Günlerce süren atriyal taşikardi** kalp yetmezliği yapar ve ablasyonla düzelir.",
+  "**Sinüs taşikardisi aritmi değildir.** Nedeni bul, hızı ilaçla bastırma."
+ ],
+ "sections": [
+  {
+   "key": "tani",
+   "title": "Hangisi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/svt-atriyal.svg",
+     "title": "Atriyal taşikardiler yan yana",
+     "caption": "P dalgasının biçimi ve düzeni tanıyı koyar.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "P dalgası",
+      "Ritim",
+      "Adenozinle"
+     ],
+     "rows": [
+      [
+       "**Fokal AT**",
+       "Tek tip, sinüsten farklı",
+       "Düzenli, 110-250/dk",
+       "Blok; bazıları sonlanır"
+      ],
+      [
+       "**Multifokal AT**",
+       "≥ 3 biçim, arada düz çizgi",
+       "Düzensiz, > 100/dk",
+       "Yararı yok"
+      ],
+      [
+       "**Flutter, makroreentran AT**",
+       "Sürekli dalga",
+       "Düzenli veya kümeli",
+       "Dalgalar ortaya çıkar"
+      ],
+      [
+       "**Sinüs taşikardisi**",
+       "Normal (DII +, aVR -)",
+       "Düzenli, yavaş değişir",
+       "Kısa yavaşlar, geri döner"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "utdfat"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fokal",
+   "title": "Fokal atriyal taşikardi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Acil seçenek",
+      "Doz",
+      "ESC / ACC-AHA"
+     ],
+     "rows": [
+      [
+       "**İnstabil: senkronize kardiyoversiyon**",
+       "100 J ile başla [T]",
+       "I / I"
+      ],
+      [
+       "**Adenozin**",
+       "6-12-18 mg. Tanı koydurur, bazen bitirir",
+       "IIa / IIa"
+      ],
+      [
+       "**Beta-bloker IV**",
+       "Esmolol 500 mcg/kg, sonra 50-300 mcg/kg/dk; metoprolol 2,5-5 mg",
+       "IIa / I"
+      ],
+      [
+       "**Diltiazem, verapamil IV**",
+       "0,25 mg/kg / 5-10 mg, 2 dakikada",
+       "IIa / I"
+      ],
+      [
+       "**Amiodaron IV**",
+       "150 mg, 10 dakikada [T]. Tansiyon sınırda veya EF düşükse öne geçer",
+       "IIb / IIb"
+      ],
+      [
+       "**İbutilid, flekainid, propafenon**",
+       "Kardiyolojiyle",
+       "IIb"
+      ],
+      [
+       "**Stabil, ilaçlar başarısız: kardiyoversiyon**",
+       "Otomatik odakta hemen tekrarlar",
+       "I / -"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdfat"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Tetikleyici ara:** düşük potasyum, hipoksi, bronkodilatör, teofilin, uyarıcı madde, enfeksiyon.",
+      "**Isınma ve soğuma** otomatik odağı düşündürür; kardiyoversiyon kalıcı olmaz.",
+      "**Antikoagülan gerekmez** (AF veya flutter yoksa).",
+      "**Kalıcı tedavi:** tekrarlayan veya durmayan olguda ablasyon (I); başarı %85, nüks %20."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdfat"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "P dalgası odağın yerini söyler",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Bulgu",
+        "Odak"
+       ],
+       "rows": [
+        [
+         "V1'de negatif P",
+         "Sağ atriyum"
+        ],
+        [
+         "V1'de pozitif P",
+         "Sol atriyum, pulmoner venler"
+        ],
+        [
+         "DII-III-aVF'de negatif",
+         "Atriyumun alt kısmı [T]"
+        ]
+       ],
+       "refs": [
+        "esc19svt",
+        "utdfat"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "V1 ve alt derivasyonlar"
+    }
+   ]
+  },
+  {
+   "key": "digoksin",
+   "title": "Atriyal taşikardi + AV blok",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Digoksin kullanan hastada yeni atriyal taşikardi ve AV blok: digoksin zehirlenmesi düşün. Diltiazem, verapamil ve beta-bloker bloğu derinleştirir.",
+     "refs": [
+      "utdfat"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Digoksini kes, düzey, potasyum, magnezyum ve kreatinin iste.",
+      "Potasyumu düzelt. Ağır blokta potasyumu dikkatli ver [T].",
+      "İnstabilse veya ağır aritmi varsa digoksin antikoru.",
+      "**Kardiyoversiyondan kaçın.** Başka çare kalmadıysa en düşük enerji."
+     ],
+     "ordered": true,
+     "refs": [
+      "utdfat",
+      "utdkv"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mat",
+   "title": "Multifokal atriyal taşikardi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Ritmi değil hastayı tedavi et: oksijen, KOAH alevlenmesi, sepsis, potasyum ve magnezyum (Sınıf I).",
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Hız hâlâ sorunsa",
+      "Doz",
+      "Ne zaman?"
+     ],
+     "rows": [
+      [
+       "**Magnezyum sülfat**",
+       "2 g IV, 10-20 dakikada [T]",
+       "Düzey normal olsa da yararlı olabilir"
+      ],
+      [
+       "**Metoprolol** (IIa)",
+       "2,5-5 mg IV",
+       "Kalp yetmezliği ve bronkospazm yoksa ilk seçim"
+      ],
+      [
+       "**Verapamil, diltiazem** (IIa)",
+       "5-10 mg / 0,25 mg/kg, 2 dakikada",
+       "Ağır bronkospazm varsa; EF normal olmalı"
+      ]
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdtasi"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Kardiyoversiyon ve antiaritmik** genellikle işe yaramaz.",
+      "**AF ile karışır.** AF tanısı ömür boyu antikoagülan getirir; 12 derivasyonda P'leri say.",
+      "**Teofilin** alıyorsa düzey iste, kes."
+     ],
+     "refs": [
+      "esc19svt",
+      "utdtasi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "makro",
+   "title": "Ameliyatlı kalp: makroreentran atriyal taşikardi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Kim:** doğumsal kalp cerrahisi, AF ablasyonu veya kapak cerrahisi geçirmiş hasta.",
+      "**Tehlike:** 1:1 iletim ve hızlı çöküş. Fontan, Mustard, Senning hastasında 150/dk bile tehlikelidir [T].",
+      "**İnstabil:** senkronize kardiyoversiyon (I).",
+      "**Stabil:** vagal manevra, adenozin, sonra AV düğüm blokeri. Erkenden doğumsal kalp merkezini ara.",
+      "**Antikoagülan** flutter gibi değerlendirilir."
+     ],
+     "refs": [
+      "esc19svt",
+      "aha15svt",
+      "utdiart"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinus",
+   "title": "Sinüs taşikardisi, IST, POTS",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Nedeni ara (Sınıf I):** ateş, hipovolemi, kanama, ağrı, hipoksi, PE, anemi, tirotoksikoz, kalp yetmezliği, ilaç ve madde, yoksunluk.",
+      "**Kardiyoversiyon yapma.** Kompanse eden hızı beta-blokerle kesme.",
+      "**Tahmini üst hız** 220 - yaş. Bunun üzerindeyse sinüs olduğundan şüphelen [T]."
+     ],
+     "refs": [
+      "esc19svt"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Uygunsuz sinüs taşikardisi (IST)",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Dinlenirken > 100/dk, günlük ortalama > 90/dk, başka neden yok. Genç kadında sık.",
+        "**Tedavi:** ivabradin tek başına veya beta-blokerle (IIa), beta-bloker (IIa). Kardiyoloji başlar.",
+        "İvabradini gebede ve diltiazem, verapamil, klaritromisin gibi CYP3A4 baskılayıcılarla verme."
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İvabradin, beta-bloker"
+    },
+    {
+     "type": "fold",
+     "title": "POTS",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Tanı:** ayağa kalkınca hız ≥ 30/dk artar (12-19 yaşta ≥ 40), tansiyon düşmez.",
+        "**Acilde:** hipovolemi, anemi, PE dışla; sıvı ver.",
+        "**Tedavi:** düzenli egzersiz (IIa); günde 2-3 L su, 10-12 g tuz (IIb); midodrin, düşük doz propranolol, piridostigmin (IIb)."
+       ],
+       "refs": [
+        "esc19svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Ayağa kalkınca hızlanan kalp"
+    },
+    {
+     "type": "fold",
+     "title": "Kavşak (junctional) taşikardisi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Dar QRS, kısa RP veya AV ayrışması. Çocukta kalp cerrahisi sonrası (JET): amiodaron.",
+        "Erişkinde digoksin, iskemi, düşük potasyum ara.",
+        "Seçenek: beta-bloker, diltiazem, verapamil, prokainamid (ACC/AHA 2015 IIa)."
+       ],
+       "refs": [
+        "esc19svt",
+        "aha15svt"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "JET, digoksin"
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Magnezyum, multifokal atriyal taşikardide kan düzeyi normalken de işe yarayabilir. Serum düzeyi vücut deposunun çok küçük bir kısmını gösterir."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "3 farklı P + KOAH: şok değil, oksijen ve magnezyum.",
+      "AT + AV blok + digoksin: zehirlenme.",
+      "Adenozinle blok altında P sürüyorsa atriyal.",
+      "Hızlı hasta + düşük EF: hangisi önceydi?"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Multifokal atriyal taşikardinin en sık eşlik ettiği hastalık KOAH'tır; tedavi altta yatan nedendir.",
+      "Bloklu atriyal taşikardi digoksin zehirlenmesinin klasik ritmidir.",
+      "Taşikardiyomiyopatide hız kontrol edilince EF genellikle yaklaşık 3 ayda düzelir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "\"Sinüs taşikardisi 150\" yazan her EKG'de V1'e bak; T dalgasının içinde ikinci P varsa flutter.",
+      "Yeni kalp yetmezliği + sürekli > 100/dk ritim: taşikardiyomiyopatiyi kardiyolojiye sor.",
+      "Yatan KOAH'lıda \"yeni AF\" tanısını antikoagülan yazmadan önce 12 derivasyonla doğrula."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: bir yıl süren \"SVT\"",
+     "text": "30 yaşında, sağlıklı. Bir yıldır beta-bloker ve kalsiyum kanal blokeri alıyor, iki kez kardiyoversiyon tutmamış. Şimdi nefes darlığı var. Hız 187/dk, uzun RP, P V1'de pozitif. EF %40, sol kalp genişlemiş.",
+     "question": "Tanı ve çözüm?",
+     "answer": "Durmayan fokal atriyal taşikardi ve ona bağlı kardiyomiyopati. Odak sağ üst pulmoner vendeydi. Ablasyondan 6 ay sonra EF %58'e çıktı, belirtiler geçti. Kardiyoversiyon sonrası hemen dönen uzun RP'li taşikardi ablasyon ister. (Arch Peru Cardiol 2021, doi:10.47487/apcyccv.v2i2.135)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: KOAH'ta \"yeni AF\"",
+     "text": "71 yaşında KOAH alevlenmesi. Hız 128/dk, düzensiz, dar QRS. SpO2 %82, K 3,1. Nöbetçi \"AF, diltiazem ve heparin\" diyor.",
+     "question": "Katılıyor musun?",
+     "answer": "12 derivasyonda üç farklı P var: multifokal atriyal taşikardi. Kontrollü oksijen, bronkodilatör, steroid, potasyum ve magnezyum ver. Antikoagülan gerekmez. Hız sürerse ve EF normalse diltiazem."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc19svt",
+   "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+   "authors": "Brugada J, et al.",
+   "journal": "Eur Heart J. 2020;41(5):655-720",
+   "year": 2019,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Supraventricular-Tachycardia"
+  },
+  {
+   "id": "aha15svt",
+   "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+   "authors": "Page RL, et al.",
+   "journal": "Circulation. 2016;133:e506-e574",
+   "year": 2015,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1161/CIR.0000000000000311"
+  },
+  {
+   "id": "vfat",
+   "title": "Incessant focal atrial tachycardia as a cause of cardiomyopathy (olgu)",
+   "authors": "Muñoz Moreno JM, et al.",
+   "journal": "Arch Peru Cardiol Cir Cardiovasc. 2021;2(2)",
+   "year": 2021,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.47487/apcyccv.v2i2.135"
+  },
+  {
+   "id": "utdfat",
+   "title": "UpToDate: Focal atrial tachycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=focal%20atrial%20tachycardia"
+  },
+  {
+   "id": "utdiart",
+   "title": "UpToDate: Intraatrial reentrant tachycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=intraatrial%20reentrant%20tachycardia"
+  },
+  {
+   "id": "utdtasi",
+   "title": "UpToDate: Overview of the acute management of tachyarrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=overview%20of%20the%20acute%20management%20of%20tachyarrhythmias"
+  },
+  {
+   "id": "utdkv",
+   "title": "UpToDate: Cardioversion for specific arrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardioversion%20for%20specific%20arrhythmias"
+  }
+ ]
+}
