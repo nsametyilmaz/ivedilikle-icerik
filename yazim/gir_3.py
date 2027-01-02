@@ -1,6 +1,7 @@
 from yazim import *
 from kaynakca import UTD
 from kaynakca_gir import *
+from kaynakca_brady import HERSH
 
 CH = "analjezi-sedasyon-girisimler"
 
@@ -128,11 +129,11 @@ konu("kardiyoversiyon", "Kardiyoversiyon", CH, "AHA 2025 ALS + ESC 2024 AF",
  notu="Nabızlı VT enerjisi ERC 2025'e göre 120-150 J olarak güncellendi.")
 
 # ---------------------------------------------------------------- TCP
-konu("transkutan-pace", "Transkutan pace", CH, "AHA 2025 ALS",
+konu("transkutan-pace", "Transkutan pace", CH, "AHA 2025 + ERC 2025",
  ["Endikasyon: atropine yanıtsız semptomatik bradikardi (özellikle Mobitz II, tam blok), transvenöz pace'e köprü.",
   "Pedler ön-arka (sol göğüs ön ve skapulalar arası) veya ön-yan yerleşir.",
   "Mod: talebe göre (demand); hız 60-80/dk; akımı yakalama sağlanana kadar artır, sonra 10 mA üstüne ayarla.",
-  "Elektriksel yakalama: her pace işaretinden sonra geniş QRS ve T dalgası. Mekanik yakalama: femoral nabız veya POCUS ile kalp hareketi.",
+  "Elektriksel yakalama: her pace işaretinden sonra geniş QRS **ve** T dalgası. Mekanik yakalamayı POCUS ile doğrula; ele gelen nabız yanıltır.",
   "Ağrılıdır: analjezi ve sedasyon (fentanil, midazolam veya ketamin)."],
  [
   B("adim", "Adımlar", 2,
@@ -141,31 +142,33 @@ konu("transkutan-pace", "Transkutan pace", CH, "AHA 2025 ALS",
        ["2", "Pedler ön-arka"],
        ["3", "Hız 70/dk, akım 0'dan başla veya 70-80 mA'den başlayıp artır"],
        ["4", "Elektriksel yakalamayı EKG'de doğrula"],
-       ["5", "Mekanik yakalamayı femoral nabız veya POCUS ile doğrula (karotiste kas kasılması yanıltır)"],
+       ["5", "Mekanik yakalamayı POCUS ile doğrula. 2026 verisinde nabız gerçek yakalamayla yalnız %15 örtüştü; karotise hiç güvenme"],
        ["6", "Analjezi, sedasyon; transvenöz pace için kardiyoloji"],
        refs=["aha25als2"]),
     li("Hiperkalemi, beta bloker veya kalsiyum kanal bloker zehirlenmesi gibi geri döndürülebilir nedenleri tedavi et.",
-       "Asistolide TCP önerilmez.",
-       refs=["aha25als2"])),
+       "Asistolide TCP önerilmez. İstisna: P dalgaları süren asistoli (ERC).",
+       "Ayrıntı, doğrulama verileri ve transvenöz pil: 'Geçici pil: transkutan ve transvenöz' konusu.",
+       refs=["aha25als2", "tcppre26"])),
   enteresan(
     "Transkutan pace ilk kez 1952'de Paul Zoll tarafından kullanıldı; o dönemde çok ağrılı olduğu için uzun süre unutuldu ve 1980'lerde geniş pedlerle yeniden yaygınlaştı."),
   hatirlatma(
     "Atropine yanıtsız bradikardi.",
     "Elektriksel + mekanik yakalama.",
-    "Femoral nabız veya POCUS.",
+    "Önce EKG'de QRS + T, sonra POCUS.",
     "Analjezi."),
   sinav(
     "Karotis nabzı TCP'de kas kasılması nedeniyle yanıltıcı olabilir.",
-    "Asistolide pace yararsızdır."),
+    "Asistolide rutin pace yararsızdır."),
   pratik(
     "Ped yerleştirmeyi bradikardik hastada erken yap; kötüleşirse sadece açman yeterli olur.",
     "Akım ihtiyacı yüksekse (> 100 mA) ped yerini değiştir."),
   vakalar(
     vaka("Kurgu vaka", "Tam AV blok, nabız 32/dk, KB 70/40, atropin 1 mg'a yanıt yok.",
          "Yaklaşım?",
-         "TCP (ön-arka, hız 70, yakalama sağlanana kadar akım artır), femoral nabız ile mekanik yakalama, fentanil/ketamin; adrenalin veya dopamin infüzyonu; transvenöz pace için kardiyoloji; K ve ilaçları kontrol et.")),
+         "TCP (ön-arka, hız 70, yakalama sağlanana kadar akım artır), POCUS ile mekanik yakalama, fentanil/ketamin; adrenalin veya dopamin infüzyonu; transvenöz pace için kardiyoloji; K ve ilaçları kontrol et.")),
  ],
- [AHA_ACLS, UTD("Temporary cardiac pacing", "transcutaneous pacing")])
+ [AHA_ACLS, HERSH, UTD("Temporary cardiac pacing", "transcutaneous pacing")],
+ notu="Yakalamayı doğrulama 2026 verilerine göre düzeltildi: nabız yanıltır, EKG'de QRS + T ve POCUS.")
 
 # ---------------------------------------------------------------- Artrosentez
 konu("artrosentez", "Artrosentez", CH, "AFP 2011 + derlemeler",

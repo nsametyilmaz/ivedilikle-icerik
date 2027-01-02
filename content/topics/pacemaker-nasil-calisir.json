@@ -1,0 +1,844 @@
+{
+ "id": "pacemaker-nasil-calisir",
+ "title": "Pacemaker: nasıl çalışır, EKG'de nasıl görünür?",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-02",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "UpToDate 2026 + ESC 2021 + EHRA/ESC 2025",
+ "summary": [
+  "**Pil elektrik verir, güç vermez.** Uyarı çıkmayan ya da iletilemeyen kalbe uyarıyı verir; kasılabilirliği artırmaz.",
+  "**Kalbi sürekli dürtmez.** Kendi atımını dinler, yeterliyse susar. Gerekirse devreye girer.",
+  "**Çizgi (spike) yoksa pil bozuk demek değildir:** ya susuyordur ya da çizgi kayıtta görünmüyordur.",
+  "**Uyarılı ritim tek tip değildir.** Dar QRS, geniş QRS, P önünde çizgi, hiç çizgi: hepsi normal olabilir.",
+  "**Pil varken bradikardi olur.** Yakalama kaybı, uyarının çıkmaması ya da düşük ayar. Önce arıza say.",
+  "**Çizgi + QRS nabız demek değildir.** Nabza, tansiyona ve USG'ye bak."
+ ],
+ "sections": [
+  {
+   "key": "neyapar",
+   "title": "Pil ne işe yarar?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Soru",
+      "Kısa yanıt"
+     ],
+     "rows": [
+      [
+       "**Uyarı çıkmayan kalbe uyarı mı verir?**",
+       "**Evet,** asıl işi budur. Sinüs düğümü uyarı üretmiyorsa atriyumu, AV düğüm iletmiyorsa ventrikülü uyarır"
+      ],
+      [
+       "**Kasılabilirliği artırır mı?**",
+       "**Hayır.** Hücreyi tetikler; kasılma gücünü kas belirler. Debi, hız ve atriyum-ventrikül uyumu düzeldiği için artar"
+      ],
+      [
+       "**Ritmi düzenler mi?**",
+       "**Kısmen.** Nabza alt sınır koyar, P ile QRS'i eşler. AF'yi sinüse çevirmez, hızlı ritmi yavaşlatmaz"
+      ],
+      [
+       "**Hızlı ritmi durdurur mu?**",
+       "Sıradan pil hayır. ICD, VT'yi hızlı uyarıyla (ATP) ya da şokla keser"
+      ]
+     ],
+     "refs": [
+      "utdmode",
+      "utdphf",
+      "utdicd"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Nasıl çalışır?",
+     "text": "Cep içindeki jeneratör, telin ucundan 0,4-0,6 milisaniyelik küçük bir akım verir. Ucun değdiği hücreler depolarize olur, dalga hücreden hücreye yayılır ve kalp kasılır. Akım hücreyi uyaramazsa **yakalama yok** denir.",
+     "refs": [
+      "utdmal"
+     ],
+     "tone": "mavi",
+     "tag": "Mekanizma"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Dinler (algılama):** telin ucundaki kendi atımını görür.",
+      "**Bekler:** ayarlanan süre içinde atım gelirse sayacı sıfırlar. Alt hız 60/dk ise 1 saniye bekler.",
+      "**Uyarır:** süre dolunca akımı verir.",
+      "**Yakalar:** kalp yanıt verir, P ya da QRS oluşur."
+     ],
+     "ordered": true,
+     "refs": [
+      "utdepm",
+      "utdmode"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kasılabilirlikle ilgili üç istisna",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**CRT (üç telli pil):** gücü değil **eşzamanlılığı** düzeltir. Sol dal bloğunda geç kasılan duvarı öne alır; EF, yakınma ve sağkalım iyileşir.",
+        "**Sağ ventrikül uyarısı ters etki yapabilir.** Septum ile yan duvar ayrı zamanda kasılır. DAVID çalışmasında gereksiz çift odacıklı uyarı, ölüm veya KY yatışını artırdı: olaysız sağkalım %73'e karşı %84.",
+        "**Kasılabilirlik modülasyonu (CCM)** ayrı bir cihazdır. Akımı hücre yanıt veremezken (mutlak refrakter dönem) verir; atım başlatmaz, kalsiyum döngüsüyle kasılmayı güçlendirir. Pil değildir, bradikardiyi düzeltmez."
+       ],
+       "refs": [
+        "utdphf",
+        "ccm25"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "CRT, sağ ventrikül uyarısı, CCM"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "\"Pili var, kalp yetmezliği ilerlemez.\" Sıradan pil kalp yetmezliği tedavisi değildir.",
+      "\"Pili var, kalbi durmaz.\" VF'yi durdurmaz, kan kaybını ve sepsisi düzeltmez."
+     ],
+     "refs": [
+      "utdphf"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tipler",
+   "title": "Pil tipleri ve işleri",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-pil-tipleri.svg",
+     "title": "Altı cihaz, altı tel yerleşimi",
+     "caption": "Önce kaç tel var, sonra nerede: EKG'yi bu belirler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Cihaz",
+      "Ne işe yarar?",
+      "Çizgi nerede?",
+      "QRS"
+     ],
+     "rows": [
+      [
+       "**Tek odacık, atriyum (AAI)**",
+       "Sinüs hastalığı, AV iletimi sağlam. AV blokta korumaz, bu yüzden az takılır",
+       "P önünde",
+       "Kendi QRS'i, çoğu dar"
+      ],
+      [
+       "**Tek odacık, ventrikül (VVI)**",
+       "Kalıcı AF + yavaş nabız",
+       "QRS önünde",
+       "Geniş, sol dal bloğu benzeri"
+      ],
+      [
+       "**Çift odacık (DDD)**",
+       "AV blok, sinüs hastalığı. P ile QRS'i eşler",
+       "P, QRS, ikisi ya da hiçbiri",
+       "Kendi QRS'i ya da geniş"
+      ],
+      [
+       "**CRT (biventriküler)**",
+       "EF ≤ %35 + geniş QRS, özellikle sol dal bloğu",
+       "QRS önünde 1 ya da 2",
+       "DI'de Q/QS, V1'de uzun R sık"
+      ],
+      [
+       "**İleti sistemi (sol dal, His)**",
+       "Sık uyarı gerekecek hasta; QRS'i doğal yoldan verir",
+       "QRS'ten biraz önce",
+       "Sol dal: V1'de sağ dal benzeri. His: kendi QRS'i gibi"
+      ],
+      [
+       "**Telsiz pil**",
+       "Enfeksiyon riski, damar yolu sorunu",
+       "Çoğunda QRS önünde",
+       "Geniş"
+      ],
+      [
+       "**ICD**",
+       "VT/VF. Ayrıca pil işlevi vardır",
+       "Çoğunda yok: 40/dk altını bekler",
+       "Kendi QRS'i"
+      ],
+      [
+       "**Cilt altı ICD**",
+       "Yalnız şok; sonrasında 30 saniye uyarır",
+       "Yok",
+       "Kendi QRS'i"
+      ],
+      [
+       "**Geçici pil**",
+       "Köprü: transkutan, transvenöz, epikardiyal",
+       "Büyük; transkutanda ekranı kaplar",
+       "Geniş"
+      ]
+     ],
+     "refs": [
+      "utdmode",
+      "utdepm",
+      "utdicd",
+      "utdphf",
+      "utdppm",
+      "utdtemp",
+      "csp25"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Harfleri oku: VVI, DDD, VOO",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Harf",
+        "Sorusu",
+        "Seçenek"
+       ],
+       "rows": [
+        [
+         "1",
+         "Nereyi uyarıyor?",
+         "A, V, D (ikisi)"
+        ],
+        [
+         "2",
+         "Nereyi dinliyor?",
+         "A, V, D, O (dinlemez)"
+        ],
+        [
+         "3",
+         "Atım görünce ne yapıyor?",
+         "I susar, T tetikler, D ikisi, O yanıtsız"
+        ],
+        [
+         "4",
+         "Eforda hızlanır mı?",
+         "R varsa evet: titreşim ya da solunumu algılar"
+        ]
+       ],
+       "refs": [
+        "utdmode"
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "**VVI 60:** ventrikülü dinler; 1 saniye QRS görmezse uyarır.",
+        "**DDD 60-130:** P'yi görür, QRS gelmezse ventrikülü uyarır. 130 üst izlem hızıdır.",
+        "**VOO, DOO:** dinlemez, sabit uyarır. Mıknatıs altında ve bazı ameliyatlarda böyledir."
+       ],
+       "refs": [
+        "utdmode",
+        "utdmal"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "İlk üç harf yeter"
+    },
+    {
+     "type": "fold",
+     "title": "Neden çoğu hastaya çift odacık?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**AF daha az:** %17'ye karşı %22 (5 çalışma, 7.231 hasta). Ölüm ve kalp yetmezliği farklı değil.",
+        "**Pil sendromu olmaz.** VVI'da atriyum kapalı kapağa kasılabilir.",
+        "**Kalıcı AF'de** atriyum teli gerekmez, VVI yeter."
+       ],
+       "refs": [
+        "utdmode"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "DDD ve VVI karşılaştırması"
+    },
+    {
+     "type": "p",
+     "text": "**Diyafram pili** ayrı cihazdır: frenik siniri uyarır, C3 üstü omurilik yaralanmasında solunum içindir. Kalp piliyle karıştırma.",
+     "refs": [
+      "utddia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ekg",
+   "title": "Her pacemaker ritmi aynı mıdır?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Hayır.** Aynı hasta, aynı pil, aynı gün içinde farklı EKG verebilir. Çift odacıklı pil normal çalışırken dört ritim görülür; kalıcı AF'deki VVI beşincisidir."
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-pil-ekg.svg",
+     "title": "Beş normal EKG",
+     "caption": "Beşi de normal pil çalışması.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Gördüğün",
+      "Ne oluyor?"
+     ],
+     "rows": [
+      [
+       "Çizgi yok, kendi P ve QRS'i",
+       "Nabız alt hızın üstünde, AV iletimi yeterli: pil susuyor"
+      ],
+      [
+       "Çizgi + P + kendi QRS'i",
+       "Sinüs yavaş, AV iletimi sağlam"
+      ],
+      [
+       "Kendi P'si + çizgi + geniş QRS",
+       "Sinüs sağlam, AV blok: pil P'yi izliyor"
+      ],
+      [
+       "Çizgi + P + çizgi + geniş QRS",
+       "İkisi de yetersiz"
+      ],
+      [
+       "P yok ya da QRS'ten bağımsız, sabit uyarılı QRS",
+       "VVI ya da AF'de mod değişimi"
+      ]
+     ],
+     "refs": [
+      "utdmode",
+      "utdepm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Sağ ventrikül ucu:** sol dal bloğu görünümü, DII, DIII, aVF negatif.",
+      "**Sağ ventrikül pilinde sağ dal bloğu görünümü** seyrek olabilir; ama tel yanlışlıkla sol ventrikülde olabilir. CRT ve sol dal uyarısında ise beklenir.",
+      "**CRT'de ikinci çizgi** QRS başladıktan sonra gelebilir; arıza sanma.",
+      "**Füzyon:** kendi atımı ile uyarı aynı anda gelir, QRS ikisinin karışımıdır. **Psödofüzyon:** kendi QRS'inin üstüne çizgi biner, etkisi yoktur. İkisi de arıza değildir.",
+      "**AV aralığı kısalmış tek vuru** (110 ms) güvenlik uyarısıdır."
+     ],
+     "refs": [
+      "utdepm",
+      "utdunx"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "CRT'li hastada QRS eskisinden genişse sol ventrikül teli yakalamıyor olabilir [T]. Eski EKG ile karşılaştır, kardiyolojiye sor."
+    }
+   ]
+  },
+  {
+   "key": "cizgi",
+   "title": "Çizgi görmüyorsam pil çalışmıyor mu?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "key",
+     "title": "Ana mesaj",
+     "text": "Hayır. Önce nabza bak: nabız yeterliyse çizginin olmaması çoğunlukla normaldir. Nabız yavaşsa arızadır, aksi kanıtlanana kadar.",
+     "refs": [
+      "utdmal"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-cizgi-yok.svg",
+     "title": "Çizgi yoksa karar yolu",
+     "caption": "Önce hız, sonra mıknatıs.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Çizgi neden yok?",
+      "İpucu",
+      "Anlamı"
+     ],
+     "rows": [
+      [
+       "**Pil susuyor**",
+       "Kendi QRS'i, hız alt sınırın üstünde",
+       "Normal"
+      ],
+      [
+       "**Çizgi var, sen göremiyorsun**",
+       "QRS geniş ve sabit hızda. Uyarı çok kısa, sayısal kaydedici kaçırır; filtre siler; çıkış düşükse küçülür",
+       "Normal"
+      ],
+      [
+       "**Uyarı çıkmıyor**",
+       "Nabız alt hızın altında, duraklama",
+       "Arıza: aşırı algılama, tel kırığı, gevşek bağlantı, biten batarya"
+      ],
+      [
+       "**Histerezis, uyarıyı azaltan ayar**",
+       "Uzun aralık yalnız kendi atımından sonra",
+       "Ayar"
+      ],
+      [
+       "**EKG kablosu çıkmış**",
+       "P, QRS ve çizgi birlikte kaybolur",
+       "Yapay"
+      ]
+     ],
+     "refs": [
+      "utdmal",
+      "utdepm"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Sayıyla:** üç telli pili olan 46 hastada EKG'de atriyum çizgisi %70'ten az, ventrikül çizgisi yaklaşık %90 oranında görülebildi. Çizgi yokluğu uyarılı ritmi dışlamaz.",
+     "refs": [
+      "spike15"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Çizgiyi görmek için",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**12 derivasyon** çek; tek derivasyon yanıltır.",
+        "**Monitörde pil algılamayı** aç. Açık değilse çizgi görünmez; ayrıca çizgiyi QRS sayıp yanlış nabız gösterebilir [T].",
+        "**Eski EKG** ile QRS biçimini karşılaştır.",
+        "**Mıknatıs:** pil sabit hızda uyarmaya başlar. Çizgi, yakalama ve hız bir arada görülür.",
+        "**Unipolar büyük, bipolar küçük çizgi** bilgisi analog cihazlardan kalmadır; sayısal EKG'de güvenilmez."
+       ],
+       "refs": [
+        "utdmal"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Dört adım"
+    },
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**Çizgi var diye pil çalışıyor sanmak.** Arkasında P ya da QRS yoksa kalp yanıt vermiyordur.",
+      "**Çizgi + QRS var diye dolaşım var sanmak.** Elektrik yakalar, kas kasılmayabilir: nabızsız elektriksel aktivite."
+     ],
+     "refs": [
+      "utdmal",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bradi",
+   "title": "Pil varken bradikardik EKG mümkün mü?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Evet.** Nabız, pilin ayarlı alt hızının altındaysa önce arıza düşün, sonra ayarı sor."
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-pil-bradi.svg",
+     "title": "Dört yavaş şerit",
+     "caption": "İlk ikisi acildir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "EKG",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**Yakalama kaybı**",
+       "Çizgi var, QRS yok",
+       "K, kan gazı, iskemi, ilaç; transkutan pil. Cihaz uzmanı çıkışı artırır"
+      ],
+      [
+       "**Aşırı algılama**",
+       "Çizgi yok, duraklama",
+       "Mıknatıs; parazit kaynağını kaldır"
+      ],
+      [
+       "**Uyarı iletilemiyor**",
+       "Çizgi yok, mıknatısla da çıkmıyor",
+       "Tel kırığı, gevşek vida, batarya. Transkutan pil"
+      ],
+      [
+       "**Atriyumu uyaran pil + AV blok**",
+       "Çizgi + P, arada QRS yok",
+       "Kalıcıysa transkutan pil; mod değişimi ya da ek tel"
+      ],
+      [
+       "**Histerezis, gece hızı, 40/dk ayarlı ICD**",
+       "Yavaş ama düzenli, belirti yok",
+       "Ayarı öğren, tedavi gerekmez"
+      ],
+      [
+       "**Nabız yavaş, EKG değil**",
+       "Uyarılı vuruların arasında erken vurular; bazı QRS'ler nabza yansımaz",
+       "EKG'den say, erken vuru nedenini ara"
+      ],
+      [
+       "**Crosstalk**",
+       "Atriyum çizgisi var, ventrikül çizgisi yok",
+       "Ventrikül teli atriyum uyarısını QRS sanır; tam blokta asistoli. Mıknatıs"
+      ]
+     ],
+     "refs": [
+      "utdmal",
+      "utdunx",
+      "utdmode",
+      "pmed22"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Hastaya bak:** şok, senkop, bilinç. Pedleri cihazdan en az 8 cm uzağa tak.",
+      "**12 derivasyon EKG:** çizgi var mı, arkasında QRS var mı?",
+      "**Alt hızı öğren:** cihaz kartı, son kontrol raporu.",
+      "**Mıknatıs koy.** Uyarı başladı ve yakaladıysa bantla, bırak. ICD'de bu işe yaramaz.",
+      "**Yetmiyorsa** adrenalin 2-10 mcg/dk ve transkutan pil: pilsiz hastadaki gibi.",
+      "**K, kan gazı, troponin, ilaç düzeyi, grafi.** Kardiyolojiyi cihaz sorgulaması için ara."
+     ],
+     "ordered": true,
+     "refs": [
+      "utdmal",
+      "aha25als",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Arızaların nedenleri ve tedavisi: 'Kalıcı pil: acilde sorunlar'. Geçici pil adımları: 'Geçici pil: transkutan ve transvenöz'."
+    }
+   ]
+  },
+  {
+   "key": "hizli",
+   "title": "Pil varken taşikardi",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Pil aracılı taşikardi:** ventrikülden geri giden P'yi atriyum teli görür, pil yeniden uyarır. Genellikle üst izlem hızında sabittir, daha yavaş da olabilir. Mıknatıs döngüyü kırar.",
+      "**AF'yi izleyen DDD:** pil hızlı atriyumu üst hıza kadar ventriküle taşır. Çağdaş piller mod değiştirip bunu önler.",
+      "**Eforda ya da titreşimle hızlanma:** R harfli pilde normaldir.",
+      "**Pilin yaptığı değil:** sepsis, kanama ve emboli. Sinüs taşikardisini izleyen pil doğru çalışıyordur."
+     ],
+     "refs": [
+      "utdunx",
+      "utdmode"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Gereksiz uyarı zararlı olabilir. Yeni piller bu yüzden bir iki P'nin QRS'siz geçmesine bilerek izin verir; holterde görünce arıza sanılır."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pil kalbin kendi atımını şekliyle tanımaz; yeterli büyüklükteki her sinyali QRS sayar. Koterin pili susturması bundandır."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Pil elektrik verir, kasılma gücü vermez.",
+      "Çizgi yok + nabız iyi = pil susuyor.",
+      "Çizgi yok + nabız yavaş = mıknatıs.",
+      "Çizgi var + QRS yok = yakalama kaybı.",
+      "Çizgi + QRS var + nabız yok = NEA, KPR."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "VVI: ventrikülü uyarır, ventrikülü algılar, algılayınca susar.",
+      "Sağ ventrikül ucundan uyarı sol dal bloğu görünümü verir.",
+      "AAI pil AV blokta koruma sağlamaz.",
+      "CRT uyarısında DI'de Q ya da QS, sol ventrikülün önce uyarıldığını gösterir.",
+      "Histerezis arıza değildir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Pilli hastada ilk soru: ayarlı alt hız kaç? Kartta yazar.",
+      "Devir teslimde \"pace ritmi\" deme; \"kendi P'si, ventrikül uyarılı, 70/dk, yakalıyor\" de.",
+      "Nabız 60'ın altındaysa ve kartta 60 yazıyorsa normal kabul etme."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: pili var, nabzı yavaş",
+     "text": "82 yaşında kadın, AF ve kalp yetmezliği, çift odacıklı pil/ICD. Halsizlik, baş dönmesi; ambulansta aralıklı bradikardi, hipotansiyon ve uykuya eğilim. EKG'de yakalama kaybı.",
+     "question": "Ne yapılabilir?",
+     "answer": "Acilde cihaz sorgulandı; ventrikül çıkışı 4,5'ten 8'e, hız 60'tan 80/dk'ya çıkarıldı. Bradikardi düzeldi, transkutan pil gerekmedi. Çıkışı artırmak köprüdür, eşiğin neden yükseldiği ayrıca aranır. (J Emerg Med 2025, doi:10.1016/j.jemermed.2024.10.012)"
+    },
+    {
+     "type": "case",
+     "title": "Kurgu vaka: çizgi yok",
+     "text": "74 yaşında, DDD pil, alt hız 60/dk. Karın ağrısıyla geldi. EKG: sinüs 78/dk, dar QRS, hiç çizgi yok. Meslektaşın \"pil bitmiş\" diyor.",
+     "question": "Doğru mu?",
+     "answer": "Hayır. Kendi hızı 60'ın üstünde, AV iletimi sağlam: pil susuyor. Duraklama ve baş dönmesi yoksa acil bir şey gerekmez; kuşku varsa mıknatıs altında çizgiyi ve yakalamayı gör."
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "Uyarılı ritimler yalnız arıza başlığı altında anlatılıyordu.",
+     "new": "Pilin ne yaptığı, tipleri, çizginin neden görünmediği ve pil varken bradikardi ayrı konu oldu.",
+     "refs": [
+      "utdmode",
+      "utdepm",
+      "utdmal"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "utdmode",
+   "title": "UpToDate: Modes of cardiac pacing: Nomenclature and selection",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=modes%20of%20cardiac%20pacing"
+  },
+  {
+   "id": "utdepm",
+   "title": "UpToDate: ECG tutorial: Pacemakers",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ECG%20tutorial%20pacemakers"
+  },
+  {
+   "id": "utdmal",
+   "title": "UpToDate: Pacing system malfunction: Evaluation and management",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pacing%20system%20malfunction"
+  },
+  {
+   "id": "utdunx",
+   "title": "UpToDate: Unexpected rhythms with normally functioning dual-chamber pacing systems",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=unexpected%20rhythms%20dual-chamber%20pacing"
+  },
+  {
+   "id": "utdphf",
+   "title": "UpToDate: Overview of pacemakers in heart failure",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pacemakers%20in%20heart%20failure"
+  },
+  {
+   "id": "utdicd",
+   "title": "UpToDate: Implantable cardioverter-defibrillators: Overview of indications, components, and functions",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=implantable%20cardioverter-defibrillators%20overview"
+  },
+  {
+   "id": "utdtemp",
+   "title": "UpToDate: Temporary cardiac pacing",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=temporary%20cardiac%20pacing"
+  },
+  {
+   "id": "utdppm",
+   "title": "UpToDate: Permanent cardiac pacing: Overview",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=permanent%20cardiac%20pacing%20overview"
+  },
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "csp25",
+   "title": "Conduction system pacing: EHRA/ESC clinical consensus statement on indications",
+   "authors": "EHRA / ESC",
+   "journal": "Europace. 2025;27:euaf050",
+   "year": 2025,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/europace/euaf050"
+  },
+  {
+   "id": "spike15",
+   "title": "Diagnostic accuracy of pace spikes in the electrocardiogram to diagnose paced rhythm",
+   "authors": "Andersson HB, et al.",
+   "journal": "J Electrocardiol. 2015;48:834-839",
+   "year": 2015,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jelectrocard.2015.07.005"
+  },
+  {
+   "id": "ccm25",
+   "title": "Cardiac contractility modulation: an update",
+   "authors": "Kuschyk J, et al.",
+   "journal": "Herzschrittmacherther Elektrophysiol. 2025;36:329-335",
+   "year": 2025,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1007/s00399-025-01118-1"
+  },
+  {
+   "id": "pmed22",
+   "title": "Pacemaker malfunction: review of permanent pacemakers and malfunctions encountered in the ED",
+   "authors": "White JL, Berberian JG",
+   "journal": "Emerg Med Clin North Am. 2022",
+   "year": 2022,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.emc.2022.06.007"
+  },
+  {
+   "id": "utddia",
+   "title": "UpToDate: Pacing the diaphragm: Patient selection, evaluation, implantation, and complications",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=pacing%20the%20diaphragm"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "vpace25",
+   "title": "A change of pace: modifying pacemaker settings in the emergency department (olgu)",
+   "authors": "Kelesis M, et al.",
+   "journal": "J Emerg Med. 2025;71:82-87",
+   "year": 2025,
+   "type": "case",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jemermed.2024.10.012"
+  }
+ ]
+}

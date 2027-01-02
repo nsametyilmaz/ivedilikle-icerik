@@ -1,5 +1,5 @@
 from yazim import *
-from kaynakca import AHA_ALS, ERC_ALS
+from kaynakca import AHA_ALS, ERC_ALS, RCUK_ALS
 from kaynakca_kardiyo import ESC_AF, ESC_SVT
 from kaynakca_sok import SSC26
 from kaynakca_solunum import GINA
@@ -44,34 +44,35 @@ ilac("ilac-amiodaron", "Amiodaron", CH, "AHA/ERC 2025 + ESC 2024 AF",
  notu="Stabil VT dozu AHA ve ERC için ayrı yazıldı, ESC 2022 sınıfı eklendi.")
 
 # ---------------------------------------------------------------- Atropin
-ilac("ilac-atropin", "Atropin", CH, "AHA 2025 bradikardi algoritması",
+ilac("ilac-atropin", "Atropin", CH, "AHA 2025 + ERC 2025 bradikardi",
  ["Muskarinik antagonist: vagal etkiyi kaldırır, kalp hızını ve AV iletimi artırır.",
-  "Semptomatik bradikardide 1 mg IV, 3-5 dakikada bir, toplam en çok 3 mg (AHA 2025).",
+  "Semptomatik bradikardide 1 mg IV, 3-5 dakikada bir, toplam en çok 3 mg (AHA 2025). ERC 2025 dozu 0,5 mg, toplam yine 3 mg.",
   "Organofosfat zehirlenmesinde doz sınırı yoktur: iki katına çıkararak titre et.",
-  "Kalp nakli hastalarında ve infranodal (geniş QRS'li) blokta etkisizdir."],
- [AHA_ALS, LITFL, DM("Atropine sulfate injection"), TITCK],
- [("Semptomatik bradikardi", "1 mg IV, 3-5 dakikada bir, en çok 3 mg", "0,02 mg/kg IV/IO (tek doz en çok 0,5 mg), bir kez tekrar"),
+  "**Verme:** kalp nakli ve geniş QRS'li ileri AV blok (ERC 2025). Doğrudan pil ve infüzyona geç."],
+ [AHA_ALS, RCUK_ALS, LITFL, DM("Atropine sulfate injection"), TITCK],
+ [("Semptomatik bradikardi", "1 mg IV, 3-5 dakikada bir, en çok 3 mg (AHA); 0,5 mg (ERC)", "0,02 mg/kg IV/IO (tek doz en çok 0,5 mg), bir kez tekrar"),
   ("Organofosfat / karbamat", "1-3 mg IV, 5 dakikada bir iki katına (atropinizasyona kadar)", "0,02-0,05 mg/kg, iki katına çıkararak [T]"),
   ("Deli bal, vagal bradikardi", "0,5-1 mg IV, tekrarlanabilir", "0,02 mg/kg"),
   ("Hipersalivasyon (ketamin, işlem)", "0,4-0,5 mg IV/IM [T]", "0,01-0,02 mg/kg [T]")],
- refs=["aha25als", "litfltox"],
+ refs=["aha25als", "rcuk25als", "litfltox"],
  hesap=[kgdoz("atr-cocuk", "Bradikardi dozu (çocuk)", 0.02, 0.5, kg=15, konsantrasyon=0.5, dec=2, not_="Ampul konsantrasyonu 0,5 mg/mL veya 1 mg/mL olabilir [T]; etiketi kontrol et.")],
  fk=[("Etki başlangıcı", "IV 1 dakika içinde"), ("Süre", "30-60 dakika"), ("Diğer yollar", "IM, IO, endotrakeal (önerilmez)")],
  kontr=["Bradikardi tedavisinde gerçek kontrendikasyon yok; ancak:",
         "Kalp nakli hastasında etkisiz, paradoksal blok yapabilir.",
-        "Mobitz II ve tam blokta (geniş QRS) çoğunlukla etkisiz: pacing veya adrenalin/dopamin infüzyonuna geç.",
+        "Geniş QRS'li ileri AV blokta ERC 2025 önermez: vagus His-Purkinje'ye etki etmez, sinüs hızlanınca blok derinleşebilir. Pil veya adrenalin/dopamin infüzyonuna geç.",
         "Akut miyokard iskemisinde taşikardi iskemiyi artırabilir; dikkatle kullan.",
         "Dar açılı glokom (göreceli)."],
  yan=["Taşikardi, ağız kuruluğu, midriyazis, bulanık görme, idrar retansiyonu, deliryum (yaşlıda), hipertermi.",
       "0,5 mg altındaki dozlarda paradoksal bradikardi bildirilmiştir (erişkin)."],
  etk=[("Diğer antikolinerjikler (TCA, antihistaminik, antipsikotik)", "Antikolinerjik etkiler artar")],
  ent=["Atropin adını Belladonna bitkisinden (Atropa belladonna) alır; Atropos Yunan mitolojisinde yaşam ipini kesen kaderdir.",
-      "AHA 2020'de bradikardi dozu 0,5 mg'dan 1 mg'a çıkarıldı; 2025 kılavuzu bunu sürdürdü."],
- hat=["1 mg IV, en çok 3 mg.", "Geniş QRS'li blokta pacing hazırla.", "Organofosfatta sınır yok."],
+      "AHA 2020'de bradikardi dozu 0,5 mg'dan 1 mg'a çıkarıldı; 2025 kılavuzu bunu sürdürdü. ERC 0,5 mg'da kaldı."],
+ hat=["1 mg IV, en çok 3 mg.", "Geniş QRS'li ileri blokta atropin yok, pil var.", "Organofosfatta sınır yok."],
  sin=["Atropin kalp nakli hastasında etkisizdir (denervasyon).", "Organofosfatta atropinizasyon hedefi kuru göğüstür, kalp hızı değil."],
  pra=["Atropine yanıt vermeyen semptomatik bradikardide zaman kaybetmeden transkutan pacing veya adrenalin (2-10 µg/dk) başlat."],
  vk=("Kurgu vaka", "75 yaşında kadın, inferior MI, nabız 38/dk, KB 80/50, dar QRS.", "İlk ilaç?",
-     "Atropin 1 mg IV (3-5 dakikada bir, toplam 3 mg). Yanıtsızsa transkutan pacing veya adrenalin/dopamin infüzyonu; acil reperfüzyon."))
+     "Atropin 1 mg IV (3-5 dakikada bir, toplam 3 mg). Yanıtsızsa transkutan pacing veya adrenalin/dopamin infüzyonu; acil reperfüzyon."),
+ notu="ERC 2025 eklendi: kalp naklinde ve geniş QRS'li ileri AV blokta atropin verilmez.")
 
 # ---------------------------------------------------------------- Adenozin
 ilac("ilac-adenozin", "Adenozin", CH, "AHA 2025 taşikardi + ESC 2019 SVT",
@@ -151,7 +152,7 @@ ilac("ilac-noradrenalin", "Noradrenalin (norepinefrin)", CH, "SSC 2026",
 # ---------------------------------------------------------------- Dopamin
 ilac("ilac-dopamin", "Dopamin", CH, "AHA 2025 bradikardi + SSC 2026",
  ["Doza bağlı etki: düşük dozda dopaminerjik, orta dozda beta-1, yüksek dozda alfa-1.",
-  "Semptomatik bradikardide atropine yanıtsızlıkta 5-20 µg/kg/dk (AHA).",
+  "Semptomatik bradikardide atropine yanıtsızlıkta 5-20 µg/kg/dk (AHA). Atropinin verilmediği geniş QRS'li ileri blokta doğrudan başlanabilir.",
   "Septik şokta noradrenaline göre daha fazla aritmi; yalnız seçilmiş (bradikardik) hastada.",
   "'Böbrek dozu' dopamin böbrek koruması sağlamaz; kullanılmamalı."],
  [AHA_ALS, SSC26, DM("Dopamine hydrochloride injection"), TITCK],
@@ -168,7 +169,8 @@ ilac("ilac-dopamin", "Dopamin", CH, "AHA 2025 bradikardi + SSC 2026",
  sin=["Septik şokta dopamin noradrenaline göre daha çok aritmi yapar (SOAP II).", "Yüksek dozda (> 10 µg/kg/dk) alfa etkisi baskındır."],
  pra=["Bradikardide dopamin veya adrenalin infüzyonu pacing'e köprü olarak kullanılır; pacing'i hazırla."],
  vk=("Kurgu vaka", "80 yaşında erkek, tam AV blok, nabız 30/dk, KB 75/40, atropin etkisiz, pacing hazırlanıyor.", "Köprü tedavi?",
-     "Dopamin 5-20 µg/kg/dk (veya adrenalin 2-10 µg/dk) infüzyonu; transkutan pacing ve kalıcı pacemaker için kardiyoloji."))
+     "Dopamin 5-20 µg/kg/dk (veya adrenalin 2-10 µg/dk) infüzyonu; transkutan pacing ve kalıcı pacemaker için kardiyoloji."),
+ notu="Geniş QRS'li ileri AV blokta atropinsiz doğrudan başlanabileceği eklendi.")
 
 # ---------------------------------------------------------------- Dobutamin
 ilac("ilac-dobutamin", "Dobutamin", CH, "SSC 2026 + ESC kalp yetmezliği",

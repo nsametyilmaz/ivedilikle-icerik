@@ -91,3 +91,12 @@ monomorfik-vt
 polimorfik-vt-torsades
 elektriksel-firtina-icd
 genis-qrs-ozel-durumlar
+# 2 Oca 2027: bradikardi, AV blok, pil (ESC 2021, EHRA/ESC 2025, ERC 2025, AHA 2025 + 25 UpToDate makalesi)
+bradikardi-ve-av-bloklar
+av-bloklar
+av-blok-nedenler
+sinus-dugumu-hastaligi
+gecici-pil
+pacemaker-nasil-calisir
+pacemaker-icd-sorunlari
+bradikardi-ozel-durumlar

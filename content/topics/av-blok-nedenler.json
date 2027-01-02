@@ -1,0 +1,602 @@
+{
+ "id": "av-blok-nedenler",
+ "title": "AV blok: nedenler, tedavi ve pil kararı",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-02",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2021 + UpToDate 2026",
+ "summary": [
+  "**Nedenlerin yaklaşık yarısı ileti sisteminin fibrozu,** %40'ı iskemik kalp hastalığıdır.",
+  "**Önce geri döneni ara:** hiperkalemi, ilaç, inferior MI, Lyme, hipotiroidi, yüksek vagal tonus.",
+  "**Geri dönmüyorsa** Mobitz II, yüksek dereceli ve tam blokta kalıcı pil semptoma bakmadan Sınıf I (ESC 2021).",
+  "**İnferior MI bloğu** düğümdedir, çoğu düzelir. **Anterior MI bloğu** His altıdır, ağır nekrozu gösterir.",
+  "**60 yaş altı açıklanamayan blok:** %25-35'inde kardiyak sarkoidoz çıkar.",
+  "**MI veya cerrahi sonrası** kalıcı pil için en az 5 gün bekle (ESC)."
+ ],
+ "sections": [
+  {
+   "key": "neden",
+   "title": "Mekanizmaya göre nedenler",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Mekanizma",
+      "Hastalık",
+      "Ne olur?"
+     ],
+     "rows": [
+      [
+       "**Fibroz, kireç**",
+       "Lenègre (< 60 yaş, ailevi olabilir), Lev (> 70 yaş, kapak halkası kireci)",
+       "Yıllar içinde ilerler, geri dönmez"
+      ],
+      [
+       "**İskemi**",
+       "İnferior MI, anterior MI",
+       "Düğümde geçici, dallarda kalıcı"
+      ],
+      [
+       "**Vagal baskı**",
+       "Uyku, sporcu, ağrı, karotis duyarlılığı",
+       "Asetilkolin düğümü hiperpolarize eder; düşük dereceli blok"
+      ],
+      [
+       "**Kanal blokajı**",
+       "Verapamil, beta-bloker, digoksin, adenozin; sınıf I ilaçlar",
+       "Kanal açılmaz. İlaç çekilince düzelir"
+      ],
+      [
+       "**Zar depolarizasyonu**",
+       "Hiperkalemi (genellikle K > 6,3)",
+       "Sodyum kanalları kapalı kalır. Saatler içinde düzelir"
+      ],
+      [
+       "**İnflamasyon**",
+       "Lyme, miyokardit, sarkoidoz, romatizmal ateş, SLE",
+       "Ödem ve infiltrasyon; tedaviyle düzelebilir"
+      ],
+      [
+       "**İnfiltrasyon**",
+       "Amiloidoz, tümör",
+       "İlerler"
+      ],
+      [
+       "**Yakın dokudan yayılım**",
+       "Aort kapağı endokarditi, kök apsesi",
+       "Yeni PR uzaması apse demektir"
+      ],
+      [
+       "**Mekanik hasar**",
+       "TAVI, kapak ve VSD cerrahisi, ablasyon, alkol septal ablasyon",
+       "Ödemse günler içinde geçer, kesiyse kalıcıdır"
+      ],
+      [
+       "**Gen**",
+       "SCN5A (sodyum kanalı), Lamin A/C, miyotonik distrofi, Kearns-Sayre",
+       "Öngörülemez ilerler"
+      ],
+      [
+       "**Otoantikor**",
+       "Anti-Ro/SSA, anti-La/SSB",
+       "Fetüste düğüm fibrozu; kalsiyum kanalını da baskılar"
+      ]
+     ],
+     "refs": [
+      "utdave",
+      "utdav3",
+      "utdcav",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**18-65 yaş, 2899 yatan tam blok hastası:** %67'sinde neden bulunmadı. Bulunanlarda metabolik bozukluk %11, iskemik olmayan kardiyomiyopati %11, elektrolit %8, MI %7, Lyme %2.",
+     "refs": [
+      "utdave"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kireç nereye yürürse blok orada olur",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Mitral halka, santral fibröz cisim:** His'e yakın; dar QRS'li tam blok.",
+        "**Aort kapağı:** His, sol dal ve sol ön fasikül; geniş QRS.",
+        "**Kas septumun tepesi:** sağ dal bloğu + sol ön fasiküler blok."
+       ],
+       "refs": [
+        "utdave"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Lev hastalığında anatomi"
+    },
+    {
+     "type": "fold",
+     "title": "Hangi işlemden sonra ne sıklıkta?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "İşlem",
+        "AV blok"
+       ],
+       "rows": [
+        [
+         "TAVI",
+         "%2-8 (UpToDate); kalıcı pil %3,4-25,9 (ESC)"
+        ],
+        [
+         "Alkol septal ablasyon",
+         "%8-10 tam blok"
+        ],
+        [
+         "AVNRT ablasyonu",
+         "%1,4"
+        ],
+        [
+         "Mitral cerrahi sonrası geçici Mobitz I",
+         "Yaklaşık %3"
+        ]
+       ],
+       "refs": [
+        "utdave",
+        "esc21pace",
+        "utdm1"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "TAVI, ablasyon, cerrahi"
+    }
+   ]
+  },
+  {
+   "key": "mi",
+   "title": "MI ve AV blok",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-mi.svg",
+     "title": "İnferior ve anterior MI",
+     "caption": "Aynı blok, iki ayrı gelecek.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Sıklık:** primer PKG çağında STEMI'nin %3-4'ünde yüksek dereceli blok (ESC). Herhangi bir blok akut MI'da %20'ye varır (UpToDate).",
+      "**İnferior MI'da Mobitz I** bile daha yüksek ölümle ilişkilidir; infarkt büyüktür.",
+      "**Atropini dikkatle ver:** dar QRS'li inferior MI bloğunda işe yarayabilir, ama taşikardi iskemiyi artırır.",
+      "**Geniş QRS'li tam blokta STEMI'yi EKG göstermeyebilir.** İskemik belirti varsa anjiyoya gönder (UpToDate).",
+      "**Anterior MI + yeni dal bloğu + blok:** kalp yetmezliği de varsa erken CRT düşünülebilir (ESC IIb)."
+     ],
+     "refs": [
+      "esc21pace",
+      "utdave",
+      "utdm1",
+      "utdav3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tedavi",
+   "title": "Tipe göre tedavi",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Stabil",
+      "İnstabil"
+     ],
+     "rows": [
+      [
+       "**1. derece**",
+       "Tedavi yok. İlaç, K, TSH",
+       "Başka neden ara"
+      ],
+      [
+       "**Mobitz I**",
+       "Semptomsuzsa yatış nedeni değil; 2-4 haftada EKG",
+       "Atropin 1 mg, olmazsa pil. İnstabilite beklenmez, başka neden ara"
+      ],
+      [
+       "**Mobitz II, yüksek dereceli**",
+       "Pedler takılı, monitör, kardiyoloji",
+       "Transkutan pil + beta agonist (adrenalin, dopamin, izoprenalin). Atropin yok"
+      ],
+      [
+       "**Tam blok, dar QRS**",
+       "Pedler, neden araştırması",
+       "Atropin 1 mg, olmazsa pil"
+      ],
+      [
+       "**Tam blok, geniş QRS**",
+       "Pedler, neden araştırması",
+       "Pil + infüzyon. Atropin yok (ERC)"
+      ]
+     ],
+     "refs": [
+      "utdm1",
+      "utdm2",
+      "utdav3",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Kaynaklar burada ayrılır:** UpToDate tam blokta QRS'e bakmadan önce atropin verir, geniş QRS'de \"üç dozu bekleme\" der. ERC 2025 geniş QRS'li ileri blokta hiç önermez. Uygulama ERC'yi izler.",
+     "refs": [
+      "utdav3",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Geri dönen nedenler ne kadar sürede düzelir?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Neden",
+        "Tam blok ne zaman geçer?"
+       ],
+       "rows": [
+        [
+         "Hiperkalemi",
+         "Saatler"
+        ],
+        [
+         "İnferior STEMI, PKG sonrası",
+         "Çoğunlukla 24 saat"
+        ],
+        [
+         "İlaç zehirlenmesi",
+         "İlaç etkisi bitince"
+        ],
+        [
+         "Lyme",
+         "Tam blok yaklaşık 1 hafta; hafif blok 6 haftaya kadar"
+        ],
+        [
+         "Hipotiroidi",
+         "Birkaç hafta. Düzelmezse neden o değildir"
+        ],
+        [
+         "Terapötik dozda AV düğüm blokeri",
+         "Düzelmeyebilir: altta ileti hastalığı vardır"
+        ]
+       ],
+       "refs": [
+        "utdav3",
+        "utdm2"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kalıcı pili aceleye getirme"
+    },
+    {
+     "type": "fold",
+     "title": "Hangi tetkik kime?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Herkese:** K, kreatinin, troponin, TSH.",
+        "**Kene, kırsal alan, genç:** Lyme serolojisi.",
+        "**< 60 yaş, neden yok:** kardiyak MR veya FDG-PET ile sarkoidoz.",
+        "**Ateş + yeni blok:** kan kültürü, transözofageal eko; aort kökü apsesi.",
+        "**Sporcu, otoimmün öykü:** anti-Ro/SSA."
+       ],
+       "refs": [
+        "utdav3",
+        "utdm2",
+        "esc21pace"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sarkoidoz, Lyme, apse"
+    }
+   ]
+  },
+  {
+   "key": "pil",
+   "title": "Kalıcı pil kime?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "ESC 2021"
+     ],
+     "rows": [
+      [
+       "Kalıcı veya gelip geçen tam blok, Mobitz II, düğüm altı 2:1, yüksek dereceli blok (sinüste)",
+       "**I, C:** semptom şart değil"
+      ],
+      [
+       "AF + tam veya yüksek dereceli blok",
+       "**I, C**"
+      ],
+      [
+       "Semptomlu Mobitz I ya da EPS'de His içi/altı blok",
+       "**IIa, C**"
+      ],
+      [
+       "1. derece, PR > 300 ms ve semptom",
+       "**IIa, C**"
+      ],
+      [
+       "Dönüşümlü dal bloğu",
+       "**I, C:** semptom şart değil"
+      ],
+      [
+       "Senkop + bifasiküler blok, HV ≥ 70 ms",
+       "**I, B**"
+      ],
+      [
+       "Semptomsuz dal bloğu",
+       "**III, B**"
+      ],
+      [
+       "Geçici veya düzeltilebilir neden",
+       "**III, C**"
+      ]
+     ],
+     "refs": [
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Cihaz:** DDD, VVI'ya tercih edilir (IIa, A). Kalıcı AF'de VVIR (I, C).",
+      "**Mobitz I'de semptomsuz hastaya pil yok;** yer His altıysa düşünülür (UpToDate).",
+      "**PR > 300 ms + halsizlik:** atriyum kapalı mitral kapağa karşı kasılır, pil sendromuna benzer tablo olur.",
+      "**1. derece + geniş QRS** ya da nöromüsküler hastalık: izlem sıkı, HV > 70 ms ise pil düşün (UpToDate)."
+     ],
+     "refs": [
+      "esc21pace",
+      "utdm1",
+      "utdav1"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Bekleme süresi",
+      "ESC 2021"
+     ],
+     "rows": [
+      [
+       "MI sonrası",
+       "En az 5 gün; düzelirse pil yok (III)"
+      ],
+      [
+       "Kalp cerrahisi sonrası",
+       "En az 5 gün (I); kaçış yok ya da çok yavaşsa daha kısa"
+      ],
+      [
+       "TAVI sonrası",
+       "24-48 saat süren yüksek dereceli blokta pil (I, B)"
+      ]
+     ],
+     "refs": [
+      "esc21pace"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "1. derece blok masum sayılır ama 400.000'den fazla kişilik bir meta-analizde AF (RR 1,5), kalp yetmezliği (1,4) ve ölüm (1,2) riskiyle ilişkiliydi. Bu bir işarettir; pil nedeni değildir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "İlk kez 1901'de Morquio ailevi doğuştan tam bloğu ve Stokes-Adams nöbetlerini birlikte tanımladı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Yarısı fibroz, %40'ı iskemi.",
+      "İnferior: düğüm, geçer. Anterior: His altı, kötü.",
+      "Mobitz II, yüksek dereceli, tam blok: pil, semptom arama.",
+      "Genç + blok: Lyme ve sarkoidoz.",
+      "Ateş + uzayan PR: kök apsesi."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "ESC 2021: kazanılmış Mobitz II'de kalıcı pil semptomdan bağımsız Sınıf I.",
+      "Dönüşümlü dal bloğu Sınıf I pil nedenidir.",
+      "Lenègre gençte fibroz, Lev yaşlıda kireçlenmedir.",
+      "Anti-Ro/La taşıyan gebelerin yaklaşık %2'sinde fetal tam blok olur; sonraki gebelikte yineleme %15."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Endokarditli hastada her gün PR ölç. Uzuyorsa cerrahiyi aynı gün ara.",
+      "Digoksin veya beta-bloker alan hastada \"ilacı kestik, geçti\" diye taburcu etme; yarısından çoğunda blok yineler.",
+      "Tam blokta hastaya trafik ve merdiven yasağı koy; taşırken pedler takılı kalsın."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "63 yaşında, inferior STEMI. Nabız 38/dk, tam blok, QRS 90 ms, KB 78/50. Akciğerler temiz.",
+     "question": "Sıra ne?",
+     "answer": "Atropin 1 mg IV (dar QRS). Sağ ventrikül MI için V4R ve sıvı. Yanıt yoksa transkutan pil ve adrenalin. Asıl tedavi PKG; anjiyoyu pil için bekletme. Blok sürse de kalıcı pil için en az 5 gün beklenir."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: potasyum 1,67",
+     "text": "56 yaşında erkek, nabız 43/dk, yüksek dereceli AV blok. Potasyum 1,67 mmol/L.",
+     "question": "Pil mi?",
+     "answer": "Önce potasyum. IV KCl ile 8 saatte 1:1 iletiye döndü, pil gerekmedi. Blok yapan yalnız hiperkalemi değildir. (Int J Emerg Med 2026, doi:10.1186/s12245-026-01448-y)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "AV blok nedenleri tek satırdı, pil kararı yoktu.",
+     "new": "Nedenler mekanizmasına göre ayrıldı; ESC 2021 pil sınıfları ve bekleme süreleri eklendi.",
+     "refs": [
+      "esc21pace"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "utdave",
+   "title": "UpToDate: Etiology of atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=etiology%20of%20atrioventricular%20block"
+  },
+  {
+   "id": "utdav1",
+   "title": "UpToDate: First-degree atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=first-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdm1",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type I (Wenckebach block)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20I%20Wenckebach"
+  },
+  {
+   "id": "utdm2",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type II",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20II"
+  },
+  {
+   "id": "utdav3",
+   "title": "UpToDate: Acquired third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acquired%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdcav",
+   "title": "UpToDate: Congenital third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=congenital%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "vhypok26",
+   "title": "Ağır hipokalemide yüksek dereceli AV blok (olgu)",
+   "authors": "Int J Emerg Med",
+   "journal": "Int J Emerg Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1186/s12245-026-01448-y"
+  }
+ ]
+}

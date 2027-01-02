@@ -1,0 +1,690 @@
+{
+ "id": "bradikardi-ozel-durumlar",
+ "title": "Bradikardi: özel durumlar",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-02",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ERC 2025 + ESC 2021 + UpToDate 2026",
+ "summary": [
+  "**BRASH:** AV düğüm blokeri + böbrek yetmezliği + hiperkalemi. Potasyum orta düzeyde, bradikardi ağırdır.",
+  "**Kalp nakli:** atropin yok. ERC aminofilin 100-200 mg, UpToDate izoproterenol.",
+  "**Digoksin:** düzenli ve yavaşlamış AF tam bloktur. Mobitz II yapmaz.",
+  "**Lyme:** genç + değişken blok. Seftriakson; kalıcı pil takma.",
+  "**Spinal yaralanma:** atropine dirençliyse aminofilin.",
+  "**Gebelik, doğuştan blok, TAVI:** ayrı eşikleri var."
+ ],
+ "sections": [
+  {
+   "key": "brash",
+   "title": "BRASH",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-brash.svg",
+     "title": "BRASH döngüsü",
+     "caption": "Hiçbiri tek başına bu kadar yavaşlatmaz; birlikte yapar.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "BRASH",
+      "Yalnız hiperkalemi",
+      "Yalnız ilaç zehirlenmesi"
+     ],
+     "rows": [
+      [
+       "**K**",
+       "Orta (yarısından çoğu < 6,5)",
+       "Genellikle > 7",
+       "Değişken"
+      ],
+      [
+       "**İlaç dozu**",
+       "Normal olabilir",
+       "-",
+       "Yüksek"
+      ],
+      [
+       "**EKG**",
+       "Kavşak ritmi, blok; sivri T olmayabilir",
+       "Sivri T, geniş QRS",
+       "Blok, bradikardi"
+      ]
+     ],
+     "refs": [
+      "brash25",
+      "utdave"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Kalsiyum:** %10 glukonat 30 mL, 10 dakikada; EKG düzelmezse yinele.",
+      "**İnsülin 10 U + 25 g glukoz,** salbutamol 10-20 mg nebül.",
+      "**Adrenalin 2-10 mcg/dk** ya da izoprenalin. Adrenalin potasyumu da hücreye iter.",
+      "**Sıvı** hipovolemikse; idrarı yoksa erken hemodiyaliz.",
+      "**İlacı kes.** Atropin çoğu kez yetmez [T]; pil çoğuna gerekmez."
+     ],
+     "ordered": true,
+     "refs": [
+      "brash25",
+      "aha25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**131 hastalık derleme:** ortalama yaş 71, %77'si beta-bloker kullanıyordu, ortalama K 6,6; %51 vazopressör, %32 hemodiyaliz aldı.",
+     "refs": [
+      "brash25"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "Zehirlenme ve ilaç",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "İpucu",
+      "Özgül tedavi"
+     ],
+     "rows": [
+      [
+       "**Beta-bloker**",
+       "Hipoglisemi, bilinç bozuk; propranololde geniş QRS",
+       "Glukagon 3-10 mg IV, yüksek doz insülin 1 U/kg"
+      ],
+      [
+       "**Verapamil, diltiazem**",
+       "Hiperglisemi, bilinç açık",
+       "Kalsiyum, yüksek doz insülin 1 U/kg, noradrenalin"
+      ],
+      [
+       "**Digoksin**",
+       "Kusma, sarı görme; PR uzaması, düzenli yavaş AF",
+       "Fab: kronik 1-2, akut 5-10 flakon"
+      ],
+      [
+       "**Klonidin**",
+       "Miyozis, uyku, bradikardi",
+       "Destek; nalokson denenebilir [T]"
+      ],
+      [
+       "**Organofosfat**",
+       "Salgı, miyozis",
+       "Atropin, üst sınır yok"
+      ],
+      [
+       "**Lakozamid, sınıf I**",
+       "PR ve QRS uzar",
+       "Kes; geniş QRS'de bikarbonat [T]"
+      ],
+      [
+       "**Sofosbuvir + amiodaron**",
+       "Hepatit C tedavisi, ilk günler",
+       "Birlikte verme"
+      ],
+      [
+       "**Magnezyum**",
+       "Preeklampsi, refleks kaybı",
+       "Kes, kalsiyum glukonat 1 g"
+      ]
+     ],
+     "refs": [
+      "utdsb",
+      "utddig",
+      "utdsndt",
+      "vmg26"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Digoksinde ritim dili",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**En sık ve ilk:** ventriküler erken vuru.",
+        "**Kuvvetle düşündüren:** bloklu atriyal taşikardi, iki yönlü VT, düzenli yavaşlamış AF.",
+        "**Mekanizma:** vagusu uyarır, AV düğümü yavaşlatır; hücre içi kalsiyumu artırıp erken vuru doğurur.",
+        "**Neredeyse hiç yapmadıkları:** Mobitz II, AF, flutter.",
+        "**Düzey** > 2 ng/mL'de risk artar; hipokalemi, hipomagnezemi ve hiperkalsemide 1,3-1,5'te de olur.",
+        "**Genç** bradikardi ve blokla, **kalp hastası** erken vuruyla gelir."
+       ],
+       "refs": [
+        "utddig"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Neyi yapar, neyi yapmaz?"
+    },
+    {
+     "type": "p",
+     "text": "Doz ve flakon hesabı: 'Digoksin zehirlenmesi' ve 'Beta-bloker ve kalsiyum kanal blokeri zehirlenmesi' konuları."
+    }
+   ]
+  },
+  {
+   "key": "lyme",
+   "title": "Lyme, sarkoidoz, endokardit",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Lyme karditi",
+      "Kardiyak sarkoidoz",
+      "Kök apsesi"
+     ],
+     "rows": [
+      [
+       "**Kim**",
+       "Genç, yaz, kırsal alan",
+       "< 60 yaş, neden yok",
+       "Ateş, kapak hastalığı, protez"
+      ],
+      [
+       "**EKG**",
+       "Saatler içinde değişen blok",
+       "Tam blok, VT",
+       "PR her gün uzar"
+      ],
+      [
+       "**Mekanizma**",
+       "AV düğümde inflamasyon",
+       "Septumda granülom",
+       "Aort kökünden yayılım"
+      ],
+      [
+       "**Tedavi**",
+       "Seftriakson 2 g/gün, sonra ağızdan; toplam 14-21 gün",
+       "İmmünsüpresif; kalıcı pil (ESC: blok geçse de düşünülür), EF < %50'de ICD",
+       "Acil cerrahi"
+      ],
+      [
+       "**Kalıcı pil**",
+       "Çok seyrek; 1 haftada düzelir",
+       "Çoğunda",
+       "Apse tedavisinden sonra"
+      ]
+     ],
+     "refs": [
+      "lyme20",
+      "utdm2",
+      "utdav3",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Lyme'de yatır:** PR > 300 ms, yüksek dereceli blok, aritmi, miyoperikardit (IDSA 2020).",
+      "**SILC skoru** Lyme'yi düşündüren 6 ipucudur: genel belirti, kırsal alan teması, erkek, kene ısırığı, < 50 yaş, eritema migrans."
+     ],
+     "refs": [
+      "lyme20",
+      "silc18"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nakil",
+   "title": "Kalp nakli ve spinal yaralanma",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Kalp nakli",
+      "Spinal kord yaralanması"
+     ],
+     "rows": [
+      [
+       "**Mekanizma**",
+       "Vagus kesik: nabız dinlenirken > 80/dk. Atropinin etki edeceği vagus yok",
+       "Sempatik kesik (T6 üstü), vagus tek başına"
+      ],
+      [
+       "**Atropin**",
+       "Verme (ERC): tam blok veya arrest yapabilir",
+       "Verilebilir; direnç olursa aminofilin"
+      ],
+      [
+       "**İlaç**",
+       "Aminofilin 100-200 mg yavaş IV (ERC); izoproterenol (UpToDate)",
+       "Aminofilin 100-200 mg yavaş IV (ERC)"
+      ],
+      [
+       "**Tetik**",
+       "Red, iskemi, amiodaron",
+       "Aspirasyon, çevirme, hipoksi [T]"
+      ],
+      [
+       "**Pil**",
+       "İlk haftalarda düzelebilir; 6 haftaya kadar izlenir (ESC IIa)",
+       "Dirençliyse"
+      ]
+     ],
+     "refs": [
+      "rcuk25als",
+      "utdtx",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Nakilli hastada yeni bradikardi veya geç AV blok red ya da damar hastalığıdır, aksi kanıtlanana kadar. Nakil merkezini ara. Diltiazem takrolimus düzeyini yükseltir.",
+     "refs": [
+      "utdtx"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gebe",
+   "title": "Gebelik, çocuk, doğuştan blok",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Doğuştan tam blok:** 15.000-22.000 doğumda bir. %60-90'ı annenin anti-Ro/La antikorundandır; kadının çoğu kez belirtisi yoktur.",
+      "**Mekanizma:** antikor gebeliğin 18-24. haftasında AV düğüme bağlanır, inflamasyon fibroza döner. Kaçış düğüm altından, dar QRS'lidir; fetüs bu yüzden yaşar.",
+      "**Doğuştan kalp hastalığı:** düzeltilmiş büyük arter transpozisyonunda tam blok doğumda %5, erişkinde %25'ten fazla."
+     ],
+     "refs": [
+      "utdcav",
+      "utdchd"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Doğuştan tam blokta pil",
+      "Kaynak"
+     ],
+     "rows": [
+      [
+       "Belirti, düşük debi, geniş kaçış, sık ventriküler ektopi, uzun QT, kalp işlev bozukluğu",
+       "ESC I; UpToDate I"
+      ],
+      [
+       "Gündüz ortalama < 50/dk veya uzun duraklama",
+       "ESC I; UpToDate IIa"
+      ],
+      [
+       "Yenidoğan: nabız < 55/dk; yapısal kalp hastalığı varsa < 70/dk",
+       "UpToDate I"
+      ],
+      [
+       "Belirtisiz erişkin",
+       "ESC IIb; UpToDate IIa"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "utdcav"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Gebede** ilaç ve pil kararı aynıdır. Geniş ve yavaş kaçışta gebelikte kalıcı pil takılabilir; 8. haftadan sonra, eko eşliğinde (ESC).",
+      "**Çocukta** bradikardi önce hipoksidir: havalandır. Nabız < 60/dk ve dolaşım bozuksa KPR başlat."
+     ],
+     "refs": [
+      "esc21pace",
+      "aha25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "islem",
+   "title": "TAVI, cerrahi, uzun QT",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Bilmen gereken",
+      "ESC 2021"
+     ],
+     "rows": [
+      [
+       "**TAVI sonrası senkop**",
+       "Blok taburcudan sonra da gelir. En güçlü habercisi eski sağ dal bloğu",
+       "24-48 saat süren ileri blok: pil I"
+      ],
+      [
+       "**TAVI + yeni sol dal bloğu**",
+       "QRS > 150 veya PR > 240 ms risklidir",
+       "7-30 gün ritim kaydı veya EPS, IIa"
+      ],
+      [
+       "**Kalp cerrahisi sonrası**",
+       "Ödemse günlerde geçer",
+       "En az 5 gün bekle, I"
+      ],
+      [
+       "**Uzun QT + bradikardi**",
+       "Duraklama torsades başlatır",
+       "Geçici pil 90-120/dk"
+      ],
+      [
+       "**Refleks senkop**",
+       "Genç hastada pil yok",
+       "> 40 yaş + kayıtlı asistoli: I, A"
+      ]
+     ],
+     "refs": [
+      "esc21pace"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Nakil kalbinde iki P dalgası görülebilir: biri hastanın kalan atriyumundan, biri verici kalpten. Blok sanma [T]."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sofosbuvir ile amiodaronun neden ağır bradikardi yaptığı hâlâ kesin bilinmiyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "BRASH: K orta, bradikardi ağır; kalsiyum + adrenalin.",
+      "Nakil: atropin yok.",
+      "Digoksin Mobitz II yapmaz.",
+      "Lyme: seftriakson, kalıcı pil takma.",
+      "TAVI + senkop = blok."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "AF'de düzenli, yavaş ventrikül hızı digoksine bağlı tam bloğu düşündürür.",
+      "Nakil kalbi denervedir; atropin etkisiz, adenozine aşırı duyarlıdır.",
+      "Doğuştan tam bloğun en sık nedeni annenin anti-Ro/SSA antikorudur.",
+      "Lyme karditinin en tipik bulgusu değişken AV bloktur."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Beta-bloker kullanan, kusan ya da ishal olan yaşlıda bradikardi: önce potasyum ve kreatinin.",
+      "Yazın kamp dönüşü bayılan gençte PR ölç.",
+      "TAVI sonrası ilk ayda her baş dönmesine EKG çek, eskisiyle karşılaştır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Gerçek olgu: BRASH + hipotiroidi",
+     "text": "79 yaşında kadın, amiodaron ve bisoprolol kullanıyor. Nabız 24-30/dk, K 5,5, TSH 68,5.",
+     "question": "Potasyum bu kadar yavaşlatır mı?",
+     "answer": "Tek başına hayır. BRASH + amiodarona bağlı hipotiroidi. Kalsiyum, insülin-glukoz ve izoproterenol 0,02 mcg/kg/dk ile nabız 62-68'e çıktı; pil gerekmeden 8. gün taburcu oldu. (EJCRIM 2026, doi:10.12890/2026_007298)"
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: pil yerine antibiyotik",
+     "text": "32 yaşında erkek, baş dönmesi ve senkop, tam AV blok. Yaz ayı; kene hatırlamıyor.",
+     "question": "Kalıcı pil mi?",
+     "answer": "Hayır. Geçici pil teli ve IV seftriakson, ardından doksisiklinle blok tamamen düzeldi; Lyme testi pozitifti. Kene öyküsü çoğu kez yoktur. (Wilderness Environ Med 2026, doi:10.1177/10806032251349439)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "BRASH tek satırdı; diğer özel durumlar yoktu.",
+     "new": "Yeni konu: BRASH, zehirlenme, digoksin, Lyme, sarkoidoz, nakil, spinal yaralanma, gebelik, doğuştan blok, TAVI.",
+     "refs": [
+      "brash25",
+      "esc21pace"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "brash25",
+   "title": "BRASH sendromu: sistematik derleme (131 hasta)",
+   "authors": "World J Emerg Med",
+   "journal": "World J Emerg Med. 2025",
+   "year": 2025,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://doi.org/10.5847/wjem.j.1920-8642.2025.107"
+  },
+  {
+   "id": "lyme20",
+   "title": "IDSA/AAN/ACR 2020 Lyme hastalığı kılavuzu (AFP özeti)",
+   "authors": "AFP",
+   "journal": "Am Fam Physician. 2021;104:652",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/1200/p652.html"
+  },
+  {
+   "id": "silc18",
+   "title": "Lyme carditis ve ileri AV blok: SILC skoru",
+   "authors": "Besant G, et al.",
+   "journal": "Clin Cardiol. 2018",
+   "year": 2018,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1002/clc.23102"
+  },
+  {
+   "id": "utdtx",
+   "title": "UpToDate: Heart transplantation in adults: Arrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heart%20transplantation%20arrhythmias"
+  },
+  {
+   "id": "utddig",
+   "title": "UpToDate: Cardiac arrhythmias due to digoxin toxicity",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardiac%20arrhythmias%20digoxin%20toxicity"
+  },
+  {
+   "id": "utdsb",
+   "title": "UpToDate: Sinus bradycardia",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sinus%20bradycardia"
+  },
+  {
+   "id": "utdsndt",
+   "title": "UpToDate: Sinus node dysfunction: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sinus%20node%20dysfunction%20treatment"
+  },
+  {
+   "id": "utdave",
+   "title": "UpToDate: Etiology of atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=etiology%20of%20atrioventricular%20block"
+  },
+  {
+   "id": "utdm2",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type II",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20II"
+  },
+  {
+   "id": "utdav3",
+   "title": "UpToDate: Acquired third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acquired%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdcav",
+   "title": "UpToDate: Congenital third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=congenital%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdchd",
+   "title": "UpToDate: Atrial arrhythmias and atrioventricular block associated with congenital heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrioventricular%20block%20congenital%20heart%20disease"
+  },
+  {
+   "id": "vbrash26",
+   "title": "BRASH ve amiodarona bağlı hipotiroidi (olgu)",
+   "authors": "EJCRIM",
+   "journal": "Eur J Case Rep Intern Med. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.12890/2026_007298"
+  },
+  {
+   "id": "vlyme26",
+   "title": "Three cases of Lyme carditis and a review of management",
+   "authors": "Coughlin RF, et al.",
+   "journal": "Wilderness Environ Med. 2026;37:75-80",
+   "year": 2026,
+   "type": "case",
+   "license": "paid",
+   "url": "https://doi.org/10.1177/10806032251349439"
+  },
+  {
+   "id": "vmg26",
+   "title": "Preeklampside magnezyum toksisitesi ve 2:1 AV blok (olgu)",
+   "authors": "Ann Noninvasive Electrocardiol",
+   "journal": "Ann Noninvasive Electrocardiol. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1111/anec.70233"
+  }
+ ]
+}

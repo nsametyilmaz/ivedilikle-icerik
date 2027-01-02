@@ -3,14 +3,14 @@
  "title": "Dopamin",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-02",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
  "mainGuideline": "AHA 2025 bradikardi + SSC 2026",
  "summary": [
   "Doza bağlı etki: düşük dozda dopaminerjik, orta dozda beta-1, yüksek dozda alfa-1.",
-  "Semptomatik bradikardide atropine yanıtsızlıkta 5-20 µg/kg/dk (AHA).",
+  "Semptomatik bradikardide atropine yanıtsızlıkta 5-20 µg/kg/dk (AHA). Atropinin verilmediği geniş QRS'li ileri blokta doğrudan başlanabilir.",
   "Septik şokta noradrenaline göre daha fazla aritmi; yalnız seçilmiş (bradikardik) hastada.",
   "'Böbrek dozu' dopamin böbrek koruması sağlamaz; kullanılmamalı."
  ],

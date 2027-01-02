@@ -1,55 +1,362 @@
 {
  "id": "pacemaker-icd-sorunlari",
- "title": "Pacemaker ve ICD sorunları",
+ "title": "Kalıcı pil: acilde sorunlar",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-02",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "ESC 2021 Pacing + ESC 2022 VA",
+ "mainGuideline": "ESC 2021 + EHRA/ESC 2025 + UpToDate 2026",
  "summary": [
-  "Pacemaker sorunları: yakalama kaybı, algılama bozukluğu (az/fazla algılama), pacemaker aracılı taşikardi, batarya tükenmesi, cep enfeksiyonu.",
-  "Mıknatıs: pacemakerde asenkron pacing (genellikle 85-100/dk); ICD'de taşiaritmi tedavisini (şok) durdurur, pacing'i değiştirmez.",
-  "Uygunsuz ICD şoku (AF, sinüs taşikardisi, lead kırığı): mıknatısla şoku durdur, nedeni tedavi et.",
-  "Uygun şoklar ve elektriksel fırtına: VT/VF yönetimi, beta-bloker, amiodaron, sedasyon.",
-  "Cihaz kontrolü (interrogasyon) her olguda kardiyoloji ile."
+  "**Üç arıza, üç şerit:** uyarı var QRS yok (yakalama kaybı); uyarı yanlış yerde (algılama eksikliği); uyarı hiç yok (aşırı algılama, kırık tel, biten batarya).",
+  "**Mıknatıs pilde** sabit hızda uyarı başlatır; **ICD'de** yalnız şoku durdurur.",
+  "**Yakalama kaybında** önce potasyum ve asidoz, sonra grafi ve cihaz sorgulaması.",
+  "**Cep kızarık veya ateş var:** kan kültürü al, cebi iğneyle boşaltma.",
+  "**Pil çalışıyor diye kalp iyi değildir:** sabit 70/dk nabız sepsisi ve kanamayı gizler.",
+  "**Yeni pil takılacaksa** sol dal uyarısı öne çıktı: 2026'da iki randomize çalışma sağ ventrikül uyarısından üstün buldu."
  ],
  "sections": [
   {
-   "key": "pm",
-   "title": "Pacemaker sorunları",
-   "minutes": 3,
+   "key": "kod",
+   "title": "Pilin dilini oku",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Harf",
+      "Anlamı",
+      "Örnek"
+     ],
+     "rows": [
+      [
+       "1",
+       "Uyardığı odacık (A, V, D)",
+       "**VVI:** ventrikülü uyarır, ventrikülü dinler, atım görürse susar"
+      ],
+      [
+       "2",
+       "Dinlediği odacık",
+       "**DDD:** ikisini de uyarır ve dinler"
+      ],
+      [
+       "3",
+       "Yanıt (I: susar, T: tetikler, D: ikisi)",
+       "**VOO:** dinlemez, sabit uyarır (mıknatıs altında)"
+      ],
+      [
+       "4",
+       "R: eforda hızlanır",
+       "**VVIR:** kalıcı AF + blok"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "utdppm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Sağ ventrikül uyarısı:** sol dal bloğu görünümü.",
+      "**Biventriküler (CRT):** QRS daha dar, DI'de Q ya da QS, V1'de uzun R; iki ventrikül çizgisi görülebilir.",
+      "**Sol dal uyarısı:** V1'de sağ dal bloğu benzeri, görece dar QRS. Arıza sanma.",
+      "**Telsiz pil:** cep ve tel yoktur; grafide sağ ventrikülde kapsül görünür."
+     ],
+     "refs": [
+      "utdepm",
+      "utdppm",
+      "csp25"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Tipler, normal uyarılı EKG'ler ve çizginin neden görünmediği: 'Pacemaker: nasıl çalışır, EKG'de nasıl görünür?'."
+    }
+   ]
+  },
+  {
+   "key": "ariza",
+   "title": "Arızalar",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-pil-ariza.svg",
+     "title": "Dört bozuk şerit",
+     "caption": "Uyarıyı bul, sonra QRS'i ara.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Arıza",
+      "Nedenler",
+      "Acilde yap"
+     ],
+     "rows": [
+      [
+       "**Yakalama kaybı**",
+       "Saatler, günler: tel oynaması. Haftalar, aylar: fibroz, eşik artışı. Yıllar: tel kırığı, yalıtım hasarı, batarya. Her zaman: hiperkalemi, asidoz, iskemi, sınıf I ilaç",
+       "Transkutan pil, adrenalin; K, kan gazı; grafi"
+      ],
+      [
+       "**Algılama eksikliği**",
+       "Tel oynaması, yeni dal bloğu, MI, yanlış ayar",
+       "VT izle; sorgulama"
+      ],
+      [
+       "**Uyarı yok**",
+       "Aşırı algılama (kas, koter, diğer cihaz), tel kırığı, yalıtım hasarı, biten batarya",
+       "Mıknatıs: uyarı başlarsa neden aşırı algılamadır; başlamazsa tel, bağlantı ya da jeneratör"
+      ],
+      [
+       "**Pil aracılı taşikardi**",
+       "Geri giden P'yi atriyal tel algılar, döngü kurulur",
+       "Mıknatıs. Yoksa adenozin [T]. Ayar: PVARP uzatılır"
+      ],
+      [
+       "**Hızlı AF izlemi**",
+       "DDD pil AF'yi üst sınıra kadar ventriküle taşır",
+       "Mıknatıs, hız kontrolü, mod değişimi"
+      ],
+      [
+       "**Pil sendromu**",
+       "VVI'da atriyum kapalı kapağa kasılır",
+       "Halsizlik, hipotansiyon, boyunda cannon dalga; DDD'ye geçiş"
+      ]
+     ],
+     "refs": [
+      "utdmal",
+      "utdunx",
+      "utdppm",
+      "pmed22",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Arıza sandığın normal davranışlar",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Histerezis (70/50):** kendi atımından sonra 50'ye kadar bekler, uyarınca 70'le sürer.",
+        "**AAI-DDD geçişi:** sağ ventrikülü korumak için bir iki P'nin QRS'siz geçmesine izin verir.",
+        "**Güvenlik uyarısı:** AV aralığı 110 ms'ye iner; asistoliyi önler.",
+        "**Gürültü modu:** parazitte pil dinlemeyi bırakıp sabit uyarır.",
+        "**Erken vurunun algılanmaması:** kör döneme denk gelmiştir."
+       ],
+       "refs": [
+        "utdmal",
+        "utdunx"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Önce bunları dışla"
+    },
+    {
+     "type": "fold",
+     "title": "Cihaz raporundaki tel direnci",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Direnç",
+        "Anlamı"
+       ],
+       "rows": [
+        [
+         "300-1500 ohm",
+         "Olağan. Eski değerle karşılaştır"
+        ],
+        [
+         "< 250 ohm",
+         "Yalıtım hasarı: gürültü, aşırı algılama, hızlı biten batarya. Grafide görünmez"
+        ],
+        [
+         "Çok yüksek",
+         "Tel kırığı ya da gevşek vida: uyarı ulaşmaz. Grafide bazen görünür"
+        ]
+       ],
+       "refs": [
+        "utdmal"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "300-1500 ohm"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**12 derivasyon EKG** ve uzun şerit.",
+      "**Akciğer grafisi (iki yön):** tel ucu, kırık, konnektör, pnömotoraks.",
+      "**K, kan gazı, troponin, digoksin;** ateş varsa kültür.",
+      "**Cihaz kartı** ve sorgulama: marka bilinmiyorsa grafideki simgeden tanınır.",
+      "**USG:** yeni takılan pilde perikard sıvısı."
+     ],
+     "ordered": true,
+     "refs": [
+      "pmed22",
+      "utdppm"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Batarya bitiyor mu?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ömür çoğunda 6-12 yıldır. Değişim uyarısından sonra yaklaşık 3 ay güvenli çalışır.",
+       "refs": [
+        "utdmal"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Batarya azalınca cihaz enerji tasarrufuna geçer: hız yanıtı beş markada da kaybolur, bazıları VVI 65-70/dk'ya döner. Hasta \"eskisi gibi yürüyemiyorum\" der, arıza görünmez.",
+       "refs": [
+        "batt20"
+       ]
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Marka",
+        "Değişim zamanında mıknatıs hızı"
+       ],
+       "rows": [
+        [
+         "Abbott (St. Jude)",
+         "≤ 86/dk"
+        ],
+        [
+         "Biotronik",
+         "≤ 80/dk"
+        ],
+        [
+         "Boston Scientific",
+         "≤ 85/dk"
+        ],
+        [
+         "Medtronic",
+         "≤ 65/dk"
+        ],
+        [
+         "Microport (Sorin)",
+         "≤ 80/dk"
+        ]
+       ],
+       "refs": [
+        "batt20"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Mıknatıs hızı markayı ve ömrü söyler"
+    },
+    {
+     "type": "fold",
+     "title": "Uyaran pilde MI tanısı",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Smith-modifiye Sgarbossa ölçütleri sağ ventrikül uyarısında da kullanılabilir.",
+        "Şüphe yüksekse EKG'yi bekleme, anjiyo ekibini ara.",
+        "Uzun süre uyarılan kalpte pil susunca T negatifliği kalır (kalp belleği); iskemi sanma [T]."
+       ],
+       "refs": [
+        "esc21pace"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Sgarbossa ve kalp belleği"
+    }
+   ]
+  },
+  {
+   "key": "miknatis",
+   "title": "Mıknatıs",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-miknatis.svg",
+     "title": "Pil mi, ICD mi?",
+     "caption": "Pil ve ICD'de etkisi farklıdır.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**ICD'nin pil işlevi değişmez** (Sorin hariç). Bazı modellerde mıknatıs yanıtı kapatılmış olabilir.",
+      "**Biotronik ICD'de** etki yaklaşık 8 saatle sınırlıdır.",
+      "**Mıknatıs bulunamazsa** cihazın üretici hattı ve kardiyoloji.",
+      "**ICD şokları:** ayrıntı 'Elektriksel fırtına ve ICD şokları' konusunda."
+     ],
+     "refs": [
+      "ehra22emi",
+      "pmed22"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "komplikasyon",
+   "title": "Takıldıktan sonra",
+   "minutes": 4,
    "blocks": [
     {
      "type": "table",
      "headers": [
       "Sorun",
-      "EKG ve yaklaşım"
+      "Sıklık (ESC 2021)",
+      "Yaklaşım"
      ],
      "rows": [
       [
-       "Yakalama kaybı",
-       "Pacing spike var, ardından QRS yok. Lead yer değiştirmesi, eşik artışı (hiperkalemi, ilaç, MI). Gerekirse transkutan pacing."
+       "**Herhangi biri**",
+       "%5-15",
+       "İlk 2-3 ay en riskli dönem"
       ],
       [
-       "Az algılama (undersensing)",
-       "Spike'lar kendi QRS'lerin üzerine ya da hemen arkasına düşüyor. R-on-T riski."
+       "**Cep hematomu**",
+       "%2,1-5,3",
+       "Çoğu izlenir. İğneyle boşaltma. Yeniden açılırsa enfeksiyon 15 kat artar"
       ],
       [
-       "Fazla algılama (oversensing)",
-       "Kas sinyali veya elektromanyetik parazit cihazı baskılar; beklenen spike yok, duraklama. Mıknatıs geçici çözüm."
+       "**Tele yeniden girişim**",
+       "%1,0-5,9",
+       "Grafi, sorgulama"
       ],
       [
-       "Pacemaker aracılı taşikardi",
-       "Çift odacıklı cihazda üst izin verilen hızda taşikardi; mıknatıs döngüyü kırar."
+       "**Pnömotoraks**",
+       "%0,5-2,2",
+       "Grafi"
       ],
       [
-       "Pacemaker sendromu",
-       "VVI'da AV senkron kaybı: halsizlik, hipotansiyon, boyunda dolgunluk."
+       "**Enfeksiyon (12 ayda)**",
+       "%0,7-1,7",
+       "Aşağıya bak"
       ],
       [
-       "Batarya tükenmesi",
-       "Mıknatısla pacing hızı azalır; kontrol ve değişim."
+       "**Kalp delinmesi**",
+       "%0,3-0,7",
+       "USG, BT; yakalama kaybı ve hıçkırık"
+      ],
+      [
+       "**Kol ven trombozu**",
+       "%0,1-2,6",
+       "Doppler, antikoagülan"
+      ],
+      [
+       "**Triküspit yetersizliği**",
+       "%5-15",
+       "Sağ kalp yetmezliği bulguları"
       ]
      ],
      "refs": [
@@ -57,48 +364,87 @@
      ]
     },
     {
-     "type": "p",
-     "text": "Ventriküler pacing'de iskemi tanısı için modifiye Sgarbossa ölçütleri kullanılabilir."
+     "type": "callout",
+     "kind": "warning",
+     "text": "Cepte kızarıklık, akıntı ya da deriyi aşan cihaz enfeksiyondur, yüzeyel görünse de. Ponksiyon yapma. Antibiyotikten önce en az 2 set kan kültürü [T], TEE, tüm sistemin çıkarılması için merkez.",
+     "refs": [
+      "esc21pace",
+      "utdppm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**MR:** uyumlu cihazda yapılabilir (ESC I, A). Uyumsuz cihazda, terk edilmiş tel yoksa koşullu (IIa, B).",
+      "**Kardiyoversiyon:** ped cihazdan > 8 cm uzakta, ön-arka; sonra sorgulama.",
+      "**Arrest:** KPR ve defibrilasyon aynıdır. Cihaz NEA'da da uyarı çizer: çizgi dolaşım demek değildir.",
+      "**Ateşli hastada yeni pil:** en az 24 saat ateşsiz kalana dek ertelenir."
+     ],
+     "refs": [
+      "esc21pace",
+      "rcuk25als"
+     ]
     }
    ]
   },
   {
-   "key": "icd",
-   "title": "ICD şokları",
-   "minutes": 2,
+   "key": "yeni",
+   "title": "Hangi pil takılıyor? 2025-2026",
+   "minutes": 3,
    "blocks": [
     {
-     "type": "flow",
-     "title": "ICD şoku ile gelen hasta",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "ICD şoku öyküsü"
-      },
-      {
-       "kind": "decision",
-       "text": "Tek şok ve hasta iyi mi?",
-       "yes": "Monitör, EKG, elektrolit; aynı gün cihaz kontrolü",
-       "no": "Çoklu şok"
-      },
-      {
-       "kind": "decision",
-       "text": "Monitörde VT/VF mi?",
-       "yes": "Uygun şok/elektriksel fırtına: sedasyon, amiodaron, beta-bloker, elektrolit",
-       "no": "Uygunsuz şok olası: mıknatıs ile şok tedavisini durdur, monitörize et"
-      },
-      {
-       "kind": "end",
-       "text": "Kardiyoloji ile cihaz interrogasyonu"
-      }
-     ],
+     "type": "p",
+     "text": "Sağ ventrikül ucundan uyarı ventrikülleri sırayla kasar; yıllar içinde kalp yetmezliği yapabilir. İleti sistemi uyarısı (sol dal, His) bu sorunu çözmeyi hedefler.",
      "refs": [
-      "esc22va"
+      "utdppm",
+      "csp25"
      ]
     },
     {
-     "type": "p",
-     "text": "Mıknatıs kaldırıldığında ICD normal işleyişine döner. Mıknatıs varken hastayı monitörden ayırma; VT/VF olursa harici defibrilasyon gerekir."
+     "type": "table",
+     "headers": [
+      "Kaynak",
+      "Ne diyor?"
+     ],
+     "rows": [
+      [
+       "**ESC 2021**",
+       "AV blokta DDD. EF < %40 ve sık uyarı beklenen hastada CRT; His uyarısı seçenek"
+      ],
+      [
+       "**EHRA/ESC 2025 uzlaşısı**",
+       "EF < %40 ve uyarı > %20 ise yalnız sağ ventrikül uyarısından kaçın. EF > %40 ve uyarı > %20 ise ileti sistemi uyarısı uygun olabilir"
+      ],
+      [
+       "**OptimPacing (NEJM 2026)**",
+       "AV blok: birincil olay 4 yılda sol dal %8,5, sağ ventrikül %19,2 (HR 0,41). Erken durduruldu"
+      ],
+      [
+       "**LEAP-Block (JAMA 2026)**",
+       "AV blok, EF ≥ %50: 24 ayda %5,0'a karşı %13,2 (HR 0,37)"
+      ],
+      [
+       "**UpToDate (Kasım 2026)**",
+       "Sık ventrikül uyarısı beklenen çoğu hastada sol dal uyarısını önerir. His uyarısı eşik yükseldiği için büyük ölçüde bırakıldı"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "csp25",
+      "optim26",
+      "leap26",
+      "utdppm"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Telsiz pil:** enfeksiyon riski yüksek, diyaliz hastası, damar yolu sorunlu veya triküspit protezli hastada öne çıkar.",
+      "**Acilcinin işi:** seçmek değil, kartı okuyup doğru EKG'yi beklemek."
+     ],
+     "refs": [
+      "utdppm"
+     ]
     }
    ]
   },
@@ -110,12 +456,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Bazı ICD modellerinde mıknatıs yanıtı programlanarak kapatılabilir; bu yüzden mıknatıs her zaman şokları durdurmayabilir. Cihaz kimlik kartı ve üretici hattı bu bilgiyi verir."
+     "text": "Kabloluk telefonlardaki mıknatıslar bile pili asenkron moda alabilir; telefonu ceket cebinde cihazın üstünde taşımamalı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "Pacemaker hastasında kalbin kendisini değil cihazın tetiklediği 'yaklaşan arrest' bulguları atlanabilir: hızı sabit 60-70/dk görünen ama perfüzyonu kötü olan hasta, sepsis veya hipovolemi ile yeterli hız artışı sağlayamayabilir."
+     "text": "Kilo veren hastada cep gevşeyince cihaz dönüp teli sarabilir (Twiddler). 2026'da semaglutidle kilo kaybından sonra bildirildi (doi:10.1210/jcemcr/luag103)."
     }
    ]
   },
@@ -128,10 +474,11 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Mıknatıs: pacemaker = asenkron pacing; ICD = şok yok.",
-      "Spike + QRS yok = yakalama kaybı.",
-      "Uygunsuz şok: AF, lead kırığı, T dalgası algılama.",
-      "Defibrilasyonda ped cihazdan > 8 cm uzak."
+      "Çizgi + QRS yok = yakalama kaybı; K ve asidoz.",
+      "Çizgi yok + duraklama = mıknatıs koy.",
+      "Mıknatıs: pil sabit uyarır, ICD şoklamaz.",
+      "Cebi delme.",
+      "Sabit 70/dk güven vermesin."
      ]
     }
    ]
@@ -145,9 +492,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Mıknatıs ICD'nin bradikardi pacing fonksiyonunu kapatmaz.",
-      "Pacemaker aracılı taşikardi retrograd P dalgasının atriyal algılanmasıyla oluşur; mıknatıs sonlandırır.",
-      "Hiperkalemi pacing eşiğini artırır ve yakalama kaybına neden olabilir."
+      "Mıknatıs ICD'nin bradikardi uyarısını değiştirmez.",
+      "Pil aracılı taşikardi yalnız atriyumu dinleyen çift odacıklı pillerde olur; hız üst izlem sınırını geçmez.",
+      "Hiperkalemi yakalama eşiğini yükseltir.",
+      "Pil sendromu VVI modunda AV uyum kaybından doğar."
      ]
     }
    ]
@@ -161,9 +509,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Hastadan cihaz kartını iste; marka bilindiğinde üretici teknik destek hattı 7/24 yol gösterebilir.",
-      "Cep bölgesinde kızarıklık veya akıntı = cihaz enfeksiyonu: kan kültürü ve kardiyoloji; cebi aspire etme.",
-      "Arrest olan pacemaker hastasına normal CPR ve defibrilasyon uygula; cihaz zarar görse de öncelik hasta."
+      "Cihaz kartını sor, fotoğrafını dosyaya ekle.",
+      "Hız tam 110-130/dk ve hiç oynamıyorsa pil aracılı taşikardi düşün.",
+      "Pilli düşkün hastada nabız yerine laktat ve kılcal doluma bak."
      ]
     }
    ]
@@ -176,9 +524,44 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "ICD'li 63 yaşında erkek, 1 saat içinde 5 şok. Monitörde AF, hız 180/dk, düzensiz, dar QRS. Bilinç açık, KB 120/80.",
-     "question": "Ne yaparsın?",
-     "answer": "Hızlı AF'ye bağlı uygunsuz şoklar. ICD'nin üzerine mıknatıs koyarak şokları durdur, monitörize et, AF hız kontrolü (beta-bloker) ve analjezi/anksiyoliz. Acil cihaz kontrolü için kardiyoloji."
+     "text": "72 yaşında, 10 gün önce DDD pil. Baş dönmesi; monitörde düzenli uyarı çizgileri, üçte birini QRS izliyor. Kendi ritmi 34/dk, KB 85/50.",
+     "question": "Tanı ve ilk adım?",
+     "answer": "Yakalama kaybı; yeni pilde en olası neden tel oynaması ya da delinmedir. Transkutan pil ve adrenalin hazır. K ve kan gazı, USG (sıvı), grafi. Kardiyoloji: teli yeniden yerleştirme."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: septik şok sanıldı",
+     "text": "62 yaşında kadın, şok tablosu. Nabız 110/dk, sabit, uyarılı ritim; septik şok gibi tedavi ediliyor.",
+     "question": "Gözden kaçan?",
+     "answer": "109-110/dk'lık yavaş pil aracılı taşikardi. Geri ileti (360 ms) cihazın kör süresinden (225 ms) uzundu, döngü kurulmuştu. Sabit uyarılı hızda mıknatıs dene, cihazı sorgulat. (JACC Case Rep 2026, doi:10.1016/j.jaccas.2026.110616)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "Pil ve ICD aynı kısa konudaydı.",
+     "new": "Pil arızaları, batarya, mıknatıs, komplikasyon oranları ve 2026 sol dal uyarısı çalışmaları eklendi. ICD şokları kendi konusunda.",
+     "refs": [
+      "esc21pace",
+      "csp25"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "2025-2026",
+     "old": "Sağ ventrikül uyarısı standarttı.",
+     "new": "EHRA/ESC 2025, EF < %40'ta tek başına sağ ventrikül uyarısından kaçınılmasını önerir; iki randomize çalışmada sol dal uyarısı üstün çıktı.",
+     "refs": [
+      "csp25",
+      "optim26",
+      "leap26"
+     ]
     }
    ]
   }
@@ -195,24 +578,124 @@
    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
   },
   {
-   "id": "esc22va",
-   "title": "2022 ESC Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
-   "authors": "Zeppenfeld K, et al.",
-   "journal": "Eur Heart J. 2022;43(40):3997-4126",
-   "year": 2022,
-   "type": "guideline",
+   "id": "csp25",
+   "title": "Conduction system pacing: EHRA/ESC clinical consensus statement on indications",
+   "authors": "EHRA / ESC",
+   "journal": "Europace. 2025;27:euaf050",
+   "year": 2025,
+   "type": "statement",
    "license": "free-copyright",
-   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Ventricular-Arrhythmias-and-the-Prevention-of-Sudden-Cardiac-Death"
+   "url": "https://doi.org/10.1093/europace/euaf050"
   },
   {
-   "id": "utd",
-   "title": "UpToDate: Cardiac implantable electronic devices: Overview for the emergency clinician",
+   "id": "utdmal",
+   "title": "UpToDate: Pacing system malfunction: Evaluation and management",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=pacemaker%20malfunction%20emergency"
+   "url": "https://www.uptodate.com/contents/search?search=pacing%20system%20malfunction"
+  },
+  {
+   "id": "utdunx",
+   "title": "UpToDate: Unexpected rhythms with normally functioning dual-chamber pacing systems",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=unexpected%20rhythms%20dual-chamber%20pacing"
+  },
+  {
+   "id": "utdepm",
+   "title": "UpToDate: ECG tutorial: Pacemakers",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ECG%20tutorial%20pacemakers"
+  },
+  {
+   "id": "utdppm",
+   "title": "UpToDate: Permanent cardiac pacing: Overview",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=permanent%20cardiac%20pacing%20overview"
+  },
+  {
+   "id": "pmed22",
+   "title": "Pacemaker malfunction: review of permanent pacemakers and malfunctions encountered in the ED",
+   "authors": "White JL, Berberian JG",
+   "journal": "Emerg Med Clin North Am. 2022",
+   "year": 2022,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.emc.2022.06.007"
+  },
+  {
+   "id": "ehra22emi",
+   "title": "EHRA consensus on prevention and management of interference due to medical procedures in patients with CIEDs",
+   "authors": "EHRA",
+   "journal": "Europace. 2022",
+   "year": 2022,
+   "type": "statement",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1093/europace/euac040"
+  },
+  {
+   "id": "batt20",
+   "title": "Adverse clinical events caused by pacemaker battery depletion: two case reports",
+   "authors": "BMC Cardiovasc Disord",
+   "journal": "BMC Cardiovasc Disord. 2020",
+   "year": 2020,
+   "type": "case",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.1186/s12872-020-01622-x"
+  },
+  {
+   "id": "optim26",
+   "title": "Left bundle branch pacing vs right ventricular pacing in AV block (OptimPacing)",
+   "authors": "Qian, et al.",
+   "journal": "N Engl J Med. 2026",
+   "year": 2026,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1056/NEJMoa2612972"
+  },
+  {
+   "id": "leap26",
+   "title": "LEAP-Block randomized trial",
+   "authors": "Li, et al.",
+   "journal": "JAMA. 2026",
+   "year": 2026,
+   "type": "rct",
+   "license": "paid",
+   "url": "https://doi.org/10.1001/jama.2026.18146"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "vpmt26",
+   "title": "Septik şoku taklit eden yavaş pil aracılı taşikardi (olgu)",
+   "authors": "JACC Case Reports",
+   "journal": "JACC Case Rep. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.110616"
   }
  ]
 }

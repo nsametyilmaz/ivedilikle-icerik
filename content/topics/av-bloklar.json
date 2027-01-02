@@ -1,0 +1,719 @@
+{
+ "id": "av-bloklar",
+ "title": "AV bloklar: mekanizma ve EKG",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-02",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "UpToDate 2026 + ESC 2021",
+ "summary": [
+  "**AV düğüm kalsiyum kanalıyla çalışır:** sık uyarıldıkça yavaşlar. Bu yüzden PR uzaya uzaya düşer (Mobitz I).",
+  "**His-Purkinje sodyum kanalıyla çalışır:** ya iletir ya iletmez. Bu yüzden PR sabitken QRS aniden düşer (Mobitz II).",
+  "**Blok ne kadar aşağıdaysa o kadar tehlikeli:** kaçış ritmi yavaş, geniş ve güvenilmezdir.",
+  "**2:1 blok Mobitz II demek değildir.** Tip için art arda iki PR gerekir.",
+  "**Duraklamadan sonraki PR'a bak:** kısaysa Mobitz I, aynıysa Mobitz II.",
+  "**AF'de düzenli ve yavaş ritim** tam blok düşündürür."
+ ],
+ "sections": [
+  {
+   "key": "yol",
+   "title": "Normal ileti ve iki ayrı doku",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-ileti-yolu.svg",
+     "title": "İleti yolu ve kanallar",
+     "caption": "Blok tipini dokunun kanalı belirler.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "AV düğüm",
+      "His ve dallar"
+     ],
+     "rows": [
+      [
+       "**Uyarıyı taşıyan akım**",
+       "Kalsiyum (L tipi), yavaş",
+       "Sodyum, hızlı"
+      ],
+      [
+       "**Sık uyarıda**",
+       "Gittikçe yavaşlar (dekremental)",
+       "Ya hep ya hiç"
+      ],
+      [
+       "**Vagus**",
+       "Yavaşlatır, durdurabilir",
+       "Etkisi yok denecek kadar az"
+      ],
+      [
+       "**Sempatik, atropin**",
+       "İletiyi hızlandırır",
+       "Doğrudan düzeltmez; sinüsü hızlandırıp kötüleştirebilir"
+      ],
+      [
+       "**Bozan ilaç**",
+       "Beta-bloker, verapamil, diltiazem, digoksin (vagal), adenozin",
+       "Sınıf I antiaritmikler (kinidin, prokainamid, dizopiramid)"
+      ],
+      [
+       "**Kan**",
+       "%90 sağ koroner",
+       "Dallar: LAD septal dalları ağırlıklı [T]"
+      ],
+      [
+       "**EKG'de payı**",
+       "PR'ın büyük kısmı (AH 60-125 ms)",
+       "PR'ın sonu (HV) ve QRS"
+      ]
+     ],
+     "refs": [
+      "utdav1",
+      "utdeav",
+      "utdm1",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**PR neyi ölçer?** P dalgası (atriyum) + AV düğüm + His + dallar. Uzaması çoğunlukla düğümdendir; PR > 300 ms olanların %90'ından fazlasında gecikme AV düğümdedir.",
+     "refs": [
+      "utdav1"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Neden düğüm dekremental?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Kalsiyum kanalı açıldıktan sonra yavaş toparlanır. Yeni uyarı erken gelirse kanalların bir kısmı hâlâ kapalıdır.",
+        "Az kanalla doğan akım zayıftır, hücreden hücreye daha geç yayılır: PR uzar.",
+        "Bu bir güvenlik süzgecidir. AF'de dakikada 400'den fazla atriyal uyarının ventriküle geçmesini önler.",
+        "His-Purkinje'de sodyum akımı çok güçlüdür; eşiği aşarsa tam hızla geçer, aşmazsa hiç geçmez."
+       ],
+       "refs": [
+        "utdeav",
+        "utdav1"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Kanal düzeyinde"
+    }
+   ]
+  },
+  {
+   "key": "tipler",
+   "title": "Blok tipleri",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-av-tipleri.svg",
+     "title": "Beş şerit",
+     "caption": "Önce P'leri işaretle, sonra QRS'leri.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Tip",
+      "EKG",
+      "Yer",
+      "Ne yapılır?"
+     ],
+     "rows": [
+      [
+       "**1. derece**",
+       "PR > 200 ms, her P iletilir",
+       "Çoğu AV düğüm; QRS genişse aşağısı olabilir",
+       "Gerçek blok değil, gecikmedir. Tedavi yok"
+      ],
+      [
+       "**Mobitz I**",
+       "PR uzar, bir P düşer, sonraki PR kısalır",
+       "Büyük çoğunluğu AV düğüm",
+       "Semptomsuzsa izlem"
+      ],
+      [
+       "**Mobitz II**",
+       "PR sabit, tek P düşer, sonraki PR aynı",
+       "Her zaman His-Purkinje: yaklaşık %20 His, kalanı dallar",
+       "Acil. Semptomsuz da olsa kalıcı pil"
+      ],
+      [
+       "**2:1**",
+       "Her iki P'den biri iletilir",
+       "İkisi de olabilir",
+       "Yeri bul"
+      ],
+      [
+       "**Yüksek dereceli**",
+       "Art arda ≥ 2 P iletilmez (3:1 ve üstü)",
+       "Çoğunlukla düğüm altı",
+       "Mobitz II gibi"
+      ],
+      [
+       "**3. derece (tam)**",
+       "P ve QRS bağımsız, atriyum daha hızlı",
+       "QRS dar: düğüm ya da His. Geniş: %80 His altı",
+       "Acil. Geri dönmüyorsa kalıcı pil"
+      ]
+     ],
+     "refs": [
+      "utdeav",
+      "utdm1",
+      "utdm2",
+      "utdav3",
+      "barold24",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-mekanizma.svg",
+     "title": "Merdiven çizimi: neden böyle görünür?",
+     "caption": "A: atriyum, AV: düğüm ve His, V: ventrikül.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "fold",
+     "title": "Wenckebach aritmetiği",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "PR her vuruda uzar ama **artış miktarı azalır**: +100 ms, sonra +50 ms. En büyük sıçrama 1. ile 2. vuru arasındadır.",
+        "Artış küçüldüğü için **RR giderek kısalır**: PP 800 ise RR 900, sonra 850.",
+        "Uyarı o kadar geç gelir ki düğüm refrakterdir: **P düşer**.",
+        "Duraklamada düğüm tam toparlanır: **ilk PR yine kısadır**.",
+        "**Duraklama iki PP'den kısadır,** çünkü uzun PR'dan kısa PR'a geçilir: 1600 - 150 = 1450 ms.",
+        "Sonuç **gruplu vuru**. 7:6'dan uzun dizilerde bu düzen bozulur (atipik Wenckebach); tek güvenilir kural kalır: bloktan sonraki PR, bloktan önceki PR'dan kısadır."
+       ],
+       "ordered": true,
+       "refs": [
+        "utdm1",
+        "utdeav"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "RR neden kısalır, duraklama neden iki PP'den kısadır?"
+    },
+    {
+     "type": "fold",
+     "title": "Mobitz II mekanizması",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Dalların biri zaten hastadır: olguların en az üçte ikisinde bifasiküler ya da trifasiküler hastalık vardır.",
+        "Tek sağlam yol da arada bir iletemez. İletiyorsa hızı değişmez, bu yüzden PR sabittir.",
+        "Zeminde dal bloğu %70-80 oranında bulunur. **Dar QRS'li \"Mobitz II\" gördüğünde iki kez düşün:** ya His içi blok ya da taklit.",
+        "Tam bloğa dönerse kaçış neredeyse hep ventriküler ve geniştir."
+       ],
+       "refs": [
+        "utdm2",
+        "barold24",
+        "utdeav"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Ya hep ya hiç"
+    }
+   ]
+  },
+  {
+   "key": "yer",
+   "title": "Blok nerede?",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-blok-yeri.svg",
+     "title": "2:1 blokta yer tayini",
+     "caption": "QRS, PR ve manevra yanıtı birlikte okunur.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Girişim",
+      "AV düğüm bloğu",
+      "His-Purkinje bloğu"
+     ],
+     "rows": [
+      [
+       "**Atropin, efor**",
+       "Düzelir",
+       "Değişmez ya da kötüleşir"
+      ],
+      [
+       "**Karotis masajı**",
+       "Kötüleşir",
+       "Sinüs yavaşladığı için düzelebilir"
+      ],
+      [
+       "**Neden**",
+       "Düğüme vagus hükmeder",
+       "Hasta dokuya toparlanma süresi gerekir"
+      ]
+     ],
+     "refs": [
+      "utdm1",
+      "utdm2",
+      "katritsis18"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-atropin.svg",
+     "title": "Atropinin ters etkisi",
+     "caption": "Nabzı artırmak için verilen ilaç nabzı düşürebilir.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "p",
+     "text": "**Manevraya fazla güvenme.** Barold 2024 bu testlerin yanıltabildiğini ve seyrek gerektiğini yazar. Karotis masajını TIA, inme veya karotis darlığı olanda yapma (ESC).",
+     "refs": [
+      "barold24",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "Mobitz II'yi kanıtlamak için acilde atropin denemesi yapma. Uzun şerit çek, eski EKG'ye bak, pedleri tak.",
+     "refs": [
+      "utdm2",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tam",
+   "title": "Tam blok ve kaçış ritmi",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Kavşak kaçışı",
+      "Ventrikül kaçışı"
+     ],
+     "rows": [
+      [
+       "**QRS**",
+       "Dar (dal bloğu varsa geniş)",
+       "Geniş, tipik dal bloğuna benzemez"
+      ],
+      [
+       "**Hız**",
+       "40-60/dk",
+       "< 40/dk"
+      ],
+      [
+       "**Blok yeri**",
+       "AV düğüm veya His",
+       "His altı"
+      ],
+      [
+       "**Belirti**",
+       "Dinlenirken az, eforla artar",
+       "Dinlenirken de var; kaçış durursa ani ölüm"
+      ],
+      [
+       "**Geri döner mi?**",
+       "Sık: Lyme, ilaç, inferior MI",
+       "Seyrek. En önemli istisna hiperkalemi"
+      ]
+     ],
+     "refs": [
+      "utdav3",
+      "utdeav"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Geniş QRS + hız ≥ 40/dk** ise odak kavşak olabilir; alttaki dal bloğu QRS'i genişletmiştir.",
+      "**Odağı hız değil QRS biçimi söyler.** Sinüsteki QRS ile aynıysa kavşaktır.",
+      "**Atriyal hız ventrikülden yavaşsa** tam blok değildir: hızlanmış kavşak veya ventrikül ritmidir.",
+      "**Sinüs, kaçışın tam iki katıysa** 2:1 blok gibi görünür. Uzun şeritte PR'lar kayar.",
+      "**AF + düzenli, yavaş QRS:** tam blok. Digoksin düzeyine bak. Ama her düzenli ritim blok değildir; ağır bradikardide kavşak ritmi de olur."
+     ],
+     "refs": [
+      "utdav3",
+      "utdeav",
+      "utddig"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Ventrikülofazik sinüs aritmisi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "2. ve 3. derece blokta, arasında QRS bulunan iki P birbirine daha yakındır. Ventrikül kasılınca karotis baroreseptörü uyarılır ya da sinüs düğümü arteri gerilir; kesin neden bilinmez. Zararsızdır, erken atriyal vuruyla karıştırma.",
+       "refs": [
+        "utdeav"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "PP neden oynar?"
+    }
+   ]
+  },
+  {
+   "key": "paroksismal",
+   "title": "Ani ve geçici blok",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-paroksismal.svg",
+     "title": "İki ayrı mekanizma",
+     "caption": "Şeritte P'lere bak: yavaşlıyorlarsa vagal.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "Vagal",
+      "Duraklamaya bağlı (intrinsik)"
+     ],
+     "rows": [
+      [
+       "**P hızı**",
+       "Yavaşlar",
+       "Değişmez ya da artar"
+      ],
+      [
+       "**PR**",
+       "Önce ve sonra uzar",
+       "Sabit"
+      ],
+      [
+       "**Tetik**",
+       "Ağrı, kusma, işeme, uyku",
+       "Erken atriyal veya ventriküler vuru"
+      ],
+      [
+       "**Zemin EKG'si**",
+       "Çoğunlukla normal",
+       "Çoğu kez dal bloğu"
+      ],
+      [
+       "**Anlamı**",
+       "İyi huylu",
+       "Senkop ve ani ölüm; kalıcı pil"
+      ]
+     ],
+     "refs": [
+      "utdeav",
+      "katritsis18",
+      "vphase4"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Klasik açıklama (faz 4 bloğu):** duraklama uzayınca hasta Purkinje lifi kendiliğinden depolarize olur, sodyum kanalları kapalı kalır, sonraki uyarılar geçemez. Zamanlı bir vuru zarı sıfırlar.",
+      "**İtiraz:** El-Sherif ve Jalife (2009) deneysel olarak faz 4 depolarizasyonu olmadan da bu bloğun oluştuğunu gösterdi; terimin bırakılmasını önerdi. Yani olgu kesin, mekanizma tartışmalıdır."
+     ],
+     "refs": [
+      "utdeav",
+      "elsherif09"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "taklit",
+   "title": "Blok sandıkların",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "pitfall",
+     "title": "⚠️ Yanıltır",
+     "items": [
+      "**Bloke erken atriyal vuru:** P erken gelir, T'nin içine gizlenir. En sık taklittir; PP düzenli değilse önce bunu ara.",
+      "**Vagal blok:** P'ler yavaşlar. Mobitz II sayma.",
+      "**Atipik Wenckebach:** son PR'lar eşit görünür. Bloktan sonraki PR'ı bloktan öncekiyle ölç.",
+      "**Gizli His vurusu:** tip I ve tip II aynı şeritte. Genç, sağlam kalpte EPS düşün; pil gerekmeyebilir.",
+      "**Atriyal taşikardi veya flutterda 2:1, 3:1 ileti:** düğümün görevidir, hastalık değil."
+     ],
+     "refs": [
+      "barold24",
+      "katritsis18",
+      "utdeav"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**ABD'li iki elektrofizyoloğun uyarısı (2024):** Mobitz II en çok yanlış konan tanılardandır. Tanı için sinüs hızı sabit ve bloktan sonraki PR aynı olmalı.",
+     "refs": [
+      "barold24"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Karel Wenckebach PR uzamasını EKG'den önce, 1899'da nabız eğrilerinden çözdü [T]. Woldemar Mobitz iki tipi 1924'te ayırdı [T]."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Sağlıklı havacıların %1,6'sında PR 280 ms'ye kadar uzun bulunmuştu; 1. derece blok tek başına hastalık değildir."
+    },
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Elit dayanıklılık sporcularının %3'ünde Holter'de Mobitz I görülür; 5,5 yıllık izlemde olumsuz sonuç çıkmadı."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Düğüm = kalsiyum = Mobitz I = dar QRS = atropin işler.",
+      "His altı = sodyum = Mobitz II = geniş QRS = atropin zararlı olabilir.",
+      "2:1'e tip adı koyma.",
+      "Bloktan sonraki PR her şeyi söyler.",
+      "P'ler de yavaşladıysa vagal."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Mobitz I'de RR kısalır, duraklama iki PP'den kısadır.",
+      "Mobitz II'de duraklama iki PP'ye eşittir.",
+      "Mobitz II'de blok His'te %20, dallarda yaklaşık %80.",
+      "PR > 300 ms gecikmenin AV düğümde olduğunu düşündürür.",
+      "Mobitz II eforla ve atropinle kötüleşir, karotis masajıyla düzelebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Kâğıda P'leri işaretle, kartı kaydır: gizli P'ler T'nin içinden çıkar.",
+      "2:1'de V1 ve DII'den en az 30 saniyelik şerit iste; sinüs hızı değişince 3:2 yakalarsın.",
+      "Kardiyolojiye \"Mobitz II\" demeden önce bloktan sonraki PR'ı ölç."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "24 yaşında atlet, ameliyat öncesi EKG'de 2:1 blok, nabız 38/dk, QRS 84 ms, iletilen PR 320 ms. Semptomsuz.",
+     "question": "Mobitz II mi?",
+     "answer": "Hayır. Dar QRS ve uzun PR düğümü gösterir. Yürütünce 1:1'e dönerse yer düğümdür. Vagal; ilaç ve Lyme sor, izlem yeter."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: vuru hem başlattı hem bitirdi",
+     "text": "Senkop. Monitörde bir ventriküler erken vurudan sonra P'ler sürerken uzun ventriküler asistoli; ikinci bir erken vuru iletiyi geri getirdi.",
+     "question": "Vagal mı?",
+     "answer": "Hayır. P'ler yavaşlamadı; duraklamaya bağlı His altı bloktur, ileri His-Purkinje hastalığını gösterir ve kalıcı pil gerekir. (JACC Case Rep 2026, doi:10.1016/j.jaccas.2026.108878)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "AV bloklar bradikardi konusunda tek tabloydu.",
+     "new": "Ayrı konu: kanal düzeyinde mekanizma, merdiven çizimi, yer tayini, paroksismal blok ve taklitler.",
+     "refs": [
+      "utdeav",
+      "esc21pace"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "utdeav",
+   "title": "UpToDate: ECG tutorial: Atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ECG%20tutorial%20atrioventricular%20block"
+  },
+  {
+   "id": "utdav1",
+   "title": "UpToDate: First-degree atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=first-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdm1",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type I (Wenckebach block)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20I%20Wenckebach"
+  },
+  {
+   "id": "utdm2",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type II",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20II"
+  },
+  {
+   "id": "utdav3",
+   "title": "UpToDate: Acquired third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acquired%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "barold24",
+   "title": "Mobitz type II second-degree atrioventricular block: a commonly overdiagnosed and misinterpreted arrhythmia",
+   "authors": "Barold SS, Herweg B",
+   "journal": "Front Cardiovasc Med. 2024;11:1450705",
+   "year": 2024,
+   "type": "review",
+   "license": "open-commercial",
+   "url": "https://doi.org/10.3389/fcvm.2024.1450705"
+  },
+  {
+   "id": "katritsis18",
+   "title": "Second-degree atrioventricular block: conceptions and misconceptions",
+   "authors": "Katritsis DG",
+   "journal": "Arrhythm Electrophysiol Rev. 2018;7:77-78",
+   "year": 2018,
+   "type": "review",
+   "license": "open-nc",
+   "url": "https://doi.org/10.15420/aer.2018.7.2.EO1"
+  },
+  {
+   "id": "elsherif09",
+   "title": "Paroxysmal atrioventricular block: are phase 3 and phase 4 block mechanisms or misnomers?",
+   "authors": "El-Sherif N, Jalife J",
+   "journal": "Heart Rhythm. 2009;6:1514-1521",
+   "year": 2009,
+   "type": "review",
+   "license": "free-copyright",
+   "url": "https://doi.org/10.1016/j.hrthm.2009.06.025"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "utddig",
+   "title": "UpToDate: Cardiac arrhythmias due to digoxin toxicity",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=cardiac%20arrhythmias%20digoxin%20toxicity"
+  },
+  {
+   "id": "vpvc26",
+   "title": "A PVC as both culprit and cure: paroxysmal intrinsic AV block (olgu)",
+   "authors": "Agarwal R, Lypourlis D",
+   "journal": "JACC Case Rep. 2026;31:108878",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.108878"
+  },
+  {
+   "id": "vphase4",
+   "title": "Paroxysmal pause-dependent AV block: an often-missed medical emergency (4 olgu)",
+   "authors": "Kwan TN, et al.",
+   "journal": "JACC Case Rep. 2026;31:107941",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.107941"
+  }
+ ]
+}

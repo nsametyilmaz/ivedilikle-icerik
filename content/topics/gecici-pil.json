@@ -1,0 +1,574 @@
+{
+ "id": "gecici-pil",
+ "title": "Geçici pil: transkutan ve transvenöz",
+ "chapter": "kardiyovaskuler",
+ "version": 1,
+ "updatedAt": "2027-01-02",
+ "status": "draft",
+ "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
+ "mainGuideline": "ESC 2021 + ERC 2025 + AHA 2025 + UpToDate 2026",
+ "summary": [
+  "**Ne zaman:** IV ilaca yanıtsız instabil bradikardi. Transvenöz ESC Sınıf I, AHA 2a.",
+  "**Transkutan pil köprüdür.** 253 hastalık seride kalıcı yakalama yalnız %11,5 idi; adrenalini hazır tut.",
+  "**Yakalama:** her uyarıdan sonra geniş QRS **ve** T dalgası. Sonra USG ile kasılmayı gör.",
+  "**Nabız, tansiyon ve SpO2 dalgası yanıltır:** kas kasılması nabız gibi gelir.",
+  "**Transvenöz:** sağ juguler, 80/dk, 20 mA, asenkron; yakalayınca eşiğin 2,5 katına in.",
+  "**Yerleştirme sonrası hipotansiyon:** tamponad, hemen USG."
+ ],
+ "sections": [
+  {
+   "key": "endikasyon",
+   "title": "Kime, hangisi?",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Öneri",
+      "Kaynak"
+     ],
+     "rows": [
+      [
+       "IV kronotropa dirençli, hemodinamiyi bozan bradikardi: transvenöz pil",
+       "ESC **I, C**; AHA **2a**"
+      ],
+      [
+       "Transvenöz yoksa: transkutan pil",
+       "ESC **IIa, C**"
+      ],
+      [
+       "Atropin etkisizse transkutan pil ya da infüzyon",
+       "AHA **2b**; ERC: transvenöze köprü"
+      ],
+      [
+       "Geri dönen neden (iskemi, miyokardit, elektrolit, zehir, cerrahi) sürerken transvenöz",
+       "ESC **IIa, C**"
+      ],
+      [
+       "Kalıcı pile köprü",
+       "ESC **IIa, C**"
+      ],
+      [
+       "Uzayacaksa aktif fiksasyonlu elektrot + dış jeneratör",
+       "ESC **IIa, C**"
+      ],
+      [
+       "Arrestte rutin pil",
+       "Yararsız. İstisna: P dalgası süren asistoli"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "aha25als",
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Gereksiz geçici pilden kaçın.** ESC: sonraki kalıcı pilde enfeksiyon riskini yaklaşık 2,5 kat artırır. Hasta uygunsa kalıcı pili hızla tak.",
+     "refs": [
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Kime takma, kime dikkat?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Mutlak kontrendikasyon yok,** hayati tehlikede takılır.",
+        "**İyi tolere edilen, düzenli kaçışlı tam blok** çoğu kez kalıcı pili bekleyebilir. Geçici pil bağımlılık yaratıp tel oynarsa asistoliye yol açabilir. ERC ise geniş QRS'li tam bloğu asistoli riski sayar: en azından pedler takılı olsun.",
+        "**Mekanik triküspit kapaktan tel geçirme:** sıkışır. Biyoprotezde hasar verebilir.",
+        "**Trombolitik almış hastada** kanama riski yüksek; transkutanı düşün, ponksiyonu USG ile yap.",
+        "**MI'da önleyici pil:** UpToDate, yüksek dereceli blok ya da ön duvar MI'da yeni dal bloğu için AHA/ACC önerisini aktarır. ESC'de belirleyici olan hemodinamik bozulmadır."
+       ],
+       "refs": [
+        "utdtemp",
+        "rcuk25als",
+        "esc21pace"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "UpToDate 2026"
+    }
+   ]
+  },
+  {
+   "key": "tcp",
+   "title": "Transkutan pil",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-tcp.svg",
+     "title": "Yakaladı mı, yakalamadı mı?",
+     "caption": "T dalgası yoksa yakalama yoktur.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Ped:** ön-arka. Kalıcı pil veya ICD varsa en az 8 cm uzağa.",
+      "**EKG kablosunu ayrıca tak;** talep modu için gerekir.",
+      "**Ağrı kesici ve sedasyon:** fentanil 25-50 mcg, midazolam 1-2 mg ya da düşük doz ketamin [T]. Hipotansifte azalt.",
+      "**Hız 70-80/dk,** talep modu. Algılama sorunluysa sabit mod.",
+      "**Akımı** 0'dan başlayıp 5-10 mA artır [T]. Arrest eşiğindeki hastada en yüksekten başla, yakalayınca in [T].",
+      "**EKG'de yakalamayı gör,** sonra USG ile her uyarıda kasılmayı say.",
+      "**Yakalama akımının 10 mA üstünde** bırak.",
+      "**Transvenözü aynı anda hazırla.**"
+     ],
+     "ordered": true,
+     "refs": [
+      "rcuk25als",
+      "first10pace",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Doğrulama yöntemi",
+      "2026 verisi"
+     ],
+     "rows": [
+      [
+       "Kalıcı elektriksel yakalama",
+       "Hastane öncesi 253 hastada %11,5; 56 hastalık seride anlık yakalama %32"
+      ],
+      [
+       "Ele gelen nabız",
+       "26 kez nabız var denmiş, yalnız 4'ünde (%15) yakalama vardı"
+      ],
+      [
+       "SpO2 dalgası uyumu",
+       "Duyarlılık %59, özgüllük %81"
+      ],
+      [
+       "Tansiyon, EtCO2",
+       "Yakalamayı ayıramadı"
+      ]
+     ],
+     "refs": [
+      "tcp26",
+      "tcppre26"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pearl",
+     "title": "✅ Yanıtlar",
+     "items": [
+      "**Yakalamıyor:** akımı artır, pedi ön-arka al, kılı kes, teri sil.",
+      "**Yine yakalamıyor:** hiperkalemi, asidoz, hipoksi, perikard sıvısı, amfizem düşün.",
+      "**Adrenalini artır,** transvenöze geç."
+     ],
+     "refs": [
+      "rcuk25als",
+      "tvp24"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Cihaz yoksa: yumruk pili",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "ERC 2025: atropin etkisiz ve pil cihazı yoksa denenebilir.",
+        "Göğüs kemiğinin sol alt kenarına, yaklaşık 10 cm yükseklikten, kapalı yumrukla, dakikada 50-70 yumuşak vuruş [T].",
+        "Her vuruşta QRS ve nabız gör. Yoksa bırak, KPR'ye geç."
+       ],
+       "refs": [
+        "rcuk25als"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Fist pacing"
+    }
+   ]
+  },
+  {
+   "key": "tvp",
+   "title": "Transvenöz pil",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-transvenoz.svg",
+     "title": "Adım adım",
+     "caption": "Jeneratörü teli takmadan önce ayarla.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Adım",
+      "Değer"
+     ],
+     "rows": [
+      [
+       "**Damar yolu**",
+       "1. sağ internal juguler, 2. sol subklavyen. Acilde femoral da olur. Kalıcı pil tarafını koru; ESC göğüs içi subklavyen ponksiyondan kaçın der"
+      ],
+      [
+       "**Kılıf**",
+       "5,5-6,5 F"
+      ],
+      [
+       "**İlk ayar**",
+       "80/dk, 20 mA, asenkron"
+      ],
+      [
+       "**Balon**",
+       "1,5 mL hava; 15-20 cm'de şişir"
+      ],
+      [
+       "**Yakalama yoksa**",
+       "30 cm'de dur, balonu indir, geri çek, yeniden gir"
+      ],
+      [
+       "**Eşik**",
+       "Akımı azalt, yakalamanın kaybolduğu değeri bul. Son ayar 2,5 katı"
+      ],
+      [
+       "**Mod**",
+       "Yerleşince talep modu. Duyarlılığı, algılanan R dalgasının yarısına ayarla"
+      ],
+      [
+       "**Hız**",
+       "Çoğu erişkinde 60-70/dk yeter; ameliyat sonrası ve çocukta 80-100/dk. Hemodinamiye göre seç"
+      ],
+      [
+       "**Sonra**",
+       "Sabitle, derinliği yaz, akciğer grafisi, 12 derivasyon EKG"
+      ]
+     ],
+     "refs": [
+      "emratvp",
+      "first10pace",
+      "tvp24",
+      "esc21pace",
+      "utdtemp"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Beklenen EKG:** sol dal bloğu benzeri geniş QRS (sağ ventrikül). Sağ dal bloğu benzeriyse tel sol ventrikülde ya da koroner sinüste olabilir; grafi ve USG ile bak.",
+      "**Tel endokarda değince** iç EKG'de ST yükselir.",
+      "**Subksifoid USG** teli sağ ventrikülde gösterir ve sıvıyı yakalar.",
+      "**Günlerce sürecekse** vidalı kalıcı tel + dış jeneratör: daha az oynar, hasta ayağa kalkar.",
+      "**Kablo bağlantısını sık.** Birden ayrılırsa, baskılanmış kalpte asistoli olur.",
+      "**Kalp içi şantı** olan doğuştan kalp hastasında tel pıhtısı inme yapabilir, antikoagülan gerekir."
+     ],
+     "refs": [
+      "tvp24",
+      "first10pace",
+      "utdchd",
+      "utdtemp",
+      "utdepm"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "esik-pil",
+     "title": "Transvenöz pil: son akım",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "e",
+       "label": "Yakalama eşiği",
+       "unit": "mA",
+       "default": 1.5,
+       "min": 0.2,
+       "max": 15,
+       "step": 0.1
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Ayarlanacak akım (2,5 katı)",
+       "expr": "min(2.5*e, 20)",
+       "unit": "mA",
+       "decimals": 1
+      }
+     ],
+     "note": "Hedef eşik 1 mA veya altı; son ayar eşiğin 2-3 katı (UpToDate 2026). Eşik yüksekse tel iyi yerde değildir. Eşiği en az günde bir ölç."
+    }
+   ]
+  },
+  {
+   "key": "komplikasyon",
+   "title": "Komplikasyonlar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Sorun",
+      "İpucu",
+      "Yap"
+     ],
+     "rows": [
+      [
+       "**Ventrikül delinmesi, tamponad**",
+       "Ani hipotansiyon, yakalama kaybı, göğüs ağrısı, hıçkırık",
+       "USG, perikardiyosentez, cerrahi"
+      ],
+      [
+       "**Tel oynadı**",
+       "Uyarı var QRS yok, aks değişti",
+       "Akımı artır, yeniden yerleştir; transkutana dön"
+      ],
+      [
+       "**VT/VF**",
+       "Tel geçerken",
+       "Geri çek, şok"
+      ],
+      [
+       "**Pnömotoraks, kanama**",
+       "Juguler, subklavyen",
+       "Grafi, USG"
+      ],
+      [
+       "**Enfeksiyon, tromboz**",
+       "Uzayan gün",
+       "Telin gününü say"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "tvp24",
+      "emratvp"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enteresan",
+   "title": "Bu bilgi enteresan",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "interesting",
+     "text": "Pil Zoll'un 1952'deki transkutan cihazıyla acile girdi; yetmiş yıl sonra bile yakalamanın yanlış okunması ana sorun olmayı sürdürüyor."
+    }
+   ]
+  },
+  {
+   "key": "hatirlatma",
+   "title": "Hatırlatmalar",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "reminder",
+     "items": [
+      "Uyarı + geniş QRS + T = yakalama.",
+      "Nabza değil USG'ye güven.",
+      "Transvenöz: 80/dk, 20 mA, asenkron; son ayar 2,5 × eşik.",
+      "Balon ilerlerken şişik, çekerken inik.",
+      "Hipotansiyon = tamponad."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sinav",
+   "title": "Sınavda çıkar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "exam",
+     "items": [
+      "Karotis nabzı transkutan pilde güvenilmezdir.",
+      "Sağ ventrikül uçtan uyarı sol dal bloğu görünümü verir.",
+      "Hiperkalemi ve asidoz yakalama eşiğini yükseltir.",
+      "Geçici pil sonraki kalıcı pilde enfeksiyonu artırır."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pratik",
+   "title": "Pratikte işine yarar",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "practice",
+     "items": [
+      "Monitörde uyarı artefaktının ardından gelen küçük eğri QRS değildir. T dalgası ara.",
+      "Nakilde pil çalışıyor diye bakma; kabloyu, pili ve yedek jeneratörü kontrol et.",
+      "Juguler ponksiyondan önce INR'yi bekleme; USG ile gir."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vaka",
+   "title": "Kısa vaka",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "case",
+     "title": "Kurgu vaka",
+     "text": "70 yaşında, tam blok. Transkutan pil 70/dk, 60 mA. Monitörde çizgiler var, hemşire \"karotiste nabız 70\" diyor; KB 70/40. Çizgilerden sonra T dalgası yok.",
+     "question": "Ne eksik?",
+     "answer": "Yakalama yok; ele gelen kas kasılmasıdır. Akımı artır, pedi ön-arka al, USG ile kasılmayı gör. Adrenalin 2-10 mcg/dk, transvenöz hazırlığı, potasyum."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: 15 dakika sonra",
+     "text": "76 yaşında kadın, geçici transvenöz pil takıldı. 15 dakika içinde hipotansiyon.",
+     "question": "İlk bakacağın yer?",
+     "answer": "Kalp çevresi. Sağ ventrikül delinmiş, tamponad gelişmişti. Pil sonrası her hipotansiyonda önce subksifoid USG. (JACC Case Rep 2026, doi:10.1016/j.jaccas.2026.108052)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "Mekanik yakalama femoral nabızla doğrulanıyordu.",
+     "new": "2026 verileri nabzın güvenilmez olduğunu gösterdi: önce EKG'de QRS + T, sonra USG.",
+     "refs": [
+      "tcp26",
+      "tcppre26"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "esc21pace",
+   "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+   "authors": "Glikson M, et al.",
+   "journal": "Eur Heart J. 2021;42(35):3427-3520",
+   "year": 2021,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
+  {
+   "id": "aha25als",
+   "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
+   "authors": "American Heart Association",
+   "journal": "Circulation. 2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "utdtemp",
+   "title": "UpToDate: Temporary cardiac pacing",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=temporary%20cardiac%20pacing"
+  },
+  {
+   "id": "utdepm",
+   "title": "UpToDate: ECG tutorial: Pacemakers",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ECG%20tutorial%20pacemakers"
+  },
+  {
+   "id": "tcp26",
+   "title": "Transkutan pil: elektriksel yakalama (253 hasta)",
+   "authors": "Kimbrell, et al.",
+   "journal": "Am J Emerg Med. 2026",
+   "year": 2026,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2026.07.050"
+  },
+  {
+   "id": "tcppre26",
+   "title": "Hastane öncesi transkutan pil: yakalama ve nabız (56 hasta)",
+   "authors": "Hershkowitz, et al.",
+   "journal": "Prehosp Emerg Care. 2026",
+   "year": 2026,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1080/10903127.2026.2756599"
+  },
+  {
+   "id": "tvp24",
+   "title": "Emergency medicine updates: temporary transvenous pacemaker",
+   "authors": "Long B, et al.",
+   "journal": "J Emerg Med. 2024",
+   "year": 2024,
+   "type": "review",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.jemermed.2023.11.018"
+  },
+  {
+   "id": "emratvp",
+   "title": "Critical care device series: transvenous pacemaker",
+   "authors": "EMRA",
+   "journal": "EM Resident (erişim Ocak 2027)",
+   "year": 2027,
+   "type": "reference",
+   "license": "free-copyright",
+   "url": "https://emresident.org/device-series-tvp"
+  },
+  {
+   "id": "first10pace",
+   "title": "Pacing: acil servis adımları",
+   "authors": "First10EM",
+   "journal": "first10em.com (erişim Ocak 2027)",
+   "year": 2027,
+   "type": "reference",
+   "license": "open-nc",
+   "url": "https://first10em.com/pacing/"
+  },
+  {
+   "id": "vperf26",
+   "title": "Geçici transvenöz pil sonrası sağ ventrikül delinmesi ve tamponad (olgu)",
+   "authors": "JACC Case Reports",
+   "journal": "JACC Case Rep. 2026",
+   "year": 2026,
+   "type": "case",
+   "license": "open-nc",
+   "url": "https://doi.org/10.1016/j.jaccas.2026.108052"
+  },
+  {
+   "id": "utdchd",
+   "title": "UpToDate: Atrial arrhythmias and atrioventricular block associated with congenital heart disease",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=atrioventricular%20block%20congenital%20heart%20disease"
+  }
+ ]
+}

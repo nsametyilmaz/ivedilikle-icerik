@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "contentVersion": 73,
- "updatedAt": "2027-01-01",
+ "contentVersion": 74,
+ "updatedAt": "2027-01-02",
  "chapters": [
   {
    "id": "resusitasyon",
@@ -933,25 +933,99 @@
   },
   {
    "id": "bradikardi-ve-av-bloklar",
-   "title": "Bradikardi ve AV bloklar",
+   "title": "Bradikardi: acil yaklaşım ve tedavi",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2027-01-02",
+   "minutes": 26,
+   "summary": "**Sayıyı değil hastayı tedavi et.** Nabız < 50/dk + şok, senkop, iskemi, ağır KY veya bilinç değişikliği varsa acildir.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "av-bloklar",
+   "title": "AV bloklar: mekanizma ve EKG",
    "chapter": "kardiyovaskuler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Semptomlu bradikardi: atropin (AHA 2025: 1 mg, 3-5 dk'da bir, en fazla 3 mg; ERC: 500 mcg, en fazla 3 mg).",
-   "kind": "topic"
+   "updatedAt": "2027-01-02",
+   "minutes": 30,
+   "summary": "**AV düğüm kalsiyum kanalıyla çalışır:** sık uyarıldıkça yavaşlar. Bu yüzden PR uzaya uzaya düşer (Mobitz I).",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "av-blok-nedenler",
+   "title": "AV blok: nedenler, tedavi ve pil kararı",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-02",
+   "minutes": 25,
+   "summary": "**Nedenlerin yaklaşık yarısı ileti sisteminin fibrozu,** %40'ı iskemik kalp hastalığıdır.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "sinus-dugumu-hastaligi",
+   "title": "Sinüs düğümü hastalığı",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-02",
+   "minutes": 21,
+   "summary": "**Tanı = belirti + aynı anda kayıtlı ritim bozukluğu.** Yalnız yavaş nabız hastalık değildir.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "gecici-pil",
+   "title": "Geçici pil: transkutan ve transvenöz",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-02",
+   "minutes": 21,
+   "summary": "**Ne zaman:** IV ilaca yanıtsız instabil bradikardi. Transvenöz ESC Sınıf I, AHA 2a.",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "pacemaker-nasil-calisir",
+   "title": "Pacemaker: nasıl çalışır, EKG'de nasıl görünür?",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 1,
+   "updatedAt": "2027-01-02",
+   "minutes": 32,
+   "summary": "**Pil elektrik verir, güç vermez.** Uyarı çıkmayan ya da iletilemeyen kalbe uyarıyı verir; kasılabilirliği artırmaz.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "pacemaker-icd-sorunlari",
-   "title": "Pacemaker ve ICD sorunları",
+   "title": "Kalıcı pil: acilde sorunlar",
+   "chapter": "kardiyovaskuler",
+   "status": "draft",
+   "version": 2,
+   "updatedAt": "2027-01-02",
+   "minutes": 25,
+   "summary": "**Üç arıza, üç şerit:** uyarı var QRS yok (yakalama kaybı); uyarı yanlış yerde (algılama eksikliği); uyarı hiç yok (aşırı algılama, kırık tel, biten batarya).",
+   "kind": "topic",
+   "onayli": true
+  },
+  {
+   "id": "bradikardi-ozel-durumlar",
+   "title": "Bradikardi: özel durumlar",
    "chapter": "kardiyovaskuler",
    "status": "draft",
    "version": 1,
-   "updatedAt": "2026-12-05",
-   "minutes": 13,
-   "summary": "Pacemaker sorunları: yakalama kaybı, algılama bozukluğu (az/fazla algılama), pacemaker aracılı taşikardi, batarya tükenmesi, cep enfeksiyonu.",
-   "kind": "topic"
+   "updatedAt": "2027-01-02",
+   "minutes": 25,
+   "summary": "**BRASH:** AV düğüm blokeri + böbrek yetmezliği + hiperkalemi. Potasyum orta düzeyde, bradikardi ağırdır.",
+   "kind": "topic",
+   "onayli": true
   },
   {
    "id": "senkop",
@@ -4152,8 +4226,8 @@
    "title": "Transkutan pace",
    "chapter": "analjezi-sedasyon-girisimler",
    "status": "draft",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-02",
    "minutes": 10,
    "summary": "Endikasyon: atropine yanıtsız semptomatik bradikardi (özellikle Mobitz II, tam blok), transvenöz pace'e köprü.",
    "kind": "topic"
@@ -4473,8 +4547,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-02",
    "minutes": 15,
    "summary": "Muskarinik antagonist: vagal etkiyi kaldırır, kalp hızını ve AV iletimi artırır."
   },
@@ -4506,8 +4580,8 @@
    "chapter": "ilac-resusitasyon-vazoaktif",
    "status": "draft",
    "kind": "drug",
-   "version": 1,
-   "updatedAt": "2026-12-05",
+   "version": 2,
+   "updatedAt": "2027-01-02",
    "minutes": 15,
    "summary": "Doza bağlı etki: düşük dozda dopaminerjik, orta dozda beta-1, yüksek dozda alfa-1."
   },
@@ -5406,6 +5480,83 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2027-01-02-transkutan-pace-v2",
+   "date": "2027-01-02",
+   "topicId": "transkutan-pace",
+   "title": "Transkutan pace güncellendi",
+   "note": "Yakalamayı doğrulama 2026 verilerine göre düzeltildi: nabız yanıltır, EKG'de QRS + T ve POCUS."
+  },
+  {
+   "id": "2027-01-02-ilac-dopamin-v2",
+   "date": "2027-01-02",
+   "topicId": "ilac-dopamin",
+   "title": "Dopamin güncellendi",
+   "note": "Geniş QRS'li ileri AV blokta atropinsiz doğrudan başlanabileceği eklendi."
+  },
+  {
+   "id": "2027-01-02-ilac-atropin-v2",
+   "date": "2027-01-02",
+   "topicId": "ilac-atropin",
+   "title": "Atropin güncellendi",
+   "note": "ERC 2025 eklendi: kalp naklinde ve geniş QRS'li ileri AV blokta atropin verilmez."
+  },
+  {
+   "id": "2027-01-02-bradikardi-ozel-durumlar-v1",
+   "date": "2027-01-02",
+   "topicId": "bradikardi-ozel-durumlar",
+   "title": "Bradikardi: özel durumlar",
+   "note": "Yeni konu: BRASH, digoksin, Lyme, sarkoidoz, kalp nakli, spinal yaralanma, doğuştan blok, TAVI sonrası bradikardi."
+  },
+  {
+   "id": "2027-01-02-pacemaker-icd-sorunlari-v2",
+   "date": "2027-01-02",
+   "topicId": "pacemaker-icd-sorunlari",
+   "title": "Kalıcı pil: acilde sorunlar",
+   "note": "Baştan yazıldı: pil arızaları şeritlerle, mıknatıs, batarya, komplikasyon oranları (ESC 2021), EHRA/ESC 2025 ve 2026 sol dal uyarısı çalışmaları."
+  },
+  {
+   "id": "2027-01-02-pacemaker-nasil-calisir-v1",
+   "date": "2027-01-02",
+   "topicId": "pacemaker-nasil-calisir",
+   "title": "Pacemaker: nasıl çalışır?",
+   "note": "Yeni konu: pil ne yapar, tipleri, EKG'de çizgi ne zaman görünür, pil varken bradikardi nasıl olur; 4 şema, 2 vaka."
+  },
+  {
+   "id": "2027-01-02-gecici-pil-v1",
+   "date": "2027-01-02",
+   "topicId": "gecici-pil",
+   "title": "Geçici pil: transkutan ve transvenöz",
+   "note": "Yeni konu: transkutan ve transvenöz geçici pil, yakalamayı doğrulama (2026 verileri), eşik hesaplayıcısı."
+  },
+  {
+   "id": "2027-01-02-sinus-dugumu-hastaligi-v1",
+   "date": "2027-01-02",
+   "topicId": "sinus-dugumu-hastaligi",
+   "title": "Sinüs düğümü hastalığı",
+   "note": "Yeni konu: sinüs duraklaması, SA çıkış bloğu, taşikardi-bradikardi sendromu ve pil kararı."
+  },
+  {
+   "id": "2027-01-02-av-blok-nedenler-v1",
+   "date": "2027-01-02",
+   "topicId": "av-blok-nedenler",
+   "title": "AV blok: nedenler, tedavi ve pil kararı",
+   "note": "Yeni konu: AV blok nedenleri mekanizmaya göre, MI'da blok, tipe göre tedavi, ESC 2021 kalıcı pil ölçütleri."
+  },
+  {
+   "id": "2027-01-02-av-bloklar-v1",
+   "date": "2027-01-02",
+   "topicId": "av-bloklar",
+   "title": "AV bloklar: mekanizma ve EKG",
+   "note": "Yeni konu: AV blokların mekanizması (kalsiyum ve sodyum kanalı, dekremental ileti), merdiven çizimi, 2:1 blokta yer tayini, atropinin ters etkisi."
+  },
+  {
+   "id": "2027-01-02-bradikardi-ve-av-bloklar-v2",
+   "date": "2027-01-02",
+   "topicId": "bradikardi-ve-av-bloklar",
+   "title": "Bradikardi: acil yaklaşım ve tedavi",
+   "note": "Baştan yazıldı: AHA 2025, ERC 2025, ESC 2021 ve UpToDate yan yana. Geniş QRS'li ileri blokta atropin önerisi kaldırıldı. Doz hesaplayıcıları eklendi."
+  },
   {
    "id": "2027-01-01-kardiyoversiyon-v4",
    "date": "2027-01-01",

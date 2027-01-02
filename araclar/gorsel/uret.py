@@ -36,3 +36,5 @@ import svt
 svt.build(kard)
 import genis
 genis.build(kard)
+import brady
+brady.build(kard)

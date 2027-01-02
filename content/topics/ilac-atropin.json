@@ -3,16 +3,16 @@
  "title": "Atropin",
  "kind": "drug",
  "chapter": "ilac-resusitasyon-vazoaktif",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-02",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kurum protokolü ve prospektüsle karşılaştır.",
- "mainGuideline": "AHA 2025 bradikardi algoritması",
+ "mainGuideline": "AHA 2025 + ERC 2025 bradikardi",
  "summary": [
   "Muskarinik antagonist: vagal etkiyi kaldırır, kalp hızını ve AV iletimi artırır.",
-  "Semptomatik bradikardide 1 mg IV, 3-5 dakikada bir, toplam en çok 3 mg (AHA 2025).",
+  "Semptomatik bradikardide 1 mg IV, 3-5 dakikada bir, toplam en çok 3 mg (AHA 2025). ERC 2025 dozu 0,5 mg, toplam yine 3 mg.",
   "Organofosfat zehirlenmesinde doz sınırı yoktur: iki katına çıkararak titre et.",
-  "Kalp nakli hastalarında ve infranodal (geniş QRS'li) blokta etkisizdir."
+  "**Verme:** kalp nakli ve geniş QRS'li ileri AV blok (ERC 2025). Doğrudan pil ve infüzyona geç."
  ],
  "sections": [
   {
@@ -30,7 +30,7 @@
      "rows": [
       [
        "Semptomatik bradikardi",
-       "1 mg IV, 3-5 dakikada bir, en çok 3 mg",
+       "1 mg IV, 3-5 dakikada bir, en çok 3 mg (AHA); 0,5 mg (ERC)",
        "0,02 mg/kg IV/IO (tek doz en çok 0,5 mg), bir kez tekrar"
       ],
       [
@@ -51,6 +51,7 @@
      ],
      "refs": [
       "aha25als",
+      "rcuk25als",
       "litfltox"
      ]
     },
@@ -115,6 +116,7 @@
      ],
      "refs": [
       "aha25als",
+      "rcuk25als",
       "litfltox"
      ]
     }
@@ -130,12 +132,13 @@
      "items": [
       "Bradikardi tedavisinde gerçek kontrendikasyon yok; ancak:",
       "Kalp nakli hastasında etkisiz, paradoksal blok yapabilir.",
-      "Mobitz II ve tam blokta (geniş QRS) çoğunlukla etkisiz: pacing veya adrenalin/dopamin infüzyonuna geç.",
+      "Geniş QRS'li ileri AV blokta ERC 2025 önermez: vagus His-Purkinje'ye etki etmez, sinüs hızlanınca blok derinleşebilir. Pil veya adrenalin/dopamin infüzyonuna geç.",
       "Akut miyokard iskemisinde taşikardi iskemiyi artırabilir; dikkatle kullan.",
       "Dar açılı glokom (göreceli)."
      ],
      "refs": [
       "aha25als",
+      "rcuk25als",
       "litfltox"
      ]
     }
@@ -154,6 +157,7 @@
      ],
      "refs": [
       "aha25als",
+      "rcuk25als",
       "litfltox"
      ]
     }
@@ -178,6 +182,7 @@
      ],
      "refs": [
       "aha25als",
+      "rcuk25als",
       "litfltox"
      ]
     }
@@ -196,7 +201,7 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "AHA 2020'de bradikardi dozu 0,5 mg'dan 1 mg'a çıkarıldı; 2025 kılavuzu bunu sürdürdü."
+     "text": "AHA 2020'de bradikardi dozu 0,5 mg'dan 1 mg'a çıkarıldı; 2025 kılavuzu bunu sürdürdü. ERC 0,5 mg'da kaldı."
     }
    ]
   },
@@ -210,7 +215,7 @@
      "kind": "reminder",
      "items": [
       "1 mg IV, en çok 3 mg.",
-      "Geniş QRS'li blokta pacing hazırla.",
+      "Geniş QRS'li ileri blokta atropin yok, pil var.",
       "Organofosfatta sınır yok."
      ]
     }
@@ -270,6 +275,16 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+  },
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
   },
   {
    "id": "litfltox",

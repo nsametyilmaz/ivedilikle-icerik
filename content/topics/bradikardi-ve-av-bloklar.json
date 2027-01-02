@@ -1,151 +1,544 @@
 {
  "id": "bradikardi-ve-av-bloklar",
- "title": "Bradikardi ve AV bloklar",
+ "title": "Bradikardi: acil yaklaşım ve tedavi",
  "chapter": "kardiyovaskuler",
- "version": 1,
- "updatedAt": "2026-12-05",
+ "version": 2,
+ "updatedAt": "2027-01-02",
  "status": "draft",
  "reviewNote": "Taslak: Claude yazdı, uzman kontrolü bekliyor. Dozları kullanmadan önce kaynakla karşılaştır.",
- "mainGuideline": "AHA 2025 + ERC 2025 + ESC 2021 Pacing",
+ "mainGuideline": "ERC 2025 + AHA 2025 + ESC 2021 + UpToDate",
  "summary": [
-  "Semptomlu bradikardi: atropin (AHA 2025: 1 mg, 3-5 dk'da bir, en fazla 3 mg; ERC: 500 mcg, en fazla 3 mg).",
-  "Atropine yanıt yoksa: transkutan pacing veya adrenalin/dopamin/izoprenalin infüzyonu, ardından transvenöz pacing.",
-  "Mobitz II ve tam AV blok: atropine yanıt beklenmez; pacing'e hazır ol.",
-  "Nedenleri ara: iskemi (inferior MI), hiperkalemi, ilaçlar (beta-bloker, KKB, digoksin), hipotermi, hipotiroidi, Lyme.",
-  "Kalp nakli hastasında atropin etkisizdir."
+  "**Sayıyı değil hastayı tedavi et.** Nabız < 50/dk + şok, senkop, iskemi, ağır KY veya bilinç değişikliği varsa acildir.",
+  "**QRS dar ise** atropin: AHA 1 mg, ERC 0,5 mg; 3-5 dakikada bir, ikisinde de en çok 3 mg.",
+  "**İleri AV blok + geniş QRS:** ERC 2025 atropin verme der. Doğrudan pil ve infüzyon.",
+  "**Yanıt yoksa bekleme:** adrenalin 2-10 mcg/dk, dopamin 5-20 mcg/kg/dk, izoprenalin 5 mcg/dk veya transkutan pil.",
+  "**Aynı anda neden ara:** potasyum, ilaç listesi, EKG'de MI.",
+  "**Stabil hastada ERC'nin 4 asistoli ölçütünü sor:** yeni asistoli, Mobitz II, geniş QRS'li tam blok, > 3 sn duraklama."
  ],
  "sections": [
   {
-   "key": "tedavi",
-   "title": "Tedavi",
-   "minutes": 3,
+   "key": "akis",
+   "title": "İlk 10 dakika",
+   "minutes": 4,
    "blocks": [
     {
-     "type": "flow",
-     "title": "Semptomlu bradikardi",
-     "steps": [
-      {
-       "kind": "start",
-       "text": "Kalp hızı < 50/dk + hipotansiyon, şok, senkop, iskemi veya KY"
-      },
-      {
-       "kind": "step",
-       "text": "O2 gerekiyorsa, damar yolu, 12 derivasyonlu EKG, nedeni ara"
-      },
-      {
-       "kind": "step",
-       "text": "Atropin 1 mg IV (ERC 500 mcg), 3-5 dk'da tekrar, toplam 3 mg"
-      },
-      {
-       "kind": "decision",
-       "text": "Yanıt var mı?",
-       "yes": "İzle, nedeni tedavi et",
-       "no": "Transkutan pacing ve/veya adrenalin 2-10 mcg/dk ya da dopamin 5-20 mcg/kg/dk"
-      },
-      {
-       "kind": "end",
-       "text": "Transvenöz pacing için kardiyoloji"
-      }
-     ],
-     "refs": [
-      "aha25als",
-      "erc25als"
-     ]
-    },
-    {
-     "type": "table",
-     "headers": [
-      "İlaç",
-      "Doz"
-     ],
-     "rows": [
-      [
-       "Atropin",
-       "AHA: 1 mg IV, 3-5 dk'da, en fazla 3 mg. ERC: 500 mcg, en fazla 3 mg."
-      ],
-      [
-       "Adrenalin",
-       "2-10 mcg/dk infüzyon"
-      ],
-      [
-       "Dopamin",
-       "5-20 mcg/kg/dk"
-      ],
-      [
-       "İzoprenalin",
-       "5 mcg/dk (ERC) [T]"
-      ],
-      [
-       "Glukagon (beta-bloker/KKB)",
-       "3-10 mg IV bolus (50 mcg/kg), sonra 1-5 mg/saat [T]"
-      ],
-      [
-       "Kalsiyum (KKB, hiperkalemi)",
-       "%10 kalsiyum klorür 10 mL"
-      ]
-     ],
-     "refs": [
-      "aha25als",
-      "erc25als"
-     ]
+     "type": "image",
+     "src": "images/kardiyo/brady-acil-akis.svg",
+     "title": "Bradikardi: acil akış",
+     "caption": "Önce hasta, sonra QRS genişliği, sonra neden.",
+     "credit": "Özgün şema: İvedilikle"
     },
     {
      "type": "list",
      "items": [
-      "Transkutan pacing: ped anteroposterior, demand mod, hız 60-80/dk; yakalama görülene kadar akımı artır, sonra %10 fazla. Nabzı femoral arterden doğrula (kas kasılması karotisi taklit eder). Analjezi ve sedasyon ver."
+      "**Monitör, pedler, damar yolu.** Oksijen yalnız gerekiyorsa.",
+      "**12 derivasyonlu EKG.** Nabız sayımı yanıltır: bigeminide atımların yarısı ele gelmez, sahte bradikardi görürsün.",
+      "**Ritmi adlandır:** P var mı, her P'yi QRS izliyor mu, QRS dar mı?",
+      "**Kan gazından potasyum.** Kreatinin, troponin, glukoz, TSH; digoksin alıyorsa düzeyi.",
+      "**İlaç listesi:** beta-bloker, verapamil, diltiazem, digoksin, amiodaron, ivabradin, klonidin, lakozamid, donepezil."
      ],
+     "ordered": true,
      "refs": [
-      "erc25als"
+      "utdsb",
+      "aha25als",
+      "rcuk25als"
      ]
+    },
+    {
+     "type": "image",
+     "src": "images/kardiyo/brady-asistoli-riski.svg",
+     "title": "Asistoli riski ölçütleri",
+     "caption": "Bunlardan biri varsa hasta iyi görünse de pil hazır olmalı.",
+     "credit": "Özgün şema: İvedilikle"
+    },
+    {
+     "type": "callout",
+     "kind": "def",
+     "title": "Acil sayılan bulgular",
+     "text": "ERC 2025: şok, senkop, miyokard iskemisi, ağır kalp yetmezliği, yeni ROSC. AHA 2025: hipotansiyon, akut bilinç değişikliği, şok bulguları, iskemik göğüs ağrısı, akut kalp yetmezliği.",
+     "refs": [
+      "rcuk25als",
+      "aha25als"
+     ],
+     "tone": "kirmizi"
     }
    ]
   },
   {
-   "key": "bloklar",
-   "title": "AV blok tipleri",
-   "minutes": 2,
+   "key": "karsilastirma",
+   "title": "Hangi kılavuz ne diyor?",
+   "minutes": 4,
    "blocks": [
     {
      "type": "table",
      "headers": [
-      "Tip",
-      "EKG ve anlam"
+      "",
+      "AHA 2025",
+      "ERC 2025",
+      "UpToDate 2026"
      ],
      "rows": [
       [
-       "1. derece",
-       "PR > 200 ms, her P iletiliyor. Genellikle zararsız."
+       "**Atropin**",
+       "1 mg, 3-5 dk'da bir, en çok 3 mg (2a)",
+       "0,5 mg, 3-5 dk'da bir, en çok 3 mg",
+       "1 mg, en çok 3 mg"
       ],
       [
-       "2. derece Mobitz I (Wenckebach)",
-       "PR giderek uzar, bir QRS düşer. Genellikle AV düğüm, iyi seyirli; inferior MI'da sık."
+       "**İleri AV blok + geniş QRS**",
+       "Yasaklamaz; etkisiz olabilir",
+       "**Atropin verme**",
+       "Mobitz II'de atropinden genelde kaçın"
       ],
       [
-       "2. derece Mobitz II",
-       "PR sabit, ani QRS düşmesi; genellikle His-Purkinje. Tam bloğa ilerleme riski: pacing."
+       "**Kalp nakli**",
+       "-",
+       "Atropin verme; aminofilin 100-200 mg yavaş IV",
+       "Atropin etkisiz; izoproterenol"
       ],
       [
-       "2:1 blok",
-       "Mobitz I mi II mi ayırt edilemez; geniş QRS'de infranodal düşün."
+       "**Adrenalin**",
+       "2-10 mcg/dk (2b)",
+       "2-10 mcg/dk",
+       "2-10 mcg/dk"
       ],
       [
-       "Yüksek derece",
-       "Ardışık ≥ 2 P iletilmiyor."
+       "**Dopamin**",
+       "5-20 mcg/kg/dk (2b)",
+       "Alternatif ilaç, doz vermez",
+       "AV blokta 5, sinüste 2 mcg/kg/dk ile başla; en çok 20"
       ],
       [
-       "3. derece (tam)",
-       "P ve QRS birbirinden bağımsız. Dar kaçış (nodal) veya geniş kaçış (ventriküler, daha tehlikeli)."
+       "**İzoprenalin**",
+       "Algoritmada yok",
+       "5 mcg/dk ile başla (ikinci basamak)",
+       "2-10 mcg/dk"
+      ],
+      [
+       "**Transkutan pil**",
+       "Atropin etkisizse (2b)",
+       "Transvenöze köprü",
+       "Köprü; yakalama garanti değil"
+      ],
+      [
+       "**Transvenöz pil**",
+       "İlaca dirençliyse (2a)",
+       "İnstabilse erken",
+       "Santral yol açılır açılmaz"
       ]
      ],
+     "refs": [
+      "aha25als",
+      "rcuk25als",
+      "utdsndt",
+      "utdav3",
+      "utdm2",
+      "utdtx"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**ESC 2021:** ilaç dozu vermez, pil kararını verir. IV kronotropa dirençli instabil bradikardide geçici transvenöz pil **Sınıf I**; transvenöz yoksa transkutan **IIa**.",
      "refs": [
       "esc21pace"
      ]
     },
     {
-     "type": "p",
-     "text": "**ERC asistoli riski ölçütleri:** yakın zamanda asistoli, Mobitz II, geniş QRS'li tam blok, > 3 sn ventriküler duraklama. Stabil görünse de pacing hazırla.",
+     "type": "callout",
+     "kind": "key",
+     "title": "1 mg mı, 0,5 mg mı?",
+     "text": "Uygulamanın seçimi: dar QRS'de ilk doz 1 mg. AHA 2025 ve UpToDate böyle der; 2026'daki 87 eşleşmiş çiftte ilk dozda yanıt 1 mg ile %45, 0,5 mg ile %25 idi. Ölüm aynıydı, çalışma geriye dönüktür. ERC'nin 0,5 mg'ı da kabul edilir.",
      "refs": [
-      "erc25als"
+      "atro26",
+      "aha25als",
+      "rcuk25als"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ilac",
+   "title": "İlaçlar ve hesaplayıcılar",
+   "minutes": 4,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "İlaç",
+      "Doz",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "**Atropin**",
+       "1 mg IV hızlı, 3-5 dk'da bir, toplam 3 mg",
+       "Pil ya da infüzyonu geciktirme. İskemide taşikardi MI'yı büyütebilir"
+      ],
+      [
+       "**Adrenalin**",
+       "2-10 mcg/dk",
+       "Hipotansiyonda ilk seçim olabilir; iskemi ve aritmiyi izle"
+      ],
+      [
+       "**Dopamin**",
+       "5-20 mcg/kg/dk",
+       "10'un üstünde vazokonstriksiyon ve aritmi artar"
+      ],
+      [
+       "**İzoprenalin**",
+       "5 mcg/dk ile başla (ERC); 2-10 (UpToDate)",
+       "Tansiyonu düşürür, iskemide kaçın. Türkiye'de bulunurluğu [T]"
+      ],
+      [
+       "**Dobutamin**",
+       "2-5, en çok 10 mcg/kg/dk",
+       "AV blok + KY + normal tansiyon (UpToDate)"
+      ],
+      [
+       "**Aminofilin**",
+       "100-200 mg yavaş IV",
+       "Kalp nakli, spinal kord yaralanması (ERC)"
+      ],
+      [
+       "**Glukagon**",
+       "3-10 mg IV, 3-5 dk'da; sonra 3-5 mg/saat",
+       "Beta-bloker / KKB. Kusturur"
+      ],
+      [
+       "**Kalsiyum**",
+       "%10 glukonat 30 mL, 10 dk'da",
+       "Hiperkalemi, KKB"
+      ]
+     ],
+     "refs": [
+      "aha25als",
+      "rcuk25als",
+      "utdsndt",
+      "utdav3"
+     ]
+    },
+    {
+     "type": "calc",
+     "id": "adr-brady",
+     "title": "Adrenalin infüzyonu (bradikardi)",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/dk",
+       "default": 2,
+       "min": 1,
+       "max": 20,
+       "step": 1
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki adrenalin",
+       "unit": "mg",
+       "default": 1,
+       "min": 1,
+       "max": 10,
+       "step": 1
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 100,
+       "min": 50,
+       "max": 500,
+       "step": 50
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Derişim",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 0
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "Kılavuz aralığı 2-10 mcg/dk (AHA 2025, ERC 2025). 2'den başla, nabza ve tansiyona göre artır."
+    },
+    {
+     "type": "calc",
+     "id": "dopa-brady",
+     "title": "Dopamin infüzyonu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "kg",
+       "label": "Ağırlık",
+       "unit": "kg",
+       "default": 70,
+       "min": 30,
+       "max": 200,
+       "step": 1
+      },
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/kg/dk",
+       "default": 5,
+       "min": 2,
+       "max": 20,
+       "step": 1
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki dopamin",
+       "unit": "mg",
+       "default": 200,
+       "min": 200,
+       "max": 800,
+       "step": 200
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 50,
+       "max": 500,
+       "step": 50
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Derişim",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 0
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*kg*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "AHA 2025: 5-20 mcg/kg/dk. 2 dakikada bir 5 mcg/kg/dk artırılabilir [T]."
+    },
+    {
+     "type": "calc",
+     "id": "izo-brady",
+     "title": "İzoprenalin infüzyonu",
+     "mode": "formula",
+     "inputs": [
+      {
+       "id": "doz",
+       "label": "Doz",
+       "unit": "mcg/dk",
+       "default": 5,
+       "min": 1,
+       "max": 20,
+       "step": 1
+      },
+      {
+       "id": "mg",
+       "label": "Torbadaki izoprenalin",
+       "unit": "mg",
+       "default": 1,
+       "min": 0.2,
+       "max": 5,
+       "step": 0.2
+      },
+      {
+       "id": "ml",
+       "label": "Toplam hacim",
+       "unit": "mL",
+       "default": 250,
+       "min": 50,
+       "max": 500,
+       "step": 50
+      }
+     ],
+     "outputs": [
+      {
+       "label": "Derişim",
+       "expr": "mg*1000/ml",
+       "unit": "mcg/mL",
+       "decimals": 1
+      },
+      {
+       "label": "Hız",
+       "expr": "doz*60/(mg*1000/ml)",
+       "unit": "mL/saat",
+       "decimals": 0
+      }
+     ],
+     "note": "ERC başlangıcı 5 mcg/dk. Tansiyon düşerse adrenaline geç."
+    },
+    {
+     "type": "example",
+     "title": "Örnek hesaplama",
+     "text": "70 kg, tam AV blok, QRS geniş, nabız 30/dk, KB 75/40",
+     "steps": [
+      "Atropini atla, pedlerle transkutan pili başlat",
+      "1 mg adrenalini 100 mL'ye tamamla: 10 mcg/mL",
+      "2 mcg/dk = 2 × 60 / 10 = 12 mL/saat",
+      "10 mcg/dk = 60 mL/saat"
+     ],
+     "result": "12 mL/saat ile başla, en çok 60 mL/saat"
+    }
+   ]
+  },
+  {
+   "key": "neden",
+   "title": "Neden ara",
+   "minutes": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Acil serviste sıklık (277 hasta):** ilaç yan etkisi %21, akut MI %14, zehirlenme %6, elektrolit bozukluğu %4.",
+     "refs": [
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Neden",
+      "İpucu",
+      "Hemen yap"
+     ],
+     "rows": [
+      [
+       "**Hiperkalemi**",
+       "Böbrek hastası, geniş QRS, P yok",
+       "Kalsiyum, sonucu bekleme"
+      ],
+      [
+       "**İlaç**",
+       "Yeni ilaç, doz artışı, bozulan böbrek",
+       "Kes; antidot düşün"
+      ],
+      [
+       "**İnferior MI**",
+       "DII, DIII, aVF'de ST yükselmesi",
+       "Anjiyo ekibi"
+      ],
+      [
+       "**Hipoksi**",
+       "Çocukta ve hava yolu sorununda ilk neden",
+       "Havalandır"
+      ],
+      [
+       "**KİBAS**",
+       "Bradikardi + hipertansiyon + düzensiz solunum",
+       "Beyin BT, nöroşirürji. Bradikardi kompanzasyondur"
+      ],
+      [
+       "**Hipotermi**",
+       "J dalgası, titreme",
+       "Isıt. Atropin etkisiz [T]"
+      ],
+      [
+       "**Hipotiroidi**",
+       "Ödem, uyku hali, amiodaron öyküsü",
+       "TSH, hidrokortizon + tiroksin [T]"
+      ],
+      [
+       "**Enfeksiyon**",
+       "Kene, deri döküntüsü, seyahat",
+       "Lyme, tifo, Legionella, leptospiroz"
+      ],
+      [
+       "**Deli bal**",
+       "Karadeniz balı, 1-2 saat içinde kusma ve hipotansiyon",
+       "Sıvı, atropin"
+      ]
+     ],
+     "refs": [
+      "utdsb",
+      "esc21pace"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**198 hastalık 2026 serisi:** bradikardi bir hastalığın sonucuysa ölüm %25, kalbin kendi sorunuysa %5 idi. Hiperkalemik EKG'den kalsiyuma kadar geçen süre ortanca 111 dakikaydı.",
+     "refs": [
+      "edbrady26"
+     ]
+    },
+    {
+     "type": "fold",
+     "title": "Sinüs bradikardisi ne zaman normal?",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**Tanım:** < 60/dk; UpToDate pratikte < 50/dk'yı daha anlamlı bulur.",
+        "**Uykuda** 30/dk'ya kadar inme ve 2 saniyeye kadar duraklama sağlıklı kişide görülür.",
+        "**Sporcu, genç, vagal:** DII, DIII, aVF'de P basıklaşır, PR biraz uzar.",
+        "**Semptom yoksa** tedavi ve yatış gerekmez.",
+        "**Uyku apnesi:** gece gelen ağır bradikardide araştır."
+       ],
+       "refs": [
+        "utdsb",
+        "utdesn"
+       ]
+      }
+     ],
+     "text": "Bu alt başlığı görmek için uygulamayı 1.5.0 sürümüne güncelle.",
+     "sub": "Uyku, spor, vagus"
+    }
+   ]
+  },
+  {
+   "key": "yatis",
+   "title": "Yatış ve sonrası",
+   "minutes": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Durum",
+      "Karar"
+     ],
+     "rows": [
+      [
+       "Mobitz II, yüksek dereceli veya tam blok",
+       "Pedler takılı, monitörlü yatış. Semptomsuz olsa da kardiyoloji"
+      ],
+      [
+       "Senkop + bradikardi",
+       "Yatış, sürekli monitör"
+      ],
+      [
+       "Uyanıkken > 3 sn duraklama",
+       "Yatış"
+      ],
+      [
+       "İlaca bağlı, düzeldi",
+       "İlacın yarı ömrüne göre izle"
+      ],
+      [
+       "Semptomsuz sinüs bradikardisi, 1. derece, Mobitz I",
+       "Neden yoksa taburcu; 2-4 haftada EKG"
+      ]
+     ],
+     "refs": [
+      "esc21pace",
+      "rcuk25als",
+      "utdm1",
+      "utdm2",
+      "utdsndd"
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "warning",
+     "text": "İlaç almayan tam blokta \"ilaca bağlıdır\" deme. Terapötik dozda beta-bloker alan hastada da blok çoğu kez alttaki ileti hastalığının açığa çıkmasıdır: ilaç kesilince 79 hastanın yalnız 32'si düzeldi, bunların 18'inde blok ilaçsız yineledi.",
+     "refs": [
+      "utdave"
      ]
     }
    ]
@@ -158,12 +551,12 @@
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "AHA 2020'den itibaren atropin dozu 0,5 mg'dan 1 mg'a çıktı; ERC ise 500 mcg'da kaldı. Her iki kılavuzda üst sınır 3 mg."
+     "text": "AHA'nın 1 mg'a geçmesi uzlaşıya dayanır; iki dozu karşılaştıran randomize çalışma yoktur. İlk eşleştirilmiş acil servis verisi 2026'da çıktı."
     },
     {
      "type": "callout",
      "kind": "interesting",
-     "text": "İnferior MI'daki AV blok çoğunlukla AV düğüm iskemisine ve vagal tonusa bağlıdır, günler içinde düzelir; anterior MI'daki blok ise yaygın septal hasarı gösterir ve kötü prognozludur."
+     "text": "Karadeniz'deki deli bal, orman gülündeki grayanotoksinle sodyum kanalını açık tutar; vagusu uyarıp bradikardi ve hipotansiyon yapar."
     }
    ]
   },
@@ -176,10 +569,11 @@
      "type": "callout",
      "kind": "reminder",
      "items": [
-      "Atropin 1 mg (AHA) / 0,5 mg (ERC), en fazla 3 mg.",
-      "Mobitz II ve tam blok = pacing hazır.",
-      "Transkutan pacing'de nabzı femoralden kontrol et.",
-      "BRADİKARDİ nedeni: hiperkalemi, ilaç, iskemi, hipotermi, hipotiroidi."
+      "Hasta kötü + dar QRS: atropin 1 mg.",
+      "Geniş QRS'li ileri blok: atropin yok, pil var.",
+      "Adrenalin 2-10 mcg/dk (kg'sız), dopamin 5-20 mcg/kg/dk.",
+      "Her bradikardide potasyum.",
+      "Asistoli ölçütü varsa pil hazır."
      ]
     }
    ]
@@ -193,9 +587,10 @@
      "type": "callout",
      "kind": "exam",
      "items": [
-      "Kalp nakli hastasında atropin etkisizdir (denerve kalp); paradoks blok yapabilir.",
-      "BRASH sendromu: bradikardi, böbrek yetmezliği, AV düğüm blokeri, şok, hiperkalemi kısır döngüsü.",
-      "Atropin 0,5 mg'ın altında paradoksal bradikardi yapabilir."
+      "ERC asistoli ölçütleri: yakın asistoli, Mobitz II, geniş QRS'li tam blok, > 3 saniye ventriküler duraklama.",
+      "Atropin < 0,5 mg verilirse paradoks bradikardi yapabilir.",
+      "Kalp naklinde denervasyon nedeniyle atropin etkisizdir.",
+      "ESC 2021: ilaca dirençli instabil bradikardide geçici transvenöz pil Sınıf I."
      ]
     }
    ]
@@ -209,9 +604,9 @@
      "type": "callout",
      "kind": "practice",
      "items": [
-      "Bradikardide ilk kan gazından potasyuma bak; hiperkalemiyi düzeltmeden pacing yakalaması zor olabilir.",
-      "Pacing ile dolaşım sağlanamıyorsa ped yerini değiştir, akımı artır, adrenalin infüzyonunu ekle.",
-      "Lyme ve sarkoidoz, gençte açıklanamayan AV bloğun nedenleri arasında."
+      "Pedleri hasta iyiyken yapıştır. Çökünce tek yapacağın düğmeye basmak olsun.",
+      "Transkutan pil yakalamıyorsa adrenalini artırırken pedi ön-arka konuma al.",
+      "Kardiyolojiye ritmi, QRS genişliğini, kaçış hızını, potasyumu ve ilaçları tek cümlede söyle."
      ]
     }
    ]
@@ -224,14 +619,57 @@
     {
      "type": "case",
      "title": "Kurgu vaka",
-     "text": "79 yaşında kadın, verapamil ve metoprolol kullanıyor, kronik böbrek hastası. Nabız 32/dk, KB 70/40, K 6,8 mEq/L.",
-     "question": "Tanı ve tedavi?",
-     "answer": "BRASH sendromu. Kalsiyum (kalsiyum klorür %10 10 mL), hiperkalemi tedavisi (insülin + glukoz, bikarbonat), atropin, gerekirse adrenalin infüzyonu ve pacing; ilaçları kes; diyaliz gerekebilir."
+     "text": "79 yaşında, bayıldı. Nabız 34/dk, KB 80/50. EKG: P ile QRS bağımsız, QRS 150 ms. Hemşire atropini hazırladı.",
+     "question": "Veriyor musun?",
+     "answer": "Hayır. Geniş QRS'li tam blokta ERC 2025 atropin önermez. Transkutan pil, yanında adrenalin 2 mcg/dk; kan gazından potasyum; transvenöz pil için kardiyoloji."
+    },
+    {
+     "type": "case",
+     "title": "Gerçek olgu: acilde verilen ilaç",
+     "text": "79 yaşında kadın, yatak beklerken acilde kalıyor; metoprolol kullanıyor, PR 208 ms. Planlı 150 mg oral lakozamidden 2 saat sonra yanıtsız; nabız 30'larda, SKB 50.",
+     "question": "Ne yapıldı, neden oldu?",
+     "answer": "Atropin 1 mg ve 50 mcg adrenalinle düzeldi. Altı saat sonra lakozamid ve metoprolol yeniden verildi, tablo yineledi ve 1. derece blok eklendi. İlaç kesilince tekrarlamadı. Her bradikardide son 6 saatin ilaç kartını oku. (Am J Emerg Med 2026, doi:10.1016/j.ajem.2026.05.040)"
+    }
+   ]
+  },
+  {
+   "key": "degisiklik",
+   "title": "Ne değişti",
+   "minutes": 1,
+   "blocks": [
+    {
+     "type": "change",
+     "date": "2 Ocak 2027",
+     "old": "Bradikardi ve bloklar tek kısa konudaydı; geniş QRS'li blokta da önce atropin yazıyordu.",
+     "new": "Sekiz konuya ayrıldı, her öneriye kılavuzu yazıldı. Geniş QRS'li ileri blokta atropin akıştan çıkarıldı (ERC 2025).",
+     "refs": [
+      "rcuk25als"
+     ]
+    },
+    {
+     "type": "change",
+     "date": "AHA 2020, 2025",
+     "old": "Atropin 0,5 mg",
+     "new": "1 mg; üst sınır 3 mg. ERC 2025 0,5 mg'da kaldı.",
+     "refs": [
+      "aha25als",
+      "rcuk25als"
+     ]
     }
    ]
   }
  ],
  "sources": [
+  {
+   "id": "rcuk25als",
+   "title": "Adult advanced life support guidelines 2025 (ERC 2025 uyarlaması)",
+   "authors": "Resuscitation Council UK",
+   "journal": "2025",
+   "year": 2025,
+   "type": "guideline",
+   "license": "free-copyright",
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+  },
   {
    "id": "aha25als",
    "title": "Part 9: Adult Advanced Life Support. 2025 AHA Guidelines for CPR and ECC",
@@ -241,16 +679,6 @@
    "type": "guideline",
    "license": "free-copyright",
    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
-  },
-  {
-   "id": "erc25als",
-   "title": "European Resuscitation Council Guidelines 2025: Adult Advanced Life Support",
-   "authors": "European Resuscitation Council",
-   "journal": "Resuscitation. 2025",
-   "year": 2025,
-   "type": "guideline",
-   "license": "free-copyright",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41117572/"
   },
   {
    "id": "esc21pace",
@@ -263,14 +691,124 @@
    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Cardiac-Pacing-and-Cardiac-Resynchronization-Therapy"
   },
   {
-   "id": "utd",
-   "title": "UpToDate: Sinus bradycardia and atrioventricular block: Approach",
+   "id": "atro26",
+   "title": "Acilde bradikardide atropin 1 mg ve 0,5 mg karşılaştırması",
+   "authors": "Kokulu K, et al.",
+   "journal": "Am J Emerg Med. 2026",
+   "year": 2026,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2026.07.065"
+  },
+  {
+   "id": "edbrady26",
+   "title": "Acil serviste bradikardi: 198 hasta",
+   "authors": "Lee, Gill",
+   "journal": "Am J Emerg Med. 2026",
+   "year": 2026,
+   "type": "cohort",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2026.08.022"
+  },
+  {
+   "id": "vlaco26",
+   "title": "Recurrent bradycardia and hypotension after oral lacosamide (olgu)",
+   "authors": "Gorham JW, et al.",
+   "journal": "Am J Emerg Med. 2026;108:23-25",
+   "year": 2026,
+   "type": "case",
+   "license": "paid",
+   "url": "https://doi.org/10.1016/j.ajem.2026.05.040"
+  },
+  {
+   "id": "utdsb",
+   "title": "UpToDate: Sinus bradycardia",
    "authors": "UpToDate",
    "journal": "",
    "year": 2026,
    "type": "reference",
    "license": "paid",
-   "url": "https://www.uptodate.com/contents/search?search=bradycardia%20emergency%20management"
+   "url": "https://www.uptodate.com/contents/search?search=sinus%20bradycardia"
+  },
+  {
+   "id": "utdesn",
+   "title": "UpToDate: ECG tutorial: Rhythms and arrhythmias of the sinus node",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=ECG%20tutorial%20sinus%20node"
+  },
+  {
+   "id": "utdsndt",
+   "title": "UpToDate: Sinus node dysfunction: Treatment",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sinus%20node%20dysfunction%20treatment"
+  },
+  {
+   "id": "utdsndd",
+   "title": "UpToDate: Sinus node dysfunction: Clinical manifestations and diagnosis",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=sinus%20node%20dysfunction%20clinical%20manifestations%20diagnosis"
+  },
+  {
+   "id": "utdave",
+   "title": "UpToDate: Etiology of atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=etiology%20of%20atrioventricular%20block"
+  },
+  {
+   "id": "utdm1",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type I (Wenckebach block)",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20I%20Wenckebach"
+  },
+  {
+   "id": "utdm2",
+   "title": "UpToDate: Second-degree atrioventricular block: Mobitz type II",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=Mobitz%20type%20II"
+  },
+  {
+   "id": "utdav3",
+   "title": "UpToDate: Acquired third-degree (complete) atrioventricular block",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=acquired%20third-degree%20atrioventricular%20block"
+  },
+  {
+   "id": "utdtx",
+   "title": "UpToDate: Heart transplantation in adults: Arrhythmias",
+   "authors": "UpToDate",
+   "journal": "",
+   "year": 2026,
+   "type": "reference",
+   "license": "paid",
+   "url": "https://www.uptodate.com/contents/search?search=heart%20transplantation%20arrhythmias"
   }
  ]
 }
